@@ -1,12 +1,13 @@
 # Marseille: GO check (3/12/2026, agente yb-qa/yb-camera)
 
-Esito: **NON ancora GO**. Regia, QA, gate, acqua, fotogrammi, marchio: a posto. Bloccano due decisioni del proprietario non attive nella configurazione: (a) "colori nuovi" (`city.look` assente), (b) navi (nessuna configurata). Vedi punto 1.
+Esito: **pronta per il GO**, in attesa che il proprietario veda i fotogrammi (punto 3) e del GO scritto della chat. Regia, QA, gate, acqua, colori nuovi, marchio: a posto.
 
 ## Lista a 5 punti (CLAUDE.md athens-properties)
-1. **Decisioni del proprietario attive nel file che il pod scarica**: PARZIALE.
+1. **Decisioni del proprietario attive nel file che il pod scarica**: OK.
    - Marchio: `story.montaggio.channel` = "Timelapse Cities" (come NYC), testi di consegna aggiornati (REDDIT, COPERTINE, CONSEGNA tag, SHORT tag). Nessun "Ledger of Cities"/"Year Built" residuo nei testi di Marsiglia (grep). [Certain]
-   - Colori nuovi: `cities/marseille/palette.json` esiste (Sentinel-2) ma `city.look` NON e' in story.json, quindi il render usa i colori vecchi (`city_marseille.json`: look None). Roma e Pittsburgh hanno `city.look` (palette, saturation 1.7, street_gain 1.3, rb_tol 0.06, field_colors, ground_tint). Manca anche `ground_tint.png/json` (serve rete Sentinel). NON attivato da me: ricetta e valori sono una decisione del proprietario. [Certain]
-   - Navi: `city_marseille.json` non ha `ships` (traffico navale e' un prototipo opt-in, solo NYC). Nessuna nave nel Vieux-Port. Se sono volute, serve `cities/marseille/traffic.json` (corsie, anni). [Certain]
+   - Colori nuovi: ATTIVI (decisione chat 3/12, ordine del proprietario 24/11). `city.look` in story.json = ricetta Pittsburgh/Roma con la palette Sentinel di Marsiglia: saturation 1,7, street_gain 1,3, rb_tol 0,06, water_color blu-verde mediterraneo (#0e4f63/#1a6f82, scelto a occhio), water_coat/glint come Pittsburgh, field_colors olive/ocra (#4b551b ... #78642e, riferimento STYLE), sun_el 34, sun_energy 1,78, sky_light 0,167, sky_ramp e sky_tint di Pittsburgh, **exposure -1,0** (Pittsburgh -1,6). `ground_tint`: rete Sentinel raggiungibile, generato `cities/marseille/ground_tint.png/.json` (scena 31TFH 29/6/2025, tinta 0,79-1,35). `city_marseille.json` rigenerato (cambiano exposure, sun_el, style, field_colors, ground_tint) e committato: il pod lo usa com'e'. Il banner di run.sh NON stampa il look: verifica sul file (exposure -1.0, sun_el 34, ground_tint presente). Il gate resta WARN/0 FAIL.
+   - Taratura (p90 della luminanza, 960x540, 28 fotogrammi): pre-1850 0,68-0,73 (acqua/campi ~0,6-0,7), citta' moderna 0,74-0,87. Prima dei colori nuovi: 0,53. Target STYLE 0,76-0,88 NON raggiunto prima del 1850: a -0,9 di exposure la citta' moderna si brucia (5-7% dei pixel >0,98), quindi -1,0 e' il compromesso. Pittsburgh -1,6 e' la ricetta, Marsiglia piu' chiara perche' scene mediterranee. [Likely, il target esatto non e' nel repo: interpretato come p90 di luminanza]. Strade molto chiare (street_gain 1,3 come Pittsburgh): se troppo, abbassare a 1,1 (rifare il foglio, ~12 min).
+   - Navi: NON servono per Marsiglia (decisione chat 3/12: nessuna decisione le prevede). `ships` assente nel city json. [Certain]
 2. **Fotogrammi veri per epoca + acqua**: OK (sotto).
 3. **Il proprietario vede i fotogrammi**: DA FARE dalla chat. Pronti: `cities/marseille/qa/final/sheet_A.jpg`, `sheet_B.jpg`, `sheet_C.jpg`, `sheet_D.jpg` (28 fotogrammi 960x540, t=12..655 s, -600..2024) e `cities/marseille/gate/contact_sheet.jpg`.
 4. **Costo con base misurata**: sotto.
@@ -34,15 +35,15 @@ Edifici vivi sull'acqua: -600: 0 | -500: 0 | -300: 0 | 100: 0 | 400: 0 | 800: 0 
 I 17 del 2026 sono piccole strutture OSM (6-346 m2) su moli e darsene (11 vicino a 43,268 5,395-5,400 sul litorale sud/Prado, 5 a nord a 43,351-43,361 5,322-5,429, 1 a 43,285 5,351): moli e darsene moderni [Likely, non verificati uno a uno], tollerati; non toccati. [Certain misura, Likely interpretazione]
 Navi: non configurate (punto 1).
 
-## 4. Fotogrammi (qa/final/, 960x540, 6 campioni, CPU) e stile
+## 4. Fotogrammi (qa/final/, 960x540, 6 campioni, CPU, COLORI NUOVI) e stile
 28 fotogrammi guardati uno per uno (t, anno): 12 (-600), 18 (-597), 30 (-540), 45 e 47 (-330), 60 (-123), 66 (-49 assedio), 80 (112), 95 (412), 110 (503), 139 (1041), 161 (1252), 186 (1453), 222 (1668), 247 (1749), 281 (1848), 296 (1863), 318 (1871), 352 (1894), 377 (1906), 400 (1920), 465 (1943,1 Saint-Jean), 502 (1956), 540 (1978), 570 (1995), 610 (2014), 640 (2020), 655 (2024).
 - Camera sempre sulla citta' (dopo la correzione del 45-47 s, prima sulla campagna). Costa: Lacydon/Vieux-Port, Joliette e Arenc (darsene a pettine 1894-1978) presenti; nessun edificio sull'acqua visibile. Nessuna croce rossa ne' emblema protetto visto. Hover Saint-Jean 1943: isolati presenti prima del dinamitaggio (mostrato 1943,09).
-- Difetti noti, NON corretti (fuori dal compito): colori vecchi (punto 1); Lacydon antico e' una baia larga schematica (costa approssimata, nota gia' in `open` card); case a tetti rossi gia' nel 330 a.C.; a t=110 s (503) la citta' e' piccola all'orizzonte (ripresa larga voluta).
+- Difetti noti, NON corretti (fuori dal compito): Lacydon antico e' una baia larga schematica (costa approssimata, nota gia' in `open` card); case a tetti rossi gia' nel 330 a.C.; a t=110 s (503) la citta' e' piccola all'orizzonte (ripresa larga voluta).
 - Tempo per fotogramma LOCALE (CPU 4 core, nessuna GPU): 1,9 s a 480x270 4 campioni (gate, 30 fotogrammi); 4,7-5,0 s a 960x540 6 campioni; costruzione scena 9-10 min, 3,7 GB RAM (154.128 edifici + 9.589 predecessori, 2,06 M vertici alberi). Non rappresentativo del pod GPU.
 
 ## 5. Costo pod (base misurata)
 - Fotogrammi: 16.272 totali (15.913 giorno + 359 notte). Prima: 15.727.
-- Base: 0,8 s/fotogramma pod storico (Marsiglia, 16/11, scena identica; [Likely], non rimisurato con i nuovi tratti di camera). 16.272 x 0,8 = 13.018 s = 3 h 37 min. Piu' 2 costruzioni scena (giorno + notte) ~30 min ciascuna (stima Lione 145K edifici, Marsiglia 154K: [Guessing] non misurato sul pod) = ~4 h 40 min di pod.
+- I colori nuovi non cambiano il numero di fotogrammi; tempo locale per fotogramma invariato (5,0 s a 960x540, 28 fotogrammi, scena 9-10 min). Base: 0,8 s/fotogramma pod storico (Marsiglia, 16/11, scena identica; [Likely], non rimisurato con i nuovi tratti di camera). 16.272 x 0,8 = 13.018 s = 3 h 37 min. Piu' 2 costruzioni scena (giorno + notte) ~30 min ciascuna (stima Lione 145K edifici, Marsiglia 154K: [Guessing] non misurato sul pod) = ~4 h 40 min di pod.
 - Euro: Lione ha pagato oltre 5 euro per ~10 h, cioe' ~0,5 euro/h: ~2,3 euro [Guessing, tariffa non verificata]. Crediti vidIQ: 0.
 
 ## 6. Popolazioni a schermo (da `city.population`, interpolate dall'overlay)

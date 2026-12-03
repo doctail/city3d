@@ -48,8 +48,8 @@
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "None",
- "exposure": -2.3,
- "sun_el": 24,
+ "exposure": -1.0,
+ "sun_el": 34,
  "sun_rot": 230,
  "park_trees": 0.02,
  "block_trees": 0.0008,
@@ -73,12 +73,22 @@
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
  "field_colors": [
-  "#3f5a0a",
-  "#4d6410",
-  "#5a5f14",
-  "#6f651b",
-  "#68691a"
+  "#4b551b",
+  "#5a5f1c",
+  "#6d6a22",
+  "#78642e",
+  "#5e5a1a"
  ],
+ "ground_tint": {
+  "png": "cities/marseille/ground_tint.png",
+  "box": [
+   -12000.0,
+   -12000.0,
+   12000.0,
+   12000.0
+  ],
+  "scene": "S2A_31TFH_20250629_0_L2A"
+ },
  "style": {
   "haze": [
    0.8,
@@ -89,13 +99,13 @@
   "pitched_until": 1700,
   "pitched_max_area": 400,
   "glass": [
-   "#8c9aa3",
-   "#7f909b",
-   "#97a5ad"
+   "#7fb2d0",
+   "#6ea6c8",
+   "#8ec0da"
   ],
   "glass_h": 60,
   "glass_min_area": 400,
-  "window": "#2d3a44",
+  "window": "#2a3a4a",
   "wall_anc": [
    "#e0c29a",
    "#d9b68c",
@@ -105,27 +115,27 @@
   ],
   "urban_green": "#59602a",
   "hedge": "#334318",
-  "blocks": "#77705e",
+  "blocks": "#746f5b",
   "grass": "#59602a",
   "tree": "#3b4a1c",
   "forest_base": "#46541f",
   "park_ground": "#59602a",
-  "reclaim": "#a29683",
+  "reclaim": "#9e9680",
   "urban_phase": "#b8ad98",
-  "street": "#7f7664",
+  "street": "#a1997f",
   "rail": "#8a8378",
   "bridge_deck": "#b9b2a4",
   "bridge_side": "#a39d92",
   "smoke": "#3a3532",
   "smoke_alpha": 0.85,
   "flood_water": "#946d3c",
-  "water": "#1f4d55",
-  "water2": "#2a6067",
+  "water": "#0e4f63",
+  "water2": "#1a6f82",
   "water_rough": 0.02,
   "wave_scale": 0.025,
   "wave_strength": 0.55,
-  "sky_light": 0.35,
-  "sun_energy": 5.0,
+  "sky_light": 0.167,
+  "sun_energy": 1.78,
   "sky_in_reflections": true,
   "sunset_el": 4.0,
   "sunset_sun": 9.0,
@@ -151,53 +161,92 @@
   "bulb_size": 1.6,
   "no_windows_before": 1300,
   "wall_old": [
-   "#d9c29e",
-   "#cfae82",
-   "#e0c9a6",
-   "#c8a272",
-   "#e6d8bd",
-   "#cfa665"
+   "#dcbf98",
+   "#d6b38a",
+   "#e2c8a4",
+   "#d0aa80",
+   "#ece6d8",
+   "#f1ece2",
+   "#d2ad5f",
+   "#bd8459"
   ],
   "roof_old": [
-   "#b1623a",
-   "#a85a34",
-   "#984727",
-   "#b86a40",
-   "#a4522f",
-   "#9d4c2b"
+   "#c47a52",
+   "#bb6f49",
+   "#cc8660",
+   "#b56a45",
+   "#c27d58"
   ],
   "wall_new": [
-   "#d6c5a8",
-   "#cbb594",
-   "#e1d4ba",
-   "#e6dfd0",
-   "#c5ad8b",
-   "#d9ccb4"
+   "#dcc4a0",
+   "#d6b892",
+   "#e2ceae",
+   "#eeeae1",
+   "#e7e0d1",
+   "#cfae86",
+   "#e6d6ba"
   ],
   "roof_new": [
-   "#a9593a",
-   "#984727",
-   "#8b8884",
-   "#7d7f82",
-   "#b1623a",
-   "#9a9791",
-   "#a3a09b"
+   "#c48460",
+   "#b8775a",
+   "#cc9070",
+   "#ab9c88",
+   "#bfae98"
   ],
   "urban": [
-   "#6d6857",
-   "#77705e",
-   "#7f7664",
-   "#897d6b",
-   "#948876",
-   "#7f7664"
+   "#6b6855",
+   "#746f5b",
+   "#7c7662",
+   "#857d69",
+   "#908874",
+   "#7c7662"
   ],
-  "urban_dark": "#77705e",
-  "street_earth": "#a29683",
+  "urban_dark": "#746f5b",
+  "street_earth": "#9e9680",
   "sun_color": [
    1.0,
-   0.95,
-   0.86
-  ]
+   0.96,
+   0.9
+  ],
+  "sky_horizon": [
+   0.78,
+   0.83,
+   0.9
+  ],
+  "sky_tint": [
+   0.9,
+   0.97,
+   1.06
+  ],
+  "sky_ramp": [
+   [
+    1.68,
+    2.061,
+    2.557
+   ],
+   [
+    0.084,
+    0.477,
+    1.876
+   ],
+   [
+    1.68,
+    2.061,
+    2.557
+   ],
+   [
+    0.943,
+    1.587,
+    2.605
+   ],
+   [
+    0.345,
+    0.943,
+    2.462
+   ]
+  ],
+  "water_coat": 0.25,
+  "water_glint": 0.85
  },
  "cover": {
   "text_size": 86,

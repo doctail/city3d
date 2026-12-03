@@ -1,6 +1,6 @@
 # QA marseille
 
-Generato da `python -m kit.qa` il 2026-12-03 18:16. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-03 19:09. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
