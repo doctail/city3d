@@ -118,7 +118,7 @@ class Traffic:
                     g = land(y); n = max(8, int(s.lane.L / 40.0))
                     for k in range(n + 1):
                         x, yy, (dx, dy) = s.lane.at(k * s.lane.L / n)
-                        if g.distance(Point(x - dy * off, yy + dx * off)) < max(s.len * 0.5, 40.0): return y
+                        if g.distance(Point(x - dy * off, yy + dx * off)) < max(s.len * 0.5, float(self.cfg.get('land_margin_m', 40.0))): return y
                 return None
             bad = hits(s.off)
             if bad is not None and s.off != 0.0:

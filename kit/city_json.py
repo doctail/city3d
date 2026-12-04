@@ -14,7 +14,7 @@ from . import geo, presets
 GEN_MARK = 'kit/city_json.py'
 NYC_DEFAULT_KEYS = ['lat0', 'lon0', 'grid_deg', 'hist', 'core_box', 'forest_box', 'parks', 'roads', 'outer']
 PASSTHROUGH = ['osm_pbf', 'catastro_zip', 'bbr_zip', 'bag_url', 'istat_basi', 'istat_dati', 'dem_tiles', 'dem_base', 'dem_exag',
-               'min_area_m2', 'land_half_m', 'clip_radius_m']
+               'min_area_m2', 'land_half_m', 'clip_radius_m', 'ships']
 HEX = re.compile(r'^#[0-9a-fA-F]{6}$')
 FPS = 24
 

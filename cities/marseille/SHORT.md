@@ -109,7 +109,7 @@ Dados: BDNB (CSTB), IGN BD TOPO, © colaboradores do OpenStreetMap, Copernicus D
 
 ## Tag (< 500 caratteri)
 ```
-marseille, marseille 3d, marseille timelapse, 3d timelapse, city timelapse, evolution of marseille, history of marseille, massalia, how marseille grew, marseille in 28 seconds, shorts, no ai, histoire de marseille, marseille 3d timelapse, marsiglia, marsella, ledger of cities
+marseille, marseille 3d, marseille timelapse, 3d timelapse, city timelapse, evolution of marseille, history of marseille, massalia, how marseille grew, marseille in 28 seconds, shorts, no ai, histoire de marseille, marseille 3d timelapse, marsiglia, marsella, timelapse cities
 ```
 
 ## Commento fissato (EN + FR)

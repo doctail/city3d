@@ -861,6 +861,21 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
                 Lo = np.array(L_, float); Lt = np.array([olt['x'], olt['y'], float(dem(olt['x'], olt['y']))])
                 L_ = (1.0 - w_) * Lo + w_ * Lt[None, :]
         L_ = DK.limit_pitch(ts_, P_, L_, dcfg['pitch_max'])
+        # 3 dic (Marsiglia, opt-in: regia.look_city = a in 0..1; default assente = invariato): fuori dagli hover (e dai loro raccordi 3,5 s prima / 2,5 s dopo) lo sguardo
+        # viene portato (opz. con un giro lento, sweep/period) verso il centro della citta' dell'anno (D.extent) con peso a: i tratti lunghi con archi laterali (drone.leg_vmin) guardavano avanti lungo la rotta, cioe' mare e campagna.
+        if R.get('look_city'):
+            lc_ = R['look_city'] if isinstance(R['look_city'], dict) else {'w': R['look_city']}; a_ = float(lc_.get('w', 0.8)); sw_ = float(lc_.get('sweep', 0.0)); per_ = float(lc_.get('period', 60.0)); tt_ = np.asarray(ts_); Wh = np.zeros(len(tt_)); sm_ = lambda x: np.clip(x, 0.0, 1.0) ** 2 * (3.0 - 2.0 * np.clip(x, 0.0, 1.0))
+            for x_ in stays: Wh = np.maximum(Wh, sm_((tt_ - (x_['t0'] - 3.5)) / 3.5) * (1.0 - sm_((tt_ - x_['t1']) / 2.5)))
+            Wc_ = a_ * (1.0 - Wh); Cc = np.zeros((len(tt_), 3))
+            ix_ = list(range(0, len(tt_), 6)) + ([len(tt_) - 1] if (len(tt_) - 1) % 6 else []); ex_ = []
+            for i_ in ix_: (cx_, cy_), _r = D.extent(float(year_at(tt_[i_])), focus); ex_.append((cx_, cy_, _r))
+            ex_ = np.array(ex_); tx_ = tt_[ix_]; cxs = np.interp(tt_, tx_, ex_[:, 0]); cys = np.interp(tt_, tx_, ex_[:, 1]); rs_ = np.interp(tt_, tx_, ex_[:, 2]); ph_ = 2 * math.pi * tt_ / per_
+            # sweep: il punto gira lentamente dentro la citta' (raggio sw x R, periodo per_ s): lo sguardo si muove, la citta' resta in quadro
+            rs_ = np.minimum(rs_, float(lc_.get('rmax', 1200.0))); cxs = cxs + sw_ * rs_ * np.cos(ph_); cys = cys + sw_ * rs_ * np.sin(ph_); Cc[:, 0], Cc[:, 1], Cc[:, 2] = cxs, cys, dem(cxs, cys)
+            if dcfg['pitch_max'] < 89.0:   # centro troppo sotto la camera (inclinazione > pitch_max): il punto guardato si sposta OLTRE il centro, sulla stessa direzione, alla distanza a cui l'inclinazione e' pitch_max (la citta' resta in quadro, niente salti)
+                dx_ = Cc[:, 0] - P_[:, 0]; dy_ = Cc[:, 1] - P_[:, 1]; hh_ = np.maximum(np.hypot(dx_, dy_), 1.0); need_ = np.maximum(P_[:, 2] - Cc[:, 2], 1.0) / math.tan(math.radians(dcfg['pitch_max']))
+                k_ = np.maximum(need_ / hh_, 1.0); Cc[:, 0] = P_[:, 0] + dx_ * k_; Cc[:, 1] = P_[:, 1] + dy_ * k_; Cc[:, 2] = dem(Cc[:, 0], Cc[:, 1])
+            L_ = np.asarray(L_, float) * (1.0 - Wc_)[:, None] + Cc * Wc_[:, None]
         # 27 nov (Roma): regia.card_look = s (opt-in, default assente = invariato). Ogni cartello CON `target` che scorre durante un tratto di volo (non su un hover; i raccordi non entrano negli hover; bersagli sotto la camera oltre pitch_max+3 gradi esclusi), applicato DOPO limit_pitch (prima, la perturbazione faceva scattare limit_pitch)
         # porta lo sguardo sul suo bersaglio per la durata del cartello, con raccordi di s secondi (smoothstep); posizione della camera invariata.
         if R.get('card_look'):

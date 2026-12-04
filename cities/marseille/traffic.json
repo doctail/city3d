@@ -1,0 +1,772 @@
+{
+ "version": 1,
+ "note": "Traffic is DECORATION (not a historical source): lanes, counts and speeds are art-directed; ship models are generic and sizes are scaled up to stay readable from the drone (min 40 m). Types per epoch (confidence [Likely] for the period and kind of vessel, [Guessing] for counts and exact routes): 600-100 BC Phocaean/Greek pentekonters and triremes (S1-class sources on Massalia as a trading port; oared long ships) | 100 BC-400 Roman oared galleys and round cargo ships (onerariae) | 900-1700 medieval cogs (1100-1500) and galleys (1150-1530) | 1500-1748 the King's galleys (Marseille was the port of the galleys; the Corps des galeres was abolished in 1748; Vieux-Port arsenal) | 1680-1935 square-rigged sailing ships (peak 1850) | 1825-1975 steamers (Joliette basin from 1853, Arenc from 1860: those lanes open only then) | 1948-today ferries (Vieux-Port to Chateau d'If and Frioul), container ships and cruise ships. Positions: Lacydon/Vieux-Port, the roadstead west of the port, Joliette and Arenc lanes after their basins; the land check drops any ship whose path touches the land of the years in which it exists.",
+ "time_scale": 2.0,
+ "seed": 11,
+ "land_margin_m": 30,
+ "keepout_m": 250,
+ "lanes": {
+  "vieux_port": {
+   "line": [
+    [
+     43.29423,
+     5.3629
+    ],
+    [
+     43.2944,
+     5.36389
+    ],
+    [
+     43.29444,
+     5.36586
+    ],
+    [
+     43.29476,
+     5.36956
+    ],
+    [
+     43.29485,
+     5.37141
+    ]
+   ],
+   "width": 60
+  },
+  "approach": {
+   "line": [
+    [
+     43.29304,
+     5.31032
+    ],
+    [
+     43.29485,
+     5.3276
+    ],
+    [
+     43.2953,
+     5.34118
+    ],
+    [
+     43.29566,
+     5.35105
+    ],
+    [
+     43.29548,
+     5.35845
+    ],
+    [
+     43.2953,
+     5.35994
+    ],
+    [
+     43.29494,
+     5.36043
+    ],
+    [
+     43.29458,
+     5.36092
+    ],
+    [
+     43.2944,
+     5.36191
+    ],
+    [
+     43.29423,
+     5.3629
+    ]
+   ],
+   "width": 300
+  },
+  "roadstead": {
+   "line": [
+    [
+     43.29213,
+     5.33871
+    ],
+    [
+     43.29982,
+     5.34241
+    ],
+    [
+     43.30797,
+     5.34426
+    ],
+    [
+     43.31611,
+     5.34611
+    ],
+    [
+     43.32515,
+     5.34364
+    ]
+   ],
+   "width": 450
+  },
+  "port_inner": {
+   "line": [
+    [
+     43.32968,
+     5.34611
+    ],
+    [
+     43.32787,
+     5.34858
+    ],
+    [
+     43.32606,
+     5.35043
+    ],
+    [
+     43.3247,
+     5.35167
+    ],
+    [
+     43.32244,
+     5.3529
+    ],
+    [
+     43.32153,
+     5.35352
+    ],
+    [
+     43.32063,
+     5.35414
+    ],
+    [
+     43.31973,
+     5.35475
+    ],
+    [
+     43.31882,
+     5.35537
+    ],
+    [
+     43.31792,
+     5.35599
+    ]
+   ],
+   "width": 80,
+   "from": 1853
+  },
+  "offshore": {
+   "line": [
+    [
+     43.32968,
+     5.31526
+    ],
+    [
+     43.31882,
+     5.33007
+    ],
+    [
+     43.30797,
+     5.33624
+    ],
+    [
+     43.29801,
+     5.33747
+    ],
+    [
+     43.28987,
+     5.335
+    ]
+   ],
+   "width": 500
+  },
+  "if_ferry": {
+   "line": [
+    [
+     43.29423,
+     5.3629
+    ],
+    [
+     43.2944,
+     5.36191
+    ],
+    [
+     43.29458,
+     5.36092
+    ],
+    [
+     43.29494,
+     5.36043
+    ],
+    [
+     43.2953,
+     5.35994
+    ],
+    [
+     43.29548,
+     5.35845
+    ],
+    [
+     43.29566,
+     5.35105
+    ],
+    [
+     43.29349,
+     5.34611
+    ],
+    [
+     43.28716,
+     5.33747
+    ],
+    [
+     43.28137,
+     5.33155
+    ]
+   ],
+   "width": 60
+  }
+ },
+ "classes": {
+  "greek": {
+   "model": "oared",
+   "lanes": [
+    "vieux_port",
+    "roadstead",
+    "approach"
+   ],
+   "len": [
+    40,
+    52
+   ],
+   "speed": [
+    1.2,
+    2.5
+   ],
+   "mode": "pingpong",
+   "density": [
+    [
+     -601.0,
+     0.0
+    ],
+    [
+     -600.0,
+     2.0
+    ],
+    [
+     -500.0,
+     4.0
+    ],
+    [
+     -400.0,
+     6.0
+    ],
+    [
+     -300.0,
+     7.0
+    ],
+    [
+     -200.0,
+     5.0
+    ],
+    [
+     -110.0,
+     2.0
+    ],
+    [
+     -60.0,
+     0.0
+    ]
+   ]
+  },
+  "roman_galley": {
+   "model": "oared",
+   "lanes": [
+    "vieux_port",
+    "roadstead",
+    "approach"
+   ],
+   "len": [
+    44,
+    58
+   ],
+   "speed": [
+    1.5,
+    2.8
+   ],
+   "mode": "pingpong",
+   "density": [
+    [
+     -120.0,
+     0.0
+    ],
+    [
+     -80.0,
+     2.0
+    ],
+    [
+     0.0,
+     5.0
+    ],
+    [
+     100.0,
+     6.0
+    ],
+    [
+     250.0,
+     4.0
+    ],
+    [
+     400.0,
+     2.0
+    ],
+    [
+     600.0,
+     1.0
+    ],
+    [
+     800.0,
+     1.0
+    ],
+    [
+     950.0,
+     1.0
+    ],
+    [
+     1000.0,
+     0.0
+    ]
+   ]
+  },
+  "roman_cargo": {
+   "model": "roundship",
+   "lanes": [
+    "approach",
+    "roadstead",
+    "vieux_port"
+   ],
+   "len": [
+    42,
+    60
+   ],
+   "speed": [
+    1.0,
+    2.2
+   ],
+   "density": [
+    [
+     -120.0,
+     0.0
+    ],
+    [
+     -50.0,
+     3.0
+    ],
+    [
+     100.0,
+     6.0
+    ],
+    [
+     250.0,
+     5.0
+    ],
+    [
+     400.0,
+     3.0
+    ],
+    [
+     600.0,
+     2.0
+    ],
+    [
+     800.0,
+     2.0
+    ],
+    [
+     1000.0,
+     3.0
+    ],
+    [
+     1100.0,
+     1.0
+    ],
+    [
+     1150.0,
+     0.0
+    ]
+   ]
+  },
+  "cog": {
+   "model": "cog",
+   "lanes": [
+    "approach",
+    "roadstead",
+    "vieux_port"
+   ],
+   "len": [
+    42,
+    56
+   ],
+   "speed": [
+    0.9,
+    2.0
+   ],
+   "density": [
+    [
+     900.0,
+     0.0
+    ],
+    [
+     1100.0,
+     2.0
+    ],
+    [
+     1250.0,
+     5.0
+    ],
+    [
+     1350.0,
+     6.0
+    ],
+    [
+     1450.0,
+     7.0
+    ],
+    [
+     1550.0,
+     6.0
+    ],
+    [
+     1650.0,
+     3.0
+    ],
+    [
+     1700.0,
+     0.0
+    ]
+   ]
+  },
+  "med_galley": {
+   "model": "galley",
+   "lanes": [
+    "vieux_port",
+    "roadstead",
+    "approach"
+   ],
+   "len": [
+    44,
+    54
+   ],
+   "speed": [
+    1.6,
+    2.8
+   ],
+   "mode": "pingpong",
+   "density": [
+    [
+     1150.0,
+     0.0
+    ],
+    [
+     1250.0,
+     2.0
+    ],
+    [
+     1400.0,
+     4.0
+    ],
+    [
+     1500.0,
+     5.0
+    ],
+    [
+     1530.0,
+     4.0
+    ],
+    [
+     1560.0,
+     0.0
+    ]
+   ]
+  },
+  "king_galley": {
+   "model": "galley",
+   "lanes": [
+    "vieux_port",
+    "roadstead",
+    "vieux_port"
+   ],
+   "len": [
+    46,
+    58
+   ],
+   "speed": [
+    1.4,
+    2.6
+   ],
+   "mode": "pingpong",
+   "density": [
+    [
+     1500.0,
+     0.0
+    ],
+    [
+     1530.0,
+     5.0
+    ],
+    [
+     1600.0,
+     8.0
+    ],
+    [
+     1660.0,
+     14.0
+    ],
+    [
+     1700.0,
+     16.0
+    ],
+    [
+     1740.0,
+     10.0
+    ],
+    [
+     1748.0,
+     6.0
+    ],
+    [
+     1752.0,
+     0.0
+    ]
+   ]
+  },
+  "sail": {
+   "model": "sail",
+   "lanes": [
+    "approach",
+    "roadstead",
+    "vieux_port"
+   ],
+   "len": [
+    48,
+    72
+   ],
+   "speed": [
+    1.5,
+    3.5
+   ],
+   "density": [
+    [
+     1680.0,
+     0.0
+    ],
+    [
+     1700.0,
+     3.0
+    ],
+    [
+     1750.0,
+     8.0
+    ],
+    [
+     1800.0,
+     12.0
+    ],
+    [
+     1850.0,
+     16.0
+    ],
+    [
+     1890.0,
+     9.0
+    ],
+    [
+     1915.0,
+     3.0
+    ],
+    [
+     1935.0,
+     0.0
+    ]
+   ]
+  },
+  "steam": {
+   "model": "steam",
+   "lanes": [
+    "approach",
+    "roadstead",
+    "port_inner",
+    "roadstead",
+    "offshore"
+   ],
+   "len": [
+    60,
+    95
+   ],
+   "speed": [
+    4,
+    8
+   ],
+   "mode": "pingpong",
+   "density": [
+    [
+     1825.0,
+     0.0
+    ],
+    [
+     1850.0,
+     2.0
+    ],
+    [
+     1880.0,
+     10.0
+    ],
+    [
+     1910.0,
+     16.0
+    ],
+    [
+     1935.0,
+     14.0
+    ],
+    [
+     1950.0,
+     6.0
+    ],
+    [
+     1975.0,
+     0.0
+    ]
+   ]
+  },
+  "tug": {
+   "model": "tug",
+   "lanes": [
+    "port_inner",
+    "vieux_port"
+   ],
+   "len": [
+    40,
+    46
+   ],
+   "speed": [
+    3,
+    5
+   ],
+   "density": [
+    [
+     1855.0,
+     0.0
+    ],
+    [
+     1890.0,
+     3.0
+    ],
+    [
+     1930.0,
+     5.0
+    ],
+    [
+     1980.0,
+     5.0
+    ],
+    [
+     2025.0,
+     4.0
+    ]
+   ]
+  },
+  "ferry": {
+   "model": "ferry",
+   "lanes": [
+    "if_ferry",
+    "if_ferry",
+    "roadstead"
+   ],
+   "len": [
+    45,
+    70
+   ],
+   "speed": [
+    5,
+    7
+   ],
+   "mode": "pingpong",
+   "density": [
+    [
+     1948.0,
+     0.0
+    ],
+    [
+     1965.0,
+     2.0
+    ],
+    [
+     1990.0,
+     3.0
+    ],
+    [
+     2025.0,
+     4.0
+    ]
+   ]
+  },
+  "cargo": {
+   "model": "cargo",
+   "lanes": [
+    "roadstead",
+    "offshore"
+   ],
+   "len": [
+    120,
+    220
+   ],
+   "speed": [
+    5,
+    9
+   ],
+   "density": [
+    [
+     1948.0,
+     0.0
+    ],
+    [
+     1970.0,
+     3.0
+    ],
+    [
+     2000.0,
+     6.0
+    ],
+    [
+     2025.0,
+     8.0
+    ]
+   ]
+  },
+  "cruise": {
+   "model": "cruise",
+   "lanes": [
+    "offshore",
+    "roadstead"
+   ],
+   "len": [
+    160,
+    240
+   ],
+   "speed": [
+    4,
+    7
+   ],
+   "density": [
+    [
+     1958.0,
+     0.0
+    ],
+    [
+     1985.0,
+     1.0
+    ],
+    [
+     2005.0,
+     3.0
+    ],
+    [
+     2025.0,
+     4.0
+    ]
+   ]
+  }
+ }
+}

@@ -612,26 +612,75 @@
   },
   "look": {
    "palette": "cities/marseille/palette.json",
-   "building_palette": "provence_terracotta",
-   "field_colors": [
-    "#3f5a0a",
-    "#4d6410",
-    "#5a5f14",
-    "#6f651b",
-    "#68691a"
-   ],
    "water_color": [
-    "#1f4d55",
-    "#2a6067"
+    "#0e4f63",
+    "#1a6f82"
    ],
-   "saturation": 1.5,
-   "rb_tol": 0.06,
-   "exposure": -2.3,
-   "street_gain": 1.0,
    "sun_color": [
     1.0,
-    0.95,
-    0.86
+    0.96,
+    0.9
+   ],
+   "sky_horizon": [
+    0.78,
+    0.83,
+    0.9
+   ],
+   "exposure": -1.0,
+   "saturation": 1.7,
+   "water_gain": 1.0,
+   "water_shift": [
+    2,
+    2,
+    0
+   ],
+   "street_gain": 1.3,
+   "ground_tint": true,
+   "sky_tint": [
+    0.9,
+    0.97,
+    1.06
+   ],
+   "rb_tol": 0.06,
+   "water_coat": 0.25,
+   "sun_el": 34,
+   "sun_energy": 1.78,
+   "sky_light": 0.167,
+   "sky_ramp": [
+    [
+     1.68,
+     2.061,
+     2.557
+    ],
+    [
+     0.084,
+     0.477,
+     1.876
+    ],
+    [
+     1.68,
+     2.061,
+     2.557
+    ],
+    [
+     0.943,
+     1.587,
+     2.605
+    ],
+    [
+     0.345,
+     0.943,
+     2.462
+    ]
+   ],
+   "water_glint": 0.85,
+   "water_sun": 0.0,
+   "field_colors": [
+    "#4b551b",
+    "#5a5f1c",
+    "#6d6a22",
+    "#78642e",
+    "#5e5a1a"
    ]
   },
   "style": {
@@ -642,7 +691,8 @@
    "urban_green": "#59602a",
    "hedge": "#334318"
   },
-  "est_until": 1800
+  "est_until": 1800,
+  "ships": "cities/marseille/traffic.json"
  },
  "sources": {
   "S1": {
@@ -804,6 +854,46 @@
    "url": "https://fr.wikipedia.org/wiki/Pont_transbordeur_de_Marseille",
    "title": "Wikipedia FR, Pont transbordeur de Marseille",
    "quote": "paraphrase: links the quais du Port and de Rive Neuve; deck 239 m between two pylons, 52 m above the sea; pylons 86.60 m; built in 19 months, inaugurated 15 December 1905; north pylon fell 22 August 1944; rest collapsed 1 September 1945"
+  },
+  "S33": {
+   "url": "https://en.wikipedia.org/wiki/2018_Marseille_building_collapse",
+   "title": "Wikipedia EN, 2018 Marseille building collapse",
+   "quote": "5 November 2018: two buildings (63 and 65 Rue d'Aubagne) collapse in the Noailles neighborhood, killing eight people"
+  },
+  "S34": {
+   "url": "https://en.wikipedia.org/wiki/2024_Summer_Olympics_torch_relay",
+   "title": "Wikipedia EN, 2024 Summer Olympics torch relay",
+   "quote": "the flame sails across the Mediterranean on the three-masted barque Belem to Marseille (8-9 May 2024); the first relay day passes Notre-Dame de la Garde and the Stade Velodrome"
+  },
+  "S35": {
+   "url": "https://en.wikipedia.org/wiki/Sailing_at_the_2024_Summer_Olympics",
+   "title": "Wikipedia EN, Sailing at the 2024 Summer Olympics",
+   "quote": "Sailing competitions were held from July 28 to August 8 at Marseille Marina"
+  },
+  "S36": {
+   "url": "https://en.wikipedia.org/wiki/Marseille_tramway",
+   "title": "Wikipedia EN, Marseille tramway",
+   "quote": "On May 30, 2015, the 3.8 km (2.4 mi) line 3 was inaugurated"
+  },
+  "S37": {
+   "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_France",
+   "title": "Wikipedia EN, COVID-19 pandemic in France",
+   "quote": "The first lockdown period began on 17 March 2020 and ended on 11 May 2020"
+  },
+  "S38": {
+   "url": "https://en.wikipedia.org/wiki/Football_at_the_2024_Summer_Olympics",
+   "title": "Wikipedia EN, Football at the 2024 Summer Olympics",
+   "quote": "Stade de Marseille (Stade Velodrome) hosts matches including a quarter-final on 2 August and a semi-final on 5 August 2024"
+  },
+  "S39": {
+   "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+   "title": "Wikipedia EN, UEFA Euro 2016",
+   "quote": "Stade Velodrome (Marseille, capacity 67,394) is listed among the host stadiums"
+  },
+  "S40": {
+   "url": "https://en.wikipedia.org/wiki/2023_Rugby_World_Cup",
+   "title": "Wikipedia EN, 2023 Rugby World Cup",
+   "quote": "Stade de Marseille: 10 September 2023 South Africa 18-3 Scotland; 21 September 2023 France 96-0 Namibia"
   }
  },
  "history": {
@@ -2840,7 +2930,7 @@
   "camera": "drone",
   "music": "waking_monument",
   "duration": "auto",
-  "max_duration": 660,
+  "max_duration": 720,
   "night": true,
   "pacing": "story",
   "open": {
@@ -3064,21 +3154,44 @@
     ],
     "conf": "medium",
     "weight": 6
+   },
+   {
+    "y0": 1995,
+    "y1": 1995.3,
+    "dur": 7,
+    "caption": "Euromediterranee (1995)",
+    "target": "area:[43.3055,5.3670,500]",
+    "shot": "wide",
+    "fx": "crowd",
+    "src": [
+     "S16"
+    ],
+    "conf": "high",
+    "weight": 3
    }
   ],
   "rmin": 1.0,
   "rmax": 8.0,
   "night_hold": 15,
   "drone": {
-   "pitch_max": 30,
+   "pitch_max": 38,
    "alt_max": 500,
    "d_min": 1400,
    "drift_vmax": 8,
-   "rho_max": 1400
+   "rho_max": 1400,
+   "leg_vmin": 40,
+   "t_leg_min": 5,
+   "open_speed": 100
   },
   "lens": 32,
   "music_cuts": {
    "snap_after": 11.0
+  },
+  "card_look": 1.5,
+  "look_city": {
+   "w": 0.9,
+   "sweep": 0.5,
+   "period": 35
   }
  },
  "montaggio": {
@@ -3615,6 +3728,19 @@
     "shot": "wide"
    },
    {
+    "y": 1911,
+    "title": "Half a million people",
+    "lines": [
+     "Marseille counts 517,498 people in 1906 and 550,619 in 1911."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "wide"
+   },
+   {
     "y": 1919.87,
     "title": "The Grand Theatre burns",
     "lines": [
@@ -3638,6 +3764,33 @@
      "S2"
     ],
     "conf": "high",
+    "shot": "wide"
+   },
+   {
+    "y": 1924,
+    "title": "The Opera rises again",
+    "lines": [
+     "The Opera House is built in 1924, on the site of the Grand Theatre that burned in 1919."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "wide",
+    "note": "Timeline says 'Opera House built 1924'; same site as the Grand Theatre is general knowledge [Likely], not read in the page."
+   },
+   {
+    "y": 1931,
+    "title": "Eight hundred thousand",
+    "lines": [
+     "Marseille counts 800,881 people in the 1931 census."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
     "shot": "wide"
    },
    {
@@ -3818,6 +3971,32 @@
     "shot": "wide"
    },
    {
+    "y": 1984,
+    "title": "A second metro line",
+    "lines": [
+     "Metro line 2 begins operating in 1984."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "wide"
+   },
+   {
+    "y": 1993,
+    "title": "A tunnel under the Prado",
+    "lines": [
+     "The Prado-Carenage tunnel opens in 1993."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "wide"
+   },
+   {
     "y": 1995,
     "title": "Euromediterranee",
     "lines": [
@@ -3874,6 +4053,101 @@
     "conf": "high",
     "shot": "wide",
     "target": "CMA CGM Tower"
+   },
+   {
+    "y": 2016,
+    "title": "One metropolis",
+    "lines": [
+     "The Aix-Marseille-Provence metropolis is created in 2016."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "wide"
+   },
+   {
+    "y": 2016.45,
+    "title": "Euro 2016 at the Velodrome",
+    "lines": [
+     "The Stade Velodrome is a host stadium of UEFA Euro 2016."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S39"
+    ],
+    "conf": "medium",
+    "shot": "wide",
+    "target": "Stade Velodrome"
+   },
+   {
+    "y": 2018.85,
+    "title": "Collapse on the Rue d'Aubagne",
+    "lines": [
+     "On 5 November 2018 two buildings collapse in the Noailles neighborhood and eight people die."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S33"
+    ],
+    "conf": "high",
+    "shot": "wide"
+   },
+   {
+    "y": 2020.2,
+    "title": "A city in lockdown",
+    "lines": [
+     "France begins its first national lockdown on 17 March 2020; it ends on 11 May."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S37"
+    ],
+    "conf": "high",
+    "shot": "wide"
+   },
+   {
+    "y": 2023.7,
+    "title": "Rugby World Cup",
+    "lines": [
+     "The Stade Velodrome hosts Rugby World Cup matches in September 2023, among them France 96-0 Namibia."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S40"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "Stade Velodrome"
+   },
+   {
+    "y": 2024.35,
+    "title": "The Olympic flame arrives",
+    "lines": [
+     "In May 2024 the barque Belem brings the Olympic flame to Marseille."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S34"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "area:[43.2951,5.3739,350]"
+   },
+   {
+    "y": 2024.58,
+    "title": "Olympic games in Marseille",
+    "lines": [
+     "Sailing is held at the Marseille Marina from 28 July to 8 August 2024; the Stade Velodrome hosts football matches."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S35",
+     "S38"
+    ],
+    "conf": "high",
+    "shot": "wide"
    }
   ],
   "cta": "Which city should grow next? Tell me in the comments",
@@ -3893,7 +4167,7 @@
     "Music: Unicorn Heads, TrackTribe (YouTube Audio Library)"
    ]
   },
-  "channel": "Ledger of Cities"
+  "channel": "Timelapse Cities"
  },
  "thumbnail_hook": {
   "year": 1943.1,
