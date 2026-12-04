@@ -34,15 +34,17 @@ run_job(){   # kind idx a b
   local kind=$1 idx=$2 a=$3 b=$4 od=out/par_$1_$2 extra="" sch=$SCHED
   [ "$kind" = night ] && { extra="--night"; sch=$SCHED_N; }
   mkdir -p $od
-  $PY build_render.py -- $D $od $extra --frames $a $b --res $RES --samples $SM --device $DEV --schedule $sch $CARGS > out/par_${kind}_${idx}.log 2>&1
-  echo $? > out/par_${kind}_${idx}.status
+  local rc=0   # set -e: senza questo un processo ucciso (OOM, 137) non scriveva lo status e il tratto sembrava riuscito
+  $PY build_render.py -- $D $od $extra --frames $a $b --res $RES --samples $SM --device $DEV --schedule $sch $CARGS > out/par_${kind}_${idx}.log 2>&1 || rc=$?
+  echo $rc > out/par_${kind}_${idx}.status
 }
 PIDS=(); for j in "${JOBS[@]}"; do
   while [ "$(jobs -rp | wc -l)" -ge "$PAR" ]; do sleep 5; done
   run_job $j & PIDS+=($!); sleep 2
 done
 wait
-BAD=0; for f in out/par_*.status; do [ "$(cat $f)" = "0" ] || { echo "ERRORE: $f = $(cat $f), vedi ${f%.status}.log"; BAD=1; }; done
+BAD=0; [ "$(ls out/par_*.status 2>/dev/null | wc -l)" -lt "${#JOBS[@]}" ] && { echo "ERRORE: mancano gli status: un processo e' morto (memoria?). Riduci PAR."; BAD=1; }
+for f in out/par_*.status; do [ -e "$f" ] || continue; [ "$(cat $f)" = "0" ] || { echo "ERRORE: $f = $(cat $f), vedi ${f%.status}.log"; BAD=1; }; done
 [ "$BAD" = 1 ] && { echo "TRATTO FALLITO. Rilancia lo stesso comando (riprende da qui)."; exit 3; }
 step "unione dei tratti"
 OUTD=out/full; [ "$TEST" = 1 ] && OUTD=out/full_test
