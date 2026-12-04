@@ -1,6 +1,6 @@
 # QA marseille
 
-Generato da `python -m kit.qa` il 2026-12-03 18:03. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-04 07:39. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -80,7 +80,7 @@ Generato da `python -m kit.qa` il 2026-12-03 18:03. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (8 s)
+- **PASS** costo dei cambi (5 s)
   - oggetti citta' 1272, cambi in tutto il video 34898, max in un fotogramma 424 (~5 s), costo dei soli cambi ~0.12 h (budget 1.0 h)
 - **PASS** drone: velocita' massima
   - 195 m/s (limite 250), mediana 48

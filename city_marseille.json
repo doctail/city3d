@@ -79,6 +79,7 @@
   "#78642e",
   "#5e5a1a"
  ],
+ "ships": "cities/marseille/traffic.json",
  "ground_tint": {
   "png": "cities/marseille/ground_tint.png",
   "box": [

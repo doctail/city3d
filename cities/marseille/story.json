@@ -691,7 +691,8 @@
    "urban_green": "#59602a",
    "hedge": "#334318"
   },
-  "est_until": 1800
+  "est_until": 1800,
+  "ships": "cities/marseille/traffic.json"
  },
  "sources": {
   "S1": {

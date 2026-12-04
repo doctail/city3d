@@ -14,6 +14,13 @@ PALETTE = {
     'liner': ('#15171b', '#f1f0ea', '#b5301f'),   # transatlantico: nero/bianco, fumaioli rossi
     'ferry': ('#a3241b', '#ecebe4', '#1b1b1d'),   # traghetto rosso, cabina bianca
     'tug':   ('#202226', '#c9c6bd', '#b5301f'),   # rimorchiatore nero, camino rosso
+    # modelli aggiunti per Marsiglia (storia lunga, 600 a.C.-oggi)
+    'oared':      ('#3b2a20', '#d9d0b4', '#8a2c1c'),   # pentecontere/trireme/galea romana: scafo scuro, remi, vela quadra
+    'roundship':  ('#5a4630', '#e2d9bd', '#2f251b'),   # nave oneraria romana / nave tonda alto-medievale: scafo largo, un albero
+    'cog':        ('#4b3a28', '#e6ddc2', '#7d2a20'),   # cocca medievale: un albero, castelli a prua e poppa
+    'galley':     ('#6b2e1a', '#e9e2cc', '#c9a24a'),   # galea del Re: scafo rosso scuro, poppa dorata, vele latine
+    'cruise':     ('#f1f1ed', '#ffffff', '#2b5d9b'),   # nave da crociera moderna: bianca
+    'cargo':      ('#1f3f6e', '#b8452e', '#e8e8e4'),   # portacontainer: scafo blu, container, plancia bianca
 }
 
 
@@ -77,6 +84,37 @@ def build_model(kind):
     elif kind == 'tug':
         _hull(bm, 0.13, 0.05, H, stern=0.9)
         _box(bm, -0.22, 0.08, -0.1, 0.1, 0.05, 0.13, S); _cyl(bm, -0.1, 0, 0.13, 0.22, 0.028, A, 8)
+    elif kind == 'oared':   # nave lunga a remi: scafo stretto, due file di remi, un albero con vela quadra, sperone
+        _hull(bm, 0.035, 0.03, H, double_ended=True)
+        for k in range(11):
+            ox = -0.32 + 0.064 * k
+            for sg in (1, -1): _box(bm, ox - 0.004, ox + 0.004, sg * 0.035 if sg > 0 else -0.125, sg * 0.125 if sg > 0 else -0.035, 0.012, 0.02, A, math.radians(-18 * sg))
+        _cyl(bm, 0.02, 0, 0.03, 0.2, 0.004, A, 5); _box(bm, 0.01, 0.034, -0.075, 0.075, 0.09, 0.19, S, math.radians(28))
+        _box(bm, 0.5, 0.57, -0.005, 0.005, -0.01, 0.015, A); _box(bm, -0.5, -0.42, -0.022, 0.022, 0.03, 0.075, H)
+    elif kind == 'roundship':   # nave tonda: scafo largo, un albero, vela quadra grande
+        _hull(bm, 0.11, 0.05, H, double_ended=True)
+        _cyl(bm, 0.04, 0, 0.04, 0.32, 0.006, A, 5); _box(bm, 0.03, 0.054, -0.1, 0.1, 0.1, 0.30, S, math.radians(28))
+        _box(bm, -0.46, -0.30, -0.05, 0.05, 0.05, 0.085, A)
+    elif kind == 'cog':   # cocca: un albero, castello di prua e di poppa
+        _hull(bm, 0.105, 0.055, H, stern=0.92)
+        _cyl(bm, 0.0, 0, 0.05, 0.34, 0.006, A, 5); _box(bm, -0.012, 0.012, -0.1, 0.1, 0.12, 0.32, S, math.radians(28))
+        _box(bm, 0.34, 0.5, -0.05, 0.05, 0.055, 0.11, A); _box(bm, -0.5, -0.30, -0.075, 0.075, 0.055, 0.125, A)
+    elif kind == 'galley':   # galea del Re: scafo basso, 13 remi per lato, due vele latine, castello di poppa dorato
+        _hull(bm, 0.04, 0.035, H, stern=0.9)
+        for k in range(13):
+            ox = -0.26 + 0.045 * k
+            for sg in (1, -1): _box(bm, ox - 0.003, ox + 0.003, sg * 0.04 if sg > 0 else -0.13, sg * 0.13 if sg > 0 else -0.04, 0.014, 0.022, A, math.radians(-18 * sg))
+        for mx, hgt in ((-0.05, 0.22), (0.25, 0.17)):
+            _cyl(bm, mx, 0, 0.035, 0.035 + hgt, 0.004, A, 5); _box(bm, mx - 0.01, mx + 0.01, -0.07, 0.07, 0.06, 0.035 + hgt, S, math.radians(28))
+        _box(bm, -0.5, -0.34, -0.042, 0.042, 0.035, 0.095, A)
+    elif kind == 'cruise':   # nave da crociera: ponti bianchi sovrapposti, un fumaiolo
+        _hull(bm, 0.07, 0.06, H, stern=0.95)
+        _box(bm, -0.42, 0.32, -0.062, 0.062, 0.06, 0.105, S); _box(bm, -0.38, 0.26, -0.056, 0.056, 0.105, 0.14, S); _box(bm, -0.3, 0.16, -0.05, 0.05, 0.14, 0.17, S)
+        _cyl(bm, -0.06, 0, 0.17, 0.215, 0.015, A, 8); _box(bm, 0.18, 0.26, -0.04, 0.04, 0.14, 0.165, S)
+    elif kind == 'cargo':   # portacontainer: pile di container, plancia a poppa
+        _hull(bm, 0.075, 0.07, H, stern=0.95)
+        for bx in range(5): _box(bm, -0.22 + bx * 0.125, -0.22 + bx * 0.125 + 0.105, -0.062, 0.062, 0.07, 0.11 + 0.012 * (bx % 3), S)
+        _box(bm, -0.46, -0.34, -0.055, 0.055, 0.07, 0.18, A)
     else: raise ValueError(kind)
     # scia: cuneo piatto dietro la poppa, trasparenza dal vertice (colore 'col': 1 alla poppa -> 0 in fondo)
     lay = bm.loops.layers.color.new('col')
