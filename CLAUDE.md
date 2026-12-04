@@ -11,3 +11,9 @@
 - **Agenti: nessun processo in background lasciato attivo** alla chiusura (rendering, pip, script). Se serve un lavoro lungo, aspettare che finisca e poi riportare. Altrimenti riportano più volte lo stesso rapporto.
 - **Rapporto duplicato di un agente: non rispondere**, nessun commento al proprietario.
 - Non tentare merge di branch grandi (es. `yb/integ`) sul branch di lavoro: usa un `git worktree` separato.
+
+## Blocchi obbligatori nei GO per il pod (errore Roma, 04/12/2026: 1h10 di pod a vuoto)
+- **Il GO fissa il commit di render** (`git checkout -q <hash>`), mai `git pull` su `main`: `main` e' condiviso con le altre chat e si muove.
+- **Il lancio deve fallire in modo visibile**: lo script stampa `lanciato` solo se `pgrep` trova il processo, altrimenti `ERRORE: non partito` ed esce.
+- **Il ciclo di avanzamento si ferma da solo** se il processo `run.sh` non esiste piu' o se dopo 15 min `full.log` non ha righe `[build]`; stampa `FERMO: ...` invece di contare zero.
+- Dopo il lancio la chat chiede subito l'output di `pgrep` e `tail full.log`, non aspetta.
