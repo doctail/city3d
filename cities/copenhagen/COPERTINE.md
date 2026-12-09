@@ -16,3 +16,9 @@ python -m kit.thumb_kit copenhagen_thumb.jpg --left left.jpg --right right.jpg -
 ```
 (sostituisci W con la larghezza vera; senza --city usa le dimensioni testo di default, come nella bozza.)
 Output 1280x720 JPG, sotto i 2 MB.
+
+## Copertina dello Short (1080x1920)
+Bozza: `copertina/copenhagen_short_cover_DRAFT.jpg` (alto 1167, basso NOW). Finale dagli stessi `left.jpg` e `right.jpg` a piena risoluzione:
+```
+python cities/copenhagen/short_cover.py copenhagen_short_cover.jpg left.jpg right.jpg
+```
