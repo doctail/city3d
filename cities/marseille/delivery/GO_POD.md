@@ -1,3 +1,5 @@
+> **SOSPESO 9/12/2026: NON usare. Il proprietario ha respinto la regia di camera (volo, inquadrature su mare/campagna, viste fisse). Si rifà con regia "vista fissa che si allarga"; nuovo GO dopo il suo ok sul foglio.**
+
 # Marsiglia: GO POD (4/12/2026). Un solo messaggio da incollare. Ok del proprietario sui fotogrammi ricevuto in chat il 4/12 ("va tutto molto bene"), navi richieste e attive.
 
 Commit di render: `4baec64` (main). Lista pre-GO verificata dalla chat sui file: parity dati PASS, regia_check 0 tempi morti (4 tratti fermi = hover veri, 0 con --aware), gate/qa 0 FAIL, `city.look` + ground_tint + `ships` attivi in `story.json` e `city_marseille.json`, 0 edifici sull'acqua fino al 1900 (6/12/17 piccole strutture OSM su moli nel 1943/1990/2026), marchio Timelapse Cities, 28 fotogrammi guardati (agente e chat) e approvati dal proprietario.
