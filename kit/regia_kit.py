@@ -848,7 +848,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         from kit import drone_kit as DK, vantage_kit as VK
         dem = DK.load_dem(ddir); obst = DK.Obstacles(ddir, dem); LENS_MM = float(R.get('lens', 35))
         vcfg = VK.cfg_of(R); vcfg['lens'] = LENS_MM
-        VM = VK.CityMask(ddir)
+        VM = VK.CityMask(ddir, thr=22.0)
         vst = [dict(t0=t0_, t1=t1_, x=s_['_stay']['x'], y=s_['_stay']['y'], name=s_['caption']) for t0_, t1_, s_ in SOSTA_T if s_.get('_stay') is not None and not s_.get('_rider')]
         zc = {z_['name']: np.array(D.proj.ring(z_['ring'])).mean(0) for z_ in (story.get('history', {}) or {}).get('zones', []) or [] if z_.get('ring')}
         vcards = []

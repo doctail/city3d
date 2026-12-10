@@ -3195,7 +3195,10 @@
   },
   "mode": "vantage",
   "vantage": {
-   "az": 205
+   "az": 205,
+   "d_min": 140,
+   "el0": 24,
+   "f_card": 1.25
   }
  },
  "montaggio": {
@@ -3354,7 +3357,6 @@
     ],
     "conf": "medium",
     "shot": "wide",
-    "target": "Saint-Victor and the south shore",
     "chapter": "Saints, Goths and Counts"
    },
    {
@@ -3370,8 +3372,7 @@
      "S26"
     ],
     "conf": "low",
-    "shot": "wide",
-    "target": "Saint-Victor and the south shore"
+    "shot": "wide"
    },
    {
     "y": 739,
@@ -3525,7 +3526,6 @@
     ],
     "conf": "medium",
     "shot": "wide",
-    "target": "Fort Saint-Jean",
     "chapter": "The King's Port"
    },
    {
@@ -3616,8 +3616,7 @@
      "S2"
     ],
     "conf": "medium",
-    "shot": "wide",
-    "target": "Joliette new quarter (1844-1870)"
+    "shot": "wide"
    },
    {
     "y": 1858,
@@ -3822,8 +3821,7 @@
      "S2"
     ],
     "conf": "high",
-    "shot": "wide",
-    "target": "Stade Velodrome"
+    "shot": "wide"
    },
    {
     "y": 1940.6,
@@ -3918,8 +3916,7 @@
      "S15"
     ],
     "conf": "high",
-    "shot": "wide",
-    "target": "Cite Radieuse"
+    "shot": "wide"
    },
    {
     "y": 1962.4,
@@ -4082,8 +4079,7 @@
      "S39"
     ],
     "conf": "medium",
-    "shot": "wide",
-    "target": "Stade Velodrome"
+    "shot": "wide"
    },
    {
     "y": 2018.85,
@@ -4122,8 +4118,7 @@
      "S40"
     ],
     "conf": "high",
-    "shot": "wide",
-    "target": "Stade Velodrome"
+    "shot": "wide"
    },
    {
     "y": 2024.35,
