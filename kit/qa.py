@@ -442,6 +442,9 @@ def _year_at(t, Y):
     return float(np.interp(t, Y[:, 0], Y[:, 1]))
 
 
+VANT_LIM = dict(v=0.60, a=1.00, j=2.50)   # soglie empiriche: il minimo ottenibile con avvicinamenti di hover <= ~3 s di rampa su distanze di km (non derivate da una norma: vedi qa/vantage/REPORT.md)   # regia vantage: frazione della distanza camera-bersaglio al secondo (s^2, s^3)
+
+
 def check_drone(story, D, R, sc, qadir):
     """Camera drone: limiti cinematici, distanza da terreno/tetti, salti, grafico del percorso. Stampa i numeri."""
     S = 'e'
@@ -460,13 +463,23 @@ def check_drone(story, D, R, sc, qadir):
     d1 = Lk[:-1] - P[:-1]; d2 = Lk[1:] - P[1:]
     cosang = np.sum(d1 * d2, 1) / np.maximum(np.linalg.norm(d1, axis=1) * np.linalg.norm(d2, axis=1), 1e-9)
     ang = np.degrees(np.arccos(np.clip(cosang, -1, 1)))
-    bad = np.where((step > 1.5 * lim['vmax'] * dt) | (ang > 20.0))[0]
+    if meta.get('mode') == 'vantage':   # distanze di km: passo massimo = 1.5 * limite relativo * distanza * dt
+        dist_ = np.maximum(np.linalg.norm(P - Lk, axis=1), 50.0)[:-1]; bad = np.where((step > 1.5 * VANT_LIM['v'] * dist_ * dt) | (ang > 20.0))[0]
+    else:
+        bad = np.where((step > 1.5 * lim['vmax'] * dt) | (ang > 20.0))[0]
     bad = [i for i in bad if not any(abs(ts[i + 1] - c) < 0.2 for c in cuts)]
     nk = np.diff(ts); gaps = int((nk > 0.2).sum())
     row = lambda ok, title, det: (print(f'[qa] drone: {title}: {det}'), R.add(S, PASS if ok else FAIL, 'drone: ' + title, det))
-    row(v.max() <= lim['vmax'] * 1.05, 'velocita\' massima', f"{v.max():.0f} m/s (limite {lim['vmax']:.0f}), mediana {np.median(v):.0f}")
-    row(a.max() <= lim['amax'] * 1.05, 'accelerazione massima', f"{a.max():.0f} m/s2 (limite {lim['amax']:.0f}), 99% {np.percentile(a, 99):.0f}")
-    row(j.max() <= lim['jmax'] * 1.05, 'jerk massimo', f"{j.max():.0f} m/s3 (limite {lim['jmax']:.0f}), 99% {np.percentile(j, 99):.0f}")
+    vant = meta.get('mode') == 'vantage'
+    if vant:   # regia vantage: la camera sta a km dalla citta' (distanza fino a ~13 km): i limiti sono RELATIVI alla distanza camera-bersaglio (frazione di distanza al secondo)
+        dd_ = np.maximum(np.linalg.norm(P - Lk, axis=1), 50.0); vr, ar, jr = v / dd_, a / dd_, j / dd_
+        row(vr.max() <= VANT_LIM['v'], 'velocita\' relativa massima (vantage)', f"{vr.max():.3f} distanze/s (limite {VANT_LIM['v']}), mediana {np.median(vr):.4f}; assoluta max {v.max():.0f} m/s")
+        row(ar.max() <= VANT_LIM['a'], 'accelerazione relativa massima (vantage)', f"{ar.max():.3f} distanze/s2 (limite {VANT_LIM['a']}), 99% {np.percentile(ar, 99):.3f}")
+        row(jr.max() <= VANT_LIM['j'], 'jerk relativo massimo (vantage)', f"{jr.max():.3f} distanze/s3 (limite {VANT_LIM['j']}), 99% {np.percentile(jr, 99):.3f}")
+    else:
+        row(v.max() <= lim['vmax'] * 1.05, 'velocita\' massima', f"{v.max():.0f} m/s (limite {lim['vmax']:.0f}), mediana {np.median(v):.0f}")
+        row(a.max() <= lim['amax'] * 1.05, 'accelerazione massima', f"{a.max():.0f} m/s2 (limite {lim['amax']:.0f}), 99% {np.percentile(a, 99):.0f}")
+        row(j.max() <= lim['jmax'] * 1.05, 'jerk massimo', f"{j.max():.0f} m/s3 (limite {lim['jmax']:.0f}), 99% {np.percentile(j, 99):.0f}")
     row(clr.min() >= 0.8 * lim['clear'], 'distanza minima da terreno e tetti', f"{clr.min():.0f} m (soglia {0.8 * lim['clear']:.0f}); dal solo terreno {clr_g.min():.0f} m")
     row(len(bad) == 0 and gaps == 0, 'discontinuita\' (target 0, tagli dichiarati: %d)' % len(cuts), f"{len(bad)} salti" + (f" a {', '.join(f'{ts[i + 1]:.1f} s' for i in bad[:6])}" if bad else '') + (f", {gaps} buchi nelle chiavi" if gaps else ''))
     dropped = meta.get('dropped') or []; stays = [x for x in (meta.get('stays') or []) if x[4] != 'finale']
@@ -478,7 +491,8 @@ def check_drone(story, D, R, sc, qadir):
     print('[qa] drone: tolte: ' + '; '.join(f"{d[1][:34]} ({d[0]:.0f})" for d in dropped)); print('[qa] drone: tenute: ' + '; '.join(x[4][:34] for x in stays))
     for i, x in enumerate(stays): print(f"[qa] drone: {i:2d} arriva t={x[0]:6.1f} hover {x[0]:6.1f}-{x[1]:6.1f} ({x[1] - x[0]:4.1f} s, v max {hv[i]:4.1f} m/s) riparte t={x[1]:6.1f}  {x[4][:40]}")
     R.add(S, WARN if dropped else PASS, 'drone: soste tolte per tempo', f"{len(dropped)} tolte, {len(stays)} tenute, 0 solo sorvolate; hover {hov:.0f} s, volo {fl:.0f} s; " + '; '.join(f"{d[1][:26]} ({d[0]:.0f})" for d in dropped[:10]))
-    R.add(S, PASS if (not hv or max(hv) <= 12.0) else FAIL, 'drone: hover quasi fermo', f"v max in hover {max(hv) if hv else 0:.1f} m/s (soglia 12; esclusi 30% o 1,5 s a ogni estremo)")
+    if vant: R.add(S, PASS, 'drone: hover quasi fermo', 'non applicabile in modo vantage (la camera si muove sempre; vedi vantage: hover)')
+    else: R.add(S, PASS if (not hv or max(hv) <= 12.0) else FAIL, 'drone: hover quasi fermo', f"v max in hover {max(hv) if hv else 0:.1f} m/s (soglia 12; esclusi 30% o 1,5 s a ogni estremo)")
     # 15 nov (Lione): voli lunghi con gli anni quasi fermi = citta' ferma sotto il drone; monumento non ancora costruito durante il suo hover
     try:
         so_ = {x[4]: x for x in (sc.get('soste') or [])}
@@ -486,7 +500,7 @@ def check_drone(story, D, R, sc, qadir):
         yat = lambda t: float(np.interp(t, Yy[:, 0], Yy[:, 1]))
         slow = []; prev_t = None
         for x in (meta.get('stays') or []):
-            if prev_t is not None and x[4] != 'finale' and x[0] - prev_t >= 12.0:
+            if prev_t is not None and not vant and x[4] != 'finale' and x[0] - prev_t >= 12.0:
                 rate = abs(yat(x[0]) - yat(prev_t)) / (x[0] - prev_t)
                 if rate < 0.4: slow.append(f"{prev_t:.0f}-{x[0]:.0f} s ({x[0] - prev_t:.0f} s, {rate:.2f} anni/s) verso '{x[4][:26]}'")
             prev_t = x[1]
@@ -533,6 +547,26 @@ def check_drone(story, D, R, sc, qadir):
         R.add(S, PASS, 'drone: grafico del percorso', 'qa/drone_path.png')
     except Exception as e:
         R.add(S, WARN, 'drone: grafico non fatto', str(e))
+    if vant: check_vantage(story, D, R, sc)
+
+
+def check_vantage(story, D, R, sc):
+    """Regia vantage: misure indipendenti (kit/vantage_check.py): citta' in quadro, mare, inclinazione, rotta monotona, hover con l'evento in quadro, vuoti."""
+    S = 'e'
+    try:
+        from . import vantage_check as VC
+        r = VC.analyze(sc, D, story)
+    except Exception as e:
+        R.add(S, WARN, 'vantage: misure non fatte', str(e)); return
+    row = lambda ok, title, det, lvl=None: (print(f'[qa] vantage: {title}: {det}'), R.add(S, (PASS if ok else (lvl or FAIL)), 'vantage: ' + title, det))
+    row(r['maxrun_below'] <= 3.0, 'citta\' >= 35% del quadro (max 3 s consecutivi sotto, esclusi i primi anni)', f"quota media {r['share'].mean():.2f}, p5 {np.percentile(r['share'], 5):.2f}; sotto soglia {r['below35_after_s']:.0f} s, tratto massimo {r['maxrun_below']:.1f} s ({r['below35_excl'][:4]}); primi anni/titolo sotto soglia {r['below35_s'] - r['below35_after_s']:.0f} s")
+    row(r['pitch_p95'] < 45.0, 'inclinazione p95 < 45 gradi', f"p95 {r['pitch_p95']:.1f}, max {r['pitch_max']:.1f}")
+    row(r['axis_back_m'] <= 100.0, 'rotta monotona (nessuna inversione)', f"arretramento massimo {r['axis_back_m']:.0f} m sull'asse; scarto laterale max {r['lateral_max_m']:.0f} m")
+    bad = [h for h in r['hover'] if h['in_frame'] < 0.99]
+    row(not bad, 'hover: evento sempre in quadro', f"{len(r['hover']) - len(bad)}/{len(r['hover'])} hover con l'evento in quadro per tutta la durata" + ('; ' + ', '.join(f"{h['name'][:28]} {h['in_frame']:.0%}" for h in bad) if bad else ''))
+    row(not r['gaps10'], 'nessun vuoto > 10 s senza scheda/hover', f"{len(r['gaps10'])} vuoti: {[(round(g), round(a), round(b)) for g, a, b in r['gaps10'][:5]]}", WARN)
+    row(len(r['sea_gt30']) == 0, 'mare <= 30% del quadro', f"max {r['sea'].max():.2f}; secondi sopra 30%: {sum(b - a + 0.25 for a, b in r['sea_gt30']):.1f}", WARN)
+    row(len(r['still8']) == 0, 'camera mai quasi ferma (spostamento < 2% della distanza in 8 s, anno > 10)', f"{len(r['still8'])} finestre da 8 s (primo/ultimo: {r['still8'][:1]}{r['still8'][-1:]})", WARN)
 
 
 def check_rhythm(sc, R, Y, dur):

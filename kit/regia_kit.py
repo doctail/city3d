@@ -34,6 +34,11 @@ Pacing "story" (regia.pacing, default "buildings" = comportamento storico)
   montaggio.recap {seconds}: negli ultimi secondi (prima di CTA + fonti) un punto di vista alto fisso, anni start->end.
   Lo schedule guadagna: cards[{t_in,t_out,y,title,lines,chapter,src}], title_t, end_plan{recap,cta,sources}, pacing.
 
+regia.mode = "vantage" (opt-in, solo con camera "drone" + pacing "story"; default "flight" = invariato; 9 dic 2026, Marsiglia)
+  Un solo punto di vista per la citta': percorso unico e monotono di allontanamento (azimut fisso regia.vantage.az), citta' dell'anno ~66% del quadro, hover limitati
+  sugli eventi (<= ~8 s), schede con bersaglio tenute in quadro. Anni, soste, cartelli e durata: quelli del pacing story. Codice: kit/vantage_kit.py; misure: kit/vantage_check.py.
+  regia.vantage = {az, el0, el1, share, vmin, slack_lo, slack_hi, k_near, k_far, ramp, bump_max, f_card, ...} (vedi vantage_kit.DEFAULT).
+
 Output
   schedule_<slug>.json, schedule_<slug>_night.json (radice del repo, o --out), cities/<slug>/regia.txt e regia.png.
 
@@ -835,7 +840,34 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     if story_mode and recap_s and not cont: SHOTS.append(recap_shot)
     SHOTS.sort(key=lambda s: s[0])
     cam = []; drone_info = None
-    if drone:
+    vant = drone and R.get('mode', 'flight') == 'vantage'
+    if drone and R.get('mode', 'flight') not in ('flight', 'vantage'): warn(f"regia.mode sconosciuto: {R.get('mode')!r} (flight|vantage)")
+    if vant:
+        # 9 dic (Marsiglia, opt-in `regia.mode = "vantage"`; default "flight" = invariato): UN punto di vista per la citta', percorso unico e monotono di allontanamento, hover limitati
+        # sugli eventi (kit/vantage_kit.py). Anni, soste, cartelli, durata: quelli del pacing 'story' calcolato sopra; cambia solo la camera.
+        from kit import drone_kit as DK, vantage_kit as VK
+        dem = DK.load_dem(ddir); obst = DK.Obstacles(ddir, dem); LENS_MM = float(R.get('lens', 35))
+        vcfg = VK.cfg_of(R); vcfg['lens'] = LENS_MM
+        VM = VK.CityMask(ddir)
+        vst = [dict(t0=t0_, t1=t1_, x=s_['_stay']['x'], y=s_['_stay']['y'], name=s_['caption']) for t0_, t1_, s_ in SOSTA_T if s_.get('_stay') is not None and not s_.get('_rider')]
+        zc = {z_['name']: np.array(D.proj.ring(z_['ring'])).mean(0) for z_ in (story.get('history', {}) or {}).get('zones', []) or [] if z_.get('ring')}
+        vcards = []
+        for t0_, t1_, s_ in SOSTA_T:
+            if not s_.get('_card') or s_.get('_on_hover'): continue
+            spec_ = (s_.get('_c') or {}).get('target')
+            xy_ = zc.get(spec_) if spec_ in zc else ((s_['_tg']['x'], s_['_tg']['y']) if s_.get('_tg') else None)
+            if xy_ is not None: vcards.append(dict(t0=t0_, t1=t1_, x=float(xy_[0]), y=float(xy_[1]), name=s_['caption']))
+        ts_, P_, L_, vinfo = VK.plan(VM, dem, year_at, DUR, title_t, y_start, vst, vcfg, cards=vcards)
+        cam = DK.cam_keys(ts_, P_, L_, LENS_MM); stays = [dict(s_) for s_ in vst] + [dict(t0=end_t, t1=DUR, x=float(vinfo['Lb'][-1][0]), y=float(vinfo['Lb'][-1][1]), name='finale')]
+        if tinfo['dropped']: warn(f"vantage: {len(tinfo['dropped'])} soste senza posto diventano cartelli (peso minimo): " + '; '.join(n_[0][:30] for n_ in tinfo['dropped']))
+        dst = DK.stats_of(ts_, P_, L_, dem, obst, year_at)
+        drone_info = {'mode': 'vantage', 'limits': {k: dcfg[k] for k in ('vmax', 'amax', 'jmax', 'clear')}, 'stats': {k: round(v, 2) for k, v in dst.items()}, 'sigma': 0.0, 'cuts': [],
+                      'dropped': [[round(y_, 1), n_] for n_, y_, w_ in tinfo['dropped']], 'hover_s': round(tinfo['hover'], 1), 'flight_s': round(tinfo['flight'], 1),
+                      'year_rate': round(tinfo['rate'], 2) if tinfo['rate'] else None, 'natural': bool(tinfo['natural']), 'stretch': round(tinfo['stretch'], 2),
+                      'stays': [[round(s_['t0'], 2), round(s_['t1'], 2), round(s_['x'], 1), round(s_['y'], 1), s_['name']] for s_ in stays],
+                      'legs': [], 'vantage': {'cfg': {k: (round(v, 4) if isinstance(v, float) else v) for k, v in vcfg.items()}, 'd_min': round(vinfo['tab']['d_min']), 'az': vcfg['az'],
+                                              'start': [round(float(v), 1) for v in P_[0]], 'end': [round(float(v), 1) for v in P_[-1]], 'hover': [{k: w_[k] for k in ('name', 'a', 'b', 'k', 'beta', 'D')} for w_ in vinfo['wins']], 'cards': vinfo['cards']}}
+    elif drone:
         from kit import drone_kit as DK
         dem = DK.load_dem(ddir); obst = DK.Obstacles(ddir, dem)
         stays = [dict(drone_stay_of(s_, D, focus), t0=t0_, t1=t1_, name=s_['caption']) for t0_, t1_, s_ in SOSTA_T if s_['_stay'] is not None and not s_.get('_rider')]
@@ -985,7 +1017,8 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
 
     # ---------- testo e grafico ----------
     lines = [f'{name}: regia automatica (kit/regia_kit.py)',
-             (f"Camera drone: {len(stays) - 1} tappe in hover ({drone_info['hover_s']} s) e voli ({drone_info['flight_s']} s), anni {drone_info['year_rate']}/s fra le voci, nessuno stacco; " + ', '.join(f'{k} {v}' for k, v in drone_info['stats'].items()) if drone else ''),
+             (f"Camera vantage: un solo punto di vista (azimut {vcfg['az']:.0f}), {len(stays) - 1} hover ({drone_info['hover_s']} s), anni {drone_info['year_rate']}/s fra le voci, nessuno stacco; " + ', '.join(f'{k} {v}' for k, v in drone_info['stats'].items()) if vant else
+             f"Camera drone: {len(stays) - 1} tappe in hover ({drone_info['hover_s']} s) e voli ({drone_info['flight_s']} s), anni {drone_info['year_rate']}/s fra le voci, nessuno stacco; " + ', '.join(f'{k} {v}' for k, v in drone_info['stats'].items()) if drone else ''),
              f'Durata {int(DUR // 60)}:{DUR % 60:04.1f}  fotogrammi {int(round(DUR * FPS))}  inquadrature {len(SHOTS)}  stacco medio ogni {DUR / len(SHOTS):.1f} s',
              f"Musica: {M['name'] if M else '-'}  b_start {b_start}  notte {night_t}", '', 'ANCORE (video -> anno):']
     for t, y in FIXED:

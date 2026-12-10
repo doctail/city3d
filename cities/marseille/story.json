@@ -3192,6 +3192,10 @@
    "w": 0.9,
    "sweep": 0.5,
    "period": 35
+  },
+  "mode": "vantage",
+  "vantage": {
+   "az": 205
   }
  },
  "montaggio": {

@@ -14,3 +14,4 @@ montaggio/out/
 cities/lyon/mappe_raw/
 cities/lyon/mappe/overlay_*.png
 cities/*/gate/work/
+cities/marseille/qa/vantage/frames/[0-9]*.jpg
