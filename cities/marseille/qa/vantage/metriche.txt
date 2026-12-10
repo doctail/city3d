@@ -1,26 +1,26 @@
-quota quadro su area costruita: media 0.62, mediana 0.63, p5 0.42, min 0.37
+quota quadro su area costruita: media 0.62, mediana 0.62, p5 0.46, min 0.37
 sotto 35%: 0 s totali; esclusi i primi anni (anno < inizio+60 e titolo) 0 s, tratto consecutivo massimo 0.0 s: 
-mare: max 0.42 del quadro, tratti > 30%: [(125.0, 135.75), (143.25, 226.75), (228.0, 236.0)]; cielo max 0.00
-edifici vivi in quadro: media 0.62, min 0.00
-inclinazione p95 42.0 gradi, max 42.0; distanza mediana (35 mm) 2916 m
-rotta: arretramento massimo lungo l'asse 69 m (inversione), scarto laterale max 513 m
-cinematica: v max 426 m/s, a max 419.1 m/s2, jerk max 1009.8 m/s3
-camera quasi ferma (< 2% della distanza in 8 s) con anno > 10: 42 finestre: [(112.0, 120.0, 0.004), (113.0, 121.0, 0.004), (114.0, 122.0, 0.006), (115.0, 123.0, 0.006), (116.0, 124.0, 0.006), (117.0, 125.0, 0.006)]
+mare: max 0.35 del quadro, tratti > 30%: [(135.0, 137.75), (142.25, 143.75)]; cielo max 0.00
+edifici vivi in quadro: media 0.63, min 0.00
+inclinazione p95 42.0 gradi, max 42.0; distanza mediana (35 mm) 2759 m
+rotta: arretramento massimo lungo l'asse 59 m (inversione), scarto laterale max 505 m
+cinematica: v max 390 m/s, a max 382.0 m/s2, jerk max 922.4 m/s3
+camera quasi ferma (< 2% della distanza in 8 s) con anno > 10: 17 finestre: [(112.0, 120.0, 0.007), (113.0, 121.0, 0.006), (114.0, 122.0, 0.007), (115.0, 123.0, 0.009), (116.0, 124.0, 0.01), (117.0, 125.0, 0.012)]
 vuoti > 10 s senza scheda/sosta: []
-  hover 16-23 Greek sailors found Massalia (c. 6 evento in quadro 100% (peggiore 0.55), quadro-citta' min 0.76 medio 0.88
-  hover 64-70 Caesar besieges Massalia (49 BC)   evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.88 medio 0.88
-  hover 137-142 The abbey church of Saint-Victor ( evento in quadro 100% (peggiore 0.78), quadro-citta' min 0.55 medio 0.56
-  hover 184-189 King Rene's Tower (1447-53)        evento in quadro 100% (peggiore 0.78), quadro-citta' min 0.39 medio 0.39
-  hover 220-225 Louis XIV's forts guard the port ( evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.42 medio 0.42
-  hover 230-235 The Hotel de Ville (1653-73)       evento in quadro 100% (peggiore 0.21), quadro-citta' min 0.50 medio 0.51
-  hover 246-251 La Vieille Charite (1671-1749)     evento in quadro 100% (peggiore 0.69), quadro-citta' min 0.58 medio 0.58
-  hover 279-284 The railway reaches Saint-Charles  evento in quadro 100% (peggiore 0.82), quadro-citta' min 0.69 medio 0.70
-  hover 294-300 Rue Imperiale cuts through the old evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.75 medio 0.75
-  hover 316-321 Notre-Dame de la Garde (1853-70)   evento in quadro 100% (peggiore 0.78), quadro-citta' min 0.66 medio 0.67
-  hover 349-354 The new Cathedral (1852-93)        evento in quadro 100% (peggiore 0.79), quadro-citta' min 0.72 medio 0.73
-  hover 375-380 The Transporter Bridge (Dec 1905)  evento in quadro 100% (peggiore 0.79), quadro-citta' min 0.68 medio 0.69
-  hover 461-470 The Saint-Jean quarter is dynamite evento in quadro 100% (peggiore 0.81), quadro-citta' min 0.61 medio 0.63
-  hover 499-505 Pouillon's new Old Port quarter (1 evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.65 medio 0.65
-  hover 567-574 Euromediterranee (1995)            evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.66 medio 0.67
-  hover 607-613 MuCEM and the Euromediterranee wat evento in quadro 100% (peggiore 0.78), quadro-citta' min 0.69 medio 0.69
-schede: 64 totali, 36 generali (nessun bersaglio, vista larga), 26 con bersaglio in quadro (>= 90% del tempo), fuori quadro: 2 [('A new city beyond the walls', 'in quadro 71%, t=213'), ('A new port for steam', 'in quadro 88%, t=273')]
+  hover 16-23 Greek sailors found Massalia (c. 6 evento in quadro 100% (peggiore 0.51), quadro-citta' min 0.71 medio 0.83
+  hover 64-70 Caesar besieges Massalia (49 BC)   evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.89 medio 0.90
+  hover 137-142 The abbey church of Saint-Victor ( evento in quadro 100% (peggiore 0.81), quadro-citta' min 0.46 medio 0.47
+  hover 184-189 King Rene's Tower (1447-53)        evento in quadro 100% (peggiore 0.78), quadro-citta' min 0.37 medio 0.37
+  hover 220-225 Louis XIV's forts guard the port ( evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.41 medio 0.41
+  hover 230-235 The Hotel de Ville (1653-73)       evento in quadro 100% (peggiore 0.18), quadro-citta' min 0.56 medio 0.57
+  hover 246-251 La Vieille Charite (1671-1749)     evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.67 medio 0.67
+  hover 279-284 The railway reaches Saint-Charles  evento in quadro 100% (peggiore 0.82), quadro-citta' min 0.76 medio 0.77
+  hover 294-300 Rue Imperiale cuts through the old evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.72 medio 0.73
+  hover 316-321 Notre-Dame de la Garde (1853-70)   evento in quadro 100% (peggiore 0.78), quadro-citta' min 0.64 medio 0.64
+  hover 349-354 The new Cathedral (1852-93)        evento in quadro 100% (peggiore 0.82), quadro-citta' min 0.74 medio 0.75
+  hover 375-380 The Transporter Bridge (Dec 1905)  evento in quadro 100% (peggiore 0.81), quadro-citta' min 0.64 medio 0.64
+  hover 461-470 The Saint-Jean quarter is dynamite evento in quadro 100% (peggiore 0.79), quadro-citta' min 0.57 medio 0.57
+  hover 499-505 Pouillon's new Old Port quarter (1 evento in quadro 100% (peggiore 0.79), quadro-citta' min 0.59 medio 0.59
+  hover 567-574 Euromediterranee (1995)            evento in quadro 100% (peggiore 0.78), quadro-citta' min 0.69 medio 0.69
+  hover 607-613 MuCEM and the Euromediterranee wat evento in quadro 100% (peggiore 0.80), quadro-citta' min 0.62 medio 0.62
+schede: 64 totali, 36 generali (nessun bersaglio, vista larga), 24 con bersaglio in quadro (>= 90% del tempo), fuori quadro: 4 [('A new port for steam', 'in quadro 0%, t=273'), ('The Docks of the Joliette', 'in quadro 0%, t=287'), ('Suez opens', 'in quadro 0%, t=304'), ('A street changes its name', 'in quadro 75%, t=311')]
