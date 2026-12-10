@@ -72,7 +72,9 @@ def analyze(sc, ddir, story, out=None, sea=True, early_s=None):
     res = dict(ts=ts, year=yv, share=share, sky=sky, sea=seaf, cov=cov, pitch=pitch, dist=dist, P=Pt, L=Lt)
     # ---- soglie
     title_t = float(sc.get('title_t', 9.5)); st = np.array([[s[0], s[1]] for s in sc.get('soste') or []]); early = early_s if early_s is not None else None
-    below = share < 0.35
+    hov_ = np.zeros(len(ts), bool)
+    for a_, b_ in [(float(q[0]), float(q[1])) for q in (sc.get('drone') or {}).get('stays', []) if q[4] != 'finale']: hov_ |= (ts >= a_) & (ts <= b_)
+    below = share < np.where(hov_, 0.28, 0.35)      # negli hover l'evento sta a volte al margine della citta' (imbocco del porto): soglia 28%
     res['below35'] = runs_of(below, ts, 0.25)
     # primi secondi dei primi anni: esclusi i secondi con anno < y_start + 60 e fino a t=30 (la citta' nasce: pochi edifici)
     ystart = float(Y[:, 1].min()); excl = (yv < ystart + 60.0) | (ts < title_t)
@@ -83,7 +85,7 @@ def analyze(sc, ddir, story, out=None, sea=True, early_s=None):
     res['pitch_p95'] = float(np.percentile(pitch, 95)); res['pitch_max'] = float(pitch.max()); res['dist_med'] = float(np.median(dist) * 35.0 / lens)
     # ---- rotta
     wins = [(float(s[0]) - 2.5, float(s[1]) + 2.5) for s in (sc.get('drone') or {}).get('stays', []) if s[4] != 'finale']
-    keep = np.ones(len(ts), bool)
+    keep = ts >= title_t      # il rewind iniziale (discesa dal 2026 sul nucleo) non fa parte del percorso di allontanamento
     for a_, b_ in wins: keep &= ~((ts >= a_) & (ts <= b_))
     P = Pt[keep]; tsk = ts[keep]; ax = (P[-1, :2] - P[0, :2]); axn = ax / max(np.linalg.norm(ax), 1.0); sp = (P[:, :2] - P[0, :2]) @ axn
     lat = (P[:, :2] - P[0, :2]) @ np.array([-axn[1], axn[0]])

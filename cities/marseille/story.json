@@ -3541,7 +3541,6 @@
     ],
     "conf": "low",
     "shot": "top",
-    "target": "Louis XIV extension (1666-1700)",
     "note": "S24 is a web-search summary: verify 1672 and 1694."
    },
    {
@@ -3602,7 +3601,6 @@
     ],
     "conf": "medium",
     "shot": "top",
-    "target": "Joliette new quarter (1844-1870)",
     "chapter": "Gateway to the Empire"
    },
    {
@@ -3631,8 +3629,7 @@
      "S31"
     ],
     "conf": "low",
-    "shot": "wide",
-    "target": "Joliette new quarter (1844-1870)"
+    "shot": "wide"
    },
    {
     "y": 1869,
@@ -3646,8 +3643,7 @@
      "S2"
     ],
     "conf": "high",
-    "shot": "wide",
-    "target": "Joliette new quarter (1844-1870)"
+    "shot": "wide"
    },
    {
     "y": 1870.79,
@@ -3660,8 +3656,7 @@
      "S14"
     ],
     "conf": "high",
-    "shot": "top",
-    "target": "area:[43.3010,5.3678,330]"
+    "shot": "top"
    },
    {
     "y": 1876,
@@ -3870,7 +3865,6 @@
     ],
     "conf": "medium",
     "shot": "wide",
-    "target": "area:[43.2967,5.3655,330]",
     "note": "Counts vary by source: 1,400-1,500 buildings; 20,000-30,000 expelled. The pre-1943 houses shown in the render: MEASURED by yb-qa at 1942.9: 866 buildings, 8.35 ha = 57% of the fire polygon; only 30% of the footprint (279 plots, 2.53 ha) follows the 1940 German plan block outlines (BnF Gallica), 23% is generated fill, 47% are kit predecessors; heights and construction dates are estimated (round 5, yb-modeler: hist_blocks.json). Say 'about a third of the footprint follows the plan; the rest is estimated', never 'follows the plan' without the reservation, in the description. The card's 'about 1,500 buildings' is the historical fact; the model shows about 870. Round 3: card moved before the hover (y 1943.02, 'condemned') so that the 9 s hover has no card text (cold open window clean)."
    },
    {
@@ -3902,7 +3896,6 @@
     ],
     "conf": "medium",
     "shot": "wide",
-    "target": "area:[43.2967,5.3655,330]",
     "note": "Pouillon works list 1947-53 (S20); fr:Rafle de Marseille says reconstruction finished 1956. 'The old lanes do not return' is an inference from the blocks, mark Likely."
    },
    {
@@ -4052,8 +4045,7 @@
      "S17"
     ],
     "conf": "high",
-    "shot": "wide",
-    "target": "CMA CGM Tower"
+    "shot": "wide"
    },
    {
     "y": 2016,
@@ -4131,8 +4123,7 @@
      "S34"
     ],
     "conf": "high",
-    "shot": "wide",
-    "target": "area:[43.2951,5.3739,350]"
+    "shot": "wide"
    },
    {
     "y": 2024.58,

@@ -1,5 +1,5 @@
 Marseille: regia automatica (kit/regia_kit.py)
-Camera vantage: un solo punto di vista (azimut 235), 16 hover (92.0 s), anni None/s fra le voci, nessuno stacco; vmax 392.7, amax 388.13, jmax 944.47, clear_min 39.1, clear_ground_min 63.69
+Camera vantage: un solo punto di vista (azimut 235), 16 hover (92.0 s), anni None/s fra le voci, nessuno stacco; vmax 374.3, amax 384.41, jmax 927.24, clear_min 53.46, clear_ground_min 66.12
 Durata 11:18.0  fotogrammi 16272  inquadrature 3  stacco medio ogni 226.0 s
 Musica: waking_monument  b_start None  notte 663.0017047827022
 

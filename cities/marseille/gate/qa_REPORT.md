@@ -1,6 +1,6 @@
 # QA marseille
 
-Generato da `python -m kit.qa` il 2026-12-10 11:34. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-10 13:15. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -83,13 +83,13 @@ Generato da `python -m kit.qa` il 2026-12-10 11:34. Esito complessivo: **WARN**
 - **PASS** costo dei cambi (6 s)
   - oggetti citta' 1272, cambi in tutto il video 34862, max in un fotogramma 424 (~5 s), costo dei soli cambi ~0.12 h (budget 1.0 h)
 - **PASS** drone: velocita' relativa massima (vantage)
-  - 0.188 distanze/s (limite 0.6), mediana 0.0040; assoluta max 390 m/s
+  - 0.302 distanze/s (limite 0.6), mediana 0.0030; assoluta max 371 m/s
 - **PASS** drone: accelerazione relativa massima (vantage)
-  - 0.238 distanze/s2 (limite 1.0), 99% 0.145
+  - 0.356 distanze/s2 (limite 1.0), 99% 0.180
 - **PASS** drone: jerk relativo massimo (vantage)
-  - 0.571 distanze/s3 (limite 2.5), 99% 0.280
+  - 0.850 distanze/s3 (limite 2.5), 99% 0.365
 - **PASS** drone: distanza minima da terreno e tetti
-  - 39 m (soglia 24); dal solo terreno 64 m
+  - 53 m (soglia 24); dal solo terreno 66 m
 - **PASS** drone: discontinuita' (target 0, tagli dichiarati: 0)
   - 0 salti
 - **PASS** drone: soste tolte per tempo
@@ -101,25 +101,25 @@ Generato da `python -m kit.qa` il 2026-12-10 11:34. Esito complessivo: **WARN**
 - **PASS** drone: monumenti visibili durante il loro hover
   - ogni monumento bersaglio ha il corpo costruito a meta' hover  [Confluences: il corpo compariva a fine hover]
 - **PASS** drone: distanza della camera
-  - mediana 2760 m equivalenti a 35 mm (obiettivo 32 mm); riferimenti: Copenaghen 1397, Parigi 1427, Madrid 2538, Lione 930 (giudicata troppo vicina); soglia 1200
+  - mediana 1785 m equivalenti a 35 mm (obiettivo 32 mm); riferimenti: Copenaghen 1397, Parigi 1427, Madrid 2538, Lione 930 (giudicata troppo vicina); soglia 1200
 - **PASS** drone: esattezza anni
   - soste: y0 e y1 esatti sulla finestra di hover; cartelli fuori hover esatti; cartelli durante un hover e voli: anni flessibili (il contatore scorre fra le voci)
 - **PASS** drone: grafico del percorso
   - qa/drone_path.png
 - **PASS** vantage: citta' >= 35% del quadro (max 3 s consecutivi sotto, esclusi i primi anni)
-  - quota media 0.62, p5 0.46; sotto soglia 0 s, tratto massimo 0.0 s ([]); primi anni/titolo sotto soglia 0 s
+  - quota media 0.74, p5 0.46; sotto soglia 1 s, tratto massimo 0.5 s ([(183.5, 183.5), (188.75, 189.0)]); primi anni/titolo sotto soglia 0 s
 - **PASS** vantage: inclinazione p95 < 45 gradi
   - p95 42.0, max 42.0
 - **PASS** vantage: rotta monotona (nessuna inversione)
-  - arretramento massimo 59 m sull'asse; scarto laterale max 505 m
+  - arretramento massimo 92 m sull'asse; scarto laterale max 548 m
 - **PASS** vantage: hover: evento sempre in quadro
   - 16/16 hover con l'evento in quadro per tutta la durata
 - **PASS** vantage: nessun vuoto > 10 s senza scheda/hover
   - 0 vuoti: []
 - **WARN** vantage: mare <= 30% del quadro
-  - max 0.35; secondi sopra 30%: 4.8
+  - max 0.32; secondi sopra 30%: 7.0
 - **WARN** vantage: camera mai quasi ferma (spostamento < 2% della distanza in 8 s, anno > 10)
-  - 17 finestre da 8 s (primo/ultimo: [(112.0, 120.0, 0.007)][(166.0, 174.0, 0.017)])
+  - 14 finestre da 8 s (primo/ultimo: [(103.0, 111.0, 0.016)][(271.0, 279.0, 0.015)])
 - **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 15.0 s (103-118 s)
 - **PASS** ritmo: anni/s per minuto

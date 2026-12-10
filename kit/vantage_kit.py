@@ -31,10 +31,18 @@ class CityMask:
             if os.path.exists(p): B += json.load(open(p))
         self.cx = np.array([sum(q[0] for q in o['r']) / len(o['r']) for o in B]); self.cy = np.array([sum(q[1] for q in o['r']) / len(o['r']) for o in B])
         self.y = np.array([float(o['y']) for o in B]); self.d = np.array([float(o.get('d', 9999.0)) for o in B]); del B
-        self.half, self.dy, self.thr, self.close_it = half, dy, thr, close_it
+        self.half, self.dy, self.thr, self.close_it = half, dy, thr, close_it; self.thr_fn = None; self.ddir = ddir; self._land = None
         self.n = int(2 * half / CELL); self.x0 = -half
         self.edges = np.linspace(-half, half, self.n + 1); self._c = {}
         self.xc = (self.edges[:-1] + self.edges[1:]) / 2
+
+    def sea_at(self, x, y):
+        """True dove c'e' mare (fuori da land.json)."""
+        if self._land is None:
+            import shapely; from shapely.geometry import Polygon; from shapely.ops import unary_union
+            land = unary_union([Polygon(r['ext'], r.get('holes', [])).buffer(0) for r in json.load(open(os.path.join(self.ddir, 'land.json')))]); shapely.prepare(land); self._land = land
+        import shapely
+        return ~shapely.contains_xy(self._land, np.clip(x, -1e5, 1e5), np.clip(y, -1e5, 1e5))
 
     def at(self, year):
         """(mask booleana [iy, ix], punti-cella densi (N,2), centro (2,), raggio p90)"""
@@ -42,7 +50,8 @@ class CityMask:
         if k in self._c: return self._c[k]
         yy = k * self.dy; m = (self.y <= yy) & (self.d > yy)
         H, _, _ = np.histogram2d(self.cy[m], self.cx[m], bins=[self.edges, self.edges])
-        dense = uniform_filter(H, 3, mode='constant') * 9.0 >= self.thr
+        thr_ = self.thr_fn(yy) if self.thr_fn else self.thr
+        dense = uniform_filter(H, 3, mode='constant') * 9.0 >= thr_
         dense &= H > 0
         # area urbanizzata: chiusura di 4 celle (240 m: strade, parchi, giardini fra gli isolati) e via le macchie piccole (< 25 celle = 9 ha)
         if dense.sum() > 25 and self.close_it > 0:
@@ -170,9 +179,9 @@ def fit_share(M, year, az, el, lens, dem, target=0.55, T0=None):
 DEFAULT = dict(az=205.0, el0=12.0, el1=42.0, el_pow=0.8, share=0.66, frac=0.80, lo=10.0, hi=90.0, orbit=10.0, t_sigma=5.0, lens=32.0,
                vmin=0.0027, slack_lo=0.25, slack_hi=0.25, sigma_s=2.0,            # velocita' minima di allontanamento (ln D al secondo) e quanto D puo' superare il valore d'inquadratura
                k_near=0.70, k_far=0.88, d_near=1500.0, d_far=8000.0,   # fattore di distanza in hover (piu' vicino a citta' piccola, piu' prudente a citta' grande)
-               edge=0.80, bump_max=9.6, ramp=3.6, arrive=0.3,   # escursione di hover: arriva a t0+arrive, parte a t1-arrive; al massimo bump_max s in tutto
+               edge=0.90, bump_max=9.6, ramp=3.6, arrive=0.3,   # escursione di hover: arriva a t0+arrive, parte a t1-arrive; al massimo bump_max s in tutto
                
-               d_min=0.0, start_clear=25.0, f_card=1.25, hover_share=0.45, card_edge=0.92)   # d_min 0 = automatico: la camera parte dove non c'e' nessun edificio (2026 e primo anno) a meno di start_clear m
+               late_g=0.35, late_y=1900.0, core_y0=1700.0, core_y1=1950.0, core_thr=110.0, sea_max=0.15, out_max=0.12, start_D=450.0, start_el=38.0, d_min=0.0, start_clear=25.0, f_card=1.25, hover_share=0.45, card_edge=0.92)   # d_min 0 = automatico: la camera parte dove non c'e' nessun edificio (2026 e primo anno) a meno di start_clear m
 
 
 def cfg_of(R):
@@ -216,8 +225,33 @@ def fit_global(M, year, az, el, lens, dem, frac, lo, hi, share, npts=3000):
     return T, (float(Dg[ok_.max()]) if len(ok_) else D)
 
 
+def refine_pose(M, year, T, D, el, cfg, dem):
+    """Cerca T (spostamento nel piano del quadro) e D (scala 0.55..1) che tengono il mare <= sea_max e la citta' tagliata <= out_max, massimizzando la quota-citta'."""
+    az, lens = cfg['az'], cfg['lens']
+    def ev(T_, D_):
+        P = cam_pos(T_, D_, el, az); x, y, ok = ray_ground(P, T_, lens, dem, 48, 27)
+        sea = float((ok & M.sea_at(x, y)).mean()); sh = city_share(M, year, P, T_, lens, dem, (48, 27))[0]
+        return sh, sea
+    _, pts, c, rad = M.at(year)
+    if len(pts) < 20: return T, D
+    sh0, sea0 = ev(T, D)
+    if sea0 <= cfg['sea_max'] and year < cfg['core_y0']: return T, D
+    p_ = pts[:: max(1, len(pts) // 800)]; P3 = np.c_[p_[:, 0], p_[:, 1], dem(p_[:, 0], p_[:, 1])]
+    a = math.radians(az); right_xy = np.array([-math.cos(a), math.sin(a)]); fwd_xy = np.array([-math.sin(a), -math.cos(a)]); best = None
+    for sc in (1.0, 0.9, 0.8, 0.7, 0.6, 0.55):
+        for du in (-0.30, -0.15, 0.0, 0.15, 0.30):
+            for dv in (-0.30, -0.15, 0.0, 0.15, 0.30):
+                T_ = T.copy(); T_[:2] = T[:2] + (right_xy * du + fwd_xy * dv) * D * sc; T_[2] = float(dem(T_[0], T_[1])); D_ = D * sc
+                sh, sea = ev(T_, D_); u, v, _z = project(P3, cam_pos(T_, D_, el, az), T_, lens); out = float((np.maximum(abs(u), abs(v)) > 0.95).mean())
+                score = sh - 3.0 * max(0.0, sea - cfg['sea_max']) - 1.5 * max(0.0, out - cfg['out_max']) - cfg.get('refine_pen', 0.5) * (abs(du) + abs(dv)) - 0.3 * (1.0 - sc) * (year < cfg['core_y0'])
+                if best is None or score > best[0]: best = (score, T_, D_)
+    return best[1], best[2]
+
+
 def fit_table(M, dem, y_start, cfg):
     """Per ogni anno della griglia: (D, T, el) d'inquadratura (D con il massimo cumulato: la camera non rientra mai)."""
+    c0_, c1_, ct_ = cfg['core_y0'], cfg['core_y1'], cfg['core_thr']
+    M.thr_fn = lambda y: 22.0 + (ct_ - 22.0) * smooth((y - c0_) / max(c1_ - c0_, 1.0)); M._c = {}
     yg = year_grid(y_start); rad = np.array([M.at(float(y))[3] for y in yg]); radc = np.maximum.accumulate(rad)
     r0, r1 = float(radc[0]), float(radc[-1])
     el = cfg['el0'] + (cfg['el1'] - cfg['el0']) * np.clip(np.log(radc / r0) / max(np.log(r1 / r0), 1e-6), 0, 1) ** cfg['el_pow']
@@ -225,6 +259,8 @@ def fit_table(M, dem, y_start, cfg):
     prev = None
     for i, y in enumerate(yg):
         Ti, Di = fit_global(M, float(y), cfg['az'], float(el[i]), cfg['lens'], dem, cfg['frac'], cfg['lo'], cfg['hi'], cfg['share']); si = city_share(M, float(y), cam_pos(Ti, Di, float(el[i]), cfg['az']), Ti, cfg['lens'], dem)[0]
+        Ti, Di = refine_pose(M, float(y), Ti, Di, float(el[i]), cfg, dem)
+        si = city_share(M, float(y), cam_pos(Ti, Di, float(el[i]), cfg['az']), Ti, cfg['lens'], dem)[0]
         T[i], D[i], S[i] = Ti, Di, si; prev = Ti
     d0 = cfg['d_min'] or auto_d_min(M, dem, T[0], float(y_start), el[0], cfg)
     D = np.maximum(D, d0)
@@ -265,6 +301,8 @@ def plan(M, dem, year_at, DUR, title_t, y_start, stays, cfg, fps=FPS, tab=None, 
     Tyr = lambda y: np.stack([np.interp(y, tab['y'], Tsm[:, 0]), np.interp(y, tab['y'], Tsm[:, 1])], -1)    # bersaglio = baricentro della citta' VIVA dell'anno
     y_eff = np.maximum(np.where(ts < title_t, y_start, yt), y_start)      # durante il rewind la camera resta sul nucleo: l'anno che scorre non la muove
     b = np.maximum.accumulate(np.interp(y_eff, tab['y'], lamG)); b = gaussian_filter1d(b, 1.5 * fps, mode='nearest')
+    tl = float(ts[np.argmax(y_eff >= cfg['late_y'])]) if (y_eff >= cfg['late_y']).any() else DUR      # dolly-out visibile e continuo nella fase moderna
+    b = b + cfg['late_g'] * np.clip((ts - tl) / max(DUR - tl, 1.0), 0.0, 1.0)
     # schede con bersaglio: la citta' e' gia' tutta in quadro; se il luogo della scheda resta fuori, la distanza sale (al massimo x f_card, quadro-citta' >= ~40%) finche' c'e'
     lift = np.zeros(n); card_log = []
     for cd in cards:
@@ -294,10 +332,17 @@ def plan(M, dem, year_at, DUR, title_t, y_start, stays, cfg, fps=FPS, tab=None, 
     lamU = lamG + 1e-7 * np.arange(len(lamG))
     s = np.interp(c, lamU, sG); el = np.interp(c, lamU, tab['el']); Dd = np.exp(c)
     s = gaussian_filter1d(s, 3.0 * fps, mode='nearest'); el = gaussian_filter1d(el, 3.0 * fps, mode='nearest')    # le tabelle hanno gradini (anni con la stessa distanza): niente scatti del bersaglio
+    if cfg['start_D'] > 0 and title_t > 0:      # apertura: dal 2026 visto da piu' in alto, scende sul nucleo durante il rewind (nessun livello strada)
+        w0 = 1.0 - smooth(ts / title_t); Dd = Dd * np.exp(w0 * max(math.log(cfg['start_D'] / Dd[0]), 0.0)); el = el + w0 * max(cfg['start_el'] - el[0], 0.0)
     Lb = np.zeros((n, 3)); Lb[:, :2] = gaussian_filter1d(Tyr(y_eff), 3.0 * fps, axis=0, mode='nearest'); Lb[:, 2] = dem(Lb[:, 0], Lb[:, 1])
     ca, sa = np.cos(np.radians(el)), np.sin(np.radians(el)); a = math.radians(cfg['az'])
     azt = np.radians(cfg['az'] + (ts / DUR - 0.5) * cfg['orbit']); a = azt     # orbita lenta totale <= 'orbit' gradi
     Pb = Lb + Dd[:, None] * np.stack([ca * np.sin(a), ca * np.cos(a), sa], 1)
+    # rotta monotona: l'avanzamento lungo l'asse non arretra mai (traslazione rigida di P e L, la vista non cambia)
+    i0_ = int(np.searchsorted(ts, max(title_t, 0.0))); axv = Pb[-1, :2] - Pb[i0_, :2]; axv = axv / max(np.linalg.norm(axv), 1.0)
+    sp_ = (Pb[:, :2] - Pb[i0_, :2]) @ axv; sp_[:i0_] = sp_[i0_]; fix = gaussian_filter1d(np.maximum.accumulate(sp_) - sp_, 1.0 * fps, mode='nearest'); fix[:i0_] = 0.0
+    fix = np.maximum(fix, np.maximum.accumulate(sp_) - sp_ - 20.0)
+    Pb[:, :2] += fix[:, None] * axv[None, :]; Lb[:, :2] += fix[:, None] * axv[None, :]; Pb[:, 2] += 0.0
     # hover
     dP = np.zeros((n, 3)); dL = np.zeros((n, 3)); Wsum = np.zeros(n); wins = []
     for st in stays:
@@ -307,17 +352,17 @@ def plan(M, dem, year_at, DUR, title_t, y_start, stays, cfg, fps=FPS, tab=None, 
         i = int(np.argmin(abs(ts - mid))); Tb_, Dm, em = Lb[i], Dd[i], float(el[i])
         Ev = np.array([st['x'], st['y'], float(dem(st['x'], st['y']))])
         k = cfg['k_near'] + (cfg['k_far'] - cfg['k_near']) * float(np.clip(math.log(Dm / cfg['d_near']) / math.log(cfg['d_far'] / cfg['d_near']), 0, 1))
-        dv = dirvec(em, float(np.degrees(azt[i]))); best = None
-        for kk in np.linspace(k, 1.0, 7):          # meno zoom se l'avvicinamento porta troppo mare/campagna nel quadro (quota-citta' >= 0.42)
-            beta = 1.0
-            for bb in np.linspace(0.0, 1.0, 41):
+        dv = dirvec(em, float(np.degrees(azt[i]))); best = None; ymid = float(year_at(mid))
+        for kk in np.linspace(k, 1.0, 7):          # tutte le pose (zoom, spostamento dello sguardo): evento in quadro (bordo <= 0.93) e quota-citta' massima, preferendo >= 0.40
+            for bb in np.linspace(0.0, 1.0, 21):
                 Lh = Tb_ + bb * (Ev - Tb_); Ph = Lh + kk * Dm * dv
                 u, v, _z = project(Ev[None, :], Ph, Lh, cfg['lens'])
-                if max(abs(u[0]), abs(v[0])) <= cfg['edge']: beta = bb; break
-            Lh = Tb_ + beta * (Ev - Tb_); Ph = Lh + kk * Dm * dv
-            sh_ = city_share(M, float(year_at(mid)), Ph, Lh, cfg['lens'], dem)[0]
-            if best is None or sh_ > best[0] + 1e-9: best = (sh_, kk, beta, Ph, Lh)
-            if sh_ >= cfg['hover_share']: best = (sh_, kk, beta, Ph, Lh); break
+                e_ = max(abs(u[0]), abs(v[0]))
+                if e_ > 0.89: continue
+                sh_ = city_share(M, ymid, Ph, Lh, cfg['lens'], dem, (48, 27))[0] - 0.15 * max(0.0, e_ - 0.80) - 0.02 * (1.0 - kk)
+                if best is None or sh_ > best[0] + 1e-9: best = (sh_, kk, bb, Ph, Lh)
+        if best is None:
+            Lh = Ev.copy(); Ph = Lh + Dm * dv; best = (0.0, 1.0, 1.0, Ph, Lh)
         _s, k, beta, Ph, Lh = best
         dP += w[:, None] * (Ph - Pb[i])[None, :]; dL += w[:, None] * (Lh - Lb[i])[None, :]; Wsum += w
         wins.append(dict(name=st.get('name', ''), t0=t0, t1=t1, a=a_, b=pe + r, k=round(k, 2), beta=round(beta, 2), D=round(Dm), ev=[round(Ev[0], 1), round(Ev[1], 1)]))
