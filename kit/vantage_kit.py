@@ -170,7 +170,7 @@ def fit_share(M, year, az, el, lens, dem, target=0.55, T0=None):
 DEFAULT = dict(az=205.0, el0=12.0, el1=36.0, el_pow=0.8, share=0.66, lens=32.0,
                vmin=0.0015, slack_lo=0.10, slack_hi=0.32, sigma_s=2.0,            # velocita' minima di allontanamento (ln D al secondo) e quanto D puo' superare il valore d'inquadratura
                k_near=0.60, k_far=0.82, d_near=1500.0, d_far=8000.0,   # fattore di distanza in hover (piu' vicino a citta' piccola, piu' prudente a citta' grande)
-               edge=0.66, bump_max=9.6, ramp=3.0, arrive=0.3,   # escursione di hover: arriva a t0+arrive, parte a t1-arrive; al massimo bump_max s in tutto
+               edge=0.80, bump_max=9.6, ramp=3.0, arrive=0.3,   # escursione di hover: arriva a t0+arrive, parte a t1-arrive; al massimo bump_max s in tutto
                
                d_min=0.0, start_clear=70.0, f_card=1.25, hover_share=0.45, card_edge=0.92)   # d_min 0 = automatico: la camera parte dove non c'e' nessun edificio (2026 e primo anno) a meno di start_clear m
 
@@ -267,7 +267,7 @@ def plan(M, dem, year_at, DUR, title_t, y_start, stays, cfg, fps=FPS, tab=None, 
     dP = np.zeros((n, 3)); dL = np.zeros((n, 3)); Wsum = np.zeros(n); wins = []
     for st in stays:
         t0, t1 = float(st['t0']), float(st['t1']); r = cfg['ramp']
-        a_ = t0 + cfg['arrive'] - r; pe = min(t1 - cfg['arrive'], a_ + cfg['bump_max'] - r); mid = 0.5 * (a_ + r + pe)     # inizio salita, fine plateau
+        a_ = t0 + cfg['arrive'] - r; pe = t1 - cfg['arrive']; mid = 0.5 * (a_ + r + pe)     # inizio salita, fine plateau
         w = smooth((ts - a_) / r) * (1.0 - smooth((ts - pe) / r)); Lw = pe + r - a_
         i = int(np.argmin(abs(ts - mid))); Tb_, Dm, em = Lb[i], Dd[i], float(el[i])
         Ev = np.array([st['x'], st['y'], float(dem(st['x'], st['y']))])
