@@ -934,7 +934,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             tg = s.get('_tg')
             if tg is None or tg.get('kind') != 'landmark' or t1 - t0 < ZIN + ZOUT + 1.0: continue
             mul, el = SHOT.get(s.get('shot', 'medium'), SHOT['medium'])
-            d = min(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 0.8 * d_o); T3 = (tg['x'], tg['y'], tg['z'])
+            d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * d_o); T3 = (tg['x'], tg['y'], min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
             wps = [w for w in wps if not (t0 - 0.5 <= w[0] <= t1 + 0.5)]
             for k in range(0, 7):   # zoom-in esponenziale: d = d_o * (d/d_o)^u, bersaglio e inclinazione con smoothstep
                 u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u
