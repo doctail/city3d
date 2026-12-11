@@ -951,8 +951,8 @@ def deco_tower(ctx):
     coronamento 'crown' (cono + antenna di altezza mast_h). L'impronta del catasto vale solo per il primo gradone."""
     B, F = Builder(ctx), ctx.F
     L, W = ctx.dims(129.0, 57.0); h = float(ctx.g('h', 381.0)); mh = float(ctx.g('mast_h', 62.0))
-    tiers = ctx.g('tiers', [[26, 1.0, 1.0], [84, 0.90, 0.62], [113, 0.78, 0.56], [268, 0.50, 0.62], [300, 0.40, 0.50],
-                            [320, 0.28, 0.38], [345, 0.20, 0.30], [365, 0.15, 0.24], [h, 0.10, 0.17]])
+    tiers = ctx.g('tiers', [[26, 1.0, 1.0], [84, 0.90, 0.62], [113, 0.78, 0.56], [268, 0.50, 0.62], [300, 0.44, 0.56],
+                            [320, 0.40, 0.52], [333, 0.22, 0.30], [373, 0.14, 0.20], [h, 0.10, 0.14]])
     c, tc = ctx.g('c', 'limestone'), ctx.g('top_c', 'concrete')
     tot = h + mh + 14.0; z = 0.0
     for i, (z1, kx, ky) in enumerate(tiers):
