@@ -2,15 +2,16 @@
 
 Stato: scritto dalla chat, **nessun pod acceso**. Vale solo se la chat lo conferma nel messaggio che lo contiene.
 
-**Prima riga onesta:** il costo sul pod NON e' misurato (base locale: 75 s a fotogramma su 4 CPU a 1080x1920, 24 campioni); il commit e' sul branch di lavoro, non su `main` (serve il tuo ok per unirlo, vedi sotto).
+**Prima riga onesta:** il costo sul pod NON e' misurato (base: 1,35 s a fotogramma del Long live sul pod; questa scena non e' mai passata dal pod); il commit e' sul branch di lavoro, non su `main` (serve il tuo ok per unirlo, vedi sotto).
 
 ## Cosa si renderizza
 44 s, 1056 fotogrammi, 1080x1920, 24 fps, giorno. Citta' ferma al 1930 (look di `city_nyc.json`, lo stesso del Long live); l'Empire State cresce con le sue fasi (1930,2 -> 1931,4); zoom d'apertura, giro lento, spinta finale sulla corona. Un solo processo, crop 4,7 x 4,3 km. Niente notte, niente copertine.
 Verificato in locale con `city_nyc.json` (stessa config del pod): fotogrammi 385 e 1001 [Certain]; edificio con sagoma e facciata vere, nessun edificio in acqua visibile nei 6 fotogrammi controllati [Likely: non misurato edificio per edificio].
 
 ## Costo
-- Base misurata (CPU locale): 75 s/fotogramma, scena 3 min. Su GPU NON misurato. Il Long NYC sul pod ha dato 4-5 s/fotogramma a 8 campioni con la citta' intera [da GO_POD.md]. Qui: crop piu' piccolo ma 24 campioni.
-- Stima [Guessing]: 3-6 s/fotogramma -> 1-1,8 h + ~20 min di preparazione dati, a ~0,6 $/h = **circa 1-1,5 $**. Il prezzo vero e' quello di RunPod all'accensione. Se dopo 20 fotogrammi il ciclo mostra piu' di 8 s/fotogramma, si ferma e si rilancia con `SAMPLES=12`.
+- Base vera: il Long NYC live ha reso in ~5 h per 13.305 fotogrammi = **1,35 s a fotogramma sul pod** (dato del proprietario, 8 campioni, citta' intera). Locale CPU Short: 75 s a fotogramma a 24 campioni (solo per confronto).
+- Short a **12 campioni** (deciso dalla chat: facciata in rilievo pulita senza pagare i 24): [Guessing] ~2 s a fotogramma -> 35-60 min di render + ~20 min di preparazione dati = **circa 1-1,3 h, circa 0,7 $** (0,6 $/h, prezzo vero all'accensione). La velocita' vera di QUESTA scena sul pod non e' misurata: il ciclo di avanzamento la mostra dopo 20 fotogrammi; sopra 5 s si ferma e si rilancia con `SAMPLES=8`.
+- Lo Short resta a 24 fps pieni: l'interpolazione a 12 fps e' stata provata e NON va bene per lo Short (bordi molli, 28,8 dB).
 
 ## Messaggio da incollare nel terminale del pod (A40 o simile, 30 GB)
 Si ferma da solo se non c'e' una GPU utilizzabile, se i dati falliscono o se il processo non parte.
@@ -18,7 +19,7 @@ Si ferma da solo se non c'e' una GPU utilizzabile, se i dati falliscono o se il 
 cat > /workspace/go_short_esb.sh <<'EOF'
 mkdir -p /workspace && cd /workspace
 [ -d city3d ] || git clone -q https://github.com/doctail/city3d
-cd city3d && git fetch -q origin claude/wonderful-goodall-kk1b22 && git checkout -q e152122 || { echo "STOP: commit e152122 non trovato"; exit 1; }
+cd city3d && git fetch -q origin claude/wonderful-goodall-kk1b22 && git checkout -q 6220ad7 || { echo "STOP: commit 6220ad7 non trovato"; exit 1; }
 git log -1 --oneline
 bash cities/nyc/shorts/esb/go_short_esb.sh
 EOF
@@ -41,4 +42,4 @@ cd /workspace/city3d; T=$(date +%s); while :; do N=$(ls out/short_esb/*.jpg 2>/d
 2. Fotogrammi veri: 6 fotogrammi su 6 istanti del Short + 2 con `city_nyc.json`. OK per un Short a un solo anno (1930).
 3. Il proprietario vede i fotogrammi: inviati insieme a questo GO.
 4. Costo con base misurata: **parziale** (CPU locale misurata, GPU no): dichiarato sopra.
-5. Commit su `main`: **NO.** Il pod scarica il commit `e152122` dal branch `claude/wonderful-goodall-kk1b22` (fissato, mai `git pull`). Se vuoi `main`, dimmi "unisci a main": e' un fast-forward (il branch contiene gia' `main`).
+5. Commit su `main`: **NO.** Il pod scarica il commit `6220ad7` dal branch `claude/wonderful-goodall-kk1b22` (fissato, mai `git pull`). Se vuoi `main`, dimmi "unisci a main": e' un fast-forward (il branch contiene gia' `main`).
