@@ -10189,17 +10189,15 @@
   },
   {
    "name": "Flatiron Building",
-   "kind": "skyscraper",
+   "kind": "profile_stack",
    "at": [
     40.7411,
     -73.9897
    ],
    "footprint": "auto",
    "params": {
-    "h": 87,
-    "podium_h": 12,
-    "crown": "flat",
-    "c": "limestone"
+    "c": "limestone_ny",
+    "file": "cities/nyc/models/flatiron_profile.json"
    },
    "phases": [
     {
@@ -10212,7 +10210,7 @@
     "S34"
    ],
    "conf": "medium",
-   "note": "site acquired May 1901, opened 1 Oct 1902, 285 ft = 87 m (S34); start of works [Likely]",
+   "note": "site acquired May 1901, opened 1 Oct 1902, 285 ft = 87 m (S34); start of works [Likely] | 11 dic: sagoma dal modello 3D pubblico NYC OTI via tools/nyc3d_profile.py",
    "label_name": "Flatiron Building"
   },
   {
@@ -10249,16 +10247,15 @@
   },
   {
    "name": "Grand Central Terminal",
-   "kind": "station",
+   "kind": "profile_stack",
    "at": [
     40.7528,
     -73.9772
    ],
    "footprint": "auto",
    "params": {
-    "l": 110,
-    "w": 150,
-    "h": 27
+    "c": "limestone_ny",
+    "file": "cities/nyc/models/gct_profile.json"
    },
    "phases": [
     {
@@ -10271,22 +10268,22 @@
     "S41"
    ],
    "conf": "medium",
-   "note": "opened 1913 (S41); start of works 1903 [Likely]; predecessor station of 1871 not modeled",
+   "note": "opened 1913 (S41); start of works 1903 [Likely]; predecessor station of 1871 not modeled | 11 dic: sagoma dal modello 3D pubblico NYC OTI via tools/nyc3d_profile.py",
    "label_name": "Grand Central Terminal"
   },
   {
    "name": "Woolworth Building",
-   "kind": "skyscraper",
+   "kind": "profile_stack",
    "at": [
     40.7122,
     -74.0081
    ],
    "footprint": "auto",
    "params": {
-    "h": 241,
-    "podium_h": 30,
-    "crown": "spire",
-    "c": "limestone"
+    "c": "limestone_ny",
+    "crown_c": "iron",
+    "steel_z": 212.0,
+    "file": "cities/nyc/models/woolworth_profile.json"
    },
    "phases": [
     {
@@ -10299,7 +10296,7 @@
     "S40"
    ],
    "conf": "medium",
-   "note": "construction 1910, completed two years later, opened 24 April 1913, tallest in the world 1913-1930 (S40); height 241 m [Likely]",
+   "note": "construction 1910, completed two years later, opened 24 April 1913, tallest in the world 1913-1930 (S40); height 241 m [Likely] | 11 dic: sagoma dal modello 3D pubblico NYC OTI via tools/nyc3d_profile.py",
    "label_name": "Woolworth Building"
   },
   {
@@ -10335,28 +10332,32 @@
   },
   {
    "name": "Chrysler Building",
-   "kind": "skyscraper",
+   "kind": "profile_stack",
    "at": [
     40.7517,
     -73.9753
    ],
    "footprint": "auto",
    "params": {
-    "h": 319,
-    "podium_h": 60,
-    "crown": "spire",
-    "setbacks": [
-     [
-      0.72,
-      0.82
-     ]
-    ],
-    "c": "steel"
+    "c": "limestone_ny",
+    "steel_z": 232.0,
+    "crown_z": 232.0,
+    "file": "cities/nyc/models/chrysler_profile.json"
    },
    "phases": [
     {
      "y": 1929.05,
-     "y1": 1930.38
+     "y1": 1930.2,
+     "groups": [
+      "shaft"
+     ]
+    },
+    {
+     "y": 1930.2,
+     "y1": 1930.38,
+     "groups": [
+      "crown"
+     ]
     }
    ],
    "label": true,
@@ -10364,7 +10365,7 @@
     "S44"
    ],
    "conf": "high",
-   "note": "building proper from 21 Jan 1929, opened 27 May 1930, 1,046 ft = 319 m (S44)",
+   "note": "building proper from 21 Jan 1929, opened 27 May 1930, 1,046 ft = 319 m (S44) | 11 dic: sagoma dal modello 3D pubblico NYC OTI via tools/nyc3d_profile.py",
    "label_name": "Chrysler Building"
   },
   {
@@ -10531,24 +10532,32 @@
   },
   {
    "name": "One World Trade Center",
-   "kind": "skyscraper",
+   "kind": "profile_stack",
    "at": [
     40.7131,
     -74.0133
    ],
    "footprint": "auto",
    "params": {
-    "h": 541,
-    "l": 62,
-    "w": 62,
-    "plan": "rect",
-    "podium_h": 60,
-    "crown": "mast"
+    "c": "glass2",
+    "facade": "glass",
+    "steel_z": 500.0,
+    "file": "cities/nyc/models/owtc_profile.json"
    },
    "phases": [
     {
      "y": 2006.32,
-     "y1": 2013.36
+     "y1": 2012.9,
+     "groups": [
+      "shaft"
+     ]
+    },
+    {
+     "y": 2012.9,
+     "y1": 2013.36,
+     "groups": [
+      "crown"
+     ]
     }
    ],
    "label": true,
@@ -10556,7 +10565,7 @@
     "S51"
    ],
    "conf": "high",
-   "note": "foundations 27 April 2006, spire 10 May 2013 (1,776 ft = 541 m), opened 3 Nov 2014 (S51); footprint auto if the data has it, else l/w",
+   "note": "foundations 27 April 2006, spire 10 May 2013 (1,776 ft = 541 m), opened 3 Nov 2014 (S51); footprint auto if the data has it, else l/w | 11 dic: sagoma dal modello 3D pubblico NYC OTI via tools/nyc3d_profile.py",
    "label_name": "One World Trade Center"
   },
   {

@@ -957,6 +957,7 @@ def profile_stack(ctx):
     path = fn if os.path.isabs(fn) else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', fn)
     d = json.load(open(path)); H = float(d['height_m']); cz = float(ctx.g('crown_z', 0.72 * H))
     c, tc = ctx.g('c', 'limestone'), ctx.g('top_c', 'concrete')
+    sz = float(ctx.g('steel_z', 0.97 * H)); FA = {'deco': A_DECO, 'glass': A_GLASS, 'stone': A_STONE}.get(ctx.g('facade', 'deco'), A_DECO)
     sl = sorted(d['slices'], key=lambda q: (q['z0'], -len(q['r'])))
     last = max(q['z1'] for q in sl)
     areas = {}
@@ -968,7 +969,7 @@ def profile_stack(ctx):
             B.prism(Polygon(q['r']).buffer(float(ctx.g('cornice_out', 0.6)), join_style=2), q['z1'] - 1.1, q['z1'], ctx.g('cornice_c', 'concrete'), A_STONE, 0.02 + 0.96 * q['z1'] / last, 'crown' if q['z0'] >= cz else 'shaft', simp=0.05)
     for q in sl:
         grp = 'crown' if q['z0'] >= cz else 'shaft'
-        B.prism(q['r'], q['z0'], q['z1'], ctx.g('crown_c', 'steel') if q['z0'] > 0.97 * H else c, A_DECO if q['z0'] < 0.97 * H else A_STONE,
+        B.prism(q['r'], q['z0'], q['z1'], ctx.g('crown_c', 'steel') if q['z0'] > sz else c, FA if q['z0'] < sz else A_STONE,
                 0.02 + 0.96 * q['z1'] / last, grp, top=tc, simp=0.05)
     return B
 
