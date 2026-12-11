@@ -1318,7 +1318,7 @@ if LM:
     for pt in _lp:
         o_, zb = _lmesh(pt)
         if pt.get('noshadow') or (pt['t'] == 'beam' and pt['w'] < 0.6 and pt['h'] < 0.6): o_.visible_shadow = False   # stralli e tiranti: le ombre lunghe col sole basso disegnavano triangoli neri sui campi
-        PARTS.append({'obj': o_, 'z0': zb, 'zg': zb, 'b0': pt['y'], 'b1': pt['y'], 'd0': pt.get('d'), 'd1': pt.get('d')})
+        PARTS.append({'nm': pt.get('name'), 'obj': o_, 'z0': zb, 'zg': zb, 'b0': pt['y'], 'b1': pt['y'], 'd0': pt.get('d'), 'd1': pt.get('d')})
     log('monumenti costruiti:', len(PARTS), 'parti')
     if NIGHT and LM.get('lights'):   # lampadine di Tivoli: solo di notte
         _lc = [(1.0, 0.85, 0.55), (1.0, 0.25, 0.20), (0.35, 1.0, 0.45), (0.45, 0.65, 1.0)]
@@ -1523,8 +1523,18 @@ if _SHP:
 def _dur(f):
     q = max(1, FPS // 4); rate = abs(year_at(f + q) - year_at(max(1, f - q))) / (2 * q / FPS); return max(float(CITY.get('dur_min', 0.4)), min(25.0, rate * 0.6))
 YF = {f: year_at(f) for f in range(F0, F1 + 1)}; DF = {f: _dur(f) for f in range(F0, F1 + 1)}
+# anno proprio del monumento durante una sosta: SCHED['lm_year'] = [[t0, t1, nome, y0, y1], ...] (secondi); l'anno della citta' resta com'e'
+_LMY = sorted([(float(i_[0]), float(i_[1]), i_[2], float(i_[3]), float(i_[4])) for i_ in ((SCHED or {}).get('lm_year') or [])])
+def _lm_year(nm, f):
+    t_ = (f - 1) / FPS; y_ = YF[f]; last = None
+    for t0, t1, n_, a_, b_ in _LMY:
+        if n_ != nm: continue
+        if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
+        if t_ > t1: last = b_
+    return max(y_, last) if last is not None else y_
 def growth(ch, f):
     y_, d_ = YF[f], DF[f]
+    if _LMY and ch.get('nm'): y_ = _lm_year(ch['nm'], f)
     t = (y_ - ch['b0']) / (ch.get('span') or d_)
     if t <= 0: return 0.0
     g = 1.0 if t >= 1 else t + 0.18 * math.sin(math.pi * t)
