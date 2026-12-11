@@ -1528,7 +1528,7 @@ _LMY = sorted([(float(i_[0]), float(i_[1]), i_[2], float(i_[3]), float(i_[4])) f
 def _lm_year(nm, f):
     t_ = (f - 1) / FPS; y_ = YF[f]; last = None
     for t0, t1, n_, a_, b_ in _LMY:
-        if n_ != nm: continue
+        if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
         if t_ > t1: last = b_
     return max(y_, last) if last is not None else y_
