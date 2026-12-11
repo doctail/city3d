@@ -944,6 +944,30 @@ def skyscraper(ctx):
     return B
 
 
+@preset('deco_tower', 'art_deco')
+def deco_tower(ctx):
+    """Grattacielo art deco a gradoni (Empire State, Chrysler...): tiers [[z_fine, kx, ky]] = quote (m) e scala lungo u/v
+    della sagoma L x W (impronta o params l/w); sotto h tutto e' 'shaft' (fasce da ~12 m che crescono in ordine), sopra h il
+    coronamento 'crown' (cono + antenna di altezza mast_h). L'impronta del catasto vale solo per il primo gradone."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(129.0, 57.0); h = float(ctx.g('h', 381.0)); mh = float(ctx.g('mast_h', 62.0))
+    tiers = ctx.g('tiers', [[26, 1.0, 1.0], [84, 0.90, 0.62], [113, 0.78, 0.56], [268, 0.50, 0.62], [300, 0.40, 0.50],
+                            [320, 0.28, 0.38], [345, 0.20, 0.30], [365, 0.15, 0.24], [h, 0.10, 0.17]])
+    c, tc = ctx.g('c', 'limestone'), ctx.g('top_c', 'concrete')
+    tot = h + mh + 14.0; z = 0.0
+    for i, (z1, kx, ky) in enumerate(tiers):
+        z1 = float(z1); n = max(1, int(round((z1 - z) / float(ctx.g('slice_m', 12.0)))))
+        geom = ctx.fp if (i == 0 and ctx.fp is not None) else F.rect(-L / 2 * kx, L / 2 * kx, -W / 2 * ky, W / 2 * ky)
+        for j in range(n):
+            za, zb = z + (z1 - z) * j / n, z + (z1 - z) * (j + 1) / n
+            B.prism(geom, za, zb, c, A_WIN, 0.02 + 0.9 * zb / tot, 'shaft', top=tc if j == n - 1 else None, simp=0.05)
+        z = z1
+    kx, ky = tiers[-1][1], tiers[-1][2]; rr = min(L * kx, W * ky) / 2
+    B.cone(F.cx, F.cy, rr * 0.9, 1.4, h, h + 14.0, 'steel', A_STONE, 0.93, 'crown', seg=8)
+    B.cyl(F.cx, F.cy, 1.2, h + 14.0, h + mh, 'steel', A_STONE, 0.98, 'crown', seg=6)
+    return B
+
+
 def _arc_beams(B, F, s, half, H, w, hh, c, f, g, k=8, z0=0.0, along='v'):
     """Arco (semiellisse) di travi nel piano s=cost (along='v': attraverso) da t=-half a +half, altezza H."""
     pts = []

@@ -10369,7 +10369,7 @@
   },
   {
    "name": "Empire State Building",
-   "kind": "skyscraper",
+   "kind": "deco_tower",
    "at": [
     40.7484,
     -73.9857
@@ -10377,20 +10377,23 @@
    "footprint": "auto",
    "params": {
     "h": 381,
-    "podium_h": 60,
-    "crown": "mast",
-    "setbacks": [
-     [
-      0.72,
-      0.82
-     ]
-    ],
+    "mast_h": 62,
     "c": "limestone"
    },
    "phases": [
     {
      "y": 1930.21,
-     "y1": 1931.33
+     "y1": 1930.95,
+     "groups": [
+      "shaft"
+     ]
+    },
+    {
+     "y": 1930.95,
+     "y1": 1931.33,
+     "groups": [
+      "crown"
+     ]
     }
    ],
    "label": true,
@@ -10398,7 +10401,7 @@
     "S45"
    ],
    "conf": "high",
-   "note": "construction 17 March 1930, opened 1 May 1931 (S45); roof 381 m, antenna to 443 m [Likely, not read]",
+   "note": "construction 17 March 1930, opened 1 May 1931 (S45); roof 381 m, antenna to 443 m [Likely, not read] | 11 dic: preset deco_tower (gradoni 26/84/113/268/300/320/345/365/381 m, scale u/v approssimate [Likely]); fasi: struttura da marzo a fine 1930, coronamento fino all'apertura [Guessing sul taglio]",
    "label_name": "Empire State Building"
   },
   {
