@@ -944,6 +944,27 @@ def skyscraper(ctx):
     return B
 
 
+@preset('profile_stack', 'mesh_slices')
+def profile_stack(ctx):
+    """Edificio ricostruito da un profilo a fette (tools/nyc3d_profile.py da un modello 3D pubblico): params.file = JSON
+    {slices:[{z0,z1,r}]} con anelli gia' in metri locali; ogni fetta e' un prisma, crescono in ordine di quota ('shaft' sotto
+    crown_z, 'crown' sopra; default 72% dell'altezza). Misure vere (setback, spalle, lanterna, antenna) invece dei gradoni di deco_tower."""
+    import os
+    B = Builder(ctx)
+    fn = ctx.g('file')
+    if not fn: return deco_tower(ctx)   # senza profilo: gradoni generici
+    path = fn if os.path.isabs(fn) else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', fn)
+    d = json.load(open(path)); H = float(d['height_m']); cz = float(ctx.g('crown_z', 0.72 * H))
+    c, tc = ctx.g('c', 'limestone'), ctx.g('top_c', 'concrete')
+    sl = sorted(d['slices'], key=lambda q: (q['z0'], -len(q['r'])))
+    last = max(q['z1'] for q in sl)
+    for q in sl:
+        grp = 'crown' if q['z0'] >= cz else 'shaft'
+        B.prism(q['r'], q['z0'], q['z1'], ctx.g('crown_c', 'steel') if q['z0'] > 0.9 * H else c, A_WIN if q['z0'] < 0.9 * H else A_STONE,
+                0.02 + 0.96 * q['z1'] / last, grp, top=tc, simp=0.05)
+    return B
+
+
 @preset('deco_tower', 'art_deco')
 def deco_tower(ctx):
     """Grattacielo art deco a gradoni (Empire State, Chrysler...): tiers [[z_fine, kx, ky]] = quote (m) e scala lungo u/v

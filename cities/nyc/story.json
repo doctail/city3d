@@ -10369,15 +10369,14 @@
   },
   {
    "name": "Empire State Building",
-   "kind": "deco_tower",
+   "kind": "profile_stack",
    "at": [
     40.7484,
     -73.9857
    ],
    "footprint": "auto",
    "params": {
-    "h": 381,
-    "mast_h": 62,
+    "file": "cities/nyc/models/esb_profile.json",
     "c": "limestone"
    },
    "phases": [
@@ -10401,7 +10400,7 @@
     "S45"
    ],
    "conf": "high",
-   "note": "construction 17 March 1930, opened 1 May 1931 (S45); roof 381 m, antenna to 443 m [Likely, not read] | 11 dic: preset deco_tower (gradoni 26/84/113/268/300/320/345/365/381 m, scale u/v approssimate [Likely]); fasi: struttura da marzo a fine 1930, coronamento fino all'apertura [Guessing sul taglio]",
+   "note": "construction 17 March 1930, opened 1 May 1931 (S45); roof 381 m, antenna to 443 m [Likely, not read] | 11 dic: sagoma dal modello 3D pubblico NYC OTI (BIN 1015862, 148 fette da 3 m, altezza 443,7 m con antenna) via tools/nyc3d_profile.py; fasi: struttura da marzo a fine 1930, coronamento fino all'apertura [Guessing sul taglio]",
    "label_name": "Empire State Building"
   },
   {
