@@ -13,7 +13,7 @@ Primo punto: **non si puo' dare il GO oggi**. Dalla LISTA OBBLIGATORIA mancano 3
 1. Decisioni in Nodum attive nella config del pod: DA FARE (navi, alberi 1/3 gia' in `city_nyc.json`; `lm_year` e' nello schedule, non in config).
 2. Foglio fotogrammi veri per epoca, 0 edifici in acqua: DA FARE sullo schedule orbita (finora solo frame locali 360x640 su ESB).
 3. Il proprietario vede 5-6 fotogrammi (antico e moderno) e dice ok: DA FARE.
-4. Costo con base misurata: **NON misurato sul pod**. Locale: 5,5 s/fotogramma a 400x720, 8-12 campioni; il pod 1920x1080 non e' misurato. Fotogrammi = 860 s x 25 = 21.500 (contro 13.305 del live) [Certain]. Non scrivo ore/euro finche' non c'e' una base.
+4. Costo con base misurata: **NON misurato sul pod**. Locale: 5,5 s/fotogramma a 400x720, 8-12 campioni; il pod 1920x1080 non e' misurato. Fotogrammi = 860 s x 24 = 20.640 (contro 13.305 del live) [Certain]. Non scrivo ore/euro finche' non c'e' una base.
 5. Commit su main + diff-check aggiornato: DA FARE. `main` non contiene ancora nulla di questo lavoro (non unito: sono prove, non una consegna).
 
 ## Blocchi obbligatori (da compilare con l'hash finale)
@@ -24,4 +24,4 @@ Primo punto: **non si puo' dare il GO oggi**. Dalla LISTA OBBLIGATORIA mancano 3
 - Tutti i frame in UN processo (scena 30 min pagata una volta); Short dei monumenti dallo stesso render via crop/taglio, non nuovi render.
 
 ## Messaggio per il pod
-Da copiare da `cities/nyc/delivery/GO_POD.md` (blocco GPU/banner/avanzamento) cambiando: hash, `schedule_nyc.json` con quello di `cities/nyc/orbit/out/`, numero fotogrammi 21.500 (notte dal 18.500), i controlli del banner.
+Da copiare da `cities/nyc/delivery/GO_POD.md` (blocco GPU/banner/avanzamento) cambiando: hash, `schedule_nyc.json` con quello di `cities/nyc/orbit/out/`, numero fotogrammi 20.640 (notte dal 17.760), i controlli del banner.
