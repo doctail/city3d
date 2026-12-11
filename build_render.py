@@ -95,6 +95,12 @@ def city_mat():
     _al0 = ca.outputs['Alpha']; deco = mm('MULTIPLY', mm('GREATER_THAN', _al0, 0.77), None, mm('LESS_THAN', _al0, 0.83))
     ndeco = M('SUBTRACT'); ndeco.inputs[0].default_value = 1.0; L(deco, ndeco.inputs[1])
     muD = mm('MULTIPLY', mm('GREATER_THAN', fu, 0.31), None, mm('LESS_THAN', fu, 0.67)); mzD = mm('MULTIPLY', mm('GREATER_THAN', fz, 0.02), None, mm('LESS_THAN', fz, 0.95))
+    _hi = mm('GREATER_THAN', sp.outputs['Z'], float(ST.get('deco_arch_z', 330.0)))   # lanterna: finestre ad arco (ellisse sopra un rettangolo)
+    _ex = mm('DIVIDE', mm('SUBTRACT', fu, 0.49), 0.19); _ey = mm('DIVIDE', mm('SUBTRACT', fz, 0.55), 0.40)
+    _ell = mm('LESS_THAN', mm('ADD', mm('MULTIPLY', _ex, None, _ex), None, mm('MULTIPLY', _ey, None, _ey)), 1.0)
+    _low = mm('MULTIPLY', muD, None, mm('MULTIPLY', mm('GREATER_THAN', fz, 0.02), None, mm('LESS_THAN', fz, 0.55)))
+    _arch = mm('MAXIMUM', _ell, None, _low); nhi = M('SUBTRACT'); nhi.inputs[0].default_value = 1.0; L(_hi, nhi.inputs[1])
+    muD = mm('ADD', mm('MULTIPLY', muD, None, nhi.outputs[0]), None, mm('MULTIPLY', _arch, None, _hi)); mzD = mm('ADD', mm('MULTIPLY', mzD, None, nhi.outputs[0]), None, _hi)
     mu = mm('ADD', mm('MULTIPLY', mu, None, ndeco.outputs[0]), None, mm('MULTIPLY', muD, None, deco)); mz = mm('ADD', mm('MULTIPLY', mz, None, ndeco.outputs[0]), None, mm('MULTIPLY', mzD, None, deco))
     up = mm('GREATER_THAN', sp.outputs['Z'], 3.2)
     win = mm('MULTIPLY', mm('MULTIPLY', mu, None, mz), None, mm('MULTIPLY', wall, None, up))
@@ -108,6 +114,15 @@ def city_mat():
     cs = N.new('ShaderNodeMix'); cs.data_type = 'RGBA'; L(mm('MULTIPLY', _sh, 0.22), cs.inputs['Factor']); L(c1.outputs[2], cs.inputs[6]); cs.inputs[7].default_value = (0.10, 0.09, 0.08, 1)
     _sp = mm('MULTIPLY', mm('ADD', mm('LESS_THAN', fz, 0.02), None, mm('GREATER_THAN', fz, 0.95)), None, mm('MULTIPLY', deco, None, wall))
     cp = N.new('ShaderNodeMix'); cp.data_type = 'RGBA'; L(mm('MULTIPLY', _sp, 0.35), cp.inputs['Factor']); L(cs.outputs[2], cp.inputs[6]); cp.inputs[7].default_value = (0.66, 0.67, 0.66, 1)
+    def SS(v, a_, b_):   # smoothstep 0..1 tra a_ e b_
+        r_ = N.new('ShaderNodeMapRange'); r_.interpolation_type = 'SMOOTHSTEP'; r_.clamp = True
+        L(v, r_.inputs['Value']); r_.inputs['From Min'].default_value = a_; r_.inputs['From Max'].default_value = b_; r_.inputs['To Min'].default_value = 0.0; r_.inputs['To Max'].default_value = 1.0; return r_.outputs[0]
+    _du = mm('ABSOLUTE', mm('SUBTRACT', fu, 0.49))
+    _inu = M('SUBTRACT'); _inu.inputs[0].default_value = 1.0; L(SS(_du, 0.15, 0.22), _inu.inputs[1])
+    _zt = M('SUBTRACT'); _zt.inputs[0].default_value = 1.0; L(SS(fz, 0.90, 0.97), _zt.inputs[1])
+    _recess = mm('MULTIPLY', mm('MULTIPLY', _inu.outputs[0], None, mm('MULTIPLY', SS(fz, 0.0, 0.06), None, _zt.outputs[0])), None, mm('MULTIPLY', deco, None, wall))
+    _hgt = mm('MULTIPLY', _recess, -1.0)
+    bump = N.new('ShaderNodeBump'); bump.inputs['Strength'].default_value = 1.0; bump.inputs['Distance'].default_value = float(ST.get('deco_relief_m', 0.45)); L(_hgt, bump.inputs['Height']); L(bump.outputs['Normal'], b.inputs['Normal'])
     c2 = N.new('ShaderNodeMix'); c2.data_type = 'RGBA'; L(mm('MULTIPLY', band, None, glass), c2.inputs['Factor']); L(cp.outputs[2], c2.inputs[6]); c2.inputs[7].default_value = (0.55, 0.57, 0.58, 1)
     L(c2.outputs[2], b.inputs['Base Color'])
     if NIGHT:   # finestre accese a caso (una per cella finestra), toni caldi; vetrate dei grattacieli piu' rade

@@ -959,6 +959,13 @@ def profile_stack(ctx):
     c, tc = ctx.g('c', 'limestone'), ctx.g('top_c', 'concrete')
     sl = sorted(d['slices'], key=lambda q: (q['z0'], -len(q['r'])))
     last = max(q['z1'] for q in sl)
+    areas = {}
+    for q in sl: areas.setdefault(q['z0'], []).append(Polygon(q['r']).area)
+    zs = sorted(areas)
+    for q in sl:   # cornice (parapetto sporgente) dove la sezione si restringe sopra la fetta
+        i = zs.index(q['z0']); nxt = sum(areas[zs[i + 1]]) if i + 1 < len(zs) else None
+        if nxt is not None and nxt < 0.93 * sum(areas[q['z0']]) and q['z1'] < 0.97 * H and q['z1'] - q['z0'] > 0.5:
+            B.prism(Polygon(q['r']).buffer(float(ctx.g('cornice_out', 0.6)), join_style=2), q['z1'] - 1.1, q['z1'], ctx.g('cornice_c', 'concrete'), A_STONE, 0.02 + 0.96 * q['z1'] / last, 'crown' if q['z0'] >= cz else 'shaft', simp=0.05)
     for q in sl:
         grp = 'crown' if q['z0'] >= cz else 'shaft'
         B.prism(q['r'], q['z0'], q['z1'], ctx.g('crown_c', 'steel') if q['z0'] > 0.97 * H else c, A_DECO if q['z0'] < 0.97 * H else A_STONE,
