@@ -16,6 +16,6 @@ $PY -m kit.hist_kit build nyc $D && PY=$PY sh cities/nyc/qa/fix/restore_after_bu
 SCH=cities/nyc/shorts/esb/schedule_esb_short.json
 rm -rf out/short_esb
 step "render 1056 fotogrammi 1080x1920 (un processo)"
-nohup $PY build_render.py -- $D out/short_esb --frames 1 1056 --res 1080 1920 --samples ${SAMPLES:-24} --device $DEV --schedule $SCH --city city_nyc.json --crop -2400 -3200 2300 1100 > full.log 2>&1 &
+nohup $PY build_render.py -- $D out/short_esb --frames 1 1056 --res 1080 1920 --samples ${SAMPLES:-12} --device $DEV --schedule $SCH --city city_nyc.json --crop -2400 -3200 2300 1100 > full.log 2>&1 &
 sleep 5
 pgrep -f "build_render.py -- $D out/short_esb" >/dev/null && echo "lanciato" || { echo "ERRORE: non partito"; tail -5 full.log; exit 4; }
