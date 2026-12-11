@@ -34,3 +34,10 @@ Numeri misurati da `cities/nyc/story.json` e `regia.txt` [Certain]; il resto e' 
 2. Se regge: `orbit_high` + anno locale nel kit, QA di regia.
 3. Poi Long NYC v2 e primo lotto di Short.
 4. Dopo NYC, stessa regia per le citta' europee (Parigi ha gia' le fasi di Notre-Dame).
+
+## Stato 11/12/2026 sera: monumenti da modello 3D pubblico (Empire State fatto)
+- Fonte: modello 3D NYC OTI 2014 (NYC Open Data `tnru-abg2`, CityGML `DA_WISE_GML.zip`, 20 aree; l'area 12 = Manhattan centrale: Empire State, Chrysler, One WTC, Grand Central, Flatiron, Woolworth). Edifici demoliti prima del 2014 (Penn Station, Twin Towers, Yankee 1923) NON ci sono.
+- Procedura per ogni monumento (minuti): `tools/citygml_extract.py` (estrae l'area da un GML via lettura a range) -> `tools/nyc3d_profile.py` (fette da 3 m in metri locali) -> `cities/nyc/models/<nome>_profile.json` -> story `kind: profile_stack`, `params.file`.
+- Facciata: `build_render.city_mat` riconosce alpha 0.8 (`A_DECO`) = colonne di finestre strette tra pilastri, ombra sui pilastri, marcapiani. Vale per tutti i grattacieli art deco (Chrysler, ecc.). Solo alpha 0.8: le altre citta' non cambiano.
+- Misurato in locale (CPU, 540x960, 12 campioni): ~10 s a fotogramma con facciata nuova; ~2-5 min di setup scena.
+- Da fare: anno separato del monumento, camera alta rotante, estrazione Chrysler/One WTC/Grand Central/Flatiron/Woolworth, modelli a parte per i demoliti.

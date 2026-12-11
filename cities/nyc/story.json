@@ -10377,7 +10377,7 @@
    "footprint": "auto",
    "params": {
     "file": "cities/nyc/models/esb_profile.json",
-    "c": "limestone"
+    "c": "limestone_ny"
    },
    "phases": [
     {

@@ -30,7 +30,7 @@ except ImportError:   # eseguito come file
 
 # ------------------------------------------------------------------ palette
 PAL = {
-    'stone': '#ddd0b2', 'stone2': '#cbbd9e', 'limestone': '#e8d9b4', 'sand': '#e3c99a', 'granite': '#b9b4ab',
+    'stone': '#ddd0b2', 'stone2': '#cbbd9e', 'limestone': '#e8d9b4', 'limestone_ny': '#d9d3c1', 'sand': '#e3c99a', 'granite': '#b9b4ab',
     'brick': '#b9573a', 'brick2': '#9c4530', 'plaster': '#f0e4c8', 'ochre': '#e4b55a', 'cream': '#f3e9d2',
     'white': '#f4f2ea', 'calatrava': '#f6f6f2', 'concrete': '#cfccc4',
     'tile': '#c0583a', 'terracotta': '#c86c45', 'slate': '#59606b', 'lead': '#7d8590', 'copper': '#5fa08a',
@@ -40,6 +40,7 @@ PAL = {
     'water': '#4aa3c4', 'seat': '#c0392b',
 }
 A_STONE, A_WIN, A_GLASS = 0.05, 1.0, 0.5
+A_DECO = 0.8   # facciata art deco (colonne di finestre + pilastri): codice letto da build_render.city_mat
 STYLE_ROOF = {'mediterranean': {'roof': 'terracotta', 'dome': 'bluetile', 'spire': 'stone'},
               'nordic': {'roof': 'copper', 'dome': 'copper', 'spire': 'copper'},
               'central': {'roof': 'slate', 'dome': 'lead', 'spire': 'slate'},
@@ -960,7 +961,7 @@ def profile_stack(ctx):
     last = max(q['z1'] for q in sl)
     for q in sl:
         grp = 'crown' if q['z0'] >= cz else 'shaft'
-        B.prism(q['r'], q['z0'], q['z1'], ctx.g('crown_c', 'steel') if q['z0'] > 0.9 * H else c, A_WIN if q['z0'] < 0.9 * H else A_STONE,
+        B.prism(q['r'], q['z0'], q['z1'], ctx.g('crown_c', 'steel') if q['z0'] > 0.97 * H else c, A_DECO if q['z0'] < 0.97 * H else A_STONE,
                 0.02 + 0.96 * q['z1'] / last, grp, top=tc, simp=0.05)
     return B
 
