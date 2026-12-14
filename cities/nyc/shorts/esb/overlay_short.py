@@ -14,7 +14,16 @@ music = sys.argv[3] if len(sys.argv) > 3 else None
 W, H = [int(x) for x in subprocess.check_output(
     ['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0:s=x',base]).decode().strip().split('x')]
 k = W / 1080.0
-def F(n, sz): return ImageFont.truetype(FD + n + '.otf', max(8, int(sz * k)))
+def F(n, sz):
+    bold = any(x in n for x in ('Bold', 'Black'))
+    cand = [FD + n + '.otf',
+            r'C:\Windows\Fonts\segoeuib.ttf' if bold else r'C:\Windows\Fonts\segoeui.ttf',
+            r'C:\Windows\Fonts\arialbd.ttf' if bold else r'C:\Windows\Fonts\arial.ttf',
+            '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf' if bold else '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf']
+    for c in cand:
+        try: return ImageFont.truetype(c, max(8, int(sz * k)))
+        except OSError: pass
+    return ImageFont.load_default()
 fT, fS, fD, fY, fE, fE2 = F('Inter-ExtraBold', 82), F('Inter-Medium', 40), F('Inter-Bold', 120), F('Inter-Medium', 44), F('Inter-ExtraBold', 96), F('Inter-Medium', 42)
 def ramp(t, a, b): return max(0.0, min(1.0, (t - a) / (b - a)))
 def txt(d, xy, s, f, a, fill=(255,255,255)):
