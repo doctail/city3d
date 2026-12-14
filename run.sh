@@ -12,7 +12,7 @@ nvidia-smi --query-gpu=name,memory.total --format=csv,noheader || true
 step "2/5 Blender (bpy) in Python 3.13"
 pip install -q uv
 [ -x /workspace/bl/bin/python ] || uv venv -q -p 3.13 /workspace/bl
-uv pip install -q -p /workspace/bl/bin/python bpy==5.2.2 shapely requests pyshp pyproj scipy
+uv pip install -q -p /workspace/bl/bin/python bpy==${BPYV:-5.2.2} shapely requests pyshp pyproj scipy
 PY=/workspace/bl/bin/python
 
 cd /workspace/city3d
@@ -24,7 +24,7 @@ if [ "$CITY" = "nyc" ] && [ ! -f cities/nyc/story.json ]; then   # 20 nov: NYC o
   [ -f data/land_v3.ok ] || $PY fetch_nyc.py data --land-only
   $PY hist_nyc.py data
 else
-  D=data_$CITY; SCHED=schedule_$CITY.json; CARGS="--city city_$CITY.json"
+  D=data_$CITY; SCHED=${SCHED_OVR:-schedule_$CITY.json}; CARGS="--city city_$CITY.json"
   step "3/5 dati $CITY"
   mkdir -p $D
   if [ -d data_${CITY}_src ]; then for g in data_${CITY}_src/*.gz; do b=$(basename $g .gz); [ -s $D/$b ] || gunzip -c $g > $D/$b; done; echo ok > $D/land_v3.ok; fi   # dati gia' preparati in chat
@@ -186,13 +186,25 @@ if [ "$MODE" = "full" ]; then
       PRUNE=1 $PY build_render.py -- $D out/full --frames $S0 $S1 --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
       S0=$(( S1 + 1 )); done
   else
+  if [ -n "${SPARSE:-}" ]; then   # 14 dic: render rado (tools/render_sparse.py), gli altri fotogrammi si ricostruiscono dopo
+    $PY tools/render_sparse.py subset $SPARSE out/plan_day.json 1 $LASTD
+    $PY build_render.py -- $D out/full_r --frames 1 $LASTD --only $($PY tools/render_sparse.py only out/plan_day.json) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+    $PY tools/render_sparse.py fill out/plan_day.json out/full_r out/full --jobs ${FILLJOBS:-4} || { echo "ERRORE: ricostruzione giorno fallita"; exit 5; }
+  else
   $PY build_render.py -- $D out/full --frames 1 $LASTD --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS ${STOP_AVG:+--stop-avg $STOP_AVG --stop-every ${STOP_EVERY:-500}} 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+  fi
   fi
   # 30 ott: se il giorno si e' fermato (STOP o errore) non si passa alla notte ne' al montaggio di un video incompleto
   ND=$(ls out/full/*.jpg 2>/dev/null | wc -l); [ "$ND" -lt "$LASTD" ] && { echo "GIORNO INCOMPLETO: $ND/$LASTD fotogrammi. Rilancia lo stesso comando (riprende da qui) e manda in chat la riga STOP."; exit 3; }
   if [ "$NT" -gt 0 ]; then
     step "4b/5 NOTTE (fotogrammi $(( NT + 120 ))-$NF)"; mkdir -p out/night; find out/night -name "*.jpg" -size 0 -delete
+    if [ -n "${SPARSE:-}" ]; then
+      $PY tools/render_sparse.py subset $SPARSE out/plan_night.json $(( NT + 120 )) $NF
+      $PY build_render.py -- $D out/night_r --night --frames $(( NT + 120 )) $NF --only $($PY tools/render_sparse.py only out/plan_night.json) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED_N $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+      $PY tools/render_sparse.py fill out/plan_night.json out/night_r out/night --jobs ${FILLJOBS:-4} || { echo "ERRORE: ricostruzione notte fallita"; exit 5; }
+    else
     $PY build_render.py -- $D out/night --night --frames $(( NT + 120 )) $NF --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED_N $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+    fi
   fi
   step "5/5 video"
   bash pack.sh out/full   # eventuali png di vecchie partenze -> jpg
@@ -202,7 +214,7 @@ if [ "$MODE" = "full" ]; then
   else
     ffmpeg -loglevel error -y -framerate 24 -i out/full/$PAT.jpg -c:v libx264 -preset ${PRESET:-medium} -crf 18 -pix_fmt yuv420p out/${CITY}_full.mp4
   fi
-  cp out/full/years.json out/years.json
+  cp $( [ -n "${SPARSE:-}" ] && echo out/full_r || echo out/full )/years.json out/years.json
   ls -lh out/${CITY}_full.mp4
   [ "${LIGHT:-0}" = "1" ] && { step "5b/5 versione leggera per la chat"; light out/${CITY}_full.mp4 out/${CITY}_light.mp4; }   # 12 nov: solo su richiesta (LIGHT=1)
   [ "${NOCOVER:-0}" = "1" ] || { step "5c/5 copertina"; cover; }

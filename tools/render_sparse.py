@@ -93,6 +93,12 @@ if __name__ == '__main__':
         full = parse_ranges(a[a.index('--full') + 1:]) if '--full' in a else None
         if full: full = [r for r in full]
         plan(a[1], a[2], step, full, pad)
+    elif a[0] == 'subset':   # subset piano.json out.json lo hi -> solo i fotogrammi renderizzati tra lo e hi (inclusi); aggiunge gli estremi
+        P = json.load(open(a[1])); lo, hi = int(a[3]), int(a[4])
+        R = [f for f in P['render'] if lo <= f <= hi]
+        for e in (lo, hi):
+            if e not in R: R.append(e)
+        P['render'] = sorted(R); json.dump(P, open(a[2], 'w')); print(f'subset {lo}-{hi}: {len(R)} fotogrammi da renderizzare')
     elif a[0] == 'only':
         print(','.join(map(str, json.load(open(a[1]))['render'])))
     elif a[0] == 'fill':
