@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Overlay Short ESB: titolo, data di costruzione, barra, scheda finale.
-uso: python3 overlay_short.py BASE.mp4 OUT.mp4   (scala da sola alla risoluzione di BASE)"""
+uso: python3 overlay_short.py BASE.mp4 OUT.mp4 [MUSICA.mp3]   (scala da sola alla risoluzione di BASE)"""
 import sys, json, subprocess, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -10,6 +10,7 @@ DUR, FPS = S['duration'], 24
 FD = '/usr/share/fonts/opentype/inter/'
 MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC']
 base, out = sys.argv[1], sys.argv[2]
+music = sys.argv[3] if len(sys.argv) > 3 else None
 W, H = [int(x) for x in subprocess.check_output(
     ['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0:s=x',base]).decode().strip().split('x')]
 k = W / 1080.0
@@ -47,8 +48,13 @@ def frame(i):
         txt(d, (W/2, 1470*k), 'Next: Chrysler Building', fE2, ea * 0.9)
     return im
 dur_n = int(DUR * FPS)
-cmd = ['ffmpeg','-loglevel','error','-y','-i',base,'-f','rawvideo','-pix_fmt','rgba','-s','%dx%d' % (W,H),'-r',str(FPS),'-i','-',
-       '-filter_complex','[0][1]overlay=format=auto,format=yuv420p','-c:v','libx264','-crf','16','-preset','medium','-an' if False else '-c:a','copy','-shortest',out]
+cmd = ['ffmpeg','-loglevel','error','-y','-i',base,'-f','rawvideo','-pix_fmt','rgba','-s','%dx%d' % (W,H),'-r',str(FPS),'-i','-']
+if music:
+    cmd += ['-i', music]
+cmd += ['-filter_complex', '[0][1]overlay=format=auto,format=yuv420p[v]' + (
+        ';[2:a]atrim=0:%g,loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=in:d=1,afade=t=out:st=%g:d=3[a]' % (DUR, DUR - 3) if music else ''),
+        '-map', '[v]'] + (['-map', '[a]', '-c:a', 'aac', '-b:a', '192k'] if music else []) + \
+       ['-c:v','libx264','-crf','16','-preset','medium','-t',str(DUR),out]
 p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 for i in range(dur_n):
     p.stdin.write(frame(i).tobytes())
