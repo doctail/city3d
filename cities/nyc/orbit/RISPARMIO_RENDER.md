@@ -16,3 +16,8 @@ Piano NYC (hover 8 s, 700 s, notte 590): 16.800 fotogrammi, da renderizzare 8.73
 
 ## Misura sul pod (14/12/2026, Short ESB, 1080x1920, 12 campioni, crop 4,7x4,3 km)
 Primi 132 fotogrammi: 1,9-2,4 s a fotogramma (media ~2,1), ~27 fotogrammi/min. Short finito in ~37 min di render. Base per il Long: 2,1 s a 12 campioni su questa scena; il Long live (citta' intera, 8 campioni) e' dato a ~1,35 s dal proprietario.
+
+## Misura reale Long orbita (14/12/2026, dato del proprietario)
+- Pod: 7.116 fotogrammi veri su 16.800 (render rado step 4), 8 campioni, 1920x1080: **5 h 30 totali** (stima fatta: 3,5-5 h, sbagliata per difetto). Include 2 scene (giorno e notte) e la ricostruzione sul pod.
+- Divisione per fase non misurata (pod spento prima di leggere `full.log`). Leve per il prossimo: step 6 al posto di 4, ricostruzione fuori dal pod, meno campioni.
+- Primo lancio fallito (piano/schedule in cartella ignorata da git): corretto in 777a426, nessun render perso.
