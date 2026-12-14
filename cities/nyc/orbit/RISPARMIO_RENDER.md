@@ -13,3 +13,6 @@ Costo per fotogramma (CPU locale, non pod): 3 campioni 4,9 s, 6 campioni 6,1 s, 
 Ricostruzione: ~43 s per 5 s di video a 1080x1920 su 1 CPU occupata; parallelizzabile a pezzi.
 
 Piano NYC (hover 8 s, 700 s, notte 590): 16.800 fotogrammi, da renderizzare 8.735 (52%: zoom + primi 20 s + coda dal 590 + 1 ogni 4). A 1,35 s/fotogramma: ~3,3 h + 0,5 h preparazione = ~3,8 h contro ~6,8 h senza. Stesso risparmio sui soldi (~45%). Coda e rewind restano completi perche' crescita rapida non misurata: se regge a 1 su 4, scende a ~35-40%.
+
+## Misura sul pod (14/12/2026, Short ESB, 1080x1920, 12 campioni, crop 4,7x4,3 km)
+Primi 132 fotogrammi: 1,9-2,4 s a fotogramma (media ~2,1), ~27 fotogrammi/min. Short finito in ~37 min di render. Base per il Long: 2,1 s a 12 campioni su questa scena; il Long live (citta' intera, 8 campioni) e' dato a ~1,35 s dal proprietario.
