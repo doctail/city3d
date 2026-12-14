@@ -10,7 +10,14 @@ DUR, FPS = S['duration'], 24
 FD = '/usr/share/fonts/opentype/inter/'
 MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC']
 base, out = sys.argv[1], sys.argv[2]
+import glob
 music = sys.argv[3] if len(sys.argv) > 3 else None
+if not music or not os.path.exists(music):   # cerca da solo il file Waking nella cartella
+    f = [x for x in glob.glob('*.mp3') + glob.glob(os.path.join(HERE, '*.mp3')) if 'waking' in x.lower()]
+    if f: music = f[0]
+    else: sys.exit('ERRORE: musica non trovata. Metti il file mp3 Waking... nella stessa cartella.')
+print('musica:', music)
+if not os.path.exists(base): sys.exit('ERRORE: video non trovato: ' + base)
 W, H = [int(x) for x in subprocess.check_output(
     ['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0:s=x',base]).decode().strip().split('x')]
 k = W / 1080.0
