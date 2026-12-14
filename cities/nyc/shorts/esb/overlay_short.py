@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Overlay Short ESB: titolo, data di costruzione, barra, scheda finale.
+uso: python3 overlay_short.py BASE.mp4 OUT.mp4   (scala da sola alla risoluzione di BASE)"""
+import sys, json, subprocess, os
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+HERE = os.path.dirname(os.path.abspath(__file__))
+S = json.load(open(os.path.join(HERE, 'schedule_esb_short.json')))
+T0, T1, NAME, Y0, Y1 = S['lm_year'][0]
+DUR, FPS = S['duration'], 24
+FD = '/usr/share/fonts/opentype/inter/'
+MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC']
+base, out = sys.argv[1], sys.argv[2]
+W, H = [int(x) for x in subprocess.check_output(
+    ['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0:s=x',base]).decode().strip().split('x')]
+k = W / 1080.0
+def F(n, sz): return ImageFont.truetype(FD + n + '.otf', max(8, int(sz * k)))
+fT, fS, fD, fY, fE, fE2 = F('Inter-ExtraBold', 82), F('Inter-Medium', 40), F('Inter-Bold', 120), F('Inter-Medium', 44), F('Inter-ExtraBold', 96), F('Inter-Medium', 42)
+def ramp(t, a, b): return max(0.0, min(1.0, (t - a) / (b - a)))
+def txt(d, xy, s, f, a, fill=(255,255,255)):
+    d.text(xy, s, font=f, fill=fill + (int(255 * a),), anchor='ma', stroke_width=max(1, int(3 * k)), stroke_fill=(0,0,0,int(150 * a)))
+def frame(i):
+    t = i / FPS
+    im = Image.new('RGBA', (W, H), (0,0,0,0)); d = ImageDraw.Draw(im)
+    # sfumatura alta e bassa per leggibilita'
+    g = Image.new('RGBA', (W, H), (0,0,0,0)); gd = ImageDraw.Draw(g)
+    ta = min(ramp(t, 0.3, 1.2), 1 - ramp(t, 7.5, 8.5))
+    for y in range(int(430 * k)):
+        gd.line([(0, y), (W, y)], fill=(0,0,0,int(120 * ta * (1 - y / (430 * k)))))
+    da = ramp(t, 2.0, 3.0) * (1 - ramp(t, 40.0, 40.8))
+    for y in range(int(520 * k)):
+        gd.line([(0, H - y), (W, H - y)], fill=(0,0,0,int(110 * da * (1 - y / (520 * k)))))
+    im = Image.alpha_composite(im, g); d = ImageDraw.Draw(im)
+    if ta > 0:
+        txt(d, (W/2, 150*k + (1-ta)*-20*k), 'EMPIRE STATE BUILDING', fT, ta)
+        txt(d, (W/2, 255*k), 'NEW YORK CITY', fS, ta * 0.9)
+    if da > 0:
+        p = ramp(t, T0, T1); y = Y0 + (Y1 - Y0) * p
+        m = min(11, int((y % 1) * 12))
+        txt(d, (W/2, 1330*k), '%s %d' % (MON[m], int(y)), fD, da)
+        txt(d, (W/2, 1480*k), 'MONTH %d OF %d' % (round(p * 14) + 0 if p > 0 else 0, 14) if False else 'BUILT IN 410 DAYS', fY, da * 0.85)
+        bx0, bx1, by = 150*k, W - 150*k, 1570*k
+        d.rounded_rectangle([bx0, by, bx1, by + 10*k], radius=5*k, fill=(255,255,255,int(70*da)))
+        d.rounded_rectangle([bx0, by, bx0 + (bx1-bx0)*p, by + 10*k], radius=5*k, fill=(255,196,87,int(255*da)))
+    ea = ramp(t, 41.0, 42.0)
+    if ea > 0:
+        txt(d, (W/2, 1330*k), 'TIMELAPSE CITIES', fE, ea)
+        txt(d, (W/2, 1470*k), 'Next: Chrysler Building', fE2, ea * 0.9)
+    return im
+dur_n = int(DUR * FPS)
+cmd = ['ffmpeg','-loglevel','error','-y','-i',base,'-f','rawvideo','-pix_fmt','rgba','-s','%dx%d' % (W,H),'-r',str(FPS),'-i','-',
+       '-filter_complex','[0][1]overlay=format=auto,format=yuv420p','-c:v','libx264','-crf','16','-preset','medium','-an' if False else '-c:a','copy','-shortest',out]
+p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+for i in range(dur_n):
+    p.stdin.write(frame(i).tobytes())
+p.stdin.close(); p.wait(); print('ok', out)
