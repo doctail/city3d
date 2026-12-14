@@ -15,7 +15,7 @@ CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); e
 cd city3d && git fetch -q origin claude/wonderful-goodall-kk1b22 && git checkout -q fa83a04 || { echo "STOP: commit fa83a04 non trovato"; exit 3; }
 git log -1 --oneline
 rm -rf out/full out/full_r out/night out/night_r out/mix 2>/dev/null
-nohup env CITY=nyc NOCOVER=1 BPYV=5.3.1 SAMPLES=8 SPARSE=cities/nyc/orbit/out/piano.json SCHED_OVR=cities/nyc/orbit/out/schedule_nyc.json bash run.sh full > /workspace/city3d/full.log 2>&1 &
+nohup env CITY=nyc NOCOVER=1 BPYV=5.3.1 SAMPLES=8 SPARSE=cities/nyc/orbit/long/piano.json SCHED_OVR=cities/nyc/orbit/long/schedule_long.json bash run.sh full > /workspace/city3d/full.log 2>&1 &
 sleep 10
 pgrep -f "run.sh full" >/dev/null && echo "lanciato" || { echo "ERRORE: non partito"; tail -5 /workspace/city3d/full.log; exit 4; }
 EOF
