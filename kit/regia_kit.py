@@ -927,8 +927,13 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     elif orbit:
         # camera alta e semi-fissa: giro costante attorno al centro della citta' (quota costante); sulle soste con monumento zoom esponenziale (d geometrica) dentro e fuori
         deg_s = float(OZ.get('deg_s', 0.9)); H = float(OZ.get('alt', 1400.0)); el_o = float(OZ.get('el', 38.0)); d_o = H / math.sin(math.radians(el_o))
-        C = (fx_, fy_, 0.0); azo = lambda t: az_def + deg_s * t
-        wps = [(t_, C, d_o, el_o, azo(t_), 35) for t_ in np.arange(0.0, DUR + 0.01, 4.0)]
+        C0 = (fx_, fy_, 0.0); azo = lambda t: az_def + deg_s * t
+        CP = OZ.get('c_path'); _ya = make_year_at(YEARS)   # centro del giro che segue la citta' che cresce: [[anno, x, y], ...] (altrimenti fisso sul fuoco)
+        def Cof(t):
+            if not CP: return C0
+            a, xs_, ys_ = [p[0] for p in CP], [p[1] for p in CP], [p[2] for p in CP]; y_ = _ya(t)
+            return (float(np.interp(y_, a, xs_)), float(np.interp(y_, a, ys_)), 0.0)
+        wps = [(t_, Cof(t_), d_o, el_o, azo(t_), 35) for t_ in np.arange(0.0, DUR + 0.01, 4.0)]
         def lerp3(a, b, u): return tuple(a[i] + (b[i] - a[i]) * u for i in range(3))
         for t0, t1, s in SOSTA_T:
             tg = s.get('_tg')
@@ -938,12 +943,12 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             wps = [w for w in wps if not (t0 - 0.5 <= w[0] <= t1 + 0.5)]
             for k in range(0, 7):   # zoom-in esponenziale: d = d_o * (d/d_o)^u, bersaglio e inclinazione con smoothstep
                 u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u
-                wps.append((tt, lerp3(C, T3, ue), d_o * (d / d_o) ** u, el_o + (el - el_o) * ue, azo(tt), 35))
+                wps.append((tt, lerp3(Cof(tt), T3, ue), d_o * (d / d_o) ** u, el_o + (el - el_o) * ue, azo(tt), 35))
             for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, el, azo(tt), 35))
             wps.append((t1 - ZOUT, T3, d, el, azo(t1 - ZOUT), 35))
             for k in range(1, 7):
                 u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u
-                wps.append((tt, lerp3(T3, C, ue), d * (d_o / d) ** u, el + (el_o - el) * ue, azo(tt), 35))
+                wps.append((tt, lerp3(T3, Cof(tt), ue), d * (d_o / d) ** u, el + (el_o - el) * ue, azo(tt), 35))
         cam = continuous_cam(wps, DUR)
     elif cont:
         wps = [(0.0, SHOTS[0][2], SHOTS[0][3], SHOTS[0][5], SHOTS[0][7], 35), (title_t + 0.5, (fx_, fy_, 10.0), 1800.0, 28, az_def + 9, 35)]
