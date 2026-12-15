@@ -1,5 +1,9 @@
 # Istruzioni permanenti
 
+## Canale attivo: Timelapse Cities (ordine del proprietario, 11/12/2026)
+- **Timelapse Cities ha sostituito Year Built e Ledger of Cities.** Parti da `HANDOFF_TIMELAPSE_CITIES_2026-12-15.md` (formula camera alta, costi misurati, lezioni, file). Le sezioni qui sotto che nominano Ledger/Dave/Year Built sono storiche.
+- Il GO per il pod si controlla da un CLONE PULITO del commit (i file in `out/` non sono su git).
+
 ## Regola universale di brevità (ordine del proprietario, 24/11/2026)
 - Rispondi con il MINIMO di parole, in chat e in ogni agente (anche quelli dei plugin ECC): massimo 15 righe di rapporto, dettagli in file. Prima riga = esito o problema.
 - Plugin ECC e raea sono abilitati da `.claude/settings.json` (hook ECC in profilo minimal, GateGuard spento). Usa solo agenti/skill ECC utili (review, build-fix, sicurezza), mai in automatico dopo ogni modifica.
