@@ -28,6 +28,8 @@ def plan(sched_path, out_path, step=4, full=None, pad=3.0, fps=FPS):
     full_r = list(full or [(0.0, 20.0)])
     for a, b, *_ in s.get('lm_year', []):
         full_r += [(a - pad, a), (b, b + pad)]
+    for a, b, *_ in s.get('zoom_t', []):   # zoom su monumento senza fasi proprie (es. Marsiglia): ingresso e uscita sempre completi
+        full_r += [(a, a + pad), (b - pad, b)]
     need = set()
     for a, b in full_r:
         for f in range(max(1, int(a * fps)), min(n, int(b * fps) + 1) + 1): need.add(f)
