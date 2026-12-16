@@ -10,9 +10,11 @@ def loc(la, lo): return [round((lo - LON0) * KX), round((la - LAT0) * KY)]
 # centro del giro: segue la citta' che cresce (Fourviere/Lugdunum -> Presqu'ile -> riva sinistra -> Part-Dieu)
 CP = [[-43, *loc(45.7622, 4.8226)], [1180, *loc(45.7620, 4.8290)], [1500, *loc(45.7640, 4.8330)], [1800, *loc(45.7640, 4.8350)],
       [1850, *loc(45.7635, 4.8330)], [1872, *loc(45.7625, 4.8285)], [1892, *loc(45.7625, 4.8285)], [1915, *loc(45.7620, 4.8380)], [1944, *loc(45.7612, 4.8375)], [1960, *loc(45.7610, 4.8440)], [1977, *loc(45.7610, 4.8480)], [2026, *loc(45.7590, 4.8490)]]
-OVR = {'camera': 'orbit_high', 'duration': 610, 'night_t': 560, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'dem': True, 'c_path': CP}}
+OVR = {'camera': 'orbit_high', 'duration': 600, 'night_t': 550, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'dem': True, 'c_path': CP}}
+# 16 dic (inizio piu' veloce, ordine del proprietario): opt-in kit. Prima dei 200 anni: cartelli/soste senza monumento piu' brevi, corse x2,5; nei primi 40 s giro piu' rapido e centro che scivola sul bersaglio di ogni scheda
+OVR['orbit']['early'] = {'until_t': 40.0, 'deg_s': 2.0, 'pan': 0.8, 'pull': 0.3}
 st = json.load(open('cities/lyon/story.json'))
-st['regia'].update(OVR); st['regia'].pop('drone', None); st['regia'].pop('max_duration', None); st['regia'].pop('lens', None); st['regia']['rmax'] = 30.0   # tetto anni/s: con 8 la corsa 177-1107 da sola dura 116 s
+st['regia'].update(OVR); st['regia'].pop('drone', None); st['regia'].pop('max_duration', None); st['regia'].pop('lens', None); st['regia']['early'] = {'until_year': 180, 'hold_scale': 0.8, 'hold_min': 4.2, 'rate_mul': 2.0, 'creep': 2.5}; st['regia']['rmax'] = 30.0   # tetto anni/s: con 8 la corsa 177-1107 da sola dura 116 s
 # --- retarget: le voci con monumento fanno zoom (3 s dentro, sosta con anno fermo, 3 s fuori); i doppioni consecutivi sullo stesso monumento perdono il bersaglio
 R, C = st['regia'], st['montaggio']['cards']
 def soste(y0, tgt, **kw):
@@ -37,8 +39,8 @@ card(1892, 'A tower on the hill', ['A metal tower, 86 m high, goes up on Fourvi�
 card(2008, 'A tower named Oxygen', ['The 115 m Tour Oxygène joins the Part-Dieu skyline around 2010.'], 'Tour Oxygène', src=('S48', 'S16'), conf='medium', lm_y0=2008, lm_y1=2010.5)
 card(2013.5, 'The tallest in Lyon', ['The Incity tower rises to 202 m with its tip, built 2013-15.'], 'Incity Tower', src=('S45', 'S16'), conf='medium', lm_y0=2013, lm_y1=2015.4)
 # riempire il vuoto 177-1107 (74 s senza scheda): tre voci senza monumento [date da S2, non riverificate: conf medium]
-card(197, 'Rome fights over Gaul', ['In AD 197 Septimius Severus defeats Clodius Albinus near Lugdunum.', 'The city is sacked in the aftermath.'], 'area:[45.7640,4.8330,800]', src=('S2',), conf='medium')
-card(534, 'Burgundians and Franks', ['Lyon, a Burgundian royal city, falls to the Franks in 534.', 'The old hill town shrinks toward the Saône.'], 'area:[45.7600,4.8270,600]', src=('S2',), conf='low')
+card(197, 'Rome fights over Gaul', ['In AD 197 Septimius Severus defeats Clodius Albinus near Lugdunum.', 'The city is sacked in the aftermath.'], 'area:[45.7640,4.8330,800]', src=('S2',), conf='medium', hold_s=6.5)
+card(534, 'Burgundians and Franks', ['Lyon, a Burgundian royal city, falls to the Franks in 534.', 'The old hill town shrinks toward the Saône.'], 'area:[45.7600,4.8270,600]', src=('S2',), conf='low', hold_s=6.5)
 card(843, 'A kingdom in the middle', ['The Treaty of Verdun in 843 places Lyon in the realm of Lothair.', 'It is not yet French.'], 'area:[45.7620,4.8300,700]', src=('S2',), conf='medium')
 card(-12, 'The Altar of the Three Gauls', ['In 12 BC the sixty Gallic tribes dedicate an altar to Rome and Augustus.', 'Lugdunum becomes the capital of the Gauls.'], 'area:[45.7707,4.8305,600]', src=('S2',), conf='medium')
 card(48, 'The emperor speaks', ['In AD 48 Claudius, born in Lugdunum, asks the Senate to admit Gallic nobles.', 'The speech survives on a bronze tablet found in Lyon.'], 'area:[45.7707,4.8305,600]', src=('S2',), conf='medium')

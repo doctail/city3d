@@ -40,9 +40,21 @@ CORRETTO: a -43 c'erano 28 edifici (hist: zone Fourviere/Rue Imperiale gia' in p
 ## Manca ancora prima di un GO
 Overlay/audio del nuovo schedule (years/eventi/labels/labs, subscribe_t), schede con date S2 non rilette (conf medium/low), guglie Saint-Nizier [Guessing], render notte non visto, Pont Pasteur (dato).
 
-## Diff-check file di render (md5 al commit f43c0d4, clone pulito verificato: POD PARITY 0 differenze, schedule identico)
-    4ab702b35903c7b03c7a975a3a08431c  build_render.py
-    aa377ff045b71028f826c2ac065be449  run.sh
-    c64463670f17ebde5472d0684569564a  kit/regia_kit.py
+## Diff-check file di render (md5 aggiornati 16/12 dopo il merge di main 7964bc5; clone pulito verificato, vedi sotto)
+    3b08c55a34e37f0cf1174ba437e61ffc  build_render.py   (dopo merge main 7964bc5 e commit early; prima 4ab702b3...)
+    eb8daaf47c71f57b1c8240421aeb7ce6  run.sh
+    d6da9e4c3936d04fc17ab93a6c7194a4  kit/regia_kit.py   (16/12 sera: opzioni early, dopo il commit f43c0d4)
     7f287763d032b8bce85e399bded07783  kit/hist_kit.py
-    cc7799b49976caaf3001b09e4ff24e66  tools/render_sparse.py
+    1b23fdf33fd39249671387e796c9b65b  tools/render_sparse.py
+
+## 5. Inizio piu' veloce (16/12/2026, ordine del proprietario) — SOSTITUISCE i numeri di durata/fotogrammi sopra
+Difetto confermato su Lione: nei primi 30 s (dopo il rewind) l'anno stava fermo il 90% del tempo (-43 -> -20), la camera si muoveva a 30 m/s (centro del giro fermo, bersaglio 3 m/s), nessuna scheda nuova per ~13 s a -43.
+Opzioni nuove nel kit, tutte opt-in e SPENTE di default (NYC rigenerato prima/dopo: schedule identici):
+- `regia.early {until_year, hold_scale, hold_min, rate_mul, creep}`: prima di until_year i cartelli/soste senza monumento sono piu' brevi (x0,8, min 4,2 s), le corse tra voci x2, e durante i cartelli l'anno scorre piano (creep 2,5 anni/s, mai oltre la voce dopo).
+- `orbit.early {until_t, deg_s, pan, pull}`: nei primi 40 s giro piu' rapido (2,0 gradi/s invece di 0,9) e centro che scivola sul bersaglio di ogni scheda senza monumento (pan 0,8; quota -30%).
+Lione: until_year 180, scale 0,8, min 4,2, mul 2, creep 2,5; orbit.early until_t 40, deg 2,0. Nessuna scheda aggiunta. Schede 197 e 534: hold_s 6,5 (tolgono i nuovi intervalli di 10-11 s).
+Durata: **600 s** (era 610), night_t 550: il tempo risparmiato nella fase antica non va a rallentare le corse successive (altrimenti gli intervalli 197->443 e 534->798 passavano 10 s). Tutto il resto dello schedule si sposta in anticipo (fino a -10 s); b_start 260 invariato.
+regia_check: tempo morto >10 s solo 550-588 (notte+CTA+fonti, come prima); camera ferma con anno +10: 7 tratti con --aware (erano 9).
+Rewind (3-9,5 s) e titolo a 9,5 s invariati; il rewind inquadra la citta'.
+Fotogrammi: 14.400 totali; piano rado passo 4 con `--full 0:40 550:700` (giro piu' veloce: 0-40 s sempre completi): **6.885 veri** (48%), prima 6.697. Tempo pod ~ +3% sui fotogrammi veri: 6.885 x 1,1 s = 2,1 h + scena ~1 h = ~3,1-3,2 h (ricostruzione fuori dal pod) [stessa base di sopra, Likely].
+Fogli: `qa/inizio_1_0-40s.jpg` (10 fotogrammi 1080p, uno ogni 4 s, 0-40 s).
