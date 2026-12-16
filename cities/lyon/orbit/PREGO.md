@@ -40,8 +40,8 @@ CORRETTO: a -43 c'erano 28 edifici (hist: zone Fourviere/Rue Imperiale gia' in p
 ## Manca ancora prima di un GO
 Overlay/audio del nuovo schedule (years/eventi/labels/labs, subscribe_t), schede con date S2 non rilette (conf medium/low), guglie Saint-Nizier [Guessing], render notte non visto, Pont Pasteur (dato).
 
-## Diff-check file di render (md5 aggiornati 16/12 dopo il merge di main 7964bc5; clone pulito verificato, vedi sotto)
-    3b08c55a34e37f0cf1174ba437e61ffc  build_render.py   (dopo merge main 7964bc5 e commit early; prima 4ab702b3...)
+## Diff-check file di render (md5 aggiornati dopo il merge di main 98cbe41; clone pulito verificato, vedi sotto)
+    e6c4d3e8f8e44b058919cdf4927c5ccc  build_render.py   (dopo merge main con fix Parigi merge_parts+nm; fotogramma 1323 rirender: identico byte per byte al precedente)
     9d07f078d6cb78eea0c0c9187226cd1d  run.sh           (16/12 notte: opt-in NOFILL=1, nessuna ricostruzione sul pod; prima eb8daaf4...)
     d6da9e4c3936d04fc17ab93a6c7194a4  kit/regia_kit.py   (16/12 sera: opzioni early, dopo il commit f43c0d4)
     7f287763d032b8bce85e399bded07783  kit/hist_kit.py
