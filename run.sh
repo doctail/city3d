@@ -177,6 +177,28 @@ print(';'.join(' '.join(map(str,(x+['-','-'])[:6])) for x in L))")
   ls -lh out/${CITY}_short*.mp4
   step "FINITO shorts: scarica out/${CITY}_short*.mp4 (i _light sono per la chat)"; exit 0
 fi
+if [ "$MODE" = "fortfix" ]; then   # 16 dic (Marsiglia, base rocciosa del Fort Saint-Jean): SOLO i fotogrammi veri del piano $SPARSE (con 'intervals'); ricostruzione, tramonto e montaggio si fanno in locale (tools/fortfix_merge.py)
+  [ -n "${SPARSE:-}" ] || { echo "STOP: serve SPARSE=piano_fortfix.json"; exit 1; }
+  step "4/5 FORTFIX: render rado dei soli intervalli del piano $SPARSE"
+  LASTD=$(( NT + 240 )); mkdir -p out
+  $PY tools/render_sparse.py subset $SPARSE out/ff_plan_day.json 1 $LASTD
+  mkdir -p out/ff_day_r; find out/ff_day_r -name "*.jpg" -size 0 -delete
+  $PY build_render.py -- $D out/ff_day_r --frames 1 $LASTD --only $($PY tools/render_sparse.py only out/ff_plan_day.json) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+  NR=$($PY -c "import json;print(len(json.load(open('out/ff_plan_day.json'))['render']))"); ND=$(ls out/ff_day_r/*.jpg 2>/dev/null | wc -l)
+  [ "$ND" -ge "$NR" ] || { echo "GIORNO INCOMPLETO: $ND/$NR fotogrammi. Rilancia lo stesso comando (riprende) e manda la riga in chat."; exit 3; }
+  if [ "$NT" -gt 0 ]; then
+    step "4b/5 FORTFIX notte (fotogrammi $(( NT + 120 ))-$NF)"
+    $PY tools/render_sparse.py subset $SPARSE out/ff_plan_night.json $(( NT + 120 )) $NF
+    mkdir -p out/ff_night_r; find out/ff_night_r -name "*.jpg" -size 0 -delete
+    $PY build_render.py -- $D out/ff_night_r --night --frames $(( NT + 120 )) $NF --only $($PY tools/render_sparse.py only out/ff_plan_night.json) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED_N $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+    NR=$($PY -c "import json;print(len(json.load(open('out/ff_plan_night.json'))['render']))"); ND=$(ls out/ff_night_r/*.jpg 2>/dev/null | wc -l)
+    [ "$ND" -ge "$NR" ] || { echo "NOTTE INCOMPLETA: $ND/$NR fotogrammi. Rilancia lo stesso comando (riprende) e manda la riga in chat."; exit 3; }
+  fi
+  step "5/5 pacchetto per il PC"
+  cp $SPARSE out/piano_fortfix.json
+  tar -cf out/fortfix_pod.tar -C out ff_day_r $( [ "$NT" -gt 0 ] && echo ff_night_r ) ff_plan_day.json $( [ "$NT" -gt 0 ] && echo ff_plan_night.json ) piano_fortfix.json && ls -lh out/fortfix_pod.tar
+  step "FINITO"; echo "Scarica da city3d/out: fortfix_pod.tar. Poi spegni il pod."; exit 0
+fi
 if [ "$MODE" = "full" ]; then
   step "4/5 render VIDEO COMPLETO ($NF fotogrammi, riprende da dove si e' fermato)"
   mkdir -p out/full; find out/full \( -name "*.png" -o -name "*.jpg" \) -size 0 -delete
