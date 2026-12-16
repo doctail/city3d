@@ -165,7 +165,7 @@ def land_fn(data_dir):
     land = json.load(open(f'{data_dir}/land.json'))
     base = unary_union([(Polygon(r['ext'], r.get('holes', [])) if isinstance(r, dict) else Polygon(r)).buffer(0) for r in land if len(r) >= 1])
     ph = json.load(open(f'{data_dir}/landphases.json')) if os.path.exists(f'{data_dir}/landphases.json') else []
-    polys = [(p['from'], p['to'], Polygon(p['r']).buffer(0)) for p in ph]
+    polys = [(p['from'], p['to'], Polygon(p['r']).buffer(0)) for p in ph if not str(p.get('name', '')).endswith(' rock base')]   # basi rocciose dei forti (Marsiglia, 16 dic): solo scenografia, le navi restano come prima (margine >= 16 m dalla roccia)
     cut = unary_union([q for _, _, q in polys]) if polys else None
     base = base.difference(cut) if cut is not None else base
     def at(y):
