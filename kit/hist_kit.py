@@ -195,7 +195,7 @@ def _births(ctx, z, x, y, rnd):
     """Nascita di un predecessore nella zona: rampa (o uniforme) + rumore; se prima dell'inizio, gia' in piedi."""
     u = ctx.ramp(z, x, y) + rnd.uniform(-4, 8) if z['seed'] else rnd.uniform(z['b0'], z['b1'])
     u = min(max(u, z['b0']), max(z['b1'], z['b0']))
-    if u <= ctx.start: u = min(u, ctx.start - rnd.uniform(1, 6))
+    if u <= ctx.start: u = ctx.start + rnd.uniform(0.3, 2.5) if ctx.H.get('seed_after_start') else min(u, ctx.start - rnd.uniform(1, 6))   # opt-in history.seed_after_start (Lione: a start_year nessun edificio)
     return u
 
 
@@ -250,7 +250,7 @@ def gutting_pass(ctx, blds, tree, rnd):
         for q in _lots(void, ang, G.centroid, rnd) if not void.is_empty else []:
             cc = q.centroid; z = ctx.zone_at(cc.x, cc.y)
             f1 = max(f0, ctx.ramp(z, cc.x, cc.y)) if z else f0      # mai prima della zona che le contiene
-            born = f1 + rnd.uniform(0, 10) if f1 > ctx.start else min(f1, ctx.start - rnd.uniform(1, 6))
+            born = f1 + rnd.uniform(0, 10) if f1 > ctx.start else (ctx.start + rnd.uniform(0.3, 2.5) if ctx.H.get('seed_after_start') else min(f1, ctx.start - rnd.uniform(1, 6)))
             died = until - rnd.uniform(0.2, 1.5)
             if died - born < 8: continue
             out.append({'r': _ring_out(q), 'h': _height(z['eh'] if z else None, born, rnd), 'y': round(born, 2), 'd': round(died, 2),

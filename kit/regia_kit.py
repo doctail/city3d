@@ -929,8 +929,10 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         # camera alta e semi-fissa: giro costante attorno al centro della citta' (quota costante); sulle soste con monumento zoom esponenziale (d geometrica) dentro e fuori
         deg_s = float(OZ.get('deg_s', 0.9)); H = float(OZ.get('alt', 1400.0)); el_o = float(OZ.get('el', 38.0)); d_o = H / math.sin(math.radians(el_o))
         C0 = (fx_, fy_, 0.0); azo = lambda t: az_def + deg_s * t
-        try: from kit import drone_kit as _DKo; _dem = _DKo.load_dem(ddir)   # 16 dic (Lione, colline): bersaglio sopra il suolo e camera mai dentro il rilievo (opt-out: nessun dem.npz = piatto)
-        except Exception: _dem = None
+        _dem = None
+        if OZ.get('dem'):   # 16 dic (Lione, colline): opt-in `orbit.dem: true` = bersaglio sopra il suolo e camera mai dentro il rilievo; default OFF (NYC identico a prima)
+            try: from kit import drone_kit as _DKo; _dem = _DKo.load_dem(ddir)
+            except Exception: _dem = None
         def _gz(x_, y_): return float(_dem(x_, y_)) if _dem is not None else 0.0
         def _el_ok(T_, d_, el_, az_, clr=45.0):
             if _dem is None: return el_

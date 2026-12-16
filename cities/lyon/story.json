@@ -534,6 +534,7 @@
   }
  },
  "history": {
+  "seed_after_start": true,
   "zones": [
    {
     "name": "Roman Lugdunum on Fourvière",

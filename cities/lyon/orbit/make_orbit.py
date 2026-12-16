@@ -9,8 +9,8 @@ KX, KY = math.cos(math.radians(LAT0)) * 111320, 110540
 def loc(la, lo): return [round((lo - LON0) * KX), round((la - LAT0) * KY)]
 # centro del giro: segue la citta' che cresce (Fourviere/Lugdunum -> Presqu'ile -> riva sinistra -> Part-Dieu)
 CP = [[-43, *loc(45.7622, 4.8226)], [1180, *loc(45.7620, 4.8290)], [1500, *loc(45.7640, 4.8330)], [1800, *loc(45.7640, 4.8350)],
-      [1900, *loc(45.7620, 4.8420)], [1977, *loc(45.7610, 4.8480)], [2026, *loc(45.7590, 4.8490)]]
-OVR = {'camera': 'orbit_high', 'duration': 610, 'night_t': 560, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'c_path': CP}}
+      [1850, *loc(45.7635, 4.8330)], [1872, *loc(45.7625, 4.8285)], [1892, *loc(45.7625, 4.8285)], [1915, *loc(45.7620, 4.8380)], [1944, *loc(45.7612, 4.8375)], [1960, *loc(45.7610, 4.8440)], [1977, *loc(45.7610, 4.8480)], [2026, *loc(45.7590, 4.8490)]]
+OVR = {'camera': 'orbit_high', 'duration': 610, 'night_t': 560, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'dem': True, 'c_path': CP}}
 st = json.load(open('cities/lyon/story.json'))
 st['regia'].update(OVR); st['regia'].pop('drone', None); st['regia'].pop('max_duration', None); st['regia'].pop('lens', None); st['regia']['rmax'] = 30.0   # tetto anni/s: con 8 la corsa 177-1107 da sola dura 116 s
 # --- retarget: le voci con monumento fanno zoom (3 s dentro, sosta con anno fermo, 3 s fuori); i doppioni consecutivi sullo stesso monumento perdono il bersaglio
@@ -23,6 +23,7 @@ soste(1872, 'Basilica of Fourvière', shot='close'); soste(1972, 'Tour Part-Dieu
 for c in C:
     if c['title'] in ('Saint-Jean rises',): c['target'] = None
     if c['title'] in ('A council in Lyon', 'The basilica stands', 'A vow in stone'): c['target'] = 'area:[45.7620,4.8260,300]'
+    if c['title'] in ('Under Fourvière',): c['target'] = 'area:[45.7600,4.8260,400]'   # tunnel ferroviario sotto la collina (era 2 km a sud, fuori inquadratura)
     if c['title'] in ('Where two rivers meet',): c['target'] = 'area:[45.7327,4.8182,500]'
 def card(y, title, lines, target, shot='medium', src=('S16',), conf='medium', hold_s=5, **kw):
     d = {'y': y, 'title': title, 'lines': list(lines), 'hold_s': hold_s, 'src': list(src), 'conf': conf, 'shot': shot, 'target': target}; d.update(kw); C.append(d)
