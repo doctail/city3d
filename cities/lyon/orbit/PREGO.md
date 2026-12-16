@@ -1,0 +1,41 @@
+# Lione Long: lista PRE-GO (16/12/2026) — NESSUN GO dato, nessun pod acceso
+
+## 1. Fotogrammi veri (camera orbit_high dello schedule, CPU 1920x1080, 8 campioni, crop 8x5,4 km)
+Fogli (da mostrare al proprietario): `qa/preGO_1_antico.jpg` (-43, -42, 177, 1032, 1330, 1496), `qa/preGO_2_moderno.jpg` (1691, 1852, 1912, 1945, 1952, 1998), `qa/preGO_3_oggi.jpg` (2023, 2026).
+Giudizio (guardati uno per uno): citta' e fiumi sempre in quadro, nessun mare, colline senza camera dentro; Saona e Rodano continui; ponti presenti dal 1200 (poi tutti dal 1830-1900); nessun edificio nell'acqua. 1944: fuoco/fumo sulla Presqu'ile (evento). Anfiteatro e Part-Dieu leggibili.
+Difetti minori NON corretti: (a) punte color crema nel fiume (code di nastri stradali che sporgono nell'acqua: 14 nastri/2.200 m2 al 1330, 188 in tutto nel 2026), cosmetico; (b) nel 1998-2026 la camera guarda la riva sinistra e il fiume resta ai bordi (voluto, c_path).
+Non guardata: notte finale (560-610 s), render notte non fatto in locale.
+
+## Misure (data_lyon: buildings + hist, 160.164 edifici)
+| anno | vivi | centroide su acqua | <10% su terra |
+|---|---|---|---|
+| -43 | 0 | 0 | 0 |
+| -42 | 5 | 0 | 0 |
+| 177 | 2.142 | 0 | 0 |
+| 1500 | 6.288 | 0 | 0 |
+| 1850 | 17.237 | 0 | 0 |
+| 1900 | 34.482 | 1 | 0 |
+| 1950 | 63.943 | 1 | 0 |
+| 2000 | 123.799 | 3 | 1 |
+| 2026 | 145.881 | 3 | 1 |
+Residui: 1-3 edifici di riva (ponti/pile), accettabili.
+CORRETTO: a -43 c'erano 28 edifici (hist: zone Fourviere/Rue Imperiale gia' in piedi prima dell'inizio). Aggiunto `history.seed_after_start` (opt-in, kit/hist_kit.py): ora 0 a -43, 5 a -42. `data_lyon_src` ripacchettato (landmarks.json.gz era VECCHIO, senza i monumenti v2: il pod avrebbe reso i vecchi; roads.json.gz aggiornato). POD PARITY: 0 differenze.
+
+## 2. QA di regia (kit.regia_check, schedule rigenerato dal kit unito a main)
+- Tempo morto >10 s: solo 560-598 s (notte + CTA + fonti, come NYC 586-688). Trattamento: finale notturno senza schede; Subscribe in un tratto con schede ferme da scegliere in `eventi` (non fatto, e' montaggio).
+- Camera ferma >8 s con anno +10: 10 tratti (9 con `--aware`: 17-32, 40-51, 59-69, 78-147 (+930 anni), 166-186, 208-243, 376-394, 432-443, 549-597). E' l'orbita lenta: la camera ruota sempre a 0,9 gradi/s, ma il centro resta fermo (NYC approvato: 11 tratti). Il tratto 78-147 s e 166-243 s (anni 177-1500, citta' quasi ferma) e' il piu' debole: onesto, non corretto.
+- Coerenza schede/inquadratura (proiezione vera con DEM): corrette le schede 1857-1892 (centro del giro spostato su Fourviere, c_path) e 1944-46 (ponti); target di "Under Fourviere" corretto. Restano fuori quadro: "Pont Pasteur reopens" (1952, target a 3,8 km: sbagliato anche nel dato), "Where two rivers meet" e "Lyon today" (subito dopo lo zoom sulle Confluences), "The bloody week" (bordo alto per ~100 px).
+- Rimpi e primi 20 s: guardati (73, 217): citta' e fiume.
+- Rampe anni fino a ~28 anni/s tra una scheda e l'altra (rmax 30), picco 375 solo nel rewind: come prima del merge.
+
+## 3. Tempo misurato (locale CPU, stesso crop, 1080p 8 campioni)
+- Orbita nuova: 33,8 s/fotogramma (12 epoche), vecchio Lione drone (stesse epoche, stessa scena): 37,9 s -> rapporto 0,89. Pod vecchio Lione misurato 1,23 s/fotogramma -> orbita ~1,1 s [Likely].
+- 6.697 fotogrammi veri: 2,05 h + scena giorno+notte ~1 h (vecchio Lione ~30 min/processo) = ~3,1 h; con ricostruzione (minterpolate ~1 s/fotogramma su 1 CPU, 7.943 fotogrammi: ~0,5 h con 4 processi, fino a ~2 h con 1) sul pod: 3,6-5,1 h. NYC misurato 5,5 h vs stima 3,7 h: fattore 1,5 [Likely].
+- Esito onesto: 3,1-4,6 h, sotto 4 h NON garantito se la ricostruzione resta sul pod. Prezzo pod 0,39-0,6 $/h (5080/A40, dati NYC) -> ~1,2-2,8 $; il prezzo vero e' quello dell'accensione.
+- Leve misurate: (1) ricostruzione fuori dal pod (toglie 0,5-2 h); (2) passo 6: 5.813 fotogrammi invece di 6.697 (-13%, ~16 min), qualita' 30,2 dB contro 31,9 dB del passo 4 (orbita, anni fermi; NYC 31,4): visibile poco; (3) notte rada: -900 fotogrammi (~17 min). Raccomandato: passo 4 + ricostruzione fuori dal pod = ~3,1 h.
+
+## 4. Regressione NYC
+`cities/nyc/orbit/make_orbit.py` rigenerato con il kit di origin/main e con il kit unito: schedule IDENTICI. L'opzione DEM di Lione e' ora opt-in (`orbit.dem`), default spento. Nota: lo schedule NYC committato in `cities/nyc/orbit/long/` NON coincide con la rigenerazione (anche con il kit di main: cambiati dal kit di Marsiglia years/cam/zoom_t); non toccato.
+
+## Manca ancora prima di un GO
+Overlay/audio del nuovo schedule (years/eventi/labels/labs, subscribe_t), schede con date S2 non rilette (conf medium/low), guglie Saint-Nizier [Guessing], render notte non visto, Pont Pasteur (dato).

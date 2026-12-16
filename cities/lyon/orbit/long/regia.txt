@@ -94,9 +94,9 @@ ANNO OGNI 30 s:
   0:30    -20.0  (0.00 anni/s)
   1:00     46.9  (16.08 anni/s)
   1:30    213.8  (27.92 anni/s)
-  2:00    772.3  (27.92 anni/s)
+  2:00    772.3  (27.91 anni/s)
   2:30   1107.0  (0.00 anni/s)
-  3:00   1273.7  (14.51 anni/s)
+  3:00   1273.7  (14.46 anni/s)
   3:30   1461.0  (0.00 anni/s)
   4:00   1604.0  (0.00 anni/s)
   4:30   1741.0  (0.00 anni/s)
@@ -112,7 +112,7 @@ ANNO OGNI 30 s:
   9:30   2026.0  (0.00 anni/s)
   10:00   2026.0  (0.00 anni/s)
 
-Velocita fuori dalle soste: mediana 27.92 anni/s, max 27.9 anni/s
+Velocita fuori dalle soste: mediana 27.91 anni/s, max 27.9 anni/s
 Soste: 78, 473 s (86% del giorno)
 
 AVVISI:
