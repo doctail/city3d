@@ -757,8 +757,9 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             YL = [p for p in YL if p[0] < ta - 1e-6 or p[0] > t1 + 1e-6] + [(ta, ya), (tb, ya), (t1, yb)]
             YL.sort(key=lambda p: p[0])
             b_, e_ = float(tg_.get('born', 9999)), float(tg_.get('built', 0))
-            if 'lm_y0' in s_ or (y_start <= b_ and 0 < e_ - b_ <= 12.0):
-                LMY.append([round(ta, 2), round(tb, 2), tg_['name'], float(s_.get('lm_y0', b_ - 0.05)), float(s_.get('lm_y1', e_ + 0.05))])
+            _ex = dict(s_.get('_c') or {}); _ex.update({k_: v_ for k_, v_ in s_.items() if k_ in ('lm_y0', 'lm_y1')})   # lm_y0/lm_y1 anche sui cartelli (Lione: fasi lunghe compresse nella sosta)
+            if 'lm_y0' in _ex or (y_start <= b_ and 0 < e_ - b_ <= 12.0):
+                LMY.append([round(ta, 2), round(tb, 2), tg_['name'], float(_ex.get('lm_y0', b_ - 0.05)), float(_ex.get('lm_y1', e_ + 0.05))])
         YEARS = YL; year_at = make_year_at(YEARS)
 
     # ---------- camera ----------
@@ -928,6 +929,15 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         # camera alta e semi-fissa: giro costante attorno al centro della citta' (quota costante); sulle soste con monumento zoom esponenziale (d geometrica) dentro e fuori
         deg_s = float(OZ.get('deg_s', 0.9)); H = float(OZ.get('alt', 1400.0)); el_o = float(OZ.get('el', 38.0)); d_o = H / math.sin(math.radians(el_o))
         C0 = (fx_, fy_, 0.0); azo = lambda t: az_def + deg_s * t
+        try: from kit import drone_kit as _DKo; _dem = _DKo.load_dem(ddir)   # 16 dic (Lione, colline): bersaglio sopra il suolo e camera mai dentro il rilievo (opt-out: nessun dem.npz = piatto)
+        except Exception: _dem = None
+        def _gz(x_, y_): return float(_dem(x_, y_)) if _dem is not None else 0.0
+        def _el_ok(T_, d_, el_, az_, clr=45.0):
+            if _dem is None: return el_
+            for e_ in np.arange(el_, 76.0, 3.0):
+                p_ = campos(T_[0], T_[1], T_[2], d_, e_, az_)
+                if p_[2] >= _gz(p_[0], p_[1]) + clr: return float(e_)
+            return 75.0
         CP = OZ.get('c_path'); _ya = make_year_at(YEARS)   # centro del giro che segue la citta' che cresce: [[anno, x, y], ...] (altrimenti fisso sul fuoco)
         def Cof(t):
             if not CP: return C0
@@ -939,16 +949,16 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             tg = s.get('_tg')
             if tg is None or tg.get('kind') != 'landmark' or t1 - t0 < ZIN + ZOUT + 1.0: continue
             mul, el = SHOT.get(s.get('shot', 'medium'), SHOT['medium'])
-            d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * d_o); T3 = (tg['x'], tg['y'], min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
+            d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * d_o); T3 = (tg['x'], tg['y'], _gz(tg['x'], tg['y']) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
             wps = [w for w in wps if not (t0 - 0.5 <= w[0] <= t1 + 0.5)]
             for k in range(0, 7):   # zoom-in esponenziale: d = d_o * (d/d_o)^u, bersaglio e inclinazione con smoothstep
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u
-                wps.append((tt, lerp3(Cof(tt), T3, ue), d_o * (d / d_o) ** u, el_o + (el - el_o) * ue, azo(tt), 35))
-            for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, el, azo(tt), 35))
-            wps.append((t1 - ZOUT, T3, d, el, azo(t1 - ZOUT), 35))
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = d_o * (d / d_o) ** u
+                wps.append((tt, Tk, dk, _el_ok(Tk, dk, el_o + (el - el_o) * ue, azo(tt)), azo(tt), 35))
+            for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, _el_ok(T3, d, el, azo(tt)), azo(tt), 35))
+            wps.append((t1 - ZOUT, T3, d, _el_ok(T3, d, el, azo(t1 - ZOUT)), azo(t1 - ZOUT), 35))
             for k in range(1, 7):
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u
-                wps.append((tt, lerp3(T3, Cof(tt), ue), d * (d_o / d) ** u, el + (el_o - el) * ue, azo(tt), 35))
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (d_o / d) ** u
+                wps.append((tt, Tk, dk, _el_ok(Tk, dk, el + (el_o - el) * ue, azo(tt)), azo(tt), 35))
         cam = continuous_cam(wps, DUR)
     elif cont:
         wps = [(0.0, SHOTS[0][2], SHOTS[0][3], SHOTS[0][5], SHOTS[0][7], 35), (title_t + 0.5, (fx_, fy_, 10.0), 1800.0, 28, az_def + 9, 35)]

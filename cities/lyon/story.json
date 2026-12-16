@@ -476,6 +476,61 @@
    "url": "https://data.grandlyon.com/geoserver/metropole-de-lyon/ows",
    "title": "Métropole de Lyon WFS, adr_voie_lieu.adrlineairevoie (street axes)",
    "quote": "Assi stradali georiferiti usati per i tracciati dei gutting (Licence Ouverte)."
+  },
+  "S40": {
+   "url": "https://fr.wikipedia.org/wiki/Hôtel_de_ville_de_Lyon",
+   "title": "fr.wikipedia, Hôtel de ville de Lyon",
+   "quote": "paraphrase: built 1646-1672 by Simon Maupin, rebuilt after the 1674 fire by Jules Hardouin-Mansart [Likely, not re-read]"
+  },
+  "S41": {
+   "url": "https://fr.wikipedia.org/wiki/Tour_métallique_de_Fourvière",
+   "title": "fr.wikipedia, Tour métallique de Fourvière",
+   "quote": "paraphrase: built 1892-1894, 85.9 m, inspired by the Eiffel Tower [Likely, not re-read]"
+  },
+  "S42": {
+   "url": "https://fr.wikipedia.org/wiki/Opéra_de_Lyon",
+   "title": "fr.wikipedia, Opéra de Lyon",
+   "quote": "paraphrase: building by Chenavard and Pollet 1827-1831; Jean Nouvel renovation 1993 added the glass vault [Likely, not re-read]"
+  },
+  "S43": {
+   "url": "https://fr.wikipedia.org/wiki/Hôtel-Dieu_de_Lyon",
+   "title": "fr.wikipedia, Hôtel-Dieu de Lyon",
+   "quote": "paraphrase: Soufflot's facade on the Rhône 1741-1761; converted into the Grand Hôtel-Dieu 2010-2018 [Likely, not re-read]"
+  },
+  "S44": {
+   "url": "https://fr.wikipedia.org/wiki/Palais_de_justice_historique_de_Lyon",
+   "title": "fr.wikipedia, Palais de justice historique de Lyon",
+   "quote": "paraphrase: built 1835-1842 by Louis-Pierre Baltard, peristyle of 24 Corinthian columns on the Saône [Likely, not re-read]"
+  },
+  "S45": {
+   "url": "https://fr.wikipedia.org/wiki/Tour_Incity",
+   "title": "fr.wikipedia, Tour Incity",
+   "quote": "paraphrase: 202 m, built 2013-2015, tallest building of Lyon [Likely, not re-read]"
+  },
+  "S46": {
+   "url": "https://www.data.gouv.fr/fr/datasets/bd-topo/",
+   "title": "IGN BD TOPO (heights and footprints, via data_lyon/buildings.json)",
+   "quote": "Licence Ouverte: footprint and wall height of each building (field hauteur)"
+  },
+  "S47": {
+   "url": "https://geoservices.ign.fr/bdtopo",
+   "title": "IGN BD TOPO",
+   "quote": "Licence Ouverte 2.0"
+  },
+  "S48": {
+   "url": "https://fr.wikipedia.org/wiki/Tour_Oxygène",
+   "title": "fr.wikipedia, Tour Oxygène",
+   "quote": "paraphrase: 115 m, completed 2010 [Likely, not re-read]; height tag in OSM export"
+  },
+  "S49": {
+   "url": "https://fr.wikipedia.org/wiki/Église_Saint-Nizier_de_Lyon",
+   "title": "fr.wikipedia, Église Saint-Nizier de Lyon",
+   "quote": "paraphrase: Gothic church rebuilt c. 1303-1480, spires 19th century [Likely, not re-read]"
+  },
+  "S50": {
+   "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Martin_d'Ainay",
+   "title": "fr.wikipedia, Basilique Saint-Martin d'Ainay",
+   "quote": "paraphrase: Romanesque abbey church consecrated 1107 [Likely, not re-read]"
   }
  },
  "history": {
@@ -1275,15 +1330,18 @@
   },
   {
    "name": "Saint-Jean Cathedral",
-   "kind": "cathedral",
+   "kind": "profile_stack",
    "at": [
     45.76071,
     4.82742
    ],
    "footprint": "auto",
    "params": {
-    "nave_h": 24,
-    "facade_towers": 0
+    "c": "limestone",
+    "steel_z": 999.0,
+    "crown_z": 40.0,
+    "facade": "stone",
+    "file": "cities/lyon/models/saintjean_profile.json"
    },
    "phases": [
     {
@@ -1294,32 +1352,26 @@
    "label": true,
    "src": [
     "S11",
-    "S16"
+    "S46"
    ],
    "conf": "medium",
-   "note": "S11: iniziata nel 1180, finita nel 1476 (infobox 1480)",
+   "note": "S11: begun 1180, finished 1476. Footprint and walls from BD TOPO (21 m); nave 32 m and two facade towers 44 m parametric. Phases span 296 years: the orbit short compresses them (lm_y0/lm_y1) | footprint from OSM way 136200148 (no height tags)",
    "label_name": "Cathédrale Saint-Jean-Baptiste"
   },
   {
    "name": "Basilica of Fourvière",
-   "kind": "cathedral",
+   "kind": "profile_stack",
    "at": [
     45.76228,
     4.82259
    ],
    "footprint": "auto",
    "params": {
-    "nave_h": 22,
-    "aisle_h": 14,
-    "nave_w": 26,
-    "transept": false,
-    "crossing": "none",
-    "facade_towers": 2,
-    "rear_towers": true,
-    "tower_w": 11,
-    "tower_h": 46,
-    "tower_top": "dome",
-    "roof_c": "slate"
+    "c": "limestone",
+    "steel_z": 999.0,
+    "crown_z": 40.0,
+    "facade": "stone",
+    "file": "cities/lyon/models/fourviere_profile.json"
    },
    "phases": [
     {
@@ -1332,27 +1384,29 @@
     "S10",
     "S16"
    ],
-   "conf": "high",
-   "note": "S10: lavori 1872-1884 (decorazioni fino al 1896); 4 torri angolari come la basilica reale, facciata e volumi semplificati",
+   "conf": "medium",
+   "note": "S10: works 1872-1884. Profile from OSM building:part export (towers 38-40 m, bodies 25-32 m); the OSM basilica way (2.5 m) is an error and ignored",
    "label_name": "Basilique Notre-Dame de Fourvière"
   },
   {
    "name": "Tour Part-Dieu",
-   "kind": "skyscraper",
+   "kind": "profile_stack",
    "at": [
     45.76107,
     4.85375
    ],
    "footprint": "auto",
    "params": {
-    "h": 134,
-    "plan": "round",
-    "crown": "mast"
+    "c": "concrete",
+    "steel_z": 999.0,
+    "crown_z": 141.9,
+    "facade": "glass",
+    "file": "cities/lyon/models/partdieu_profile.json"
    },
    "phases": [
     {
-     "y": 1974,
-     "y1": 1977
+     "y": 1974.0,
+     "y1": 1977.2
     }
    ],
    "label": true,
@@ -1360,8 +1414,8 @@
     "S9",
     "S16"
    ],
-   "conf": "medium",
-   "note": "S9: completata nel 1977, 164 m totali (fusto cilindrico + punta a matita); anno di inizio lavori 1974 e' stimato"
+   "conf": "high",
+   "note": "S9: completed 1977, 164 m; profile from OSM export (way 250863538 141.9 m + pencil part to 164.9 m); start of works 1974 is an estimate"
   },
   {
    "name": "Part-Dieu Station",
@@ -1388,23 +1442,23 @@
   },
   {
    "name": "Musée des Confluences",
-   "kind": "generic_footprint",
+   "kind": "profile_stack",
    "at": [
     45.73268,
     4.81816
    ],
    "footprint": "auto",
    "params": {
-    "h": 30,
-    "roof": "flat",
     "c": "glass2",
-    "a": 0.5,
-    "roof_c": "steel"
+    "steel_z": 999.0,
+    "crown_z": 999.0,
+    "facade": "glass",
+    "file": "cities/lyon/models/confluences_profile.json"
    },
    "phases": [
     {
-     "y": 2013.8,
-     "y1": 2014.3
+     "y": 2010.5,
+     "y1": 2014.9
     }
    ],
    "label": true,
@@ -1413,8 +1467,277 @@
     "S16"
    ],
    "conf": "low",
-   "note": "S12: aperto il 20 dic 2014; inizio lavori stimato; forma generica con vetro e tetto argento (la 'nuvola di cristallo' reale non ha preset): approssimato",
+   "note": "S12: opened 20 Dec 2014 (OSM start_date 2014-12-19). Outline from OSM way 440270631 (no heights); 18 m BD TOPO, crystal ~40 m [Likely]; steel/glass facades not modeled; start of works is an estimate",
    "label_name": "Musée des Confluences"
+  },
+  {
+   "name": "Incity Tower",
+   "kind": "profile_stack",
+   "at": [
+    45.76337,
+    4.85103
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "glass2",
+    "steel_z": 999.0,
+    "crown_z": 170.0,
+    "facade": "glass",
+    "file": "cities/lyon/models/incity_profile.json"
+   },
+   "phases": [
+    {
+     "y": 2013.0,
+     "y1": 2015.4
+    }
+   ],
+   "label": true,
+   "src": [
+    "S45",
+    "S16"
+   ],
+   "conf": "medium",
+   "note": "S45: 202 m with the tip, built 2013-2015. Footprint and 170 m roof height from the OSM export (way 368018684, 39 levels); the last 32 m (tip) from S45, shape estimated",
+   "label_name": "Tour Incity"
+  },
+  {
+   "name": "Fourvière Metal Tower",
+   "kind": "profile_stack",
+   "at": [
+    45.76391,
+    4.82234
+   ],
+   "footprint": "none",
+   "params": {
+    "c": "iron",
+    "steel_z": 0.0,
+    "crown_z": 999.0,
+    "file": "cities/lyon/models/tourmetal_profile.json"
+   },
+   "phases": [
+    {
+     "y": 1892.0,
+     "y1": 1894.3
+    }
+   ],
+   "label": true,
+   "src": [
+    "S41",
+    "S16"
+   ],
+   "conf": "low",
+   "note": "S41: 85.9 m, 1892-94. Position from the OSM footprint (way 45144233); four solid legs instead of the lattice (no height data)",
+   "label_name": "Tour métallique de Fourvière"
+  },
+  {
+   "name": "Hôtel de Ville",
+   "kind": "profile_stack",
+   "at": [
+    45.76762,
+    4.8357
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "limestone",
+    "steel_z": 999.0,
+    "crown_z": 999.0,
+    "facade": "stone",
+    "file": "cities/lyon/models/hoteldeville_profile.json"
+   },
+   "phases": [
+    {
+     "y": 1646.0,
+     "y1": 1672.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "S40",
+    "S16"
+   ],
+   "conf": "low",
+   "note": "S40: built 1646-1672 (burnt 1674, altered). Profile from OSM building:part (15/26/35 m); point corrected to the OSM location on Place de la Comédie; phases span 26 years: compressed in the short",
+   "label_name": "Hôtel de Ville"
+  },
+  {
+   "name": "Opéra de Lyon",
+   "kind": "profile_stack",
+   "at": [
+    45.76782,
+    4.83654
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "limestone",
+    "steel_z": 999.0,
+    "crown_z": 19.0,
+    "facade": "stone",
+    "file": "cities/lyon/models/opera_profile.json"
+   },
+   "phases": [
+    {
+     "y": 1827.0,
+     "y1": 1831.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "S42",
+    "S16"
+   ],
+   "conf": "medium",
+   "note": "S42: 1827-1831. Footprint and 42 m from the OSM export (way 10061086); the 1831 body (~20 m, estimated) plus the 1993 glass vault: the phase shows the present volume",
+   "label_name": "Opéra de Lyon"
+  },
+  {
+   "name": "Grand Hôtel-Dieu",
+   "kind": "profile_stack",
+   "at": [
+    45.75868,
+    4.83644
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "limestone",
+    "steel_z": 999.0,
+    "crown_z": 999.0,
+    "facade": "stone",
+    "file": "cities/lyon/models/hoteldieu_profile.json"
+   },
+   "phases": [
+    {
+     "y": 1741.0,
+     "y1": 1761.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "S43",
+    "S16"
+   ],
+   "conf": "low",
+   "note": "S43: Soufflot's facade 1741-1761. Outline from OSM way 654805094, walls 24 m BD TOPO, dome estimated; phases span 20 years",
+   "label_name": "Hôtel-Dieu"
+  },
+  {
+   "name": "Palais de Justice",
+   "kind": "profile_stack",
+   "at": [
+    45.7619,
+    4.82794
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "limestone",
+    "steel_z": 999.0,
+    "crown_z": 999.0,
+    "facade": "stone",
+    "file": "cities/lyon/models/justice_profile.json"
+   },
+   "phases": [
+    {
+     "y": 1835.0,
+     "y1": 1842.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "S44",
+    "S16"
+   ],
+   "conf": "medium",
+   "note": "S44: 1835-1842, peristyle of 24 columns on the Saône. Outline from OSM way 68308931 (+6 small projecting blocks), walls 20 m BD TOPO; 24 columns (documented count), simplified pediment",
+   "label_name": "Palais de Justice"
+  },
+  {
+   "name": "Tour Oxygène",
+   "kind": "profile_stack",
+   "at": [
+    45.76224,
+    4.85712
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "glass2",
+    "steel_z": 999.0,
+    "crown_z": 999.0,
+    "facade": "glass",
+    "file": "cities/lyon/models/oxygene_profile.json"
+   },
+   "phases": [
+    {
+     "y": 2008.0,
+     "y1": 2010.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "S48",
+    "S16"
+   ],
+   "conf": "medium",
+   "note": "OSM export: height 115 m; completion 2010 and start 2008 [Likely]",
+   "label_name": "Tour Oxygène"
+  },
+  {
+   "name": "Saint-Nizier Church",
+   "kind": "profile_stack",
+   "at": [
+    45.7647,
+    4.83345
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "limestone",
+    "steel_z": 999.0,
+    "crown_z": 999.0,
+    "facade": "stone",
+    "file": "cities/lyon/models/stnizier_profile.json"
+   },
+   "phases": [
+    {
+     "y": 1303.0,
+     "y1": 1480.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "S49",
+    "S16"
+   ],
+   "conf": "low",
+   "note": "S49: Gothic church c. 1303-1480. Footprint OSM (way 60801683); nave 24 m and tower/spire heights (50-72 m) estimated",
+   "label_name": "Église Saint-Nizier"
+  },
+  {
+   "name": "Ainay Basilica",
+   "kind": "profile_stack",
+   "at": [
+    45.75365,
+    4.82741
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "limestone",
+    "steel_z": 999.0,
+    "crown_z": 999.0,
+    "facade": "stone",
+    "file": "cities/lyon/models/ainay_profile.json"
+   },
+   "phases": [
+    {
+     "y": 1090.0,
+     "y1": 1107.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "S50",
+    "S16"
+   ],
+   "conf": "low",
+   "note": "S50: Romanesque church consecrated 1107, start of works estimated. Footprint OSM (way 82254733); heights estimated",
+   "label_name": "Basilique d'Ainay"
   }
  ],
  "regia": {
