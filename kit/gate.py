@@ -1,6 +1,6 @@
 """kit gate: il "GO dossier" del proprietario. UN comando che mette sotto gli occhi le prove PRIMA di ogni GO al pod (R2, R3, R4, R14).
 
-Uso:  python -m kit gate <slug> [--out DIR] [--data DIR] [--schedule JSON] [--city JSON]
+Uso:  python -m kit gate <slug> [--out DIR] [--data DIR] [--schedule JSON] [--city JSON] [--water-only] [--pod-data]
       (python con numpy/scipy/shapely/PIL/matplotlib E bpy: KIT_BPY=/percorso/python, vedi kit/README.md)
 Scrive in DIR (default cities/<slug>/gate; con --out niente viene scritto dentro cities/<slug>):
   DOSSIER.md            tutti i blocchi sotto, con le immagini
@@ -12,6 +12,7 @@ Scrive in DIR (default cities/<slug>/gate; con --out niente viene scritto dentro
   qa_REPORT.md          esito di kit.qa (sezioni a-e): FAIL / WARN uno per uno
   packaging_compare.jpg miniatura + titolo generati dal modello Lione approvato, affiancati a quelli di Lione (R14)
   work/                 schedule_qa.json, frames/, render.log
+  monument_water.csv    MONUMENTI SU ACQUA (kit/monument_water.py): m2 e % dell'impronta (+2 m) su acqua per monumento e anno; FAIL > 5% o > 150 m2 (obbligatorio prima del GO)
 Banner atteso del pod (commit, durata schedule, lens), blocco costi (solo base misurata) e pacchetto packaging stanno nel DOSSIER.
 Esce con 1 se c'e' un FAIL (anche R2: distanza < 1200 m, pitch >= 45 gradi al 95%) o se fotogrammi / grafici non sono stati prodotti.
 """
@@ -19,7 +20,7 @@ import csv, json, os, re, shutil, subprocess, sys, time
 
 import numpy as np
 
-from . import geo, qa
+from . import geo, qa, monument_water
 
 PASS, WARN, FAIL = qa.PASS, qa.WARN, qa.FAIL
 R2 = {'dist_min': 1200.0, 'pitch_max': 45.0, 'pitch_pct': 95.0, 'slow_rate': 0.4, 'slow_s': 12.0}
@@ -350,7 +351,7 @@ def _md_flights(rows):
     return h
 
 
-def run(slug, out=None, data=None, sched=None, city=None):
+def run(slug, out=None, data=None, sched=None, city=None, water_only=False, pod_data=False):
     """Costruisce il dossier. Ritorna (codice_uscita, Report)."""
     story = geo.load_story(slug); c = story['city']; slug = c.get('slug') or slug
     out = os.path.abspath(out or os.path.join(story['_dir'], 'gate')); work = os.path.join(out, 'work'); os.makedirs(work, exist_ok=True)
@@ -358,10 +359,17 @@ def run(slug, out=None, data=None, sched=None, city=None):
     R = qa.Report(); G = 'g'
     sp = sched or os.path.join(geo.ROOT, f'schedule_{slug}.json'); cjp = city or os.path.join(geo.ROOT, f'city_{slug}.json')
     sc = qa._load(sp); cj = qa._load(cjp)
+    D = data or geo.data_dir(story)
+    # monumenti su acqua (obbligatorio prima del GO): serve solo DATA, quindi gira anche senza schedule
+    mw_rows = []
+    try:
+        mw_st, mw_det, mw_rows, _mw = monument_water.run(slug, data=data, out=out, use_pod=pod_data, story=story)
+        R.add(G, mw_st, 'monuments on water', mw_det)
+    except Exception as e: R.add(G, FAIL, 'monuments on water: check not run', str(e)[:200])
+    if water_only: return (1 if any(r[1] == FAIL for r in R.rows) else 0), R
     if sc is None or not sc.get('cam'):
         R.add(G, FAIL, f'{os.path.basename(sp)} missing or without camera', 'python -m kit build ' + slug)
         return 1, R
-    D = data or geo.data_dir(story)
     t0 = time.time()
     # (4) kit qa, sezioni a-e, scritto nella cartella del dossier
     QR = qa.run(slug, data=D, only='abcde', city_json=cjp, sched=sp, qadir=os.path.join(work, 'qa'))
@@ -426,6 +434,7 @@ def run(slug, out=None, data=None, sched=None, city=None):
     L += ['', '## 2. Camera altitude, distance, pitch', '', '![plots](plots.png)' if pp else '**NOT PRODUCED**', '', '![path](drone_path.png)', '',
           f"Median distance {nums['dist_med']:.0f} m (>= {R2['dist_min']:.0f}); pitch p95 {nums['pitch_p95']:.0f} deg (< {R2['pitch_max']:.0f}); max pitch {nums['pitch_max']:.0f} deg.", '',
           '## 3. Flight table', ''] + _md_flights(flights)
+    L += ['', '## 3b. Monuments on water (mandatory before the GO)', '', f'Footprint of each landmark model (+{monument_water.MARGIN:g} m) vs the year\'s water polygons used by the render; FAIL > {monument_water.FAIL_PCT:g}% or > {monument_water.FAIL_M2:g} m2, WARN {monument_water.WARN_PCT:g}-{monument_water.FAIL_PCT:g}%.', ''] + monument_water.table_md(mw_rows)
     L += ['', '## 4. kit qa', '', f'Result: **{QR.worst()}** (full report: qa_REPORT.md)', '']
     for sec, st, t, d in QR.rows:
         if st in (FAIL, WARN): L.append(f'- **{st}** {sec}) {t}' + (f': {d}' if d else ''))
@@ -453,7 +462,9 @@ def main(argv=None):
     a = list(sys.argv[1:] if argv is None else argv)
     if not a or a[0].startswith('-'): print(__doc__); return 2
     opt = lambda k: a[a.index(k) + 1] if k in a else None
-    rc, _R = run(a[0], out=opt('--out'), data=opt('--data'), sched=opt('--schedule'), city=opt('--city'))
+    rc, _R = run(a[0], out=opt('--out'), data=opt('--data'), sched=opt('--schedule'), city=opt('--city'), water_only='--water-only' in a, pod_data='--pod-data' in a)
+    if '--water-only' in a:
+        for r in _R.rows: print(f'[gate] {r[1]} {r[2]}: {r[3]}')
     return rc
 
 
