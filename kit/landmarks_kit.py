@@ -959,18 +959,26 @@ def profile_stack(ctx):
     c, tc = ctx.g('c', 'limestone'), ctx.g('top_c', 'concrete')
     sz = float(ctx.g('steel_z', 0.97 * H)); FA = {'deco': A_DECO, 'glass': A_GLASS, 'stone': A_STONE}.get(ctx.g('facade', 'deco'), A_DECO)
     sl = sorted(d['slices'], key=lambda q: (q['z0'], -len(q['r'])))
-    last = max(q['z1'] for q in sl)
+    last = max([q['z1'] for q in sl] or [H])
     areas = {}
     for q in sl: areas.setdefault(q['z0'], []).append(Polygon(q['r']).area)
     zs = sorted(areas)
     for q in sl:   # cornice (parapetto sporgente) dove la sezione si restringe sopra la fetta
         i = zs.index(q['z0']); nxt = sum(areas[zs[i + 1]]) if i + 1 < len(zs) else None
-        if nxt is not None and nxt < 0.93 * sum(areas[q['z0']]) and q['z1'] < 0.97 * H and q['z1'] - q['z0'] > 0.5:
+        if ctx.g('cornice', True) and nxt is not None and nxt < 0.93 * sum(areas[q['z0']]) and q['z1'] < 0.97 * H and q['z1'] - q['z0'] > 0.5:
             B.prism(Polygon(q['r']).buffer(float(ctx.g('cornice_out', 0.6)), join_style=2), q['z1'] - 1.1, q['z1'], ctx.g('cornice_c', 'concrete'), A_STONE, 0.02 + 0.96 * q['z1'] / last, 'crown' if q['z0'] >= cz else 'shaft', simp=0.05)
     for q in sl:
-        grp = 'crown' if q['z0'] >= cz else 'shaft'
-        B.prism(q['r'], q['z0'], q['z1'], ctx.g('crown_c', 'steel') if q['z0'] > sz else c, FA if q['z0'] < sz else A_STONE,
-                0.02 + 0.96 * q['z1'] / last, grp, top=tc, simp=0.05)
+        grp = q.get('g') or ('crown' if q['z0'] >= cz else 'shaft')
+        B.prism(q['r'], q['z0'], q['z1'], q.get('c') or (ctx.g('crown_c', 'steel') if q['z0'] > sz else c), q.get('a', FA if q['z0'] < sz else A_STONE),
+                q['f'] if 'f' in q else 0.02 + 0.96 * q['z1'] / last, grp, top=q.get('top') or tc, simp=0.05)
+    # 'prims' (secondo passaggio 16/12/2026): primitive della Builder registrate da tools/lyon_profiles2.py: tetti a falda (wedge/hip),
+    # guglie (cone), cupole, tralicci (beam). Formato {m: metodo, a: [argomenti], k: {kwargs}}; {"p": anello} = Polygon.
+    def _cv(v):
+        if isinstance(v, dict) and 'p' in v: return Polygon(v['p'])
+        if isinstance(v, list): return [_cv(x) for x in v]
+        return v
+    for pr in d.get('prims', []):
+        getattr(B, pr['m'])(*[_cv(x) for x in pr['a']], **{k: _cv(v) for k, v in pr.get('k', {}).items()})
     return B
 
 

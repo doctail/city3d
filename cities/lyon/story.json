@@ -1341,12 +1341,44 @@
     "steel_z": 999.0,
     "crown_z": 40.0,
     "facade": "stone",
-    "file": "cities/lyon/models/saintjean_profile.json"
+    "file": "cities/lyon/models/saintjean_v2.json",
+    "cornice": false
    },
    "phases": [
     {
      "y": 1180,
-     "y1": 1476
+     "y1": 1200,
+     "groups": [
+      "choir"
+     ]
+    },
+    {
+     "y": 1250,
+     "y1": 1415,
+     "groups": [
+      "nave"
+     ]
+    },
+    {
+     "y": 1308,
+     "y1": 1322,
+     "groups": [
+      "tower_n"
+     ]
+    },
+    {
+     "y": 1390,
+     "y1": 1405,
+     "groups": [
+      "tower_s"
+     ]
+    },
+    {
+     "y": 1420,
+     "y1": 1474.5,
+     "groups": [
+      "facade"
+     ]
     }
    ],
    "label": true,
@@ -1355,7 +1387,7 @@
     "S46"
    ],
    "conf": "medium",
-   "note": "S11: begun 1180, finished 1476. Footprint and walls from BD TOPO (21 m); nave 32 m and two facade towers 44 m parametric. Phases span 296 years: the orbit short compresses them (lm_y0/lm_y1) | footprint from OSM way 136200148 (no height tags)",
+   "note": "S11: begun 1180, finished 1476. v2: axis and footprint from the OSM way 136200148 and its two tower footprints; documented dimensions (fr.wikipedia): 80 m long with a 20 m choir, nave 13.3 m wide, three naves 26 m, vaults 32.5 m (nave) and 24.3 m (choir), towers 44 m without spires; roof pitch, aisle height and transept are estimated. Phases: choir 1180-1200, nave 1250-1415, north tower 1308-22, south tower c.1400, facade 1420-1476 (phases [Likely], compressed by the orbit)",
    "label_name": "Cathédrale Saint-Jean-Baptiste"
   },
   {
@@ -1371,12 +1403,13 @@
     "steel_z": 999.0,
     "crown_z": 40.0,
     "facade": "stone",
-    "file": "cities/lyon/models/fourviere_profile.json"
+    "file": "cities/lyon/models/fourviere_v2.json",
+    "cornice": false
    },
    "phases": [
     {
      "y": 1872,
-     "y1": 1884
+     "y1": 1883.2
     }
    ],
    "label": true,
@@ -1385,7 +1418,7 @@
     "S16"
    ],
    "conf": "medium",
-   "note": "S10: works 1872-1884. Profile from OSM building:part export (towers 38-40 m, bodies 25-32 m); the OSM basilica way (2.5 m) is an error and ignored",
+   "note": "S10: works 1872-1884 (sanctuary first, then nave and the four towers). v2 (second pass): outline and heights from the OSM building:part export (walls 25 m, nave 30 m + gabled roof 5 m, tower parts 38/40 m); the 48 m tower height and the gilded 5.6 m Virgin statue are documented (fr.wikipedia); roof and cornice details parametric. The OSM basilica way (2.5 m) is an error and ignored. Details: cities/lyon/orbit/MONUMENTI_V2.md",
    "label_name": "Basilique Notre-Dame de Fourvière"
   },
   {
@@ -1512,12 +1545,13 @@
     "c": "iron",
     "steel_z": 0.0,
     "crown_z": 999.0,
-    "file": "cities/lyon/models/tourmetal_profile.json"
+    "file": "cities/lyon/models/tourmetal_v2.json",
+    "cornice": false
    },
    "phases": [
     {
      "y": 1892.0,
-     "y1": 1894.3
+     "y1": 1893.8
     }
    ],
    "label": true,
@@ -1525,8 +1559,8 @@
     "S41",
     "S16"
    ],
-   "conf": "low",
-   "note": "S41: 85.9 m, 1892-94. Position from the OSM footprint (way 45144233); four solid legs instead of the lattice (no height data)",
+   "conf": "medium",
+   "note": "S41: 85.9 m, 1892-94 (101 m with the later TV antenna, not modelled). v2: lattice tower (4 curved legs, cross-braces, X diagonals, 3 platforms at 26/54/80 m; only the 80 m observatory is documented) on the OSM footprint (way 45144233, ~19 m square). Parametric lattice, not surveyed",
    "label_name": "Tour métallique de Fourvière"
   },
   {
@@ -1692,12 +1726,37 @@
     "steel_z": 999.0,
     "crown_z": 999.0,
     "facade": "stone",
-    "file": "cities/lyon/models/stnizier_profile.json"
+    "file": "cities/lyon/models/stnizier_v2.json",
+    "cornice": false
    },
    "phases": [
     {
-     "y": 1303.0,
-     "y1": 1480.0
+     "y": 1303,
+     "y1": 1360,
+     "groups": [
+      "choir"
+     ]
+    },
+    {
+     "y": 1360,
+     "y1": 1450,
+     "groups": [
+      "nave"
+     ]
+    },
+    {
+     "y": 1450,
+     "y1": 1479.0,
+     "groups": [
+      "tower_n"
+     ]
+    },
+    {
+     "y": 1843,
+     "y1": 1855.5,
+     "groups": [
+      "tower_s"
+     ]
     }
    ],
    "label": true,
@@ -1706,7 +1765,7 @@
     "S16"
    ],
    "conf": "low",
-   "note": "S49: Gothic church c. 1303-1480. Footprint OSM (way 60801683); nave 24 m and tower/spire heights (50-72 m) estimated",
+   "note": "S49: Gothic church c. 1303-1480 (choir first, then transept and nave); north tower with a pink brick spire late 15th c.; the south tower and its openwork stone spire are 1843-1857, so they appear in the Long only when the city year reaches 1843. v2: outline from OSM way 60801683, west facade [Certain]; 74 x 28 m and ~29 m vault from geneawiki [Likely]; spire heights (56/60 m) and aisle heights estimated [Guessing]",
    "label_name": "Église Saint-Nizier"
   },
   {
