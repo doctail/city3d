@@ -1,0 +1,174 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-16T07:56:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "way",
+      "id": 440270631,
+      "bounds": {
+        "minlat": 45.7319114,
+        "minlon": 4.8173475,
+        "maxlat": 45.733344,
+        "maxlon": 4.8186229
+      },
+      "geometry": [
+        {
+          "lat": 45.7320741,
+          "lon": 4.8173761
+        },
+        {
+          "lat": 45.7320585,
+          "lon": 4.8174279
+        },
+        {
+          "lat": 45.7319704,
+          "lon": 4.8173797
+        },
+        {
+          "lat": 45.7319114,
+          "lon": 4.8173475
+        },
+        {
+          "lat": 45.7319154,
+          "lon": 4.817439
+        },
+        {
+          "lat": 45.7319182,
+          "lon": 4.8175042
+        },
+        {
+          "lat": 45.7319623,
+          "lon": 4.8179298
+        },
+        {
+          "lat": 45.732045,
+          "lon": 4.8179837
+        },
+        {
+          "lat": 45.7319762,
+          "lon": 4.8182752
+        },
+        {
+          "lat": 45.7319715,
+          "lon": 4.8183719
+        },
+        {
+          "lat": 45.7319784,
+          "lon": 4.8184073
+        },
+        {
+          "lat": 45.7325307,
+          "lon": 4.8185152
+        },
+        {
+          "lat": 45.7327627,
+          "lon": 4.8185475
+        },
+        {
+          "lat": 45.7327688,
+          "lon": 4.8185706
+        },
+        {
+          "lat": 45.7329014,
+          "lon": 4.8185751
+        },
+        {
+          "lat": 45.7332597,
+          "lon": 4.8186229
+        },
+        {
+          "lat": 45.7332811,
+          "lon": 4.8185427
+        },
+        {
+          "lat": 45.7333009,
+          "lon": 4.8184682
+        },
+        {
+          "lat": 45.733344,
+          "lon": 4.8183253
+        },
+        {
+          "lat": 45.7330027,
+          "lon": 4.8180881
+        },
+        {
+          "lat": 45.7328093,
+          "lon": 4.817874
+        },
+        {
+          "lat": 45.7325929,
+          "lon": 4.8177287
+        },
+        {
+          "lat": 45.732575,
+          "lon": 4.8176839
+        },
+        {
+          "lat": 45.732535,
+          "lon": 4.8175843
+        },
+        {
+          "lat": 45.7325085,
+          "lon": 4.8175181
+        },
+        {
+          "lat": 45.7324909,
+          "lon": 4.8175519
+        },
+        {
+          "lat": 45.732468,
+          "lon": 4.8175958
+        },
+        {
+          "lat": 45.7324439,
+          "lon": 4.817642
+        },
+        {
+          "lat": 45.7323602,
+          "lon": 4.8175687
+        },
+        {
+          "lat": 45.7320741,
+          "lon": 4.8173761
+        }
+      ],
+      "tags": {
+        "addr:floor": "0",
+        "air_conditioning": "yes",
+        "baby_feeding": "yes",
+        "changing_table": "yes",
+        "check_date": "2026-10-11",
+        "elevator": "yes",
+        "fee": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "level": "0",
+        "name": "Musée des Confluences",
+        "opening_hours": "Tu-Su 10:30-18:30",
+        "operator:type": "public",
+        "panoramax": "ed6a182b-fb8e-42ce-9caa-9bcec534f28e",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+33 4 28 38 12 12",
+        "ref:FR:museofile": "M7042",
+        "start_date": "2014-12-19",
+        "toilets": "yes",
+        "toilets:menstrual_products": "no",
+        "toilets:wheelchair": "yes",
+        "tourism": "museum",
+        "website": "https://www.museedesconfluences.fr/",
+        "wheelchair": "yes",
+        "wikidata": "Q8352",
+        "wikimedia_commons": "Category:Musée_des_Confluences",
+        "wikipedia": "fr:Musée des Confluences"
+      }
+    }
+  ]
+}

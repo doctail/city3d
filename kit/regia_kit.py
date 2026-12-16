@@ -101,6 +101,10 @@ class Data:
         self.cx = np.array([sum(q[0] for q in o['r']) / len(o['r']) for o in B + H])
         self.cy = np.array([sum(q[1] for q in o['r']) / len(o['r']) for o in B + H])
         self.by, self.bd = y, d
+        self._dem = None   # rilievo (DATA/dem.npz): usato solo dalla camera orbit_high con orbit.terrain_z
+        _dp = os.path.join(ddir, 'dem.npz')
+        if os.path.exists(_dp):
+            _z = np.load(_dp); self._dem = (_z['D'].astype(float), float(_z['x0']), float(_z['y0']), float(_z['cell']))
         ymin = min(float(np.nanmin(y)) if len(y) else 0, float(story['city'].get('start_year', 0)))
         self.OFF = int(max(0, -math.floor(ymin))) + 10
         act = np.zeros(2030 + self.OFF)
@@ -172,6 +176,11 @@ class Data:
         (x0, y0), (x1, y1) = P.min(0), P.max(0)
         return {'x': float(x0 + x1) / 2, 'y': float(y0 + y1) / 2, 'z': 0.0, 'h': 0.0, 'R': float(math.hypot(x1 - x0, y1 - y0)) / 2,
                 'kind': 'water', 'name': ws[0].get('name', name)}
+
+    def zdem(self, x, y):
+        if self._dem is None: return 0.0
+        D_, x0, y0, c = self._dem; i, j = int(round((y - y0) / c)), int(round((x - x0) / c))
+        return float(D_[min(max(i, 0), D_.shape[0] - 1), min(max(j, 0), D_.shape[1] - 1)])
 
     def extent(self, y, focus=None):
         m = (self.by <= y) & (self.bd > y)
@@ -297,7 +306,7 @@ def end_plan_of(story, story_mode):
     return recap, cta, src
 
 
-def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn):
+def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=None):
     """Pacing story: rewind fino a y_start, pausa 'lead', poi per ogni voce (cartello o sosta, per anno) corsa + sosta a 0,2 anni/s.
     Ritorna YEARS, SOSTA_T come Timeline.build. La velocita' di corsa e' ricavata dal tempo libero (tetto 25 anni/s, con avviso)."""
     YEARS, SOSTA_T = [], []
@@ -312,7 +321,10 @@ def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn):
     hold_t = sum(s['dur'] for _, _, s in items)
     n_jump = sum(1 for (y0, _, _), c in zip(items, [y_start] + [i[1] for i in items[:-1]]) if c - y0 > 1e-6)
     free = end_t - t0 - hold_t - 0.04 * n_jump
-    total = sum(max(0.0, y0 - c) for (y0, _, _), c in zip(items, [y_start] + [i[1] for i in items[:-1]])) + max(0.0, 2026.0 - cur)
+    # opt-in regia.early {until_year, rate_mul}: le corse che finiscono entro until_year vanno rate_mul volte piu' veloci (anni piu' rapidi nell'inizio); assente = invariato
+    E_UY, E_MUL = (float(early['until_year']), float(early.get('rate_mul', 1.0))) if early else (-1e9, 1.0)
+    mulf = lambda y0_: E_MUL if y0_ <= E_UY else 1.0
+    total = sum(max(0.0, y0 - c) / mulf(y0) for (y0, _, _), c in zip(items, [y_start] + [i[1] for i in items[:-1]])) + max(0.0, 2026.0 - cur)
     JUMP = 0.04   # taglio netto quando la voce successiva sta prima dell'anno corrente
     if free <= 0.5:
         warn(f'pacing story: i cartelli ({hold_t:.0f} s) riempiono il tempo ({end_t - t0:.0f} s): alza regia.duration o togli cartelli')
@@ -323,7 +335,7 @@ def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn):
     t = t0; cur = y_start
     for y0, y1, s in items:
         if y0 - cur > 1e-6:
-            dt = (y0 - cur) / rate; YEARS += [(t, cur), (t + dt, y0)]; t += dt
+            dt = (y0 - cur) / (rate * mulf(y0)); YEARS += [(t, cur), (t + dt, y0)]; t += dt
         elif cur - y0 > 1e-6:
             YEARS += [(t, cur), (t + JUMP, y0)]; t += JUMP
         SOSTA_T.append((t, t + s['dur'], s))
@@ -664,7 +676,16 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     if orbit:   # soste/cartelli con monumento: abbastanza lunghi per zoom-in + fasi del monumento + zoom-out
         for s in SOSTE:
             if s.get('_tg') is not None and s['_tg'].get('kind') == 'landmark': s['dur'] = max(s['dur'], ZIN + ZOUT + ZHOLD)
+    if story_mode and R.get('early'):   # opt-in regia.early {until_year, hold_scale, hold_min}: cartelli/soste senza monumento prima di until_year piu' brevi (solo se non sono gia' sotto hold_min)
+        EA = R['early']
+        for s in SOSTE:
+            if s['y0'] <= float(EA['until_year']) and not (s.get('_tg') is not None and s['_tg'].get('kind') == 'landmark'):
+                s['dur'] = round(min(s['dur'], max(float(EA.get('hold_min', 3.5)), s['dur'] * float(EA.get('hold_scale', 1.0)))), 2)
     SOSTE.sort(key=lambda s: (s['y0'], s['_i']))
+    if story_mode and R.get('early') and float(R['early'].get('creep', 0.0)) > 0:   # opt-in early.creep (anni/s): durante i cartelli senza monumento prima di until_year l'anno scorre piano (la citta' cresce, mai fermo); mai oltre l'anno della voce successiva - 0,5
+        for a, b in zip(SOSTE, SOSTE[1:]):
+            if a.get('_card') and a['y1'] == a['y0'] and a['y0'] <= float(R['early']['until_year']) and not (a.get('_tg') is not None and a['_tg'].get('kind') == 'landmark') and b['y0'] - a['y0'] > 1.0:
+                a['y1'] = round(min(a['y0'] + float(R['early']['creep']) * a['dur'], b['y0'] - 0.5), 2); a['_creep'] = True
     for a, b in zip(SOSTE, SOSTE[1:]):
         if b['y0'] < a['y1'] - 1e-6 and not story_mode:
             warn(f"soste sovrapposte negli anni: '{a['caption']}' ({a['y0']}-{a['y1']}) e '{b['caption']}' ({b['y0']}-{b['y1']})")
@@ -741,7 +762,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         if drone:
             YEARS, SOSTA_T, tinfo = build_story_drone(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, D, focus, dcfg, fin, natural=auto, rmin=rmin)
         else:
-            YEARS, SOSTA_T = build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn)
+            YEARS, SOSTA_T = build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=R.get('early'))
     else:
         TL = Timeline(D, rmin, rmax, warn)
         YEARS, SOSTA_T = TL.build(FIXED, SOSTE, tail)
@@ -760,6 +781,11 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             _ex = dict(s_.get('_c') or {}); _ex.update({k_: v_ for k_, v_ in s_.items() if k_ in ('lm_y0', 'lm_y1')})   # lm_y0/lm_y1 anche sui cartelli (Lione: fasi lunghe compresse nella sosta)
             if 'lm_y0' in _ex or (y_start <= b_ and 0 < e_ - b_ <= 12.0):
                 LMY.append([round(ta, 2), round(tb, 2), tg_['name'], float(_ex.get('lm_y0', b_ - 0.05)), float(_ex.get('lm_y1', e_ + 0.05))])
+        for t0, t1, s_ in SOSTA_T:   # cartelli (anno fermo per tutta la scheda): tengono l'anno esatto fino a 4 ms prima della fine (la rampa verso la sosta successiva non entra nella scheda)
+            if not s_.get('_card') or s_.get('_creep') or t1 - t0 < 1.0: continue
+            ya = float(np.interp(t0 + 0.02, [p[0] for p in YL], [p[1] for p in YL]))
+            YL = [p for p in YL if not (t0 + 0.02 < p[0] <= t1 + 1e-6 and abs(p[1] - ya) < 0.5)] + [(t1 - 0.004, ya)]
+            YL.sort(key=lambda p: p[0])
         YEARS = YL; year_at = make_year_at(YEARS)
 
     # ---------- camera ----------
@@ -928,9 +954,22 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     elif orbit:
         # camera alta e semi-fissa: giro costante attorno al centro della citta' (quota costante); sulle soste con monumento zoom esponenziale (d geometrica) dentro e fuori
         deg_s = float(OZ.get('deg_s', 0.9)); H = float(OZ.get('alt', 1400.0)); el_o = float(OZ.get('el', 38.0)); d_o = H / math.sin(math.radians(el_o))
-        C0 = (fx_, fy_, 0.0); azo = lambda t: az_def + deg_s * t
-        try: from kit import drone_kit as _DKo; _dem = _DKo.load_dem(ddir)   # 16 dic (Lione, colline): bersaglio sopra il suolo e camera mai dentro il rilievo (opt-out: nessun dem.npz = piatto)
-        except Exception: _dem = None
+        C0 = (fx_, fy_, 0.0)
+        EO = OZ.get('early') or {}   # opt-in orbit.early {until_t, deg_s, pan, pull}: nei primi until_t s giro piu' veloce (deg_s) e il centro scivola sul bersaglio di ogni scheda senza monumento (pan 0..1, pull = quota di avvicinamento); assente = invariato
+        _te, _de = float(EO.get('until_t', 0.0)), float(EO.get('deg_s', deg_s))
+        azo = lambda t: az_def + deg_s * t + (_de - deg_s) * min(max(t, 0.0), _te)
+        _sm = lambda x: min(max(x, 0.0), 1.0) ** 2 * (3.0 - 2.0 * min(max(x, 0.0), 1.0))
+        PANS = [(t0_, t1_, s_['_tg']) for t0_, t1_, s_ in SOSTA_T if EO.get('pan') and s_.get('_tg') is not None and s_['_tg'].get('kind') != 'landmark' and t0_ < _te + 6.0] if EO else []
+        def panw(t):
+            w_, tg_ = 0.0, None
+            for a_, b_, g_ in PANS:
+                v_ = _sm((t - (a_ - 2.0)) / 2.0) * (1.0 - _sm((t - b_) / 2.0))
+                if v_ > w_: w_, tg_ = v_, g_
+            return w_, tg_
+        _dem = None
+        if OZ.get('dem'):   # 16 dic (Lione, colline): opt-in `orbit.dem: true` = bersaglio sopra il suolo e camera mai dentro il rilievo; default OFF (NYC identico a prima)
+            try: from kit import drone_kit as _DKo; _dem = _DKo.load_dem(ddir)
+            except Exception: _dem = None
         def _gz(x_, y_): return float(_dem(x_, y_)) if _dem is not None else 0.0
         def _el_ok(T_, d_, el_, az_, clr=45.0):
             if _dem is None: return el_
@@ -939,25 +978,38 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
                 if p_[2] >= _gz(p_[0], p_[1]) + clr: return float(e_)
             return 75.0
         CP = OZ.get('c_path'); _ya = make_year_at(YEARS)   # centro del giro che segue la citta' che cresce: [[anno, x, y], ...] (altrimenti fisso sul fuoco)
-        def Cof(t):
-            if not CP: return C0
+        def Cof0(t):
+            if not CP: return (C0[0], C0[1], D.zdem(C0[0], C0[1]) if TZ else 0.0)
             a, xs_, ys_ = [p[0] for p in CP], [p[1] for p in CP], [p[2] for p in CP]; y_ = _ya(t)
-            return (float(np.interp(y_, a, xs_)), float(np.interp(y_, a, ys_)), 0.0)
-        wps = [(t_, Cof(t_), d_o, el_o, azo(t_), 35) for t_ in np.arange(0.0, DUR + 0.01, 4.0)]
+            x__, y__ = float(np.interp(y_, a, xs_)), float(np.interp(y_, a, ys_)); return (x__, y__, D.zdem(x__, y__) if TZ else 0.0)
+        def Cof(t):
+            c0_ = Cof0(t)
+            if not PANS: return c0_
+            w_, g_ = panw(t); w_ *= float(EO.get('pan', 0.0))
+            if g_ is None or w_ <= 0: return c0_
+            return (c0_[0] + (g_['x'] - c0_[0]) * w_, c0_[1] + (g_['y'] - c0_[1]) * w_, c0_[2])
+        AP = OZ.get('alt_path')   # opzionale: quota che cresce con la citta' [[anno, quota_m], ...] (assente = quota costante, comportamento NYC invariato)
+        def dof(t):
+            if not AP: return d_o * (1.0 - float(EO.get('pull', 0.0)) * panw(t)[0] if PANS else 1.0)
+            return float(np.interp(_ya(t), [p_[0] for p_ in AP], [p_[1] for p_ in AP])) / math.sin(math.radians(el_o))
+        TZ = bool(OZ.get('terrain_z'))   # opzionale: il bersaglio del monumento include la quota del terreno (citta' con rilievo, es. Notre-Dame de la Garde)
+        wps = [(t_, Cof(t_), dof(t_), el_o, azo(t_), 35) for t_ in (sorted(set(np.arange(0.0, DUR + 0.01, 4.0).tolist() + (np.arange(0.0, _te + 8.0, 1.0).tolist() if PANS or _te else []))))]
+        ZT = []   # intervalli di zoom su monumento (per il render rado: sempre completi)
         def lerp3(a, b, u): return tuple(a[i] + (b[i] - a[i]) * u for i in range(3))
         for t0, t1, s in SOSTA_T:
             tg = s.get('_tg')
             if tg is None or tg.get('kind') != 'landmark' or t1 - t0 < ZIN + ZOUT + 1.0: continue
             mul, el = SHOT.get(s.get('shot', 'medium'), SHOT['medium'])
-            d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * d_o); T3 = (tg['x'], tg['y'], _gz(tg['x'], tg['y']) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
+            d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * dof(t0 + ZIN)); T3 = (tg['x'], tg['y'], (_gz(tg['x'], tg['y']) if _dem is not None else (D.zdem(tg['x'], tg['y']) if TZ else 0.0)) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
             wps = [w for w in wps if not (t0 - 0.5 <= w[0] <= t1 + 0.5)]
+            ZT.append([round(t0, 2), round(t1, 2), tg['name']])
             for k in range(0, 7):   # zoom-in esponenziale: d = d_o * (d/d_o)^u, bersaglio e inclinazione con smoothstep
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = d_o * (d / d_o) ** u
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = dof(t0 + ZIN) * (d / dof(t0 + ZIN)) ** u
                 wps.append((tt, Tk, dk, _el_ok(Tk, dk, el_o + (el - el_o) * ue, azo(tt)), azo(tt), 35))
             for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, _el_ok(T3, d, el, azo(tt)), azo(tt), 35))
             wps.append((t1 - ZOUT, T3, d, _el_ok(T3, d, el, azo(t1 - ZOUT)), azo(t1 - ZOUT), 35))
             for k in range(1, 7):
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (d_o / d) ** u
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (dof(t1) / d) ** u
                 wps.append((tt, Tk, dk, _el_ok(Tk, dk, el + (el_o - el) * ue, azo(tt)), azo(tt), 35))
         cam = continuous_cam(wps, DUR)
     elif cont:
@@ -997,7 +1049,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
              'duration': DUR, 'lens': (LENS_MM if drone else 35), 'years': [[t, y] for t, y in YEARS], 'cam': cam}
     if night: sched['night_t'] = night_t
     if drone: sched['camera'] = 'drone'; sched['drone'] = drone_info
-    if orbit: sched['camera'] = 'orbit_high'; sched['lm_year'] = LMY
+    if orbit: sched['camera'] = 'orbit_high'; sched['lm_year'] = LMY; sched['zoom_t'] = ZT
     if drone and tinfo['natural']: sched['duration_auto'] = True
     if b_start is not None: sched['b_start'] = b_start
     sched['soste'] = [[round(t0, 2), round(t1, 2), s['y0'], s['y1'], s['caption']] for t0, t1, s in SOSTA_T if not s.get('_card')]

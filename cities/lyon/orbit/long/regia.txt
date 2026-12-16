@@ -1,0 +1,119 @@
+Lyon: regia automatica (kit/regia_kit.py)
+
+Durata 10:00.0  fotogrammi 14400  inquadrature 3  stacco medio ogni 200.0 s
+Musica: waking_monument  b_start 260.0  notte 550.0
+
+ANCORE (video -> anno):
+   0:00.0   2026.00  
+   0:03.0   2026.00  
+   0:09.5    -43.00  
+   9:10.0   2026.00  
+
+SOSTE (video -> anni):
+  0:12.9-0:17.7  -43.0->-41.0  Lugdunum is founded (43 BC)  [forza 6.0, crowd]
+  0:17.7-0:23.3  -43.0->-29.0  A colony on the hill  [forza 0.0]
+  0:23.5-0:27.7  -20.0->-16.5  Water for the hill  [forza 0.0]
+  0:27.7-0:35.7  -16.0->-14.0  Theatre of Fourvière (16–14 BC)  [forza 4.0, stone]
+  0:35.7-0:39.9  -12.0->-10.5  The Altar of the Three Gauls  [forza 0.0]
+  0:40.0-0:44.2  -10.0->0.5  An emperor is born  [forza 0.0]
+  0:44.4-0:52.4  17.0->19.5  Amphitheatre of the Three Gauls (AD 19)  [forza 4.0, stone]
+  0:52.9-0:57.1  48.0->58.5  The emperor speaks  [forza 0.0]
+  0:59.2-1:07.2  176.5->177.5  The martyrs of Lugdunum (AD 177)  [forza 5.0, bell]
+  1:07.3-1:12.1  177.0->189.0  The martyrs  [forza 0.0]
+  1:12.4-1:18.9  197.0->197.0  Rome fights over Gaul  [forza 0.0]
+  1:27.5-1:32.5  443.0->443.0  Burgundians in Sapaudia  [forza 0.0]
+  1:35.7-1:42.2  534.0->534.0  Burgundians and Franks  [forza 0.0]
+  1:51.6-1:56.6  798.0->798.0  Charlemagne's archbishop  [forza 0.0]
+  1:58.1-2:03.1  843.0->843.0  A kingdom in the middle  [forza 0.0]
+  2:09.8-2:14.8  1032.0->1032.0  An empire's western edge  [forza 0.0]
+  2:17.5-2:25.5  1107.0->1107.0  A Romanesque abbey  [forza 0.0]
+  2:28.0-2:36.0  1180.0->1195.0  Saint-Jean cathedral is begun (1180)  [forza 5.0, bell]
+  2:36.1-2:42.1  1180.0->1180.0  Saint-Jean rises  [forza 0.0]
+  2:44.4-2:49.4  1245.0->1245.0  A council in Lyon  [forza 0.0]
+  2:50.4-2:55.4  1274.0->1274.0  A second council  [forza 0.0]
+  2:56.4-3:04.4  1303.0->1303.0  The church of the merchants  [forza 0.0]
+  3:04.7-3:09.7  1312.0->1312.0  Lyon joins France  [forza 0.0]
+  3:15.0-3:20.0  1461.0->1465.0  The fairs of Lyon (1461–83)  [forza 6.0, crowd]
+  3:20.0-3:26.0  1461.0->1461.0  Fairs and bankers  [forza 0.0]
+  3:26.5-3:31.5  1473.0->1473.0  The first printers  [forza 0.0]
+  3:33.7-3:39.7  1536.0->1536.0  Silk comes to Lyon  [forza 0.0]
+  3:40.6-3:45.6  1562.0->1562.0  The Protestants take Lyon  [forza 0.0]
+  3:47.1-3:52.1  1604.0->1604.0  A pasture becomes a square  [forza 0.0]
+  3:53.6-4:01.6  1646.0->1646.0  A town hall for the merchants  [forza 0.0]
+  4:03.8-4:08.8  1708.0->1715.0  Place Bellecour, a royal square (1715)  [forza 4.0, chime]
+  4:08.8-4:13.8  1713.0->1713.0  The king in bronze  [forza 0.0]
+  4:14.8-4:22.8  1741.0->1741.0  Soufflot on the Rhône  [forza 0.0]
+  4:24.6-4:31.6  1793.6->1793.8  The siege of Lyon (9 Aug–9 Oct 1793)  [forza 4.2, cannon]
+  4:31.7-4:37.7  1793.6->1793.6  Lyon against Paris  [forza 0.0]
+  4:37.7-4:43.7  1793.8->1793.8  The city surrenders  [forza 0.0]
+  4:43.7-4:49.7  1793.8->1793.8  Ville-Affranchie  [forza 0.0]
+  4:49.7-4:54.7  1793.9->1793.9  Bellecour loses its king  [forza 0.0]
+  4:54.9-4:59.9  1801.0->1803.0  Jacquard's loom takes shape (1801)  [forza 4.0, hammer]
+  4:60.0-5:06.0  1801.0->1801.0  A mechanism for the loom  [forza 0.0]
+  5:06.9-5:14.9  1827.0->1827.0  An opera house  [forza 0.0]
+  5:15.0-5:20.0  1830.0->1830.0  A belt of forts  [forza 0.0]
+  5:20.1-5:26.1  1831.9->1831.9  The first canut revolt (Nov 1831)  [forza 6.0, crowd]
+  5:26.1-5:33.1  1831.9->1831.9  The canuts take the city  [forza 0.0]
+  5:33.1-5:39.1  1831.9->1831.9  The cost  [forza 0.0]
+  5:39.2-5:45.2  1834.3->1834.3  The canuts rise again (April 1834)  [forza 8.0, boom]
+  5:45.2-5:52.2  1834.3->1834.3  The bloody week  [forza 0.0]
+  5:52.2-5:57.2  1834.3->1834.3  A fort to watch the hill  [forza 0.0]
+  5:57.3-6:05.3  1835.0->1835.0  Twenty-four columns  [forza 0.0]
+  6:05.5-6:10.5  1843.0->1843.0  The first power loom  [forza 0.0]
+  6:10.9-6:16.9  1852.0->1852.0  Three towns join Lyon  [forza 0.0]
+  6:16.9-6:22.9  1853.0->1853.0  The city crosses the Rhône  [forza 0.0]
+  6:23.0-6:29.0  1856.4->1856.5  The Rhône floods the left bank (May 1856)  [forza 4.0, water]
+  6:29.1-6:36.1  1856.4->1856.4  The Rhône breaks out  [forza 0.0]
+  6:36.1-6:42.1  1856.4->1856.4  The emperor visits  [forza 0.0]
+  6:42.1-6:47.1  1857.0->1857.0  Under Fourvière  [forza 0.0]
+  6:47.1-6:53.1  1857.1->1857.1  A street through the Presqu'île  [forza 0.0]
+  6:53.6-7:01.6  1872.0->1884.0  Basilica of Notre-Dame de Fourvière (1872–84)  [forza 5.0, bell]
+  7:01.6-7:07.6  1872.0->1872.0  A vow in stone  [forza 0.0]
+  7:08.1-7:13.1  1884.0->1884.0  The basilica stands  [forza 0.0]
+  7:13.4-7:21.4  1892.0->1892.0  A tower on the hill  [forza 0.0]
+  7:23.2-7:30.2  1944.7->1944.7  The bridges are blown up (Sept 1944)  [forza 7.2, crash]
+  7:30.3-7:37.3  1944.7->1944.7  The bridges fall  [forza 0.0]
+  7:37.3-7:42.3  1944.7->1944.7  Lyon is free  [forza 0.0]
+  7:42.3-7:47.3  1946.0->1946.0  Lafayette reopens  [forza 0.0]
+  7:47.5-7:52.5  1952.0->1952.0  Pont Pasteur reopens  [forza 0.0]
+  7:52.8-7:58.8  1960.0->1960.0  Barracks into business  [forza 0.0]
+  7:59.2-8:07.2  1972.0->1977.0  La Part-Dieu and its Crayon tower (1977)  [forza 4.0, build]
+  8:07.3-8:12.3  1974.0->1974.0  The metro  [forza 0.0]
+  8:12.3-8:18.3  1975.0->1975.0  Europe's biggest urban mall  [forza 0.0]
+  8:18.5-8:23.5  1981.0->1983.0  Part-Dieu station opens (1983)  [forza 4.0, train]
+  8:24.0-8:29.0  1998.0->1998.0  A world heritage hill  [forza 0.0]
+  8:29.4-8:37.4  2008.0->2008.0  A tower named Oxygen  [forza 0.0]
+  8:37.6-8:45.6  2013.5->2013.5  The tallest in Lyon  [forza 0.0]
+  8:45.6-8:50.6  2014.0->2014.0  Part-Dieu again  [forza 0.0]
+  8:50.6-8:58.6  2014.4->2015.0  Musée des Confluences (2014)  [forza 4.0, chime]
+  8:58.6-9:04.6  2015.0->2015.0  Where two rivers meet  [forza 0.0]
+  9:04.9-9:09.9  2023.0->2023.0  Lyon today  [forza 0.0]
+
+ANNO OGNI 30 s:
+  0:00   2026.0  (0.00 anni/s)
+  0:30    -15.4  (0.25 anni/s)
+  1:00    176.6  (0.12 anni/s)
+  1:30    443.0  (0.00 anni/s)
+  2:00    843.0  (0.00 anni/s)
+  2:30   1183.7  (1.88 anni/s)
+  3:00   1303.0  (0.00 anni/s)
+  3:30   1473.0  (0.00 anni/s)
+  4:00   1646.0  (0.00 anni/s)
+  4:30   1793.7  (0.03 anni/s)
+  5:00   1801.0  (3.85 anni/s)
+  5:30   1831.9  (0.00 anni/s)
+  6:00   1835.0  (0.00 anni/s)
+  6:30   1856.4  (0.00 anni/s)
+  7:00   1879.9  (2.45 anni/s)
+  7:30   1944.7  (0.07 anni/s)
+  8:00   1972.5  (0.62 anni/s)
+  8:30   2008.0  (0.00 anni/s)
+  9:00   2015.0  (0.00 anni/s)
+  9:30   2026.0  (0.00 anni/s)
+
+Velocita fuori dalle soste: mediana 28.32 anni/s, max 56.7 anni/s
+Soste: 78, 469 s (87% del giorno)
+
+AVVISI:
+  - durata 600.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
+  - pacing story: la corsa tra i cartelli servirebbe 28.3 anni/s (tetto 25): alza regia.duration o accorcia hold_s

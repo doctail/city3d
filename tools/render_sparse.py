@@ -58,13 +58,17 @@ def fill(plan_path, src, dst, jobs=4):
     miss = [f for f in R if not os.path.exists(name(f))]
     if miss: raise SystemExit(f'mancano {len(miss)} fotogrammi renderizzati (primo: {miss[0]}) in {src}')
     for f in R: shutil.copy(name(f), os.path.join(dst, f'{f:0{nw}d}.jpg'))
-    # blocchi: sequenze di renderizzati a distanza costante > 1 (il passo), raggruppate per ricostruirle in un'unica chiamata
-    blocks = []; cur = [R[0]]
-    for f in R[1:]:
-        if len(cur) >= 2 and f - cur[-1] != cur[-1] - cur[-2]:
-            blocks.append(cur); cur = [cur[-1], f] if f - cur[-1] > 1 else [f]
-        else: cur.append(f)
-    blocks.append(cur)
+    # piano con 'intervals' (fortfix, 16 dic): solo dentro ogni intervallo; tra gli intervalli NON si ricostruisce nulla
+    groups = [[f for f in R if a <= f <= b] for a, b in P['intervals']] if P.get('intervals') else [R]
+    blocks = []
+    for G in groups:
+        if not G: continue
+        cur = [G[0]]
+        for f in G[1:]:
+            if len(cur) >= 2 and f - cur[-1] != cur[-1] - cur[-2]:
+                blocks.append(cur); cur = [cur[-1], f] if f - cur[-1] > 1 else [f]
+            else: cur.append(f)
+        blocks.append(cur)
     blocks = [b for b in blocks if len(b) >= 2 and b[1] - b[0] > 1]
     def work(b):
         gap = b[1] - b[0]; fps_in = FPS / gap
@@ -98,8 +102,14 @@ if __name__ == '__main__':
     elif a[0] == 'subset':   # subset piano.json out.json lo hi -> solo i fotogrammi renderizzati tra lo e hi (inclusi); aggiunge gli estremi
         P = json.load(open(a[1])); lo, hi = int(a[3]), int(a[4])
         R = [f for f in P['render'] if lo <= f <= hi]
-        for e in (lo, hi):
-            if e not in R: R.append(e)
+        if P.get('intervals'):   # fortfix: intervalli tagliati a [lo, hi]; gli estremi sono quelli degli intervalli, non lo/hi
+            iv = [[max(x, lo), min(y, hi)] for x, y in P['intervals'] if y >= lo and x <= hi]; P['intervals'] = iv
+            for x, y in iv:
+                for e in (x, y):
+                    if e not in R: R.append(e)
+        else:
+            for e in (lo, hi):
+                if e not in R: R.append(e)
         P['render'] = sorted(R); json.dump(P, open(a[2], 'w')); print(f'subset {lo}-{hi}: {len(R)} fotogrammi da renderizzare')
     elif a[0] == 'only':
         print(','.join(map(str, json.load(open(a[1]))['render'])))
