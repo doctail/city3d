@@ -1394,7 +1394,7 @@ if dem_at:
 if CITY.get('merge_parts') and PARTS:
     from mathutils import Matrix as _Mx
     _grp = {}
-    for pt in PARTS: _grp.setdefault((pt['b0'], pt['d0'], round(pt.get('zg', 0.0), 1), pt['obj'].visible_shadow), []).append(pt)
+    for pt in PARTS: _grp.setdefault((pt['b0'], pt['d0'], round(pt.get('zg', 0.0), 1), pt['obj'].visible_shadow, pt.get('nm')), []).append(pt)
     _newp = []; _rm_o = []; _rm_m = []
     for _k, _ps in _grp.items():
         if len(_ps) == 1: sc.collection.objects.link(_ps[0]['obj']); _newp.append(_ps[0]); continue   # resta in scena anche senza la collezione
@@ -1406,7 +1406,7 @@ if CITY.get('merge_parts') and PARTS:
         _o = obj(f"lm_{_ps[0]['obj'].name.split('_')[1]}_g{len(_newp)}", _bm, CM); _o.data.color_attributes.active_color_name = 'col'
         _o.location.z = _z; _o.scale.z = 0.0; _o.visible_shadow = _k[3]
         for p_ in _ps: _rm_o.append(p_['obj']); _rm_m.append(p_['obj'].data)
-        _newp.append({'obj': _o, 'z0': _z, 'b0': _k[0], 'b1': _k[0], 'd0': _k[1], 'd1': _k[1]})
+        _newp.append({'nm': _k[4], 'obj': _o, 'z0': _z, 'b0': _k[0], 'b1': _k[0], 'd0': _k[1], 'd1': _k[1]})
     # 29 ott: 10.009 remove() uno per uno costavano 27 minuti (ogni remove scorre tutto il file): una sola batch_remove
     sc.collection.children.unlink(LMCOL)   # le parti unite escono dalla scena (restano solo in memoria, non vengono rese)
     log('monumenti: parti staccate dalla scena:', len(_rm_o))

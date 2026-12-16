@@ -1,0 +1,83 @@
+{
+ "didascalie": [
+  {
+   "t_in": 258.08,
+   "t_out": 262.68,
+   "date": "1784",
+   "title": "The Bastille falls (1789)",
+   "line": "14 July 1789",
+   "sober": false
+  },
+  {
+   "t_in": 627.92,
+   "t_out": 632.52,
+   "date": "2018",
+   "title": "Notre-Dame: fire and rebirth (2019-2024)",
+   "line": "15 April 2019 – 7 December 2024",
+   "sober": false
+  }
+ ],
+ "soste": [
+  {
+   "t_in": 15.7,
+   "t_out": 26.7,
+   "title": "Philippe Augustus walls the city",
+   "sub": "1190-1215"
+  },
+  {
+   "t_in": 78.36,
+   "t_out": 89.36,
+   "title": "Charles V: a new wall and the Bastille",
+   "sub": "1356-1383"
+  },
+  {
+   "t_in": 140.3,
+   "t_out": 151.3,
+   "title": "Pont Neuf and the Grande Galerie",
+   "sub": "1578-1612"
+  },
+  {
+   "t_in": 193.03,
+   "t_out": 204.03,
+   "title": "Les Invalides and its golden dome",
+   "sub": "1670-1706"
+  },
+  {
+   "t_in": 258.07,
+   "t_out": 269.07,
+   "title": "The Bastille falls",
+   "sub": "1789"
+  },
+  {
+   "t_in": 334.42,
+   "t_out": 339.42,
+   "title": "Canal Saint-Martin is dug",
+   "sub": "1822-1825"
+  },
+  {
+   "t_in": 402.74,
+   "t_out": 415.74,
+   "title": "Haussmann cuts through old Paris",
+   "sub": "1853-1870"
+  },
+  {
+   "t_in": 475.69,
+   "t_out": 486.69,
+   "title": "The Eiffel Tower rises",
+   "sub": "1887-1889"
+  },
+  {
+   "t_in": 575.43,
+   "t_out": 586.43,
+   "title": "Tour Montparnasse and Centre Pompidou",
+   "sub": "1969-1977"
+  },
+  {
+   "t_in": 627.9,
+   "t_out": 638.9,
+   "title": "Notre-Dame: fire and rebirth",
+   "sub": "2019-2024"
+  }
+ ],
+ "subscribe_t": 409
+}
