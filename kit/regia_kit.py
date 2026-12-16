@@ -101,6 +101,10 @@ class Data:
         self.cx = np.array([sum(q[0] for q in o['r']) / len(o['r']) for o in B + H])
         self.cy = np.array([sum(q[1] for q in o['r']) / len(o['r']) for o in B + H])
         self.by, self.bd = y, d
+        self._dem = None   # rilievo (DATA/dem.npz): usato solo dalla camera orbit_high con orbit.terrain_z
+        _dp = os.path.join(ddir, 'dem.npz')
+        if os.path.exists(_dp):
+            _z = np.load(_dp); self._dem = (_z['D'].astype(float), float(_z['x0']), float(_z['y0']), float(_z['cell']))
         ymin = min(float(np.nanmin(y)) if len(y) else 0, float(story['city'].get('start_year', 0)))
         self.OFF = int(max(0, -math.floor(ymin))) + 10
         act = np.zeros(2030 + self.OFF)
@@ -172,6 +176,11 @@ class Data:
         (x0, y0), (x1, y1) = P.min(0), P.max(0)
         return {'x': float(x0 + x1) / 2, 'y': float(y0 + y1) / 2, 'z': 0.0, 'h': 0.0, 'R': float(math.hypot(x1 - x0, y1 - y0)) / 2,
                 'kind': 'water', 'name': ws[0].get('name', name)}
+
+    def zdem(self, x, y):
+        if self._dem is None: return 0.0
+        D_, x0, y0, c = self._dem; i, j = int(round((y - y0) / c)), int(round((x - x0) / c))
+        return float(D_[min(max(i, 0), D_.shape[0] - 1), min(max(j, 0), D_.shape[1] - 1)])
 
     def extent(self, y, focus=None):
         m = (self.by <= y) & (self.bd > y)
@@ -760,6 +769,11 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             _ex = dict(s_.get('_c') or {}); _ex.update({k_: v_ for k_, v_ in s_.items() if k_ in ('lm_y0', 'lm_y1')})   # lm_y0/lm_y1 anche sui cartelli (Lione: fasi lunghe compresse nella sosta)
             if 'lm_y0' in _ex or (y_start <= b_ and 0 < e_ - b_ <= 12.0):
                 LMY.append([round(ta, 2), round(tb, 2), tg_['name'], float(_ex.get('lm_y0', b_ - 0.05)), float(_ex.get('lm_y1', e_ + 0.05))])
+        for t0, t1, s_ in SOSTA_T:   # cartelli (anno fermo per tutta la scheda): tengono l'anno esatto fino a 4 ms prima della fine (la rampa verso la sosta successiva non entra nella scheda)
+            if not s_.get('_card') or t1 - t0 < 1.0: continue
+            ya = float(np.interp(t0 + 0.02, [p[0] for p in YL], [p[1] for p in YL]))
+            YL = [p for p in YL if not (t0 + 0.02 < p[0] <= t1 + 1e-6 and abs(p[1] - ya) < 0.5)] + [(t1 - 0.004, ya)]
+            YL.sort(key=lambda p: p[0])
         YEARS = YL; year_at = make_year_at(YEARS)
 
     # ---------- camera ----------
@@ -942,24 +956,31 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             return 75.0
         CP = OZ.get('c_path'); _ya = make_year_at(YEARS)   # centro del giro che segue la citta' che cresce: [[anno, x, y], ...] (altrimenti fisso sul fuoco)
         def Cof(t):
-            if not CP: return C0
+            if not CP: return (C0[0], C0[1], D.zdem(C0[0], C0[1]) if TZ else 0.0)
             a, xs_, ys_ = [p[0] for p in CP], [p[1] for p in CP], [p[2] for p in CP]; y_ = _ya(t)
-            return (float(np.interp(y_, a, xs_)), float(np.interp(y_, a, ys_)), 0.0)
-        wps = [(t_, Cof(t_), d_o, el_o, azo(t_), 35) for t_ in np.arange(0.0, DUR + 0.01, 4.0)]
+            x__, y__ = float(np.interp(y_, a, xs_)), float(np.interp(y_, a, ys_)); return (x__, y__, D.zdem(x__, y__) if TZ else 0.0)
+        AP = OZ.get('alt_path')   # opzionale: quota che cresce con la citta' [[anno, quota_m], ...] (assente = quota costante, comportamento NYC invariato)
+        def dof(t):
+            if not AP: return d_o
+            return float(np.interp(_ya(t), [p_[0] for p_ in AP], [p_[1] for p_ in AP])) / math.sin(math.radians(el_o))
+        TZ = bool(OZ.get('terrain_z'))   # opzionale: il bersaglio del monumento include la quota del terreno (citta' con rilievo, es. Notre-Dame de la Garde)
+        wps = [(t_, Cof(t_), dof(t_), el_o, azo(t_), 35) for t_ in np.arange(0.0, DUR + 0.01, 4.0)]
+        ZT = []   # intervalli di zoom su monumento (per il render rado: sempre completi)
         def lerp3(a, b, u): return tuple(a[i] + (b[i] - a[i]) * u for i in range(3))
         for t0, t1, s in SOSTA_T:
             tg = s.get('_tg')
             if tg is None or tg.get('kind') != 'landmark' or t1 - t0 < ZIN + ZOUT + 1.0: continue
             mul, el = SHOT.get(s.get('shot', 'medium'), SHOT['medium'])
-            d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * d_o); T3 = (tg['x'], tg['y'], _gz(tg['x'], tg['y']) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
+            d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * dof(t0 + ZIN)); T3 = (tg['x'], tg['y'], (_gz(tg['x'], tg['y']) if _dem is not None else (D.zdem(tg['x'], tg['y']) if TZ else 0.0)) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
             wps = [w for w in wps if not (t0 - 0.5 <= w[0] <= t1 + 0.5)]
+            ZT.append([round(t0, 2), round(t1, 2), tg['name']])
             for k in range(0, 7):   # zoom-in esponenziale: d = d_o * (d/d_o)^u, bersaglio e inclinazione con smoothstep
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = d_o * (d / d_o) ** u
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = dof(t0 + ZIN) * (d / dof(t0 + ZIN)) ** u
                 wps.append((tt, Tk, dk, _el_ok(Tk, dk, el_o + (el - el_o) * ue, azo(tt)), azo(tt), 35))
             for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, _el_ok(T3, d, el, azo(tt)), azo(tt), 35))
             wps.append((t1 - ZOUT, T3, d, _el_ok(T3, d, el, azo(t1 - ZOUT)), azo(t1 - ZOUT), 35))
             for k in range(1, 7):
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (d_o / d) ** u
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (dof(t1) / d) ** u
                 wps.append((tt, Tk, dk, _el_ok(Tk, dk, el + (el_o - el) * ue, azo(tt)), azo(tt), 35))
         cam = continuous_cam(wps, DUR)
     elif cont:
@@ -999,7 +1020,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
              'duration': DUR, 'lens': (LENS_MM if drone else 35), 'years': [[t, y] for t, y in YEARS], 'cam': cam}
     if night: sched['night_t'] = night_t
     if drone: sched['camera'] = 'drone'; sched['drone'] = drone_info
-    if orbit: sched['camera'] = 'orbit_high'; sched['lm_year'] = LMY
+    if orbit: sched['camera'] = 'orbit_high'; sched['lm_year'] = LMY; sched['zoom_t'] = ZT
     if drone and tinfo['natural']: sched['duration_auto'] = True
     if b_start is not None: sched['b_start'] = b_start
     sched['soste'] = [[round(t0, 2), round(t1, 2), s['y0'], s['y1'], s['caption']] for t0, t1, s in SOSTA_T if not s.get('_card')]
