@@ -42,7 +42,7 @@ Overlay/audio del nuovo schedule (years/eventi/labels/labs, subscribe_t), schede
 
 ## Diff-check file di render (md5 aggiornati 16/12 dopo il merge di main 7964bc5; clone pulito verificato, vedi sotto)
     3b08c55a34e37f0cf1174ba437e61ffc  build_render.py   (dopo merge main 7964bc5 e commit early; prima 4ab702b3...)
-    eb8daaf47c71f57b1c8240421aeb7ce6  run.sh
+    9d07f078d6cb78eea0c0c9187226cd1d  run.sh           (16/12 notte: opt-in NOFILL=1, nessuna ricostruzione sul pod; prima eb8daaf4...)
     d6da9e4c3936d04fc17ab93a6c7194a4  kit/regia_kit.py   (16/12 sera: opzioni early, dopo il commit f43c0d4)
     7f287763d032b8bce85e399bded07783  kit/hist_kit.py
     1b23fdf33fd39249671387e796c9b65b  tools/render_sparse.py
@@ -58,3 +58,14 @@ regia_check: tempo morto >10 s solo 550-588 (notte+CTA+fonti, come prima); camer
 Rewind (3-9,5 s) e titolo a 9,5 s invariati; il rewind inquadra la citta'.
 Fotogrammi: 14.400 totali; piano rado passo 4 con `--full 0:40 550:700` (giro piu' veloce: 0-40 s sempre completi): **6.885 veri** (48%), prima 6.697. Tempo pod ~ +3% sui fotogrammi veri: 6.885 x 1,1 s = 2,1 h + scena ~1 h = ~3,1-3,2 h (ricostruzione fuori dal pod) [stessa base di sopra, Likely].
 Fogli: `qa/inizio_1_0-40s.jpg` (10 fotogrammi 1080p, uno ogni 4 s, 0-40 s).
+
+## 6. Chiusura difetti prima del GO (16/12/2026, notte)
+- Schede fuori quadro corrette (`cities/lyon/orbit/card_check.py`: proietta il bersaglio di ogni scheda e sosta nella camera vera dello schedule, margine 0,85; tutte in quadro tranne i bersagli "zona storica" non risolvibili, dove la camera segue la citta'):
+  - "Pont Pasteur reopens": il ponte e' vero (OSM way 173017494/4268703, 45,7334 N 4,8205 E, Confluence: NON era un dato sbagliato) ma sta a 3,8 km dal giro e non entra mai in quadro. Scheda tolta, il fatto passa nella scheda "Lafayette reopens" (S6, 7 s): "Pont Pasteur, farther south, follows in 1952".
+  - "Where two rivers meet": ora e' la scheda-zoom sul Musee des Confluences (lm 2014,4-2014,97; la sosta separata e' tolta): museo in quadro durante la sosta (fotogramma 12878 guardato).
+  - "Lyon today": bersaglio area 3,5 km tolto (la camera inquadra la citta' intera), hold 9 s. "The bloody week": centro del giro spostato a nord nel 1828-1836 (c_path), Croix-Rousse in alto ma dentro (max 0,71). "The emperor speaks", "The Rhone breaks out/The emperor visits" e la sosta della piena 1856: bersagli riportati in quadro.
+  - Fotogrammi veri guardati: `qa/schede_1.jpg` (55, 353, 397, 403, 409, 470 s) e `qa/schede_2.jpg` (530, 536,6 con museo, 545, 548 s).
+- Notte finale: `qa/notte_finale.jpg` (560, 570, 580, 590 s, 1080p CPU): citta' leggibile (strade chiare, finestre, torri Part-Dieu, fiume scuro), scura ma senza difetti gravi; le punte crema nel fiume NON compaiono in questi 4 fotogrammi.
+- regia_check dopo le correzioni: tempo morto >10 s solo 550-588 (notte+CTA+fonti); camera ferma con anno +10: 7 tratti (6 con --aware). Durata 600 s, night_t 550, 14.400 fotogrammi; piano rado passo 4 `--full 0:40 550:700`: **6.881 veri** (giorno 5.922 fino a 13.441 + notte 1.080 da 13.321).
+- `kit qa lyon` gira (fix `kit/qa.py`: `history.seed_after_start` booleano rompeva il controllo; era rotto anche su main); analizza ancora lo schedule drone vecchio in radice, non l'orbita: i controlli utili per l'orbita sono regia_check e card_check.
+- NYC: `kit/regia_kit.py` non toccato (md5 identico) -> nessuna regressione possibile.

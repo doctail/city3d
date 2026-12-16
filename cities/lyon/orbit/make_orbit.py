@@ -8,7 +8,7 @@ LAT0, LON0 = 45.7676, 4.8355
 KX, KY = math.cos(math.radians(LAT0)) * 111320, 110540
 def loc(la, lo): return [round((lo - LON0) * KX), round((la - LAT0) * KY)]
 # centro del giro: segue la citta' che cresce (Fourviere/Lugdunum -> Presqu'ile -> riva sinistra -> Part-Dieu)
-CP = [[-43, *loc(45.7622, 4.8226)], [1180, *loc(45.7620, 4.8290)], [1500, *loc(45.7640, 4.8330)], [1800, *loc(45.7640, 4.8350)],
+CP = [[-43, *loc(45.7622, 4.8226)], [1180, *loc(45.7620, 4.8290)], [1500, *loc(45.7640, 4.8330)], [1800, *loc(45.7640, 4.8350)], [1828, *loc(45.7680, 4.8335)], [1836, *loc(45.7680, 4.8335)],
       [1850, *loc(45.7635, 4.8330)], [1872, *loc(45.7625, 4.8285)], [1892, *loc(45.7625, 4.8285)], [1915, *loc(45.7620, 4.8380)], [1944, *loc(45.7612, 4.8375)], [1960, *loc(45.7610, 4.8440)], [1977, *loc(45.7610, 4.8480)], [2026, *loc(45.7590, 4.8490)]]
 OVR = {'camera': 'orbit_high', 'duration': 600, 'night_t': 550, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'dem': True, 'c_path': CP}}
 # 16 dic (inizio piu' veloce, ordine del proprietario): opt-in kit. Prima dei 200 anni: cartelli/soste senza monumento piu' brevi, corse x2,5; nei primi 40 s giro piu' rapido e centro che scivola sul bersaglio di ogni scheda
@@ -21,12 +21,18 @@ def soste(y0, tgt, **kw):
     for s in R['soste']:
         if abs(s['y0'] - y0) < 0.01: s['target'] = tgt; s.update(kw)
 soste(1180, 'Saint-Jean Cathedral', lm_y0=1180, lm_y1=1476)
-soste(1872, 'Basilica of Fourvière', shot='close'); soste(1972, 'Tour Part-Dieu'); soste(2014.4, 'Musée des Confluences')
+soste(1872, 'Basilica of Fourvière', shot='close'); soste(1972, 'Tour Part-Dieu'); soste(1856.41, 'area:[45.7655,4.8430,1000]')
+R['soste'] = [s_ for s_ in R['soste'] if abs(s_['y0'] - 2014.4) > 0.01]   # 16 dic: la sosta Confluences e' ora la scheda stessa (zoom sul museo), niente scheda fuori quadro dopo lo zoom
 for c in C:
     if c['title'] in ('Saint-Jean rises',): c['target'] = None
     if c['title'] in ('A council in Lyon', 'The basilica stands', 'A vow in stone'): c['target'] = 'area:[45.7620,4.8260,300]'
     if c['title'] in ('Under Fourvière',): c['target'] = 'area:[45.7600,4.8260,400]'   # tunnel ferroviario sotto la collina (era 2 km a sud, fuori inquadratura)
-    if c['title'] in ('Where two rivers meet',): c['target'] = 'area:[45.7327,4.8182,500]'
+    if c['title'] in ('Where two rivers meet',): c.update(target='Musée des Confluences', lm_y0=2014.4, lm_y1=2014.97, shot='medium')
+    if c['title'] in ('The emperor speaks',): c['target'] = 'area:[45.7622,4.8226,600]'   # Lugdunum/Fourviere: il centro del giro a 53 s (Croix-Rousse era al bordo)
+    if c['title'] in ('The Rhône breaks out', 'The emperor visits'): c['target'] = 'area:[45.7655,4.8430,1000]'   # riva sinistra (Brotteaux ovest), non il bordo est
+    if c['title'] in ('Lyon today',): c['target'] = None; c['hold_s'] = 9   # scheda sulla citta' intera: la camera la inquadra gia' (il bersaglio area 3,5 km era fuori quadro)
+    if c['title'] in ('Lafayette reopens',): c['hold_s'] = 7; c['lines'] = ['The Pont Lafayette, its central arch destroyed in 1944, reopens in 1946.', 'Pont Pasteur, farther south, follows in 1952.']
+C[:] = [c for c in C if c['title'] != 'Pont Pasteur reopens']   # 16 dic: il ponte (OSM way 173017494, 45.7334 N 4.8205 E, Confluence) e' vero ma a 3,8 km dal giro: mai in quadro. Il fatto passa nella scheda Lafayette (S6)
 def card(y, title, lines, target, shot='medium', src=('S16',), conf='medium', hold_s=5, **kw):
     d = {'y': y, 'title': title, 'lines': list(lines), 'hold_s': hold_s, 'src': list(src), 'conf': conf, 'shot': shot, 'target': target}; d.update(kw); C.append(d)
 card(1107, 'A Romanesque abbey', ['The abbey church of Saint-Martin d\'Ainay is consecrated in 1107.', 'It is one of the oldest churches still standing in Lyon.'], 'Ainay Basilica', src=('S50', 'S16'), conf='low', lm_y0=1090, lm_y1=1107)
@@ -43,7 +49,7 @@ card(197, 'Rome fights over Gaul', ['In AD 197 Septimius Severus defeats Clodius
 card(534, 'Burgundians and Franks', ['Lyon, a Burgundian royal city, falls to the Franks in 534.', 'The old hill town shrinks toward the Saône.'], 'area:[45.7600,4.8270,600]', src=('S2',), conf='low', hold_s=6.5)
 card(843, 'A kingdom in the middle', ['The Treaty of Verdun in 843 places Lyon in the realm of Lothair.', 'It is not yet French.'], 'area:[45.7620,4.8300,700]', src=('S2',), conf='medium')
 card(-12, 'The Altar of the Three Gauls', ['In 12 BC the sixty Gallic tribes dedicate an altar to Rome and Augustus.', 'Lugdunum becomes the capital of the Gauls.'], 'area:[45.7707,4.8305,600]', src=('S2',), conf='medium')
-card(48, 'The emperor speaks', ['In AD 48 Claudius, born in Lugdunum, asks the Senate to admit Gallic nobles.', 'The speech survives on a bronze tablet found in Lyon.'], 'area:[45.7707,4.8305,600]', src=('S2',), conf='medium')
+card(48, 'The emperor speaks', ['In AD 48 Claudius, born in Lugdunum, asks the Senate to admit Gallic nobles.', 'The speech survives on a bronze tablet found in Lyon.'], 'area:[45.7622,4.8226,600]', src=('S2',), conf='medium')
 card(443, 'Burgundians in Sapaudia', ['In 443 Rome settles the Burgundians in the region of Lyon.', 'Lyon later becomes one of their royal cities.'], 'area:[45.7620,4.8300,700]', src=('S2',), conf='low')
 card(1032, 'An empire\'s western edge', ['In 1032 Lyon passes with the Kingdom of Burgundy to the Holy Roman Empire.', 'The archbishops rule the city.'], 'area:[45.7610,4.8280,600]', src=('S2',), conf='medium')
 card(1274, 'A second council', ['The Second Council of Lyon (1274) tries to reunite the Eastern and Western churches.', 'It meets in Saint-Jean.'], 'area:[45.7620,4.8260,300]', src=('S2',), conf='medium')
@@ -52,4 +58,5 @@ card(1473, 'The first printers', ['The first book printed in Lyon appears in 147
 card(1562, 'The Protestants take Lyon', ['In 1562 the Baron des Adrets seizes Lyon for the Protestants.', 'The city is retaken the next year.'], 'area:[45.7640,4.8330,800]', src=('S2',), conf='low')
 card(798, 'Charlemagne\'s archbishop', ['Archbishop Leidrade, from 798, restores churches and schools in Lyon.'], 'area:[45.7615,4.8270,500]', src=('S2',), conf='low')
 C.sort(key=lambda c: c['y'])
+json.dump({**{c['title']: c.get('target') for c in C}, **{'S:' + x['caption']: x.get('target') for x in R['soste']}}, open('cities/lyon/orbit/long/cards_targets.json', 'w'), ensure_ascii=False, indent=0)   # per card_check.py
 RK.run(st, data_dir=sys.argv[1] if len(sys.argv) > 1 else 'data_lyon', out_dir=sys.argv[2] if len(sys.argv) > 2 else 'cities/lyon/orbit/out', write=True, quiet=True)
