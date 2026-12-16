@@ -1,4 +1,4 @@
-# Marseille: METADATA (YouTube) — PROVVISORIO fino al render (formula di Lione, ordine del proprietario 16/11/2026; schedule 655,3 s)
+# Marseille: METADATA (YouTube) — PROVVISORIO fino al render (formula di Lione, ordine del proprietario 16/11/2026; schedule orbita alta 620 s, capitoli ricalcolati in CONSEGNA_YOUTUBE.md)
 
 Titolo, descrizione, capitoli e tag completi e incollabili in 6 lingue: `CONSEGNA_YOUTUBE.md`. Struttura e lunghezze come `cities/lyon/METADATA.md`.
 
@@ -13,7 +13,7 @@ EVOLUTION OF MARSEILLE | 3D City Timelapse (600 BC–NOW) | No AI
 - pt: EVOLUÇÃO DE MARSELHA | Timelapse 3D da cidade (600 a.C.–HOJE) | Sem IA
 
 ## Regole del proprietario
-- Il 1943 NON è un gancio da titolo né da miniatura: è un capitolo ('Saint-Jean quarter destroyed (1943)', 7:27) e una riga fattuale con la riserva approvata. Mai 'Panier' nei testi pubblici (il Panier fu in parte risparmiato).
+- Il 1943 NON è un gancio da titolo né da miniatura: è un capitolo ('Saint-Jean quarter destroyed (1943)', 7:26) e una riga fattuale con la riserva approvata. Mai 'Panier' nei testi pubblici (il Panier fu in parte risparmiato).
 - Miniatura: '600 BC > NOW / MARSEILLE' (`COPERTINE.md`), un anno di partenza e NOW, nessuna bandiera.
 
 ## Dichiarazioni obbligatorie (tutte nel testo di `CONSEGNA_YOUTUBE.md`)
