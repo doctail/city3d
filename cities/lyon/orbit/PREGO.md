@@ -42,10 +42,10 @@ Overlay/audio del nuovo schedule (years/eventi/labels/labs, subscribe_t), schede
 
 ## Diff-check file di render (md5 aggiornati dopo il merge di main 98cbe41; clone pulito verificato, vedi sotto)
     e6c4d3e8f8e44b058919cdf4927c5ccc  build_render.py   (dopo merge main con fix Parigi merge_parts+nm; fotogramma 1323 rirender: identico pixel per pixel (diff max 0) al precedente)
-    9d07f078d6cb78eea0c0c9187226cd1d  run.sh           (16/12 notte: opt-in NOFILL=1, nessuna ricostruzione sul pod; prima eb8daaf4...)
+    92e7036cb46d135b8a56b05f31571e1e  run.sh           (17/12, commit fdf608b: PAR=N processi paralleli, FILLJOBS 2; prima 9d07f078 = b5f60e6)
     d6da9e4c3936d04fc17ab93a6c7194a4  kit/regia_kit.py   (16/12 sera: opzioni early, dopo il commit f43c0d4)
     7f287763d032b8bce85e399bded07783  kit/hist_kit.py
-    1b23fdf33fd39249671387e796c9b65b  tools/render_sparse.py
+    1f89f49fbf2c1a6b312dd46980a9ef3f  tools/render_sparse.py   (17/12, fdf608b: only --part/--of, fill riprende; prima 1b23fdf3)
 
 ## 5. Inizio piu' veloce (16/12/2026, ordine del proprietario) — SOSTITUISCE i numeri di durata/fotogrammi sopra
 Difetto confermato su Lione: nei primi 30 s (dopo il rewind) l'anno stava fermo il 90% del tempo (-43 -> -20), la camera si muoveva a 30 m/s (centro del giro fermo, bersaglio 3 m/s), nessuna scheda nuova per ~13 s a -43.
@@ -69,3 +69,10 @@ Fogli: `qa/inizio_1_0-40s.jpg` (10 fotogrammi 1080p, uno ogni 4 s, 0-40 s).
 - regia_check dopo le correzioni: tempo morto >10 s solo 550-588 (notte+CTA+fonti); camera ferma con anno +10: 7 tratti (6 con --aware). Durata 600 s, night_t 550, 14.400 fotogrammi; piano rado passo 4 `--full 0:40 550:700`: **6.881 veri** (giorno 5.922 fino a 13.441 + notte 1.080 da 13.321).
 - `kit qa lyon` gira (fix `kit/qa.py`: `history.seed_after_start` booleano rompeva il controllo; era rotto anche su main); analizza ancora lo schedule drone vecchio in radice, non l'orbita: i controlli utili per l'orbita sono regia_check e card_check.
 - NYC: `kit/regia_kit.py` non toccato (md5 identico) -> nessuna regressione possibile.
+
+## 7. GO rifatto con PAR=3 (17/12/2026): commit fisso fdf608b (main)
+Diff `b5f60e6..fdf608b` sui file di render: SOLO `run.sh` e `tools/render_sparse.py` (+ `tools/fortfix_merge.py`, non usato da Lione). `build_render.py` (e6c4d3e8), `kit/regia_kit.py` (d6da9e4c), `kit/hist_kit.py` (7f287763), `data_lyon_src`, `cities/lyon/orbit/long/*` (piano d2f3bfd3, schedule de271b0b) identici.
+- Copertura (`render_sparse.py subset` + `only --part P --of N`, schedule 600 s, piano.json): giorno 1-13.441 = 5.922 fotogrammi, notte 13.321-14.400 = 1.080. PAR=1: 5.922 / 1.080; PAR=2: 2.961+2.961 / 540+540; PAR=3: 1.974x3 / 360x3. In ogni caso somma = unione = base, 0 doppioni, 0 buchi, stesso ordine (blocchi contigui).
+- Pixel: fotogramma 9000 (anno 1843) CPU 480x270, 4 campioni, crop -2500 -2500 2500 2500: (a) codice nuovo come SECONDO fotogramma di un processo (`--only 4004,9000`), (b) codice nuovo da solo (`--only 9000`), (c) worktree di `b5f60e6` (`--only 9000`): differenza pixel massima 0 in tutti e tre (i fotogrammi non dipendono dall'ordine ne' dal processo). Il render completo a 1080p non e' stato rifatto: `build_render.py` e' byte-identico.
+- Clone pulito di fdf608b: md5 dei 5 file sopra e di `cities/lyon/orbit/long/*.json` uguali; POD PARITY (`kit.gate.pod_parity('lyon', data_lyon)`): 0 differenze. `run.sh` con PAR non impostato: un solo processo, stesso comando di prima (`--part 0 --of 1` = tutta la lista; `set -e` verificato); nessun file NYC/kit cambiato nel diff, NYC invariato.
+- NON verificabile in locale (nessuna GPU qui): VRAM di 3 processi e guadagno di PAR=3. Nel GO: controllo `nvidia-smi dmon`, fallback PAR=2.
