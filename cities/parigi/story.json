@@ -5205,7 +5205,7 @@
   "_soste_note": "weights and fx are the historian choice (owner can change); one max only"
  },
  "montaggio": {
-  "subscribe_t": 409,
+  "subscribe_t": 10.0,
   "style": "mattia",
   "open": [
    "PARIS TODAY",
@@ -6405,7 +6405,16 @@
   "sources_card": {
    "seconds": 8,
    "max": 14,
-   "no_ai": "NO AI: every frame is rendered from open data"
+   "no_ai": "NO AI: every frame is rendered from open data",
+   "items": [
+    "Buildings and construction years: BDNB (CSTB, Licence Ouverte Etalab 2.0)",
+    "Historical layers: ALPAGE (ODbL); streets, water and parks: © OpenStreetMap contributors (ODbL)",
+    "Terrain: Copernicus GLO-30 DEM (ESA / European Commission); distant landscape: ESA WorldCover 2021, JRC GHSL",
+    "Before about 1850, the walls and the landmarks: approximate reconstruction, not surveyed footprints",
+    "History: Wikipedia EN/FR (Notre-Dame de Paris, Bastille, Eiffel Tower, Sacré-Cœur, Haussmann's renovation of Paris and more)",
+    "Population: INSEE from 1801; earlier figures are historical estimates",
+    "Music: Waking to Reality, Unicorn Heads; Monument, TrackTribe (YouTube Audio Library)"
+   ]
   },
   "chapters": [
    {

@@ -9,7 +9,7 @@ def loc(la, lo): return [round((lo - LON0) * KX), round((la - LAT0) * KY)]
 # centro del giro: Cite/Marais -> riva destra -> Haussmann -> ovest (Eiffel) -> citta' attuale
 CP = [[1190, *loc(48.8545, 2.3490)], [1500, *loc(48.8550, 2.3480)], [1790, *loc(48.8570, 2.3420)], [1870, *loc(48.8590, 2.3350)],
       [1950, *loc(48.8590, 2.3300)], [2026, *loc(48.8590, 2.3300)]]
-OVR = {'camera': 'orbit_high', 'duration': 720, 'night_t': 660, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'c_path': CP}}
+OVR = {'camera': 'orbit_high', 'duration': 720, 'night_t': 660, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'c_path': CP, 'terrain_z': True}}
 st = json.load(open('cities/parigi/story.json'))
 st['regia'].update(OVR)
 for k in ('drone', 'max_duration', 'lens'): st['regia'].pop(k, None)
