@@ -6433,7 +6433,8 @@
     "title": "Modern Paris"
    }
   ],
-  "_open_note": "2,065,560 = INSEE 2025 (source D051 in pop_src); \"reconstruction before 1800\" copied from Marseille: data_reliable_from=1800 is a guess"
+  "_open_note": "2,065,560 = INSEE 2025 (source D051 in pop_src); \"reconstruction before 1800\" copied from Marseille: data_reliable_from=1800 is a guess",
+  "brand": "TIMELAPSE CITIES"
  },
  "legacy": {
   "metadata_file": "metadata_parigi.md",
