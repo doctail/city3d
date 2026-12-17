@@ -71,6 +71,7 @@ def fill(plan_path, src, dst, jobs=4):
         blocks.append(cur)
     blocks = [b for b in blocks if len(b) >= 2 and b[1] - b[0] > 1]
     def work(b):
+        if all(os.path.exists(os.path.join(dst, f'{f:0{nw}d}.jpg')) for f in range(b[0], b[-1] + 1)): return len(b)   # gia' fatto: si riprende
         gap = b[1] - b[0]; fps_in = FPS / gap
         with tempfile.TemporaryDirectory() as t:
             for k, f in enumerate(b): os.symlink(os.path.abspath(name(f)), os.path.join(t, f'{k:05d}.jpg'))
