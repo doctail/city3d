@@ -113,7 +113,10 @@ if __name__ == '__main__':
                 if e not in R: R.append(e)
         P['render'] = sorted(R); json.dump(P, open(a[2], 'w')); print(f'subset {lo}-{hi}: {len(R)} fotogrammi da renderizzare')
     elif a[0] == 'only':
-        print(','.join(map(str, json.load(open(a[1]))['render'])))
+        R = json.load(open(a[1]))['render']
+        if '--of' in a:   # 17 dic: N processi in parallelo sulla stessa GPU, ognuno un blocco contiguo: only piano.json --part I --of N
+            n, i = int(a[a.index('--of') + 1]), int(a[a.index('--part') + 1]); R = R[i * len(R) // n:(i + 1) * len(R) // n]
+        print(','.join(map(str, R)))
     elif a[0] == 'fill':
         fill(a[1], a[2], a[3], int(a[a.index('--jobs') + 1]) if '--jobs' in a else 4)
     else: print(__doc__); sys.exit(1)
