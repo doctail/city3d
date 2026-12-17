@@ -1,6 +1,6 @@
 # Marseille Shorts: report (nulla lanciato sul pod)
 
-Esito: 4 Short pronti per il GO (cmacgm, stade, mucem, ndg), 26 s l'uno; blocco GO in `GO_POD_SHORTS.md`, commit di render 43bd138 su main.
+Esito (aggiornato): SOLO 2 Short, cmacgm e mucem (stade e ndg scartati dal proprietario; i paragrafi su Stade e NDG sotto sono storici). Pod 0,6-1,2 h [stima], 700 fotogrammi veri. Contatore anni: nel MuCEM NON compare (anno fisso 2013), 26 s l'uno; blocco GO in `GO_POD_SHORTS.md`, commit di render 43bd138 su main.
 
 ## Scelta dei monumenti (decisione del proprietario: 4)
 Provati in locale 8 candidati (3 fotogrammi l'uno): CMA CGM e Major/Saint-Victor i migliori; Cite Radieuse debole (lastra tra gli alberi); Fort Saint-Jean sagoma ruvida (recinto) con molto mare. Per i 4 scelti:
