@@ -46,7 +46,7 @@ def main():
         parts.append(f'[0:v]trim=start_frame={pos - 1}:end_frame={n},setpts=PTS-STARTPTS,format=yuv420p[oz]'); labels.append('[oz]')
     parts.append(''.join(labels) + f'concat=n={len(labels)}:v=1:a=0,fps=24[v]')
     fg = os.path.join(work, 'filter.txt'); open(fg, 'w').write(';\n'.join(parts))
-    cmd += ['-filter_complex_script', fg, '-map', '[v]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out]
+    cmd += ['-/filter_complex', fg, '-map', '[v]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out]
     print(' '.join(cmd))
     if not video:
         print('(senza --video: fotogrammi pronti in', work, ')'); return
