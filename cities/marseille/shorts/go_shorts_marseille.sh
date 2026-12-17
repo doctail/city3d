@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Marsiglia: 4 Short (cmacgm, stade, mucem, ndg), 1080x1920, 624 fotogrammi l'uno, render rado passo 2 + ricostruzione sul pod. UNA sessione, in sequenza.
+# Marsiglia: 2 Short (cmacgm, mucem), 1080x1920, 624 fotogrammi l'uno, render rado passo 2 + ricostruzione sul pod. UNA sessione, in sequenza.
 # Lanciato dal blocco di GO_POD_SHORTS.md dopo il checkout del commit di render. Si ferma da solo (exit != 0) se qualcosa non va.
 cd /workspace/city3d || { echo "ERRORE: manca /workspace/city3d"; exit 1; }
 T0=$(date +%s); step(){ echo "=== $1 ($(( $(date +%s) - T0 ))s) ==="; }
@@ -16,7 +16,7 @@ for g in data_marseille_src/*.gz; do b=$(basename $g .gz); [ -s $D/$b ] || gunzi
 $PY -m kit.hist_kit build marseille $D && PY=$PY sh cities/marseille/qa/fix/restore_after_build.sh || { echo "STOP: preparazione dati fallita"; exit 3; }
 [ -s $D/roads.json ] || { echo "STOP: mancano le strade ($D/roads.json)"; exit 3; }
 mkdir -p out
-for S in cmacgm stade mucem ndg; do
+for S in cmacgm mucem; do
   SD=cities/marseille/shorts/$S; SCH=$SD/schedule_${S}_short.json; PL=$SD/piano_${S}_step2.json
   [ -s $SCH ] && [ -s $PL ] || { echo "STOP: manca schedule o piano di $S"; exit 4; }
   CROP=$($PY -c "import json;t=json.load(open('$SCH'))['short']['target'];print(t[0]-2400,t[1]-2400,t[0]+2400,t[1]+2400)")
@@ -31,5 +31,5 @@ for S in cmacgm stade mucem ndg; do
   ffmpeg -loglevel error -y -i out/marseille_short_${S}.mp4 -vf scale=540:-2 -b:v 2000k -pix_fmt yuv420p out/marseille_short_${S}_light.mp4
   echo "SHORT_FATTO $S $(ls out/short_${S}/*.jpg | wc -l)/624"
 done
-tar -cf out/marseille_shorts.tar -C out marseille_short_cmacgm.mp4 marseille_short_stade.mp4 marseille_short_mucem.mp4 marseille_short_ndg.mp4 marseille_short_cmacgm_light.mp4 marseille_short_stade_light.mp4 marseille_short_mucem_light.mp4 marseille_short_ndg_light.mp4 && ls -lh out/marseille_shorts.tar
+tar -cf out/marseille_shorts.tar -C out marseille_short_cmacgm.mp4 marseille_short_mucem.mp4 marseille_short_cmacgm_light.mp4 marseille_short_mucem_light.mp4 && ls -lh out/marseille_shorts.tar
 step "FINITO"

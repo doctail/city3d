@@ -10,11 +10,9 @@ DUR = 26.0
 FPS = 24
 # slug: (nome del monumento nella story, anno citta', parametri camera)
 #   k = scala (m): max(altezza, 1.15 raggio); d_open/d_mid/d_end = multipli di k; el_* gradi; sweep = ampiezza dell'arco in gradi
-SHORTS = {   # decisione del proprietario: 4 Short (CMA CGM, Stade Velodrome, MuCEM, Notre-Dame de la Garde), 26 s
+SHORTS = {   # decisione del proprietario: 2 Short (CMA CGM, MuCEM), 26 s
     'cmacgm': dict(name='CMA CGM Tower',          k=151, hz=0.5,  d=(6.0, 3.0, 1.9), el=(28, 18, 11), sweep=100, rad=1500, flip=False),
-    'stade':  dict(name='Stade Velodrome',        k=133, hz=0.5,  d=(4.8, 2.8, 1.9), el=(40, 30, 22), sweep=100, rad=4500, flip=False),
     'mucem':  dict(name='MuCEM',                  k=58,  hz=0.5,  d=(6.0, 3.3, 2.3), el=(44, 38, 30), sweep=100, rad=1500, flip=False, lmy=(2013.3, 2014.0)),   # MuCEM: il solido compare a 2013,4 (modello a un blocco): finestra stretta cosi' sale durante lo Short
-    'ndg':    dict(name='Notre-Dame de la Garde', k=60,  hz=0.6,  d=(6.0, 2.8, 1.7), el=(36, 30, 22), sweep=100, rad=1500, flip=False),
 }
 OPEN, PUSH = 5.0, 5.0   # secondi di zoom d'apertura e di spinta finale
 

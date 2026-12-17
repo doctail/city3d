@@ -1,16 +1,14 @@
 #!/usr/bin/env python3
 """Overlay Short Marsiglia (Timelapse Cities): titolo, anno/data di costruzione, barra, scheda finale.
-uso: python3 overlay_short.py SLUG BASE.mp4 OUT.mp4 [MUSICA.mp3]   (SLUG: cmacgm | stade | mucem | ndg; scala da sola alla risoluzione di BASE)"""
+uso: python3 overlay_short.py SLUG BASE.mp4 OUT.mp4 [MUSICA.mp3]   (SLUG: cmacgm | mucem; scala da sola alla risoluzione di BASE)"""
 import sys, json, subprocess, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 SLUG = sys.argv[1]; sys.argv = [sys.argv[0]] + sys.argv[2:]
 S = json.load(open(os.path.join(HERE, SLUG, 'schedule_%s_short.json' % SLUG)))
 TXT = {   # titolo, sottotitolo, riga sotto la data, prossimo Short, mostra il mese (fasi < 3 anni)
-    'cmacgm': ('CMA CGM TOWER', 'MARSEILLE', 'BUILT 2006-2011', 'Next: Stade Velodrome', False),
-    'stade': ('STADE VELODROME', 'MARSEILLE', 'OPENED IN 1937', 'Next: MuCEM', True),
-    'mucem': ('MuCEM', 'MARSEILLE', 'OPENED TO THE PUBLIC', 'Next: Notre-Dame de la Garde', None),
-    'ndg': ('NOTRE-DAME DE LA GARDE', 'MARSEILLE', 'BUILT 1853-1864', 'Next: CMA CGM Tower', False),
+    'cmacgm': ('CMA CGM TOWER', 'MARSEILLE', 'BUILT 2006-2011', 'Next: MuCEM', False),
+    'mucem': ('MuCEM', 'MARSEILLE', 'OPENED TO THE PUBLIC', 'More Marseille soon', None),
 }[SLUG]
 T0, T1, NAME, Y0, Y1 = S['lm_year'][0]
 DUR, FPS = S['duration'], 24
