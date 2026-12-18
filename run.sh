@@ -94,10 +94,17 @@ if [ -z "$MODE" ]; then
 fi
 if [ "$MODE" = "test" ] && [ "$CITY" != "nyc" ]; then echo "La modalita' test vale solo per New York: usa preview"; exit 1; fi
 # controllo del costo PRIMA di qualsiasi render (29 ott: preview di Parigi bloccato da 61.772 blocchi): si ferma da solo
-if [ "$CITY" != "nyc" ] && [ "$MODE" != "cover" ]; then
+if [ "$CITY" != "nyc" ] && [ "$MODE" != "cover" ] && [ "$MODE" != "prova" ]; then
   step "3c/5 controllo costo (oggetti che cambiano)"
   python3 -c "import numpy" 2>/dev/null || pip install -q numpy
   python3 tools/costo_cambi.py city_$CITY.json $D $SCHED || { echo "Render NON lanciato. Manda questa riga in chat."; exit 2; }
+fi
+if [ "$MODE" = "prova" ]; then   # 18 dic (Rotterdam): una sola scena, SOLO i fotogrammi in FRAMES (virgole), 1080p: epoche e soste, tempo per fotogramma in full.log
+  [ -n "${FRAMES:-}" ] || { echo "STOP: serve FRAMES=f1,f2,..."; exit 1; }
+  step "4/5 PROVA: fotogrammi $FRAMES"
+  rm -rf out/prova; LASTP=$(echo "$FRAMES" | tr ',' '\n' | sort -n | tail -1)
+  $PY build_render.py -- $D out/prova --frames 1 $LASTP --only $FRAMES --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+  step "FINITO prova"; exit 0
 fi
 if [ "$MODE" = "preview" ]; then
   step "4/5 ANTEPRIMA: 2 fotogrammi al secondo, 960x540, durata reale (~6-8 min)"
