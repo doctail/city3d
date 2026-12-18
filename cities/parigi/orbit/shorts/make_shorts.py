@@ -1,17 +1,18 @@
 """Short Parigi (9:16, 24 fps): un monumento, un video (modello Lione/NYC). Citta' ferma all'anno del monumento; il monumento cresce con le sue fasi (lm_year);
 zoom esponenziale d'apertura, giro lento 4 gradi/s, spinta finale sulla cima.
 Uso (radice repo): PYTHONPATH=. python3 cities/parigi/orbit/shorts/make_shorts.py [chiave ...|all] -> schedule_<chiave>.json (+ crop consigliato)"""
-import json, math, sys
+import json, os, math, sys
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
 from kit.regia_kit import continuous_cam
 from kit.drone_kit import load_dem
 DEM = load_dem('data_parigi')
 # chiave: (landmark, anno citta', lm_y0, lm_y1, durata s)   [lm_y1 gia' con +15% di margine di crescita]
+ND_ROT = float(os.environ.get('ND_ROT', 153.0))
 SHORTS = {
     'eiffel':    ('Eiffel Tower', 1888.0, 1887.07, 1889.6, 40.0, 0.55, 12.0),
     'ndfire':    ('Notre-Dame', 2019.0, 2019.0, 2025.2, 40.0),
-    'nd':        ('Notre-Dame', 1190.0, 1190.0, 1360.0, 40.0),   # gotica 1190-1345, salto a 2019 in 2 s, fuoco e rinascita (override in make)
+    'nd':        ('Notre-Dame', 1190.0, 1190.0, 1360.0, 40.0, 0.6, 14.0),   # gotica 1190-1345, salto a 2019 in 2 s, fuoco e rinascita (override in make)
     'ndgothic':  ('Notre-Dame', 1250.0, 1190.0, 1360.0, 40.0),
     'arc':       ('Arc de Triomphe', 1820.0, 1806.0, 1840.0, 36.0),
     'invalides': ('Les Invalides', 1690.0, 1671.0, 1709.0, 36.0),
@@ -60,6 +61,15 @@ def make(key):
     if key == 'nd':   # costruzione fino al 1345, in 2 s al 2019 (la citta' corre), poi fuoco (15/4/2019) e rinascita
         sched['years'] = [[0.0, 1190.0], [22.0, 1345.0], [24.0, 2019.0], [DUR, 2019.0]]
         sched['lm_year'] = [[1.0, 22.0, name, 1190.0, 1360.0], [24.0, 38.0, name, 2019.2, 2025.2]]
+    if key == 'eiffel':   # modello vero (Johnson Martin, CC BY): rosso-bruno 1889, base quadrata ruotata come le parti parametriche (40 gradi)
+        sched['real_models'] = [{'replace': ['Eiffel Tower', 'eiffel'], 'nm': 'Eiffel Tower', 'file': 'cities/parigi/models/eiffel_johnson_martin.blend', 'x': -4061.6, 'y': 596.9, 'height': 312.0,
+                                 'rot': 40.0, 'color': '#5a2e1c', 'y0': 1887.07, 'span': 2.53, 'bands': 60}]
+    if key == 'nd':
+        sched['real_models'] = [{'replace': ['Notre-Dame', 'nd_'], 'nm': 'Notre-Dame', 'color': '#cbbd9d', 'rough': 0.85, 'emit': 0.45, 'file': 'cities/parigi/models/notredame_copybrian.glb', 'x': 6.0, 'y': -7.0, 'height': 96.0,
+                                 'rot': ND_ROT, 'y0': 1190.0, 'span': 170.0, 'bands': 48, 'spire': {'show': [[1860.0, 2019.29], [2024.9, 1e9]]}}]
+    if key == 'montparnasse':   # torre procedurale: pianta vera, piani vetro + fascia opaca
+        sched['real_models'] = [{'replace': ['Tour Montparnasse', 'montp'], 'nm': 'Tour Montparnasse', 'file': 'cities/parigi/models/montparnasse.glb', 'x': -2047.4, 'y': -1200.2,
+                                 'height': 217.0, 'rot': 0.0, 'y0': 1969.0, 'span': 4.0, 'bands': 62}]
     json.dump(sched, open(f'cities/parigi/orbit/shorts/schedule_{key}.json', 'w'))
     print(f'{key}: {name} H={H:.0f} m, centro ({X:.0f},{Y:.0f}), {int(DUR * 24)} fotogrammi, crop consigliato {X - 900:.0f} {Y - 900:.0f} {X + 900:.0f} {Y + 900:.0f}')
 
