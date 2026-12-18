@@ -11,6 +11,7 @@ DEM = load_dem('data_parigi')
 SHORTS = {
     'eiffel':    ('Eiffel Tower', 1888.0, 1887.07, 1889.6, 40.0, 0.55, 12.0),
     'ndfire':    ('Notre-Dame', 2019.0, 2019.0, 2025.2, 40.0),
+    'nd':        ('Notre-Dame', 1190.0, 1190.0, 1360.0, 40.0),   # gotica 1190-1345, salto a 2019 in 2 s, fuoco e rinascita (override in make)
     'ndgothic':  ('Notre-Dame', 1250.0, 1190.0, 1360.0, 40.0),
     'arc':       ('Arc de Triomphe', 1820.0, 1806.0, 1840.0, 36.0),
     'invalides': ('Les Invalides', 1690.0, 1671.0, 1709.0, 36.0),
@@ -56,6 +57,9 @@ def make(key):
     cam = continuous_cam(wps, DUR)
     sched = {'_doc': f'Short {key}: {name}', 'duration': DUR, 'lens': 35, 'years': [[0.0, ycity], [DUR, ycity]], 'cam': cam, 'lm_year': [[2.0, DUR - 2.0, name, y0, y1]],
              'center': [round(X, 1), round(Y, 1)], 'height_m': H}
+    if key == 'nd':   # costruzione fino al 1345, in 2 s al 2019 (la citta' corre), poi fuoco (15/4/2019) e rinascita
+        sched['years'] = [[0.0, 1190.0], [22.0, 1345.0], [24.0, 2019.0], [DUR, 2019.0]]
+        sched['lm_year'] = [[1.0, 22.0, name, 1190.0, 1360.0], [24.0, 38.0, name, 2019.2, 2025.2]]
     json.dump(sched, open(f'cities/parigi/orbit/shorts/schedule_{key}.json', 'w'))
     print(f'{key}: {name} H={H:.0f} m, centro ({X:.0f},{Y:.0f}), {int(DUR * 24)} fotogrammi, crop consigliato {X - 900:.0f} {Y - 900:.0f} {X + 900:.0f} {Y + 900:.0f}')
 
