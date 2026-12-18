@@ -1424,11 +1424,22 @@ def _real_models():
         if r_.get('color'):
             mats = [mat('rm_' + _pf[0], srgb(r_['color']), r_.get('rough', 0.7))]
             for f_ in big.faces: f_.material_index = 0
+            if r_.get('emit'):   # un po' di luce propria: i lati in ombra dei modelli con facce doppie restavano neri
+                _b = [n_ for n_ in mats[0].node_tree.nodes if n_.type == 'BSDF_PRINCIPLED'][0]; _b.inputs['Emission Color'].default_value = (*srgb(r_['color']), 1); _b.inputs['Emission Strength'].default_value = float(r_['emit'])
+        if r_.get('strip'):   # toglie la lastra di piazza sotto al modello e centra sulla sola costruzione
+            _zz = [v_.co.z for v_ in big.verts]; _thr = min(_zz) + float(r_['strip']) * (max(_zz) - min(_zz))
+            bmesh.ops.delete(big, geom=[f_ for f_ in big.faces if all(v_.co.z < _thr for v_ in f_.verts)], context='FACES')
+            bmesh.ops.delete(big, geom=[v_ for v_ in big.verts if not v_.link_faces], context='VERTS')
         zs = [v_.co.z for v_ in big.verts]; z0m, z1m = min(zs), max(zs); H = float(r_['height']); k_ = H / (z1m - z0m)
         xs = [v_.co.x for v_ in big.verts]; ys = [v_.co.y for v_ in big.verts]; cxm, cym = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
         from mathutils import Matrix as _M
         rz = math.radians(float(r_.get('rot', 0.0)))
+        if r_.get('facade_az') is not None:   # orientamento automatico: l'estremita' con le torri (quota alta) deve guardare verso 'facade_az' (gradi)
+            _up = [v_ for v_ in big.verts if v_.co.z > z0m + 0.4 * (z1m - z0m) and v_.co.z < z0m + 0.8 * (z1m - z0m)]
+            _tx = sum(v_.co.x for v_ in _up) / len(_up) - cxm; _ty = sum(v_.co.y for v_ in _up) / len(_up) - cym
+            rz = math.radians(float(r_['facade_az'])) - math.atan2(_ty, _tx); log('orientamento: torri a', round(math.degrees(math.atan2(_ty, _tx))), 'gradi nel modello -> rotazione', round(math.degrees(rz)))
         bmesh.ops.transform(big, matrix=_M.Translation((float(r_['x']), float(r_['y']), 0)) @ _M.Rotation(rz, 4, 'Z') @ _M.Scale(k_, 4) @ _M.Translation((-cxm, -cym, -z0m)), verts=big.verts)
+        if r_.get('fix_normals', True): bmesh.ops.recalc_face_normals(big, faces=big.faces)   # i modelli SketchUp hanno facce rovesciate (nere)
         big.faces.ensure_lookup_table()
         zc = _n.array([f_.calc_center_median().z for f_ in big.faces])
         nb = int(r_.get('bands', 48)); bi = _n.minimum(nb - 1, (zc / H * nb).astype(int)); sp = _n.zeros(len(zc), bool)
