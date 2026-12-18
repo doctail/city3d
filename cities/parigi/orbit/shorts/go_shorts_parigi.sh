@@ -17,7 +17,7 @@ $PY hist_parigi.py $D || { echo "STOP: preparazione dati fallita"; exit 3; }
 [ -s $D/roads.json ] || { echo "STOP: mancano le strade ($D/roads.json)"; exit 3; }
 mkdir -p out
 SH=cities/parigi/orbit/shorts
-for S in eiffel nd montparnasse; do
+for S in ${SHORTS:-eiffel nd montparnasse}; do
   case $S in eiffel) CROP="-4962 -303 -3162 1497"; NF=960;; nd) CROP="-894 -907 906 893"; NF=960;; montparnasse) CROP="-2947 -2100 -1147 -300"; NF=816;; esac
   PL=$SH/piano_$S.json
   SCH=$SH/schedule_$S.json
@@ -33,5 +33,5 @@ for S in eiffel nd montparnasse; do
   ffmpeg -loglevel error -y -i out/parigi_short_${S}.mp4 -vf scale=540:-2 -b:v 2000k -pix_fmt yuv420p out/parigi_short_${S}_light.mp4
   echo "SHORT_FATTO $S $(ls out/short_${S}/*.jpg | wc -l)/$NF"
 done
-tar -cf out/parigi_shorts.tar -C out parigi_short_eiffel.mp4 parigi_short_nd.mp4 parigi_short_montparnasse.mp4 parigi_short_eiffel_light.mp4 parigi_short_nd_light.mp4 parigi_short_montparnasse_light.mp4 && ls -lh out/parigi_shorts.tar
+tar -cf out/parigi_shorts_${SHORTS:+sel_}$$.tar -C out $(for S in ${SHORTS:-eiffel nd montparnasse}; do echo parigi_short_${S}.mp4 parigi_short_${S}_light.mp4; done) && ls -lh out/parigi_shorts_*.tar
 step "FINITO"
