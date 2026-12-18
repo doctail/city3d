@@ -11,3 +11,8 @@ Non e' pronto per il GO: mancano la lista obbligatoria (CLAUDE.md) punti 2-5 e q
 7. fires.json/bridges.json (bombardamento 14/5/1940, ponti storici Willemsbrug 1878/1981) non prodotti dal hist legacy: solo descrittivi nella story. Dati mancanti dei monumenti non richiesti: Montevideo w26545811, Cruise Terminal w54098219, Willemsbrug, Delftse Poort w54083920.
 8. Delfshaven 1389: nessun edificio nei dati prima del 1412 (scheda spostata a 1425). Il vecchio kit qa legge lo schedule legacy in radice.
 9. File locali da non committare per errore: `data_rotterdam/` (ignorato), `montaggio/landmarks_rotterdam.json` (modificato dal build), `cities/rotterdam/qa/` (report del kit qa), `fetch_nl_roads.py` (non mio). Nessun commit fatto.
+
+
+## 18/12/2026 aggiornamento
+- Hist FAIL chiusi: gli anelli delle zone in story.json erano fuori posto (Rotte dam core 650 m a ovest dei dati, Charlois 1,3 km a ovest, Schiedam 270 m, Delfshaven 110 m). Ora centrati sui TOWNS di hist_rotterdam.py con raggio = nucleo alla data di nascita (core 120 m, Schiedam 130 m, Delfshaven 150 m, Charlois 380 m). hist_rotterdam.py NON toccato. `kit qa rotterdam`: 0 FAIL, esito WARN (Rotte dam core 1340/1500/1800 rapporto 0,72-0,78).
+- WARN residui `durata 326.6 contro 700` e `nessuna sosta nello schedule`: kit qa legge lo schedule vecchio in radice, non l'orbita (`--schedule` non cambia l'esito). La regia dell'orbita si misura con kit.regia_check e QA_REGIA.md.
