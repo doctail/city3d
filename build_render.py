@@ -1391,6 +1391,67 @@ if dem_at:
 # parti dei monumenti unite per (anno, fine, quota di base, ombra): sulla GPU ogni oggetto che cambia in un fotogramma costa
 # ~12 ms (misurato sulla 5080, 23 ott); Siviglia 2.887 parti -> ~137 oggetti. Lo spostamento del rilievo di ogni parte entra
 # nella geometria (relativo alla parte piu' bassa del gruppo), cosi' la base della crescita resta quella del gruppo.
+# ---------- modelli veri (opt-in: SCHED['real_models']): sostituiscono le parti parametriche di un monumento ----------
+# ogni modello e' tagliato in fasce orizzontali (per quota del baricentro dei poligoni); la crescita mostra le fasce dal basso (come una costruzione).
+# 'spire' (opzionale): le facce della guglia (vicino alla punta) compaiono solo negli intervalli 'show' (anni propri del monumento).
+RM = []
+def _real_models():
+    import numpy as _n
+    global PARTS
+    for r_ in ((SCHED or {}).get('real_models') or []):
+        _pf = [x_.lower() for x_ in ([r_['replace']] if isinstance(r_['replace'], str) else r_['replace'])]; rep = [p_ for p_ in PARTS if any((p_['nm'] or '').lower().startswith(x_) for x_ in _pf)]
+        if not rep: continue
+        zb = min(p_['z0'] for p_ in rep)
+        for p_ in rep:
+            try: LMCOL.objects.unlink(p_['obj'])
+            except Exception: pass
+        PARTS = [p_ for p_ in PARTS if p_ not in rep]
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), r_['file']); before = set(bpy.data.objects)
+        if path.endswith('.blend'):
+            with bpy.data.libraries.load(path, link=False) as (src_, dst_): dst_.objects = list(src_.objects)
+            for o_ in dst_.objects:
+                if o_ is not None: sc.collection.objects.link(o_)
+        else: bpy.ops.import_scene.gltf(filepath=path)
+        bpy.context.view_layer.update()
+        objs = [o_ for o_ in bpy.data.objects if o_ not in before and o_.type == 'MESH']
+        mats = []; big = bmesh.new()
+        for o_ in objs:
+            t_ = bmesh.new(); t_.from_mesh(o_.data); off = len(mats); mats += [m_ for m_ in o_.data.materials] or [None]
+            for f_ in t_.faces: f_.material_index = off + min(f_.material_index, max(0, len(o_.data.materials) - 1))
+            bmesh.ops.transform(t_, matrix=o_.matrix_world, verts=t_.verts)
+            me_ = bpy.data.meshes.new('rmtmp'); t_.to_mesh(me_); t_.free(); big.from_mesh(me_); bpy.data.meshes.remove(me_)
+        for o_ in objs: bpy.data.objects.remove(o_, do_unlink=True)
+        if r_.get('color'):
+            mats = [mat('rm_' + _pf[0], srgb(r_['color']), r_.get('rough', 0.7))]
+            for f_ in big.faces: f_.material_index = 0
+        zs = [v_.co.z for v_ in big.verts]; z0m, z1m = min(zs), max(zs); H = float(r_['height']); k_ = H / (z1m - z0m)
+        xs = [v_.co.x for v_ in big.verts]; ys = [v_.co.y for v_ in big.verts]; cxm, cym = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+        from mathutils import Matrix as _M
+        rz = math.radians(float(r_.get('rot', 0.0)))
+        bmesh.ops.transform(big, matrix=_M.Translation((float(r_['x']), float(r_['y']), 0)) @ _M.Rotation(rz, 4, 'Z') @ _M.Scale(k_, 4) @ _M.Translation((-cxm, -cym, -z0m)), verts=big.verts)
+        big.faces.ensure_lookup_table()
+        zc = _n.array([f_.calc_center_median().z for f_ in big.faces])
+        nb = int(r_.get('bands', 48)); bi = _n.minimum(nb - 1, (zc / H * nb).astype(int)); sp = _n.zeros(len(zc), bool)
+        if r_.get('spire'):
+            tip = max(big.verts, key=lambda v_: v_.co.z); rr_ = float(r_['spire'].get('r', 0.07)) * H
+            for j_, f_ in enumerate(big.faces):
+                c_ = f_.calc_center_median()
+                if c_.z > float(r_['spire'].get('zmin', 0.45)) * H and (c_.x - tip.co.x) ** 2 + (c_.y - tip.co.y) ** 2 < rr_ * rr_: sp[j_] = True
+            log('guglia:', int(sp.sum()), 'facce')
+        bands = []
+        for flag in ((False, True) if r_.get('spire') else (False,)):
+            for i_ in range(nb):
+                sel = _n.where((bi == i_) & (sp == flag))[0]
+                if not len(sel): continue
+                bm2 = big.copy(); bm2.faces.ensure_lookup_table(); keep = set(int(q) for q in sel)
+                bmesh.ops.delete(bm2, geom=[f_ for j_, f_ in enumerate(bm2.faces) if j_ not in keep], context='FACES')
+                me = bpy.data.meshes.new(f"rm_{_pf[0]}_{i_}{'s' if flag else ''}"); bm2.to_mesh(me); bm2.free()
+                for m_ in mats: me.materials.append(m_)
+                o_ = bpy.data.objects.new(me.name, me); sc.collection.objects.link(o_); o_.location.z = zb; ZBASE[o_.name] = zb
+                bands.append((o_, i_, flag))
+        big.free(); log('modello vero', _pf[0], ':', len(bands), 'fasce')
+        RM.append({'nm': r_.get('nm') or rep[0]['nm'], 'b0': float(r_['y0']), 'd0': None, 'span': float(r_['span']), 'nb': nb, 'bands': bands, 'show': r_.get('spire', {}).get('show', [[-1e9, 1e9]]), 'zb': zb})
+if LM and (SCHED or {}).get('real_models'): _real_models()
 if CITY.get('merge_parts') and PARTS:
     from mathutils import Matrix as _Mx
     _grp = {}
@@ -1681,6 +1742,10 @@ for _fi, f in enumerate(_FRAMES):
         g_ = growth(pt, fv); o_ = pt['obj']; hid = g_ < 0.002
         if VISSET.get(o_.name) != hid: o_.location.z = -5000.0 if hid else pt['z0']; VISSET[o_.name] = hid
         if not hid and abs(o_.scale.z - g_) > 1e-4: o_.scale.z = g_
+    for rm_ in RM:
+        g_ = min(1.0, growth(rm_, fv)); yy_ = _lm_year(rm_['nm'], fv) if _LMY else YF[fv]; sh_ = any(a_ <= yy_ < b_ for a_, b_ in rm_['show'])
+        if os.environ.get('RM_DIAG'): log('rm', f, 'g', round(g_, 3), 'anno monumento', round(yy_, 2))
+        for o_, i_, sp_ in rm_['bands']: setvis(o_, not (g_ >= 0.002 and i_ / rm_['nb'] < g_ and (sh_ or not sp_)))
     for o_, kind, thr in VIS: setvis(o_, (y_ < thr) if kind == 'appear' else (y_ >= thr) if kind == 'vanish' else not (thr[0] <= y_ < thr[1]))
     if SHIPS:
         if _SW: SHIPS.set_count(_SW[(_ONLY or [f]).index(f)])
