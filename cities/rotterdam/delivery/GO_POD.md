@@ -1,11 +1,11 @@
 # Rotterdam: sessione pod UNICA di anteprima (18/12/2026). BOZZA: NON e' un GO del render lungo e il GO non e' dato.
 
 Scopo: chiudere i punti 2-4 della lista obbligatoria (CLAUDE.md) con frame veri. Un solo pod, una sola scena, poi si spegne.
-Commit da fissare: `ed6b5ff` (main dopo il push; segnaposto sostituito dal secondo commit, vedi riga "Fissato" in fondo). `run.sh` ha il modo nuovo `prova` (solo i fotogrammi di `FRAMES`, 1080p, 8 campioni, stesso `build_render.py`, schedule `cities/rotterdam/orbit/long/schedule_long.json`, 700 s). Il passo 3c (costo oggetti) e' saltato in `prova`.
+Commit da fissare: `e7e1ad3` (main dopo il push; segnaposto sostituito dal secondo commit, vedi riga "Fissato" in fondo). `run.sh` ha il modo nuovo `prova` (solo i fotogrammi di `FRAMES`, 1080p, 8 campioni, stesso `build_render.py`, schedule `cities/rotterdam/orbit/long/schedule_long.json`, 700 s). Il passo 3c (costo oggetti) e' saltato in `prova`.
 
 ## Lista obbligatoria CLAUDE.md
 1. Decisioni del proprietario ATTIVE nei file che il pod scarica: **NON fatto** (da verificare sui valori reali di `story.json`/`city_rotterdam.json`; la schedule e' quella di `cities/rotterdam/orbit/long/`, 4 anni/s fuori dalle soste, QA_REGIA.md).
-2. Foglio di fotogrammi veri per OGNI epoca + edifici sull'acqua = 0: **NON fatto**. Qui: 36 fotogrammi (sotto). Misura locale dei CENTROIDI su acqua (`tools/filtra_edifici_acqua.py --count`, dati locali, senza il filtro 10% e senza moli storici): 1340: 0 · 1500: 0 · 1800: 31 · 1900: 368 · 1950: 653 · 1990: 700 · 2026: 425. NON e' 0: va capito (porti/moli, centroide vs impronta) con i fotogrammi; sul pod si rifa' la misura sui dati costruiti dal pod.
+2. Foglio di fotogrammi veri per OGNI epoca + edifici sull'acqua = 0: **NON fatto**. Qui: 36 fotogrammi (sotto). Misura locale dei CENTROIDI su acqua (`tools/filtra_edifici_acqua.py --count`, dati locali, senza il filtro 10% e senza moli storici): 1340-2026: 0 (dati puliti, vedi ACQUA_ALBERI.md); sul pod si rifa' la misura sui dati costruiti dal pod.
 3. Il proprietario vede i fotogrammi (almeno 5-6, antico e moderno) e dice ok: **NON fatto** (contact sheet qui sotto, da inviare).
 4. Costo con base misurata, tempo per fotogramma su render rappresentativo: **NON fatto** (la sessione serve a questo: `full.log` riporta `fotogramma N: X s`).
 5. Commit su main e diff-check dei file di render: **fatto per questa sessione** (`go_prova.sh` verifica `$PIN` antenato e `git diff --quiet $PIN HEAD` su run.sh, build_render.py, kit, tools, city_rotterdam.json, hist_rotterdam.py, harbours_rotterdam.py, data_rotterdam_src, story.json, models, orbit/long); da rifare per il GO del render lungo.
@@ -20,7 +20,7 @@ Scena 40-70 min + 36 fotogrammi x 2-5 s (~3 min) + copertine in parallelo = circ
 ```
 cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city3d; } && cd city3d && git fetch -q origin && git checkout -q main && git pull -q --ff-only && bash cities/rotterdam/delivery/go_prova.sh
 ```
-Controlli dentro lo script: GPU A40 e `cuInit = 0`, `git log -1` (banner), commit `ed6b5ff` antenato, diff-check, lancio con `pgrep`. Poi il banner (dopo 3-8 min), una riga:
+Controlli dentro lo script: GPU A40 e `cuInit = 0`, `git log -1` (banner), commit `e7e1ad3` antenato, diff-check, lancio con `pgrep`. Poi il banner (dopo 3-8 min), una riga:
 ```
 cd /workspace/city3d && grep -E "VERSIONE|fotogrammi|uso:|MANCANO|STOP|rror" full.log | cut -c1-200
 ```
@@ -56,7 +56,7 @@ Ordine nel foglio = numero di fotogramma crescente (248 ... 15217), non quello d
 ## Dopo (chat, in locale)
 Guardare contact sheet e fotogrammi uno per uno (costa, porto, acqua, moli, edifici sull'acqua), mostrare almeno 5-6 al proprietario, calcolare il costo del render lungo dal tempo misurato, rifare la lista e solo allora il GO del Long.
 
-Fissato: commit `ed6b5ff`.
+Fissato: commit `e7e1ad3` (dati puliti dall'acqua, ACQUA_ALBERI.md).
 
 ## Esito prova 1 (18/12): monumenti ASSENTI
-36 fotogrammi, 2.46 s/fotogramma, 176 s (1080p, 8 campioni, schede A40, scena in ~3 min). De Hef, Euromast, Erasmusbrug, Markthal non si vedevano come modellati. Causa: `data_rotterdam_src/landmarks.json.gz` non era nel repo, quindi il pod non aveva i 937 pezzi dei monumenti. Aggiunto nel commit ed6b5ff, che e' il nuovo PIN. Serve una seconda prova breve (solo i fotogrammi delle soste: 9303-9399, 11850-11946, 13388-13484, 14091-14187, 14466-14562) prima del GO del Long.
+36 fotogrammi, 2.46 s/fotogramma, 176 s (1080p, 8 campioni, schede A40, scena in ~3 min). De Hef, Euromast, Erasmusbrug, Markthal non si vedevano come modellati. Causa: `data_rotterdam_src/landmarks.json.gz` non era nel repo, quindi il pod non aveva i 937 pezzi dei monumenti. Aggiunto nel commit e7e1ad3, che e' il nuovo PIN. Serve una seconda prova breve (solo i fotogrammi delle soste: 9303-9399, 11850-11946, 13388-13484, 14091-14187, 14466-14562) prima del GO del Long.
