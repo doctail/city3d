@@ -2369,7 +2369,7 @@
     "y": 1834.31,
     "title": "A fort to watch the hill",
     "lines": [
-     "Afterwards the government builds a fort to separate Croix-Rousse from the rest of Lyon."
+     "After the first revolt the government decides to build a fort that separates Croix-Rousse from the rest of Lyon."
     ],
     "hold_s": 5,
     "src": [
@@ -2721,6 +2721,7 @@
    ]
   },
   "label_years": true,
+  "channel": "Timelapse Cities",
   "title_at": [
    -5,
    -4,

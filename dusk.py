@@ -8,6 +8,12 @@
 import sys, os
 import numpy as np, cv2
 
+def link(src, dst):   # 18 dic: Windows senza privilegi non ha symlink -> hardlink (NTFS), poi copia
+    for fn in (os.symlink, os.link):
+        try: return fn(src, dst)
+        except OSError: pass
+    import shutil; shutil.copyfile(src, dst)
+
 def ease(u): u = min(1.0, max(0.0, u)); return u * u * (3 - 2 * u)
 def lum(im): return (im[..., 0] * 0.114 + im[..., 1] * 0.587 + im[..., 2] * 0.299)[..., None]
 _cache = {}
@@ -64,7 +70,7 @@ if __name__ == '__main__':
         if os.path.exists(dst): continue
         if f < S0 or f >= S2:
             src = name(DAY, f) if f < S0 else name(NIGHT, f)
-            if os.path.exists(src): os.symlink(os.path.abspath(src), dst); n_link += 1
+            if os.path.exists(src): link(os.path.abspath(src), dst); n_link += 1
             continue
         d = cv2.imread(name(DAY, f))
         if d is None: continue

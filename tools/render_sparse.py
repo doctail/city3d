@@ -11,6 +11,14 @@ Vedi cities/nyc/orbit/RISPARMIO_RENDER.md.
 Zoom = intervalli [lm_year.t0 - pad, lm_year.t0] e [lm_year.t1, lm_year.t1 + pad] dello schedule (camera che entra/esce dal monumento): sempre completi.
 """
 import json, os, shutil, subprocess, sys, tempfile
+
+
+def link(src, dst):
+    """collegamento a basso costo: symlink, poi hardlink, poi copia (Windows senza privilegi: niente symlink)"""
+    for fn in (os.symlink, os.link):
+        try: return fn(src, dst)
+        except OSError: pass
+    shutil.copyfile(src, dst)
 from concurrent.futures import ThreadPoolExecutor
 
 FPS = 24
@@ -74,8 +82,8 @@ def fill(plan_path, src, dst, jobs=4):
         if all(os.path.exists(os.path.join(dst, f'{f:0{nw}d}.jpg')) for f in range(b[0], b[-1] + 1)): return len(b)   # gia' fatto: si riprende
         gap = b[1] - b[0]; fps_in = FPS / gap
         with tempfile.TemporaryDirectory() as t:
-            for k, f in enumerate(b): os.symlink(os.path.abspath(name(f)), os.path.join(t, f'{k:05d}.jpg'))
-            os.symlink(os.path.abspath(name(b[-1])), os.path.join(t, f'{len(b):05d}.jpg'))   # copia dell'ultimo: l'uscita arriva fino a b[-1]
+            for k, f in enumerate(b): link(os.path.abspath(name(f)), os.path.join(t, f'{k:05d}.jpg'))
+            link(os.path.abspath(name(b[-1])), os.path.join(t, f'{len(b):05d}.jpg'))   # copia dell'ultimo: l'uscita arriva fino a b[-1]
             o = os.path.join(t, 'o'); os.makedirs(o)
             subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-framerate', f'{fps_in:g}', '-i', os.path.join(t, '%05d.jpg'),
                             '-vf', f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1', '-q:v', '2', os.path.join(o, '%05d.jpg')], check=True)
