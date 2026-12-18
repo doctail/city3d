@@ -1599,11 +1599,13 @@ YF = {f: year_at(f) for f in range(F0, F1 + 1)}; DF = {f: _dur(f) for f in range
 # anno proprio del monumento durante una sosta: SCHED['lm_year'] = [[t0, t1, nome, y0, y1], ...] (secondi); l'anno della citta' resta com'e'
 _LMY = sorted([(float(i_[0]), float(i_[1]), i_[2], float(i_[3]), float(i_[4])) for i_ in ((SCHED or {}).get('lm_year') or [])])
 def _lm_year(nm, f):
-    t_ = (f - 1) / FPS; y_ = YF[f]; last = None
+    t_ = (f - 1) / FPS; y_ = YF[f]; last = None; first_ = None
     for t0, t1, n_, a_, b_ in _LMY:
         if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
+        if t_ < t0 and (SCHED or {}).get('lm_hold_start') and first_ is None: first_ = a_
         if t_ > t1: last = b_
+    if first_ is not None and last is None: return first_
     return max(y_, last) if last is not None else y_
 def growth(ch, f):
     y_, d_ = YF[f], DF[f]
