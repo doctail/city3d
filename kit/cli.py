@@ -8,7 +8,7 @@ Comandi
   data <slug>        controlla la cartella DATA e indica lo script di acquisizione per city.data_source
   build <slug>       hist stub + hist -> landmarks -> city json -> regia -> eventi/labs (se i moduli ci sono)
   qa <slug> [--render]   controlli automatici (kit/qa.py), report in cities/<slug>/qa/REPORT.md
-  gate <slug> [--out DIR]   GO dossier del proprietario (kit/gate.py): fotogrammi, grafici, tabella voli, qa, banner, costi, packaging
+  gate <slug> [--out DIR] [--water-only]   GO dossier del proprietario (kit/gate.py): fotogrammi, grafici, tabella voli, qa, banner, costi, packaging, MONUMENTI SU ACQUA (--water-only: solo quel controllo)
   pack <slug>        comprime DATA in data_<slug>_src/*.gz (come le altre citta': run.sh li scompatta sul pod)
   montaggio <slug> [--A a.mp3 --B b.mp3] [--overlay]   montaggio/kit_city.py, sfx_kit.py (se ci sono i brani), ov_kit.sh
   all <slug> [--render]  data -> build -> qa -> pack
@@ -140,7 +140,8 @@ def cmd_qa(slug, opts):
 
 def cmd_gate(slug, opts):
     from . import gate
-    rc, R = gate.run(slug, out=opts.get('out'), data=opts.get('data'), sched=opts.get('schedule'), city=opts.get('city'))
+    rc, R = gate.run(slug, out=opts.get('out'), data=opts.get('data'), sched=opts.get('schedule'), city=opts.get('city'),
+                    water_only='water-only' in opts, pod_data='pod-data' in opts)
     if rc:
         bad = [f'{r[2]}' for r in R.rows if r[1] == 'FAIL']
         raise Fail(f'{len(bad)} FAIL nel gate: ' + '; '.join(bad[:6]))

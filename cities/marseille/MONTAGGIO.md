@@ -1,4 +1,5 @@
 # Marseille — montaggio finale (Windows, senza .bat) — 16/11/2026 — render verificato con years.json (655,3 s)
+> **Da rifare per l'orbita alta (620 s):** overlay e audio vanno rigenerati sul nuovo schedule (`cities/marseille/orbit/GO_POD_LONG.md`, sezione post-render). I numeri sotto valgono per il vecchio schedule da 655,3 s.
 Nessun cold open, per ordine del proprietario: il video parte dal primo anno (600 BC).
 Cartella con: marseille_full.mp4 (render del pod), marseille_overlay.webm, marseille_audio.m4a (nomi come in `montaggio/monta_kit.sh`; `python -m kit montaggio marseille --overlay` + `sfx_kit.py` producono `out/marseille_overlay.webm` e `out/marseille_audio.m4a`). Serve ffmpeg nel PATH. Apri `cmd` nella cartella. Formato copiato da `cities/lyon/MONTAGGIO.md` (identico alla riga di `monta_kit.sh`, solo slug diverso).
 

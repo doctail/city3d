@@ -88,7 +88,7 @@ light(){   # versione leggera da caricare in chat (~55 MB): 960x540, bitrate fis
   ffmpeg -loglevel error -y -i "$1" -vf scale=960:-2 -c:v libx264 -preset fast -b:v 1300k -maxrate 1400k -bufsize 2800k -pix_fmt yuv420p -an "$2"; ls -lh "$2"
 }
 MODE=${1:-}
-echo "VERSIONE: $(git log -1 --oneline 2>/dev/null) | schedule_$CITY: $(python3 -c "import json;s=json.load(open('schedule_$CITY.json'));print(round(s['duration']),'s, lens',s.get('lens'))" 2>/dev/null || echo 'assente')"   # 15 nov: cosi' si vede subito se il pod ha il codice vecchio
+echo "VERSIONE: $(git log -1 --oneline 2>/dev/null) | schedule ${SCHED_OVR:-schedule_$CITY.json}: $(python3 -c "import json;s=json.load(open('${SCHED_OVR:-schedule_$CITY.json}'));print(round(s['duration']),'s, lens',s.get('lens'))" 2>/dev/null || echo 'assente')"   # 15 nov: cosi' si vede subito se il pod ha il codice vecchio
 if [ -z "$MODE" ]; then
   echo "Manca la modalita'. Uso:  CITY=madrid bash run.sh preview | full | shorts | cover | profile | misura   (test = vecchia prova solo New York)"; exit 1
 fi
@@ -177,6 +177,28 @@ print(';'.join(' '.join(map(str,(x+['-','-'])[:6])) for x in L))")
   ls -lh out/${CITY}_short*.mp4
   step "FINITO shorts: scarica out/${CITY}_short*.mp4 (i _light sono per la chat)"; exit 0
 fi
+if [ "$MODE" = "fortfix" ]; then   # 16 dic (Marsiglia, base rocciosa del Fort Saint-Jean): SOLO i fotogrammi veri del piano $SPARSE (con 'intervals'); ricostruzione, tramonto e montaggio si fanno in locale (tools/fortfix_merge.py)
+  [ -n "${SPARSE:-}" ] || { echo "STOP: serve SPARSE=piano_fortfix.json"; exit 1; }
+  step "4/5 FORTFIX: render rado dei soli intervalli del piano $SPARSE"
+  LASTD=$(( NT + 240 )); mkdir -p out
+  $PY tools/render_sparse.py subset $SPARSE out/ff_plan_day.json 1 $LASTD
+  mkdir -p out/ff_day_r; find out/ff_day_r -name "*.jpg" -size 0 -delete
+  $PY build_render.py -- $D out/ff_day_r --frames 1 $LASTD --only $($PY tools/render_sparse.py only out/ff_plan_day.json) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+  NR=$($PY -c "import json;print(len(json.load(open('out/ff_plan_day.json'))['render']))"); ND=$(ls out/ff_day_r/*.jpg 2>/dev/null | wc -l)
+  [ "$ND" -ge "$NR" ] || { echo "GIORNO INCOMPLETO: $ND/$NR fotogrammi. Rilancia lo stesso comando (riprende) e manda la riga in chat."; exit 3; }
+  if [ "$NT" -gt 0 ]; then
+    step "4b/5 FORTFIX notte (fotogrammi $(( NT + 120 ))-$NF)"
+    $PY tools/render_sparse.py subset $SPARSE out/ff_plan_night.json $(( NT + 120 )) $NF
+    mkdir -p out/ff_night_r; find out/ff_night_r -name "*.jpg" -size 0 -delete
+    $PY build_render.py -- $D out/ff_night_r --night --frames $(( NT + 120 )) $NF --only $($PY tools/render_sparse.py only out/ff_plan_night.json) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED_N $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+    NR=$($PY -c "import json;print(len(json.load(open('out/ff_plan_night.json'))['render']))"); ND=$(ls out/ff_night_r/*.jpg 2>/dev/null | wc -l)
+    [ "$ND" -ge "$NR" ] || { echo "NOTTE INCOMPLETA: $ND/$NR fotogrammi. Rilancia lo stesso comando (riprende) e manda la riga in chat."; exit 3; }
+  fi
+  step "5/5 pacchetto per il PC"
+  cp $SPARSE out/piano_fortfix.json
+  tar -cf out/fortfix_pod.tar -C out ff_day_r $( [ "$NT" -gt 0 ] && echo ff_night_r ) ff_plan_day.json $( [ "$NT" -gt 0 ] && echo ff_plan_night.json ) piano_fortfix.json && ls -lh out/fortfix_pod.tar
+  step "FINITO"; echo "Scarica da city3d/out: fortfix_pod.tar. Poi spegni il pod."; exit 0
+fi
 if [ "$MODE" = "full" ]; then
   step "4/5 render VIDEO COMPLETO ($NF fotogrammi, riprende da dove si e' fermato)"
   mkdir -p out/full; find out/full \( -name "*.png" -o -name "*.jpg" \) -size 0 -delete
@@ -188,23 +210,41 @@ if [ "$MODE" = "full" ]; then
   else
   if [ -n "${SPARSE:-}" ]; then   # 14 dic: render rado (tools/render_sparse.py), gli altri fotogrammi si ricostruiscono dopo
     $PY tools/render_sparse.py subset $SPARSE out/plan_day.json 1 $LASTD
-    $PY build_render.py -- $D out/full_r --frames 1 $LASTD --only $($PY tools/render_sparse.py only out/plan_day.json) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
-    $PY tools/render_sparse.py fill out/plan_day.json out/full_r out/full --jobs ${FILLJOBS:-4} || { echo "ERRORE: ricostruzione giorno fallita"; exit 5; }
+    mkdir -p out/full_r; find out/full_r -name "*.jpg" -size 0 -delete
+    for P in $(seq 0 $(( ${PAR:-1} - 1 ))); do ($PY build_render.py -- $D out/full_r --frames 1 $LASTD --only $($PY tools/render_sparse.py only out/plan_day.json --part $P --of ${PAR:-1}) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE") & [ "${PAR:-1}" -gt 1 ] && sleep 20; done; wait   # 17 dic: PAR=N processi in parallelo sulla stessa GPU
+    if [ "${NOFILL:-0}" = "1" ]; then   # 16 dic (Lione): niente ricostruzione sul pod, solo i fotogrammi veri; si ricostruisce in locale (tools/render_sparse.py fill)
+      NR=$($PY -c "import json;print(len(json.load(open('out/plan_day.json'))['render']))"); ND=$(ls out/full_r/*.jpg 2>/dev/null | wc -l)
+      [ "$ND" -ge "$NR" ] || { echo "GIORNO INCOMPLETO: $ND/$NR fotogrammi. Rilancia lo stesso comando (riprende) e manda la riga in chat."; exit 3; }
+    else
+    $PY tools/render_sparse.py fill out/plan_day.json out/full_r out/full --jobs ${FILLJOBS:-2} || { echo "ERRORE: ricostruzione giorno fallita"; exit 5; }
+    fi
   else
   $PY build_render.py -- $D out/full --frames 1 $LASTD --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS ${STOP_AVG:+--stop-avg $STOP_AVG --stop-every ${STOP_EVERY:-500}} 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
   fi
   fi
   # 30 ott: se il giorno si e' fermato (STOP o errore) non si passa alla notte ne' al montaggio di un video incompleto
-  ND=$(ls out/full/*.jpg 2>/dev/null | wc -l); [ "$ND" -lt "$LASTD" ] && { echo "GIORNO INCOMPLETO: $ND/$LASTD fotogrammi. Rilancia lo stesso comando (riprende da qui) e manda in chat la riga STOP."; exit 3; }
+  [ "${NOFILL:-0}" = "1" ] || { ND=$(ls out/full/*.jpg 2>/dev/null | wc -l); [ "$ND" -lt "$LASTD" ] && { echo "GIORNO INCOMPLETO: $ND/$LASTD fotogrammi. Rilancia lo stesso comando (riprende da qui) e manda in chat la riga STOP."; exit 3; } ; }
   if [ "$NT" -gt 0 ]; then
     step "4b/5 NOTTE (fotogrammi $(( NT + 120 ))-$NF)"; mkdir -p out/night; find out/night -name "*.jpg" -size 0 -delete
     if [ -n "${SPARSE:-}" ]; then
       $PY tools/render_sparse.py subset $SPARSE out/plan_night.json $(( NT + 120 )) $NF
-      $PY build_render.py -- $D out/night_r --night --frames $(( NT + 120 )) $NF --only $($PY tools/render_sparse.py only out/plan_night.json) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED_N $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
-      $PY tools/render_sparse.py fill out/plan_night.json out/night_r out/night --jobs ${FILLJOBS:-4} || { echo "ERRORE: ricostruzione notte fallita"; exit 5; }
+      mkdir -p out/night_r; find out/night_r -name "*.jpg" -size 0 -delete
+      for P in $(seq 0 $(( ${PAR:-1} - 1 ))); do ($PY build_render.py -- $D out/night_r --night --frames $(( NT + 120 )) $NF --only $($PY tools/render_sparse.py only out/plan_night.json --part $P --of ${PAR:-1}) --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED_N $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE") & [ "${PAR:-1}" -gt 1 ] && sleep 20; done; wait
+      if [ "${NOFILL:-0}" = "1" ]; then
+        NR=$($PY -c "import json;print(len(json.load(open('out/plan_night.json'))['render']))"); ND=$(ls out/night_r/*.jpg 2>/dev/null | wc -l)
+        [ "$ND" -ge "$NR" ] || { echo "NOTTE INCOMPLETA: $ND/$NR fotogrammi. Rilancia lo stesso comando (riprende) e manda la riga in chat."; exit 3; }
+      else
+      $PY tools/render_sparse.py fill out/plan_night.json out/night_r out/night --jobs ${FILLJOBS:-2} || { echo "ERRORE: ricostruzione notte fallita"; exit 5; }
+      fi
     else
     $PY build_render.py -- $D out/night --night --frames $(( NT + 120 )) $NF --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED_N $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
     fi
+  fi
+  if [ "${NOFILL:-0}" = "1" ]; then   # pacchetto per il PC: fotogrammi veri + piani; ricostruzione, tramonto e video in locale
+    step "5/5 pacchetto per il PC (NOFILL)"
+    cp out/full_r/years.json out/years.json
+    tar -cf out/lyon_pod.tar -C out full_r $( [ "$NT" -gt 0 ] && echo night_r ) plan_day.json $( [ "$NT" -gt 0 ] && echo plan_night.json ) years.json && ls -lh out/lyon_pod.tar
+    step "FINITO"; echo "Scarica da city3d/out: lyon_pod.tar. Poi spegni il pod."; exit 0
   fi
   step "5/5 video"
   bash pack.sh out/full   # eventuali png di vecchie partenze -> jpg

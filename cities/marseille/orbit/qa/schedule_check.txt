@@ -1,0 +1,9 @@
+(a) intervalli senza scheda/sosta/evento > 10 s (prima della notte):
+    0.0-15.7 (15.7 s, anni 2026->-600)
+    132.7-144.8 (12.1 s, anni 470->739)
+    2 intervalli
+(b) camera ferma (ne' centro ne' azimut) per > 8 s fuori dalle soste, o centro fermo mentre il centro della citta' si sposta > 400 m:
+    NESSUNA (giro continuo 0,9 gradi/s)
+(c) schede e zoom: scheda con monumento 3D come bersaglio deve cadere dentro uno zoom; le altre sono inquadrature d'insieme del giro:
+    6 schede con monumento (tutte con zoom se non elencate sopra); 58 schede d'insieme (nessun monumento come bersaglio)
+(d) anno fermo 55% del tempo fino alla notte; zoom 15

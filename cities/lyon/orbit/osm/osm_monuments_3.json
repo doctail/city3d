@@ -1,0 +1,72 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-16T07:55:26Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "relation",
+      "id": 300128,
+      "bounds": {
+        "minlat": 45.7574468,
+        "minlon": 4.8354967,
+        "maxlat": 45.7599441,
+        "maxlon": 4.8374227
+      },
+      "tags": {
+        "addr:postcode": "69002",
+        "alt_name": "Hôtel de ville",
+        "building": "yes",
+        "heritage": "2",
+        "heritage:operator": "mhs",
+        "historic": "building",
+        "level": "0",
+        "max_level": "3",
+        "mhs:inscription_date": "2011-11-22",
+        "min_level": "-1",
+        "name": "Grand Hôtel-Dieu",
+        "opening_hours": "Mo-Sa 10:00-19:30,12:00-01:00",
+        "ref:mhs": "PA00117821",
+        "shop": "mall",
+        "short_name": "Hôtel Dieu",
+        "source:heritage": "data.gouv.fr, Ministère de la Culture - 2016",
+        "start_date": "C17",
+        "type": "multipolygon",
+        "website": "https://grand-hotel-dieu.com",
+        "wheelchair": "yes",
+        "wikidata": "Q4013",
+        "wikipedia": "fr:Hôtel-Dieu de Lyon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 6981666,
+      "bounds": {
+        "minlat": 45.7614557,
+        "minlon": 4.8273757,
+        "maxlat": 45.7623356,
+        "maxlon": 4.8285041
+      },
+      "tags": {
+        "alt_name": "Les 24 Colonnes",
+        "amenity": "courthouse",
+        "architect": "Louis-Pierre Baltard",
+        "architect:wikidata": "Q1644600",
+        "architect:wikipedia": "fr:Louis-Pierre_Baltard",
+        "building": "yes",
+        "heritage": "2",
+        "heritage:operator": "mhs",
+        "name": "Palais de Justice Historique de Lyon",
+        "ref:mhs": "PA00117980",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+        "source:heritage": "Ministère de la Culture - 07/2018",
+        "start_date": "1835",
+        "type": "multipolygon",
+        "wikidata": "Q8426",
+        "wikipedia": "fr:Palais de justice historique de Lyon"
+      }
+    }
+  ]
+}

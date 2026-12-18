@@ -145,6 +145,7 @@ def check_story(story, R):
                 if math.hypot(x, y) > rad: far.append(f'{label} ({p[0]:.4f},{p[1]:.4f})'); break
     H = story.get('history', {}) or {}
     for kind, items in H.items():
+        if not isinstance(items, list): continue   # opzioni booleane/dict (es. seed_after_start) non sono elenchi di voci
         for i, it in enumerate(items or []):
             lab = f"history.{kind}[{i}] {it.get('name', '')}".strip()
             d = _all_dates(it, kind); chk_src(lab, it, d); chk_geom(lab, it)
@@ -158,7 +159,7 @@ def check_story(story, R):
         if not lm.get('phases'): nosrc.append(lab + ' (senza phases)')
         for v in d:
             if v > y1 + 1: outr.append(f'{lab}: {v}')
-    sourced = {it.get('name') for k, its in H.items() for it in (its or []) if it.get('src') or it.get('conf') == 'low'}
+    sourced = {it.get('name') for k, its in H.items() if isinstance(its, list) for it in its if it.get('src') or it.get('conf') == 'low'}
     sourced |= {lm.get('name') for lm in story.get('landmarks', []) or [] if lm.get('src') or lm.get('conf') == 'low'}
     ws = []
     for i, so in enumerate((story.get('regia', {}) or {}).get('soste', []) or []):

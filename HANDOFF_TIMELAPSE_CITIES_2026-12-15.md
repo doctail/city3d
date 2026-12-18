@@ -32,3 +32,13 @@ Timelapse Cities e' il nuovo canale: sostituisce Year Built e Ledger of Cities (
 - Short successivi (Chrysler, One WTC, Flatiron, Grand Central, Woolworth) da `cities/nyc/PIANO_LONG_SHORT.md`; sagome gia' pronte in `cities/nyc/models/`.
 - Mancano: `kit` generalizzato per la camera alta su altre citta' (servono `c_path` e monumenti con sagoma); sagome vere solo dove c'e' un modello 3D pubblico (NYC: CityGML 2014).
 - Nodum: `00 HQ/00 START` non ancora aggiornato per Timelapse Cities (nota "PIANO NYC Long alto + Short 2026-12-11" gia' aggiornata).
+
+## Lezioni Parigi Long (17/12/2026): il tempo costa
+- Il render vero e' a ~2,2 s/fotogramma anche senza cambi di scena (pavimento, A40, 5 campioni): la GPU con un solo processo e' sotto-usata. Da ora `PAR=3` in `run.sh` lancia 3 processi in parallelo sulla stessa GPU (blocchi contigui del piano); misurare `nvidia-smi dmon` nei primi minuti. Il passo 8 con 4.567 fotogrammi ha richiesto 3,7 h con 1 processo.
+- Mai rilanciare lo script GO dopo un errore: cancella `out/full_r`. Per riprendere: solo la riga `nohup env ... bash run.sh full` (la scena si ricostruisce ogni volta, ~8 min).
+- `FILLJOBS` ora 2 di base: `ffmpeg minterpolate` con 4 processi va in SIGSEGV sul pod.
+
+## GATE LIGHT obbligatorio (17/12/2026, dopo Parigi: 3 video su 3 con difetti visibili non visti)
+- `kit/qa_light.py make <citta> parti.mp4...` crea fogli da 12 fotogrammi (uno ogni 2,5 s, minutaggio scritto) e `QA_LIGHT_<citta>.md` con una riga per foglio. `check` e' rosso finche' una riga e' senza verdetto.
+- La LIGHT va fatta CON overlay e montaggio finale (quella senza overlay non basta). Vietato dire "ok"/"controllato" senza gate verde; nel rapporto la prima riga dice esito del gate e quanti secondi NON sono stati guardati.
+- Cercare sempre: mura/tracciati interrotti, isole o terreno sotto l'acqua, monumenti irriconoscibili durante la sosta, monumento chiave assente dalle inquadrature, blocchi sopra parchi, zoom su un incrocio.

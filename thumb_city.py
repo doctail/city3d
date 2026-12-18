@@ -70,5 +70,5 @@ x = 640 - tot / 2
 if FLAG in FLAGS: FLAGS[FLAG](d, x, 680 - size * 0.62, size * 0.64, size * 0.41); x += 130
 for c in NAME:
     d.text((x, 680), c, font=fn, fill=WHITE, anchor='ls', stroke_width=6, stroke_fill=DARK); x += d.textlength(c, font=fn) + track
-d.text((22, 700), 'YEAR BUILT', font=ImageFont.truetype(INTER, 20), fill=(235, 230, 220), anchor='ls', stroke_width=2, stroke_fill=DARK)
+d.text((22, 700), os.environ.get('TAG',''), font=ImageFont.truetype(INTER, 20), fill=(235, 230, 220), anchor='ls', stroke_width=2, stroke_fill=DARK)
 im.save(OUT, quality=92); print('ok', OUT)

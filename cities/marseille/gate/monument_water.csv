@@ -1,0 +1,363 @@
+landmark,year,fp_m2,water_m2,pct,status
+Abbey of Saint-Victor,1020.0,2280,0,0.0,PASS
+Abbey of Saint-Victor,1021.78,2312,0,0.0,PASS
+Abbey of Saint-Victor,1022.67,2312,0,0.0,PASS
+Abbey of Saint-Victor,1023.11,2313,0,0.0,PASS
+Abbey of Saint-Victor,1023.56,2313,0,0.0,PASS
+Abbey of Saint-Victor,1023.78,2313,0,0.0,PASS
+Abbey of Saint-Victor,1024.44,2313,0,0.0,PASS
+Abbey of Saint-Victor,1024.89,2313,0,0.0,PASS
+Abbey of Saint-Victor,1025.33,2329,0,0.0,PASS
+Abbey of Saint-Victor,1025.78,2329,0,0.0,PASS
+Abbey of Saint-Victor,1026.0,2329,0,0.0,PASS
+Abbey of Saint-Victor,1026.67,2329,0,0.0,PASS
+Abbey of Saint-Victor,1027.11,2329,0,0.0,PASS
+Abbey of Saint-Victor,1033.33,2329,0,0.0,PASS
+Abbey of Saint-Victor,1034.22,2329,0,0.0,PASS
+Abbey of Saint-Victor,1034.67,2329,0,0.0,PASS
+Abbey of Saint-Victor,1035.56,2329,0,0.0,PASS
+Abbey of Saint-Victor,1037.33,2329,0,0.0,PASS
+Abbey of Saint-Victor,1039.33,2334,0,0.0,PASS
+Abbey of Saint-Victor,1040.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1050.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1100.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1150.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1200.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1250.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1300.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1350.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1400.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1450.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1500.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1550.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1600.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1650.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1659.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1659.01,2336,0,0.0,PASS
+Abbey of Saint-Victor,1700.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1750.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1800.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1850.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1853.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1853.01,2336,0,0.0,PASS
+Abbey of Saint-Victor,1860.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1860.01,2336,0,0.0,PASS
+Abbey of Saint-Victor,1880.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1880.01,2336,0,0.0,PASS
+Abbey of Saint-Victor,1900.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,1950.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,2000.0,2336,0,0.0,PASS
+Abbey of Saint-Victor,2026.0,2336,0,0.0,PASS
+King Rene's Tower,1447.0,373,14,3.6,WARN
+King Rene's Tower,1448.02,373,14,3.6,WARN
+King Rene's Tower,1449.18,373,14,3.6,WARN
+King Rene's Tower,1450.0,373,14,3.6,WARN
+King Rene's Tower,1450.34,373,14,3.6,WARN
+King Rene's Tower,1451.64,373,14,3.6,WARN
+King Rene's Tower,1451.77,373,14,3.6,WARN
+King Rene's Tower,1452.8,373,14,3.6,WARN
+King Rene's Tower,1453.0,373,14,3.6,WARN
+King Rene's Tower,1500.0,373,14,3.6,WARN
+King Rene's Tower,1550.0,373,14,3.6,WARN
+King Rene's Tower,1600.0,373,14,3.6,WARN
+King Rene's Tower,1650.0,373,14,3.6,WARN
+King Rene's Tower,1659.0,373,0,0.0,PASS
+King Rene's Tower,1659.01,373,0,0.0,PASS
+King Rene's Tower,1700.0,373,0,0.0,PASS
+King Rene's Tower,1750.0,373,0,0.0,PASS
+King Rene's Tower,1800.0,373,0,0.0,PASS
+King Rene's Tower,1850.0,373,0,0.0,PASS
+King Rene's Tower,1853.0,373,0,0.0,PASS
+King Rene's Tower,1853.01,373,0,0.0,PASS
+King Rene's Tower,1860.0,373,0,0.0,PASS
+King Rene's Tower,1860.01,373,0,0.0,PASS
+King Rene's Tower,1880.0,373,0,0.0,PASS
+King Rene's Tower,1880.01,373,0,0.0,PASS
+King Rene's Tower,1900.0,373,0,0.0,PASS
+King Rene's Tower,1950.0,373,0,0.0,PASS
+King Rene's Tower,2000.0,373,0,0.0,PASS
+King Rene's Tower,2026.0,373,0,0.0,PASS
+Fort Saint-Jean,1660.0,16533,0,0.0,PASS
+Fort Saint-Jean,1660.94,16533,0,0.0,PASS
+Fort Saint-Jean,1661.69,16533,0,0.0,PASS
+Fort Saint-Jean,1662.45,16533,0,0.0,PASS
+Fort Saint-Jean,1662.82,16747,0,0.0,PASS
+Fort Saint-Jean,1663.2,16747,0,0.0,PASS
+Fort Saint-Jean,1664.23,16747,0,0.0,PASS
+Fort Saint-Jean,1664.71,16747,0,0.0,PASS
+Fort Saint-Jean,1665.65,16747,0,0.0,PASS
+Fort Saint-Jean,1666.31,16808,0,0.0,PASS
+Fort Saint-Jean,1666.59,16812,0,0.0,PASS
+Fort Saint-Jean,1667.72,16812,0,0.0,PASS
+Fort Saint-Jean,1668.0,16812,0,0.0,PASS
+Fort Saint-Jean,1700.0,16812,0,0.0,PASS
+Fort Saint-Jean,1750.0,16812,0,0.0,PASS
+Fort Saint-Jean,1800.0,16812,0,0.0,PASS
+Fort Saint-Jean,1850.0,16812,0,0.0,PASS
+Fort Saint-Jean,1853.0,16812,0,0.0,PASS
+Fort Saint-Jean,1853.01,16812,0,0.0,PASS
+Fort Saint-Jean,1860.0,16812,0,0.0,PASS
+Fort Saint-Jean,1860.01,16812,0,0.0,PASS
+Fort Saint-Jean,1880.0,16812,0,0.0,PASS
+Fort Saint-Jean,1880.01,16812,0,0.0,PASS
+Fort Saint-Jean,1900.0,16812,0,0.0,PASS
+Fort Saint-Jean,1950.0,16812,0,0.0,PASS
+Fort Saint-Jean,2000.0,16812,0,0.0,PASS
+Fort Saint-Jean,2026.0,16812,0,0.0,PASS
+Fort Saint-Nicolas,1660.0,39773,0,0.0,PASS
+Fort Saint-Nicolas,1660.47,39773,0,0.0,PASS
+Fort Saint-Nicolas,1660.85,39773,0,0.0,PASS
+Fort Saint-Nicolas,1661.22,39773,0,0.0,PASS
+Fort Saint-Nicolas,1661.41,39987,0,0.0,PASS
+Fort Saint-Nicolas,1661.6,39987,0,0.0,PASS
+Fort Saint-Nicolas,1662.12,39987,0,0.0,PASS
+Fort Saint-Nicolas,1662.35,39987,0,0.0,PASS
+Fort Saint-Nicolas,1662.82,39987,0,0.0,PASS
+Fort Saint-Nicolas,1663.15,40048,0,0.0,PASS
+Fort Saint-Nicolas,1663.29,40052,0,0.0,PASS
+Fort Saint-Nicolas,1663.86,40052,0,0.0,PASS
+Fort Saint-Nicolas,1664.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1700.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1750.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1800.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1850.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1853.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1853.01,40052,0,0.0,PASS
+Fort Saint-Nicolas,1860.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1860.01,40052,0,0.0,PASS
+Fort Saint-Nicolas,1880.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1880.01,40052,0,0.0,PASS
+Fort Saint-Nicolas,1900.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,1950.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,2000.0,40052,0,0.0,PASS
+Fort Saint-Nicolas,2026.0,40052,0,0.0,PASS
+Hotel de Ville,1653.0,1513,0,0.0,PASS
+Hotel de Ville,1656.33,1513,0,0.0,PASS
+Hotel de Ville,1657.44,1513,0,0.0,PASS
+Hotel de Ville,1659.0,1513,0,0.0,PASS
+Hotel de Ville,1659.01,1513,0,0.0,PASS
+Hotel de Ville,1659.67,1513,0,0.0,PASS
+Hotel de Ville,1660.11,1513,0,0.0,PASS
+Hotel de Ville,1661.67,1513,0,0.0,PASS
+Hotel de Ville,1662.78,1513,0,0.0,PASS
+Hotel de Ville,1664.33,1513,0,0.0,PASS
+Hotel de Ville,1665.44,1513,0,0.0,PASS
+Hotel de Ville,1666.33,1520,0,0.0,PASS
+Hotel de Ville,1668.56,1520,0,0.0,PASS
+Hotel de Ville,1669.44,1520,0,0.0,PASS
+Hotel de Ville,1670.33,1520,0,0.0,PASS
+Hotel de Ville,1670.78,1520,0,0.0,PASS
+Hotel de Ville,1671.22,1520,0,0.0,PASS
+Hotel de Ville,1673.0,1520,0,0.0,PASS
+Hotel de Ville,1700.0,1520,0,0.0,PASS
+Hotel de Ville,1750.0,1520,0,0.0,PASS
+Hotel de Ville,1800.0,1520,0,0.0,PASS
+Hotel de Ville,1850.0,1520,0,0.0,PASS
+Hotel de Ville,1853.0,1520,0,0.0,PASS
+Hotel de Ville,1853.01,1520,0,0.0,PASS
+Hotel de Ville,1860.0,1520,0,0.0,PASS
+Hotel de Ville,1860.01,1520,0,0.0,PASS
+Hotel de Ville,1880.0,1520,0,0.0,PASS
+Hotel de Ville,1880.01,1520,0,0.0,PASS
+Hotel de Ville,1900.0,1520,0,0.0,PASS
+Hotel de Ville,1950.0,1520,0,0.0,PASS
+Hotel de Ville,2000.0,1520,0,0.0,PASS
+Hotel de Ville,2026.0,1520,0,0.0,PASS
+La Vieille Charite,1671.0,7908,0,0.0,PASS
+La Vieille Charite,1685.27,7908,0,0.0,PASS
+La Vieille Charite,1690.02,7908,0,0.0,PASS
+La Vieille Charite,1696.68,7908,0,0.0,PASS
+La Vieille Charite,1699.54,7908,0,0.0,PASS
+La Vieille Charite,1700.0,7908,0,0.0,PASS
+La Vieille Charite,1701.44,7908,0,0.0,PASS
+La Vieille Charite,1708.1,7908,0,0.0,PASS
+La Vieille Charite,1712.85,7908,0,0.0,PASS
+La Vieille Charite,1719.51,7908,0,0.0,PASS
+La Vieille Charite,1724.27,7908,0,0.0,PASS
+La Vieille Charite,1728.07,7919,0,0.0,PASS
+La Vieille Charite,1737.59,7919,0,0.0,PASS
+La Vieille Charite,1741.39,7919,0,0.0,PASS
+La Vieille Charite,1745.19,7919,0,0.0,PASS
+La Vieille Charite,1747.1,7919,0,0.0,PASS
+La Vieille Charite,1749.0,7919,0,0.0,PASS
+La Vieille Charite,1750.0,7919,0,0.0,PASS
+La Vieille Charite,1800.0,7919,0,0.0,PASS
+La Vieille Charite,1850.0,7919,0,0.0,PASS
+La Vieille Charite,1853.0,7919,0,0.0,PASS
+La Vieille Charite,1853.01,7919,0,0.0,PASS
+La Vieille Charite,1860.0,7919,0,0.0,PASS
+La Vieille Charite,1860.01,7919,0,0.0,PASS
+La Vieille Charite,1880.0,7919,0,0.0,PASS
+La Vieille Charite,1880.01,7919,0,0.0,PASS
+La Vieille Charite,1900.0,7919,0,0.0,PASS
+La Vieille Charite,1950.0,7919,0,0.0,PASS
+La Vieille Charite,2000.0,7919,0,0.0,PASS
+La Vieille Charite,2026.0,7919,0,0.0,PASS
+Marseille Cathedral (Major),1852.0,6787,0,0.0,PASS
+Marseille Cathedral (Major),1853.0,6787,0,0.0,PASS
+Marseille Cathedral (Major),1853.01,6787,0,0.0,PASS
+Marseille Cathedral (Major),1855.64,7771,0,0.0,PASS
+Marseille Cathedral (Major),1857.47,7869,0,0.0,PASS
+Marseille Cathedral (Major),1858.38,7873,0,0.0,PASS
+Marseille Cathedral (Major),1859.29,7875,0,0.0,PASS
+Marseille Cathedral (Major),1859.74,7875,0,0.0,PASS
+Marseille Cathedral (Major),1860.0,7875,0,0.0,PASS
+Marseille Cathedral (Major),1860.01,7875,0,0.0,PASS
+Marseille Cathedral (Major),1861.11,7876,0,0.0,PASS
+Marseille Cathedral (Major),1861.57,7878,0,0.0,PASS
+Marseille Cathedral (Major),1862.02,7878,0,0.0,PASS
+Marseille Cathedral (Major),1862.93,7893,0,0.0,PASS
+Marseille Cathedral (Major),1863.84,7955,0,0.0,PASS
+Marseille Cathedral (Major),1864.3,7955,0,0.0,PASS
+Marseille Cathedral (Major),1865.67,7955,0,0.0,PASS
+Marseille Cathedral (Major),1866.58,7957,0,0.0,PASS
+Marseille Cathedral (Major),1867.49,7971,0,0.0,PASS
+Marseille Cathedral (Major),1868.4,8192,0,0.0,PASS
+Marseille Cathedral (Major),1868.86,8193,0,0.0,PASS
+Marseille Cathedral (Major),1870.22,8193,0,0.0,PASS
+Marseille Cathedral (Major),1871.13,8204,0,0.0,PASS
+Marseille Cathedral (Major),1872.04,8221,0,0.0,PASS
+Marseille Cathedral (Major),1872.96,8373,0,0.0,PASS
+Marseille Cathedral (Major),1873.41,8374,0,0.0,PASS
+Marseille Cathedral (Major),1874.78,8374,0,0.0,PASS
+Marseille Cathedral (Major),1875.69,8384,0,0.0,PASS
+Marseille Cathedral (Major),1879.33,8398,0,0.0,PASS
+Marseille Cathedral (Major),1880.0,8398,0,0.0,PASS
+Marseille Cathedral (Major),1880.01,8398,0,0.0,PASS
+Marseille Cathedral (Major),1880.24,8398,0,0.0,PASS
+Marseille Cathedral (Major),1881.16,8398,0,0.0,PASS
+Marseille Cathedral (Major),1882.07,8399,0,0.0,PASS
+Marseille Cathedral (Major),1883.89,9184,0,0.0,PASS
+Marseille Cathedral (Major),1885.71,9184,0,0.0,PASS
+Marseille Cathedral (Major),1887.53,9184,0,0.0,PASS
+Marseille Cathedral (Major),1891.63,9246,0,0.0,PASS
+Marseille Cathedral (Major),1893.0,9259,0,0.0,PASS
+Marseille Cathedral (Major),1900.0,9259,0,0.0,PASS
+Marseille Cathedral (Major),1950.0,9259,0,0.0,PASS
+Marseille Cathedral (Major),2000.0,9259,0,0.0,PASS
+Marseille Cathedral (Major),2026.0,9259,0,0.0,PASS
+Gare Saint-Charles,1845.0,2412,0,0.0,PASS
+Gare Saint-Charles,1845.76,2412,0,0.0,PASS
+Gare Saint-Charles,1846.14,2412,0,0.0,PASS
+Gare Saint-Charles,1846.52,2438,0,0.0,PASS
+Gare Saint-Charles,1846.71,2449,0,0.0,PASS
+Gare Saint-Charles,1846.9,2449,0,0.0,PASS
+Gare Saint-Charles,1847.09,3688,0,0.0,PASS
+Gare Saint-Charles,1847.28,3688,0,0.0,PASS
+Gare Saint-Charles,1847.66,12425,0,0.0,PASS
+Gare Saint-Charles,1847.73,12425,0,0.0,PASS
+Gare Saint-Charles,1847.92,12425,0,0.0,PASS
+Gare Saint-Charles,1850.0,12425,0,0.0,PASS
+Gare Saint-Charles,1853.0,12425,0,0.0,PASS
+Gare Saint-Charles,1853.01,12425,0,0.0,PASS
+Gare Saint-Charles,1860.0,12425,0,0.0,PASS
+Gare Saint-Charles,1860.01,12425,0,0.0,PASS
+Gare Saint-Charles,1880.0,12425,0,0.0,PASS
+Gare Saint-Charles,1880.01,12425,0,0.0,PASS
+Gare Saint-Charles,1900.0,12425,0,0.0,PASS
+Gare Saint-Charles,1950.0,12425,0,0.0,PASS
+Gare Saint-Charles,2000.0,12425,0,0.0,PASS
+Gare Saint-Charles,2026.0,12425,0,0.0,PASS
+Notre-Dame de la Garde,1853.0,365,0,0.0,PASS
+Notre-Dame de la Garde,1853.01,365,0,0.0,PASS
+Notre-Dame de la Garde,1854.47,365,0,0.0,PASS
+Notre-Dame de la Garde,1854.59,365,0,0.0,PASS
+Notre-Dame de la Garde,1856.54,365,0,0.0,PASS
+Notre-Dame de la Garde,1856.67,365,0,0.0,PASS
+Notre-Dame de la Garde,1858.62,365,0,0.0,PASS
+Notre-Dame de la Garde,1858.74,365,0,0.0,PASS
+Notre-Dame de la Garde,1860.0,365,0,0.0,PASS
+Notre-Dame de la Garde,1860.01,365,0,0.0,PASS
+Notre-Dame de la Garde,1861.07,365,0,0.0,PASS
+Notre-Dame de la Garde,1861.31,365,0,0.0,PASS
+Notre-Dame de la Garde,1863.63,365,0,0.0,PASS
+Notre-Dame de la Garde,1864.0,365,0,0.0,PASS
+Notre-Dame de la Garde,1880.0,365,0,0.0,PASS
+Notre-Dame de la Garde,1880.01,365,0,0.0,PASS
+Notre-Dame de la Garde,1900.0,365,0,0.0,PASS
+Notre-Dame de la Garde,1950.0,365,0,0.0,PASS
+Notre-Dame de la Garde,2000.0,365,0,0.0,PASS
+Notre-Dame de la Garde,2026.0,365,0,0.0,PASS
+Stade Velodrome,1935.0,12235,0,0.0,PASS
+Stade Velodrome,1935.05,12235,0,0.0,PASS
+Stade Velodrome,1935.38,12388,0,0.0,PASS
+Stade Velodrome,1935.41,12519,0,0.0,PASS
+Stade Velodrome,1935.44,12655,0,0.0,PASS
+Stade Velodrome,1935.47,12798,0,0.0,PASS
+Stade Velodrome,1935.51,13672,0,0.0,PASS
+Stade Velodrome,1935.54,14398,0,0.0,PASS
+Stade Velodrome,1935.57,15147,0,0.0,PASS
+Stade Velodrome,1935.6,15921,0,0.0,PASS
+Stade Velodrome,1935.63,16722,0,0.0,PASS
+Stade Velodrome,1935.66,17544,0,0.0,PASS
+Stade Velodrome,1935.7,18380,0,0.0,PASS
+Stade Velodrome,1935.73,19221,0,0.0,PASS
+Stade Velodrome,1935.76,20055,0,0.0,PASS
+Stade Velodrome,1935.79,20874,0,0.0,PASS
+Stade Velodrome,1935.82,21669,0,0.0,PASS
+Stade Velodrome,1935.86,22438,0,0.0,PASS
+Stade Velodrome,1935.89,23181,0,0.0,PASS
+Stade Velodrome,1935.92,23903,0,0.0,PASS
+Stade Velodrome,1935.95,24612,0,0.0,PASS
+Stade Velodrome,1935.98,25317,0,0.0,PASS
+Stade Velodrome,1936.01,26029,0,0.0,PASS
+Stade Velodrome,1936.05,26755,0,0.0,PASS
+Stade Velodrome,1936.08,27504,0,0.0,PASS
+Stade Velodrome,1936.11,28278,0,0.0,PASS
+Stade Velodrome,1936.14,29079,0,0.0,PASS
+Stade Velodrome,1936.17,29901,0,0.0,PASS
+Stade Velodrome,1936.2,30737,0,0.0,PASS
+Stade Velodrome,1936.24,31578,0,0.0,PASS
+Stade Velodrome,1936.27,32412,0,0.0,PASS
+Stade Velodrome,1936.3,33231,0,0.0,PASS
+Stade Velodrome,1936.33,34026,0,0.0,PASS
+Stade Velodrome,1936.36,34770,0,0.0,PASS
+Stade Velodrome,1936.39,35385,0,0.0,PASS
+Stade Velodrome,1936.43,35975,0,0.0,PASS
+Stade Velodrome,1936.46,36548,0,0.0,PASS
+Stade Velodrome,1936.49,36950,0,0.0,PASS
+Stade Velodrome,1937.15,36972,0,0.0,PASS
+Stade Velodrome,1937.16,36991,0,0.0,PASS
+Stade Velodrome,1937.17,37011,0,0.0,PASS
+Stade Velodrome,1937.18,37032,0,0.0,PASS
+Stade Velodrome,1937.19,37054,0,0.0,PASS
+Stade Velodrome,1937.19,37077,0,0.0,PASS
+Stade Velodrome,1937.2,37100,0,0.0,PASS
+Stade Velodrome,1937.21,37124,0,0.0,PASS
+Stade Velodrome,1937.22,37148,0,0.0,PASS
+Stade Velodrome,1937.23,37172,0,0.0,PASS
+Stade Velodrome,1937.23,37194,0,0.0,PASS
+Stade Velodrome,1937.24,37216,0,0.0,PASS
+Stade Velodrome,1937.25,37237,0,0.0,PASS
+Stade Velodrome,1937.26,37257,0,0.0,PASS
+Stade Velodrome,1937.27,37277,0,0.0,PASS
+Stade Velodrome,1937.27,37296,0,0.0,PASS
+Stade Velodrome,1937.28,37316,0,0.0,PASS
+Stade Velodrome,1937.29,37335,0,0.0,PASS
+Stade Velodrome,1937.3,37355,0,0.0,PASS
+Stade Velodrome,1937.31,37376,0,0.0,PASS
+Stade Velodrome,1937.31,37398,0,0.0,PASS
+Stade Velodrome,1937.32,37421,0,0.0,PASS
+Stade Velodrome,1937.33,37445,0,0.0,PASS
+Stade Velodrome,1937.34,37468,0,0.0,PASS
+Stade Velodrome,1937.35,37492,0,0.0,PASS
+Stade Velodrome,1937.35,37516,0,0.0,PASS
+Stade Velodrome,1937.36,37538,0,0.0,PASS
+Stade Velodrome,1937.37,37560,0,0.0,PASS
+Stade Velodrome,1937.38,37581,0,0.0,PASS
+Stade Velodrome,1937.38,37601,0,0.0,PASS
+Stade Velodrome,1937.39,37621,0,0.0,PASS
+Stade Velodrome,1937.4,37637,0,0.0,PASS
+Stade Velodrome,1950.0,37637,0,0.0,PASS
+Stade Velodrome,2000.0,37637,0,0.0,PASS
+Stade Velodrome,2026.0,37637,0,0.0,PASS
+Cite Radieuse,1947.8,3973,0,0.0,PASS
+Cite Radieuse,1950.0,3973,0,0.0,PASS
+Cite Radieuse,1952.8,3973,0,0.0,PASS
+Cite Radieuse,2000.0,3973,0,0.0,PASS
+Cite Radieuse,2026.0,3973,0,0.0,PASS
+CMA CGM Tower,2006.81,9815,0,0.0,PASS
+CMA CGM Tower,2011.7,9981,0,0.0,PASS
+CMA CGM Tower,2026.0,9981,0,0.0,PASS
+MuCEM,2010.0,5568,0,0.0,PASS
+MuCEM,2026.0,5568,0,0.0,PASS

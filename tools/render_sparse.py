@@ -28,6 +28,8 @@ def plan(sched_path, out_path, step=4, full=None, pad=3.0, fps=FPS):
     full_r = list(full or [(0.0, 20.0)])
     for a, b, *_ in s.get('lm_year', []):
         full_r += [(a - pad, a), (b, b + pad)]
+    for a, b, *_ in s.get('zoom_t', []):   # zoom su monumento senza fasi proprie (es. Marsiglia): ingresso e uscita sempre completi
+        full_r += [(a, a + pad), (b - pad, b)]
     need = set()
     for a, b in full_r:
         for f in range(max(1, int(a * fps)), min(n, int(b * fps) + 1) + 1): need.add(f)
@@ -56,15 +58,20 @@ def fill(plan_path, src, dst, jobs=4):
     miss = [f for f in R if not os.path.exists(name(f))]
     if miss: raise SystemExit(f'mancano {len(miss)} fotogrammi renderizzati (primo: {miss[0]}) in {src}')
     for f in R: shutil.copy(name(f), os.path.join(dst, f'{f:0{nw}d}.jpg'))
-    # blocchi: sequenze di renderizzati a distanza costante > 1 (il passo), raggruppate per ricostruirle in un'unica chiamata
-    blocks = []; cur = [R[0]]
-    for f in R[1:]:
-        if len(cur) >= 2 and f - cur[-1] != cur[-1] - cur[-2]:
-            blocks.append(cur); cur = [cur[-1], f] if f - cur[-1] > 1 else [f]
-        else: cur.append(f)
-    blocks.append(cur)
+    # piano con 'intervals' (fortfix, 16 dic): solo dentro ogni intervallo; tra gli intervalli NON si ricostruisce nulla
+    groups = [[f for f in R if a <= f <= b] for a, b in P['intervals']] if P.get('intervals') else [R]
+    blocks = []
+    for G in groups:
+        if not G: continue
+        cur = [G[0]]
+        for f in G[1:]:
+            if len(cur) >= 2 and f - cur[-1] != cur[-1] - cur[-2]:
+                blocks.append(cur); cur = [cur[-1], f] if f - cur[-1] > 1 else [f]
+            else: cur.append(f)
+        blocks.append(cur)
     blocks = [b for b in blocks if len(b) >= 2 and b[1] - b[0] > 1]
     def work(b):
+        if all(os.path.exists(os.path.join(dst, f'{f:0{nw}d}.jpg')) for f in range(b[0], b[-1] + 1)): return len(b)   # gia' fatto: si riprende
         gap = b[1] - b[0]; fps_in = FPS / gap
         with tempfile.TemporaryDirectory() as t:
             for k, f in enumerate(b): os.symlink(os.path.abspath(name(f)), os.path.join(t, f'{k:05d}.jpg'))
@@ -96,11 +103,20 @@ if __name__ == '__main__':
     elif a[0] == 'subset':   # subset piano.json out.json lo hi -> solo i fotogrammi renderizzati tra lo e hi (inclusi); aggiunge gli estremi
         P = json.load(open(a[1])); lo, hi = int(a[3]), int(a[4])
         R = [f for f in P['render'] if lo <= f <= hi]
-        for e in (lo, hi):
-            if e not in R: R.append(e)
+        if P.get('intervals'):   # fortfix: intervalli tagliati a [lo, hi]; gli estremi sono quelli degli intervalli, non lo/hi
+            iv = [[max(x, lo), min(y, hi)] for x, y in P['intervals'] if y >= lo and x <= hi]; P['intervals'] = iv
+            for x, y in iv:
+                for e in (x, y):
+                    if e not in R: R.append(e)
+        else:
+            for e in (lo, hi):
+                if e not in R: R.append(e)
         P['render'] = sorted(R); json.dump(P, open(a[2], 'w')); print(f'subset {lo}-{hi}: {len(R)} fotogrammi da renderizzare')
     elif a[0] == 'only':
-        print(','.join(map(str, json.load(open(a[1]))['render'])))
+        R = json.load(open(a[1]))['render']
+        if '--of' in a:   # 17 dic: N processi in parallelo sulla stessa GPU, ognuno un blocco contiguo: only piano.json --part I --of N
+            n, i = int(a[a.index('--of') + 1]), int(a[a.index('--part') + 1]); R = R[i * len(R) // n:(i + 1) * len(R) // n]
+        print(','.join(map(str, R)))
     elif a[0] == 'fill':
         fill(a[1], a[2], a[3], int(a[a.index('--jobs') + 1]) if '--jobs' in a else 4)
     else: print(__doc__); sys.exit(1)
