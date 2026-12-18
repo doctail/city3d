@@ -48,6 +48,8 @@ else
     echo ok > $D/post_sevilla.ok
   fi
 fi
+# Rotterdam (18 dic): predecessori (hist.json) nati dai palazzi di oggi: tolti quelli sull'acqua (edifici sull'acqua = 0, lista CLAUDE.md). data_rotterdam_src ha gia' edifici e parchi puliti.
+if [ "$CITY" = "rotterdam" ]; then $PY tools/filtra_edifici_acqua.py $D city_rotterdam.json --centroid --hist --no-buildings; fi
 # strade obbligatorie (Siviglia, 26 ott 2026: video uscito senza strade). Senza DATA/roads.json il render si ferma.
 if [ "$CITY" != "nyc" ] && [ ! -s $D/roads.json ] && [ "${NOROADS:-0}" != "1" ]; then
   echo "MANCANO LE STRADE: $D/roads.json non c'e'. Generale prima (come fetch_dk_roads.py per Copenaghen) e provale in locale. Solo con OK di Fabio: NOROADS=1."; exit 1
