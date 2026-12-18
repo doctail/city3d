@@ -70,6 +70,7 @@ def make(key):
     if key == 'montparnasse':   # torre procedurale: pianta vera, piani vetro + fascia opaca
         sched['real_models'] = [{'replace': ['Tour Montparnasse', 'montp'], 'nm': 'Tour Montparnasse', 'file': 'cities/parigi/models/montparnasse.glb', 'x': -2047.4, 'y': -1200.2,
                                  'height': 217.0, 'rot': 0.0, 'y0': 1969.0, 'span': 4.0, 'bands': 62}]
+    sched['lm_hold_start'] = True
     json.dump(sched, open(f'cities/parigi/orbit/shorts/schedule_{key}.json', 'w'))
     print(f'{key}: {name} H={H:.0f} m, centro ({X:.0f},{Y:.0f}), {int(DUR * 24)} fotogrammi, crop consigliato {X - 900:.0f} {Y - 900:.0f} {X + 900:.0f} {Y + 900:.0f}')
 
