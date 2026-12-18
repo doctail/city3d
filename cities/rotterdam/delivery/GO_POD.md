@@ -59,4 +59,4 @@ Guardare contact sheet e fotogrammi uno per uno (costa, porto, acqua, moli, edif
 Fissato: commit `e7e1ad3` (dati puliti dall'acqua, ACQUA_ALBERI.md).
 
 ## Esito prova 1 (18/12): monumenti ASSENTI
-36 fotogrammi, 2.46 s/fotogramma, 176 s (1080p, 8 campioni, schede A40, scena in ~3 min). De Hef, Euromast, Erasmusbrug, Markthal non si vedevano come modellati. Causa: `data_rotterdam_src/landmarks.json.gz` non era nel repo, quindi il pod non aveva i 937 pezzi dei monumenti. Aggiunto nel commit e7e1ad3, che e' il nuovo PIN. Serve una seconda prova breve (solo i fotogrammi delle soste: 9303-9399, 11850-11946, 13388-13484, 14091-14187, 14466-14562) prima del GO del Long.
+36 fotogrammi, 2.46 s/fotogramma, 176 s (1080p, 8 campioni, schede A40, scena in ~3 min). De Hef, Euromast, Erasmusbrug, Markthal non si vedevano come modellati. Causa: `data_rotterdam_src/landmarks.json.gz` non era nel repo, quindi il pod non aveva i 937 pezzi dei monumenti. Aggiunto nel commit ed6b5ff (poi PIN e7e1ad3 con i dati puliti dall'acqua). Serve una seconda prova breve (solo i fotogrammi delle soste: 9303-9399, 11850-11946, 13388-13484, 14091-14187, 14466-14562) prima del GO del Long.
