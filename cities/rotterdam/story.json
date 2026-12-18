@@ -1,0 +1,6035 @@
+{
+ "version": 1,
+ "city": {
+  "slug": "rotterdam",
+  "name": "Rotterdam",
+  "country": "Netherlands",
+  "lat0": 51.9221,
+  "lon0": 4.4795,
+  "radius_m": 9000,
+  "start_year": 1340,
+  "end_year": 2026,
+  "title": "EVOLUTION OF ROTTERDAM | 3D City Timelapse (1340-NOW) | No AI",
+  "data_source": "bag",
+  "data_dir": "data_rotterdam",
+  "style_preset": "atlantic",
+  "population": [
+   [
+    1300,
+    1000,
+    "rough estimate"
+   ],
+   [
+    1340,
+    1500,
+    "rough estimate"
+   ],
+   [
+    1500,
+    6000,
+    "rough estimate"
+   ],
+   [
+    1675,
+    30000,
+    "Wikipedia (1670s)"
+   ],
+   [
+    1796,
+    53212,
+    "census"
+   ],
+   [
+    1866,
+    115277,
+    "census"
+   ],
+   [
+    1891,
+    203500,
+    "census"
+   ],
+   [
+    1905,
+    379017,
+    "census"
+   ],
+   [
+    1930,
+    580000,
+    "estimate"
+   ],
+   [
+    1965,
+    730000,
+    "estimate"
+   ],
+   [
+    1985,
+    570000,
+    "estimate"
+   ],
+   [
+    2000,
+    590000,
+    "estimate"
+   ],
+   [
+    2020,
+    651376,
+    "census"
+   ]
+  ],
+  "pop_conf": [
+   "low",
+   "low",
+   "low",
+   "medium",
+   "high",
+   "high",
+   "high",
+   "high",
+   "medium",
+   "medium",
+   "medium",
+   "medium",
+   "high"
+  ],
+  "pop_src": [
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01",
+   "W01"
+  ],
+  "eras": [
+   [
+    1300,
+    "Counts of Holland",
+    "#c9a24a"
+   ],
+   [
+    1433,
+    "Burgundian and Habsburg Rotterdam",
+    "#9c7a52"
+   ],
+   [
+    1581.6,
+    "Dutch Republic",
+    "#d9772b"
+   ],
+   [
+    1795,
+    "French era",
+    "#6aa0c8"
+   ],
+   [
+    1872,
+    "Seaport of the Waterway",
+    "#7cb06a"
+   ],
+   [
+    1940.37,
+    "Bombing and reconstruction",
+    "#8c8c8c"
+   ],
+   [
+    1962,
+    "World port",
+    "#c9c1b0"
+   ]
+  ],
+  "polities": [
+   {
+    "y": 1300,
+    "name": "County of Holland · House of Avesnes",
+    "flag_colors": [
+     "#f2c500",
+     "#c8102e"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1345.8,
+    "name": "County of Holland · House of Wittelsbach",
+    "flag_colors": [
+     "#f2c500",
+     "#c8102e"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1433,
+    "name": "Burgundian Netherlands",
+    "flag_colors": [
+     "#c8102e",
+     "#f2c500"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1482.2,
+    "name": "Habsburg Netherlands",
+    "flag_colors": [
+     "#f2c500",
+     "#000000"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1581.6,
+    "name": "Dutch Republic · Holland",
+    "flag_colors": [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1795.0,
+    "name": "Batavian Republic",
+    "flag_colors": [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1806.5,
+    "name": "Kingdom of Holland",
+    "flag_colors": [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1810.5,
+    "name": "French Empire",
+    "flag_colors": [
+     "#1f3a93",
+     "#ffffff",
+     "#c8102e"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1813.9,
+    "name": "Kingdom of the Netherlands",
+    "flag_colors": [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1940.37,
+    "name": "German occupation",
+    "flag_colors": [
+     "#2b2b2b",
+     "#c8102e"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1945.35,
+    "name": "Kingdom of the Netherlands",
+    "flag_colors": [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "data_reliable_from": 1300,
+  "_data_reliable_note": "[Certain] hist_rotterdam.py births start 1299 (first synthetic) and the first real BAG building is 1275 (Schiedam); the dam of c.1270 is before the first frame. [Guessing] early populations are rough estimates."
+ },
+ "sources": {
+  "W01": {
+   "url": "https://en.wikipedia.org/wiki/Rotterdam",
+   "title": "Rotterdam",
+   "quote": "Rotterdam: settlement on the Rotte c. 950; dam c. 1270; city rights 7 July 1340 (Willem IV)."
+  },
+  "W02": {
+   "url": "https://en.wikipedia.org/wiki/History of Rotterdam",
+   "title": "History of Rotterdam",
+   "quote": "Growth of the city from the dam on the Rotte to the modern port."
+  },
+  "W03": {
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Rotterdam",
+   "title": "Bombing of Rotterdam",
+   "quote": "German air raid of 14 May 1940: 1,150 bombs of 50 kg and 158 of 250 kg; about 2.6 km2 destroyed."
+  },
+  "W04": {
+   "url": "https://en.wikipedia.org/wiki/Erasmusbrug",
+   "title": "Erasmusbrug",
+   "quote": "Built 1986-1996, opened 6 Sept 1996 by Queen Beatrix; 802 m long, 139 m pylon."
+  },
+  "W05": {
+   "url": "https://en.wikipedia.org/wiki/De_Hef",
+   "title": "De Hef",
+   "quote": "Railway lift bridge over the Koningshaven, opened 1927 (predecessor 1878)."
+  },
+  "W06": {
+   "url": "https://en.wikipedia.org/wiki/Euromast",
+   "title": "Euromast",
+   "quote": "Observation tower built 1958-1960 for the Floriade; 101 m, extended with the Space Tower in 1970."
+  },
+  "W07": {
+   "url": "https://en.wikipedia.org/wiki/Markthal",
+   "title": "Markthal",
+   "quote": "Housing and market hall opened 1 Oct 2014 by Queen Maxima."
+  },
+  "W08": {
+   "url": "https://en.wikipedia.org/wiki/Cube_houses",
+   "title": "Cube houses",
+   "quote": "Overblaak cube houses by Piet Blom, 1984."
+  },
+  "W09": {
+   "url": "https://en.wikipedia.org/wiki/De_Rotterdam",
+   "title": "De Rotterdam",
+   "quote": "Rem Koolhaas vertical city, built 2009-2013, 151 m."
+  },
+  "W10": {
+   "url": "https://en.wikipedia.org/wiki/Maastoren",
+   "title": "Maastoren",
+   "quote": "Office tower built 2006-2009, 165 m."
+  },
+  "W11": {
+   "url": "https://en.wikipedia.org/wiki/Van_Nelle_Factory",
+   "title": "Van Nelle Factory",
+   "quote": "Factory complex completed 1931 (UNESCO World Heritage)."
+  },
+  "W12": {
+   "url": "https://en.wikipedia.org/wiki/Rotterdam_City_Hall",
+   "title": "Rotterdam City Hall",
+   "quote": "Built 1914-1920; survived the 1940 bombing."
+  },
+  "W13": {
+   "url": "https://en.wikipedia.org/wiki/Laurenskerk",
+   "title": "Laurenskerk",
+   "quote": "Late Gothic church built 1449-1525; gutted in 1940, rebuilt after the war."
+  },
+  "W14": {
+   "url": "https://en.wikipedia.org/wiki/Witte_Huis_(Rotterdam)",
+   "title": "Witte Huis (Rotterdam)",
+   "quote": "Completed 1898, 43 m, first high-rise in Europe; survived 1940."
+  },
+  "W15": {
+   "url": "https://en.wikipedia.org/wiki/Hotel_New_York_(Rotterdam)",
+   "title": "Hotel New York (Rotterdam)",
+   "quote": "Former Holland America Line headquarters, 1901."
+  },
+  "W16": {
+   "url": "https://en.wikipedia.org/wiki/Delfshaven",
+   "title": "Delfshaven",
+   "quote": "Pilgrim Fathers left Delfshaven on 1 August 1620; harbor from 1389; annexed 1886."
+  },
+  "W17": {
+   "url": "https://en.wikipedia.org/wiki/Nieuwe_Waterweg",
+   "title": "Nieuwe Waterweg",
+   "quote": "Dug 1866-1869, opened 1872."
+  },
+  "W18": {
+   "url": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+   "title": "Port of Rotterdam",
+   "quote": "Busiest port in the world 1962-2004 by tonnage; Singapore overtook in 2004."
+  },
+  "W19": {
+   "url": "https://en.wikipedia.org/wiki/Lijnbaan",
+   "title": "Lijnbaan",
+   "quote": "Opened 9 Oct 1953: first car-free shopping street in Europe."
+  },
+  "W20": {
+   "url": "https://en.wikipedia.org/wiki/Willemsbrug",
+   "title": "Willemsbrug",
+   "quote": "First bridge 1878/79; the current bridge opened in 1981, 150 m upstream."
+  },
+  "W21": {
+   "url": "https://en.wikipedia.org/wiki/Rotterdam_Centraal_railway_station",
+   "title": "Rotterdam Centraal railway station",
+   "quote": "Current station building in operation 2014; the 1957 station before it."
+  },
+  "W22": {
+   "url": "https://en.wikipedia.org/wiki/Maasvlakte",
+   "title": "Maasvlakte",
+   "quote": "Land reclaimed in the 1960s, operating 1973; Maasvlakte 2 built 2008-2013."
+  },
+  "W23": {
+   "url": "https://en.wikipedia.org/wiki/Maastunnel",
+   "title": "Maastunnel",
+   "quote": "Tunnel under the Nieuwe Maas, built 1937-1942."
+  },
+  "W24": {
+   "url": "https://en.wikipedia.org/wiki/Waalhaven",
+   "title": "Waalhaven",
+   "quote": "Harbor basin built 1907-1930, with an airport from 1920."
+  },
+  "W25": {
+   "url": "https://en.wikipedia.org/wiki/Rotterdam_Waterstad",
+   "title": "Rotterdam Waterstad",
+   "quote": "Planned harbor district of 1590-1640 on the Maas."
+  },
+  "W26": {
+   "url": "https://en.wikipedia.org/wiki/Kop_van_Zuid",
+   "title": "Kop van Zuid",
+   "quote": "Redevelopment of the southern quays from the 1990s."
+  },
+  "W27": {
+   "url": "https://en.wikipedia.org/wiki/Katendrecht",
+   "title": "Katendrecht",
+   "quote": "Harbor district on the south bank, annexed 1874."
+  },
+  "W28": {
+   "url": "https://en.wikipedia.org/wiki/Charlois",
+   "title": "Charlois",
+   "quote": "Southern district annexed by Rotterdam in 1895."
+  },
+  "W29": {
+   "url": "https://en.wikipedia.org/wiki/Feijenoord",
+   "title": "Feijenoord",
+   "quote": "Southern district annexed in 1869."
+  },
+  "W30": {
+   "url": "https://en.wikipedia.org/wiki/De_Doelen",
+   "title": "De Doelen",
+   "quote": "Concert hall opened 1934, destroyed 1940, rebuilt 1966."
+  },
+  "W31": {
+   "url": "https://en.wikipedia.org/wiki/Zalmhaven",
+   "title": "Zalmhaven",
+   "quote": "Zalmhaven tower, completed 2021, tallest building in the Netherlands."
+  },
+  "D01": {
+   "url": "https://www.kadaster.nl/zakelijk/registraties/basisregistraties/bag",
+   "title": "BAG (Basisregistratie Adressen en Gebouwen)",
+   "quote": "Dutch building registry: footprints, heights, construction years."
+  }
+ },
+ "history": {
+  "zones": [
+   {
+    "name": "Rotte dam core",
+    "ring": [
+     [
+      51.921557,
+      4.489405
+     ],
+     [
+      51.921973,
+      4.489272
+     ],
+     [
+      51.922325,
+      4.488893
+     ],
+     [
+      51.92256,
+      4.488326
+     ],
+     [
+      51.922643,
+      4.487657
+     ],
+     [
+      51.92256,
+      4.486988
+     ],
+     [
+      51.922325,
+      4.486421
+     ],
+     [
+      51.921973,
+      4.486042
+     ],
+     [
+      51.921557,
+      4.485909
+     ],
+     [
+      51.921142,
+      4.486042
+     ],
+     [
+      51.92079,
+      4.486421
+     ],
+     [
+      51.920554,
+      4.486988
+     ],
+     [
+      51.920472,
+      4.487657
+     ],
+     [
+      51.920554,
+      4.488326
+     ],
+     [
+      51.92079,
+      4.488893
+     ],
+     [
+      51.921142,
+      4.489272
+     ]
+    ],
+    "born": [
+     1290,
+     1315
+    ],
+    "seed": null,
+    "era_height": [
+     3,
+     8
+    ],
+    "src": [
+     "W01"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "note": "Circle centred on the hist_rotterdam.py TOWNS centre, radius = nucleus at its born year (re-centred 18/12/2026; was off by up to 1.3 km): descriptive only; real growth is in hist_rotterdam.py (legacy TOWNS curves) [Likely]"
+   },
+   {
+    "name": "Schiedam",
+    "ring": [
+     [
+      51.917034,
+      4.400845
+     ],
+     [
+      51.917484,
+      4.400701
+     ],
+     [
+      51.917866,
+      4.400291
+     ],
+     [
+      51.91812,
+      4.399677
+     ],
+     [
+      51.91821,
+      4.398952
+     ],
+     [
+      51.91812,
+      4.398227
+     ],
+     [
+      51.917866,
+      4.397613
+     ],
+     [
+      51.917484,
+      4.397203
+     ],
+     [
+      51.917034,
+      4.397058
+     ],
+     [
+      51.916584,
+      4.397203
+     ],
+     [
+      51.916202,
+      4.397613
+     ],
+     [
+      51.915947,
+      4.398227
+     ],
+     [
+      51.915858,
+      4.398952
+     ],
+     [
+      51.915947,
+      4.399677
+     ],
+     [
+      51.916202,
+      4.400291
+     ],
+     [
+      51.916584,
+      4.400701
+     ]
+    ],
+    "born": [
+     1300,
+     1325
+    ],
+    "seed": null,
+    "era_height": [
+     3,
+     8
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "note": "Circle centred on the hist_rotterdam.py TOWNS centre, radius = nucleus at its born year (re-centred 18/12/2026; was off by up to 1.3 km): descriptive only; real growth is in hist_rotterdam.py (legacy TOWNS curves) [Likely]"
+   },
+   {
+    "name": "Delfshaven",
+    "ring": [
+     [
+      51.90654,
+      4.448766
+     ],
+     [
+      51.907059,
+      4.4486
+     ],
+     [
+      51.9075,
+      4.448127
+     ],
+     [
+      51.907794,
+      4.447418
+     ],
+     [
+      51.907897,
+      4.446582
+     ],
+     [
+      51.907794,
+      4.445746
+     ],
+     [
+      51.9075,
+      4.445037
+     ],
+     [
+      51.907059,
+      4.444563
+     ],
+     [
+      51.90654,
+      4.444397
+     ],
+     [
+      51.906021,
+      4.444563
+     ],
+     [
+      51.90558,
+      4.445037
+     ],
+     [
+      51.905286,
+      4.445746
+     ],
+     [
+      51.905183,
+      4.446582
+     ],
+     [
+      51.905286,
+      4.447418
+     ],
+     [
+      51.90558,
+      4.448127
+     ],
+     [
+      51.906021,
+      4.4486
+     ]
+    ],
+    "born": [
+     1400,
+     1425
+    ],
+    "seed": null,
+    "era_height": [
+     3,
+     8
+    ],
+    "src": [
+     "W16"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "note": "Circle centred on the hist_rotterdam.py TOWNS centre, radius = nucleus at its born year (re-centred 18/12/2026; was off by up to 1.3 km): descriptive only; real growth is in hist_rotterdam.py (legacy TOWNS curves) [Likely]"
+   },
+   {
+    "name": "Overschie",
+    "ring": [
+     [
+      51.94,
+      4.435826
+     ],
+     [
+      51.941385,
+      4.435383
+     ],
+     [
+      51.942559,
+      4.43412
+     ],
+     [
+      51.943343,
+      4.43223
+     ],
+     [
+      51.943619,
+      4.43
+     ],
+     [
+      51.943343,
+      4.42777
+     ],
+     [
+      51.942559,
+      4.42588
+     ],
+     [
+      51.941385,
+      4.424617
+     ],
+     [
+      51.94,
+      4.424174
+     ],
+     [
+      51.938615,
+      4.424617
+     ],
+     [
+      51.937441,
+      4.42588
+     ],
+     [
+      51.936657,
+      4.42777
+     ],
+     [
+      51.936381,
+      4.43
+     ],
+     [
+      51.936657,
+      4.43223
+     ],
+     [
+      51.937441,
+      4.43412
+     ],
+     [
+      51.938615,
+      4.435383
+     ]
+    ],
+    "born": [
+     1500,
+     1525
+    ],
+    "seed": null,
+    "era_height": [
+     3,
+     8
+    ],
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "note": "Circle: descriptive only; real growth is in hist_rotterdam.py (legacy TOWNS curves) [Likely]"
+   },
+   {
+    "name": "Charlois",
+    "ring": [
+     [
+      51.887,
+      4.48052
+     ],
+     [
+      51.888315,
+      4.480098
+     ],
+     [
+      51.88943,
+      4.478898
+     ],
+     [
+      51.890176,
+      4.477103
+     ],
+     [
+      51.890437,
+      4.474985
+     ],
+     [
+      51.890176,
+      4.472867
+     ],
+     [
+      51.88943,
+      4.471071
+     ],
+     [
+      51.888315,
+      4.469871
+     ],
+     [
+      51.887,
+      4.46945
+     ],
+     [
+      51.885684,
+      4.469871
+     ],
+     [
+      51.884569,
+      4.471071
+     ],
+     [
+      51.883824,
+      4.472867
+     ],
+     [
+      51.883562,
+      4.474985
+     ],
+     [
+      51.883824,
+      4.477103
+     ],
+     [
+      51.884569,
+      4.478898
+     ],
+     [
+      51.885684,
+      4.480098
+     ]
+    ],
+    "born": [
+     1500,
+     1525
+    ],
+    "seed": null,
+    "era_height": [
+     3,
+     8
+    ],
+    "src": [
+     "W28"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "note": "Circle centred on the hist_rotterdam.py TOWNS centre, radius = nucleus at its born year (re-centred 18/12/2026; was off by up to 1.3 km): descriptive only; real growth is in hist_rotterdam.py (legacy TOWNS curves) [Likely]"
+   },
+   {
+    "name": "Feijenoord / Kop van Zuid",
+    "ring": [
+     [
+      51.904,
+      4.512109
+     ],
+     [
+      51.907116,
+      4.511111
+     ],
+     [
+      51.909757,
+      4.50827
+     ],
+     [
+      51.911522,
+      4.504017
+     ],
+     [
+      51.912142,
+      4.499
+     ],
+     [
+      51.911522,
+      4.493983
+     ],
+     [
+      51.909757,
+      4.48973
+     ],
+     [
+      51.907116,
+      4.486889
+     ],
+     [
+      51.904,
+      4.485891
+     ],
+     [
+      51.900884,
+      4.486889
+     ],
+     [
+      51.898243,
+      4.48973
+     ],
+     [
+      51.896478,
+      4.493983
+     ],
+     [
+      51.895858,
+      4.499
+     ],
+     [
+      51.896478,
+      4.504017
+     ],
+     [
+      51.898243,
+      4.50827
+     ],
+     [
+      51.900884,
+      4.511111
+     ]
+    ],
+    "born": [
+     1872,
+     1897
+    ],
+    "seed": null,
+    "era_height": [
+     3,
+     8
+    ],
+    "src": [
+     "W29"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "note": "Circle: descriptive only; real growth is in hist_rotterdam.py (legacy TOWNS curves) [Likely]"
+   },
+   {
+    "name": "Katendrecht",
+    "ring": [
+     [
+      51.9043,
+      4.497255
+     ],
+     [
+      51.905858,
+      4.496756
+     ],
+     [
+      51.907179,
+      4.495335
+     ],
+     [
+      51.908061,
+      4.493208
+     ],
+     [
+      51.908371,
+      4.4907
+     ],
+     [
+      51.908061,
+      4.488192
+     ],
+     [
+      51.907179,
+      4.486065
+     ],
+     [
+      51.905858,
+      4.484644
+     ],
+     [
+      51.9043,
+      4.484145
+     ],
+     [
+      51.902742,
+      4.484644
+     ],
+     [
+      51.901421,
+      4.486065
+     ],
+     [
+      51.900539,
+      4.488192
+     ],
+     [
+      51.900229,
+      4.4907
+     ],
+     [
+      51.900539,
+      4.493208
+     ],
+     [
+      51.901421,
+      4.495335
+     ],
+     [
+      51.902742,
+      4.496756
+     ]
+    ],
+    "born": [
+     1874,
+     1899
+    ],
+    "seed": null,
+    "era_height": [
+     3,
+     8
+    ],
+    "src": [
+     "W27"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "note": "Circle: descriptive only; real growth is in hist_rotterdam.py (legacy TOWNS curves) [Likely]"
+   }
+  ],
+  "walls": [],
+  "gutting": [],
+  "lost": [],
+  "fires": [
+   {
+    "name": "Bombing of 14 May 1940",
+    "ring": [
+     [
+      51.928523,
+      4.470469
+     ],
+     [
+      51.929518,
+      4.48001
+     ],
+     [
+      51.926533,
+      4.495012
+     ],
+     [
+      51.921014,
+      4.500475
+     ],
+     [
+      51.914998,
+      4.495959
+     ],
+     [
+      51.913506,
+      4.485035
+     ],
+     [
+      51.914003,
+      4.473965
+     ],
+     [
+      51.920019,
+      4.470032
+     ]
+    ],
+    "y": 1940.37,
+    "y1": 1940.38,
+    "destroy": true,
+    "rebuild_years": 14,
+    "flames": 40,
+    "smoke": 12,
+    "src": [
+     "W03"
+    ],
+    "conf": "high",
+    "note": "Polygon = BOMB in hist_rotterdam.py (~3 km2; Wikipedia 2.6 km2) [Certain date, Likely outline]"
+   }
+  ],
+  "floods": null,
+  "water": [
+   {
+    "name": "Harbor basin 01 (dug 1905)",
+    "ring": [
+     [
+      51.901596,
+      4.387401
+     ],
+     [
+      51.901539,
+      4.387502
+     ],
+     [
+      51.899771,
+      4.387831
+     ],
+     [
+      51.900041,
+      4.385045
+     ],
+     [
+      51.900179,
+      4.384146
+     ]
+    ],
+    "c": "water",
+    "from": 1905.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 02 (dug 1928)",
+    "ring": [
+     [
+      51.902426,
+      4.363943
+     ],
+     [
+      51.902479,
+      4.363833
+     ],
+     [
+      51.902639,
+      4.362596
+     ],
+     [
+      51.905375,
+      4.361742
+     ],
+     [
+      51.90544,
+      4.362187
+     ],
+     [
+      51.907696,
+      4.361188
+     ],
+     [
+      51.907808,
+      4.361839
+     ],
+     [
+      51.908381,
+      4.361588
+     ],
+     [
+      51.908586,
+      4.361442
+     ],
+     [
+      51.908703,
+      4.361824
+     ],
+     [
+      51.908581,
+      4.361923
+     ],
+     [
+      51.908587,
+      4.361973
+     ],
+     [
+      51.90853,
+      4.362018
+     ],
+     [
+      51.908293,
+      4.363556
+     ],
+     [
+      51.908228,
+      4.363643
+     ],
+     [
+      51.908098,
+      4.363706
+     ],
+     [
+      51.908073,
+      4.363787
+     ],
+     [
+      51.903179,
+      4.365985
+     ],
+     [
+      51.903097,
+      4.365776
+     ],
+     [
+      51.902995,
+      4.365725
+     ],
+     [
+      51.902358,
+      4.365739
+     ],
+     [
+      51.902354,
+      4.363927
+     ]
+    ],
+    "c": "water",
+    "from": 1928.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 03 (dug 1905)",
+    "ring": [
+     [
+      51.900992,
+      4.379347
+     ],
+     [
+      51.901232,
+      4.37921
+     ],
+     [
+      51.901356,
+      4.378965
+     ],
+     [
+      51.901781,
+      4.376349
+     ],
+     [
+      51.901896,
+      4.376246
+     ],
+     [
+      51.902212,
+      4.376378
+     ],
+     [
+      51.902427,
+      4.376173
+     ],
+     [
+      51.903101,
+      4.376492
+     ],
+     [
+      51.902928,
+      4.377418
+     ],
+     [
+      51.902827,
+      4.377613
+     ],
+     [
+      51.90286,
+      4.377771
+     ],
+     [
+      51.904021,
+      4.377137
+     ],
+     [
+      51.90424,
+      4.37729
+     ],
+     [
+      51.904407,
+      4.377961
+     ],
+     [
+      51.904097,
+      4.378154
+     ],
+     [
+      51.904147,
+      4.378395
+     ],
+     [
+      51.904589,
+      4.378158
+     ],
+     [
+      51.904683,
+      4.378337
+     ],
+     [
+      51.908651,
+      4.376113
+     ],
+     [
+      51.908732,
+      4.376189
+     ],
+     [
+      51.909135,
+      4.378034
+     ],
+     [
+      51.9091,
+      4.378151
+     ],
+     [
+      51.904923,
+      4.380502
+     ],
+     [
+      51.904888,
+      4.380366
+     ],
+     [
+      51.902457,
+      4.381763
+     ],
+     [
+      51.902084,
+      4.383032
+     ],
+     [
+      51.901953,
+      4.383342
+     ],
+     [
+      51.901062,
+      4.38267
+     ],
+     [
+      51.90047,
+      4.383435
+     ],
+     [
+      51.900335,
+      4.383128
+     ],
+     [
+      51.900914,
+      4.379182
+     ]
+    ],
+    "c": "water",
+    "from": 1905.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 04 (dug 1905)",
+    "ring": [
+     [
+      51.899821,
+      4.39471
+     ],
+     [
+      51.902496,
+      4.394228
+     ],
+     [
+      51.902794,
+      4.393006
+     ],
+     [
+      51.902881,
+      4.393012
+     ],
+     [
+      51.903311,
+      4.391251
+     ],
+     [
+      51.903202,
+      4.391169
+     ],
+     [
+      51.903889,
+      4.388567
+     ],
+     [
+      51.903937,
+      4.388586
+     ],
+     [
+      51.904428,
+      4.386594
+     ],
+     [
+      51.904397,
+      4.386554
+     ],
+     [
+      51.90461,
+      4.3857
+     ],
+     [
+      51.905676,
+      4.386414
+     ],
+     [
+      51.90591,
+      4.386487
+     ],
+     [
+      51.906234,
+      4.38667
+     ],
+     [
+      51.906365,
+      4.38681
+     ],
+     [
+      51.906515,
+      4.386899
+     ],
+     [
+      51.906594,
+      4.387027
+     ],
+     [
+      51.90652,
+      4.387642
+     ],
+     [
+      51.905794,
+      4.390533
+     ],
+     [
+      51.905252,
+      4.392868
+     ],
+     [
+      51.905135,
+      4.393147
+     ],
+     [
+      51.905068,
+      4.393573
+     ],
+     [
+      51.905005,
+      4.393705
+     ],
+     [
+      51.905177,
+      4.39432
+     ],
+     [
+      51.905291,
+      4.394585
+     ],
+     [
+      51.905393,
+      4.396553
+     ],
+     [
+      51.905394,
+      4.396665
+     ],
+     [
+      51.905341,
+      4.396799
+     ],
+     [
+      51.905008,
+      4.397019
+     ],
+     [
+      51.904136,
+      4.39745
+     ],
+     [
+      51.903981,
+      4.39759
+     ],
+     [
+      51.903772,
+      4.3975
+     ],
+     [
+      51.903451,
+      4.397564
+     ],
+     [
+      51.903344,
+      4.397791
+     ],
+     [
+      51.9033,
+      4.397816
+     ],
+     [
+      51.902944,
+      4.397624
+     ],
+     [
+      51.902513,
+      4.397645
+     ],
+     [
+      51.902484,
+      4.397366
+     ],
+     [
+      51.902383,
+      4.397291
+     ],
+     [
+      51.900173,
+      4.397658
+     ],
+     [
+      51.89982,
+      4.395858
+     ],
+     [
+      51.899705,
+      4.394664
+     ]
+    ],
+    "c": "water",
+    "from": 1905.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 05 (dug 1918)",
+    "ring": [
+     [
+      51.903971,
+      4.413566
+     ],
+     [
+      51.903935,
+      4.413647
+     ],
+     [
+      51.904418,
+      4.414255
+     ],
+     [
+      51.904458,
+      4.414205
+     ],
+     [
+      51.905226,
+      4.415206
+     ],
+     [
+      51.905218,
+      4.41528
+     ],
+     [
+      51.905323,
+      4.415439
+     ],
+     [
+      51.905432,
+      4.415408
+     ],
+     [
+      51.90553,
+      4.415303
+     ],
+     [
+      51.905894,
+      4.415714
+     ],
+     [
+      51.905922,
+      4.415688
+     ],
+     [
+      51.905961,
+      4.415787
+     ],
+     [
+      51.906646,
+      4.414678
+     ],
+     [
+      51.906773,
+      4.414875
+     ],
+     [
+      51.906842,
+      4.414783
+     ],
+     [
+      51.90696,
+      4.415158
+     ],
+     [
+      51.910892,
+      4.411988
+     ],
+     [
+      51.911025,
+      4.411949
+     ],
+     [
+      51.912752,
+      4.413714
+     ],
+     [
+      51.912974,
+      4.414043
+     ],
+     [
+      51.912871,
+      4.415714
+     ],
+     [
+      51.911213,
+      4.414039
+     ],
+     [
+      51.910139,
+      4.414614
+     ],
+     [
+      51.91013,
+      4.414904
+     ],
+     [
+      51.912644,
+      4.417427
+     ],
+     [
+      51.91276,
+      4.417669
+     ],
+     [
+      51.912643,
+      4.419529
+     ],
+     [
+      51.909195,
+      4.41601
+     ],
+     [
+      51.90767,
+      4.416801
+     ],
+     [
+      51.907651,
+      4.41707
+     ],
+     [
+      51.912376,
+      4.421896
+     ],
+     [
+      51.912492,
+      4.422129
+     ],
+     [
+      51.912359,
+      4.424225
+     ],
+     [
+      51.908496,
+      4.420275
+     ],
+     [
+      51.904365,
+      4.417689
+     ],
+     [
+      51.903778,
+      4.414488
+     ],
+     [
+      51.903439,
+      4.412888
+     ]
+    ],
+    "c": "water",
+    "from": 1918.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 06 (dug 1918)",
+    "ring": [
+     [
+      51.906834,
+      4.432288
+     ],
+     [
+      51.905953,
+      4.43325
+     ],
+     [
+      51.905071,
+      4.431088
+     ],
+     [
+      51.905165,
+      4.42815
+     ]
+    ],
+    "c": "water",
+    "from": 1918.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 07 (dug 1918)",
+    "ring": [
+     [
+      51.906972,
+      4.438453
+     ],
+     [
+      51.906172,
+      4.439656
+     ],
+     [
+      51.904843,
+      4.436367
+     ],
+     [
+      51.904923,
+      4.435538
+     ],
+     [
+      51.90499,
+      4.43354
+     ]
+    ],
+    "c": "water",
+    "from": 1918.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 08 (dug 1898)",
+    "ring": [
+     [
+      51.903457,
+      4.45837
+     ],
+     [
+      51.902418,
+      4.458776
+     ],
+     [
+      51.902244,
+      4.457914
+     ],
+     [
+      51.902356,
+      4.455355
+     ],
+     [
+      51.902517,
+      4.453642
+     ]
+    ],
+    "c": "water",
+    "from": 1898.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 09 (dug 1898)",
+    "ring": [
+     [
+      51.902598,
+      4.461586
+     ],
+     [
+      51.904325,
+      4.460881
+     ],
+     [
+      51.904543,
+      4.462267
+     ],
+     [
+      51.904462,
+      4.462347
+     ],
+     [
+      51.902594,
+      4.463106
+     ],
+     [
+      51.902377,
+      4.461637
+     ]
+    ],
+    "c": "water",
+    "from": 1898.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 10 (dug 1936)",
+    "ring": [
+     [
+      51.891954,
+      4.346192
+     ],
+     [
+      51.891978,
+      4.346226
+     ],
+     [
+      51.891932,
+      4.346357
+     ],
+     [
+      51.891894,
+      4.346338
+     ],
+     [
+      51.891769,
+      4.346594
+     ],
+     [
+      51.889294,
+      4.347337
+     ],
+     [
+      51.889228,
+      4.346861
+     ],
+     [
+      51.888397,
+      4.347104
+     ],
+     [
+      51.888401,
+      4.347193
+     ],
+     [
+      51.888224,
+      4.347245
+     ],
+     [
+      51.888261,
+      4.347614
+     ],
+     [
+      51.888071,
+      4.347695
+     ],
+     [
+      51.883944,
+      4.348869
+     ],
+     [
+      51.883888,
+      4.348441
+     ],
+     [
+      51.882816,
+      4.348754
+     ],
+     [
+      51.882854,
+      4.349169
+     ],
+     [
+      51.882123,
+      4.349395
+     ],
+     [
+      51.882074,
+      4.349014
+     ],
+     [
+      51.881151,
+      4.349282
+     ],
+     [
+      51.881189,
+      4.349688
+     ],
+     [
+      51.880214,
+      4.349965
+     ],
+     [
+      51.880196,
+      4.349864
+     ],
+     [
+      51.880123,
+      4.349883
+     ],
+     [
+      51.880126,
+      4.349991
+     ],
+     [
+      51.879667,
+      4.350121
+     ],
+     [
+      51.87942,
+      4.347974
+     ],
+     [
+      51.879372,
+      4.347952
+     ],
+     [
+      51.87862,
+      4.348186
+     ],
+     [
+      51.878558,
+      4.347706
+     ],
+     [
+      51.878702,
+      4.347649
+     ],
+     [
+      51.87874,
+      4.347896
+     ],
+     [
+      51.879227,
+      4.347739
+     ],
+     [
+      51.879198,
+      4.34747
+     ],
+     [
+      51.879823,
+      4.347276
+     ],
+     [
+      51.879867,
+      4.34758
+     ],
+     [
+      51.881215,
+      4.347177
+     ],
+     [
+      51.881195,
+      4.346872
+     ],
+     [
+      51.884827,
+      4.345806
+     ],
+     [
+      51.884913,
+      4.345014
+     ],
+     [
+      51.88168,
+      4.341289
+     ],
+     [
+      51.881668,
+      4.341176
+     ],
+     [
+      51.881699,
+      4.341016
+     ],
+     [
+      51.881741,
+      4.341011
+     ],
+     [
+      51.88257,
+      4.33961
+     ],
+     [
+      51.882636,
+      4.339671
+     ],
+     [
+      51.882866,
+      4.339259
+     ],
+     [
+      51.882944,
+      4.339375
+     ],
+     [
+      51.882727,
+      4.339772
+     ],
+     [
+      51.883553,
+      4.340699
+     ],
+     [
+      51.883735,
+      4.340244
+     ],
+     [
+      51.883903,
+      4.340431
+     ],
+     [
+      51.883883,
+      4.340498
+     ],
+     [
+      51.883954,
+      4.340577
+     ],
+     [
+      51.883987,
+      4.340523
+     ],
+     [
+      51.884444,
+      4.341033
+     ],
+     [
+      51.884419,
+      4.341116
+     ],
+     [
+      51.884465,
+      4.341167
+     ],
+     [
+      51.884499,
+      4.341097
+     ],
+     [
+      51.884578,
+      4.341183
+     ],
+     [
+      51.884392,
+      4.341635
+     ],
+     [
+      51.885224,
+      4.342558
+     ],
+     [
+      51.885421,
+      4.34212
+     ],
+     [
+      51.887373,
+      4.344302
+     ],
+     [
+      51.890105,
+      4.34347
+     ],
+     [
+      51.890175,
+      4.344007
+     ],
+     [
+      51.890381,
+      4.343943
+     ],
+     [
+      51.890321,
+      4.343412
+     ],
+     [
+      51.890492,
+      4.343345
+     ],
+     [
+      51.890587,
+      4.343136
+     ],
+     [
+      51.890694,
+      4.343247
+     ],
+     [
+      51.891583,
+      4.341152
+     ],
+     [
+      51.891516,
+      4.341067
+     ],
+     [
+      51.891991,
+      4.339965
+     ],
+     [
+      51.892269,
+      4.342051
+     ],
+     [
+      51.89282,
+      4.344146
+     ]
+    ],
+    "c": "water",
+    "from": 1936.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 11 (dug 1875)",
+    "ring": [
+     [
+      51.913415,
+      4.500673
+     ],
+     [
+      51.913434,
+      4.500623
+     ],
+     [
+      51.912508,
+      4.498968
+     ],
+     [
+      51.912474,
+      4.49896
+     ],
+     [
+      51.912479,
+      4.498808
+     ],
+     [
+      51.912517,
+      4.498696
+     ],
+     [
+      51.912304,
+      4.498325
+     ],
+     [
+      51.912267,
+      4.498371
+     ],
+     [
+      51.912215,
+      4.498348
+     ],
+     [
+      51.910946,
+      4.4961
+     ],
+     [
+      51.910901,
+      4.496188
+     ],
+     [
+      51.910843,
+      4.496119
+     ],
+     [
+      51.910817,
+      4.496156
+     ],
+     [
+      51.910745,
+      4.496067
+     ],
+     [
+      51.910558,
+      4.496502
+     ],
+     [
+      51.910739,
+      4.49672
+     ],
+     [
+      51.910231,
+      4.497866
+     ],
+     [
+      51.910754,
+      4.500932
+     ],
+     [
+      51.910312,
+      4.501123
+     ],
+     [
+      51.909969,
+      4.499123
+     ],
+     [
+      51.909859,
+      4.499172
+     ],
+     [
+      51.909826,
+      4.499094
+     ],
+     [
+      51.909748,
+      4.4991
+     ],
+     [
+      51.908965,
+      4.50093
+     ],
+     [
+      51.908941,
+      4.500942
+     ],
+     [
+      51.908757,
+      4.500738
+     ],
+     [
+      51.908649,
+      4.500986
+     ],
+     [
+      51.908827,
+      4.501251
+     ],
+     [
+      51.9072,
+      4.505015
+     ],
+     [
+      51.906828,
+      4.505513
+     ],
+     [
+      51.906415,
+      4.505071
+     ],
+     [
+      51.908281,
+      4.500625
+     ],
+     [
+      51.908462,
+      4.500815
+     ],
+     [
+      51.908578,
+      4.500552
+     ],
+     [
+      51.908408,
+      4.500329
+     ],
+     [
+      51.910188,
+      4.496105
+     ],
+     [
+      51.910361,
+      4.496281
+     ],
+     [
+      51.910547,
+      4.495856
+     ],
+     [
+      51.910427,
+      4.495664
+     ],
+     [
+      51.910495,
+      4.495489
+     ],
+     [
+      51.909553,
+      4.493887
+     ],
+     [
+      51.907342,
+      4.4991
+     ],
+     [
+      51.906817,
+      4.498546
+     ],
+     [
+      51.908634,
+      4.494261
+     ],
+     [
+      51.908695,
+      4.494316
+     ],
+     [
+      51.909039,
+      4.493431
+     ],
+     [
+      51.908822,
+      4.492784
+     ],
+     [
+      51.909022,
+      4.492576
+     ],
+     [
+      51.907477,
+      4.488972
+     ],
+     [
+      51.908964,
+      4.490404
+     ],
+     [
+      51.910543,
+      4.492098
+     ],
+     [
+      51.910702,
+      4.492519
+     ],
+     [
+      51.912545,
+      4.49583
+     ],
+     [
+      51.91253,
+      4.495872
+     ],
+     [
+      51.913156,
+      4.497033
+     ],
+     [
+      51.913103,
+      4.497149
+     ],
+     [
+      51.913312,
+      4.497524
+     ],
+     [
+      51.91345,
+      4.497443
+     ],
+     [
+      51.913471,
+      4.497541
+     ],
+     [
+      51.914171,
+      4.498805
+     ],
+     [
+      51.914156,
+      4.498901
+     ],
+     [
+      51.914189,
+      4.499006
+     ],
+     [
+      51.914646,
+      4.499831
+     ],
+     [
+      51.914751,
+      4.499829
+     ],
+     [
+      51.91522,
+      4.500683
+     ],
+     [
+      51.91524,
+      4.500804
+     ],
+     [
+      51.915201,
+      4.502123
+     ],
+     [
+      51.914878,
+      4.503273
+     ]
+    ],
+    "c": "water",
+    "from": 1875.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 12 (dug 1898)",
+    "ring": [
+     [
+      51.903867,
+      4.484885
+     ],
+     [
+      51.903574,
+      4.485268
+     ],
+     [
+      51.905152,
+      4.488637
+     ],
+     [
+      51.905135,
+      4.488675
+     ],
+     [
+      51.905215,
+      4.488845
+     ],
+     [
+      51.905244,
+      4.488829
+     ],
+     [
+      51.905916,
+      4.490267
+     ],
+     [
+      51.905804,
+      4.490612
+     ],
+     [
+      51.905735,
+      4.491141
+     ],
+     [
+      51.905595,
+      4.491381
+     ],
+     [
+      51.90541,
+      4.491521
+     ],
+     [
+      51.904991,
+      4.491472
+     ],
+     [
+      51.904832,
+      4.491556
+     ],
+     [
+      51.904766,
+      4.491667
+     ],
+     [
+      51.904737,
+      4.491802
+     ],
+     [
+      51.904395,
+      4.492376
+     ],
+     [
+      51.903613,
+      4.493534
+     ],
+     [
+      51.903295,
+      4.493878
+     ],
+     [
+      51.902225,
+      4.488821
+     ],
+     [
+      51.902189,
+      4.48832
+     ],
+     [
+      51.902614,
+      4.483023
+     ],
+     [
+      51.902497,
+      4.482986
+     ],
+     [
+      51.90251,
+      4.482822
+     ],
+     [
+      51.903592,
+      4.484295
+     ]
+    ],
+    "c": "water",
+    "from": 1898.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 13 (dug 1898)",
+    "ring": [
+     [
+      51.89731,
+      4.476425
+     ],
+     [
+      51.901363,
+      4.495659
+     ],
+     [
+      51.901256,
+      4.495885
+     ],
+     [
+      51.899055,
+      4.495538
+     ],
+     [
+      51.898946,
+      4.495419
+     ],
+     [
+      51.898167,
+      4.495082
+     ],
+     [
+      51.897,
+      4.489796
+     ],
+     [
+      51.896203,
+      4.485913
+     ],
+     [
+      51.896248,
+      4.485871
+     ],
+     [
+      51.896036,
+      4.484764
+     ],
+     [
+      51.895939,
+      4.484799
+     ],
+     [
+      51.895767,
+      4.483995
+     ],
+     [
+      51.895847,
+      4.483937
+     ],
+     [
+      51.895393,
+      4.481615
+     ],
+     [
+      51.895292,
+      4.481605
+     ],
+     [
+      51.894166,
+      4.47652
+     ],
+     [
+      51.894366,
+      4.476387
+     ],
+     [
+      51.894278,
+      4.475977
+     ],
+     [
+      51.894292,
+      4.475895
+     ],
+     [
+      51.89462,
+      4.475299
+     ],
+     [
+      51.894503,
+      4.475123
+     ],
+     [
+      51.894797,
+      4.474612
+     ],
+     [
+      51.894789,
+      4.474443
+     ],
+     [
+      51.894544,
+      4.474038
+     ],
+     [
+      51.894627,
+      4.473892
+     ],
+     [
+      51.894827,
+      4.474179
+     ],
+     [
+      51.894856,
+      4.474179
+     ],
+     [
+      51.895133,
+      4.473591
+     ],
+     [
+      51.895183,
+      4.47364
+     ],
+     [
+      51.895232,
+      4.473573
+     ],
+     [
+      51.895292,
+      4.47364
+     ],
+     [
+      51.895391,
+      4.473502
+     ],
+     [
+      51.896603,
+      4.47125
+     ],
+     [
+      51.897535,
+      4.469416
+     ],
+     [
+      51.897653,
+      4.469071
+     ],
+     [
+      51.898355,
+      4.471962
+     ]
+    ],
+    "c": "water",
+    "from": 1898.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 14 (dug 1918)",
+    "ring": [
+     [
+      51.898673,
+      4.438898
+     ],
+     [
+      51.897156,
+      4.439929
+     ],
+     [
+      51.89653,
+      4.440423
+     ],
+     [
+      51.896301,
+      4.441635
+     ],
+     [
+      51.893025,
+      4.460693
+     ],
+     [
+      51.892103,
+      4.460173
+     ],
+     [
+      51.892889,
+      4.45541
+     ],
+     [
+      51.892692,
+      4.455296
+     ],
+     [
+      51.893291,
+      4.451597
+     ],
+     [
+      51.893983,
+      4.447773
+     ],
+     [
+      51.893838,
+      4.447697
+     ],
+     [
+      51.893774,
+      4.447874
+     ],
+     [
+      51.892647,
+      4.447355
+     ],
+     [
+      51.892663,
+      4.447206
+     ],
+     [
+      51.892513,
+      4.447129
+     ],
+     [
+      51.89043,
+      4.459156
+     ],
+     [
+      51.889371,
+      4.458619
+     ],
+     [
+      51.890269,
+      4.453155
+     ],
+     [
+      51.890289,
+      4.453097
+     ],
+     [
+      51.890378,
+      4.453138
+     ],
+     [
+      51.891573,
+      4.446321
+     ],
+     [
+      51.891487,
+      4.44628
+     ],
+     [
+      51.891438,
+      4.446155
+     ],
+     [
+      51.891022,
+      4.445963
+     ],
+     [
+      51.890953,
+      4.446032
+     ],
+     [
+      51.890838,
+      4.446746
+     ],
+     [
+      51.890127,
+      4.446451
+     ],
+     [
+      51.89062,
+      4.443577
+     ],
+     [
+      51.890572,
+      4.443559
+     ],
+     [
+      51.889747,
+      4.444174
+     ],
+     [
+      51.887658,
+      4.456311
+     ],
+     [
+      51.887005,
+      4.455958
+     ],
+     [
+      51.887017,
+      4.455869
+     ],
+     [
+      51.885854,
+      4.455159
+     ],
+     [
+      51.887148,
+      4.447206
+     ],
+     [
+      51.887146,
+      4.44702
+     ],
+     [
+      51.887064,
+      4.447058
+     ],
+     [
+      51.887027,
+      4.44726
+     ],
+     [
+      51.885793,
+      4.454717
+     ],
+     [
+      51.885371,
+      4.456801
+     ],
+     [
+      51.882541,
+      4.455213
+     ],
+     [
+      51.882329,
+      4.454804
+     ],
+     [
+      51.883196,
+      4.449684
+     ],
+     [
+      51.883452,
+      4.44977
+     ],
+     [
+      51.883488,
+      4.449578
+     ],
+     [
+      51.883234,
+      4.449454
+     ],
+     [
+      51.883423,
+      4.4483
+     ],
+     [
+      51.883393,
+      4.448213
+     ],
+     [
+      51.883319,
+      4.448223
+     ],
+     [
+      51.882905,
+      4.448507
+     ],
+     [
+      51.882797,
+      4.448092
+     ],
+     [
+      51.882721,
+      4.448147
+     ],
+     [
+      51.882826,
+      4.448536
+     ],
+     [
+      51.882797,
+      4.44858
+     ],
+     [
+      51.881053,
+      4.449811
+     ],
+     [
+      51.880972,
+      4.449779
+     ],
+     [
+      51.880589,
+      4.451985
+     ],
+     [
+      51.880666,
+      4.452034
+     ],
+     [
+      51.880333,
+      4.45394
+     ],
+     [
+      51.878795,
+      4.453113
+     ],
+     [
+      51.878692,
+      4.452907
+     ],
+     [
+      51.878501,
+      4.452207
+     ],
+     [
+      51.879172,
+      4.452414
+     ],
+     [
+      51.879264,
+      4.452312
+     ],
+     [
+      51.879733,
+      4.448054
+     ],
+     [
+      51.87969,
+      4.447904
+     ],
+     [
+      51.878852,
+      4.447699
+     ],
+     [
+      51.87998,
+      4.437535
+     ],
+     [
+      51.880173,
+      4.437474
+     ],
+     [
+      51.8809,
+      4.435116
+     ],
+     [
+      51.880798,
+      4.434728
+     ],
+     [
+      51.880981,
+      4.434427
+     ],
+     [
+      51.881128,
+      4.434626
+     ],
+     [
+      51.88118,
+      4.43463
+     ],
+     [
+      51.882038,
+      4.437315
+     ],
+     [
+      51.882301,
+      4.437134
+     ],
+     [
+      51.882419,
+      4.437484
+     ],
+     [
+      51.882483,
+      4.437498
+     ],
+     [
+      51.883895,
+      4.436306
+     ],
+     [
+      51.883939,
+      4.436205
+     ],
+     [
+      51.883946,
+      4.436109
+     ],
+     [
+      51.8829,
+      4.432891
+     ],
+     [
+      51.882902,
+      4.432795
+     ],
+     [
+      51.884202,
+      4.431701
+     ],
+     [
+      51.884411,
+      4.431677
+     ],
+     [
+      51.884575,
+      4.431867
+     ],
+     [
+      51.884964,
+      4.433006
+     ],
+     [
+      51.885072,
+      4.432963
+     ],
+     [
+      51.885362,
+      4.434067
+     ],
+     [
+      51.885353,
+      4.434144
+     ],
+     [
+      51.885312,
+      4.43417
+     ],
+     [
+      51.887216,
+      4.440063
+     ],
+     [
+      51.887551,
+      4.440388
+     ],
+     [
+      51.887825,
+      4.440288
+     ],
+     [
+      51.888011,
+      4.440081
+     ],
+     [
+      51.888111,
+      4.43979
+     ],
+     [
+      51.888129,
+      4.439475
+     ],
+     [
+      51.888106,
+      4.439204
+     ],
+     [
+      51.887659,
+      4.437785
+     ],
+     [
+      51.887604,
+      4.437755
+     ],
+     [
+      51.887252,
+      4.436603
+     ],
+     [
+      51.887344,
+      4.436509
+     ],
+     [
+      51.88727,
+      4.436266
+     ],
+     [
+      51.887062,
+      4.436445
+     ],
+     [
+      51.886592,
+      4.435006
+     ],
+     [
+      51.886812,
+      4.434813
+     ],
+     [
+      51.88644,
+      4.433557
+     ],
+     [
+      51.886281,
+      4.433631
+     ],
+     [
+      51.885364,
+      4.430804
+     ],
+     [
+      51.885663,
+      4.430529
+     ],
+     [
+      51.885746,
+      4.430725
+     ],
+     [
+      51.886008,
+      4.430522
+     ],
+     [
+      51.885958,
+      4.430302
+     ],
+     [
+      51.886559,
+      4.429783
+     ],
+     [
+      51.886638,
+      4.429986
+     ],
+     [
+      51.886888,
+      4.42977
+     ],
+     [
+      51.886838,
+      4.42957
+     ],
+     [
+      51.88729,
+      4.429184
+     ],
+     [
+      51.887719,
+      4.430415
+     ],
+     [
+      51.887451,
+      4.431764
+     ],
+     [
+      51.890035,
+      4.43975
+     ],
+     [
+      51.890127,
+      4.439759
+     ],
+     [
+      51.891592,
+      4.438591
+     ],
+     [
+      51.891603,
+      4.438505
+     ],
+     [
+      51.891887,
+      4.438294
+     ],
+     [
+      51.888528,
+      4.42792
+     ],
+     [
+      51.889874,
+      4.426753
+     ],
+     [
+      51.890158,
+      4.427016
+     ],
+     [
+      51.890221,
+      4.427221
+     ],
+     [
+      51.890194,
+      4.427262
+     ],
+     [
+      51.893414,
+      4.437228
+     ],
+     [
+      51.893727,
+      4.436958
+     ],
+     [
+      51.893804,
+      4.437025
+     ],
+     [
+      51.893859,
+      4.437005
+     ],
+     [
+      51.894645,
+      4.43646
+     ],
+     [
+      51.896303,
+      4.434447
+     ],
+     [
+      51.896429,
+      4.434281
+     ],
+     [
+      51.896441,
+      4.43421
+     ],
+     [
+      51.896411,
+      4.434121
+     ],
+     [
+      51.896725,
+      4.433752
+     ],
+     [
+      51.895694,
+      4.428724
+     ],
+     [
+      51.894145,
+      4.423928
+     ],
+     [
+      51.895544,
+      4.422729
+     ],
+     [
+      51.89559,
+      4.422799
+     ],
+     [
+      51.898649,
+      4.433392
+     ],
+     [
+      51.898708,
+      4.43334
+     ],
+     [
+      51.898682,
+      4.433202
+     ],
+     [
+      51.899218,
+      4.432788
+     ],
+     [
+      51.899156,
+      4.434614
+     ]
+    ],
+    "c": "water",
+    "from": 1918.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 15 (dug 1918)",
+    "ring": [
+     [
+      51.89789,
+      4.425422
+     ],
+     [
+      51.897873,
+      4.42531
+     ],
+     [
+      51.897766,
+      4.425326
+     ],
+     [
+      51.897692,
+      4.42515
+     ],
+     [
+      51.89752,
+      4.424092
+     ],
+     [
+      51.897645,
+      4.423829
+     ],
+     [
+      51.897776,
+      4.423813
+     ],
+     [
+      51.897766,
+      4.423373
+     ],
+     [
+      51.897248,
+      4.422808
+     ],
+     [
+      51.896897,
+      4.420516
+     ],
+     [
+      51.896925,
+      4.420407
+     ],
+     [
+      51.897069,
+      4.420292
+     ],
+     [
+      51.89797,
+      4.420085
+     ],
+     [
+      51.897985,
+      4.420181
+     ],
+     [
+      51.898203,
+      4.420141
+     ],
+     [
+      51.898204,
+      4.420011
+     ],
+     [
+      51.89838,
+      4.41998
+     ],
+     [
+      51.898391,
+      4.420119
+     ],
+     [
+      51.898758,
+      4.420047
+     ],
+     [
+      51.899144,
+      4.422933
+     ],
+     [
+      51.899327,
+      4.42466
+     ],
+     [
+      51.899336,
+      4.425148
+     ]
+    ],
+    "c": "water",
+    "from": 1918.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 16 (dug 1918)",
+    "ring": [
+     [
+      51.896179,
+      4.414588
+     ],
+     [
+      51.89594,
+      4.415228
+     ],
+     [
+      51.895889,
+      4.415131
+     ],
+     [
+      51.89311,
+      4.418281
+     ],
+     [
+      51.893169,
+      4.41842
+     ],
+     [
+      51.893083,
+      4.418525
+     ],
+     [
+      51.893043,
+      4.418503
+     ],
+     [
+      51.893072,
+      4.418726
+     ],
+     [
+      51.893026,
+      4.418763
+     ],
+     [
+      51.893171,
+      4.419211
+     ],
+     [
+      51.893205,
+      4.419459
+     ],
+     [
+      51.893122,
+      4.419546
+     ],
+     [
+      51.893224,
+      4.419873
+     ],
+     [
+      51.893254,
+      4.419846
+     ],
+     [
+      51.893318,
+      4.419892
+     ],
+     [
+      51.893392,
+      4.42013
+     ],
+     [
+      51.893244,
+      4.420237
+     ],
+     [
+      51.893166,
+      4.42025
+     ],
+     [
+      51.893079,
+      4.420199
+     ],
+     [
+      51.892939,
+      4.419935
+     ],
+     [
+      51.892066,
+      4.417198
+     ],
+     [
+      51.892172,
+      4.417124
+     ],
+     [
+      51.891976,
+      4.416501
+     ],
+     [
+      51.892084,
+      4.4164
+     ],
+     [
+      51.892057,
+      4.416291
+     ],
+     [
+      51.892324,
+      4.416043
+     ],
+     [
+      51.892304,
+      4.415976
+     ],
+     [
+      51.892557,
+      4.41572
+     ],
+     [
+      51.892519,
+      4.415603
+     ],
+     [
+      51.892089,
+      4.415928
+     ],
+     [
+      51.892059,
+      4.415866
+     ],
+     [
+      51.891835,
+      4.416048
+     ],
+     [
+      51.891613,
+      4.415379
+     ],
+     [
+      51.891463,
+      4.415461
+     ],
+     [
+      51.891628,
+      4.414738
+     ],
+     [
+      51.89375,
+      4.412957
+     ],
+     [
+      51.894266,
+      4.412562
+     ],
+     [
+      51.894322,
+      4.412571
+     ],
+     [
+      51.895639,
+      4.411489
+     ],
+     [
+      51.895741,
+      4.411426
+     ],
+     [
+      51.895829,
+      4.411427
+     ],
+     [
+      51.896773,
+      4.411758
+     ],
+     [
+      51.897018,
+      4.411601
+     ],
+     [
+      51.897616,
+      4.414287
+     ]
+    ],
+    "c": "water",
+    "from": 1918.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 17 (dug 1918)",
+    "ring": [
+     [
+      51.894258,
+      4.406529
+     ],
+     [
+      51.894078,
+      4.407365
+     ],
+     [
+      51.894079,
+      4.407503
+     ],
+     [
+      51.894199,
+      4.407836
+     ],
+     [
+      51.894993,
+      4.410992
+     ],
+     [
+      51.894974,
+      4.411133
+     ],
+     [
+      51.892701,
+      4.41306
+     ],
+     [
+      51.892561,
+      4.413054
+     ],
+     [
+      51.892179,
+      4.412833
+     ],
+     [
+      51.892117,
+      4.412751
+     ],
+     [
+      51.892135,
+      4.412521
+     ],
+     [
+      51.893586,
+      4.405938
+     ],
+     [
+      51.894308,
+      4.405174
+     ],
+     [
+      51.894601,
+      4.404935
+     ],
+     [
+      51.894639,
+      4.405055
+     ],
+     [
+      51.895472,
+      4.404369
+     ],
+     [
+      51.895688,
+      4.405314
+     ]
+    ],
+    "c": "water",
+    "from": 1918.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 18 (dug 1918)",
+    "ring": [
+     [
+      51.892938,
+      4.401247
+     ],
+     [
+      51.892716,
+      4.402286
+     ],
+     [
+      51.892601,
+      4.402241
+     ],
+     [
+      51.891545,
+      4.407055
+     ],
+     [
+      51.891643,
+      4.407131
+     ],
+     [
+      51.891393,
+      4.408353
+     ],
+     [
+      51.891279,
+      4.408278
+     ],
+     [
+      51.89124,
+      4.408455
+     ],
+     [
+      51.891336,
+      4.408539
+     ],
+     [
+      51.890348,
+      4.413072
+     ],
+     [
+      51.89025,
+      4.413024
+     ],
+     [
+      51.889865,
+      4.414777
+     ],
+     [
+      51.889964,
+      4.414855
+     ],
+     [
+      51.889591,
+      4.416566
+     ],
+     [
+      51.889502,
+      4.416524
+     ],
+     [
+      51.889444,
+      4.416786
+     ],
+     [
+      51.889525,
+      4.416846
+     ],
+     [
+      51.888718,
+      4.420582
+     ],
+     [
+      51.887972,
+      4.420122
+     ],
+     [
+      51.890164,
+      4.410299
+     ],
+     [
+      51.890271,
+      4.410347
+     ],
+     [
+      51.890539,
+      4.409117
+     ],
+     [
+      51.890435,
+      4.409062
+     ],
+     [
+      51.890562,
+      4.408431
+     ],
+     [
+      51.890639,
+      4.408149
+     ],
+     [
+      51.890739,
+      4.408195
+     ],
+     [
+      51.891006,
+      4.406982
+     ],
+     [
+      51.890913,
+      4.406927
+     ],
+     [
+      51.891105,
+      4.40599
+     ],
+     [
+      51.891196,
+      4.406013
+     ],
+     [
+      51.891357,
+      4.405284
+     ],
+     [
+      51.89126,
+      4.40523
+     ],
+     [
+      51.891625,
+      4.403543
+     ],
+     [
+      51.891516,
+      4.403454
+     ],
+     [
+      51.891493,
+      4.403308
+     ],
+     [
+      51.89145,
+      4.403265
+     ],
+     [
+      51.890946,
+      4.402994
+     ],
+     [
+      51.890888,
+      4.402988
+     ],
+     [
+      51.890729,
+      4.403109
+     ],
+     [
+      51.888255,
+      4.405225
+     ],
+     [
+      51.886559,
+      4.413063
+     ],
+     [
+      51.886313,
+      4.412938
+     ],
+     [
+      51.88583,
+      4.415174
+     ],
+     [
+      51.886061,
+      4.415322
+     ],
+     [
+      51.88546,
+      4.41817
+     ],
+     [
+      51.883888,
+      4.425252
+     ],
+     [
+      51.883914,
+      4.425332
+     ],
+     [
+      51.883868,
+      4.425553
+     ],
+     [
+      51.883829,
+      4.425559
+     ],
+     [
+      51.883802,
+      4.425761
+     ],
+     [
+      51.883634,
+      4.425683
+     ],
+     [
+      51.883569,
+      4.425812
+     ],
+     [
+      51.883147,
+      4.427738
+     ],
+     [
+      51.883139,
+      4.428034
+     ],
+     [
+      51.88307,
+      4.428238
+     ],
+     [
+      51.883017,
+      4.428274
+     ],
+     [
+      51.882927,
+      4.428249
+     ],
+     [
+      51.882705,
+      4.42806
+     ],
+     [
+      51.881809,
+      4.427525
+     ],
+     [
+      51.885814,
+      4.409157
+     ],
+     [
+      51.885718,
+      4.40911
+     ],
+     [
+      51.8857,
+      4.408993
+     ],
+     [
+      51.88567,
+      4.408967
+     ],
+     [
+      51.885104,
+      4.408635
+     ],
+     [
+      51.884263,
+      4.409321
+     ],
+     [
+      51.884229,
+      4.409312
+     ],
+     [
+      51.884175,
+      4.409132
+     ],
+     [
+      51.884063,
+      4.409079
+     ],
+     [
+      51.884022,
+      4.408935
+     ],
+     [
+      51.883049,
+      4.409717
+     ],
+     [
+      51.879219,
+      4.427356
+     ],
+     [
+      51.877168,
+      4.426232
+     ],
+     [
+      51.880172,
+      4.412464
+     ],
+     [
+      51.879959,
+      4.412341
+     ],
+     [
+      51.878138,
+      4.413922
+     ],
+     [
+      51.878011,
+      4.413541
+     ],
+     [
+      51.879049,
+      4.408795
+     ],
+     [
+      51.880054,
+      4.404018
+     ],
+     [
+      51.879186,
+      4.393468
+     ],
+     [
+      51.88085,
+      4.393118
+     ],
+     [
+      51.881918,
+      4.406219
+     ],
+     [
+      51.883392,
+      4.405908
+     ],
+     [
+      51.883823,
+      4.405467
+     ],
+     [
+      51.883957,
+      4.405422
+     ],
+     [
+      51.884733,
+      4.404793
+     ],
+     [
+      51.884851,
+      4.404748
+     ],
+     [
+      51.88489,
+      4.404815
+     ],
+     [
+      51.885974,
+      4.40339
+     ],
+     [
+      51.88591,
+      4.403163
+     ],
+     [
+      51.886535,
+      4.402589
+     ],
+     [
+      51.88717,
+      4.402078
+     ],
+     [
+      51.88731,
+      4.402041
+     ],
+     [
+      51.887607,
+      4.398312
+     ],
+     [
+      51.888774,
+      4.397344
+     ],
+     [
+      51.889774,
+      4.397859
+     ],
+     [
+      51.889971,
+      4.397865
+     ],
+     [
+      51.891561,
+      4.39871
+     ],
+     [
+      51.891562,
+      4.398761
+     ],
+     [
+      51.891688,
+      4.398824
+     ],
+     [
+      51.891764,
+      4.398777
+     ],
+     [
+      51.893363,
+      4.394311
+     ],
+     [
+      51.893442,
+      4.393874
+     ],
+     [
+      51.893733,
+      4.392872
+     ],
+     [
+      51.893996,
+      4.396279
+     ],
+     [
+      51.894144,
+      4.397723
+     ],
+     [
+      51.894238,
+      4.398355
+     ],
+     [
+      51.894539,
+      4.399891
+     ]
+    ],
+    "c": "water",
+    "from": 1918.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   },
+   {
+    "name": "Harbor basin 19 (dug 1936)",
+    "ring": [
+     [
+      51.895943,
+      4.369526
+     ],
+     [
+      51.894544,
+      4.368942
+     ],
+     [
+      51.894604,
+      4.368574
+     ],
+     [
+      51.893411,
+      4.368038
+     ],
+     [
+      51.893342,
+      4.368386
+     ],
+     [
+      51.891099,
+      4.367455
+     ],
+     [
+      51.889383,
+      4.368524
+     ],
+     [
+      51.888364,
+      4.374594
+     ],
+     [
+      51.887716,
+      4.378258
+     ],
+     [
+      51.88589,
+      4.379169
+     ],
+     [
+      51.885784,
+      4.379183
+     ],
+     [
+      51.885848,
+      4.37946
+     ],
+     [
+      51.885622,
+      4.379572
+     ],
+     [
+      51.885587,
+      4.379259
+     ],
+     [
+      51.884636,
+      4.379568
+     ],
+     [
+      51.884496,
+      4.378392
+     ],
+     [
+      51.886048,
+      4.377932
+     ],
+     [
+      51.886108,
+      4.377548
+     ],
+     [
+      51.886082,
+      4.37752
+     ],
+     [
+      51.886104,
+      4.377264
+     ],
+     [
+      51.886311,
+      4.377348
+     ],
+     [
+      51.886478,
+      4.376426
+     ],
+     [
+      51.886278,
+      4.376315
+     ],
+     [
+      51.887215,
+      4.370868
+     ],
+     [
+      51.888147,
+      4.365294
+     ],
+     [
+      51.888378,
+      4.363764
+     ],
+     [
+      51.888518,
+      4.363656
+     ],
+     [
+      51.886042,
+      4.355371
+     ],
+     [
+      51.887683,
+      4.354869
+     ],
+     [
+      51.890284,
+      4.363458
+     ],
+     [
+      51.893031,
+      4.364736
+     ],
+     [
+      51.893473,
+      4.364912
+     ],
+     [
+      51.893498,
+      4.364845
+     ],
+     [
+      51.893572,
+      4.364889
+     ],
+     [
+      51.893558,
+      4.364966
+     ],
+     [
+      51.893703,
+      4.365042
+     ],
+     [
+      51.89487,
+      4.365522
+     ],
+     [
+      51.89495,
+      4.365438
+     ],
+     [
+      51.896336,
+      4.36606
+     ],
+     [
+      51.896563,
+      4.365934
+     ],
+     [
+      51.896524,
+      4.368437
+     ],
+     [
+      51.896308,
+      4.369914
+     ]
+    ],
+    "c": "water",
+    "from": 1936.0,
+    "src": [
+     "W24"
+    ],
+    "conf": "low",
+    "note": "ring from data_rotterdam/harbours.json (harbours_rotterdam.py); year = excavation year in that file [Guessing]"
+   }
+  ],
+  "bridges": [
+   {
+    "name": "Willemsbrug (old)",
+    "line": [
+     [
+      51.91423,
+      4.496251
+     ],
+     [
+      51.911425,
+      4.495522
+     ]
+    ],
+    "w": 12.0,
+    "y": 1879,
+    "d": 1981.0,
+    "src": [
+     "W20"
+    ],
+    "conf": "low",
+    "note": "Position approximate: 150 m downstream of the current bridge [Guessing]"
+   },
+   {
+    "name": "Willemsbrug",
+    "line": [
+     [
+      51.914682,
+      4.498435
+     ],
+     [
+      51.911877,
+      4.497707
+     ]
+    ],
+    "w": 25.0,
+    "y": 1981.0,
+    "d": null,
+    "src": [
+     "W20"
+    ],
+    "conf": "low",
+    "note": "Wikipedia coordinate 51.9172, 4.4956 [Likely]; line is a sketch [Guessing]"
+   }
+  ]
+ },
+ "landmarks": [
+  {
+   "name": "Stadhuis",
+   "kind": "profile_stack",
+   "at": [
+    51.922857,
+    4.479849
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#d8d0bc",
+    "facade": "stone",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/stadhuis.json",
+    "note": "City Hall 1914-1920 [Certain]"
+   },
+   "phases": [
+    {
+     "y": 1914.0,
+     "y1": 1920.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "W12"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Laurenskerk",
+   "kind": "profile_stack",
+   "at": [
+    51.921561,
+    4.485486
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#b9a98c",
+    "facade": "stone",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/laurenskerk.json",
+    "note": "BAG shows 2007 for the footprint; the church is 1449-1525, gutted 1940, rebuilt [Certain]"
+   },
+   "phases": [
+    {
+     "y": 1449.0,
+     "y1": 1525.0,
+     "groups": [
+      "found",
+      "body",
+      "tower"
+     ]
+    },
+    {
+     "y": 1500.0,
+     "y1": 1525.0,
+     "groups": [
+      "roof",
+      "troof"
+     ],
+     "d": 1940.37
+    },
+    {
+     "y": 1952.0,
+     "y1": 1968.0,
+     "groups": [
+      "roof2",
+      "tower2"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "W13"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Witte Huis",
+   "kind": "profile_stack",
+   "at": [
+    51.91882,
+    4.491716
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#ece8dc",
+    "facade": "stone",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/witte_huis.json",
+    "note": "BAG year 1897 vs 1898 [Likely]"
+   },
+   "phases": [
+    {
+     "y": 1897.0,
+     "y1": 1898.6
+    }
+   ],
+   "label": true,
+   "src": [
+    "W14"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Hotel New York",
+   "kind": "profile_stack",
+   "at": [
+    51.90414,
+    4.484577
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#b88a6a",
+    "facade": "stone",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/hotelnewyork.json"
+   },
+   "phases": [
+    {
+     "y": 1901.0,
+     "y1": 1903.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "W15"
+   ],
+   "conf": "low",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Van Nelle",
+   "kind": "profile_stack",
+   "at": [
+    51.923494,
+    4.431592
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#e6e6e0",
+    "facade": "glass",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/vannelle.json"
+   },
+   "phases": [
+    {
+     "y": 1926.0,
+     "y1": 1931.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "W11"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "De Hef",
+   "kind": "profile_stack",
+   "at": [
+    51.913334,
+    4.498909
+   ],
+   "footprint": "none",
+   "params": {
+    "c": "#6b7078",
+    "facade": "deco",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/hef.json"
+   },
+   "phases": [
+    {
+     "y": 1925.0,
+     "y1": 1927.6
+    }
+   ],
+   "label": true,
+   "src": [
+    "W05"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "clear": false,
+   "water_ok": true,
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Euromast",
+   "kind": "profile_stack",
+   "at": [
+    51.905405,
+    4.466609
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#e9e9e4",
+    "facade": "glass",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/euromast.json"
+   },
+   "phases": [
+    {
+     "y": 1958.5,
+     "y1": 1960.4,
+     "groups": [
+      "found",
+      "base",
+      "shaft",
+      "nest"
+     ]
+    },
+    {
+     "y": 1960.2,
+     "y1": 1960.4,
+     "groups": [
+      "mast"
+     ],
+     "d": 1970.3
+    },
+    {
+     "y": 1969.5,
+     "y1": 1970.8,
+     "groups": [
+      "space"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "W06"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": "Space Tower 1970 is part of the model phases only if the model has groups | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Cube Houses",
+   "kind": "profile_stack",
+   "at": [
+    51.92039,
+    4.490133
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#d6b84a",
+    "facade": "glass",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/kubuswoningen.json"
+   },
+   "phases": [
+    {
+     "y": 1982.0,
+     "y1": 1984.8
+    }
+   ],
+   "label": true,
+   "src": [
+    "W08"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Erasmus Bridge",
+   "kind": "profile_stack",
+   "at": [
+    51.909611,
+    4.486244
+   ],
+   "footprint": "none",
+   "params": {
+    "c": "#e8e8ea",
+    "facade": "glass",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/erasmusbrug.json"
+   },
+   "phases": [
+    {
+     "y": 1990.0,
+     "y1": 1996.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "W04"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "clear": false,
+   "water_ok": true,
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Rotterdam Centraal",
+   "kind": "profile_stack",
+   "at": [
+    51.924271,
+    4.469887
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#c9ced2",
+    "facade": "glass",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/centraal.json"
+   },
+   "phases": [
+    {
+     "y": 1954.0,
+     "y1": 1957.5,
+     "groups": [
+      "old"
+     ],
+     "d": 2007.0
+    },
+    {
+     "y": 2008.5,
+     "y1": 2014.2,
+     "groups": [
+      "found",
+      "hall",
+      "hallroof",
+      "conc",
+      "concroof",
+      "canopy"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "W21"
+   ],
+   "conf": "medium",
+   "tag": "[Likely]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Maastoren",
+   "kind": "profile_stack",
+   "at": [
+    51.908773,
+    4.493424
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#7d94ab",
+    "facade": "glass",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/maastoren.json"
+   },
+   "phases": [
+    {
+     "y": 2006.8,
+     "y1": 2009.8
+    }
+   ],
+   "label": true,
+   "src": [
+    "W10"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "De Rotterdam",
+   "kind": "profile_stack",
+   "at": [
+    51.906664,
+    4.488195
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#9aa4ae",
+    "facade": "glass",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/derotterdam.json"
+   },
+   "phases": [
+    {
+     "y": 2009.5,
+     "y1": 2013.4
+    }
+   ],
+   "label": true,
+   "src": [
+    "W09"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Markthal",
+   "kind": "profile_stack",
+   "at": [
+    51.920108,
+    4.486958
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "#8f9a8a",
+    "facade": "glass",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/markthal.json"
+   },
+   "phases": [
+    {
+     "y": 2009.5,
+     "y1": 2014.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "W07"
+   ],
+   "conf": "medium",
+   "tag": "[Certain]",
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  },
+  {
+   "name": "Delfshaven Old Church",
+   "kind": "profile_stack",
+   "footprint": "auto",
+   "label": true,
+   "src": [
+    "W16"
+   ],
+   "conf": "low",
+   "tag": "[Guessing]",
+   "at": [
+    51.90857,
+    4.449244
+   ],
+   "phases": [
+    {
+     "y": 1417.0,
+     "y1": 1425.0
+    }
+   ],
+   "params": {
+    "c": "#a88f70",
+    "facade": "stone",
+    "cornice": false,
+    "crown_z": 999.0,
+    "steel_z": 999.0,
+    "file": "cities/rotterdam/models/delfshaven.json"
+   },
+   "note": " | v2: modello profile_stack tools/rotterdam_profiles.py"
+  }
+ ],
+ "qa": {
+  "accept": []
+ },
+ "regia": {
+  "camera": "orbit_high",
+  "music": "waking_monument",
+  "duration": 700,
+  "night": true,
+  "night_t": 640,
+  "pacing": "story",
+  "open": {
+   "year": 2026,
+   "rewind_to": 1340,
+   "story_lead": 0.8
+  },
+  "soste": [
+   {
+    "y0": 1449,
+    "y1": 1450,
+    "dur": 11.0,
+    "caption": "Laurenskerk (1449-1525)",
+    "shot": "close",
+    "target": "Laurenskerk",
+    "src": [
+     "W13"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "stone",
+    "lm_y0": 1449,
+    "lm_y1": 1525
+   },
+   {
+    "y0": 1590,
+    "y1": 1601.9,
+    "dur": 7.0,
+    "caption": "Waterstad: harbors on the Maas (1590-1640)",
+    "shot": "medium",
+    "target": "area:[51.9188,4.4850,420]",
+    "src": [
+     "W25"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "weight": 6,
+    "fx": "build"
+   },
+   {
+    "y0": 1620.0,
+    "y1": 1620.9,
+    "dur": 6.5,
+    "caption": "Pilgrim Fathers leave Delfshaven (1620)",
+    "shot": "medium",
+    "target": "area:[51.9072,4.4483,380]",
+    "src": [
+     "W16"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "chime"
+   },
+   {
+    "y0": 1866,
+    "y1": 1866.4,
+    "dur": 7.0,
+    "caption": "The Nieuwe Waterweg opens (1872)",
+    "shot": "wide",
+    "target": "area:[51.9060,4.4890,800]",
+    "src": [
+     "W17"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "hammer"
+   },
+   {
+    "y0": 1914,
+    "y1": 1920.5,
+    "dur": 11.0,
+    "caption": "City Hall (1914-1920)",
+    "shot": "medium",
+    "target": "Stadhuis",
+    "src": [
+     "W12"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "stone",
+    "lm_y0": 1914,
+    "lm_y1": 1920.5
+   },
+   {
+    "y0": 1925,
+    "y1": 1927.5,
+    "dur": 11.0,
+    "caption": "De Hef lift bridge (1927)",
+    "shot": "medium",
+    "target": "De Hef",
+    "src": [
+     "W05"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "hammer",
+    "lm_y0": 1925,
+    "lm_y1": 1927.6
+   },
+   {
+    "y0": 1927.6,
+    "y1": 1927.9,
+    "dur": 11.0,
+    "caption": "Van Nelle Factory (1931)",
+    "shot": "medium",
+    "target": "Van Nelle",
+    "src": [
+     "W11"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "build",
+    "lm_y0": 1926,
+    "lm_y1": 1931
+   },
+   {
+    "y0": 1940.2,
+    "y1": 1940.5,
+    "dur": 10.0,
+    "caption": "May 14, 1940: the bombing",
+    "shot": "wide",
+    "target": "area:[51.9215,4.4830,900]",
+    "src": [
+     "W03"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "crowd"
+   },
+   {
+    "y0": 1948,
+    "y1": 1950.4,
+    "dur": 8.0,
+    "caption": "Reconstruction and the Lijnbaan (1953)",
+    "shot": "medium",
+    "target": "area:[51.9205,4.4770,420]",
+    "src": [
+     "W19"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "build"
+   },
+   {
+    "y0": 1958.5,
+    "y1": 1960.4,
+    "dur": 11.0,
+    "caption": "Euromast (1960)",
+    "shot": "close",
+    "target": "Euromast",
+    "src": [
+     "W06"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "build",
+    "lm_y0": 1958.5,
+    "lm_y1": 1960.4
+   },
+   {
+    "y0": 1962,
+    "y1": 1962.4,
+    "dur": 8.0,
+    "caption": "The busiest port on Earth (1962-2004)",
+    "shot": "wide",
+    "target": "area:[51.8890,4.4470,1300]",
+    "src": [
+     "W18",
+     "W24"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "crowd"
+   },
+   {
+    "y0": 1982,
+    "y1": 1984.8,
+    "dur": 11.0,
+    "caption": "Cube houses (1984)",
+    "shot": "medium",
+    "target": "Cube Houses",
+    "src": [
+     "W08"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "build",
+    "lm_y0": 1982,
+    "lm_y1": 1984.8
+   },
+   {
+    "y0": 1990,
+    "y1": 1996.5,
+    "dur": 11.0,
+    "caption": "Erasmus Bridge (1996)",
+    "shot": "wide",
+    "target": "Erasmus Bridge",
+    "src": [
+     "W04"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "chime",
+    "lm_y0": 1990,
+    "lm_y1": 1996.5
+   },
+   {
+    "y0": 2006.8,
+    "y1": 2009.4,
+    "dur": 11.0,
+    "caption": "Maastoren (2009)",
+    "shot": "medium",
+    "target": "Maastoren",
+    "src": [
+     "W10"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "build",
+    "lm_y0": 2006.8,
+    "lm_y1": 2009.8
+   },
+   {
+    "y0": 2009.5,
+    "y1": 2013.4,
+    "dur": 11.0,
+    "caption": "Markthal (2014)",
+    "shot": "medium",
+    "target": "Markthal",
+    "src": [
+     "W07"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "weight": 6,
+    "fx": "chime",
+    "lm_y0": 2009.5,
+    "lm_y1": 2014.5
+   },
+   {
+    "y0": 2020,
+    "y1": 2025.5,
+    "dur": 8.0,
+    "caption": "Rotterdam-Zuid: Charlois to Kop van Zuid",
+    "shot": "wide",
+    "target": "area:[51.8985,4.4650,1500]",
+    "src": [
+     "W28",
+     "W26"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "weight": 6,
+    "fx": "stone"
+   }
+  ],
+  "rmin": 2.0,
+  "rmax": 30.0,
+  "night_hold": 15
+ },
+ "montaggio": {
+  "subscribe_t": 10.0,
+  "style": "mattia",
+  "open": [
+   "ROTTERDAM TODAY",
+   "651,376 people",
+   "686 YEARS",
+   "BAG open data, early layers reconstructed"
+  ],
+  "title": [
+   "ROTTERDAM",
+   "1340 TO NOW"
+  ],
+  "end": [
+   "ROTTERDAM · 726 YEARS",
+   "WHICH CITY NEXT?"
+  ],
+  "label_years": true,
+  "events": [
+   {
+    "y": 1940.37,
+    "title": "The bombing of Rotterdam",
+    "line": "14 May 1940",
+    "sober": true
+   },
+   {
+    "y": 1996.7,
+    "title": "Erasmus Bridge opens",
+    "line": "6 September 1996",
+    "sober": false
+   }
+  ],
+  "cards": [
+   {
+    "y": 1340.5,
+    "title": "A dam on the Rotte: city rights",
+    "lines": [
+     "Count William IV grants city rights in 1340."
+    ],
+    "hold_s": 6.0,
+    "src": [
+     "W01"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9214,4.488,300]"
+   },
+   {
+    "y": 1351.0,
+    "title": "A canal to Delft",
+    "lines": [
+     "The Rotterdamse Schie canal opens around 1350."
+    ],
+    "hold_s": 6.0,
+    "src": [
+     "W01"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9222,4.4847,450]"
+   },
+   {
+    "y": 1368.0,
+    "title": "Markets by the Rotte",
+    "lines": [
+     "Fish, grain and cloth are sold along the dam."
+    ],
+    "hold_s": 6.0,
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.9205,4.48,300]"
+   },
+   {
+    "y": 1425.0,
+    "title": "Delfshaven harbor",
+    "lines": [
+     "A harbor dug in 1389 on the Maas serves Delft."
+    ],
+    "hold_s": 6.0,
+    "src": [
+     "W16"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9072,4.4483,380]"
+   },
+   {
+    "y": 1395.0,
+    "title": "Moats and gates",
+    "lines": [
+     "Rotterdam stays a walled town of a few thousand people."
+    ],
+    "hold_s": 6.0,
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.9215,4.4878,500]"
+   },
+   {
+    "y": 1433.5,
+    "title": "Burgundian rule",
+    "lines": [
+     "Holland passes to the Dukes of Burgundy."
+    ],
+    "hold_s": 6.0,
+    "src": [
+     "W02"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9205,4.486,400]"
+   },
+   {
+    "y": 1466.0,
+    "title": "Erasmus is born",
+    "lines": [
+     "Desiderius Erasmus, the future scholar, is born in Rotterdam."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9217,4.4845,300]"
+   },
+   {
+    "y": 1482.5,
+    "title": "Habsburg Netherlands",
+    "lines": [
+     "The Low Countries pass to the Habsburgs."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9195,4.483,450]"
+   },
+   {
+    "y": 1500.0,
+    "title": "Beyond the walls",
+    "lines": [
+     "Houses spill outside the old town limits."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.9235,4.479,600]"
+   },
+   {
+    "y": 1530.0,
+    "title": "Herring and shipping",
+    "lines": [
+     "Trade on the Maas keeps the town growing."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.9205,4.483,450]"
+   },
+   {
+    "y": 1550.0,
+    "title": "A busy river port",
+    "lines": [
+     "Barges and coasters crowd the Maas front."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.9195,4.488,500]"
+   },
+   {
+    "y": 1572.0,
+    "title": "The Dutch Revolt",
+    "lines": [
+     "Rotterdam sides with William of Orange against Spain."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9215,4.479,500]"
+   },
+   {
+    "y": 1581.6,
+    "title": "The Dutch Republic",
+    "lines": [
+     "Holland breaks with Spain and joins the new republic."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.92,4.48,500]"
+   },
+   {
+    "y": 1602.0,
+    "title": "A chamber of the VOC",
+    "lines": [
+     "Rotterdam gets a chamber of the Dutch East India Company."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.919,4.485,400]"
+   },
+   {
+    "y": 1621.0,
+    "title": "Laurenskerk spire",
+    "lines": [
+     "A tower is added to the church between 1621 and 1645."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W13"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9214,4.485,300]"
+   },
+   {
+    "y": 1650.0,
+    "title": "A seaport takes shape",
+    "lines": [
+     "New quays and warehouses stretch along the Maas."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W25"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.916,4.487,550]"
+   },
+   {
+    "y": 1675.0,
+    "title": "About 30,000 people",
+    "lines": [
+     "By the 1670s Rotterdam has about 30,000 inhabitants."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.92,4.482,700]"
+   },
+   {
+    "y": 1700.0,
+    "title": "Wine and grain",
+    "lines": [
+     "Harbors fill with ships from England, France and the Baltic."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.917,4.489,450]"
+   },
+   {
+    "y": 1730.0,
+    "title": "The Maas keeps silting",
+    "lines": [
+     "Larger ships struggle to reach the city."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W17"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.911,4.488,600]"
+   },
+   {
+    "y": 1762.0,
+    "title": "Shipyards",
+    "lines": [
+     "Yards and rope walks line the harbors."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.913,4.496,550]"
+   },
+   {
+    "y": 1796.5,
+    "title": "A city of 53,212",
+    "lines": [
+     "The 1796 count finds 53,212 residents."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9215,4.479,700]"
+   },
+   {
+    "y": 1810.5,
+    "title": "Part of the French Empire",
+    "lines": [
+     "Napoleon annexes the Netherlands in 1810."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.919,4.485,600]"
+   },
+   {
+    "y": 1830.0,
+    "title": "Steamships arrive",
+    "lines": [
+     "Steam transforms trade on the Rhine and the Maas."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.912,4.487,600]"
+   },
+   {
+    "y": 1852.0,
+    "title": "Het Park",
+    "lines": [
+     "A landscape park opens on the Maas shore."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9065,4.4670,380]"
+   },
+   {
+    "y": 1866.5,
+    "title": "A city of 115,277",
+    "lines": [
+     "The 1866 count: 115,277 inhabitants."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.919,4.483,900]"
+   },
+   {
+    "y": 1869.0,
+    "title": "Feijenoord joins",
+    "lines": [
+     "The south-bank district of Feijenoord is annexed."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W29"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.91,4.495,600]"
+   },
+   {
+    "y": 1874.0,
+    "title": "Katendrecht joins",
+    "lines": [
+     "The harbor district on the south bank is annexed."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W27"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9043,4.4907,420]"
+   },
+   {
+    "y": 1878.5,
+    "title": "First Willemsbrug",
+    "lines": [
+     "A bridge and a railway bridge link the two banks (1878-79)."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W20"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.917,4.494,380]"
+   },
+   {
+    "y": 1886.0,
+    "title": "Delfshaven joins",
+    "lines": [
+     "The old harbor town is annexed."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W16"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9072,4.4483,380]"
+   },
+   {
+    "y": 1891.5,
+    "title": "A city of 203,500",
+    "lines": [
+     "Rotterdam passes 200,000 people."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.919,4.483,900]"
+   },
+   {
+    "y": 1895.0,
+    "title": "Charlois joins",
+    "lines": [
+     "Charlois and Kralingen are annexed."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W28"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.8860,4.4560,900]"
+   },
+   {
+    "y": 1898.6,
+    "title": "The White House",
+    "lines": [
+     "Finished in 1898, 43 m: first high-rise in Europe."
+    ],
+    "hold_s": 11.0,
+    "src": [
+     "W14"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "Witte Huis",
+    "shot": "close",
+    "lm_y0": 1897,
+    "lm_y1": 1898.6
+   },
+   {
+    "y": 1903.5,
+    "title": "Hotel New York",
+    "lines": [
+     "Holland America Line builds its headquarters on the Kop van Zuid."
+    ],
+    "hold_s": 11.0,
+    "src": [
+     "W15"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "Hotel New York",
+    "shot": "medium",
+    "lm_y0": 1901,
+    "lm_y1": 1903.5
+   },
+   {
+    "y": 1905.5,
+    "title": "A city of 379,017",
+    "lines": [
+     "The population nearly doubles in fourteen years."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.914,4.485,1200]"
+   },
+   {
+    "y": 1907.0,
+    "title": "Waalhaven",
+    "lines": [
+     "A giant harbor basin is dug on the south bank (1907-1930)."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W24"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.8890,4.4470,1100]"
+   },
+   {
+    "y": 1928.0,
+    "title": "Maashaven",
+    "lines": [
+     "More deep basins open the south bank to ships."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W24"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.8960,4.4880,700]"
+   },
+   {
+    "y": 1934.0,
+    "title": "De Doelen",
+    "lines": [
+     "A new concert hall opens; Hoogvliet and Pernis join the city."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W30"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9217,4.4731,300]"
+   },
+   {
+    "y": 1937.5,
+    "title": "Maastunnel",
+    "lines": [
+     "Work starts on a tunnel under the Nieuwe Maas (1937-1942)."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W23"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9040,4.4690,500]"
+   },
+   {
+    "y": 1939.5,
+    "title": "About 600,000 people",
+    "lines": [
+     "On the eve of war Rotterdam is the second city of the country."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.91,4.48,1500]"
+   },
+   {
+    "y": 1940.45,
+    "title": "Homes and churches lost",
+    "lines": [
+     "About 25,000 homes and 24 churches are destroyed."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W03"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9215,4.483,800]"
+   },
+   {
+    "y": 1940.6,
+    "title": "The city center is gone",
+    "lines": [
+     "About 2.6 km2 of the old center is destroyed."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W03"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9215,4.483,800]"
+   },
+   {
+    "y": 1940.8,
+    "title": "What survived",
+    "lines": [
+     "City Hall, the Witte Huis and the shell of the Laurenskerk."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W03",
+     "W12",
+     "W14"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9215,4.483,800]"
+   },
+   {
+    "y": 1941.0,
+    "title": "IJsselmonde joins",
+    "lines": [
+     "The island south of the Maas is annexed to the city."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.8960,4.5390,900]"
+   },
+   {
+    "y": 1945.4,
+    "title": "Liberation",
+    "lines": [
+     "The war ends; about 80,000 people had lost their homes in 1940."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W03"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.92,4.48,900]"
+   },
+   {
+    "y": 1946.5,
+    "title": "A plan for a new center",
+    "lines": [
+     "Planners choose a modern city instead of copying the old one."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.921,4.48,700]"
+   },
+   {
+    "y": 1950.5,
+    "title": "Cranes rebuild the center",
+    "lines": [
+     "Offices and shops rise on the cleared ground."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W02"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9215,4.4790,500]"
+   },
+   {
+    "y": 1953.9,
+    "title": "The Lijnbaan",
+    "lines": [
+     "Opened on 9 October 1953: Europe's first car-free shopping street."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W19"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.92,4.477,300]"
+   },
+   {
+    "y": 1957.5,
+    "title": "Station of 1957",
+    "lines": [
+     "A modern station replaces the old one."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W21"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]"
+   },
+   {
+    "y": 1962.5,
+    "title": "Busiest port on Earth",
+    "lines": [
+     "From 1962 to 2004 Rotterdam leads the world in tonnage."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W18"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.889,4.447,1300]"
+   },
+   {
+    "y": 1966.5,
+    "title": "Zuid grows",
+    "lines": [
+     "Housing districts spread over Charlois and IJsselmonde."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W28"
+    ],
+    "conf": "low",
+    "tag": "[Guessing]",
+    "target": "area:[51.8850,4.4750,1100]"
+   },
+   {
+    "y": 1973.0,
+    "title": "Maasvlakte",
+    "lines": [
+     "New land from the sea; containers move to the coast."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W22"
+    ],
+    "conf": "high",
+    "tag": "[Certain]"
+   },
+   {
+    "y": 1981.5,
+    "title": "New Willemsbrug",
+    "lines": [
+     "The new red bridge opens 150 m upstream."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W20"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9172,4.4956,380]"
+   },
+   {
+    "y": 1986.5,
+    "title": "Busiest container port",
+    "lines": [
+     "Rotterdam also leads Europe in containers."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W18"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.89,4.46,1400]"
+   },
+   {
+    "y": 1989.5,
+    "title": "Kop van Zuid",
+    "lines": [
+     "Old quays on the south bank become a new district."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W26"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.9070,4.4870,550]"
+   },
+   {
+    "y": 2000.0,
+    "title": "KPN Tower",
+    "lines": [
+     "A leaning telecom tower rises on the Wilhelminapier."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W26"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.9055,4.4890,380]"
+   },
+   {
+    "y": 2013.5,
+    "title": "Maasvlakte 2",
+    "lines": [
+     "A second land reclamation extends the port into the sea (2008-2013)."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W22"
+    ],
+    "conf": "high",
+    "tag": "[Certain]"
+   },
+   {
+    "y": 2013.9,
+    "title": "De Rotterdam",
+    "lines": [
+     "Rem Koolhaas's 151 m vertical city is completed."
+    ],
+    "hold_s": 11.0,
+    "src": [
+     "W09"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "De Rotterdam",
+    "shot": "medium",
+    "lm_y0": 2009.5,
+    "lm_y1": 2013.4
+   },
+   {
+    "y": 2014.9,
+    "title": "A new Centraal",
+    "lines": [
+     "The current station is in operation from 2014."
+    ],
+    "hold_s": 11.0,
+    "src": [
+     "W21"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "Rotterdam Centraal",
+    "shot": "medium",
+    "lm_y0": 2006.5,
+    "lm_y1": 2014.2
+   },
+   {
+    "y": 2019.8,
+    "title": "A city of 651,376",
+    "lines": [
+     "The 2020 count of people living in Rotterdam."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W01"
+    ],
+    "conf": "high",
+    "tag": "[Certain]",
+    "target": "area:[51.908,4.485,1500]"
+   },
+   {
+    "y": 2025.6,
+    "title": "Rotterdam today",
+    "lines": [
+     "A port city of containers, bridges and towers."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "W18"
+    ],
+    "conf": "medium",
+    "tag": "[Likely]",
+    "target": "area:[51.908,4.485,1800]"
+   }
+  ],
+  "chapters": [
+   {
+    "y": 1340,
+    "title": "A Dam on the Rotte"
+   },
+   {
+    "y": 1590,
+    "title": "Waterstad and the Golden Age"
+   },
+   {
+    "y": 1872,
+    "title": "The New Waterway"
+   },
+   {
+    "y": 1940.37,
+    "title": "Bombing and Reconstruction"
+   },
+   {
+    "y": 1962,
+    "title": "The World's Busiest Port"
+   },
+   {
+    "y": 1996.7,
+    "title": "Skyline of the Maas"
+   }
+  ],
+  "cta": "Which city should grow next? Tell me in the comments",
+  "sources_card": {
+   "seconds": 8,
+   "max": 14,
+   "no_ai": "NO AI: every frame is rendered from open data",
+   "items": [
+    "Buildings and construction years: BAG (Kadaster), CC0",
+    "Before the BAG: reconstructed growth curves, not surveyed footprints",
+    "Landmarks: hand-modeled from public photos and drawings",
+    "History: Wikipedia EN (Rotterdam, Bombing of Rotterdam, Erasmus Bridge and more)",
+    "Population: census figures; earlier values are rough estimates",
+    "Music: Waking to Reality, Unicorn Heads; Monument, TrackTribe (YouTube Audio Library)"
+   ]
+  },
+  "brand": "TIMELAPSE CITIES"
+ }
+}
