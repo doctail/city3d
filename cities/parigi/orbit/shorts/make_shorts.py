@@ -65,7 +65,7 @@ def make(key):
         sched['real_models'] = [{'replace': ['Eiffel Tower', 'eiffel'], 'nm': 'Eiffel Tower', 'file': 'cities/parigi/models/eiffel_johnson_martin.blend', 'x': -4061.6, 'y': 596.9, 'height': 312.0,
                                  'rot': 40.0, 'color': '#5a2e1c', 'y0': 1887.07, 'span': 2.53, 'bands': 60}]
     if key == 'nd':
-        sched['real_models'] = [{'replace': ['Notre-Dame', 'nd_'], 'nm': 'Notre-Dame', 'color': '#cbbd9d', 'rough': 0.85, 'emit': 0.45, 'file': 'cities/parigi/models/notredame_copybrian.glb', 'x': -1.7, 'y': -10.6, 'height': 96.0, 'strip': 0.03, 'facade_az': 153.6,
+        sched['real_models'] = [{'replace': ['Notre-Dame', 'nd_'], 'nm': 'Notre-Dame', 'rough': 0.85, 'emit_tex': 0.45, 'file': 'cities/parigi/models/notredame_copybrian.glb', 'x': -1.7, 'y': -10.6, 'height': 96.0, 'strip': 0.03, 'facade_az': 153.6,
                                  'rot': ND_ROT, 'y0': 1190.0, 'span': 170.0, 'bands': 48, 'spire': {'show': [[1860.0, 2019.29], [2024.9, 1e9]]}}]
     if key == 'montparnasse':   # torre procedurale: pianta vera, piani vetro + fascia opaca
         sched['real_models'] = [{'replace': ['Tour Montparnasse', 'montp'], 'nm': 'Tour Montparnasse', 'file': 'cities/parigi/models/montparnasse.glb', 'x': -2047.4, 'y': -1200.2,

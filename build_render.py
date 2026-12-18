@@ -1426,6 +1426,19 @@ def _real_models():
             for f_ in big.faces: f_.material_index = 0
             if r_.get('emit'):   # un po' di luce propria: i lati in ombra dei modelli con facce doppie restavano neri
                 _b = [n_ for n_ in mats[0].node_tree.nodes if n_.type == 'BSDF_PRINCIPLED'][0]; _b.inputs['Emission Color'].default_value = (*srgb(r_['color']), 1); _b.inputs['Emission Strength'].default_value = float(r_['emit'])
+        if r_.get('emit_tex') and not r_.get('color'):   # texture originali + la stessa texture in Emission: le ombre non diventano nere, i colori restano
+            for m_ in mats:
+                if m_ is None or not m_.use_nodes: continue
+                nt_ = m_.node_tree; bs_ = [n_ for n_ in nt_.nodes if n_.type == 'BSDF_PRINCIPLED']
+                if not bs_: continue
+                b_ = bs_[0]; bc_ = b_.inputs['Base Color']
+                if bc_.is_linked:
+                    nt_.links.new(bc_.links[0].from_socket, b_.inputs['Emission Color'])
+                else:
+                    b_.inputs['Emission Color'].default_value = bc_.default_value
+                b_.inputs['Emission Strength'].default_value = float(r_['emit_tex'])
+                if 'Roughness' in b_.inputs and not b_.inputs['Roughness'].is_linked: b_.inputs['Roughness'].default_value = max(b_.inputs['Roughness'].default_value, float(r_.get('rough', 0.85)))
+                if 'Metallic' in b_.inputs and not b_.inputs['Metallic'].is_linked: b_.inputs['Metallic'].default_value = 0.0
         if r_.get('strip'):   # toglie la lastra di piazza sotto al modello e centra sulla sola costruzione
             _zz = [v_.co.z for v_ in big.verts]; _thr = min(_zz) + float(r_['strip']) * (max(_zz) - min(_zz))
             bmesh.ops.delete(big, geom=[f_ for f_ in big.faces if all(v_.co.z < _thr for v_ in f_.verts)], context='FACES')
