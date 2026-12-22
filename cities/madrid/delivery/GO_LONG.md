@@ -1,6 +1,6 @@
 # Madrid LONG (Timelapse Cities): render rado 600 s. PRONTO per il GO; il GO NON e' dato, pod non acceso.
 
-Commit di render FISSO: `d47cb6b`. **Prima del GO** il branch `claude/amazing-bell-isithb` va unito a `main` (senza merge lo script si ferma con `STOP: manca il commit`).
+Commit di render FISSO: `bf2d9f2`. **Prima del GO** il branch `claude/amazing-bell-isithb` va unito a `main` (senza merge lo script si ferma con `STOP: manca il commit`).
 Edifici sull'acqua: 0 in ogni epoca (4 tolti dal pacchetto dati). Fogli: `cities/madrid/orbit/qa/foglio_1..12.jpg`. Il proprietario non ha ancora visto i fotogrammi.
 Schedule `cities/madrid/orbit/long/schedule_long.json` (600 s, lens 35, 14.400 fotogrammi, niente notte), piano `long/piano.json` passo 4, pieni 0-20 s e 530-600 s: **7.172** fotogrammi veri, 1080p, 8 campioni, 1 processo.
 
@@ -11,7 +11,7 @@ Schedule `cities/madrid/orbit/long/schedule_long.json` (600 s, lens 35, 14.400 f
 ```
 cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city3d; } && cd city3d && git fetch -q origin && git checkout -q main && git pull -q --ff-only && bash cities/madrid/delivery/go_long.sh
 ```
-Atteso dopo 60 s: `lanciato (commit d47cb6b)`. Ogni `STOP:` o `ERRORE:` = non partito. Banner (dopo 3-10 min):
+Atteso dopo 60 s: `lanciato (commit bf2d9f2)`. Ogni `STOP:` o `ERRORE:` = non partito. Banner (dopo 3-10 min):
 ```
 cd /workspace/city3d && grep -a -E "VERSIONE|fotogrammi|uso:|STOP|rror" full.log | cut -c1-200
 ```
@@ -34,3 +34,5 @@ cd /workspace/city3d && nohup env CITY=madrid PAR=1 NOCOVER=1 NOFILL=1 BPYV=5.3.
 
 ## Dopo (in locale)
 `tools/render_sparse.py fill`, overlay e audio (cancellare `montaggio/years_madrid.json`, `eventi_madrid.json`, `labels_madrid.json`), LIGHT con overlay e gate `kit/qa_light.py`.
+
+Gate città in campo (22/12): `python -m kit.view_gate cities/madrid/orbit/long/schedule_long.json data_madrid` = OK. Nessun GO se non è OK.
