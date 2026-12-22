@@ -466,6 +466,7 @@
   "data_reliable_note": "[Guessing] only 54 buildings are dated before 1850 (173 up to 1850) and 1,470 before 1900 in the cadastre extract, and the old video had the same early-years gap (historic-core fill missing). Before 1900 the city is the 'history.zones' reconstruction, not data; check the density report (QA c) before any GO."
  },
  "sources": {
+  "S50": {"url": "https://es.wikipedia.org/wiki/Cortes_de_Madrid_(1309)", "title": "Wikipedia ES, Cortes de Madrid (1309)", "quote": "celebradas en la ciudad de [[Madrid]] entre los meses de febrero y marzo de 1309, durante el reinado de [[Fernando IV de Castilla]]"},
   "S1": {
    "url": "https://en.wikipedia.org/wiki/History_of_Madrid",
    "title": "Wikipedia EN, History of Madrid",
@@ -2251,6 +2252,7 @@
   "lens": 32
  },
  "montaggio": {
+  "channel": "TIMELAPSE CITIES",
   "style": "mattia",
   "open": [
    "MADRID TODAY",
@@ -2269,6 +2271,10 @@
   "label_years": true,
   "events": [],
   "cards": [
+   {"y": 1309.0, "title": "The Cortes meet in Madrid", "lines": ["King Ferdinand IV gathers the Cortes of Castile in the town."], "hold_s": 6.0, "src": ["S50"], "conf": "medium"},
+   {"y": 1383.0, "title": "A foreign lord", "lines": ["John I of Castile grants the lordship of Madrid to Leo V, the exiled king of Armenia."], "hold_s": 5.0, "src": ["S1"], "conf": "high"},
+   {"y": 1584.0, "title": "Puente de Segovia", "lines": ["A stone bridge over the Manzanares, built between 1582 and 1584."], "hold_s": 5.0, "src": ["S47"], "conf": "high"},
+   {"y": 1732.0, "title": "Puente de Toledo", "lines": ["Pedro de Ribera's baroque bridge, built from 1719 to 1732."], "hold_s": 5.0, "src": ["S48"], "conf": "high"},
    {
     "y": 860.0,
     "title": "Mayrit rises on the ridge",
