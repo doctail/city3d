@@ -1,0 +1,5 @@
+Find your street: in what year does your building appear? Tell me in the comments (and the year you think it should be).
+
+Which city should grow next? Vote with a comment.
+
+Limits, so you can check: buildings that stand today come from the Dutch national building register (BAG, via 3DBAG, TU Delft) with their recorded construction year. The early town and every building that no longer exists, including the center destroyed on May 14, 1940, are an approximate reconstruction, not surveyed footprints. If a date, a name or a monument is wrong, write it here and I will fix it.
