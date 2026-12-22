@@ -1,7 +1,7 @@
 """Siviglia (orbit): 0 edifici sull'acqua. Uso: python water_fix.py DATA_DIR city_sevilla.json (dopo kit hist build; idempotente).
 1) banchina di Triana (Calle Betis): land.json e' un po' piu' largo del fiume vero -> terra sotto i palazzi di oggi che cadono in acqua;
 2) aree a fasi (laguna dell'Alameda, meandri): l'edificio nasce quando arriva la terra, muore quando torna l'acqua."""
-import json, sys
+import json, math, sys
 from shapely.geometry import Polygon, mapping
 from shapely.ops import unary_union
 from shapely.prepared import prep
@@ -35,5 +35,20 @@ def fix(items):
         keep.append(b)
     return keep, moved, drop
 B2, m1, x1 = fix(B); H2, m2, x2 = fix(H)
+# 3) Plaza de la Encarnacion: piazza libera. Dal 1811 (demolizione del convento) nessuna casa dentro l'impronta di mercato e Parasol
+ST = json.load(open(__file__.rsplit('/qa/', 1)[0] + '/story.json'))
+MP = 111320 * math.cos(math.radians(C['lat0']))
+sq = prep(Polygon([((lo - C['lon0']) * MP, (la - C['lat0']) * 110540) for la, lo in next(l for l in ST['landmarks'] if l['name'] == 'Metropol Parasol')['footprint']]).buffer(22, join_style=2))
+def plaza(items):
+    keep, n = [], 0
+    for b in items:
+        if sq.intersects(Polygon(b['r']).buffer(0)):
+            n += 1
+            if b['y'] >= 1811: continue
+            b['d'] = min(b.get('d') or 99999, 1811)
+        keep.append(b)
+    return keep, n
+(B2, p1), (H2, p2) = plaza(B2), plaza(H2)
+print(f'[water_fix] piazza Encarnacion: {p1}+{p2} edifici liberati', flush=True)
 json.dump(B2, open(f'{D}/buildings.json', 'w')); json.dump(H2, open(f'{D}/hist.json', 'w'))
 print(f'[water_fix] terra aggiunta sotto {len(wet)} edifici; ritardati {m1}+{m2}, tolti {x1}+{x2}', flush=True)
