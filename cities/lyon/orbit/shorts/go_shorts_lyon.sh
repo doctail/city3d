@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Lione: 2 Short (partdieu 960 fotogrammi, lyon2000 768), 1080x1920, render rado passo 2 + ricostruzione sul pod. UNA sessione, in sequenza.
+# Lione: 3 Short (partdieu v2 960 fotogrammi, saintjean 960, lyon2000 768), 1080x1920, render rado passo 2 + ricostruzione sul pod. UNA sessione, in sequenza.
 # NON ANCORA DATO: vedi cities/lyon/delivery/GO_POD_SHORTS.md. Si ferma da solo (exit != 0) se qualcosa non va.
 cd /workspace/city3d || { echo "ERRORE: manca /workspace/city3d"; exit 1; }
 T0=$(date +%s); step(){ echo "=== $1 ($(( $(date +%s) - T0 ))s) ==="; }
@@ -17,9 +17,8 @@ $PY hist_lyon.py $D || { echo "STOP: preparazione dati fallita"; exit 3; }
 [ -s $D/roads.json ] || { echo "STOP: mancano le strade ($D/roads.json)"; exit 3; }
 mkdir -p out
 SH=cities/lyon/orbit/shorts
-for S in partdieu lyon2000; do
-  case $S in partdieu) CROP="520 -1621 2320 179"; NF=960; PL=$SH/piano_partdieu.json;; lyon2000) CROP="-2600 -4300 2700 1500"; NF=768; PL=$SH/piano_lyon2000_step2.json;; esac
-  SCH=$SH/schedule_$S.json
+for S in partdieu saintjean lyon2000; do
+  case $S in partdieu) CROP="520 -1621 2320 179"; NF=960; PL=$SH/piano_partdieu_v2.json; SCH=$SH/schedule_partdieu_v2.json;; saintjean) CROP="-1527 -1661 273 139"; NF=960; PL=$SH/piano_saintjean.json; SCH=$SH/schedule_saintjean.json;; lyon2000) CROP="-2600 -4300 2700 1500"; NF=768; PL=$SH/piano_lyon2000_step2.json; SCH=$SH/schedule_lyon2000.json;; esac
   [ -s $SCH ] && [ -s $PL ] || { echo "STOP: manca schedule o piano di $S"; exit 4; }
   step "SHORT $S: render rado ($(ls out/short_${S}_r/*.jpg 2>/dev/null | wc -l) gia' fatti), crop $CROP"
   mkdir -p out/short_${S}_r; find out/short_${S}_r -name "*.jpg" -size 0 -delete
@@ -32,5 +31,5 @@ for S in partdieu lyon2000; do
   ffmpeg -loglevel error -y -i out/lyon_short_${S}.mp4 -vf scale=540:-2 -b:v 2000k -pix_fmt yuv420p out/lyon_short_${S}_light.mp4
   echo "SHORT_FATTO $S $(ls out/short_${S}/*.jpg | wc -l)/$NF"
 done
-tar -cf out/lyon_shorts.tar -C out lyon_short_partdieu.mp4 lyon_short_lyon2000.mp4 lyon_short_partdieu_light.mp4 lyon_short_lyon2000_light.mp4 && ls -lh out/lyon_shorts.tar
+tar -cf out/lyon_shorts.tar -C out lyon_short_partdieu.mp4 lyon_short_saintjean.mp4 lyon_short_lyon2000.mp4 lyon_short_partdieu_light.mp4 lyon_short_saintjean_light.mp4 lyon_short_lyon2000_light.mp4 && ls -lh out/lyon_shorts.tar
 step "FINITO"

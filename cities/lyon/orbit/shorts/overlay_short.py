@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Overlay Short Lione (Timelapse Cities): titolo, anno/data di costruzione, barra, scheda finale.
-uso: python3 overlay_short.py SLUG BASE.mp4 OUT.mp4 [MUSICA.mp3]   (SLUG: partdieu | lyon2000; scala da sola alla risoluzione di BASE)"""
+uso: python3 overlay_short.py SLUG BASE.mp4 OUT.mp4 [MUSICA.mp3]   (SLUG: partdieu | saintjean | lyon2000; scala da sola alla risoluzione di BASE)"""
 import sys, json, subprocess, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -8,6 +8,7 @@ SLUG = sys.argv[1]; sys.argv = [sys.argv[0]] + sys.argv[2:]
 S = json.load(open(os.path.join(HERE, 'schedule_%s.json' % SLUG)))
 TXT = {   # titolo, sottotitolo, riga sotto la data, prossimo Short, mostra il mese (None = anno che corre con lo schedule)
     'partdieu': ('TOUR PART-DIEU', 'LYON', 'BUILT 1974-1977', 'Next: 2,000 years of Lyon', False),
+    'saintjean': ('SAINT-JEAN CATHEDRAL', 'LYON', 'BUILT 1180-1476', 'Next: 2,000 years of Lyon', False),
     'lyon2000': ('2,000 YEARS OF LYON', 'FROM LUGDUNUM TO NOW', 'EVERY BUILDING IN ITS REAL YEAR', 'Next: Tour Part-Dieu', 'city'),
 }[SLUG]
 T0, T1, NAME, Y0, Y1 = S['lm_year'][0] if S['lm_year'] else (0.0, S['duration'], '', 0, 0)
