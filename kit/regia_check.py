@@ -32,8 +32,37 @@ def check(sc, dead=10.0, still=8.0, dy=10.0, tgt=150.0, pos=300.0, hover_ok=0.0,
             else: cur = [t, t + still]; m.append(cur)
     m = [(a, b, abs(yat(Y, b) - yat(Y, a))) for a, b in m if b - a > still and abs(yat(Y, b) - yat(Y, a)) > dy]
     return gaps, m
+HUMAN_KINDS = ('people', 'food', 'legend', 'sport', 'saying', 'tradition')
+
+
+def story_first_checks(story, sc, first=5.0, gap=10.0, chapters=4, human=1 / 3):
+    """Gate del preset story_first: titolo che racconta, primo cartello subito, nessun vuoto, capitoli, recap, storie di persone."""
+    err = []; MO = story.get('montaggio', {}) or {}; title = story['city'].get('title', '')
+    if title.upper().startswith('EVOLUTION OF'): err.append(f'titolo generico ("{title}"): serve una promessa sulla citta\'')
+    act = sorted([(c['t_in'], c['t_out']) for c in sc.get('cards', [])] + [(x[0], x[1]) for x in sc.get('soste', [])])
+    if not act or act[0][0] > first: err.append(f'primo cartello oltre {first:g} s: il primo di montaggio.cards deve avere y = start_year')
+    plan = sc.get('end_plan') or {}; end = (plan.get('recap') or plan.get('cta') or [sc['duration']])[0]
+    cur = act[0][1] if act else 0.0
+    for a, b in act[1:] + [(end, end)]:
+        if a - cur > gap: err.append(f'vuoto {cur:.0f}-{a:.0f} s')
+        cur = max(cur, b)
+    cards = MO.get('cards') or []
+    n = len(MO.get('chapters') or []) + sum(1 for c in cards if c.get('chapter'))
+    if n < chapters: err.append(f'capitoli {n} < {chapters}')
+    h = sum(1 for c in cards if c.get('kind') in HUMAN_KINDS)
+    if h < human * len(cards): err.append(f'storie di persone/cibo/leggende/sport {h}/{len(cards)}: serve almeno un terzo (campo "kind")')
+    if not plan.get('recap'): err.append('recap finale assente')
+    return err
+
+
 if __name__ == '__main__':
     for slug in [a for a in sys.argv[1:] if not a.startswith('--')]:
         sc = json.load(open(f'schedule_{slug}.json')); g, m = check(sc, hover_ok=2.0 if '--aware' in sys.argv else 0.0, path='--aware' in sys.argv)
+        from kit.geo import load_story
+        st = load_story(slug)
+        if (st.get('regia') or {}).get('preset') == 'story_first':
+            E = story_first_checks(st, sc)
+            print(f"{slug}: story_first {'OK' if not E else 'ROSSO: ' + '; '.join(E)}")
+            if E: sys.exit(1)
         print(f"{slug}: tempo morto >10 s: {len(g)} " + ', '.join(f"{a:.0f}-{b:.0f}" for a, b in g))
         print(f"{slug}: camera ferma >8 s con anno +10: {len(m)} " + ', '.join(f"{a:.0f}-{b:.0f}s (+{y:.0f}a)" for a, b, y in m))

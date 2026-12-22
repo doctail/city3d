@@ -43,7 +43,7 @@ import json, math, os, sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from kit.geo import ROOT, load_story, Proj, data_dir as story_data_dir   # noqa: E402
+from kit.geo import ROOT, load_story, Proj, data_dir as story_data_dir, apply_preset   # noqa: E402
 
 FPS = 24
 HOLD_RATE = 0.2       # anni/s sui cartelli (pacing story)
@@ -600,6 +600,7 @@ def build_story_drone(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, D
 
 def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=False, write=True):
     if isinstance(story, str): story = load_story(story)
+    apply_preset(story)
     city = story['city']; slug = city['slug']; R = story.get('regia', {}) or {}
     global WIDE_MIN; WIDE_MIN = float(R.get('wide_min', 600.0))
     warnings = []
@@ -1072,6 +1073,14 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         sched['end_plan'] = {'recap': [round(end_t, 2), round(end_t + recap_s, 2)] if recap_s else None,
                              'cta': [round(DUR - src_s - cta_s, 2), round(DUR - src_s, 2)] if cta_s else None,
                              'sources': [round(DUR - src_s, 2), DUR] if src_s else None}
+
+    # citta' sempre in campo (preset story_first o regia.city_lock): dove la camera guarderebbe il vuoto torna sul nucleo abitato
+    if R.get('preset') == 'story_first' or R.get('city_lock'):
+        from kit import view_gate as VG
+        P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); cam = sched['cam']
+        if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
+        ts_v, cov_v = VG.series(sched, P_)
+        for a_, b_ in VG.runs(ts_v, cov_v): warn(f'citta\' assente {fmt_t(a_)}-{fmt_t(b_)}: GO vietato (kit/view_gate.py)')
 
     # ---------- controlli ----------
     ts = np.arange(0, DUR, 0.25); yv = np.array([year_at(t) for t in ts]); rate = np.gradient(yv, ts)

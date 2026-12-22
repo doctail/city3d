@@ -14,6 +14,23 @@ def load_story(slug_or_path):
         s = json.load(f)
     s['_path'] = os.path.abspath(p)
     s['_dir'] = os.path.dirname(s['_path'])
+    return apply_preset(s)
+
+
+def apply_preset(s):
+    """regia.preset="story_first" (22/12/2026, KIT: REGIA_STORY_FIRST.md): si parte dal passato (niente "oggi" +
+    riavvolgimento), camera alta che tiene la citta' in campo, niente notte, cartello compatto, recap di 20 s.
+    Idempotente; senza la chiave la story resta identica."""
+    R = s.get('regia') or {}
+    if R.get('preset') != 'story_first': return s
+    y0 = s['city']['start_year']
+    R['pacing'] = 'story'; R['camera'] = 'orbit_high'; R['night'] = False
+    if not isinstance(R.get('duration'), (int, float)) or not R['duration']: R['duration'] = 660
+    R['open'] = {**(R.get('open') or {}), 'year': y0, 'rewind_to': y0, 'hold': 0.5, 'title_t': 1.0}
+    R['open'].setdefault('story_lead', 3.4)
+    M = s.setdefault('montaggio', {})
+    M.setdefault('style', 'mattia'); M.setdefault('label_years', True)
+    M.setdefault('recap', {'seconds': 20, 'text': f"{2026 - int(y0):,} years from one spot"})
     return s
 
 

@@ -64,10 +64,12 @@ assert soste or S.get('cards'), 'schedule senza soste'
 rt = S['title_t'] if 'title_t' in S else soste[0][0]                                    # arrivo del riavvolgimento = inizio della prima sosta
 rs = next((((int(f) - 1) / FPS) for f, y in sorted(YEARS.items(), key=lambda kv: int(kv[0])) if abs(y - Y1) > 1.0), 3.0)   # inizio riavvolgimento
 rs = round(rs, 1)
+NO_REW = (story.get('regia') or {}).get('preset') == 'story_first'   # si parte dal passato
+if NO_REW: rs = 0.0
 T = {
     'hud': [0.2, 0.9, round(DUR - 2.6, 2), round(DUR - 1.7, 2)],        # HUD: dentro subito, fuori verso la fine
     'end': [round(DUR - 1.8, 2), round(DUR - 1.0, 2)],                   # schermata finale
-    'sepia': [rs, round(rs + 1.6, 2), round(rt - 0.6, 2), round(rt + 1.0, 2)],   # viraggio nel riavvolgimento
+    'sepia': [-4.0, -3.0, -2.0, -1.0] if NO_REW else [rs, round(rs + 1.6, 2), round(rt - 0.6, 2), round(rt + 1.0, 2)],   # viraggio nel riavvolgimento
     'title': [round(rt + 0.2, 2), round(rt + 0.8, 2), round(rt + 2.6, 2), round(rt + 3.3, 2)],   # titolo all'arrivo
     'first_stop_at': round(rt + 3.4, 2),                                 # la prima sosta parte dopo il titolo
     'labels_from': round(rt + 3.4, 2),                                   # nessuna etichetta sopra il titolo
@@ -113,7 +115,7 @@ text = {
     'title': mont.get('title', [NAME, f'{yfmt(Y0)} TO NOW']),
     'end': mont.get('end', [f'{NAME} · {yrs_n:,} YEARS', 'WHICH CITY NEXT?']),
     'end_sub': mont.get('end_sub', 'Tell us in the comments'),
-    'brand': mont['brand'] if 'brand' in mont else (mont['channel'].upper() if 'channel' in mont else 'YEAR BUILT'),   # channel: nome del canale (es. 'Ledger of Cities'), reso in maiuscolo; assente = come prima
+    'brand': mont['brand'] if 'brand' in mont else (mont['channel'].upper() if 'channel' in mont else 'TIMELAPSE CITIES'),   # channel: nome del canale (es. 'Ledger of Cities'), reso in maiuscolo; assente = come prima
     'short_name': mont.get('short_name', NAME),
     'short_tag': mont.get('short_tag', f'{yrs_n:,} YEARS IN {mont.get("short_seconds", 28)} SECONDS'),
 }
@@ -171,6 +173,7 @@ for k in ('years', 'eventi'):
 cfg = {'slug': slug, 'name': name, 'fps': FPS, 'n': N, 'duration': DUR, 'city': C, 't': T, 'text': text, 'tok_exclude': tok_ex,
        'label_area': mont.get('label_area', [70, 1850, 230, 900]), 'short': short, 'files': files, 'preview_video': f'{slug}_light.mp4', **({'label_years': True} if mont.get('label_years') else {}), **({'style': 'mattia'} if mont.get('style') == 'mattia' else {}),
        'rewind': {'start': rs, 'arrive': rt}}
+if NO_REW: cfg['text']['open'] = []
 json.dump(cfg, open(os.path.join(a.pub, f'kit_{slug}.json'), 'w'), ensure_ascii=False, indent=1)
 print(f'OK public/kit_{slug}.json: {N} fotogrammi ({DUR}s), riavvolgimento {rs}-{rt}s, titolo {T["title"][0]}s, HUD fino a {T["hud"][3]}s')
 print(f'   POPMAX {POPMAX:g}, TICKS {TICKS}, tok_exclude {tok_ex}')
