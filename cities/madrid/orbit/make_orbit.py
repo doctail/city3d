@@ -11,12 +11,14 @@ CP = [[860, -900, 20], [1085, -880, 0], [1150, -700, -90], [1200, -550, -130], [
       [1860, 40, -30], [1880, 250, 300], [1900, 500, 600], [1940, 570, 700], [1960, 650, 650], [2000, 700, 700], [2026, 800, 900]]
 # quota (m) che cresce con la citta'
 AP = [[860, 370], [929, 450], [1031, 540], [1085, 600], [1150, 700], [1200, 900], [1480, 1000], [1625, 1200], [1700, 1600], [1860, 1700], [1900, 2300], [1940, 2500], [1960, 2700], [2026, 2900]]
-DUR = 600
+DUR = 660
 OVR = {'camera': 'orbit_high', 'duration': DUR, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'c_path': CP, 'alt_path': AP,
-       'alt_pull': True, 'd_keys': [[0, 1.0], [10, 1.0], [20, 0.55], [28, 1.6], [34, 0.55], [42, 1.6], [50, 0.55], [60, 1.4], [72, 1.0], [272, 1.0], [279, 0.78], [286, 1.0], [600, 1.0]], 'spin': {'until_t': 240, 'deg_s': 2.8, 'ramp': 12}, 'terrain_z': True, 'dem': True, 'early': {'until_t': DUR, 'deg_s': 0.9, 'pan': 0.8, 'pull': 0.2}}}
+       'alt_pull': True, 'd_keys': [[0, 1.0], [10, 1.0], [20, 0.55], [28, 1.6], [34, 0.55], [42, 1.6], [50, 0.55], [60, 1.4], [72, 1.0], [272, 1.0], [279, 0.78], [286, 1.0], [660, 1.0]], 'spin': {'until_t': 240, 'deg_s': 2.8, 'ramp': 12}, 'terrain_z': True, 'dem': True, 'early': {'until_t': DUR, 'deg_s': 0.9, 'pan': 0.8, 'pull': 0.2}}}
 st = json.load(open('cities/madrid/story.json'))
 st['regia'].update(OVR)
 for k in ('drone', 'max_duration', 'lens'): st['regia'].pop(k, None)
+from kit.geo import apply_preset
+st = apply_preset(st)
 st['regia']['rmax'] = 40.0
 st['regia']['early'] = {'until_year': 1520, 'hold_scale': 0.75, 'hold_min': 3.8}   # secoli antichi: schede piu' brevi (il borgo cambia poco)
 S, C = st['regia']['soste'], st['montaggio']['cards']
@@ -50,26 +52,32 @@ sosta(1953.5, y0=1958.0, y1=1958.0, target='Torre de Madrid', lm_y0=1954.0, lm_y
 sosta(2006.8, y0=2009.6, y1=2009.6, target='Cuatro Torres: Torre Emperador', lm_y0=2004.0, lm_y1=2009.9, dur=12.0, shot='wide')
 sosta(1871.0, target=area(40.4225, -3.6950, 1200))
 # --- schede: bersaglio (e zoom con crescita per i monumenti)
-card('Mayrit rises on the ridge', MAYRIT); card('The Caliphate of Córdoba', MAYRIT); card('The caliphate breaks apart', MAYRIT)
-card('Madrid passes to Castile', MAYRIT); card('A suburb beyond the wall', VILLA); card('A wall still unfinished', VILLA)
-card('A wall for the suburbs', ARRAB); card('The Cortes meet in Madrid', VILLA); card('A foreign lord', VILLA); card('A royal mint', ARRAB); card('A town of 5,000', ARRAB); card('The Comuneros rise', ARRAB)
-card('The court settles in Madrid', ALC); card('A wall for taxes and health', ARRAB); card('Puente de Segovia', 'Puente de Segovia', (1582.0, 1584.0), shot='wide', hold_s=12.0, orbit_d=330.0, orbit_el=17.0, orbit_az=262.0)
+card('Mayrit rises on the ridge', MAYRIT); card('The Caliphate of Córdoba', MAYRIT); 
+card('Madrid passes to Castile', MAYRIT); card('A suburb beyond the wall', VILLA); 
+card('A wall for the suburbs', ARRAB); card('The Cortes meet in Madrid', VILLA); card('A foreign lord', VILLA); card('A town of 5,000', ARRAB); card('The Comuneros rise', ARRAB)
+card('The court settles in Madrid', ALC); card('Puente de Segovia', 'Puente de Segovia', (1582.0, 1584.0), shot='wide', hold_s=12.0, orbit_d=330.0, orbit_el=17.0, orbit_az=262.0)
 card('Nearly 100,000 people', ARRAB); card('The court leaves for Valladolid', ALC); card('Plaza Mayor is finished', PM); card("Philip IV's wall", area(40.4190, -3.7000, 1100))
 card('Fire in the Plaza Mayor', PM); card('The Buen Retiro', area(40.4155, -3.6945, 500)); card('The Bourbons arrive', ALC); card('Puente de Toledo', 'Puente de Toledo', (1719.0, 1732.0), shot='wide', hold_s=12.0, orbit_d=330.0, orbit_el=17.0, orbit_az=205.0)
 card('The Alcázar burns', ALC, y=1735.0); card('A new palace', ALC); card('The Royal Palace is done', ALC); card('The Esquilache riots', SOL)
-card('The Puerta de Alcalá', area(40.4200, -3.6887, 250)); card('A building by Villanueva', area(40.41382, -3.69222, 250)); card('The Plaza Mayor burns again', PM)
-card('The Second of May', SOL); card('The French are driven out', SOL); card('The Prado opens', area(40.41382, -3.69222, 250)); card('Convents are confiscated', area(40.4160, -3.7040, 700))
+card('The Puerta de Alcalá', area(40.4200, -3.6887, 250)); 
+card('The Second of May', SOL); card('The French are driven out', SOL); card('The Prado opens', area(40.41382, -3.69222, 250)); 
 card('The Teatro Real opens', 'Teatro Real', (1818.31, 1850.88)); card('The first railway station', 'Atocha Station', (1850.5, 1851.11), orbit_d=420.0, orbit_el=24.0, orbit_az=140.0)
 card('Water from the Lozoya', area(40.4240, -3.7065, 500)); card('The Ensanche plan', area(40.4225, -3.6950, 1200)); card('Puerta del Sol rebuilt', SOL); card('Walls down, Retiro open', RET)
-card('The first trams', SOL); card("Almudena's first stone", area(40.41569, -3.71436, 200)); card('Atocha is rebuilt', 'Atocha Iron Shed', (1891.0, 1892.0), orbit_d=400.0, orbit_el=27.0, orbit_az=140.0)
+card("Almudena's first stone", area(40.41569, -3.71436, 200)); card('Atocha is rebuilt', 'Atocha Iron Shed', (1891.0, 1892.0), orbit_d=400.0, orbit_el=27.0, orbit_az=140.0)
 card('Over half a million', area(40.4230, -3.6950, 1600)); card('The Gran Vía begins', area(40.4195, -3.7010, 420)); card('The Metropolis Building', 'Metropolis Building', (1907.0, 1911.5), shot='close')
-card('Cibeles Palace opens', 'Cibeles Palace', (1907.0, 1919.2), orbit_d=330.0, orbit_el=22.0, orbit_az=262.0); card('The first Metro line', SOL); card('The Gran Vía is complete', area(40.4205, -3.7060, 420))
+card('Cibeles Palace opens', 'Cibeles Palace', (1907.0, 1919.2), orbit_d=330.0, orbit_el=22.0, orbit_az=262.0); card('The first Metro line', SOL); 
 card('The Second Republic', SOL); card('The coup fails in Madrid', FRONT); card('The first air raid', SOL); card('The siege begins', FRONT); card('Madrid falls', SOL)
 card('The Bernabéu opens', 'Santiago Bernabéu Stadium', (1945.45, 1947.95)); card('A much bigger city', area(40.4300, -3.6900, 3000)); card('Edificio España', 'Edificio España', (1948.0, 1953.8))
 card('The Torre de Madrid', area(40.42447, -3.71238, 300)); card('The M-30 ring road', area(40.4230, -3.6650, 3000)); card('Franco dies', SOL); card('A new constitution', SOL)
 card("Atocha's new terminal", area(40.40608, -3.6905, 300)); card('Almudena is consecrated', 'Almudena Cathedral', (1950.0, 1993.45), orbit_d=380.0, orbit_el=27.0, orbit_az=300.0); card('The Teatro Real reborn', area(40.41823, -3.71054, 250))
-card('March 11, 2004', area(40.40608, -3.6905, 400)); card('The towers rise', area(40.4745, -3.6875, 500)); card("Spain's tallest tower", area(40.4745, -3.6875, 500))
-card('A hub under Sol', SOL); card('The M-30 goes underground', area(40.4000, -3.7150, 1500)); card('A city of 3.4 million', area(40.4230, -3.6950, 4000))
+card('March 11, 2004', area(40.40608, -3.6905, 400)); card("Spain's tallest tower", area(40.4745, -3.6875, 500))
+card('The M-30 goes underground', area(40.4000, -3.7150, 1500)); card('A city of 3.4 million', area(40.4230, -3.6950, 4000))
+card('A ridge above a small river', MAYRIT); card('Named for water', MAYRIT); card('The Virgin in the wall', area(40.4155, -3.7140, 250)); card("Why locals are 'cats'", VILLA)
+card('Isidore the farmer', VILLA); card('A bear for a symbol', VILLA); card('The woman on the roof', area(40.4196, -3.6975, 250)); card('Cervantes is buried here', area(40.4139, -3.6975, 250))
+card('A farmer becomes a saint', PM); card('Las Meninas', ALC); card('The oldest restaurant', PM); card('Saving a masterpiece', ALC); card('The trail of the Rastro', area(40.4090, -3.7075, 350))
+card("'From Madrid to heaven'", ARRAB); card('Goya paints a picnic', area(40.4110, -3.7180, 700)); card('The Third of May', SOL); card('Chotis in the meadow', area(40.4020, -3.7170, 500))
+card('Churros past midnight', area(40.4169, -3.7069, 200)); card('A mouse with an address', area(40.4175, -3.7068, 200)); card('Twelve grapes at midnight', SOL)
+card('Real Madrid is born', area(40.4200, -3.6800, 700)); card('And Atlético', area(40.4150, -3.6800, 900)); card("'They shall not pass'", SOL); card('La Movida', area(40.4265, -3.7040, 450)); card('Two fountains, two clubs', area(40.4173, -3.6932, 350))
 # anno sempre crescente: una sosta finisce prima della voce successiva
 ys = sorted([float(c['y']) for c in C] + [float(s['y0']) for s in S])
 for s in S:   # la sosta viene PRIMA delle schede con lo stesso anno: y1 non supera mai l'anno della voce seguente
@@ -79,7 +87,7 @@ for s in S:   # la sosta viene PRIMA delle schede con lo stesso anno: y1 non sup
 dd = sys.argv[1] if len(sys.argv) > 1 else 'data_madrid'
 od = sys.argv[2] if len(sys.argv) > 2 else 'cities/madrid/orbit/long'
 os.makedirs(od, exist_ok=True)
-RK.run(st, data_dir=dd, out_dir=od, regia_dir=od, write=True, quiet=True)
+RK.run(st, data_dir=dd, out_dir=od, regia_dir=od, write=True, quiet=False)
 p = os.path.join(od, 'schedule_madrid.json')
 s = json.load(open(p))
 # margine di crescita +25% (le parti hanno una durata propria di crescita); le altre tre torri crescono insieme alla Emperador

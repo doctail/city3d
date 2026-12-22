@@ -19,7 +19,16 @@ t = tifffile.imread(tif).astype(np.float64); ny, nx = t.shape
 xs = np.arange(-HALF, HALF + 1, CELL); GX, GY = np.meshgrid(xs, xs)
 S = nd.map_coordinates(t, [(41.0 - (LA0 + GY / KY)) * (ny - 1), ((LO0 + GX / KX) + 4.0) * (nx - 1)], order=1)
 G = nd.gaussian_filter(nd.grey_opening(S, size=(3, 3)), 1.3)
-L = unary_union([(Polygon(r['ext'], r.get('holes', [])) if isinstance(r, dict) else Polygon(r)).buffer(0) for r in json.load(open(f'{D_}/land.json'))])
+land = json.load(open(f'{D_}/land.json'))
+# laghetti (Casa de Campo) lontani dal fiume: come "acqua" stavano a quota zero in fondo a una buca di 40 m. Si tolgono dai buchi di terra,
+# si spiana il loro letto alla quota della riva piu' bassa e context.py li ridipinge sopra (cities/madrid/ponds.json).
+PONDS = [Polygon(p) for p in json.load(open('cities/madrid/ponds.json'))]
+for r in land:
+    r['holes'] = [h for h in r.get('holes', []) if not any(Polygon(h).intersection(q).area > 0.5 * q.area for q in PONDS)]
+js = json.dumps(land, separators=(',', ':'))
+open(f'{D_}/land.json', 'w').write(js)
+with open('data_madrid_src/land.json.gz', 'wb') as f: f.write(gzip.compress(js.encode(), 9, mtime=0))
+L = unary_union([(Polygon(r['ext'], r.get('holes', [])) if isinstance(r, dict) else Polygon(r)).buffer(0) for r in land])
 water = ~contains_xy(L, GX, GY)
 sea = float(np.median(S[water & (np.hypot(GX, GY) < 3500)]))   # livello del Manzanares in citta'
 wet = nd.binary_dilation(water, iterations=1)
@@ -41,6 +50,13 @@ for n in sorted(names):
     d_ = nd.distance_transform_edt(~core) * CELL
     w = np.clip(1 - d_ / 60.0, 0, 1) * tp   # sull'acqua resta zero
     D = D * (1 - w) + v * w
+for q in PONDS:
+    core = contains_xy(q.buffer(35), GX, GY); rim = contains_xy(q.buffer(75).difference(q.buffer(35)), GX, GY)
+    v = float(np.percentile(D[rim], 10))
+    d_ = nd.distance_transform_edt(~core) * CELL
+    w = np.clip(1 - d_ / 180.0, 0, 1) * tp
+    D = D * (1 - w) + v * w
+    print(f'  laghetto a quota {v:.1f} m')
 np.savez_compressed(f'{D_}/dem.npz', D=D.astype(np.float32), x0=float(xs[0]), y0=float(xs[0]), cell=CELL)
 raw = open(f'{D_}/dem.npz', 'rb').read()
 with open('data_madrid_src/dem.npz.gz', 'wb') as f: f.write(gzip.compress(raw, 9, mtime=0))

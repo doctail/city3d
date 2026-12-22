@@ -14,7 +14,8 @@ D = sys.argv[1] if len(sys.argv) > 1 else 'data_madrid'
 rnd = random.Random(1561)
 land = json.load(open(f'{D}/land.json'))
 L = unary_union([(Polygon(r['ext'], r.get('holes', [])) if isinstance(r, dict) else Polygon(r)).buffer(0) for r in land])
-W = box(-6000, -6000, 6000, 9000).difference(L)   # acqua
+PONDS = [Polygon(p) for p in json.load(open('cities/madrid/ponds.json'))]   # laghetti spianati da dem.py, dipinti qui
+W = box(-6000, -6000, 6000, 9000).difference(L).union(unary_union(PONDS))   # acqua
 WP = prep(W.buffer(3))
 # edifici veri (catasto, predecessori, monumenti): anno in cui occupano il posto
 occ, yrs = [], []
@@ -234,6 +235,9 @@ for lo_, col_ in ((0.15, '#94884e'), (0.27, '#7f6b41')):
                     for _ in range(int(q.area // 1100)):
                         x, y = q.bounds[0] + rnd.random() * (q.bounds[2] - q.bounds[0]), q.bounds[1] + rnd.random() * (q.bounds[3] - q.bounds[1])
                         if q.contains(Point(x, y)): tree(x, y, 800, 2100, rnd.choice(['#566b2c', '#68732f', '#4d6129']), rnd.uniform(1.8, 3.4))
+for q in PONDS:   # sponda di sabbia e specchio d'acqua (il lago della Casa de Campo nasce nel Cinquecento)
+    for col_, g_, z_ in (('#b9a77c', q.buffer(9).simplify(4), 1.35), ('#47656f', q.simplify(3), 1.6)):
+        items.append(['q', col_, 1560, 2100, z_, ring(g_)])
 js = json.dumps(items, separators=(',', ':'))
 open(f'{D}/context.json', 'w').write(js)
 with open('data_madrid_src/context.json.gz', 'wb') as f: f.write(gzip.compress(js.encode(), 9, mtime=0))
