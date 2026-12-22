@@ -219,5 +219,9 @@
  ],
  "fire_follow_lm": {
   "Alcázar fire": "Alcázar of Madrid"
- }
+ },
+ "fire_soft": [
+  "Alcázar fire"
+ ],
+ "dem_edge_len": 30.0
 }

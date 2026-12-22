@@ -915,6 +915,37 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                     for f_ in bmm_.faces: f_.smooth = True
                     o_ = obj(f'bz_smoke_{k_}_{j_}', bmm_, bz_smokes[j_]); VIS.append((o_, 'window', (t0_ + 0.002, y1_ + 0.3)))
             log('incendio v2', fi_.get('name'), len(dead_), 'edifici bruciati'); continue
+        if fi_.get('name') in (CITY.get('fire_soft') or []):   # opt-in (Madrid): fiamme piccole in tre colori, terra annerita, fumo a sbuffi
+            _M = __import__('mathutils')
+            char_ = mat('fs_char', (0.045, 0.032, 0.025), 1.0, haze=False)
+            cols_ = [emat('fs_red', (0.75, 0.09, 0.01), 2.0), emat('fs_or', (1.0, 0.32, 0.03), 2.6), emat('fs_ye', (1.0, 0.68, 0.12), 3.0)]
+            bm_ = bmesh.new()
+            bm_.faces.new([bm_.verts.new((x, y, 0.9)) for x, y in list(pg.buffer(-22).exterior.coords)[:-1]])
+            o_ = obj(f'fs_ground_{int(y0_)}', bm_, char_); VIS.append((o_, 'window', (y0_ - 0.0004, y1_ + 0.15)))
+            x0_, yy0_, x1_, yy1_ = pg.bounds; mx_, my_ = (x1_ - x0_) * 0.22, (yy1_ - yy0_) * 0.22
+            spots_ = [(frnd.uniform(x0_ + mx_, x1_ - mx_), frnd.uniform(yy0_ + my_, yy1_ - my_)) for _ in range(46)]
+            for j_, (nk_, r0_, h0_, h1_) in enumerate(((3, 5.2, 16, 40), (3, 3.6, 14, 32), (2, 2.1, 10, 22))):
+                bm_ = bmesh.new()
+                for px, py in spots_:
+                    for _ in range(nk_):
+                        h_ = frnd.uniform(h0_, h1_); r_ = r0_ * frnd.uniform(0.6, 1.3); lean_ = frnd.uniform(-0.25, 0.25)
+                        M_ = _M.Matrix.Translation((px + frnd.uniform(-6, 6), py + frnd.uniform(-6, 6), 6 + j_ * 1.5 + h_ / 2)) @ _M.Matrix.Rotation(lean_, 4, 'Y')
+                        bmesh.ops.create_cone(bm_, cap_ends=True, segments=5, radius1=r_, radius2=0.1, depth=h_, matrix=M_)
+                o_ = obj(f'fs_flames{j_}_{int(y0_)}', bm_, cols_[j_]); VIS.append((o_, 'window', (y0_, y1_ + 0.125)))
+            for j_, (col_, al_, z0_) in enumerate((('#4b4541', 0.55, 30), ('#8d857d', 0.45, 75), ('#bdb6ad', 0.3, 125))):
+                sm_ = mat(f'fs_smoke{j_}', srgb(col_), 1.0); sm_.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = al_
+                try: sm_.surface_render_method = 'BLENDED'
+                except Exception: pass
+                bm_ = bmesh.new()
+                for _ in range(34):
+                    z_ = z0_ + frnd.uniform(0, 45); px, py = frnd.choice(spots_)
+                    M_ = _M.Matrix.Translation((px + z_ * 0.42 + frnd.uniform(-10, 10), py + frnd.uniform(-12, 12), z_))
+                    bmesh.ops.create_icosphere(bm_, subdivisions=2, radius=frnd.uniform(4, 7) + j_ * 2.5, matrix=M_)
+                for f_ in bm_.faces: f_.smooth = True
+                o_ = obj(f'fs_smoke{j_}_{int(y0_)}', bm_, sm_); VIS.append((o_, 'window', (y0_ + 0.004, y1_ + 0.25)))
+            _fl = (CITY.get('fire_follow_lm') or {}).get(fi_.get('name'))
+            if _fl: FIRE_LM.update({v_[0].name: _fl for v_ in VIS[_nv0:]})
+            continue
         bm_ = bmesh.new()
         try: bm_.faces.new([bm_.verts.new((x, y, 0.6)) for x, y in list(pg.exterior.coords)[:-1]])
         except ValueError: pass
@@ -1339,6 +1370,47 @@ if LM:
                 if k_ == i_: bmesh.ops.create_cube(bm_, size=ST.get('bulb_size', 0.9), matrix=__import__('mathutils').Matrix.Translation((x_, y_, z_)))
             o_ = obj(f'bulbs{i_}', bm_, _lmats[i_]); VIS.append((o_, 'appear', LM.get('lights_year', 1843)))
     json.dump(LM.get('labels', []), open(f'{OUT}/labels.json', 'w'))
+# contesto (DATA/context.json, opt-in: solo se il file esiste; Madrid: cities/madrid/context.py): campi, alberi, casali, cantieri.
+# Un oggetto per (colore, anno, fine, monumento seguito); il rilievo sotto li alza vertice per vertice come il resto del suolo.
+if os.path.exists(f'{DATA}/context.json'):
+    _cg = {}
+    for it_ in json.load(open(f'{DATA}/context.json')):
+        fol_ = it_.pop()['f'] if isinstance(it_[-1], dict) else None
+        _cg.setdefault((it_[1], it_[2] if fol_ else math.floor(it_[2] / 5) * 5, it_[3] if fol_ else math.ceil(it_[3] / 5) * 5, fol_), []).append(it_)
+    _bi = bmesh.new(); bmesh.ops.create_icosphere(_bi, subdivisions=1, radius=1.0); _bi.verts.ensure_lookup_table()
+    _iv = [tuple(v_.co) for v_ in _bi.verts]; _if = [[v_.index for v_ in f_.verts] for f_ in _bi.faces]; _bi.free()
+    _cm = {}
+    for n_, ((col_, y_, d_, fol_), its_) in enumerate(sorted(_cg.items(), key=str)):
+        V_, F_ = [], []
+        def face_(pts_):
+            k_ = len(V_); V_.extend(pts_); F_.append(list(range(k_, k_ + len(pts_))))
+        for it_ in its_:
+            kd_ = it_[0]
+            if kd_ == 'q':
+                r_ = it_[5]
+                if sum((r_[i][0] - r_[i - 1][0]) * (r_[i][1] + r_[i - 1][1]) for i in range(len(r_))) > 0: r_ = r_[::-1]
+                face_([(x_, y2_, it_[4]) for x_, y2_ in r_])
+            elif kd_ == 'b':
+                z0_, z1_, r_ = it_[4], it_[5], it_[6]
+                if sum((r_[i][0] - r_[i - 1][0]) * (r_[i][1] + r_[i - 1][1]) for i in range(len(r_))) > 0: r_ = r_[::-1]
+                face_([(x_, y2_, z1_) for x_, y2_ in r_])
+                for i in range(len(r_)):
+                    a_, b_ = r_[i - 1], r_[i]; face_([(*a_, z0_), (*b_, z0_), (*b_, z1_), (*a_, z1_)])
+            elif kd_ == 'r':
+                z_, h_, (p0, p1, p2, p3) = it_[4], it_[5], it_[6]
+                m0 = ((p0[0] + p3[0]) / 2, (p0[1] + p3[1]) / 2, z_ + h_); m1 = ((p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2, z_ + h_)
+                q0, q1, q2, q3 = [(*p_, z_) for p_ in (p0, p1, p2, p3)]
+                face_([q0, q1, m1, m0]); face_([q2, q3, m0, m1]); face_([q1, q2, m1]); face_([q3, q0, m0])
+            else:
+                x_, y2_, rr_, hh_ = it_[4:8]; k_ = len(V_)
+                V_.extend((x_ + vx * rr_, y2_ + vy * rr_, hh_ * 0.55 + vz * hh_ * 0.45) for vx, vy, vz in _iv)
+                F_.extend([k_ + i for i in f_] for f_ in _if)
+        me_ = bpy.data.meshes.new(f'ctx_{n_}'); me_.from_pydata(V_, [], F_); me_.update()
+        if col_ not in _cm: _cm[col_] = mat(f'ctx_{col_}', srgb(col_), 0.95)
+        me_.materials.append(_cm[col_]); o_ = bpy.data.objects.new(f'ctx_{n_}', me_); sc.collection.objects.link(o_)
+        VIS.append((o_, 'window', (y_, d_)))
+        if fol_: FIRE_LM[o_.name] = fol_
+    log('contesto:', len(_cg), 'oggetti')
 # ---------- rilievo (DATA/dem.npz: D = spostamento verticale in metri, griglia x0, y0, cell) ----------
 # Dopo la costruzione: il suolo (terra, strade, parchi...) sale vertice per vertice di D(x, y). L'acqua resta piatta (il DEM
 # e' gia' a zero vicino a ogni acqua). Edifici: gia' alzati rigidi alla costruzione (blocco "edifici"). Monumenti: rigidi
@@ -1724,6 +1796,7 @@ def _prune_dead(frames, rm_veg=False, rm_parks=False, only_ab=False):
         dead = (not vis) and not only_ab
         if o_.name.startswith('veg_') and rm_veg: dead = True
         if o_.name.startswith('parks_') and rm_parks: dead = True
+        if o_.name in FIRE_LM: dead = False   # opt-in: segue l'anno del monumento, non quello della citta'
         if dead: rm_o.append(o_)
         else: keepv.append((o_, kind, thr))
     VIS = keepv

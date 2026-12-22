@@ -90,7 +90,7 @@ for t0, t1, y0, y1, cap in s['soste']:   # incendio dell'Alcazar: mentre le fiam
     if cap.startswith('The Alcázar burns'): s['lm_year'] += [[round(t0, 2), round(t0 + 5.0, 2), 'Alcázar of Madrid', 1734.99, 1735.01], [round(t0 + 5.01, 2), round(t0 + 7.0, 2), 'Alcázar of Madrid', 1735.02, 1736.6]]   # 5 s di fiamme, poi rudere
 for t0, t1, n in s['zoom_t']:   # Atocha 1892 e Cibeles: crescita finita presto, per vederli completi da vicino
     for w in s['lm_year']:
-        if w[2] == n and n in ('Atocha Iron Shed', 'Cibeles Palace'): w[0], w[1] = round(t0 + 1.0, 2), round(t0 + 4.5, 2)
+        if w[2] == n and n in ('Atocha Iron Shed', 'Cibeles Palace', 'Almudena Cathedral'): w[0], w[1] = round(t0 + 1.0, 2), round(t0 + 4.5, 2)
         if w[2] == n and n == 'Atocha Station': w[0], w[1], w[4] = round(t0 + 0.5, 2), round(t0 + 3.5, 2), 1856.0
 for t0, t1, n in s['zoom_t']:   # 1892: la stazione bassa del 1851 sparisce mentre sale la tettoia di ferro
     if n == 'Atocha Iron Shed': s['lm_year'].append([round(t0 + 1.0, 2), round(t0 + 2.0, 2), 'Atocha Station', 1892.0, 1893.0])
