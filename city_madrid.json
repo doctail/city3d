@@ -116,8 +116,8 @@
   "rail": "#8a8378",
   "bridge_deck": "#b9b2a4",
   "bridge_side": "#a39d92",
-  "smoke": "#3a3532",
-  "smoke_alpha": 0.85,
+  "smoke": "#8a837c",
+  "smoke_alpha": 0.55,
   "flood_water": "#946d3c",
   "water": "#3d8fb0",
   "water2": "#5aa6c4",
@@ -216,5 +216,8 @@
    7200,
    10
   ]
- ]
+ ],
+ "fire_follow_lm": {
+  "Alcázar fire": "Alcázar of Madrid"
+ }
 }

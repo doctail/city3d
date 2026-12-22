@@ -43,7 +43,7 @@ sosta(860.0, target=MAYRIT, dur=6.0)
 sosta(1561.0, target=ALC)
 sosta(1085.0, target=MAYRIT)
 sosta(1617.0, target=PM, dur=9.0, orbit_d=420.0, orbit_el=42.0)
-sosta(1734.9, target=ALC, dur=9.0, orbit_d=520.0, orbit_el=34.0)
+sosta(1734.9, y0=1735.0, y1=1735.0, target=ALC, dur=11.0, orbit_d=430.0, orbit_el=34.0)   # anno dentro la finestra dell'incendio (1734.98-1735.02)
 sosta(1750.0, y0=1755.3, y1=1755.3, target='Royal Palace', lm_y0=1738.0, lm_y1=1755.0, dur=14.0, orbit_d=400.0, orbit_el=36.0, orbit_az=180.0)
 sosta(1817.0, y0=1820.0, y1=1820.0, target='Museo del Prado', lm_y0=1785.0, lm_y1=1819.85, dur=11.0)
 sosta(1953.5, y0=1958.0, y1=1958.0, target='Torre de Madrid', lm_y0=1954.0, lm_y1=1957.79, dur=11.0)
@@ -56,14 +56,14 @@ card('A wall for the suburbs', ARRAB); card('The Cortes meet in Madrid', VILLA);
 card('The court settles in Madrid', ALC); card('A wall for taxes and health', ARRAB); card('Puente de Segovia', 'Puente de Segovia', (1582.0, 1584.0), shot='wide', hold_s=12.0, orbit_d=330.0, orbit_el=17.0, orbit_az=262.0)
 card('Nearly 100,000 people', ARRAB); card('The court leaves for Valladolid', ALC); card('Plaza Mayor is finished', PM); card("Philip IV's wall", area(40.4190, -3.7000, 1100))
 card('Fire in the Plaza Mayor', PM); card('The Buen Retiro', area(40.4155, -3.6945, 500)); card('The Bourbons arrive', ALC); card('Puente de Toledo', 'Puente de Toledo', (1719.0, 1732.0), shot='wide', hold_s=12.0, orbit_d=330.0, orbit_el=17.0, orbit_az=205.0)
-card('The Alcázar burns', ALC); card('A new palace', ALC); card('The Royal Palace is done', ALC); card('The Esquilache riots', SOL)
+card('The Alcázar burns', ALC, y=1735.0); card('A new palace', ALC); card('The Royal Palace is done', ALC); card('The Esquilache riots', SOL)
 card('The Puerta de Alcalá', area(40.4200, -3.6887, 250)); card('A building by Villanueva', area(40.41382, -3.69222, 250)); card('The Plaza Mayor burns again', PM)
 card('The Second of May', SOL); card('The French are driven out', SOL); card('The Prado opens', area(40.41382, -3.69222, 250)); card('Convents are confiscated', area(40.4160, -3.7040, 700))
 card('The Teatro Real opens', 'Teatro Real', (1818.31, 1850.88)); card('The first railway station', 'Atocha Station', (1850.5, 1851.11), orbit_d=420.0, orbit_el=24.0, orbit_az=140.0)
 card('Water from the Lozoya', area(40.4240, -3.7065, 500)); card('The Ensanche plan', area(40.4225, -3.6950, 1200)); card('Puerta del Sol rebuilt', SOL); card('Walls down, Retiro open', RET)
-card('The first trams', SOL); card("Almudena's first stone", area(40.41569, -3.71436, 200)); card('Atocha is rebuilt', area(40.40608, -3.6905, 300))
+card('The first trams', SOL); card("Almudena's first stone", area(40.41569, -3.71436, 200)); card('Atocha is rebuilt', 'Atocha Iron Shed', (1891.0, 1892.0), orbit_d=400.0, orbit_el=27.0, orbit_az=140.0)
 card('Over half a million', area(40.4230, -3.6950, 1600)); card('The Gran Vía begins', area(40.4195, -3.7010, 420)); card('The Metropolis Building', 'Metropolis Building', (1907.0, 1911.5), shot='close')
-card('Cibeles Palace opens', 'Cibeles Palace', (1907.0, 1919.2)); card('The first Metro line', SOL); card('The Gran Vía is complete', area(40.4205, -3.7060, 420))
+card('Cibeles Palace opens', 'Cibeles Palace', (1907.0, 1919.2), orbit_d=330.0, orbit_el=22.0, orbit_az=262.0); card('The first Metro line', SOL); card('The Gran Vía is complete', area(40.4205, -3.7060, 420))
 card('The Second Republic', SOL); card('The coup fails in Madrid', FRONT); card('The first air raid', SOL); card('The siege begins', FRONT); card('Madrid falls', SOL)
 card('The Bernabéu opens', 'Santiago Bernabéu Stadium', (1945.45, 1947.95)); card('A much bigger city', area(40.4300, -3.6900, 3000)); card('Edificio España', 'Edificio España', (1948.0, 1953.8))
 card('The Torre de Madrid', area(40.42447, -3.71238, 300)); card('The M-30 ring road', area(40.4230, -3.6650, 3000)); card('Franco dies', SOL); card('A new constitution', SOL)
@@ -86,6 +86,14 @@ s = json.load(open(p))
 s['lm_year'] = [[a, b, n, y0, round(y1 + 0.25 * (y1 - y0), 3)] for a, b, n, y0, y1 in s['lm_year']]
 s['lm_year'] += [[a, b, m, y0, y1] for a, b, n, y0, y1 in s['lm_year'] if n == 'Cuatro Torres: Torre Emperador' for m in ('Cuatro Torres: Torre de Cristal', 'Cuatro Torres: Torre Cepsa', 'Cuatro Torres: Torre PwC')]
 s['lm_wait'] = True
+for t0, t1, y0, y1, cap in s['soste']:   # incendio dell'Alcazar: mentre le fiamme bruciano il castello crolla dall'alto e resta rudere (le parti hanno d fra 1734.98 e 1738)
+    if cap.startswith('The Alcázar burns'): s['lm_year'] += [[round(t0, 2), round(t0 + 5.0, 2), 'Alcázar of Madrid', 1734.99, 1735.01], [round(t0 + 5.01, 2), round(t0 + 7.0, 2), 'Alcázar of Madrid', 1735.02, 1736.6]]   # 5 s di fiamme, poi rudere
+for t0, t1, n in s['zoom_t']:   # Atocha 1892 e Cibeles: crescita finita presto, per vederli completi da vicino
+    for w in s['lm_year']:
+        if w[2] == n and n in ('Atocha Iron Shed', 'Cibeles Palace'): w[0], w[1] = round(t0 + 1.0, 2), round(t0 + 4.5, 2)
+        if w[2] == n and n == 'Atocha Station': w[0], w[1], w[4] = round(t0 + 0.5, 2), round(t0 + 3.5, 2), 1856.0
+for t0, t1, n in s['zoom_t']:   # 1892: la stazione bassa del 1851 sparisce mentre sale la tettoia di ferro
+    if n == 'Atocha Iron Shed': s['lm_year'].append([round(t0 + 1.0, 2), round(t0 + 2.0, 2), 'Atocha Station', 1892.0, 1893.0])
 s['qa_targets'] = {c['title']: c.get('target') for c in C}   # per qa_regia.py
 json.dump(s, open(p, 'w'))
 os.replace(p, os.path.join(od, 'schedule_long.json'))

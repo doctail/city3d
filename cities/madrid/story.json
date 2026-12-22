@@ -12,6 +12,8 @@
   "title": "EVOLUTION OF MADRID | 3D City Timelapse (860-NOW) | No AI",
   "data_source": "custom",
   "data_dir": "data_madrid",
+  "style": {"smoke": "#8a837c", "smoke_alpha": 0.55},
+  "city_overrides": {"fire_follow_lm": {"Alcázar fire": "Alcázar of Madrid"}},
   "style_preset": "mediterranean",
   "population": [
    [
@@ -1594,28 +1596,7 @@
   {"name": "Museo del Prado", "kind": "madrid_prado", "at": [40.41382, -3.69222], "footprint": "auto", "params": {"h": 17}, "phases": [{"y": 1785.0, "y1": 1819.85}], "label": true, "src": ["S16"], "conf": "medium", "note": "[Certain] designed in 1785 by Juan de Villanueva, opened in November 1819 (S16). [Guessing] building start taken as the design year 1785; height 17 m, hip roof and colour are approximations; footprint from the cadastre (9,773 m2)."},
   {"name": "Almudena Cathedral", "kind": "cathedral", "at": [40.41569, -3.71436], "footprint": "none", "params": {"l": 104, "w": 62, "ang": -90, "nave_w": 28, "nave_h": 34, "aisle_h": 22, "facade_towers": 2, "tower_h": 52, "tower_top": "pyramid", "crossing": "dome", "c": "#eee8da", "roof_c": "#7b7f84", "dome_c": "#6e7377", "facade_proud": 0.7}, "phases": [{"y": 1883.26, "y1": 1911.0, "groups": ["found"]}, {"y": 1950.0, "y1": 1993.45, "groups": ["apse", "transept", "nave", "roof", "crossing", "facade", "towers", "spire"]}], "label": true, "src": ["S19", "S18"], "conf": "medium", "note": "[Certain] first stone 4 April 1883, crypt open in 1911, works practically abandoned until 1950, consecrated 15 June 1993 (S19); main facade faces the Royal Palace (S19). [Guessing] heights and the facade orientation (default axis, not verified in a render); footprint from the cadastre (8,303 m2)."},
   {"name": "Teatro Real", "kind": "madrid_opera", "at": [40.41823, -3.71054], "footprint": "auto", "params": {"h": 22}, "phases": [{"y": 1818.31, "y1": 1850.88}], "label": true, "src": ["S37"], "conf": "medium", "note": "[Certain] groundbreaking 23 April 1818, opened 19 November 1850 (S37). [Guessing] height and roof are approximations; footprint from the cadastre (5,938 m2)."},
-  {
-   "name": "Cibeles Palace",
-   "kind": "palace_courtyard",
-   "at": [
-    40.41877,
-    -3.69183
-   ],
-   "footprint": "auto",
-   "params": {"wing_w": 24, "h": 30, "corner_towers": true, "c": "white", "roof_c": "lead"},
-   "phases": [
-    {
-     "y": 1907.0,
-     "y1": 1919.2
-    }
-   ],
-   "label": true,
-   "src": [
-    "S20"
-   ],
-   "conf": "medium",
-   "note": "[Certain] first stone 1907, opened 14 March 1919 (S20). [Guessing] heights and wing width; footprint from the cadastre (11,768 m2)."
-  },
+  {"name": "Cibeles Palace", "kind": "madrid_cibeles", "at": [40.41877, -3.69183], "footprint": "auto", "params": {"h": 24}, "phases": [{"y": 1907.0, "y1": 1919.2}], "label": true, "src": ["S20"], "conf": "medium", "note": "[Certain] first stone 1907, opened 14 March 1919 (S20). [Guessing] heights and wing width; footprint from the cadastre (11,768 m2)."},
   {
    "name": "Metropolis Building",
    "kind": "generic_footprint",
@@ -1638,7 +1619,7 @@
    "conf": "medium",
    "note": "[Certain] designed in 1907 and inaugurated in 1911 (S23). [Guessing] 1911.5 as the opening time within the year; height 30 m and the dome are approximations; footprint from the cadastre (1,273 m2)."
   },
-  {"name": "Atocha Station", "kind": "station", "at": [40.40608, -3.6905], "footprint": "auto", "params": {"c": "brick", "shed_glass": "#8d9193", "shed_c": "iron", "shed_a": 0.3, "dome_c": "#6e7377", "roof_c": "#7b7f84"}, "phases": [{"y": 1850.5, "y1": 1851.11}], "label": true, "src": ["S24"], "conf": "low", "note": "[Certain] Madrid's first station opened 9 February 1851; rebuilt after a fire and reopened in 1892; original building taken out of service as a terminal in 1992 (S24). [Guessing] one phase only: the 1892 rebuild and the 1992 conversion are not modelled; start 1850.5 is a modelling choice; footprint from the cadastre (11,840 m2, dated 1992 there)."},
+  {"name": "Atocha Station", "kind": "generic_footprint", "at": [40.40608, -3.6905], "footprint": "none", "params": {"l": 105, "w": 26, "ang": 28, "h": 8, "roof": "gable", "roof_h": 4, "c": "brick", "roof_c": "#7b7f84", "windows": true}, "phases": [{"y": 1850.5, "y1": 1851.11}], "label": true, "src": ["S24"], "conf": "low", "note": "[Certain] Madrid's first station opened 9 February 1851 (S24). [Guessing] a low, simple brick building with a gable roof; size and orientation approximate; replaced by the 1892 station.", "demolished": [1892.5, 1892.6]}, {"name": "Atocha Iron Shed", "kind": "station", "at": [40.40608, -3.6905], "footprint": "auto", "params": {"c": "brick", "shed_glass": "#8d9193", "shed_c": "iron", "shed_a": 0.3, "dome_c": "#6e7377", "roof_c": "#7b7f84"}, "phases": [{"y": 1891.0, "y1": 1892.0}], "label": false, "src": ["S24"], "conf": "low", "note": "[Certain] rebuilt after a fire and reopened in 1892 (S24). [Guessing] arched iron-and-glass shed and brick front as a generic station preset; 1891 start is a modelling choice; footprint from the cadastre."},
   {
    "name": "Edificio España",
    "kind": "deco_tower",
