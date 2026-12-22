@@ -528,13 +528,14 @@ def cathedral(ctx):
             B.cone(cx_, cy_, nw * 0.22, 0.12, nh + rh * 0.7, nh + rh + nw * 2.2, rc, f=0.72, g='crossing', seg=8)
     # facciata: schermo a timpano piu' alto della navata
     fz = nh + rh + 3
+    s_f, s_e3 = s_w - float(ctx.g('facade_proud', 0.0)), s_w + 3.0   # opt-in: facciata sporgente (niente facce coincidenti con la navata)
     fwid = nw / 2 + (2.5 if ntow == 2 else 1.5)
-    B.prism(F.rect(s_w, s_w + 3.0, -fwid, fwid), 0, nh, c, A_STONE, 0.6, 'facade', simp=0)
-    B.wedge(F.rect(s_w, s_w + 3.0, -fwid, 0), nh, nh, fz, F.v, c, c, A_STONE, 0.64, 'facade')
-    B.wedge(F.rect(s_w, s_w + 3.0, 0, fwid), nh, nh, fz, (-F.v[0], -F.v[1]), c, c, A_STONE, 0.64, 'facade')
+    B.prism(F.rect(s_f, s_e3, -fwid, fwid), 0, nh, c, A_STONE, 0.6, 'facade', simp=0)
+    B.wedge(F.rect(s_f, s_e3, -fwid, 0), nh, nh, fz, F.v, c, c, A_STONE, 0.64, 'facade')
+    B.wedge(F.rect(s_f, s_e3, 0, fwid), nh, nh, fz, (-F.v[0], -F.v[1]), c, c, A_STONE, 0.64, 'facade')
     rr_ = nw * 0.14   # rosone e portale scuri, nel piano della facciata
-    B.prism(F.rect(s_w - 0.25, s_w + 0.2, -rr_, rr_), nh * 0.62 - rr_, nh * 0.62 + rr_, 'dark', A_STONE, 0.66, 'facade', simp=0)
-    B.prism(F.rect(s_w - 0.25, s_w + 0.2, -nw * 0.12, nw * 0.12), 0.01, nh * 0.32, 'dark', A_STONE, 0.66, 'facade', simp=0)
+    B.prism(F.rect(s_f - 0.25, s_f + 0.2, -rr_, rr_), nh * 0.62 - rr_, nh * 0.62 + rr_, 'dark', A_STONE, 0.66, 'facade', simp=0)
+    B.prism(F.rect(s_f - 0.25, s_f + 0.2, -nw * 0.12, nw * 0.12), 0.01, nh * 0.32, 'dark', A_STONE, 0.66, 'facade', simp=0)
     # torri di facciata
     if ntow:
         tw_ = float(ctx.g('tower_w', max(7.0, (W - nw) / 2 * 0.95))); th = float(ctx.g('tower_h', nh * 1.7))
@@ -774,6 +775,88 @@ def palace_courtyard(ctx):
     return B
 
 
+# ---------- Madrid (22 dic): sagome su misura, preset nuovi (nessuna altra citta' li usa) ----------
+@preset('madrid_palace')
+def madrid_palace(ctx):
+    """Palacio Real: quadrato in pietra bianca con cortile, avancorpi agli angoli e al centro, balaustra, tetto di piombo;
+    a sud (-v) le due ali della Plaza de la Armeria."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(140.0, 140.0); ww = float(ctx.g('wing_w', 34.0)); h = float(ctx.g('h', 30.0))
+    c, rc = ctx.g('c', '#efe9da'), col(ctx.g('roof_c', 'lead'))
+    B.prism(F.rect(-L / 2, L / 2, -W / 2, W / 2).buffer(3.0, join_style=2), 0, 2.0, 'stone2', f=0.0, g='found', simp=0)
+    wings = [(-L / 2, L / 2, -W / 2, -W / 2 + ww), (-L / 2, L / 2, W / 2 - ww, W / 2), (-L / 2, -L / 2 + ww, -W / 2 + ww, W / 2 - ww), (L / 2 - ww, L / 2, -W / 2 + ww, W / 2 - ww)]
+    def block(s0, s1, t0, t1, top, f):   # quote in ordine: prima tutti i basamenti, poi i piani, poi cornici e tetti
+        B.prism(F.rect(s0, s1, t0, t1), 2.0, 9.0, 'stone', A_STONE, 0.05 + 0.3 * f, 'body', simp=0)   # basamento bugnato
+        B.prism(F.rect(s0, s1, t0, t1), 9.0, top, c, A_WIN, 0.3 + 0.3 * f, 'body', simp=0)
+        B.prism(F.rect(s0 - 0.8, s1 + 0.8, t0 - 0.8, t1 + 0.8), top, top + 1.2, 'stone', A_STONE, 0.65 + 0.1 * f, 'body', simp=0)
+        B.hip(F.rect(s0 + 2, s1 - 2, t0 + 2, t1 - 2), top + 1.2, 6.0, rc, 0.8)
+    for i, q in enumerate(wings): block(*q, h, 0.1 + 0.12 * i)
+    for sx in (-1, 1):   # padiglioni d'angolo
+        for sy in (-1, 1):
+            cx_, cy_ = sx * (L / 2 - 14), sy * (W / 2 - 14)
+            block(cx_ - 18, cx_ + 18, cy_ - 18, cy_ + 18, h + 4, 0.5)
+    block(-22, 22, -W / 2 - 5, -W / 2 + ww, h + 4, 0.55)
+    B.gable(F, -17, 17, -W / 2 - 6, -W / 2 + 4, h + 5.2, 9.0, c, rc, 0.85, 'roof', along='v')
+    d = float(ctx.g('plaza_d', 90.0))
+    for sx in (-1, 1):   # ali porticate della Armeria
+        s0, s1 = sorted((sx * (L / 2), sx * (L / 2 - 16)))
+        B.prism(F.rect(s0, s1, -W / 2 - d, -W / 2), 0, 12.0, c, A_WIN, 0.65, 'body', simp=0)
+        B.hip(F.rect(s0, s1, -W / 2 - d, -W / 2), 12.0, 4.0, rc, 0.8)
+    B.prism(F.rect(-L / 2 + 16, L / 2 - 16, -W / 2 - d, -W / 2), 0, 0.6, '#d9cfb8', A_STONE, 0.7, 'body', simp=0)
+    return B
+
+
+@preset('madrid_prado')
+def madrid_prado(ctx):
+    """Museo del Prado (Villanueva): corpo lungo in mattone rosato sull'impronta del catasto, cornici di pietra, coperture di piombo,
+    padiglioni alle estremita', portico centrale a sei colonne con attico sul lato del Paseo (-v)."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(200.0, 45.0); h = float(ctx.g('h', 17.0)); c = ctx.g('c', '#d48a66'); rc = col(ctx.g('roof_c', '#8c939b'))
+    g_ = ctx.fp if ctx.fp is not None else F.rect(-L / 2, L / 2, -W / 2, W / 2)
+    B.prism(g_.buffer(0.8, join_style=2), 0, 3.0, 'stone', A_STONE, 0.0, 'found')
+    B.prism(g_, 3.0, h, c, A_WIN, 0.2, 'body')
+    B.prism(g_.buffer(0.9, join_style=2), 8.6, 9.6, 'white', A_STONE, 0.3, 'body')
+    B.prism(g_.buffer(1.0, join_style=2), h, h + 1.4, 'white', A_STONE, 0.6, 'roof')
+    B.prism(g_.buffer(-2.0, join_style=2), h + 1.4, h + 2.6, rc, A_STONE, 0.7, 'roof')
+    seg_ = g_.intersection(LineString([F.at(0, -W), F.at(0, 0)]))
+    xs = [(px - F.cx) * F.v[0] + (py - F.cy) * F.v[1] for q in getattr(seg_, 'geoms', [seg_]) if not q.is_empty for px, py in q.coords]
+    tw = min(xs) if xs else -W / 2
+    for k in range(6):   # colonne doriche
+        x, y = F.at(-20 + 8 * k, tw - 7.0); B.cyl(x, y, 1.8, 0, h - 2, 'white', A_STONE, 0.65, 'portal', seg=10)
+    B.prism(F.rect(-23, 23, tw - 9.5, tw + 2), h - 2, h + 6, 'white', A_STONE, 0.75, 'portal', simp=0)
+    for s in (-L / 2 + 26, L / 2 - 26):   # padiglioni
+        sg_ = g_.intersection(F.rect(s - 24, s + 24, -W, W))
+        for q in _polys(sg_):
+            if q.area < 300: continue
+            B.prism(q, h, h + 6, c, A_WIN, 0.8, 'towers'); B.prism(q.buffer(1.0, join_style=2), h + 6, h + 7, 'white', A_STONE, 0.85, 'towers')
+            B.hip(q, h + 7, 6.0, rc, 0.9)
+    return B
+
+
+@preset('madrid_opera')
+def madrid_opera(ctx):
+    """Teatro Real: esagono allungato in pietra chiara (impronta), attico arretrato, torre scenica piu' alta con tetto a falde,
+    portici sulle due testate (Plaza de Oriente e Plaza de Isabel II)."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(110.0, 70.0); h = float(ctx.g('h', 22.0)); c = ctx.g('c', '#ece3cc'); rc = col(ctx.g('roof_c', 'lead'))
+    g_ = ctx.fp if ctx.fp is not None else F.rect(-L / 2, L / 2, -W / 2, W / 2)
+    B.prism(g_.buffer(0.8, join_style=2), 0, 5.0, 'granite', A_STONE, 0.0, 'found')
+    B.prism(g_, 5.0, h, c, A_WIN, 0.2, 'body')
+    B.prism(g_.buffer(1.2, join_style=2), h, h + 1.2, 'white', A_STONE, 0.4, 'body')
+    inner = g_.buffer(-7.0, join_style=2)
+    B.prism(inner, h + 1.2, h + 7, c, A_WIN, 0.5, 'body'); B.prism(inner.buffer(0.6, join_style=2), h + 7, h + 8, rc, A_STONE, 0.6, 'roof')
+    st = F.rect(-L * 0.18, L * 0.22, -W * 0.3, W * 0.3)
+    B.prism(st, h + 8, h + 18, c, A_STONE, 0.7, 'towers', simp=0)
+    B.gable(F, -L * 0.18 - 0.6, L * 0.22 + 0.6, -W * 0.3 - 0.6, W * 0.3 + 0.6, h + 18, 8.0, c, rc, 0.85, 'roof', along='u')
+    for sg in (-1, 1):
+        for k in range(-3, 4):
+            x, y = F.at(sg * (L / 2 + 2.0), k * 5.0); B.cyl(x, y, 1.1, 5.0, h - 2, 'white', A_STONE, 0.65, 'portal', seg=8)
+        s0, s1 = sorted((sg * (L / 2 - 3), sg * (L / 2 + 4)))
+        B.prism(F.rect(s0, s1, -18, 18), h - 2, h + 1.0, 'white', A_STONE, 0.75, 'portal', simp=0)
+        B.prism(F.rect(s0, s1, -18, 18), 0, 5.0, 'granite', A_STONE, 0.3, 'portal', simp=0)
+    return B
+
+
 @preset('hall_market', 'market')
 def hall_market(ctx):
     """Mercato coperto: corpo in mattone/ferro con finestre, falde vetrate a botte (n_vaults colmi lungo v),
@@ -841,7 +924,7 @@ def station(ctx):
         ss = L * 0.42; sd0, sd1 = t0 + fd, D / 2
         B.prism(F.rect(-ss, -ss + 2, sd0, sd1), 0, 9, ac, A_WIN, 0.55, 'shed', simp=0)
         B.prism(F.rect(ss - 2, ss, sd0, sd1), 0, 9, ac, A_WIN, 0.55, 'shed', simp=0)
-        _vault(B, F, -ss, ss, sd0, sd1, 9, ss * 0.42, ctx.g('shed_c', 'steel'), ctx.g('shed_glass', 'glass'), A_GLASS, 0.7, 'shed', k=8)
+        _vault(B, F, -ss, ss, sd0, sd1, 9, ss * 0.42, ctx.g('shed_c', 'steel'), ctx.g('shed_glass', 'glass'), float(ctx.g('shed_a', A_GLASS)), 0.7, 'shed', k=8)
     return B
 
 

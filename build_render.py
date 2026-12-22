@@ -1617,6 +1617,7 @@ def _lm_year(nm, f):
         if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
         if t_ < t0 and (SCHED or {}).get('lm_hold_start') and first_ is None: first_ = a_
+        if t_ < t0 and last is None and (SCHED or {}).get('lm_wait'): return min(y_, a_)   # opt-in (Madrid): cresce con la citta' fino ad a_ e aspetta il suo zoom (prima appariva finito e poi spariva)
         if t_ > t1: last = b_
     if first_ is not None and last is None: return first_
     return max(y_, last) if last is not None else y_

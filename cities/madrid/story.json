@@ -1590,126 +1590,10 @@
     1738.0
    ]
   },
-  {
-   "name": "Royal Palace",
-   "kind": "palace_courtyard",
-   "at": [
-    40.41806,
-    -3.71417
-   ],
-   "footprint": "none",
-   "params": {
-    "l": 140,
-    "w": 140,
-    "wing_w": 26,
-    "h": 24,
-    "c": "limestone",
-    "fountain": false
-   },
-   "phases": [
-    {
-     "y": 1738.0,
-     "y1": 1755.0
-    }
-   ],
-   "label": true,
-   "src": [
-    "S11",
-    "S12"
-   ],
-   "conf": "medium",
-   "note": "[Certain] built 1738-1755 on the site of the Alcazar (S11), square plan around a great square courtyard (S12). [Guessing] 140 x 140 m and 24 m are approximate; POSITION FLAGGED: no footprint within 40 m in buildings.json, so it is a preset at the Wikipedia coordinates, not on real data."
-  },
-  {
-   "name": "Museo del Prado",
-   "kind": "generic_footprint",
-   "at": [
-    40.41382,
-    -3.69222
-   ],
-   "footprint": "auto",
-   "params": {"h": 18, "roof": "parapet", "c": "brick", "windows": true},
-   "phases": [
-    {
-     "y": 1785.0,
-     "y1": 1819.85
-    }
-   ],
-   "label": true,
-   "src": [
-    "S16"
-   ],
-   "conf": "medium",
-   "note": "[Certain] designed in 1785 by Juan de Villanueva, opened in November 1819 (S16). [Guessing] building start taken as the design year 1785; height 17 m, hip roof and colour are approximations; footprint from the cadastre (9,773 m2)."
-  },
-  {
-   "name": "Almudena Cathedral",
-   "kind": "cathedral",
-   "at": [
-    40.41569,
-    -3.71436
-   ],
-   "footprint": "auto",
-   "params": {
-    "nave_h": 30,
-    "aisle_h": 18,
-    "facade_towers": 2,
-    "crossing": "dome",
-    "c": "limestone"
-   },
-   "phases": [
-    {
-     "y": 1883.26,
-     "y1": 1911.0,
-     "groups": [
-      "found"
-     ]
-    },
-    {
-     "y": 1950.0,
-     "y1": 1993.45,
-     "groups": [
-      "apse",
-      "transept",
-      "nave",
-      "roof",
-      "crossing",
-      "facade",
-      "towers",
-      "spire"
-     ]
-    }
-   ],
-   "label": true,
-   "src": [
-    "S19",
-    "S18"
-   ],
-   "conf": "medium",
-   "note": "[Certain] first stone 4 April 1883, crypt open in 1911, works practically abandoned until 1950, consecrated 15 June 1993 (S19); main facade faces the Royal Palace (S19). [Guessing] heights and the facade orientation (default axis, not verified in a render); footprint from the cadastre (8,303 m2)."
-  },
-  {
-   "name": "Teatro Real",
-   "kind": "generic_footprint",
-   "at": [
-    40.41823,
-    -3.71054
-   ],
-   "footprint": "auto",
-   "params": {"h": 26, "roof": "hip", "c": "stone", "roof_c": "lead"},
-   "phases": [
-    {
-     "y": 1818.31,
-     "y1": 1850.88
-    }
-   ],
-   "label": true,
-   "src": [
-    "S37"
-   ],
-   "conf": "medium",
-   "note": "[Certain] groundbreaking 23 April 1818, opened 19 November 1850 (S37). [Guessing] height and roof are approximations; footprint from the cadastre (5,938 m2)."
-  },
+  {"name": "Royal Palace", "kind": "madrid_palace", "at": [40.41806, -3.71417], "footprint": "none", "params": {"l": 140, "w": 140, "wing_w": 32, "h": 30, "plaza_d": 85}, "phases": [{"y": 1738.0, "y1": 1755.0}], "label": true, "src": ["S11", "S12"], "conf": "medium", "note": "[Certain] built 1738-1755 on the site of the Alcazar (S11), square plan around a great square courtyard (S12). [Guessing] 140 x 140 m and 24 m are approximate; POSITION FLAGGED: no footprint within 40 m in buildings.json, so it is a preset at the Wikipedia coordinates, not on real data."},
+  {"name": "Museo del Prado", "kind": "madrid_prado", "at": [40.41382, -3.69222], "footprint": "auto", "params": {"h": 17}, "phases": [{"y": 1785.0, "y1": 1819.85}], "label": true, "src": ["S16"], "conf": "medium", "note": "[Certain] designed in 1785 by Juan de Villanueva, opened in November 1819 (S16). [Guessing] building start taken as the design year 1785; height 17 m, hip roof and colour are approximations; footprint from the cadastre (9,773 m2)."},
+  {"name": "Almudena Cathedral", "kind": "cathedral", "at": [40.41569, -3.71436], "footprint": "none", "params": {"l": 104, "w": 62, "ang": -90, "nave_w": 28, "nave_h": 34, "aisle_h": 22, "facade_towers": 2, "tower_h": 52, "tower_top": "pyramid", "crossing": "dome", "c": "#eee8da", "roof_c": "#7b7f84", "dome_c": "#6e7377", "facade_proud": 0.7}, "phases": [{"y": 1883.26, "y1": 1911.0, "groups": ["found"]}, {"y": 1950.0, "y1": 1993.45, "groups": ["apse", "transept", "nave", "roof", "crossing", "facade", "towers", "spire"]}], "label": true, "src": ["S19", "S18"], "conf": "medium", "note": "[Certain] first stone 4 April 1883, crypt open in 1911, works practically abandoned until 1950, consecrated 15 June 1993 (S19); main facade faces the Royal Palace (S19). [Guessing] heights and the facade orientation (default axis, not verified in a render); footprint from the cadastre (8,303 m2)."},
+  {"name": "Teatro Real", "kind": "madrid_opera", "at": [40.41823, -3.71054], "footprint": "auto", "params": {"h": 22}, "phases": [{"y": 1818.31, "y1": 1850.88}], "label": true, "src": ["S37"], "conf": "medium", "note": "[Certain] groundbreaking 23 April 1818, opened 19 November 1850 (S37). [Guessing] height and roof are approximations; footprint from the cadastre (5,938 m2)."},
   {
    "name": "Cibeles Palace",
    "kind": "palace_courtyard",
@@ -1718,7 +1602,7 @@
     -3.69183
    ],
    "footprint": "auto",
-   "params": {"wing_w": 24, "h": 30, "corner_towers": true, "c": "white"},
+   "params": {"wing_w": 24, "h": 30, "corner_towers": true, "c": "white", "roof_c": "lead"},
    "phases": [
     {
      "y": 1907.0,
@@ -1754,30 +1638,7 @@
    "conf": "medium",
    "note": "[Certain] designed in 1907 and inaugurated in 1911 (S23). [Guessing] 1911.5 as the opening time within the year; height 30 m and the dome are approximations; footprint from the cadastre (1,273 m2)."
   },
-  {
-   "name": "Atocha Station",
-   "kind": "station",
-   "at": [
-    40.40608,
-    -3.6905
-   ],
-   "footprint": "auto",
-   "params": {
-    "c": "brick"
-   },
-   "phases": [
-    {
-     "y": 1850.5,
-     "y1": 1851.11
-    }
-   ],
-   "label": true,
-   "src": [
-    "S24"
-   ],
-   "conf": "low",
-   "note": "[Certain] Madrid's first station opened 9 February 1851; rebuilt after a fire and reopened in 1892; original building taken out of service as a terminal in 1992 (S24). [Guessing] one phase only: the 1892 rebuild and the 1992 conversion are not modelled; start 1850.5 is a modelling choice; footprint from the cadastre (11,840 m2, dated 1992 there)."
-  },
+  {"name": "Atocha Station", "kind": "station", "at": [40.40608, -3.6905], "footprint": "auto", "params": {"c": "brick", "shed_glass": "#8d9193", "shed_c": "iron", "shed_a": 0.3, "dome_c": "#6e7377", "roof_c": "#7b7f84"}, "phases": [{"y": 1850.5, "y1": 1851.11}], "label": true, "src": ["S24"], "conf": "low", "note": "[Certain] Madrid's first station opened 9 February 1851; rebuilt after a fire and reopened in 1892; original building taken out of service as a terminal in 1992 (S24). [Guessing] one phase only: the 1892 rebuild and the 1992 conversion are not modelled; start 1850.5 is a modelling choice; footprint from the cadastre (11,840 m2, dated 1992 there)."},
   {
    "name": "Edificio España",
    "kind": "deco_tower",
@@ -1786,7 +1647,7 @@
     -3.71095
    ],
    "footprint": "auto",
-   "params": {"h": 100, "podium_h": 30, "c": "brick2", "mast_h": 6, "tiers": [[30, 1, 1], [65, 0.72, 0.85], [88, 0.45, 0.7], [100, 0.25, 0.5]]},
+   "params": {"h": 100, "podium_h": 30, "c": "brick", "mast_h": 6, "tiers": [[30, 1, 1], [65, 0.72, 0.85], [88, 0.45, 0.7], [100, 0.25, 0.5]]},
    "phases": [
     {
      "y": 1948.0,
