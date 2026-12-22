@@ -57,3 +57,21 @@ cd /workspace/city3d && CITY=rotterdam BPYV=5.3.1 SCHED_OVR=cities/rotterdam/orb
 
 ## Dopo (chat, in locale)
 `tools/render_sparse.py fill` (ricostruzione), tramonto/crepuscolo `dusk.py`, video, montaggio con `years.json`, versione LIGHT spezzata e controllo fotogrammi prima di dire ok.
+
+## 6. RIFACIMENTO APERTURA (22/12, dopo il render finito; SOLO dopo il GO della chat; non cancella `out/full_r` ne' `out/night_r`)
+Cambia solo la camera dei primi 36 s e di 4 whip (68, 73, 93, 100 s): `orbit/long/schedule_long*.json` (QA in `orbit/QA_REGIA.md`), `piano.json` 6.971. Commit fisso `6627e6d` (main). Da rendere: **748 fotogrammi** (218-865 + 4 whip da 25) in `out/apertura_r`, 1 scena. Costo [Likely]: scena ~3 min + 748 x 2,46 s = ~34 min di A40, ~0,3 EUR.
+Lancio (una riga; si ferma da sola se GPU/commit/diff-check non vanno o se `out/apertura_r` esiste):
+```
+cd /workspace/city3d && git fetch -q origin && git checkout -q main && git pull -q --ff-only && bash cities/rotterdam/delivery/go_apertura.sh
+```
+Avanzamento (una riga ogni 30 s, si ferma da sola): `bash /workspace/city3d/cities/rotterdam/delivery/avanza_apertura.sh`
+Banner dopo 3-8 min: `cd /workspace/city3d && grep -a -E "VERSIONE|fotogrammi|uso:|STOP|rror" apertura.log | cut -c1-200`
+Fine: `apertura.log` finisce con `=== APERTURA FINITA: 748 fotogrammi`. Contact sheet 8x6 per la chat (uno ogni 13 fra 9 e 36 s): `bash /workspace/city3d/cities/rotterdam/delivery/contact_apertura_nuovi.sh` -> `out/cs_apertura_nuovi.jpg` e `.txt` da scaricare.
+**SOLO DOPO OK DELLA CHAT** (una volta sola; sovrascrive 439 fotogrammi di `out/full_r` e ne aggiunge 309; il tar ha poi 7.092 jpg):
+```
+cd /workspace/city3d/out && cp apertura_r/*.jpg full_r/ && ls full_r | grep -c jpg
+```
+```
+cd /workspace/city3d/out && tar -cf rotterdam_pod.tar full_r night_r plan_day.json plan_night.json years.json && ls -l rotterdam_pod.tar && tar -tf rotterdam_pod.tar | grep -c jpg
+```
+Atteso: sovrascrive 439 fotogrammi di `full_r` e ne aggiunge 309 nuovi: `full_r` = 5.463 + 309 = 5.772; il tar = 5.772 + 1.320 = 7.092 jpg. Il piano nuovo e' `orbit/long/piano.json` (6.971 fotogrammi renderizzati).

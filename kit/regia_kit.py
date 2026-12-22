@@ -999,24 +999,30 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             if not AP: return d_o * (1.0 - float(EO.get('pull', 0.0)) * panw(t)[0] if PANS else 1.0)
             return float(np.interp(_ya(t), [p_[0] for p_ in AP], [p_[1] for p_ in AP])) / math.sin(math.radians(el_o)) * ((1.0 - float(EO.get('pull', 0.0)) * panw(t)[0]) if (PANS and OZ.get('alt_pull')) else 1.0)   # opt-in orbit.alt_pull: l'avvicinamento 'pull' vale anche con alt_path
         TZ = bool(OZ.get('terrain_z'))   # opzionale: il bersaglio del monumento include la quota del terreno (citta' con rilievo, es. Notre-Dame de la Garde)
-        wps = [(t_, Cof(t_), dof(t_), el_o, azo(t_), 35) for t_ in (sorted(set(np.arange(0.0, DUR + 0.01, 4.0).tolist() + (np.arange(0.0, _te + 8.0, 1.0).tolist() if PANS or _te else []))))]
+        DK_ = OZ.get('d_keys')   # opt-in orbit.d_keys [[t, moltiplicatore]]: la camera si avvicina/allontana (non resta ferma sulla citta' piccola)
+        _dk = (lambda t: float(np.interp(t, [k_[0] for k_ in DK_], [k_[1] for k_ in DK_]))) if DK_ else (lambda t: 1.0)
+        wps = [(t_, Cof(t_), dof(t_) * _dk(t_), el_o, azo(t_), 35) for t_ in (sorted(set(np.arange(0.0, DUR + 0.01, 4.0).tolist() + (np.arange(0.0, _te + 8.0, 1.0).tolist() if PANS or _te else []))))]
         ZT = []   # intervalli di zoom su monumento (per il render rado: sempre completi)
         def lerp3(a, b, u): return tuple(a[i] + (b[i] - a[i]) * u for i in range(3))
         for t0, t1, s in SOSTA_T:
             tg = s.get('_tg')
-            if tg is None or tg.get('kind') != 'landmark' or t1 - t0 < ZIN + ZOUT + 1.0: continue
+            if tg is None or (tg.get('kind') != 'landmark' and 'orbit_d' not in s) or t1 - t0 < ZIN + ZOUT + 1.0: continue   # orbit_d sulla sosta: zoom anche su aree/incendi
             mul, el = SHOT.get(s.get('shot', 'medium'), SHOT['medium'])
+            _o = dict(s.get('_c') or {}); _o.update({k_: v_ for k_, v_ in s.items() if k_.startswith('orbit_')})   # opt-in per sosta/scheda: orbit_d (m), orbit_el (gradi), orbit_az (gradi, da dove guarda la camera)
             d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * dof(t0 + ZIN)); T3 = (tg['x'], tg['y'], (_gz(tg['x'], tg['y']) if _dem is not None else (D.zdem(tg['x'], tg['y']) if TZ else 0.0)) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
+            d = float(_o.get('orbit_d', d)); el = float(_o.get('orbit_el', el))
+            _daz = ((float(_o['orbit_az']) - azo((t0 + t1) / 2) + 180.0) % 360.0 - 180.0) if 'orbit_az' in _o else 0.0
+            def azz(t, u_, _daz=_daz): return azo(t) + _daz * u_
             wps = [w for w in wps if not (t0 - 0.5 <= w[0] <= t1 + 0.5)]
             ZT.append([round(t0, 2), round(t1, 2), tg['name']])
             for k in range(0, 7):   # zoom-in esponenziale: d = d_o * (d/d_o)^u, bersaglio e inclinazione con smoothstep
                 u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = dof(t0 + ZIN) * (d / dof(t0 + ZIN)) ** u
-                wps.append((tt, Tk, dk, _el_ok(Tk, dk, el_o + (el - el_o) * ue, azo(tt)), azo(tt), 35))
-            for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, _el_ok(T3, d, el, azo(tt)), azo(tt), 35))
-            wps.append((t1 - ZOUT, T3, d, _el_ok(T3, d, el, azo(t1 - ZOUT)), azo(t1 - ZOUT), 35))
+                wps.append((tt, Tk, dk, _el_ok(Tk, dk, el_o + (el - el_o) * ue, azz(tt, ue)), azz(tt, ue), 35))
+            for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, _el_ok(T3, d, el, azz(tt, 1.0)), azz(tt, 1.0), 35))
+            wps.append((t1 - ZOUT, T3, d, _el_ok(T3, d, el, azz(t1 - ZOUT, 1.0)), azz(t1 - ZOUT, 1.0), 35))
             for k in range(1, 7):
                 u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (dof(t1) / d) ** u
-                wps.append((tt, Tk, dk, _el_ok(Tk, dk, el + (el_o - el) * ue, azo(tt)), azo(tt), 35))
+                wps.append((tt, Tk, dk, _el_ok(Tk, dk, el + (el_o - el) * ue, azz(tt, 1.0 - ue)), azz(tt, 1.0 - ue), 35))
         cam = continuous_cam(wps, DUR)
     elif cont:
         wps = [(0.0, SHOTS[0][2], SHOTS[0][3], SHOTS[0][5], SHOTS[0][7], 35), (title_t + 0.5, (fx_, fy_, 10.0), 1800.0, 28, az_def + 9, 35)]

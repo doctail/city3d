@@ -839,6 +839,7 @@ if os.path.exists(f'{DATA}/bridges.json'):
     if '--crop' in a: _br = [r_ for r_ in _br if cx0 < r_['r'][0][0] < cx1 and cy0 < r_['r'][0][1] < cy1]
     slabs('bridge', [(r_['r'], r_['y']) for r_ in _br], 1.6, 3.4, mat('bdeck', srgb(ST.get('bridge_deck', '#d9d4c8')), 0.9), mat('bside', srgb(ST.get('bridge_side', '#5d5850')), 0.9))
     log('ponti', len(_br))
+FIRE_LM = {}
 # incendi (DATA/fires.json): bagliore a terra, fiamme, fumo; ognuno visibile solo nella sua finestra di anni
 if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
     _fr = json.load(open(f'{DATA}/fires.json')) if os.path.exists(f'{DATA}/fires.json') else []; frnd = random.Random(7)
@@ -857,7 +858,7 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
     try: m_smoke.surface_render_method = 'BLENDED'
     except Exception: pass
     for fi_ in _fr:
-        pg = Polygon(fi_['poly']); y0_, y1_ = fi_['y'], fi_['y1']
+        pg = Polygon(fi_['poly']); y0_, y1_ = fi_['y'], fi_['y1']; _nv0 = len(VIS)
         if fi_.get('style') == 'blaze':   # incendio v2 (opt-in per citta', story.history.fires[].style): segue gli edifici bruciati, ondata di fiamme, braci, terreno carbonizzato, colonne di fumo
             _M = __import__('mathutils'); from shapely.ops import unary_union as _uu
             if 'bz_char' not in globals():
@@ -938,6 +939,8 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                 bmesh.ops.create_icosphere(bm_, subdivisions=2, radius=rr_, matrix=__import__('mathutils').Matrix.Translation((px + dx * z_, py + dy * z_, z_)))
         for f_ in bm_.faces: f_.smooth = True
         o_ = obj(f'smoke_{int(y0_)}', bm_, m_smoke); VIS.append((o_, 'window', (y0_ + 0.004, y1_ + 0.25)))
+        _fl = (CITY.get('fire_follow_lm') or {}).get(fi_.get('name'))   # opt-in: l'incendio segue l'anno proprio del monumento (brucia e lascia la rovina durante la sosta)
+        if _fl: FIRE_LM.update({v_[0].name: _fl for v_ in VIS[_nv0:]})
     log('incendi', len(_fr))
 # bacini portuali scavati dopo l'inizio del video (DATA/harbours.json [{"r", "y"}]): terra verde fino all'anno di scavo, poi acqua
 if os.path.exists(f'{DATA}/harbours.json') or (LM and LM.get('harbours')):
@@ -1617,6 +1620,7 @@ def _lm_year(nm, f):
         if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
         if t_ < t0 and (SCHED or {}).get('lm_hold_start') and first_ is None: first_ = a_
+        if t_ < t0 and last is None and (SCHED or {}).get('lm_wait'): return min(y_, a_)   # opt-in (Madrid): cresce con la citta' fino ad a_ e aspetta il suo zoom (prima appariva finito e poi spariva)
         if t_ > t1: last = b_
     if first_ is not None and last is None: return first_
     return max(y_, last) if last is not None else y_
@@ -1772,7 +1776,9 @@ for _fi, f in enumerate(_FRAMES):
         g_ = min(1.0, growth(rm_, fv)); yy_ = _lm_year(rm_['nm'], fv) if _LMY else YF[fv]; sh_ = any(a_ <= yy_ < b_ for a_, b_ in rm_['show'])
         if os.environ.get('RM_DIAG'): log('rm', f, 'g', round(g_, 3), 'anno monumento', round(yy_, 2))
         for o_, i_, sp_ in rm_['bands']: setvis(o_, not (g_ >= 0.002 and i_ / rm_['nb'] < g_ and (sh_ or not sp_)))
-    for o_, kind, thr in VIS: setvis(o_, (y_ < thr) if kind == 'appear' else (y_ >= thr) if kind == 'vanish' else not (thr[0] <= y_ < thr[1]))
+    for o_, kind, thr in VIS:
+        yv_ = _lm_year(FIRE_LM[o_.name], fv) if (FIRE_LM and _LMY and o_.name in FIRE_LM) else y_
+        setvis(o_, (yv_ < thr) if kind == 'appear' else (yv_ >= thr) if kind == 'vanish' else not (thr[0] <= yv_ < thr[1]))
     if SHIPS:
         if _SW: SHIPS.set_count(_SW[(_ONLY or [f]).index(f)])
         SHIPS.update(f, FPS, y_)
