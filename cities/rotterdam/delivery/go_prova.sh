@@ -1,6 +1,6 @@
 #!/bin/bash
 # Rotterdam: sessione pod UNICA di anteprima (prova di 42 fotogrammi veri). Lanciata da GO_POD.md. Si ferma da sola se qualcosa non va.
-PIN=8cdddaa
+PIN=955bf6e
 cd /workspace/city3d || exit 1
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
