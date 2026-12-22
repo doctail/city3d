@@ -1,6 +1,6 @@
 # QA madrid
 
-Generato da `python -m kit.qa` il 2026-12-22 10:37. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-22 12:01. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -29,7 +29,7 @@ Generato da `python -m kit.qa` il 2026-12-22 10:37. Esito complessivo: **WARN**
 - **PASS** land.json
   - 45 voci
 - **PASS** landmarks.json
-  - 903 voci
+  - 868 voci
 - **PASS** dem.npz
 - **PASS** anni edifici (120964)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di 860 (compaiono all'inizio): 0, d<=y: 0, ring<3: 0
@@ -53,7 +53,7 @@ Generato da `python -m kit.qa` il 2026-12-22 10:37. Esito complessivo: **WARN**
 - **PASS** Medieval suburbs (arrabales) and the 15th-century wall nel 1800
   - 3462 edifici vivi (34/ha, copertura 53%) contro 1422 (14/ha, copertura 60%) nel 2026: rapporto 2.43
 - **PASS** Habsburg Madrid inside Philip IV's wall (western part) nel 1800
-  - 19330 edifici vivi (35/ha, copertura 49%) contro 7350 (13/ha, copertura 54%) nel 2026: rapporto 2.63
+  - 19330 edifici vivi (35/ha, copertura 49%) contro 7357 (13/ha, copertura 54%) nel 2026: rapporto 2.63
 
 ## d) Corridoi vuoti
 
@@ -76,14 +76,14 @@ Generato da `python -m kit.qa` il 2026-12-22 10:37. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (8 s)
+- **PASS** costo dei cambi (10 s)
   - oggetti citta' 1736, cambi in tutto il video 55028, max in un fotogramma 673 (~8 s), costo dei soli cambi ~0.18 h (budget 1.0 h)
 - **PASS** drone: velocita' massima
   - 202 m/s (limite 250), mediana 13
 - **PASS** drone: accelerazione massima
   - 95 m/s2 (limite 120), 99% 43
 - **PASS** drone: jerk massimo
-  - 86 m/s3 (limite 200), 99% 35
+  - 85 m/s3 (limite 200), 99% 35
 - **PASS** drone: distanza minima da terreno e tetti
   - 424 m (soglia 24); dal solo terreno 500 m
 - **PASS** drone: discontinuita' (target 0, tagli dichiarati: 0)

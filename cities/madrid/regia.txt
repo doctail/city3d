@@ -1,5 +1,5 @@
 Madrid: regia automatica (kit/regia_kit.py)
-Camera drone: 12 tappe in hover (105.0 s) e voli (488.9 s), anni None/s fra le voci, nessuno stacco; vmax 203.82, amax 96.39, jmax 87.55, clear_min 423.85, clear_ground_min 499.99
+Camera drone: 12 tappe in hover (105.0 s) e voli (488.9 s), anni None/s fra le voci, nessuno stacco; vmax 203.29, amax 96.08, jmax 87.32, clear_min 423.85, clear_ground_min 499.99
 Durata 10:22.1  fotogrammi 14930  inquadrature 3  stacco medio ogni 207.4 s
 Musica: waking_monument  b_start None  notte None
 

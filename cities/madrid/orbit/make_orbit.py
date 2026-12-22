@@ -58,7 +58,7 @@ card('The Puerta de Alcalá', area(40.4200, -3.6887, 250)); card('A building by 
 card('The Second of May', SOL); card('The French are driven out', SOL); card('The Prado opens', area(40.41382, -3.69222, 250)); card('Convents are confiscated', area(40.4160, -3.7040, 700))
 card('The Teatro Real opens', 'Teatro Real', (1818.31, 1850.88)); card('The first railway station', 'Atocha Station', (1850.5, 1851.11))
 card('Water from the Lozoya', area(40.4400, -3.7030, 900)); card('The Ensanche plan', area(40.4300, -3.6850, 1400)); card('Puerta del Sol rebuilt', SOL); card('Walls down, Retiro open', RET)
-card('The first trams', SOL); card("Almudena's first stone", 'Almudena Cathedral', (1883.26, 1911.0)); card('Atocha is rebuilt', area(40.40608, -3.6905, 300))
+card('The first trams', SOL); card("Almudena's first stone", area(40.41569, -3.71436, 200)); card('Atocha is rebuilt', area(40.40608, -3.6905, 300))
 card('Over half a million', area(40.4230, -3.6950, 1600)); card('The Gran Vía begins', area(40.4195, -3.7010, 420)); card('The Metropolis Building', 'Metropolis Building', (1907.0, 1911.5), shot='close')
 card('Cibeles Palace opens', 'Cibeles Palace', (1907.0, 1919.2)); card('The first Metro line', SOL); card('The Gran Vía is complete', area(40.4205, -3.7060, 420))
 card('The Second Republic', SOL); card('The coup fails in Madrid', FRONT); card('The first air raid', SOL); card('The siege begins', FRONT); card('Madrid falls', SOL)

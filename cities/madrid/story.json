@@ -1628,11 +1628,7 @@
     -3.69222
    ],
    "footprint": "auto",
-   "params": {
-    "h": 17,
-    "roof": "hip",
-    "c": "cream"
-   },
+   "params": {"h": 18, "roof": "parapet", "c": "brick", "windows": true},
    "phases": [
     {
      "y": 1785.0,
@@ -1700,11 +1696,7 @@
     -3.71054
    ],
    "footprint": "auto",
-   "params": {
-    "h": 26,
-    "roof": "hip",
-    "c": "cream"
-   },
+   "params": {"h": 26, "roof": "hip", "c": "stone", "roof_c": "lead"},
    "phases": [
     {
      "y": 1818.31,
@@ -1726,12 +1718,7 @@
     -3.69183
    ],
    "footprint": "auto",
-   "params": {
-    "wing_w": 24,
-    "h": 30,
-    "corner_towers": true,
-    "c": "limestone"
-   },
+   "params": {"wing_w": 24, "h": 30, "corner_towers": true, "c": "white"},
    "phases": [
     {
      "y": 1907.0,
@@ -1753,12 +1740,7 @@
     -3.69687
    ],
    "footprint": "auto",
-   "params": {
-    "h": 30,
-    "roof": "dome",
-    "roof_h": 10,
-    "c": "limestone"
-   },
+   "params": {"h": 30, "roof": "dome", "roof_h": 16, "c": "white", "dome_c": "slate"},
    "phases": [
     {
      "y": 1907.0,
@@ -1798,16 +1780,13 @@
   },
   {
    "name": "Edificio España",
-   "kind": "skyscraper",
+   "kind": "deco_tower",
    "at": [
     40.42412,
     -3.71095
    ],
    "footprint": "auto",
-   "params": {
-    "h": 117,
-    "podium_h": 30
-   },
+   "params": {"h": 100, "podium_h": 30, "c": "brick2", "mast_h": 6, "tiers": [[30, 1, 1], [65, 0.72, 0.85], [88, 0.45, 0.7], [100, 0.25, 0.5]]},
    "phases": [
     {
      "y": 1948.0,
@@ -1823,16 +1802,13 @@
   },
   {
    "name": "Torre de Madrid",
-   "kind": "skyscraper",
+   "kind": "deco_tower",
    "at": [
     40.42447,
     -3.71238
    ],
    "footprint": "auto",
-   "params": {
-    "h": 142,
-    "podium_h": 20
-   },
+   "params": {"h": 126, "podium_h": 20, "c": "white", "mast_h": 16, "tiers": [[18, 1, 1], [100, 0.62, 0.72], [126, 0.45, 0.55]]},
    "phases": [
     {
      "y": 1954.0,
@@ -1998,16 +1974,7 @@
    ],
    "conf": "low",
    "note": "[Certain] built 1582-1584 (S47). [Guessing] POSITION FLAGGED: line is centred on the water band of the DEM (about lon -3.7223), +-100 m; width and deck height are approximations.",
-   "line": [
-    [
-     40.4125,
-     -3.7232
-    ],
-    [
-     40.4125,
-     -3.7214
-    ]
-   ]
+   "line": [[40.413281, -3.723523], [40.413281, -3.722367]]
   },
   {
    "name": "Puente de Toledo",
@@ -2029,16 +1996,7 @@
    ],
    "conf": "low",
    "note": "[Certain] built 1719-1732 by Pedro de Ribera (S48). [Guessing] POSITION FLAGGED: line is centred on the DEM water band (about lon -3.7213), +-100 m.",
-   "line": [
-    [
-     40.4036,
-     -3.7222
-    ],
-    [
-     40.4036,
-     -3.7203
-    ]
-   ]
+   "line": [[40.398807, -3.71406], [40.398807, -3.712739]]
   }
  ],
  "qa": {
