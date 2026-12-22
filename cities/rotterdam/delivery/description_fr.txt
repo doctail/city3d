@@ -1,0 +1,36 @@
+Rotterdam est née d'un barrage sur une petite rivière. En 1940 son centre a été détruit en un seul après-midi et la ville s'est reconstruite de zéro. Voyez 686 ans de Rotterdam, du barrage sur la Rotte en 1340 à la skyline d'aujourd'hui.
+
+SANS IA. Chaque image est calculée à partir de données ouvertes. Les bâtiments actuels apparaissent à l'année de construction inscrite au registre néerlandais des bâtiments (BAG). La ville ancienne et chaque bâtiment disparu sont une reconstitution approximative, et la vidéo le dit à l'écran.
+
+Quelle ville devrait grandir la prochaine ? Dites-le-moi en commentaire. Et s'il manque un bâtiment ou un monument dans votre quartier, dites-le aussi : je préfère le corriger.
+
+CHAPITRES
+0:00 Rotterdam aujourd'hui
+0:10 Un barrage sur la Rotte (1340)
+0:33 Laurenskerk (1449)
+1:22 Waterstad : les ports sur la Meuse (1590)
+1:34 Les Pères pèlerins quittent Delfshaven (1620)
+3:10 Ouverture de la Nieuwe Waterweg (1872)
+4:32 Hôtel de ville (1914)
+4:44 Le pont levant De Hef (1927)
+4:55 Usine Van Nelle (1931)
+5:28 14 mai 1940 : le bombardement
+6:07 Reconstruction et la Lijnbaan (1953)
+6:30 Euromast (1960)
+6:42 Le port le plus actif du monde (1962)
+7:13 Les maisons cubiques (1984)
+7:34 Pont Érasme (1996)
+7:52 Maastoren (2009)
+8:03 Markthal (2014)
+8:47 Rotterdam-Zuid : de Charlois à Kop van Zuid
+9:00 Rotterdam de nuit
+9:52 Sources
+
+SOURCES ET LICENCES (comme dans la description en anglais)
+- Buildings: 3DBAG by the 3D geoinformation group, TU Delft (CC BY 4.0), built on the BAG, the Dutch national building register (Kadaster). Construction years come from the BAG.
+- Water, parks and streets: © OpenStreetMap contributors (ODbL).
+- Before the BAG, and for every building that no longer exists (including the center destroyed in 1940): reconstructed growth curves, not surveyed footprints.
+- Landmarks: hand-modeled from public photos and drawings.
+- History: Wikipedia EN (Rotterdam, History of Rotterdam, Bombing of Rotterdam, Erasmusbrug, De Hef, Euromast, Markthal, Cube houses, De Rotterdam, Maastoren, Van Nelle Factory, Rotterdam City Hall, Laurenskerk, Witte Huis, Hotel New York, Delfshaven, Nieuwe Waterweg, Port of Rotterdam, Lijnbaan, Willemsbrug, Rotterdam Centraal, Maasvlakte, Maastunnel, Waalhaven, Rotterdam Waterstad, Kop van Zuid, Katendrecht, Charlois, Feijenoord, De Doelen).
+- Population: census figures; earlier values are rough estimates.
+- Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, both from the YouTube Audio Library.
