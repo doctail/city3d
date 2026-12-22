@@ -1,5 +1,5 @@
 #!/bin/bash
-# Una riga ogni 60 s: fotogrammi fatti / 6.709, s/fotogramma, fine stimata. Si ferma da sola.
+# Una riga ogni 60 s: fotogrammi fatti / 7.136, s/fotogramma, fine stimata. Si ferma da sola.
 cd /workspace/city3d || exit 1
 TOT=7136; S0=$(date +%s)
 while :; do
