@@ -746,10 +746,7 @@
       -3.71384
      ]
     ],
-    "born": [
-     860,
-     880
-    ],
+    "born": [852, 860],
     "seed": [
      40.41806,
      -3.71417
@@ -1074,10 +1071,7 @@
       -3.71384
      ]
     ],
-    "built": [
-     860,
-     880
-    ],
+    "built": [853, 862],
     "demolished": [
      1561,
      1620
@@ -1279,6 +1273,7 @@
    }
   ],
   "gutting": [
+   {"name": "Mayrit houses (reconstruction)", "ring": [[40.41594, -3.71556], [40.41725, -3.7155], [40.41771, -3.71467], [40.41766, -3.71337], [40.41698, -3.71284], [40.41616, -3.71296], [40.41585, -3.71384]], "from": 850, "until": 1738.0, "src": ["S3"], "conf": "low", "note": "[Guessing] houses of the Muslim town and later the old quarter beside the Alcazar, cleared for the new Royal Palace (1738). No present-day building stands here, so the lots are generated."},
    {
     "name": "Gran Vía, section 1 (Alcalá to Red de San Luis)",
     "ring": [
@@ -1578,8 +1573,8 @@
    },
    "phases": [
     {
-     "y": 860,
-     "y1": 880
+     "y": 853,
+     "y1": 861
     }
    ],
    "label": true,
