@@ -1390,6 +1390,7 @@
      ]
     ],
     "from": 860,
+    "road_frac": 0.01,
     "until": 1929.0,
     "src": [
      "S21"
@@ -2045,7 +2046,7 @@
   }
  ],
  "qa": {
-  "accept": []
+  "accept": [{"check": "corridoi", "where": [40.40463, -3.67121, 200, 200], "reason": "single empty L-shaped lot in the outer Ensanche (Pacifico), 2.5 km from the centre and never a camera target: not a modern road through the old town"}]
  },
  "regia": {
   "camera": "drone",
