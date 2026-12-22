@@ -48,6 +48,8 @@ else
     echo ok > $D/post_sevilla.ok
   fi
 fi
+# Rotterdam (18 dic): predecessori (hist.json) nati dai palazzi di oggi: tolti quelli sull'acqua (edifici sull'acqua = 0, lista CLAUDE.md). data_rotterdam_src ha gia' edifici e parchi puliti.
+if [ "$CITY" = "rotterdam" ]; then $PY tools/filtra_edifici_acqua.py $D city_rotterdam.json --centroid --hist --no-buildings; fi
 # strade obbligatorie (Siviglia, 26 ott 2026: video uscito senza strade). Senza DATA/roads.json il render si ferma.
 if [ "$CITY" != "nyc" ] && [ ! -s $D/roads.json ] && [ "${NOROADS:-0}" != "1" ]; then
   echo "MANCANO LE STRADE: $D/roads.json non c'e'. Generale prima (come fetch_dk_roads.py per Copenaghen) e provale in locale. Solo con OK di Fabio: NOROADS=1."; exit 1
@@ -94,10 +96,17 @@ if [ -z "$MODE" ]; then
 fi
 if [ "$MODE" = "test" ] && [ "$CITY" != "nyc" ]; then echo "La modalita' test vale solo per New York: usa preview"; exit 1; fi
 # controllo del costo PRIMA di qualsiasi render (29 ott: preview di Parigi bloccato da 61.772 blocchi): si ferma da solo
-if [ "$CITY" != "nyc" ] && [ "$MODE" != "cover" ]; then
+if [ "$CITY" != "nyc" ] && [ "$MODE" != "cover" ] && [ "$MODE" != "prova" ]; then
   step "3c/5 controllo costo (oggetti che cambiano)"
   python3 -c "import numpy" 2>/dev/null || pip install -q numpy
   python3 tools/costo_cambi.py city_$CITY.json $D $SCHED || { echo "Render NON lanciato. Manda questa riga in chat."; exit 2; }
+fi
+if [ "$MODE" = "prova" ]; then   # 18 dic (Rotterdam): una sola scena, SOLO i fotogrammi in FRAMES (virgole), 1080p: epoche e soste, tempo per fotogramma in full.log
+  [ -n "${FRAMES:-}" ] || { echo "STOP: serve FRAMES=f1,f2,..."; exit 1; }
+  step "4/5 PROVA: fotogrammi $FRAMES"
+  rm -rf out/prova; LASTP=$(echo "$FRAMES" | tr ',' '\n' | sort -n | tail -1)
+  $PY build_render.py -- $D out/prova --frames 1 $LASTP --only $FRAMES --res 1920 1080 --samples ${SAMPLES:-8} --device $DEV --schedule $SCHED $CARGS 2>&1 | grep --line-buffered -E "\[build\]|Error|Traceback|rror|RRORE"
+  step "FINITO prova"; exit 0
 fi
 if [ "$MODE" = "preview" ]; then
   step "4/5 ANTEPRIMA: 2 fotogrammi al secondo, 960x540, durata reale (~6-8 min)"
@@ -243,8 +252,8 @@ if [ "$MODE" = "full" ]; then
   if [ "${NOFILL:-0}" = "1" ]; then   # pacchetto per il PC: fotogrammi veri + piani; ricostruzione, tramonto e video in locale
     step "5/5 pacchetto per il PC (NOFILL)"
     cp out/full_r/years.json out/years.json
-    tar -cf out/lyon_pod.tar -C out full_r $( [ "$NT" -gt 0 ] && echo night_r ) plan_day.json $( [ "$NT" -gt 0 ] && echo plan_night.json ) years.json && ls -lh out/lyon_pod.tar
-    step "FINITO"; echo "Scarica da city3d/out: lyon_pod.tar. Poi spegni il pod."; exit 0
+    tar -cf out/${CITY}_pod.tar -C out full_r $( [ "$NT" -gt 0 ] && echo night_r ) plan_day.json $( [ "$NT" -gt 0 ] && echo plan_night.json ) years.json && ls -lh out/${CITY}_pod.tar
+    step "FINITO"; echo "Scarica da city3d/out: ${CITY}_pod.tar. Poi spegni il pod."; exit 0
   fi
   step "5/5 video"
   bash pack.sh out/full   # eventuali png di vecchie partenze -> jpg

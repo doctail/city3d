@@ -7,9 +7,13 @@ LAT0, LON0 = 51.9221, 4.4795
 KX, KY = math.cos(math.radians(LAT0)) * 111320, 110540
 def loc(la, lo): return [round((lo - LON0) * KX), round((la - LAT0) * KY)]
 # nucleo dei dati (primi edifici BAG/hist a 51.9215,4.4878) -> Waterstad -> Kop van Zuid / Feijenoord -> Katendrecht / Maashaven / Charlois -> Wilhelminapier e centro attuale
-CP = [[1300, *loc(51.9215, 4.4878)], [1500, *loc(51.9210, 4.4840)], [1650, *loc(51.9190, 4.4840)], [1872, *loc(51.9120, 4.4880)],
+# apertura (22/12): il centro segue dove nascono gli edifici (misurato su hist.json: la citta' cresce verso ovest lungo la Rotte, x 640 -> -180 m fra 1340 e 1480)
+CP = [[1300, 560, -70], [1340, 541, -67], [1360, 492, -41], [1380, 429, -34], [1400, 402, -27], [1420, 342, -4], [1440, 290, 3], [1460, 254, 24], [1480, 241, 36], [1560, 241, 36], [1650, *loc(51.9190, 4.4840)], [1872, *loc(51.9120, 4.4880)],
       [1920, *loc(51.9040, 4.4850)], [1950, *loc(51.9020, 4.4800)], [1995, *loc(51.9060, 4.4830)], [2026, *loc(51.9080, 4.4850)]]
-OVR = {'camera': 'orbit_high', 'duration': 700, 'night_t': 640, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'c_path': CP, 'early': {'until_t': 560, 'deg_s': 0.9, 'pan': 0.85, 'pull': 0.15}}}
+# quota (m) che cresce con la citta': = 3.4 x raggio (95 percentile) dei vivi attorno al loro centro: tutto il borgo in quadro e grande; 1400 m (default) dal 1650
+AP = [[1300, 450], [1340, 460], [1360, 520], [1380, 600], [1400, 670], [1420, 760], [1440, 860], [1460, 940], [1500, 1000], [1560, 1100], [1650, 1400], [2026, 1400]]
+D_TOT = int(os.environ.get('RT_DUR', 600))
+OVR = {'camera': 'orbit_high', 'duration': D_TOT, 'night_t': D_TOT - 60, 'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'c_path': CP, 'alt_path': AP, 'alt_pull': True, 'spin': {'until_t': 64, 'deg_s': 3.2, 'ramp': 12}, 'early': {'until_t': 560, 'deg_s': 0.9, 'pan': 0.85, 'pull': 0.15}}}
 st = json.load(open('cities/rotterdam/story.json'))
 st['regia'].update(OVR)
 for k in ('drone', 'max_duration', 'lens'): st['regia'].pop(k, None)

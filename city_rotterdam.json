@@ -68,7 +68,7 @@
   "max": 1990
  },
  "land_from_buildings": true,
- "block_trees": 0.0003,
+ "block_trees": 0, "tree_scale": [1.8, 3.2], "tree_lift": 2.5,
  "park_trees": 0.006,
  "river_width": {
   "Nieuwe Maas": 400

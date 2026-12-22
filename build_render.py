@@ -1426,6 +1426,19 @@ def _real_models():
             for f_ in big.faces: f_.material_index = 0
             if r_.get('emit'):   # un po' di luce propria: i lati in ombra dei modelli con facce doppie restavano neri
                 _b = [n_ for n_ in mats[0].node_tree.nodes if n_.type == 'BSDF_PRINCIPLED'][0]; _b.inputs['Emission Color'].default_value = (*srgb(r_['color']), 1); _b.inputs['Emission Strength'].default_value = float(r_['emit'])
+        if r_.get('emit_tex') and not r_.get('color'):   # texture originali + la stessa texture in Emission: le ombre non diventano nere, i colori restano
+            for m_ in mats:
+                if m_ is None or not m_.use_nodes: continue
+                nt_ = m_.node_tree; bs_ = [n_ for n_ in nt_.nodes if n_.type == 'BSDF_PRINCIPLED']
+                if not bs_: continue
+                b_ = bs_[0]; bc_ = b_.inputs['Base Color']
+                if bc_.is_linked:
+                    nt_.links.new(bc_.links[0].from_socket, b_.inputs['Emission Color'])
+                else:
+                    b_.inputs['Emission Color'].default_value = bc_.default_value
+                b_.inputs['Emission Strength'].default_value = float(r_['emit_tex'])
+                if 'Roughness' in b_.inputs and not b_.inputs['Roughness'].is_linked: b_.inputs['Roughness'].default_value = max(b_.inputs['Roughness'].default_value, float(r_.get('rough', 0.85)))
+                if 'Metallic' in b_.inputs and not b_.inputs['Metallic'].is_linked: b_.inputs['Metallic'].default_value = 0.0
         if r_.get('strip'):   # toglie la lastra di piazza sotto al modello e centra sulla sola costruzione
             _zz = [v_.co.z for v_ in big.verts]; _thr = min(_zz) + float(r_['strip']) * (max(_zz) - min(_zz))
             bmesh.ops.delete(big, geom=[f_ for f_ in big.faces if all(v_.co.z < _thr for v_ in f_.verts)], context='FACES')
@@ -1599,11 +1612,13 @@ YF = {f: year_at(f) for f in range(F0, F1 + 1)}; DF = {f: _dur(f) for f in range
 # anno proprio del monumento durante una sosta: SCHED['lm_year'] = [[t0, t1, nome, y0, y1], ...] (secondi); l'anno della citta' resta com'e'
 _LMY = sorted([(float(i_[0]), float(i_[1]), i_[2], float(i_[3]), float(i_[4])) for i_ in ((SCHED or {}).get('lm_year') or [])])
 def _lm_year(nm, f):
-    t_ = (f - 1) / FPS; y_ = YF[f]; last = None
+    t_ = (f - 1) / FPS; y_ = YF[f]; last = None; first_ = None
     for t0, t1, n_, a_, b_ in _LMY:
         if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
+        if t_ < t0 and (SCHED or {}).get('lm_hold_start') and first_ is None: first_ = a_
         if t_ > t1: last = b_
+    if first_ is not None and last is None: return first_
     return max(y_, last) if last is not None else y_
 def growth(ch, f):
     y_, d_ = YF[f], DF[f]

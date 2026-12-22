@@ -957,7 +957,13 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         C0 = (fx_, fy_, 0.0)
         EO = OZ.get('early') or {}   # opt-in orbit.early {until_t, deg_s, pan, pull}: nei primi until_t s giro piu' veloce (deg_s) e il centro scivola sul bersaglio di ogni scheda senza monumento (pan 0..1, pull = quota di avvicinamento); assente = invariato
         _te, _de = float(EO.get('until_t', 0.0)), float(EO.get('deg_s', deg_s))
-        azo = lambda t: az_def + deg_s * t + (_de - deg_s) * min(max(t, 0.0), _te)
+        SPN = OZ.get('spin') or {}   # opt-in orbit.spin {until_t, deg_s, ramp}: giro piu' veloce (deg_s) nei primi until_t s, poi rallenta con smoothstep in `ramp` s; assente = invariato
+        _sp_a, _sp_r, _sp_d = float(SPN.get('until_t', 0.0)) - float(SPN.get('ramp', 10.0)), float(SPN.get('ramp', 10.0)), float(SPN.get('deg_s', deg_s)) - deg_s
+        def _spin(t):
+            if not SPN or t <= 0: return 0.0
+            if t <= _sp_a: return _sp_d * t
+            u_ = min((t - _sp_a) / max(_sp_r, 1e-6), 1.0); return _sp_d * (_sp_a + _sp_r * (u_ - u_ ** 3 + u_ ** 4 / 2.0))
+        azo = lambda t: az_def + deg_s * t + (_de - deg_s) * min(max(t, 0.0), _te) + _spin(t)
         _sm = lambda x: min(max(x, 0.0), 1.0) ** 2 * (3.0 - 2.0 * min(max(x, 0.0), 1.0))
         PANS = [(t0_, t1_, s_['_tg']) for t0_, t1_, s_ in SOSTA_T if EO.get('pan') and s_.get('_tg') is not None and s_['_tg'].get('kind') != 'landmark' and t0_ < _te + 6.0] if EO else []
         def panw(t):
@@ -991,7 +997,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         AP = OZ.get('alt_path')   # opzionale: quota che cresce con la citta' [[anno, quota_m], ...] (assente = quota costante, comportamento NYC invariato)
         def dof(t):
             if not AP: return d_o * (1.0 - float(EO.get('pull', 0.0)) * panw(t)[0] if PANS else 1.0)
-            return float(np.interp(_ya(t), [p_[0] for p_ in AP], [p_[1] for p_ in AP])) / math.sin(math.radians(el_o))
+            return float(np.interp(_ya(t), [p_[0] for p_ in AP], [p_[1] for p_ in AP])) / math.sin(math.radians(el_o)) * ((1.0 - float(EO.get('pull', 0.0)) * panw(t)[0]) if (PANS and OZ.get('alt_pull')) else 1.0)   # opt-in orbit.alt_pull: l'avvicinamento 'pull' vale anche con alt_path
         TZ = bool(OZ.get('terrain_z'))   # opzionale: il bersaglio del monumento include la quota del terreno (citta' con rilievo, es. Notre-Dame de la Garde)
         wps = [(t_, Cof(t_), dof(t_), el_o, azo(t_), 35) for t_ in (sorted(set(np.arange(0.0, DUR + 0.01, 4.0).tolist() + (np.arange(0.0, _te + 8.0, 1.0).tolist() if PANS or _te else []))))]
         ZT = []   # intervalli di zoom su monumento (per il render rado: sempre completi)

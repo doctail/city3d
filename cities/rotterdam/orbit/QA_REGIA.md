@@ -1,4 +1,27 @@
-# QA regia Rotterdam (Long, orbit_high, 700 s, night 640 s) — rifatta 18/12/2026 con i 14 modelli veri
+# QA regia Rotterdam (Long, orbit_high, 600 s, night 540 s) — apertura rifatta 22/12/2026
+
+## Apertura 22/12/2026 (ordine del proprietario: nessun momento vuoto o lento, primi 30-60 s veloci)
+Problema misurato (schedule 18/12): 10-36 s = 28 anni in 26 s con 3 soste da 6 s ferme, camera in orbita lenta a 1400 m (fotogrammi a 10, 13, 16 s quasi identici); 1500 a 109 s. Script: `qa_apertura.py` (anni/s, edifici vivi IN QUADRO col frustum 35 mm 16:9 ogni 2 s, anno monotono, buchi, camera ferma, schede), `kit.regia_check`, `qa_corrispondenza.py`.
+Cambi: schede 1340-1400 da 4,0 s, 1400-1500 da 3,5 s, 1500-1700 da 4,0 s (testi e date invariati); `regia.early` {until_year 1700, rate_mul 3, creep 1,5}: anni 10-12 a/s fra le schede e +1,5 a/s DURANTE le schede (la citta' non e' mai ferma); Laurenskerk 9,5 s (era 11); tolta la scheda [Guessing] 'Moats and gates' (nessuna fonte datata); 'Delfshaven harbor' 1425 -> 1560 (nel 1425 Delfshaven ha 19 edifici nei dati: 19 in quadro; nel 1560 507; testo invariato "dug in 1389"); bersagli delle schede 1351-1500 sul centro di dove nascono gli edifici (hist.json: il borgo cresce verso ovest lungo la Rotte, x 640 -> -180 m); camera: centro del giro (c_path) e quota (alt_path, nuovo opt-in) che seguono il borgo: 460 m a 1340 -> 1000 m a 1500 -> 1400 m dal 1650 (tutto il borgo in quadro e grande invece di puntini), giro piu' veloce nei primi 64 s (orbit.spin, nuovo opt-in in `kit/regia_kit.py`: 3,2 gradi/s, poi rallenta; era 0,9) e avvicinamento del pan anche con alt_path (orbit.alt_pull). Anno 1940: la sosta del 14 maggio finiva a 1940.5 e la scheda seguente e' a 1940.45 (anno indietro di 0,05): sosta a 1940.4. Durata 700 -> 600 s (night_t 540): la musica va in loop, la durata si adegua; ritmo oltre il 1700 invariato (1700->1800: 45 s prima, 42 ora; 1900->2000: 218 s, 217 s).
+| misura | prima (18/12) | dopo (22/12) |
+|---|---|---|
+| 1500 raggiunto a | 109 s | **53 s** (1600: 162 -> 88 s; 1700: 214 -> 118 s) |
+| anni/s medi 10 s -> 1500 | 1,6 | 3,7; nelle corse 10-12 |
+| secondi con >= 5 anni/s (10 s -> 1500) | 0% | 28% (il resto sono schede da 3,5-4 s con la citta' che cresce) |
+| secondi con anno fermo (<0,5 a/s) 10 s -> 1500 | 49% | 19% (Laurenskerk, hover) |
+| schede 10-60 s | 5 (6 s) | 8 (3,5-4 s) + Laurenskerk |
+| edifici in quadro 12-60 s (ogni 2 s) | 19 (Delfshaven 1425) - 497 | **72 (hover Laurenskerk) - 720**, tutti >= 60 |
+| intervallo senza scheda/evento > 8 s, primi 120 s | 49-57 s | **0** |
+| camera ferma (pos<300 m e sguardo<150 m in 8 s, anno +10), tutto il video | 7 tratti (`regia_check` senza --aware) | **3** (83-93 s hover Waterstad, 110-119 s, 153-169 s); con --aware (hover dichiarati) 0 |
+| anno indietro dopo il rewind | 1 (1940.5 -> 1940.45) | 0 |
+| schede con bersaglio fuori campo / istanti con <20 edifici vivi | 0 / 0 | 0 / 0 (56 schede) |
+| tempo morto > 10 s (tutto il video) | solo 640-688 | solo 540-588 (notte + CTA + fonti) |
+| gate acqua monumenti (`kit gate --water-only`) | PASS | PASS (0 FAIL su 511 campioni) |
+| `kit qa rotterdam` | 0 FAIL | 0 FAIL (WARN solo di dati hist e dello schedule legacy in radice, come prima) |
+Piano rado `long/piano.json`: 6.662 fotogrammi su 14.400 (46%, passo 4, pieni 0-20 s e 530-600 s). Dati: fra 1480 e 1580 hist.json non ha edifici nuovi nel nucleo (720 fissi): la crescita visibile e' solo del contorno (limite dei dati, non della regia).
+Non verificabile qui: aspetto reale dei fotogrammi (niente bpy/GPU); l'inquadratura e' misurata con i centroidi in un frustum, i primi fotogrammi veri si vedono nella prova del pod (GO_POD.md: 6 fotogrammi dell'apertura).
+
+# Misure del 18/12/2026 (superate nei punti sopra dove diverso: durata 700 s, piano 7.263, primi 90 s a ritmo lento)
 Misurato in locale su `long/schedule_long.json` (generato da `make_orbit.py` dopo `wire_monuments.py`). Script: `kit.regia_check`, `qa_corrispondenza.py` (questa cartella). Edifici vivi = `data_rotterdam/hist.json` + `buildings.json` (anno schedule, entro 1000 m dal bersaglio camera).
 
 ## Cambi di oggi
