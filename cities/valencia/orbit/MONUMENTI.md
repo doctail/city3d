@@ -22,6 +22,8 @@ Controllati su fotogrammi CPU 640x360 a città 2026. NON controllati: crescita a
 | `City Hall (Casa Consistorial)` | 1906.5-1933 | 10 (facciata est) | 54 | media |
 | `Palacio de Comunicaciones (Correos)` | 1913-1922 | 200 (facciata ovest) | 57 | media |
 
+Modelli Sketchfab (2009.5 / 2005.8 in poi, prima il procedurale; `cities/valencia/models/real/`): `Agora`, `Palau de les Arts`.
+
 ## Solo di passaggio (campo largo, niente Short)
 - Ponti (`Puente del Mar`, `Real`, `Serranos`, `San Jose`, `Trinidad`): sagoma sottile; vanno bene come gruppo in un'inquadratura larga.
 - `Estadio de Mestalla`: anello generico (la sosta 1923 regge solo con scheda).
