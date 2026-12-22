@@ -1,0 +1,16 @@
+[
+ {
+  "file": "palau.npz",
+  "replace": [
+   "Palau de les Arts"
+  ],
+  "year": 2005.8
+ },
+ {
+  "file": "agora.npz",
+  "replace": [
+   "Agora"
+  ],
+  "year": 2009.5
+ }
+]

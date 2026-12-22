@@ -1551,6 +1551,32 @@ def _real_models():
         big.free(); log('modello vero', _pf[0], ':', len(bands), 'fasce')
         RM.append({'nm': r_.get('nm') or rep[0]['nm'], 'b0': float(r_['y0']), 'd0': None, 'span': float(r_['span']), 'nb': nb, 'bands': bands, 'show': r_.get('spire', {}).get('show', [[-1e9, 1e9]]), 'zb': zb})
 if LM and (SCHED or {}).get('real_models'): _real_models()
+# mesh leggere precotte per citta' (cities/<nome>/models/real/real_models.json, es. tools/valencia_real_models.py): da 'year'
+# (anno proprio del monumento) sostituiscono le parti parametriche 'replace'; prima restano quelle, con le loro fasi
+RMS = []
+def _swap_models():
+    import numpy as _n
+    d_ = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cities', str(CITY.get('name', '')).lower(), 'models', 'real')
+    if not os.path.exists(os.path.join(d_, 'real_models.json')): return
+    for r_ in json.load(open(os.path.join(d_, 'real_models.json'))):
+        old_ = [p_ for p_ in PARTS if p_['nm'] in r_['replace']]
+        if not old_: continue
+        z_ = _n.load(os.path.join(d_, r_['file'])); v_, f_, c_ = z_['v'].astype(float), z_['f'], z_['c'] / 255.0
+        zb_ = min(p_['z0'] for p_ in old_)
+        if os.path.exists(f'{DATA}/dem.npz'): v_[:, 2] += float(dem_at(v_[:, 0].mean(), v_[:, 1].mean()))   # stesso rilievo delle parti
+        bm_ = bmesh.new(); col_ = bm_.loops.layers.color.new('col')
+        vs_ = [bm_.verts.new(p_) for p_ in v_.tolist()]
+        lin_ = _n.where(c_ > 0.04045, ((c_ + 0.055) / 1.055) ** 2.4, c_ / 12.92).tolist()
+        for tri_, k_ in zip(f_.tolist(), lin_):
+            try: fc_ = bm_.faces.new([vs_[i_] for i_ in tri_])
+            except ValueError: continue
+            for l_ in fc_.loops: l_[col_] = (*k_, 0.0)   # alfa 0: niente finestre del materiale citta'
+        bm_.normal_update()
+        o_ = obj('rm_' + r_['file'].split('.')[0], bm_, CM); o_.data.color_attributes.active_color_name = 'col'
+        o_.location.z = -5000.0; ZBASE[o_.name] = zb_
+        RMS.append({'obj': o_, 'nm': r_['replace'], 'year': float(r_['year'])})
+        log('modello vero', o_.name, len(f_), 'facce dal', r_['year'])
+if LM: _swap_models()
 if CITY.get('merge_parts') and PARTS:
     from mathutils import Matrix as _Mx
     _grp = {}
@@ -1841,8 +1867,13 @@ for _fi, f in enumerate(_FRAMES):
     for ch in CHUNKS:
         g_ = growth(ch, fv); setvis(ch['obj'], g_ < 0.002)
         if g_ >= 0.002 and abs(ch['obj'].scale.z - g_) > 1e-4: ch['obj'].scale.z = g_
+    sw_ = set()
+    for rm_ in RMS:
+        on_ = all((_lm_year(n_, fv) if _LMY else YF[fv]) >= rm_['year'] for n_ in rm_['nm'])
+        setvis(rm_['obj'], not on_)
+        if on_: sw_.update(rm_['nm'])
     for pt in PARTS:
-        g_ = growth(pt, fv); o_ = pt['obj']; hid = g_ < 0.002
+        g_ = growth(pt, fv); o_ = pt['obj']; hid = g_ < 0.002 or pt['nm'] in sw_
         if VISSET.get(o_.name) != hid: o_.location.z = -5000.0 if hid else pt['z0']; VISSET[o_.name] = hid
         if not hid and abs(o_.scale.z - g_) > 1e-4: o_.scale.z = g_
     for rm_ in RM:
