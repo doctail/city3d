@@ -52,3 +52,6 @@ def plaza(items):
 print(f'[water_fix] piazza Encarnacion: {p1}+{p2} edifici liberati', flush=True)
 json.dump(B2, open(f'{D}/buildings.json', 'w')); json.dump(H2, open(f'{D}/hist.json', 'w'))
 print(f'[water_fix] terra aggiunta sotto {len(wet)} edifici; ritardati {m1}+{m2}, tolti {x1}+{x2}', flush=True)
+# 4) nessuna casa dentro monumenti, mura, isolati scomparsi e palazzi grandi
+sys.path.insert(0, __file__.rsplit('/', 1)[0]); import overlap_fix
+overlap_fix.run(D, C)
