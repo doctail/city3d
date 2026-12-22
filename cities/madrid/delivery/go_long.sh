@@ -1,7 +1,7 @@
 #!/bin/bash
-# Madrid LONG: render rado 600 s (cities/madrid/orbit/long/piano.json: 7.136 fotogrammi, niente notte). Il GO lo da' la chat.
+# Madrid LONG: render rado 600 s (cities/madrid/orbit/long/piano.json: 7.172 fotogrammi, niente notte). Il GO lo da' la chat.
 # Si ferma con "STOP:" o "ERRORE:" (exit diverso da 0) se GPU, commit, file o rilancio non vanno.
-PIN=04ce5c4
+PIN=d47cb6b
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
