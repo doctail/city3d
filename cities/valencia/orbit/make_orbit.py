@@ -10,16 +10,17 @@ from kit import regia_kit as RK, landmarks_kit as LK
 DATA = sys.argv[1] if len(sys.argv) > 1 else 'data_valencia'
 OUT = sys.argv[2] if len(sys.argv) > 2 else 'cities/valencia/orbit/long'
 STORY = 'cities/valencia/story.json'
-DURATION, NIGHT_T = 540.0, 525.0
+DURATION = 660.0   # preset story_first: si parte dal 1238, niente notte, recap 20 s
 LEGGI = 1.0   # s in piu' di lettura per scheda: con gli anni che corrono nessun vuoto oltre 10 s
-st = json.load(open(STORY))
+from kit.geo import load_story
+st = load_story(STORY); st['regia']['preset'] = None   # preset gia' applicato; il lock automatico del kit toglieva i monumenti dagli zoom: il gate si controlla in fondo
 LK.build(STORY, DATA, montage=False, quiet=True)
 R, C = st['regia'], st['montaggio']['cards']
 
 # centro del giro: citta' islamica -> cinta 1356 -> Ensanche -> citta' d'oggi (verso il fiume spostato e il mare, senza uscire dalla citta')
 CP = [[1238, 10, 0], [1356, -90, -100], [1800, -80, -130], [1865, -60, -200], [1900, 0, -350], [1950, 150, -450], [1970, 250, -550], [2026, 300, -550]]
 AP = [[1238, 600], [1356, 850], [1800, 950], [1900, 1600], [1950, 2000], [2026, 2300]]
-R.update({'camera': 'orbit_high', 'duration': DURATION, 'night_t': NIGHT_T, 'rmax': 30.0,
+R.update({'camera': 'orbit_high', 'duration': DURATION, 'rmax': 30.0,
           'orbit': {'deg_s': 0.9, 'alt': 1400, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'terrain_z': True, 'c_path': CP, 'alt_path': AP}})
 for k in ('drone', 'max_duration', 'lens'): R.pop(k, None)
 
@@ -40,7 +41,7 @@ def card(title, **kw):
 
 
 # 1) soste doppione di una scheda: tolte (la scheda fa il lavoro, con lo zoom sul monumento)
-DROP = [1238.0, 1262, 1356, 1381, 1392, 1441, 1483, 1518, 1865, 1909.38, 1986, 1995]
+DROP = [1238.0, 1923.3, 1262, 1356, 1381, 1392, 1441, 1483, 1518, 1865, 1909.38, 1986, 1995]
 R['soste'] = [s for s in R['soste'] if not any(abs(s['y0'] - y) < 0.01 for y in DROP)]
 # 2) soste rimaste: l'anno non va mai all'indietro (y1 = y0), il monumento cresce con le sue fasi (lm_year)
 sosta(1703, y1=1703, lm_y0=1703, lm_y1=1741, dur=9)   # Puerta de los Hierros
@@ -50,7 +51,6 @@ sosta(1887, y1=1890.9, dur=6)
 sosta(1891, y1=1892)
 sosta(1906, y1=1906, lm_y0=1906, lm_y1=1917, dur=9)
 sosta(1915, y1=1915, lm_y0=1915, lm_y1=1928, dur=9)
-sosta(1923.3, target='area:[39.47453,-0.35816,250]', dur=5)   # Mestalla: anello generico (MONUMENTI.md), niente zoom
 sosta(1931, y1=1933, target='City Hall (Casa Consistorial)', shot='medium', lm_y0=1906.5, lm_y1=1933, dur=9)
 sosta(1957.78, dur=8)
 sosta(1964, dur=10)
@@ -69,7 +69,7 @@ for t in ('The Senyera coronada', 'The Senyera becomes official', 'The city rise
 
 # lato di ripresa dei monumenti (cities/valencia/orbit/MONUMENTI.md): azimut da est antiorario; elevazione solo dove la strada e' stretta
 LATO = {'La Llotja de la Seda': -135, 'Mercat Central': -100, 'Hemisferic': -100, 'Cathedral': -140, 'Micalet': -140, 'Torres de Serrans': 75,
-        'Torres de Quart': 178, 'Estació del Nord': 60, 'Plaza de Toros': -100, 'City Hall (Casa Consistorial)': 10}
+        'Torres de Quart': 178, 'Estació del Nord': 60, 'Plaza de Toros': -100, 'City Hall (Casa Consistorial)': 10, 'Oceanografic': -40}
 ELEV = {'Torres de Quart': 46.0}
 ROT_MAX, ROT_T = 80.0, 7.0   # correzione massima (gradi) e durata del raccordo (s): sopra, il giro diventerebbe un volo
 wrap = lambda a: (a + 180.0) % 360.0 - 180.0
@@ -89,12 +89,16 @@ RK.run(st, data_dir=DATA, out_dir=OUT, write=True, quiet=True)
 #    [titolo, lat, lon, quota di spostamento, scala distanza]
 PAN = [['The Furs of Valencia', 39.4770, -0.3700, 0.6, 1.0],
        ['Stone bridges over the Turia', 39.4768, -0.3710, 0.9, 1.15],
+       ['A hospital for the mad', 39.4702, -0.3815, 0.8, 0.8],
+       ["The fishermen's village burns", 39.4700, -0.3290, 0.55, 2.2],
+       ['Oranges go to sea', 39.4610, -0.3265, 0.55, 2.2],
+       ['Sorolla, painter of light', 39.4690, -0.3285, 0.55, 2.2],
        ['The Citadel goes', 39.4725, -0.3658, 1.0, 0.65],
        ['Russafa joins the city', 39.4625, -0.3725, 0.85, 1.0],
-       ['The seaside towns join', 39.4668, -0.3240, 1.0, 0.82],
+       ['The seaside towns join', 39.4668, -0.3240, 0.55, 2.1],
        ['The Ensanche (1887)', 39.4680, -0.3700, 0.7, 1.0],
        ['A convent becomes the main square (1891)', 39.4703, -0.3769, 1.0, 0.6],
-       ['Mestalla stadium (1923)', 39.47453, -0.35816, 1.0, 0.55],
+       ['Mestalla stadium (1923)', 39.47453, -0.35816, 0.65, 1.0],
        ['The Regional Exhibition', 39.4735, -0.3670, 1.0, 0.7],
        ['The Turia floods', 39.4760, -0.3730, 0.9, 0.95],
        ['THE GREAT FLOOD (14 October 1957)', 39.4760, -0.3730, 0.9, 0.95],
@@ -109,11 +113,11 @@ PAN = [['The Furs of Valencia', 39.4770, -0.3700, 0.6, 1.0],
 RAMP = {'Balansiya surrenders': 1238.8, 'The walls come down': 1868.0, 'A garden in the riverbed': 1988.5}
 RAMP_T = 6.5   # s di raccordo del pan
 PAN_LATO = {'The seaside towns join': -80}   # camera da sud: Cabanyal al centro, mare a destra, citta' a sinistra
-TIGHT = {'Hemisferic': 0.78, 'Oceanografic': 0.9}
+TIGHT = {'Hemisferic': 0.85, 'Oceanografic': 1.5}   # Oceanografic piu' largo: resta in quadro anche la citta'
 # monumenti vicini che crescono nella stessa sosta (la scheda li nomina): [nome dello zoom, monumento, anno iniziale, anno finale]
 VICINI = [['Hemisferic', 'Museu de les Ciencies', 1998.0, 2000.9], ['Oceanografic', 'Palau de les Arts', 2001.0, 2005.8], ['Oceanografic', 'Agora', 2008.5, 2009.5]]
 pr = RK.Proj.of(st)
-for fn in ('schedule_valencia.json', 'schedule_valencia_night.json'):
+for fn in ('schedule_valencia.json',):
     p = os.path.join(OUT, fn); s = json.load(open(p))
     win = {c['title']: (c['t_in'], c['t_out']) for c in s['cards']}
     for a, b, _y0, _y1, cap in s['soste']: win[cap] = (a, b)
@@ -151,7 +155,7 @@ for fn in ('schedule_valencia.json', 'schedule_valencia_night.json'):
         w = u * u * (3 - 2 * u) * (1 - v * v * (3 - 2 * v))
         Pn = Gn + (Pn - Gn) * (1 - (1 - TIGHT[n]) * w)[:, None]
     s['cam'] = [[k[0], [round(float(v), 1) for v in Pn[i]], [round(float(v), 1) for v in Gn[i]], k[3]] for i, k in enumerate(s['cam'])]
-    if not fn.endswith('_night.json'):
+    if True:
         for name, y1 in RAMP.items():
             a, b = win[name]; Y = [list(q_) for q_ in s['years']]
             y0 = float(np.interp(a + 0.1, [q_[0] for q_ in Y], [q_[1] for q_ in Y]))
@@ -162,7 +166,11 @@ for fn in ('schedule_valencia.json', 'schedule_valencia_night.json'):
     # il cantiere finisce al 45% della finestra: i fotogrammi centrali della sosta mostrano il monumento finito (22 dic: a meta' cantiere erano blocchi)
     s['lm_year'] = s['lm_year'] + [[a, b, m, y0, y1] for a, b, n, _p, _q in s['lm_year'] for z, m, y0, y1 in VICINI if z == n]
     s['lm_year'] = [[a, b, n, y0, round(y1 + 1.2 * (y1 - y0), 3)] for a, b, n, y0, y1 in s['lm_year']]
-    json.dump(s, open(os.path.join(OUT, fn.replace('valencia', 'long').replace('long_long', 'long')), 'w'))
+    from kit import view_gate as VG   # dopo pan e rotazioni: la citta' resta in campo
+    PTS = VG.points(DATA)
+    if os.environ.get('PRELOCK'): json.dump(s, open(os.environ['PRELOCK'], 'w'))
+    if VG.runs(*VG.series(s, PTS)): print('view lock finale: corretti', VG.lock(s, PTS), 's')   # solo se il gate e' rosso: il lock sposta l'inquadratura dal soggetto
+    json.dump(s, open(os.path.join(OUT, 'schedule_long.json'), 'w'))
     os.remove(p)
 with open(os.path.join(DATA, 'landmarks.json'), 'rb') as f, gzip.GzipFile(os.path.join(OUT, 'landmarks.json.gz'), 'wb', mtime=0) as g: g.write(f.read())
 print('ok ->', OUT)

@@ -12,15 +12,15 @@ os.chdir(ROOT)
 SCHED = os.path.join(ORB, 'long', 'schedule_long.json'); STORY = os.path.join(ORB, 'long', 'story_montaggio.json')
 S = json.load(open(SCHED)); st = json.load(open('cities/valencia/story.json'))
 
-# override di montaggio: titolo prima del capitolo I (11,7 s), Subscribe nel vuoto 170,1-179,4 s, marchio del canale
-st['montaggio'].update({'title_at': [9.5, 10.0, 11.2, 11.7], 'subscribe_t': 171.5, 'brand': 'TIMELAPSE CITIES',
+# override di montaggio (story_first): titolo sul primo cartello, Subscribe nel vuoto 73-82 s, marchio del canale
+st['montaggio'].update({'subscribe_t': 75.0, 'brand': 'TIMELAPSE CITIES',
                         'label_area': [260, 1660, 230, 900]})
 st['montaggio']['sources_card']['items'] = [   # in inglese: i titoli di story.sources sono in parte in italiano
-    'Ajuntament de València: city walls, towers, Cathedral and bridges (heritage files)', 'UNESCO World Heritage: La Lonja de la Seda',
+    'Ajuntament de València: city walls, towers, Cathedral and bridges (heritage files)', 'UNESCO: La Lonja de la Seda, the Water Tribunal, the Falles', 'Visit Valencia; Universitat de València; Valencia Plaza',
     'Universitat Politècnica de València: historic bridges', 'Wikipedia (ES, EN, CA): history of Valencia and its monuments',
     'INE censuses; M. Ardit Lucas, population estimates', 'Buildings: Dirección General del Catastro (CC BY 4.0)',
     'Terrain: Copernicus DEM; sea and port: ESA WorldCover 2021 (CC BY 4.0)', 'Streets, water and walls: © OpenStreetMap contributors (ODbL)',
-    '3D models (CC BY 4.0): see the video description', 'Music: "Waking to Reality", Unicorn Heads; "Monument", TrackTribe']
+    '3D models (CC BY 4.0): wipek, see the video description', 'Music: "Waking to Reality", Unicorn Heads; "Monument", TrackTribe']
 # effetti sonori: solo le soste rimaste nella schedule, nello stesso ordine
 caps = [x[4] for x in S['soste']]
 by = {s.get('caption'): s for s in st['regia']['soste']}

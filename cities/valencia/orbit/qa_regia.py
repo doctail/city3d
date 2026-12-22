@@ -11,7 +11,7 @@ from kit import regia_kit as RK
 
 D_ = sys.argv[1]; sp = sys.argv[2] if len(sys.argv) > 2 else 'cities/valencia/orbit/long/schedule_long.json'
 s = json.load(open(sp)); st = json.load(open('cities/valencia/story.json')); D = RK.Data(st, D_); pr = RK.Proj.of(st)
-Y = np.array(s['years']); T = s['night_t']; yr = lambda t: float(np.interp(t, Y[:, 0], Y[:, 1]))
+Y = np.array(s['years']); T = s.get('night_t') or s['end_plan']['recap'][0]; yr = lambda t: float(np.interp(t, Y[:, 0], Y[:, 1]))
 ct = np.array([c[0] for c in s['cam']]); P = np.array([c[1] for c in s['cam']]); G = np.array([c[2] for c in s['cam']])
 at = lambda t: (np.array([np.interp(t, ct, P[:, i]) for i in range(3)]), np.array([np.interp(t, ct, G[:, i]) for i in range(3)]))
 HX, HY = 18 / 35, 18 / 35 * 9 / 16   # mezzo campo (35 mm, sensore 36 mm, 16:9)
@@ -47,7 +47,7 @@ SUBJ = {'The Citadel goes': (39.4725, -0.3658), 'Russafa joins the city': (39.46
         'The Turia floods': (39.4760, -0.3730), 'THE GREAT FLOOD (14 October 1957)': (39.4760, -0.3730), 'The Plan Sur': (39.4520, -0.3870),
         'PLAN SUR: THE RIVER IS MOVED (1964-69)': (39.4520, -0.3870), 'The river is moved': (39.4520, -0.3870), 'A garden in the riverbed': (39.4720, -0.3660),
         'Calatrava arrives': (39.4720, -0.3640), "The America's Cup": (39.4590, -0.3250), 'DANA, 29 October 2024': (39.4350, -0.4000),
-        'Stone bridges over the Turia': (39.4770, -0.3700), 'Balansiya surrenders': (39.4757, -0.3762), 'The Cathedral and the water court': 'Cathedral',
+        'Stone bridges over the Turia': (39.4770, -0.3700), 'A hospital for the mad': (39.4702, -0.3815), "The fishermen's village burns": (39.4700, -0.3290), 'Oranges go to sea': (39.4610, -0.3265), 'Sorolla, painter of light': (39.4690, -0.3285), 'Balansiya surrenders': (39.4757, -0.3762), 'The Cathedral and the water court': 'Cathedral',
         'Torres de Serrans': 'Torres de Serrans', 'El Micalet': 'Micalet', 'Torres de Quart': 'Torres de Quart', 'La Llotja de la Seda': 'La Llotja de la Seda',
         'Ciutat de les Arts i les Ciències': 'Hemisferic',
         'The baroque Iron Gate (1703-41)': 'Cathedral', 'The bullring (1850-59)': 'Plaza de Toros', 'North Station (1906-17)': 'Estació del Nord',

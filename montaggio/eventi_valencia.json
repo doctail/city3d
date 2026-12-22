@@ -2,83 +2,77 @@
  "didascalie": [],
  "soste": [
   {
-   "t_in": 213.01,
-   "t_out": 222.01,
+   "t_in": 267.88,
+   "t_out": 276.88,
    "title": "The baroque Iron Gate",
    "sub": "1703-41"
   },
   {
-   "t_in": 261.57,
-   "t_out": 266.57,
+   "t_in": 323.24,
+   "t_out": 328.24,
    "title": "Siege of 1812",
    "sub": "1811-12"
   },
   {
-   "t_in": 277.8,
-   "t_out": 281.3,
+   "t_in": 339.16,
+   "t_out": 342.66,
    "title": "Plaza Redonda",
    "sub": "1840"
   },
   {
-   "t_in": 282.22,
-   "t_out": 291.22,
+   "t_in": 343.49,
+   "t_out": 352.49,
    "title": "The bullring",
    "sub": "1850-59"
   },
   {
-   "t_in": 319.98,
-   "t_out": 325.98,
+   "t_in": 400.85,
+   "t_out": 406.85,
    "title": "The Ensanche",
    "sub": "1887"
   },
   {
-   "t_in": 326.0,
-   "t_out": 329.5,
+   "t_in": 406.86,
+   "t_out": 410.36,
    "title": "A convent becomes the main square",
    "sub": "1891"
   },
   {
-   "t_in": 343.11,
-   "t_out": 352.11,
+   "t_in": 430.32,
+   "t_out": 439.32,
    "title": "North Station",
    "sub": "1906-17"
   },
   {
-   "t_in": 360.15,
-   "t_out": 369.15,
+   "t_in": 447.26,
+   "t_out": 456.26,
    "title": "Central Market",
    "sub": "1915-28"
   },
   {
-   "t_in": 370.1,
-   "t_out": 375.1,
-   "title": "Mestalla stadium",
-   "sub": "1923"
-  },
-  {
-   "t_in": 375.97,
-   "t_out": 384.97,
+   "t_in": 470.43,
+   "t_out": 479.43,
    "title": "City Hall square",
    "sub": "1931-33"
   },
   {
-   "t_in": 414.33,
-   "t_out": 422.33,
+   "t_in": 514.51,
+   "t_out": 522.51,
    "title": "THE GREAT FLOOD",
    "sub": "14 October 1957"
   },
   {
-   "t_in": 435.54,
-   "t_out": 445.54,
+   "t_in": 530.16,
+   "t_out": 540.16,
    "title": "PLAN SUR: THE RIVER IS MOVED",
    "sub": "1964-69"
   },
   {
-   "t_in": 492.62,
-   "t_out": 501.62,
+   "t_in": 581.39,
+   "t_out": 590.39,
    "title": "Oceanogràfic, Palau de les Arts, Àgora",
    "sub": "2001-09"
   }
  ],
- "subscribe_t": 171.5
+ "subscribe_t": 75.0
 }

@@ -360,10 +360,23 @@ def oceanografic():
         pts = [(16.4, 2.0), (15.0, 11.0), (11.5, 19.0), (6.0, 24.5), (0.2, 26.6)]
         for (r0, z0), (r1, z1) in zip(pts, pts[1:]):
             r.beam((x + r0 * math.cos(a), y + r0 * math.sin(a), z0), (x + r1 * math.cos(a), y + r1 * math.sin(a), z1), 0.7, 0.7, W, STO, 0.2, 'sphere')
-    for u, v, L, Wd, f in ((58, 26, 46, 18, 0.2), (30, -58, 58, 16, 0.25), (-30, 56, 36, 16, 0.3)):   # padiglioni bassi a volta bianca
-        r.prism(Fo.rect(u - L / 2, u + L / 2, v - Wd / 2, v + Wd / 2), 0, 5.0, '#b9c6c9', WIN, f, 'body')
-        for i, (k, z) in enumerate(((1.04, 6.2), (0.8, 7.6), (0.48, 8.6))):
-            r.prism(Fo.rect(u - L / 2 * 1.04, u + L / 2 * 1.04, v - Wd / 2 * k, v + Wd / 2 * k), 5.0 + i * 1.2, z, W, STO, f + 0.02, 'roof')
+    # padiglioni (22 dic sera): gusci a mandorla con base vetrata verde-acqua, volta curva a fette e costole bianche (prima: tre scatole)
+    for u, v, L, Wd, ang, f in ((58, 30, 52, 22, -8, 0.2), (28, -60, 66, 20, 6, 0.25), (-30, 58, 42, 20, -16, 0.3)):
+        x, y = Fo.at(u, v); G_ = Fr(x, y, -40.0 + ang); a_, b_ = L / 2, Wd / 2
+        r.prism(_vesica(G_, a_ + 2, b_ + 2), 0, 0.8, '#cfd3cf', STO, 0.04, 'found')
+        r.prism(_vesica(G_, a_ - 2, b_ - 2), 0.8, 4.0, '#5f93b0', WIN, f, 'body')
+        n = 7
+        for i in range(n):
+            t0, t1 = i / n, (i + 1) / n
+            k = math.sqrt(max(0.0, 1 - t0 * t0))
+            r.prism(_vesica(G_, a_ * (1 - 0.22 * t0 * t0), b_ * (0.16 + 0.84 * k)), 4.0 + 6.5 * t0, 4.0 + 6.5 * t1, W, STO, f + 0.02 + 0.01 * i, 'roof')
+        for j in range(-3, 4):
+            s_ = a_ * 0.24 * j; w_ = b_ * math.cos(math.pi * s_ / (2 * a_)) ** 0.8
+            top = 10.8 * (1 - 0.16 * (s_ / a_) ** 2)
+            for sg in (-1, 1):
+                r.beam((*G_.at(s_, sg * (w_ + 1.2)), 0.8), (*G_.at(s_, sg * w_ * 0.45), top), 0.5, 0.5, W, STO, f + 0.1, 'ribs')
+        r.beam((*G_.at(-a_ * 0.8, 0), 11.2), (*G_.at(a_ * 0.8, 0), 11.2), 0.9, 0.9, '#9fc0cf', STO, f + 0.12, 'ribs')
+    x, y = Fo.at(-20, -16); r.cyl(x, y, 9.0, 0, 3.5, '#cfd3cf', STO, 0.3, 'body', 24); r.cyl(x, y, 7.4, 3.5, 3.9, '#4f9fc0', STO, 0.34, 'body', 24)   # vasca rotonda
     for k in range(8):
         a = math.radians(45 * k + 1)
         def P(rr, da=0.0, z=None): q = (cx + rr * math.cos(a + da), cy + rr * math.sin(a + da)); return q if z is None else (*q, z)
@@ -489,7 +502,25 @@ def arts_pools():
     pool(108, 322, -46, 4, 14, 0.2)           # lato sud del museo
     cx, cy = F.to_local(2457.0, -2454.0)
     pool(cx - 62, cx + 66, cy - 44, cy + 40, 36, 0.3)   # laguna dell'Oceanografic
-    r.save(M + 'arts_pools.json', src='conoscenza generale: vasche semplificate, non rilevate', conf='low')
+    # giardini: aiuole lunghe e filari di palme ai bordi del piazzale (schematici, non rilevati)
+    cx_, cy_ = F.to_local(2457.0, -2454.0)
+    free = G.buffer(-6)
+    wet = uu([F.rect(u0, u1, v0, v1) for u0, u1, v0, v1 in ((-345, -130, -68, 62), (-90, 106, -54, 52), (102, 328, -52, 10),
+                                                              (cx_ - 100, cx_ + 110, cy_ - 90, cy_ + 92))])
+    ag = Point(2240.0, -2363.0).buffer(62.0)
+    for u0, u1, v0, v1 in ((130, 330, 18, 34), (130, 330, 50, 66), (356, 452, -58, -40), (356, 452, 34, 52), (-200, -20, 68, 82), (20, 100, 66, 80)):
+        g_ = F.rect(u0, u1, v0, v1)
+        if free.contains(g_) and not g_.intersects(wet) and not g_.intersects(ag):
+            r.prism(g_, 0, 0.55, '#6f8a3c', STO, 0.45, 'court')
+    for v_, u0, u1 in ((84, -330, 110), (-76, -300, 90), (42, 135, 340), (-24, 356, 455), (16, 356, 455), (-66, 356, 455), (62, 356, 455)):
+        u_ = float(u0)
+        while u_ <= u1:
+            q = Point(*F.at(u_, v_))
+            if free.contains(q) and not wet.contains(q) and not ag.contains(q):
+                r.cyl(q.x, q.y, 0.45, 0.2, 7.0, '#8a7458', STO, 0.6, 'court', 6)
+                r.cone(q.x, q.y, 3.4, 0.3, 6.6, 9.4, '#4d6b24', STO, 0.7, 'court', 8)
+            u_ += 16.0
+    r.save(M + 'arts_pools.json', src='conoscenza generale: vasche, aiuole e palme semplificate, non rilevate', conf='low')
 
 
 ALL = dict(serrans=serrans, quart=quart, cathedral=cathedral, llotja=llotja, mercat=mercat, nord=nord, cityhall=cityhall, correos=correos,

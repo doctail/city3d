@@ -9,7 +9,7 @@
   "radius_m": 12000,
   "start_year": 1238,
   "end_year": 2026,
-  "title": "EVOLUTION OF VALENCIA | 3D City Timelapse (1238–NOW) | No AI",
+  "title": "Valencia Moved Its River: 788 Years in 3D (1238–2026) | No AI",
   "data_source": "catastro",
   "data_dir": "data_valencia",
   "style_preset": "mediterranean",
@@ -605,6 +605,114 @@
    "url": "https://es.wikipedia.org/wiki/Bandera_de_la_Comunidad_Valenciana",
    "title": "Wikipedia ES, Bandera de la Comunidad Valenciana",
    "quote": "Originally the flag of the city of Valencia; official flag of the Valencian Community since 1982"
+  },
+  "S60": {
+   "url": "https://visitvalencia.com/en/what-to-do-valencia/gastronomy/where-to-drink/horchata",
+   "title": "Visit Valencia, Horchata",
+   "quote": "tiger nut arrived with the Islamic expansion; legend of James I: \"Això no és llet, això és or, xata!\", considered apocryphal",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S61": {
+   "url": "https://en.wikipedia.org/wiki/Alboraya",
+   "title": "Wikipedia, Alboraya / DO Chufa de Valencia",
+   "quote": "Chufa de Valencia PDO, L'Horta Nord",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S62": {
+   "url": "https://en.wikipedia.org/wiki/Bat_(heraldry)",
+   "title": "Wikipedia, Bat (heraldry); Visit Valencia, coat of arms",
+   "quote": "legend of a bat warning James I in 1238; historians doubt it explains the emblem",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S63": {
+   "url": "https://en.wikipedia.org/wiki/Vincent_Ferrer",
+   "title": "Wikipedia, Vincent Ferrer",
+   "quote": "born in Valencia 23 January 1350; canonised by Callixtus III in 1455",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S64": {
+   "url": "https://en.wikipedia.org/wiki/Joan_Gilabert_Jofr%C3%A9",
+   "title": "Wikipedia, Joan Gilabert Jofré; Actas Esp Psiquiatr 2008",
+   "quote": "1409 Hospital dels Ignocents, often cited as the first built only for the mentally ill",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S65": {
+   "url": "https://visitvalencia.com/en/santogrial",
+   "title": "Visit Valencia, The Holy Chalice",
+   "quote": "in Valencia Cathedral since 1437, handed over by Alfonso the Magnanimous; authenticity is a matter of belief",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S66": {
+   "url": "https://www.uv.es/uvweb/libraries-documentation-service/en/historical-library/collection/printed-books/incunabula-1285874132770.html",
+   "title": "Universitat de València, incunabula",
+   "quote": "Obres o trobes en lahors de la Verge Maria (c. 1474), first literary book printed in the Peninsula; Tirant lo Blanch, Spindeler 1490",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S67": {
+   "url": "https://en.wikipedia.org/wiki/Pope_Alexander_VI",
+   "title": "Wikipedia, Pope Alexander VI",
+   "quote": "administrator of Valencia 1458-1492, archbishop 1492, pope 11 August 1492",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S68": {
+   "url": "https://en.ara.cat/sunday/fallas-almost-300-years-of-history-of-festival-that-those-in-power-have-tried-to-tame_1_5678054.html",
+   "title": "Ara; Comunitat Valenciana, history of the Fallas",
+   "quote": "first written evidence in the 18th century; tradition of carpenters burning scraps before Saint Joseph; first Ninot exhibition 1934",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S69": {
+   "url": "https://ich.unesco.org/en/RL/valencian-fallas-festivity-00859",
+   "title": "UNESCO, Valencia Fallas festivity",
+   "quote": "inscribed 2016",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S70": {
+   "url": "https://ich.unesco.org/en/RL/water-tribunal-of-the-plain-of-valencia-00171",
+   "title": "UNESCO, Irrigators' tribunals of the Spanish Mediterranean coast",
+   "quote": "inscribed 2009",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S71": {
+   "url": "https://valenciaplaza.com/qui-vivia-en-el-cabanyal-durant-lincendi-de-1796",
+   "title": "Valencia Plaza, Qui vivia en el Cabanyal durant l'incendi de 1796",
+   "quote": "February 1796 fire destroyed about ninety houses and barraques; fishing village, boats hauled by oxen",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S72": {
+   "url": "https://www.visitvalencia.com/en/what-to-do-valencia/gastronomy/paella",
+   "title": "Visit Valencia, paella; Wikipedia, Paella",
+   "quote": "born around l'Albufera and l'Horta; snails, beans, rabbit or duck; paella = the pan",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S73": {
+   "url": "https://en.wikipedia.org/wiki/Carcaixent",
+   "title": "Wikipedia, Carcaixent; MAPA (orange history)",
+   "quote": "first orange grove around 1781 (V. Monzó); oranges shipped from the port of Valencia to Liverpool in 1850",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S74": {
+   "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla",
+   "title": "Wikipedia, Joaquín Sorolla",
+   "quote": "born in Valencia 27 February 1863; orphaned at two, probably by cholera",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S75": {
+   "url": "https://en.wikipedia.org/wiki/Vicente_Blasco_Ib%C3%A1%C3%B1ez",
+   "title": "Wikipedia, Vicente Blasco Ibáñez",
+   "quote": "born in Valencia 29 January 1867; La barraca (1898)",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S76": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Valencia_CF",
+   "title": "Wikipedia, History of Valencia CF",
+   "quote": "founded 18 March 1919; first president decided by a coin toss; Mestalla opened 20 May 1923, Valencia 1-0 Levante",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
+  },
+  "S77": {
+   "url": "https://en.wikipedia.org/wiki/Tirant_lo_Blanch",
+   "title": "Wikipedia, Tirant lo Blanch",
+   "quote": "in Don Quixote chapter 6 the book is spared from burning by the priest",
+   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
   }
  },
  "history": {
@@ -1499,128 +1607,28 @@
     "name": "Cabanyal-Canyamelar",
     "ring": [
      [
-      39.47433,
-      -0.32923
+      39.4638,
+      -0.3312
      ],
      [
-      39.47449,
-      -0.32918
+      39.47,
+      -0.3318
      ],
      [
-      39.47463,
-      -0.3291
+      39.4762,
+      -0.33
      ],
      [
-      39.47476,
-      -0.32898
+      39.4775,
+      -0.3268
      ],
      [
-      39.47487,
-      -0.32883
+      39.47,
+      -0.3262
      ],
      [
-      39.47499,
-      -0.32856
-     ],
-     [
-      39.47503,
-      -0.32836
-     ],
-     [
-      39.47504,
-      -0.32816
-     ],
-     [
-      39.47502,
-      -0.32796
-     ],
-     [
-      39.47497,
-      -0.32776
-     ],
-     [
-      39.47489,
-      -0.32758
-     ],
-     [
-      39.47479,
-      -0.32743
-     ],
-     [
-      39.47466,
-      -0.3273
-     ],
-     [
-      39.47452,
-      -0.32721
-     ],
-     [
-      39.47437,
-      -0.32716
-     ],
-     [
-      39.47421,
-      -0.32714
-     ],
-     [
-      39.46348,
-      -0.32891
-     ],
-     [
-      39.46326,
-      -0.32902
-     ],
-     [
-      39.46313,
-      -0.32914
-     ],
-     [
-      39.46302,
-      -0.32929
-     ],
-     [
-      39.46293,
-      -0.32946
-     ],
-     [
-      39.46287,
-      -0.32966
-     ],
-     [
-      39.46285,
-      -0.32996
-     ],
-     [
-      39.46287,
-      -0.33016
-     ],
-     [
-      39.46292,
-      -0.33036
-     ],
-     [
-      39.463,
-      -0.33054
-     ],
-     [
-      39.4631,
-      -0.33069
-     ],
-     [
-      39.46323,
-      -0.33082
-     ],
-     [
-      39.46337,
-      -0.33091
-     ],
-     [
-      39.46352,
-      -0.33096
-     ],
-     [
-      39.46368,
-      -0.33098
+      39.464,
+      -0.3272
      ]
     ],
     "born": [
@@ -1636,104 +1644,11 @@
      6
     ],
     "src": [
-     "S35"
+     "S35",
+     "S71"
     ],
     "conf": "low",
-    "note": "strip 90 m lungo Carrer de la Barraca (OSM); Canyamelar in zona a parte"
-   },
-   {
-    "name": "Canyamelar",
-    "ring": [
-     [
-      39.47166,
-      -0.33004
-     ],
-     [
-      39.47186,
-      -0.32996
-     ],
-     [
-      39.47202,
-      -0.32978
-     ],
-     [
-      39.47211,
-      -0.32953
-     ],
-     [
-      39.47213,
-      -0.32926
-     ],
-     [
-      39.47206,
-      -0.329
-     ],
-     [
-      39.47192,
-      -0.3288
-     ],
-     [
-      39.47178,
-      -0.3287
-     ],
-     [
-      39.47157,
-      -0.32865
-     ],
-     [
-      39.46356,
-      -0.33
-     ],
-     [
-      39.46341,
-      -0.33007
-     ],
-     [
-      39.46325,
-      -0.33025
-     ],
-     [
-      39.46316,
-      -0.3305
-     ],
-     [
-      39.46314,
-      -0.3307
-     ],
-     [
-      39.46319,
-      -0.33097
-     ],
-     [
-      39.46331,
-      -0.33119
-     ],
-     [
-      39.46349,
-      -0.33133
-     ],
-     [
-      39.4637,
-      -0.33138
-     ]
-    ],
-    "born": [
-     1750,
-     1837
-    ],
-    "seed": [
-     39.4672,
-     -0.33
-    ],
-    "era_height": [
-     3,
-     6
-    ],
-    "src": [
-     "S35"
-    ],
-    "conf": "low",
-    "note": "strip 60 m lungo Carrer del Progres (OSM)"
+    "note": "paese dei Poblats Marítims (Canyamelar, Cabanyal, Cap de França): poligono stimato sull'isolato storico; l'incendio del 1796 (S71) conferma il paese"
    }
   ],
   "walls": [
@@ -4278,611 +4193,6 @@
     ],
     "conf": "medium",
     "note": "parco aperto a tratti 1986-2000 circa: qui in blocco (ripiego accettato)"
-   },
-   {
-    "name": "Platform: Hemisferic 1",
-    "ring": [
-     [
-      39.456792,
-      -0.354348
-     ],
-     [
-      39.45698,
-      -0.354392
-     ],
-     [
-      39.456995,
-      -0.354415
-     ],
-     [
-      39.457046,
-      -0.354358
-     ],
-     [
-      39.457031,
-      -0.354336
-     ],
-     [
-      39.45704,
-      -0.35433
-     ],
-     [
-      39.457029,
-      -0.354148
-     ],
-     [
-      39.45699,
-      -0.353927
-     ],
-     [
-      39.456909,
-      -0.353726
-     ],
-     [
-      39.456807,
-      -0.353584
-     ],
-     [
-      39.456694,
-      -0.353489
-     ],
-     [
-      39.456529,
-      -0.353408
-     ],
-     [
-      39.456391,
-      -0.353369
-     ],
-     [
-      39.456385,
-      -0.35338
-     ],
-     [
-      39.456369,
-      -0.353357
-     ],
-     [
-      39.456319,
-      -0.353414
-     ],
-     [
-      39.456334,
-      -0.353437
-     ],
-     [
-      39.456325,
-      -0.353443
-     ],
-     [
-      39.456342,
-      -0.353682
-     ],
-     [
-      39.45639,
-      -0.353896
-     ],
-     [
-      39.456455,
-      -0.354046
-     ],
-     [
-      39.456558,
-      -0.354188
-     ],
-     [
-      39.456671,
-      -0.354284
-     ]
-    ],
-    "from": 1997.3,
-    "to": 99999,
-    "c": "urban",
-    "src": [
-     "S17"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Platform: Museu de les Ciencies 1",
-    "ring": [
-     [
-      39.456659,
-      -0.352609
-     ],
-     [
-      39.456554,
-      -0.352449
-     ],
-     [
-      39.456707,
-      -0.352284
-     ],
-     [
-      39.455462,
-      -0.350376
-     ],
-     [
-      39.45531,
-      -0.350541
-     ],
-     [
-      39.455205,
-      -0.35038
-     ],
-     [
-      39.454956,
-      -0.35065
-     ],
-     [
-      39.455061,
-      -0.35081
-     ],
-     [
-      39.454908,
-      -0.350975
-     ],
-     [
-      39.456152,
-      -0.352882
-     ],
-     [
-      39.456305,
-      -0.352718
-     ],
-     [
-      39.45641,
-      -0.352878
-     ]
-    ],
-    "from": 1998,
-    "to": 99999,
-    "c": "urban",
-    "src": [
-     "S17",
-     "S42"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Platform: Palau de les Arts 1",
-    "ring": [
-     [
-      39.458101,
-      -0.356688
-     ],
-     [
-      39.458185,
-      -0.357002
-     ],
-     [
-      39.458407,
-      -0.356904
-     ],
-     [
-      39.458324,
-      -0.35659
-     ],
-     [
-      39.458364,
-      -0.356543
-     ],
-     [
-      39.458416,
-      -0.356442
-     ],
-     [
-      39.458453,
-      -0.356323
-     ],
-     [
-      39.458473,
-      -0.35619
-     ],
-     [
-      39.458476,
-      -0.356048
-     ],
-     [
-      39.458462,
-      -0.355902
-     ],
-     [
-      39.458432,
-      -0.355757
-     ],
-     [
-      39.458387,
-      -0.355619
-     ],
-     [
-      39.458329,
-      -0.355493
-     ],
-     [
-      39.458259,
-      -0.355383
-     ],
-     [
-      39.45818,
-      -0.355294
-     ],
-     [
-      39.458094,
-      -0.355228
-     ],
-     [
-      39.458005,
-      -0.35519
-     ],
-     [
-      39.457951,
-      -0.355184
-     ],
-     [
-      39.457823,
-      -0.354704
-     ],
-     [
-      39.457601,
-      -0.354802
-     ],
-     [
-      39.457728,
-      -0.355282
-     ],
-     [
-      39.457688,
-      -0.355329
-     ],
-     [
-      39.457636,
-      -0.35543
-     ],
-     [
-      39.457599,
-      -0.355549
-     ],
-     [
-      39.457579,
-      -0.355682
-     ],
-     [
-      39.457576,
-      -0.355824
-     ],
-     [
-      39.457589,
-      -0.35597
-     ],
-     [
-      39.457619,
-      -0.356115
-     ],
-     [
-      39.457664,
-      -0.356252
-     ],
-     [
-      39.457723,
-      -0.356379
-     ],
-     [
-      39.457793,
-      -0.356489
-     ],
-     [
-      39.457872,
-      -0.356578
-     ],
-     [
-      39.457958,
-      -0.356644
-     ],
-     [
-      39.458047,
-      -0.356682
-     ]
-    ],
-    "from": 1997.5,
-    "to": 99999,
-    "c": "urban",
-    "src": [
-     "S17"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Platform: Agora 1",
-    "ring": [
-     [
-      39.454092,
-      -0.350214
-     ],
-     [
-      39.454112,
-      -0.350192
-     ],
-     [
-      39.454169,
-      -0.350181
-     ],
-     [
-      39.45418,
-      -0.350198
-     ],
-     [
-      39.454236,
-      -0.350139
-     ],
-     [
-      39.454225,
-      -0.350121
-     ],
-     [
-      39.454243,
-      -0.350051
-     ],
-     [
-      39.454263,
-      -0.350029
-     ],
-     [
-      39.45425,
-      -0.350008
-     ],
-     [
-      39.454264,
-      -0.349861
-     ],
-     [
-      39.454259,
-      -0.349703
-     ],
-     [
-      39.454232,
-      -0.349567
-     ],
-     [
-      39.454209,
-      -0.349508
-     ],
-     [
-      39.454144,
-      -0.349408
-     ],
-     [
-      39.454102,
-      -0.349369
-     ],
-     [
-      39.454003,
-      -0.349311
-     ],
-     [
-      39.453884,
-      -0.349278
-     ],
-     [
-      39.453768,
-      -0.34927
-     ],
-     [
-      39.453755,
-      -0.349249
-     ],
-     [
-      39.453734,
-      -0.349271
-     ],
-     [
-      39.453677,
-      -0.349282
-     ],
-     [
-      39.453666,
-      -0.349265
-     ],
-     [
-      39.45361,
-      -0.349325
-     ],
-     [
-      39.453622,
-      -0.349342
-     ],
-     [
-      39.453603,
-      -0.349412
-     ],
-     [
-      39.453583,
-      -0.349434
-     ],
-     [
-      39.453596,
-      -0.349455
-     ],
-     [
-      39.453582,
-      -0.349603
-     ],
-     [
-      39.453587,
-      -0.34976
-     ],
-     [
-      39.453614,
-      -0.349896
-     ],
-     [
-      39.453637,
-      -0.349955
-     ],
-     [
-      39.453702,
-      -0.350055
-     ],
-     [
-      39.453791,
-      -0.350127
-     ],
-     [
-      39.453901,
-      -0.350172
-     ],
-     [
-      39.454078,
-      -0.350194
-     ]
-    ],
-    "from": 2008.5,
-    "to": 99999,
-    "c": "urban",
-    "src": [
-     "S17"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Platform: Oceanografic 1",
-    "ring": [
-     [
-      39.453095,
-      -0.347544
-     ],
-     [
-      39.453124,
-      -0.347561
-     ],
-     [
-      39.453171,
-      -0.347437
-     ],
-     [
-      39.45327,
-      -0.347486
-     ],
-     [
-      39.453282,
-      -0.347449
-     ],
-     [
-      39.453312,
-      -0.347435
-     ],
-     [
-      39.453277,
-      -0.347305
-     ],
-     [
-      39.453374,
-      -0.347249
-     ],
-     [
-      39.453362,
-      -0.347212
-     ],
-     [
-      39.453375,
-      -0.347175
-     ],
-     [
-      39.453279,
-      -0.347115
-     ],
-     [
-      39.453318,
-      -0.346987
-     ],
-     [
-      39.453289,
-      -0.346972
-     ],
-     [
-      39.453278,
-      -0.346934
-     ],
-     [
-      39.453177,
-      -0.346979
-     ],
-     [
-      39.453133,
-      -0.346853
-     ],
-     [
-      39.453104,
-      -0.346869
-     ],
-     [
-      39.453076,
-      -0.346852
-     ],
-     [
-      39.453029,
-      -0.346975
-     ],
-     [
-      39.45293,
-      -0.346926
-     ],
-     [
-      39.452918,
-      -0.346963
-     ],
-     [
-      39.452888,
-      -0.346977
-     ],
-     [
-      39.452923,
-      -0.347107
-     ],
-     [
-      39.452825,
-      -0.347163
-     ],
-     [
-      39.452838,
-      -0.3472
-     ],
-     [
-      39.452824,
-      -0.347237
-     ],
-     [
-      39.452921,
-      -0.347297
-     ],
-     [
-      39.452882,
-      -0.347425
-     ],
-     [
-      39.452911,
-      -0.347441
-     ],
-     [
-      39.452922,
-      -0.347479
-     ],
-     [
-      39.453023,
-      -0.347434
-     ],
-     [
-      39.453066,
-      -0.347559
-     ]
-    ],
-    "from": 2001.5,
-    "to": 99999,
-    "c": "urban",
-    "src": [
-     "S17"
-    ],
-    "conf": "medium"
    },
    {
     "name": "Port: inner basin moles 1",
@@ -11860,6 +11170,839 @@
     ],
     "conf": "low",
     "note": "banchine di oggi (ESA WorldCover 2021), anno di costruzione per gruppi: approssimato"
+   },
+   {
+    "name": "Platform: Hemisferic 1",
+    "ring": [
+     [
+      39.456792,
+      -0.354348
+     ],
+     [
+      39.45698,
+      -0.354392
+     ],
+     [
+      39.456995,
+      -0.354415
+     ],
+     [
+      39.457046,
+      -0.354358
+     ],
+     [
+      39.457031,
+      -0.354336
+     ],
+     [
+      39.45704,
+      -0.35433
+     ],
+     [
+      39.457029,
+      -0.354148
+     ],
+     [
+      39.45699,
+      -0.353927
+     ],
+     [
+      39.456909,
+      -0.353726
+     ],
+     [
+      39.456807,
+      -0.353584
+     ],
+     [
+      39.456694,
+      -0.353489
+     ],
+     [
+      39.456529,
+      -0.353408
+     ],
+     [
+      39.456391,
+      -0.353369
+     ],
+     [
+      39.456385,
+      -0.35338
+     ],
+     [
+      39.456369,
+      -0.353357
+     ],
+     [
+      39.456319,
+      -0.353414
+     ],
+     [
+      39.456334,
+      -0.353437
+     ],
+     [
+      39.456325,
+      -0.353443
+     ],
+     [
+      39.456342,
+      -0.353682
+     ],
+     [
+      39.45639,
+      -0.353896
+     ],
+     [
+      39.456455,
+      -0.354046
+     ],
+     [
+      39.456558,
+      -0.354188
+     ],
+     [
+      39.456671,
+      -0.354284
+     ]
+    ],
+    "from": 1997.3,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Museu de les Ciencies 1",
+    "ring": [
+     [
+      39.456659,
+      -0.352609
+     ],
+     [
+      39.456554,
+      -0.352449
+     ],
+     [
+      39.456707,
+      -0.352284
+     ],
+     [
+      39.455462,
+      -0.350376
+     ],
+     [
+      39.45531,
+      -0.350541
+     ],
+     [
+      39.455205,
+      -0.35038
+     ],
+     [
+      39.454956,
+      -0.35065
+     ],
+     [
+      39.455061,
+      -0.35081
+     ],
+     [
+      39.454908,
+      -0.350975
+     ],
+     [
+      39.456152,
+      -0.352882
+     ],
+     [
+      39.456305,
+      -0.352718
+     ],
+     [
+      39.45641,
+      -0.352878
+     ]
+    ],
+    "from": 1998,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17",
+     "S42"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Palau de les Arts 1",
+    "ring": [
+     [
+      39.458101,
+      -0.356688
+     ],
+     [
+      39.458185,
+      -0.357002
+     ],
+     [
+      39.458407,
+      -0.356904
+     ],
+     [
+      39.458324,
+      -0.35659
+     ],
+     [
+      39.458364,
+      -0.356543
+     ],
+     [
+      39.458416,
+      -0.356442
+     ],
+     [
+      39.458453,
+      -0.356323
+     ],
+     [
+      39.458473,
+      -0.35619
+     ],
+     [
+      39.458476,
+      -0.356048
+     ],
+     [
+      39.458462,
+      -0.355902
+     ],
+     [
+      39.458432,
+      -0.355757
+     ],
+     [
+      39.458387,
+      -0.355619
+     ],
+     [
+      39.458329,
+      -0.355493
+     ],
+     [
+      39.458259,
+      -0.355383
+     ],
+     [
+      39.45818,
+      -0.355294
+     ],
+     [
+      39.458094,
+      -0.355228
+     ],
+     [
+      39.458005,
+      -0.35519
+     ],
+     [
+      39.457951,
+      -0.355184
+     ],
+     [
+      39.457823,
+      -0.354704
+     ],
+     [
+      39.457601,
+      -0.354802
+     ],
+     [
+      39.457728,
+      -0.355282
+     ],
+     [
+      39.457688,
+      -0.355329
+     ],
+     [
+      39.457636,
+      -0.35543
+     ],
+     [
+      39.457599,
+      -0.355549
+     ],
+     [
+      39.457579,
+      -0.355682
+     ],
+     [
+      39.457576,
+      -0.355824
+     ],
+     [
+      39.457589,
+      -0.35597
+     ],
+     [
+      39.457619,
+      -0.356115
+     ],
+     [
+      39.457664,
+      -0.356252
+     ],
+     [
+      39.457723,
+      -0.356379
+     ],
+     [
+      39.457793,
+      -0.356489
+     ],
+     [
+      39.457872,
+      -0.356578
+     ],
+     [
+      39.457958,
+      -0.356644
+     ],
+     [
+      39.458047,
+      -0.356682
+     ]
+    ],
+    "from": 1997.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Agora 1",
+    "ring": [
+     [
+      39.454092,
+      -0.350214
+     ],
+     [
+      39.454112,
+      -0.350192
+     ],
+     [
+      39.454169,
+      -0.350181
+     ],
+     [
+      39.45418,
+      -0.350198
+     ],
+     [
+      39.454236,
+      -0.350139
+     ],
+     [
+      39.454225,
+      -0.350121
+     ],
+     [
+      39.454243,
+      -0.350051
+     ],
+     [
+      39.454263,
+      -0.350029
+     ],
+     [
+      39.45425,
+      -0.350008
+     ],
+     [
+      39.454264,
+      -0.349861
+     ],
+     [
+      39.454259,
+      -0.349703
+     ],
+     [
+      39.454232,
+      -0.349567
+     ],
+     [
+      39.454209,
+      -0.349508
+     ],
+     [
+      39.454144,
+      -0.349408
+     ],
+     [
+      39.454102,
+      -0.349369
+     ],
+     [
+      39.454003,
+      -0.349311
+     ],
+     [
+      39.453884,
+      -0.349278
+     ],
+     [
+      39.453768,
+      -0.34927
+     ],
+     [
+      39.453755,
+      -0.349249
+     ],
+     [
+      39.453734,
+      -0.349271
+     ],
+     [
+      39.453677,
+      -0.349282
+     ],
+     [
+      39.453666,
+      -0.349265
+     ],
+     [
+      39.45361,
+      -0.349325
+     ],
+     [
+      39.453622,
+      -0.349342
+     ],
+     [
+      39.453603,
+      -0.349412
+     ],
+     [
+      39.453583,
+      -0.349434
+     ],
+     [
+      39.453596,
+      -0.349455
+     ],
+     [
+      39.453582,
+      -0.349603
+     ],
+     [
+      39.453587,
+      -0.34976
+     ],
+     [
+      39.453614,
+      -0.349896
+     ],
+     [
+      39.453637,
+      -0.349955
+     ],
+     [
+      39.453702,
+      -0.350055
+     ],
+     [
+      39.453791,
+      -0.350127
+     ],
+     [
+      39.453901,
+      -0.350172
+     ],
+     [
+      39.454078,
+      -0.350194
+     ]
+    ],
+    "from": 2008.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Oceanografic 1",
+    "ring": [
+     [
+      39.453043,
+      -0.346301
+     ],
+     [
+      39.452929,
+      -0.346231
+     ],
+     [
+      39.452823,
+      -0.346208
+     ],
+     [
+      39.452754,
+      -0.346214
+     ],
+     [
+      39.452757,
+      -0.346303
+     ],
+     [
+      39.452785,
+      -0.346436
+     ],
+     [
+      39.452832,
+      -0.346544
+     ],
+     [
+      39.452874,
+      -0.346603
+     ],
+     [
+      39.452924,
+      -0.34665
+     ],
+     [
+      39.453012,
+      -0.346698
+     ],
+     [
+      39.453118,
+      -0.346721
+     ],
+     [
+      39.453187,
+      -0.346715
+     ],
+     [
+      39.453184,
+      -0.346627
+     ],
+     [
+      39.453156,
+      -0.346494
+     ],
+     [
+      39.453109,
+      -0.346385
+     ]
+    ],
+    "from": 2001.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Oceanografic 2",
+    "ring": [
+     [
+      39.45368,
+      -0.346853
+     ],
+     [
+      39.453567,
+      -0.346839
+     ],
+     [
+      39.453474,
+      -0.346864
+     ],
+     [
+      39.453491,
+      -0.346984
+     ],
+     [
+      39.453543,
+      -0.347114
+     ],
+     [
+      39.4536,
+      -0.347184
+     ],
+     [
+      39.453673,
+      -0.347227
+     ],
+     [
+      39.453786,
+      -0.34724
+     ],
+     [
+      39.453878,
+      -0.347215
+     ],
+     [
+      39.453862,
+      -0.347095
+     ],
+     [
+      39.45381,
+      -0.346966
+     ],
+     [
+      39.453752,
+      -0.346895
+     ]
+    ],
+    "from": 2001.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Oceanografic 3",
+    "ring": [
+     [
+      39.452999,
+      -0.34753
+     ],
+     [
+      39.453015,
+      -0.347582
+     ],
+     [
+      39.453045,
+      -0.347621
+     ],
+     [
+      39.453105,
+      -0.347644
+     ],
+     [
+      39.453147,
+      -0.347633
+     ],
+     [
+      39.453196,
+      -0.347582
+     ],
+     [
+      39.453213,
+      -0.347523
+     ],
+     [
+      39.453292,
+      -0.347453
+     ],
+     [
+      39.453351,
+      -0.34734
+     ],
+     [
+      39.453371,
+      -0.347206
+     ],
+     [
+      39.453351,
+      -0.347073
+     ],
+     [
+      39.453292,
+      -0.346959
+     ],
+     [
+      39.453204,
+      -0.346884
+     ],
+     [
+      39.4531,
+      -0.346857
+     ],
+     [
+      39.452996,
+      -0.346884
+     ],
+     [
+      39.452908,
+      -0.346959
+     ],
+     [
+      39.452849,
+      -0.347073
+     ],
+     [
+      39.452828,
+      -0.347206
+     ],
+     [
+      39.452849,
+      -0.34734
+     ],
+     [
+      39.452908,
+      -0.347453
+     ]
+    ],
+    "from": 2001.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Oceanografic 4",
+    "ring": [
+     [
+      39.452561,
+      -0.347197
+     ],
+     [
+      39.452435,
+      -0.347079
+     ],
+     [
+      39.452319,
+      -0.34702
+     ],
+     [
+      39.452314,
+      -0.347125
+     ],
+     [
+      39.452333,
+      -0.347281
+     ],
+     [
+      39.452372,
+      -0.34742
+     ],
+     [
+      39.452409,
+      -0.347503
+     ],
+     [
+      39.452455,
+      -0.347578
+     ],
+     [
+      39.452541,
+      -0.347676
+     ],
+     [
+      39.452646,
+      -0.347757
+     ],
+     [
+      39.452723,
+      -0.347791
+     ],
+     [
+      39.452724,
+      -0.34763
+     ],
+     [
+      39.452698,
+      -0.347481
+     ],
+     [
+      39.452634,
+      -0.347308
+     ]
+    ],
+    "from": 2001.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Oceanografic 5",
+    "ring": [
+     [
+      39.453213,
+      -0.347983
+     ],
+     [
+      39.453227,
+      -0.348072
+     ],
+     [
+      39.453266,
+      -0.348147
+     ],
+     [
+      39.453325,
+      -0.348198
+     ],
+     [
+      39.453394,
+      -0.348216
+     ],
+     [
+      39.453463,
+      -0.348198
+     ],
+     [
+      39.453522,
+      -0.348147
+     ],
+     [
+      39.453561,
+      -0.348072
+     ],
+     [
+      39.453575,
+      -0.347983
+     ],
+     [
+      39.453561,
+      -0.347894
+     ],
+     [
+      39.453522,
+      -0.347818
+     ],
+     [
+      39.453463,
+      -0.347767
+     ],
+     [
+      39.453394,
+      -0.34775
+     ],
+     [
+      39.453325,
+      -0.347767
+     ],
+     [
+      39.453266,
+      -0.347818
+     ],
+     [
+      39.453227,
+      -0.347894
+     ]
+    ],
+    "from": 2001.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
    }
   ],
   "bridges": [
@@ -12916,7 +13059,7 @@
  ],
  "regia": {
   "music": "waking_monument",
-  "duration": 511.5,
+  "duration": 660,
   "night": true,
   "open": {
    "year": 2026,
@@ -13033,19 +13176,6 @@
     "conf": "medium"
    },
    {
-    "y0": 1923.3,
-    "y1": 1923.5,
-    "dur": 3.5,
-    "caption": "Mestalla stadium (1923)",
-    "target": "Estadio de Mestalla",
-    "shot": "medium",
-    "fx": "crowd",
-    "src": [
-     "S21"
-    ],
-    "conf": "medium"
-   },
-   {
     "y0": 1931,
     "y1": 1933,
     "dur": 4,
@@ -13105,7 +13235,8 @@
   ],
   "rmin": 0.5,
   "rmax": 8.0,
-  "pacing": "story"
+  "pacing": "story",
+  "preset": "story_first"
  },
  "montaggio": {
   "style": "mattia",
@@ -13115,7 +13246,7 @@
   ],
   "title": [
    "VALENCIA",
-   "1238 TO NOW"
+   "THE CITY THAT MOVED ITS RIVER"
   ],
   "end": [
    "VALENCIA · 788 YEARS",
@@ -13123,6 +13254,22 @@
   ],
   "events": [],
   "cards": [
+   {
+    "y": 1238,
+    "title": "Balansiya, between river and sea",
+    "lines": [
+     "A walled city on a bend of the Turia, a few kilometres from the Mediterranean.",
+     "All around it: l'Horta, the irrigated farmland that still feeds Valencia."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S39",
+     "S49"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "Muslim walled city"
+   },
    {
     "y": 1238.0,
     "title": "Balansiya surrenders",
@@ -13139,7 +13286,23 @@
     "shot": "medium"
    },
    {
-    "y": 1238.85,
+    "y": 1239,
+    "title": "The bat that woke the king",
+    "lines": [
+     "Legend says a bat woke the camp of James I just in time to stop a night attack.",
+     "Historians doubt it, but a bat still rides on top of the city's coat of arms."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S62"
+    ],
+    "conf": "low",
+    "kind": "legend",
+    "shot": "medium",
+    "target": "Muslim walled city"
+   },
+   {
+    "y": 1240,
     "title": "The city empties",
     "lines": [
      "Muslims who wish to leave may go south of the Xúquer (Júcar). One estimate says 50,000 do.",
@@ -13153,10 +13316,11 @@
     "conf": "medium",
     "target": "Muslim walled city",
     "shot": "top",
-    "note": "50,000 is a single secondary figure (Wikipedia Valencia); other sources let Muslims stay under Christian rule"
+    "note": "50,000 is a single secondary figure (Wikipedia Valencia); other sources let Muslims stay under Christian rule",
+    "kind": "people"
    },
    {
-    "y": 1239,
+    "y": 1244,
     "title": "A new Valencia",
     "lines": [
      "Valencia's Jews receive a quarter of their own, walled in 1390.",
@@ -13169,6 +13333,38 @@
     ],
     "conf": "medium",
     "target": "Muslim walled city",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1250,
+    "title": "Orxata, from tiger nuts",
+    "lines": [
+     "The tiger nut came to these fields with Al-Andalus.",
+     "Orxata is made from it, and the chufa of l'Horta Nord now has a protected origin."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S60",
+     "S61"
+    ],
+    "conf": "medium",
+    "kind": "food",
+    "shot": "wide"
+   },
+   {
+    "y": 1255,
+    "title": "'That is gold, girl!'",
+    "lines": [
+     "A girl offers the king a white drink. He calls it gold: 'això és or, xata!'",
+     "A sweet story about the name orxata. Almost surely invented."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S60"
+    ],
+    "conf": "low",
+    "kind": "saying",
     "shot": "medium"
    },
    {
@@ -13201,7 +13397,8 @@
     ],
     "conf": "high",
     "target": "Cathedral",
-    "shot": "medium"
+    "shot": "medium",
+    "kind": "tradition"
    },
    {
     "y": 1348,
@@ -13217,6 +13414,21 @@
     "target": "Christian expansion within the 1356 wall",
     "shot": "top",
     "sober": true
+   },
+   {
+    "y": 1350,
+    "title": "Vicent Ferrer is born",
+    "lines": [
+     "Born in Valencia in 1350, the Dominican friar preaches across Europe.",
+     "He is made a saint in 1455, and the city still celebrates him."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S63"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "shot": "medium"
    },
    {
     "y": 1356,
@@ -13266,6 +13478,22 @@
     "shot": "close"
    },
    {
+    "y": 1409,
+    "title": "A hospital for the mad",
+    "lines": [
+     "Friar Jofré sees a man with a mental illness being beaten in the street.",
+     "He founds the Hospital dels Ignocents, often called the first of its kind in Europe."
+    ],
+    "hold_s": 6.5,
+    "src": [
+     "S64"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "shot": "medium",
+    "target": "area:[39.4702,-0.3815,250]"
+   },
+   {
     "y": 1429,
     "title": "El Micalet",
     "lines": [
@@ -13278,6 +13506,22 @@
     "conf": "medium",
     "target": "Micalet",
     "shot": "close"
+   },
+   {
+    "y": 1437,
+    "title": "The Holy Chalice",
+    "lines": [
+     "King Alfonso the Magnanimous leaves a stone cup to the Cathedral.",
+     "Many believe it is the cup of the Last Supper: a matter of faith, not proof."
+    ],
+    "hold_s": 6.5,
+    "src": [
+     "S65"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "shot": "medium",
+    "target": "Cathedral"
    },
    {
     "y": 1460,
@@ -13295,6 +13539,21 @@
     "shot": "close"
    },
    {
+    "y": 1474,
+    "title": "Poems in print",
+    "lines": [
+     "A poetry contest in praise of the Virgin becomes a book, around 1474.",
+     "It is called the first literary book printed in the Iberian Peninsula."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S66"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "shot": "medium"
+   },
+   {
     "y": 1483,
     "title": "La Llotja de la Seda",
     "lines": [
@@ -13308,6 +13567,38 @@
     "conf": "high",
     "target": "La Llotja de la Seda",
     "shot": "medium"
+   },
+   {
+    "y": 1490,
+    "title": "Tirant lo Blanch",
+    "lines": [
+     "A tale of knights, love and war by Joanot Martorell comes off a Valencia press.",
+     "Cervantes later has a priest save it from the fire in Don Quixote."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S66",
+     "S77"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "shot": "medium"
+   },
+   {
+    "y": 1492,
+    "title": "A Borgia pope",
+    "lines": [
+     "Rodrigo Borgia, in charge of the Church of Valencia since 1458, becomes its first archbishop.",
+     "A few weeks later he is Pope Alexander VI."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S67"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "shot": "wide",
+    "target": "Cathedral"
    },
    {
     "y": 1500,
@@ -13338,7 +13629,8 @@
     ],
     "conf": "high",
     "target": "Christian expansion within the 1356 wall",
-    "shot": "medium"
+    "shot": "medium",
+    "kind": "people"
    },
    {
     "y": 1526,
@@ -13388,7 +13680,8 @@
     "conf": "high",
     "target": "Christian expansion within the 1356 wall",
     "shot": "top",
-    "sober": true
+    "sober": true,
+    "kind": "people"
    },
    {
     "y": 1667,
@@ -13405,7 +13698,8 @@
     ],
     "conf": "medium",
     "target": "Basilica of the Virgin",
-    "shot": "medium"
+    "shot": "medium",
+    "kind": "tradition"
    },
    {
     "y": 1706.07,
@@ -13440,20 +13734,35 @@
     "sober": true
    },
    {
-    "y": 1758,
-    "title": "A prosperous Bourbon city",
+    "y": 1777,
+    "title": "Fire for Saint Joseph",
     "lines": [
-     "From 1758 to 1802 Valencia enjoys a period of affluence under Charles III. Silk is its main industry.",
-     "The Palau de Justícia is one of its monuments."
+     "Tradition says carpenters burned old wood and lamp stands before Saint Joseph's Day.",
+     "By the 1700s the street bonfires are on record: the Falles."
     ],
-    "hold_s": 5,
+    "hold_s": 6,
     "src": [
-     "S34"
+     "S68"
     ],
     "conf": "medium",
-    "target": "Christian expansion within the 1356 wall",
-    "shot": "top",
-    "note": "1758 = start of the period cited by Wikipedia; no single event"
+    "kind": "tradition",
+    "shot": "medium"
+   },
+   {
+    "y": 1796,
+    "title": "The fishermen's village burns",
+    "lines": [
+     "Cabanyal lives by the sea: barraques of reed and straw, boats hauled up by oxen.",
+     "In February 1796 a fire destroys about ninety homes."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S71"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "shot": "medium",
+    "target": "area:[39.4700,-0.3290,600]"
    },
    {
     "y": 1808,
@@ -13468,7 +13777,8 @@
     ],
     "conf": "high",
     "target": "Torres de Quart",
-    "shot": "wide"
+    "shot": "wide",
+    "kind": "people"
    },
    {
     "y": 1812.03,
@@ -13485,6 +13795,51 @@
     "conf": "high",
     "target": "fire:Siege of 1812",
     "shot": "wide"
+   },
+   {
+    "y": 1852,
+    "title": "Paella",
+    "lines": [
+     "Farm workers cook rice in a wide, flat pan over a wood fire, with snails, beans, rabbit or duck.",
+     "In Valencian, paella is simply the name of the pan."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S72"
+    ],
+    "conf": "medium",
+    "kind": "food",
+    "shot": "wide"
+   },
+   {
+    "y": 1856,
+    "title": "Oranges go to sea",
+    "lines": [
+     "The first orange groves are recent: Carcaixent, about 1781.",
+     "By 1850 Valencian oranges are sailing from the port to Liverpool."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S73"
+    ],
+    "conf": "medium",
+    "kind": "food",
+    "shot": "wide",
+    "target": "area:[39.4600,-0.3270,700]"
+   },
+   {
+    "y": 1863,
+    "title": "Sorolla, painter of light",
+    "lines": [
+     "Born here in 1863, orphaned at two, Joaquín Sorolla grows up to paint the light of these beaches."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S74"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "shot": "medium"
    },
    {
     "y": 1865.14,
@@ -13560,6 +13915,20 @@
     "shot": "wide"
    },
    {
+    "y": 1898,
+    "title": "La barraca",
+    "lines": [
+     "Vicente Blasco Ibáñez, born in the city in 1867, puts the farmers of l'Horta into a novel that travels the world."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S75"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "shot": "wide"
+   },
+   {
     "y": 1900,
     "title": "A city of 215,687",
     "lines": [
@@ -13587,6 +13956,51 @@
     ],
     "conf": "high",
     "target": "area:[39.4735,-0.3670,600]",
+    "shot": "medium"
+   },
+   {
+    "y": 1919,
+    "title": "Valencia CF",
+    "lines": [
+     "The club is founded on 18 March 1919.",
+     "Its first president is chosen with a coin toss."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S76"
+    ],
+    "conf": "medium",
+    "kind": "sport",
+    "shot": "medium"
+   },
+   {
+    "y": 1924,
+    "title": "Mestalla stadium (1923)",
+    "lines": [
+     "On 20 May 1923 Mestalla opens with Valencia against Levante, the city rival.",
+     "Valencia wins 1-0."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S76"
+    ],
+    "conf": "high",
+    "kind": "sport",
+    "shot": "medium",
+    "target": "area:[39.47453,-0.35816,250]"
+   },
+   {
+    "y": 1934,
+    "title": "One figure is saved",
+    "lines": [
+     "Every Falla burns. But from 1934, visitors vote to save one small figure, the ninot indultat."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S68"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
     "shot": "medium"
    },
    {
@@ -13668,19 +14082,6 @@
     "note": "approval 22 Jul 1958, law 21 Dec 1961 from the internal control note; primary text not read"
    },
    {
-    "y": 1962,
-    "title": "A city of immigrants",
-    "lines": [
-     "The economy recovers in the early 1960s and the city grows fast, with workers drawn by major urban projects."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S34",
-     "S55"
-    ],
-    "conf": "medium"
-   },
-   {
     "y": 1969.97,
     "title": "The river is moved",
     "lines": [
@@ -13696,18 +14097,6 @@
     "conf": "medium",
     "target": "area:[39.4454,-0.3933,5200]",
     "shot": "wide"
-   },
-   {
-    "y": 1970,
-    "title": "Growing fast",
-    "lines": [
-     "The 1970 census counts 648,003 people, almost 30 percent more than in 1960."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S55"
-    ],
-    "conf": "high"
    },
    {
     "y": 1982,
@@ -13783,6 +14172,36 @@
     "shot": "wide"
    },
    {
+    "y": 2009,
+    "title": "The oldest court still meets",
+    "lines": [
+     "The Tribunal de les Aigües, the water court of the farmers, joins the UNESCO list.",
+     "No lawyers, no paperwork: cases are heard out loud, in Valencian."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S70"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "shot": "medium",
+    "target": "Cathedral"
+   },
+   {
+    "y": 2016,
+    "title": "The Falles join UNESCO",
+    "lines": [
+     "In 2016 the Falles are listed as Intangible Heritage of Humanity."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S69"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "shot": "wide"
+   },
+   {
     "y": 2024.83,
     "title": "DANA, 29 October 2024",
     "lines": [
@@ -13814,7 +14233,7 @@
   ],
   "chapters": [
    {
-    "y": 1238,
+    "y": 1244,
     "title": "Conquest and Settlement"
    },
    {
@@ -13845,25 +14264,20 @@
    "no_ai": "NO AI: every frame is rendered from open data",
    "items": [
     "Ajuntament de València: city walls, towers, Cathedral and bridges (heritage files)",
-    "UNESCO World Heritage: La Lonja de la Seda",
+    "UNESCO: La Lonja de la Seda, the Water Tribunal, the Falles",
+    "Visit Valencia; Universitat de València; Valencia Plaza",
     "Universitat Politècnica de València: historic bridges",
     "Wikipedia (ES, EN, CA): history of Valencia and its monuments",
     "INE censuses; M. Ardit Lucas, population estimates",
     "Buildings: Dirección General del Catastro (CC BY 4.0)",
     "Terrain: Copernicus DEM; sea and port: ESA WorldCover 2021 (CC BY 4.0)",
     "Streets, water and walls: © OpenStreetMap contributors (ODbL)",
-    "3D models (CC BY 4.0): see the video description",
+    "3D models (CC BY 4.0): wipek, see the video description",
     "Music: \"Waking to Reality\", Unicorn Heads; \"Monument\", TrackTribe"
    ]
   },
   "label_years": true,
-  "title_at": [
-   9.5,
-   10.0,
-   11.2,
-   11.7
-  ],
-  "subscribe_t": 171.5,
+  "subscribe_t": 75.0,
   "brand": "TIMELAPSE CITIES",
   "label_area": [
    260,

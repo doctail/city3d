@@ -1,96 +1,117 @@
 Valencia: regia automatica (kit/regia_kit.py)
 
-Durata 9:00.0  fotogrammi 12960  inquadrature 3  stacco medio ogni 180.0 s
-Musica: waking_monument  b_start 260.0  notte 525.0
+Durata 11:00.0  fotogrammi 15840  inquadrature 3  stacco medio ogni 220.0 s
+Musica: waking_monument  b_start 260.0  notte None
 
 ANCORE (video -> anno):
-   0:00.0   2026.00  
-   0:03.0   2026.00  
-   0:09.5   1238.00  
-   8:45.0   2026.00  
+   0:00.0   1238.00  
+   0:00.5   1238.00  
+   0:01.0   1238.00  
+  10:27.5   2026.00  
 
 SOSTE (video -> anni):
-  0:12.9-0:20.9  1238.0->1238.0  Balansiya surrenders  [forza 0.0]
-  0:21.0-0:29.0  1238.8->1238.8  The city empties  [forza 0.0]
-  0:29.0-0:35.5  1239.0->1239.0  A new Valencia  [forza 0.0]
-  0:38.1-0:45.1  1261.0->1261.0  The Furs of Valencia  [forza 0.0]
-  0:45.2-0:56.2  1262.0->1262.0  The Cathedral and the water court  [forza 0.0]
-  1:06.1-1:12.1  1348.0->1348.0  The Black Death  [forza 0.0]
-  1:13.0-1:21.0  1356.0->1356.0  A war, a bigger wall  [forza 0.0]
-  1:23.4-1:32.4  1377.0->1377.0  The Senyera coronada  [forza 0.0]
-  1:34.8-1:44.8  1398.0->1398.0  Torres de Serrans  [forza 0.0]
-  1:48.4-1:58.4  1429.0->1429.0  El Micalet  [forza 0.0]
-  2:02.0-2:12.0  1460.0->1460.0  Torres de Quart  [forza 0.0]
-  2:14.6-2:24.6  1483.0->1483.0  La Llotja de la Seda  [forza 0.0]
-  2:26.6-2:33.6  1500.0->1500.0  The largest city of the Crown  [forza 0.0]
-  2:35.8-2:43.8  1519.0->1519.0  The Germania  [forza 0.0]
-  2:44.6-2:50.1  1526.0->1526.0  Forced conversions  [forza 0.0]
-  2:59.4-3:05.9  1607.0->1607.0  Stone bridges over the Turia  [forza 0.0]
-  3:06.2-3:15.2  1609.0->1609.0  The Moriscos are expelled  [forza 0.0]
-  3:21.9-3:28.9  1667.0->1667.0  The Basilica and the Falles  [forza 0.0]
-  3:33.0-3:42.0  1703.0->1703.0  The baroque Iron Gate (1703-41)  [forza 5.8, bell]
-  3:42.4-3:48.4  1706.1->1706.1  The English ride in  [forza 0.0]
-  3:48.5-3:56.5  1707.0->1707.0  The Furs are abolished  [forza 0.0]
-  4:02.3-4:08.3  1758.0->1758.0  A prosperous Bourbon city  [forza 0.0]
-  4:14.1-4:21.1  1808.0->1808.0  The city rises  [forza 0.0]
-  4:21.6-4:26.6  1812.0->1812.0  Siege of 1812 (1811-12)  [forza 4.0, cannon]
-  4:26.6-4:34.6  1812.0->1812.0  Suchet takes Valencia  [forza 0.0]
-  4:37.8-4:41.3  1840.0->1842.0  Plaza Redonda (1840)  [forza 4.0, stone]
-  4:42.2-4:51.2  1850.0->1850.0  The bullring (1850-59)  [forza 6.8, crowd]
-  4:53.0-4:60.0  1865.1->1865.1  The walls come down  [forza 0.0]
-  5:00.4-5:06.4  1868.5->1868.5  The Citadel goes  [forza 0.0]
-  5:06.9-5:12.4  1873.0->1873.0  Capital of a canton  [forza 0.0]
-  5:12.8-5:18.8  1877.0->1877.0  Russafa joins the city  [forza 0.0]
-  5:20.0-5:26.0  1887.0->1890.9  The Ensanche (1887)  [forza 4.0, build]
-  5:26.0-5:29.5  1891.0->1892.0  A convent becomes the main square (1891)  [forza 7.0, crash]
-  5:30.1-5:36.1  1897.0->1897.0  The seaside towns join  [forza 0.0]
-  5:36.4-5:42.4  1900.0->1900.0  A city of 215,687  [forza 0.0]
-  5:43.1-5:52.1  1906.0->1906.0  North Station (1906-17)  [forza 4.8, train]
-  5:52.5-5:59.5  1909.0->1909.0  The Regional Exhibition  [forza 0.0]
-  6:00.1-6:09.1  1915.0->1915.0  Central Market (1915-28)  [forza 6.8, crowd]
-  6:10.1-6:15.1  1923.3->1923.5  Mestalla stadium (1923)  [forza 6.0, crowd]
-  6:16.0-6:25.0  1931.0->1933.0  City Hall square (1931-33)  [forza 4.8, build]
-  6:25.4-6:32.4  1936.8->1936.8  Capital of the Republic  [forza 0.0]
-  6:32.7-6:38.2  1939.2->1939.2  The war ends  [forza 0.0]
-  6:39.4-6:45.4  1950.0->1950.0  Half a million  [forza 0.0]
-  6:46.3-6:54.3  1957.8->1957.8  The Turia floods  [forza 0.0]
-  6:54.3-7:02.3  1957.8->1957.8  THE GREAT FLOOD (14 October 1957)  [forza 4.5, water]
-  7:02.7-7:09.7  1961.0->1961.0  The Plan Sur  [forza 0.0]
-  7:09.8-7:15.3  1962.0->1962.0  A city of immigrants  [forza 0.0]
-  7:15.5-7:25.5  1964.0->1970.0  PLAN SUR: THE RIVER IS MOVED (1964-69)  [forza 5.0, dig]
-  7:25.5-7:33.0  1970.0->1970.0  The river is moved  [forza 0.0]
-  7:33.0-7:38.5  1970.0->1970.0  Growing fast  [forza 0.0]
-  7:39.9-7:47.4  1982.0->1982.0  The Senyera becomes official  [forza 0.0]
-  7:47.9-7:55.4  1986.0->1986.0  A garden in the riverbed  [forza 0.0]
-  7:55.7-8:01.2  1989.0->1989.0  Calatrava arrives  [forza 0.0]
-  8:02.3-8:12.3  1998.0->1998.0  Ciutat de les Arts i les Ciències  [forza 0.0]
-  8:12.6-8:21.6  2001.0->2001.0  Oceanogràfic, Palau de les Arts, Àgora (2001-09)  [forza 4.8, chime]
-  8:22.3-8:27.8  2007.0->2007.0  The America's Cup  [forza 0.0]
-  8:29.9-8:38.9  2024.8->2024.8  DANA, 29 October 2024  [forza 0.0]
-  8:38.9-8:44.9  2025.0->2025.0  Valencia today  [forza 0.0]
+  0:04.4-0:10.4  1238.0->1238.0  Balansiya, between river and sea  [forza 0.0]
+  0:10.4-0:18.4  1238.0->1238.0  Balansiya surrenders  [forza 0.0]
+  0:18.5-0:25.5  1239.0->1239.0  The bat that woke the king  [forza 0.0]
+  0:25.6-0:33.6  1240.0->1240.0  The city empties  [forza 0.0]
+  0:34.0-0:40.5  1244.0->1244.0  A new Valencia  [forza 0.0]
+  0:41.2-0:47.7  1250.0->1250.0  Orxata, from tiger nuts  [forza 0.0]
+  0:48.2-0:54.7  1255.0->1255.0  'That is gold, girl!'  [forza 0.0]
+  0:55.3-1:02.3  1261.0->1261.0  The Furs of Valencia  [forza 0.0]
+  1:02.4-1:13.4  1262.0->1262.0  The Cathedral and the water court  [forza 0.0]
+  1:22.4-1:28.4  1348.0->1348.0  The Black Death  [forza 0.0]
+  1:28.6-1:34.6  1350.0->1350.0  Vicent Ferrer is born  [forza 0.0]
+  1:35.2-1:43.2  1356.0->1356.0  A war, a bigger wall  [forza 0.0]
+  1:45.4-1:54.4  1377.0->1377.0  The Senyera coronada  [forza 0.0]
+  1:56.6-2:06.6  1398.0->1398.0  Torres de Serrans  [forza 0.0]
+  2:07.7-2:15.2  1409.0->1409.0  A hospital for the mad  [forza 0.0]
+  2:17.3-2:27.3  1429.0->1429.0  El Micalet  [forza 0.0]
+  2:28.1-2:36.1  1437.0->1437.0  The Holy Chalice  [forza 0.0]
+  2:38.5-2:48.5  1460.0->1460.0  Torres de Quart  [forza 0.0]
+  2:50.0-2:56.5  1474.0->1474.0  Poems in print  [forza 0.0]
+  2:57.4-3:07.4  1483.0->1483.0  La Llotja de la Seda  [forza 0.0]
+  3:08.2-3:14.7  1490.0->1490.0  Tirant lo Blanch  [forza 0.0]
+  3:14.9-3:22.9  1492.0->1492.0  A Borgia pope  [forza 0.0]
+  3:23.7-3:30.7  1500.0->1500.0  The largest city of the Crown  [forza 0.0]
+  3:32.7-3:40.7  1519.0->1519.0  The Germania  [forza 0.0]
+  3:41.4-3:46.9  1526.0->1526.0  Forced conversions  [forza 0.0]
+  3:55.4-4:01.9  1607.0->1607.0  Stone bridges over the Turia  [forza 0.0]
+  4:02.1-4:11.1  1609.0->1609.0  The Moriscos are expelled  [forza 0.0]
+  4:17.1-4:24.1  1667.0->1667.0  The Basilica and the Falles  [forza 0.0]
+  4:27.9-4:36.9  1703.0->1703.0  The baroque Iron Gate (1703-41)  [forza 5.8, bell]
+  4:37.2-4:43.2  1706.1->1706.1  The English ride in  [forza 0.0]
+  4:43.3-4:51.3  1707.0->1707.0  The Furs are abolished  [forza 0.0]
+  4:58.6-5:05.6  1777.0->1777.0  Fire for Saint Joseph  [forza 0.0]
+  5:07.6-5:14.6  1796.0->1796.0  The fishermen's village burns  [forza 0.0]
+  5:15.8-5:22.8  1808.0->1808.0  The city rises  [forza 0.0]
+  5:23.2-5:28.2  1812.0->1812.0  Siege of 1812 (1811-12)  [forza 4.0, cannon]
+  5:28.2-5:36.2  1812.0->1812.0  Suchet takes Valencia  [forza 0.0]
+  5:39.2-5:42.7  1840.0->1842.0  Plaza Redonda (1840)  [forza 4.0, stone]
+  5:43.5-5:52.5  1850.0->1850.0  The bullring (1850-59)  [forza 6.8, crowd]
+  5:52.7-5:59.7  1852.0->1852.0  Paella  [forza 0.0]
+  6:00.1-6:06.6  1856.0->1856.0  Oranges go to sea  [forza 0.0]
+  6:07.3-6:13.8  1863.0->1863.0  Sorolla, painter of light  [forza 0.0]
+  6:14.1-6:21.1  1865.1->1865.1  The walls come down  [forza 0.0]
+  6:21.4-6:27.4  1868.5->1868.5  The Citadel goes  [forza 0.0]
+  6:27.9-6:33.4  1873.0->1873.0  Capital of a canton  [forza 0.0]
+  6:33.8-6:39.8  1877.0->1877.0  Russafa joins the city  [forza 0.0]
+  6:40.9-6:46.9  1887.0->1890.9  The Ensanche (1887)  [forza 4.0, build]
+  6:46.9-6:50.4  1891.0->1892.0  A convent becomes the main square (1891)  [forza 7.0, crash]
+  6:50.9-6:56.9  1897.0->1897.0  The seaside towns join  [forza 0.0]
+  6:57.0-7:03.5  1898.0->1898.0  La barraca  [forza 0.0]
+  7:03.7-7:09.7  1900.0->1900.0  A city of 215,687  [forza 0.0]
+  7:10.3-7:19.3  1906.0->1906.0  North Station (1906-17)  [forza 4.8, train]
+  7:19.6-7:26.6  1909.0->1909.0  The Regional Exhibition  [forza 0.0]
+  7:27.3-7:36.3  1915.0->1915.0  Central Market (1915-28)  [forza 6.8, crowd]
+  7:36.7-7:42.7  1919.0->1919.0  Valencia CF  [forza 0.0]
+  7:43.2-7:49.7  1924.0->1924.0  Mestalla stadium (1923)  [forza 0.0]
+  7:50.4-7:59.4  1931.0->1933.0  City Hall square (1931-33)  [forza 4.8, build]
+  7:59.5-8:05.5  1934.0->1934.0  One figure is saved  [forza 0.0]
+  8:05.8-8:12.8  1936.8->1936.8  Capital of the Republic  [forza 0.0]
+  8:13.1-8:18.6  1939.2->1939.2  The war ends  [forza 0.0]
+  8:19.7-8:25.7  1950.0->1950.0  Half a million  [forza 0.0]
+  8:26.5-8:34.5  1957.8->1957.8  The Turia floods  [forza 0.0]
+  8:34.5-8:42.5  1957.8->1957.8  THE GREAT FLOOD (14 October 1957)  [forza 4.5, water]
+  8:42.8-8:49.8  1961.0->1961.0  The Plan Sur  [forza 0.0]
+  8:50.2-9:00.2  1964.0->1970.0  PLAN SUR: THE RIVER IS MOVED (1964-69)  [forza 5.0, dig]
+  9:00.2-9:07.7  1970.0->1970.0  The river is moved  [forza 0.0]
+  9:08.9-9:16.4  1982.0->1982.0  The Senyera becomes official  [forza 0.0]
+  9:16.8-9:24.3  1986.0->1986.0  A garden in the riverbed  [forza 0.0]
+  9:24.6-9:30.1  1989.0->1989.0  Calatrava arrives  [forza 0.0]
+  9:31.1-9:41.1  1998.0->1998.0  Ciutat de les Arts i les Ciències  [forza 0.0]
+  9:41.4-9:50.4  2001.0->2001.0  Oceanogràfic, Palau de les Arts, Àgora (2001-09)  [forza 4.8, chime]
+  9:51.0-9:56.5  2007.0->2007.0  The America's Cup  [forza 0.0]
+  9:56.7-10:04.7  2009.0->2009.0  The oldest court still meets  [forza 0.0]
+  10:05.5-10:11.5  2016.0->2016.0  The Falles join UNESCO  [forza 0.0]
+  10:12.4-10:21.4  2024.8->2024.8  DANA, 29 October 2024  [forza 0.0]
+  10:21.4-10:27.4  2025.0->2025.0  Valencia today  [forza 0.0]
 
 ANNO OGNI 30 s:
-  0:00   2026.0  (0.00 anni/s)
-  0:30   1239.0  (0.00 anni/s)
-  1:00   1295.2  (8.67 anni/s)
-  1:30   1377.0  (0.00 anni/s)
-  2:00   1442.7  (8.67 anni/s)
-  2:30   1500.0  (0.00 anni/s)
-  3:00   1607.0  (0.00 anni/s)
-  3:30   1676.9  (8.67 anni/s)
-  4:00   1737.6  (8.67 anni/s)
-  4:30   1812.0  (0.00 anni/s)
-  5:00   1865.5  (4.97 anni/s)
-  5:30   1896.4  (5.59 anni/s)
-  6:00   1913.7  (6.89 anni/s)
-  6:30   1936.8  (0.00 anni/s)
-  7:00   1957.8  (0.00 anni/s)
-  7:30   1970.0  (0.00 anni/s)
-  8:00   1989.0  (0.00 anni/s)
-  8:30   2024.8  (2.00 anni/s)
+  0:00   1238.0  (0.00 anni/s)
+  0:30   1240.0  (0.00 anni/s)
+  1:00   1261.0  (0.00 anni/s)
+  1:30   1350.0  (0.00 anni/s)
+  2:00   1398.0  (0.00 anni/s)
+  2:30   1437.0  (0.00 anni/s)
+  3:00   1483.0  (0.00 anni/s)
+  3:30   1500.0  (0.00 anni/s)
+  4:00   1607.0  (0.00 anni/s)
+  4:30   1703.0  (0.00 anni/s)
+  5:00   1777.0  (0.00 anni/s)
+  5:30   1812.0  (0.00 anni/s)
+  6:00   1854.8  (7.10 anni/s)
+  6:30   1873.0  (0.00 anni/s)
+  7:00   1898.0  (0.00 anni/s)
+  7:30   1915.0  (0.00 anni/s)
+  8:00   1934.0  (0.00 anni/s)
+  8:30   1957.8  (0.00 anni/s)
+  9:00   1969.9  (0.49 anni/s)
+  9:30   1989.0  (2.13 anni/s)
+  10:00   2009.0  (0.00 anni/s)
+  10:30   1272.1  (25.86 anni/s)
 
-Velocita fuori dalle soste: mediana 8.67 anni/s, max 8.7 anni/s
-Soste: 58, 423 s (82% del giorno)
+Velocita fuori dalle soste: mediana 9.59 anni/s, max 9.6 anni/s
+Soste: 75, 542 s (87% del giorno)
 
 AVVISI:
-  - durata 540.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
+  - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
