@@ -1,25 +1,26 @@
-# Strato storico di Madrid: anno di urbanizzazione per distanza dalla Puerta del Sol (dalle piante storiche:
-# nucleo medievale attorno all'Alcazar; capitale 1561; Cerca di Filippo IV 1625; Ensanche di Castro 1860;
-# espansione del dopoguerra; periferie e PAU). Approssimato. Riusa build() di hist_nyc.
-import math, sys
-from hist_nyc import build, era_height
-LAT0, LON0 = 40.4169, -3.7035
-KX = math.cos(math.radians(LAT0)) * 111320; KY = 110540
-ALCAZAR = (40.4179, -3.7143)
-CURVE = [(0.0, 1450), (0.5, 1540), (1.0, 1580), (1.5, 1640), (1.8, 1860), (2.6, 1890), (3.3, 1920), (4.2, 1945),
-         (5.0, 1958), (7.0, 1970), (10.0, 1985), (14.0, 2003)]
-def interp(v, pts):
-    if v <= pts[0][0]: return pts[0][1]
-    for (a, ya), (b, yb) in zip(pts, pts[1:]):
-        if v <= b: return ya + (yb - ya) * (v - a) / (b - a)
-    return pts[-1][1]
-def urban_year(x, y):
-    la, lo = LAT0 + y / KY, LON0 + x / KX
-    d_sol = math.hypot(x, y) / 1000.0
-    d_alc = math.hypot((la - ALCAZAR[0]) * 111.0, (lo - ALCAZAR[1]) * 84.8)
-    # il nucleo medievale e' attorno all'Alcazar; la citta' poi cresce soprattutto verso est (il Manzanares chiude a ovest)
-    d = d_alc * (0.72 if x > -900 else 1.0)
-    wob = 9 * math.sin(x / 170.0) + 7 * math.sin(y / 230.0 + x / 410.0)
-    return interp(d, CURVE) + wob
+# Generato da kit/hist_kit.py (make-stub): modulo hist di madrid per build_render e run.sh.
+import os
+os.environ.setdefault('CITY3D_STORY', 'cities/madrid/story.json')
+from kit.hist_kit import urban_year, WALL_P
+
 if __name__ == '__main__':
-    build(sys.argv[1] if len(sys.argv) > 1 else 'data', urban_year)
+    from kit.hist_kit import main
+    main()
+    # Madrid (22 dic): il borgo medievale usciva a scacchiera. Case ruotate, di misura e altezza diverse, qualche corte vuota.
+    import sys, json, math, random
+    D = sys.argv[1] if len(sys.argv) > 1 else 'data_madrid'
+    H = json.load(open(f'{D}/hist.json')); out = []; rnd = random.Random(860)
+    for b in H:
+        early = b.get('y', 9999) < 1320
+        if not early: out.append(b); continue
+        r = b['r']; cx = sum(p[0] for p in r) / len(r); cy = sum(p[1] for p in r) / len(r)
+        mayrit = b.get('zone', '').startswith('Mayrit')
+        if rnd.random() < (0.2 if mayrit else 0.07): continue   # corte, orto
+        a = rnd.uniform(-0.4, 0.4) if mayrit else rnd.uniform(-0.15, 0.15)
+        kx, ky = rnd.uniform(0.7, 1.12), rnd.uniform(0.7, 1.12); dx, dy = rnd.uniform(-2.2, 2.2), rnd.uniform(-2.2, 2.2)
+        c, s = math.cos(a), math.sin(a)
+        b = dict(b, r=[[round(cx + dx + c * (p[0] - cx) * kx - s * (p[1] - cy) * ky, 2), round(cy + dy + s * (p[0] - cx) * kx + c * (p[1] - cy) * ky, 2)] for p in r],
+                 h=round(b.get('h', 8) * rnd.uniform(0.6, 1.35), 1))
+        out.append(b)
+    json.dump(out, open(f'{D}/hist.json', 'w'))
+    print('[hist_madrid] borgo irregolare:', len(H) - len(out), 'corti')

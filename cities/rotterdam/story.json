@@ -5111,7 +5111,7 @@
   }
  },
  "montaggio": {
-  "subscribe_t": 10.0,
+  "subscribe_t": 134.0,
   "style": "mattia",
   "open": [
    "ROTTERDAM TODAY",
@@ -5127,7 +5127,7 @@
    "ROTTERDAM · 726 YEARS",
    "WHICH CITY NEXT?"
   ],
-  "label_years": true,
+  "label_years": false,
   "events": [
    {
     "y": 1940.37,
@@ -5982,10 +5982,6 @@
   ],
   "chapters": [
    {
-    "y": 1340,
-    "title": "A Dam on the Rotte"
-   },
-   {
     "y": 1590,
     "title": "Waterstad and the Golden Age"
    },
@@ -6012,7 +6008,8 @@
    "max": 14,
    "no_ai": "NO AI: every frame is rendered from open data",
    "items": [
-    "Buildings and construction years: BAG (Kadaster), CC0",
+    "Buildings: 3DBAG (TU Delft, CC BY 4.0), built on the BAG (Kadaster); construction years from the BAG",
+    "Water, parks and streets: \u00a9 OpenStreetMap contributors (ODbL)",
     "Before the BAG: reconstructed growth curves, not surveyed footprints",
     "Landmarks: hand-modeled from public photos and drawings",
     "History: Wikipedia EN (Rotterdam, Bombing of Rotterdam, Erasmus Bridge and more)",

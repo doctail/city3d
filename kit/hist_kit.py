@@ -407,7 +407,7 @@ def _backup(D, name):
 def roads_pass(ctx, D):
     """Strade: nei gutting compaiono a 'until'; nelle zone i vicoli (larghezza < LANE_W) compaiono con la zona
     (max(rampa, prima casa vicina)) se l'anno attuale e' piu' tardo. I viali larghi non vengono anticipati."""
-    G = [(prep(_poly(ctx.P.ring(g['ring']))), _poly(ctx.P.ring(g['ring'])), float(g['until'])) for g in ctx.H.get('gutting', []) or []]
+    G = [(prep(_poly(ctx.P.ring(g['ring']))), _poly(ctx.P.ring(g['ring'])), float(g['until']), float(g.get('road_frac', 0.3))) for g in ctx.H.get('gutting', []) or []]   # road_frac (opt-in per gutting): quota di nastro dentro il ring oltre la quale aspetta 'until'
     if not (G or ctx.zones) or not (os.path.exists(os.path.join(D, 'roads.json')) or os.path.exists(os.path.join(D, 'roads_orig.json'))):
         return (0, 0)
     roads = _backup(D, 'roads'); n = m = 0
@@ -416,8 +416,8 @@ def roads_pass(ctx, D):
         except Exception: continue
         if q.is_empty: continue
         c = q.centroid; gut = False
-        for gp, gpoly, until in G:
-            if gp.contains(c) or (q.area > 0 and q.intersection(gpoly).area > 0.3 * q.area):
+        for gp, gpoly, until, frac in G:
+            if gp.contains(c) or (q.area > 0 and q.intersection(gpoly).area > frac * q.area):
                 gut = True
                 if r['y'] < until: r['y'] = until; n += 1
         if gut or r.get('rail') or q.length <= 0 or 2 * q.area / q.length >= LANE_W: continue

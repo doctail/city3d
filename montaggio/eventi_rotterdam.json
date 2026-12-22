@@ -1,0 +1,762 @@
+{
+ "didascalie": [
+  {
+   "t_in": 336.58,
+   "t_out": 341.18,
+   "date": "1940",
+   "title": "The bombing of Rotterdam",
+   "line": "14 May 1940",
+   "sober": true
+  },
+  {
+   "t_in": 465.54,
+   "t_out": 470.14,
+   "date": "1996",
+   "title": "Erasmus Bridge opens",
+   "line": "6 September 1996",
+   "sober": false
+  }
+ ],
+ "soste": [
+  {
+   "t_in": 33.21,
+   "t_out": 42.71,
+   "title": "Laurenskerk",
+   "sub": "1449-1525"
+  },
+  {
+   "t_in": 82.22,
+   "t_out": 89.22,
+   "title": "Waterstad: harbors on the Maas",
+   "sub": "1590-1640"
+  },
+  {
+   "t_in": 94.27,
+   "t_out": 100.77,
+   "title": "Pilgrim Fathers leave Delfshaven",
+   "sub": "1620"
+  },
+  {
+   "t_in": 190.83,
+   "t_out": 197.83,
+   "title": "The Nieuwe Waterweg opens",
+   "sub": "1872"
+  },
+  {
+   "t_in": 272.67,
+   "t_out": 283.67,
+   "title": "City Hall",
+   "sub": "1914-1920"
+  },
+  {
+   "t_in": 284.84,
+   "t_out": 295.84,
+   "title": "De Hef lift bridge",
+   "sub": "1927"
+  },
+  {
+   "t_in": 295.86,
+   "t_out": 306.86,
+   "title": "Van Nelle Factory",
+   "sub": "1931"
+  },
+  {
+   "t_in": 328.05,
+   "t_out": 338.05,
+   "title": "May 14, 1940: the bombing",
+   "sub": ""
+  },
+  {
+   "t_in": 367.02,
+   "t_out": 375.02,
+   "title": "Reconstruction and the Lijnbaan",
+   "sub": "1953"
+  },
+  {
+   "t_in": 390.62,
+   "t_out": 401.62,
+   "title": "Euromast",
+   "sub": "1960"
+  },
+  {
+   "t_in": 402.03,
+   "t_out": 410.03,
+   "title": "The busiest port on Earth",
+   "sub": "1962-2004"
+  },
+  {
+   "t_in": 433.12,
+   "t_out": 444.12,
+   "title": "Cube houses",
+   "sub": "1984"
+  },
+  {
+   "t_in": 454.46,
+   "t_out": 465.46,
+   "title": "Erasmus Bridge",
+   "sub": "1996"
+  },
+  {
+   "t_in": 472.63,
+   "t_out": 483.63,
+   "title": "Maastoren",
+   "sub": "2009"
+  },
+  {
+   "t_in": 483.66,
+   "t_out": 494.66,
+   "title": "Markthal",
+   "sub": "2014"
+  },
+  {
+   "t_in": 527.37,
+   "t_out": 535.37,
+   "title": "Rotterdam-Zuid: Charlois to Kop van Zuid",
+   "sub": ""
+  }
+ ],
+ "subscribe_t": 134.0,
+ "cards": [
+  {
+   "t_in": 10.34,
+   "t_out": 14.34,
+   "date": "1340",
+   "title": "A dam on the Rotte: city rights",
+   "lines": [
+    "Count William IV grants city rights in 1340."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 14.73,
+   "t_out": 18.73,
+   "date": "1351",
+   "title": "A canal to Delft",
+   "lines": [
+    "The Rotterdamse Schie canal opens around 1350."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 19.68,
+   "t_out": 23.68,
+   "date": "1368",
+   "title": "Markets by the Rotte",
+   "lines": [
+    "Fish, grain and cloth are sold along the dam."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 28.82,
+   "t_out": 32.32,
+   "date": "1433",
+   "title": "Burgundian rule",
+   "lines": [
+    "Holland passes to the Dukes of Burgundy."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 44.09,
+   "t_out": 47.59,
+   "date": "1466",
+   "title": "Erasmus is born",
+   "lines": [
+    "Desiderius Erasmus, the future scholar, is born in Rotterdam."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 48.56,
+   "t_out": 52.06,
+   "date": "1482",
+   "title": "Habsburg Netherlands",
+   "lines": [
+    "The Low Countries pass to the Habsburgs."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 53.12,
+   "t_out": 56.62,
+   "date": "1500",
+   "title": "Beyond the walls",
+   "lines": [
+    "Houses spill outside the old town limits."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 58.76,
+   "t_out": 62.76,
+   "date": "1530",
+   "title": "Herring and shipping",
+   "lines": [
+    "Trade on the Maas keeps the town growing."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 63.97,
+   "t_out": 67.97,
+   "date": "1550",
+   "title": "A busy river port",
+   "lines": [
+    "Barges and coasters crowd the Maas front."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 68.32,
+   "t_out": 73.32,
+   "date": "1560",
+   "title": "Delfshaven harbor",
+   "lines": [
+    "A harbor dug in 1389 on the Maas serves Delft."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 73.71,
+   "t_out": 77.71,
+   "date": "1572",
+   "title": "The Dutch Revolt",
+   "lines": [
+    "Rotterdam sides with William of Orange against Spain."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 78.02,
+   "t_out": 82.02,
+   "date": "1581",
+   "title": "The Dutch Republic",
+   "lines": [
+    "Holland breaks with Spain and joins the new republic."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 89.23,
+   "t_out": 93.23,
+   "date": "1602",
+   "title": "A chamber of the VOC",
+   "lines": [
+    "Rotterdam gets a chamber of the Dutch East India Company."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 100.78,
+   "t_out": 104.78,
+   "date": "1621",
+   "title": "Laurenskerk spire",
+   "lines": [
+    "A tower is added to the church between 1621 and 1645."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 106.77,
+   "t_out": 110.77,
+   "date": "1650",
+   "title": "A seaport takes shape",
+   "lines": [
+    "New quays and warehouses stretch along the Maas."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 112.41,
+   "t_out": 116.41,
+   "date": "1675",
+   "title": "About 30,000 people",
+   "lines": [
+    "By the 1670s Rotterdam has about 30,000 inhabitants."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 118.05,
+   "t_out": 122.55,
+   "date": "1700",
+   "title": "Wine and grain",
+   "lines": [
+    "Harbors fill with ships from England, France and the Baltic."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 128.58,
+   "t_out": 133.08,
+   "date": "1730",
+   "title": "The Maas keeps silting",
+   "lines": [
+    "Larger ships struggle to reach the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 141.37,
+   "t_out": 145.87,
+   "date": "1762",
+   "title": "Shipyards",
+   "lines": [
+    "Yards and rope walks line the harbors."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 154.81,
+   "t_out": 159.31,
+   "date": "1796",
+   "title": "A city of 53,212",
+   "lines": [
+    "The 1796 count finds 53,212 residents."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 162.94,
+   "t_out": 167.44,
+   "date": "1810",
+   "title": "Part of the French Empire",
+   "lines": [
+    "Napoleon annexes the Netherlands in 1810."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 172.5,
+   "t_out": 177.0,
+   "date": "1830",
+   "title": "Steamships arrive",
+   "lines": [
+    "Steam transforms trade on the Rhine and the Maas."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 182.7,
+   "t_out": 187.2,
+   "date": "1852",
+   "title": "Het Park",
+   "lines": [
+    "A landscape park opens on the Maas shore."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 197.86,
+   "t_out": 202.36,
+   "date": "1866",
+   "title": "A city of 115,277",
+   "lines": [
+    "The 1866 count: 115,277 inhabitants."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 203.0,
+   "t_out": 207.5,
+   "date": "1869",
+   "title": "Feijenoord joins",
+   "lines": [
+    "The south-bank district of Feijenoord is annexed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 208.8,
+   "t_out": 213.3,
+   "date": "1874",
+   "title": "Katendrecht joins",
+   "lines": [
+    "The harbor district on the south bank is annexed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 214.47,
+   "t_out": 218.97,
+   "date": "1878",
+   "title": "First Willemsbrug",
+   "lines": [
+    "A bridge and a railway bridge link the two banks (1878-79)."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 220.91,
+   "t_out": 225.41,
+   "date": "1886",
+   "title": "Delfshaven joins",
+   "lines": [
+    "The old harbor town is annexed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 226.84,
+   "t_out": 231.34,
+   "date": "1891",
+   "title": "A city of 203,500",
+   "lines": [
+    "Rotterdam passes 200,000 people."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 232.24,
+   "t_out": 236.74,
+   "date": "1895",
+   "title": "Charlois joins",
+   "lines": [
+    "Charlois and Kralingen are annexed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 237.68,
+   "t_out": 248.68,
+   "date": "1898",
+   "title": "The White House",
+   "lines": [
+    "Finished in 1898, 43 m: first high-rise in Europe."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 249.95,
+   "t_out": 260.95,
+   "date": "1903",
+   "title": "Hotel New York",
+   "lines": [
+    "Holland America Line builds its headquarters on the Kop van Zuid."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 261.47,
+   "t_out": 265.97,
+   "date": "1905",
+   "title": "A city of 379,017",
+   "lines": [
+    "The population nearly doubles in fourteen years."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 266.35,
+   "t_out": 270.85,
+   "date": "1907",
+   "title": "Waalhaven",
+   "lines": [
+    "A giant harbor basin is dug on the south bank (1907-1930)."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 306.89,
+   "t_out": 311.39,
+   "date": "1928",
+   "title": "Maashaven",
+   "lines": [
+    "More deep basins open the south bank to ships."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 312.94,
+   "t_out": 317.44,
+   "date": "1934",
+   "title": "De Doelen",
+   "lines": [
+    "A new concert hall opens; Hoogvliet and Pernis join the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 318.35,
+   "t_out": 322.85,
+   "date": "1937",
+   "title": "Maastunnel",
+   "lines": [
+    "Work starts on a tunnel under the Nieuwe Maas (1937-1942)."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 323.37,
+   "t_out": 327.87,
+   "date": "1939",
+   "title": "About 600,000 people",
+   "lines": [
+    "On the eve of war Rotterdam is the second city of the country."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 338.06,
+   "t_out": 342.56,
+   "date": "1940",
+   "title": "Homes and churches lost",
+   "lines": [
+    "About 25,000 homes and 24 churches are destroyed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 342.6,
+   "t_out": 347.1,
+   "date": "1940",
+   "title": "The city center is gone",
+   "lines": [
+    "About 2.6 km2 of the old center is destroyed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 347.15,
+   "t_out": 351.65,
+   "date": "1940",
+   "title": "What survived",
+   "lines": [
+    "City Hall, the Witte Huis and the shell of the Laurenskerk."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 351.71,
+   "t_out": 356.21,
+   "date": "1941",
+   "title": "IJsselmonde joins",
+   "lines": [
+    "The island south of the Maas is annexed to the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 357.35,
+   "t_out": 361.85,
+   "date": "1945",
+   "title": "Liberation",
+   "lines": [
+    "The war ends; about 80,000 people had lost their homes in 1940."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 362.13,
+   "t_out": 366.63,
+   "date": "1946",
+   "title": "A plan for a new center",
+   "lines": [
+    "Planners choose a modern city instead of copying the old one."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 375.05,
+   "t_out": 379.55,
+   "date": "1950",
+   "title": "Cranes rebuild the center",
+   "lines": [
+    "Offices and shops rise on the cleared ground."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 380.43,
+   "t_out": 384.93,
+   "date": "1953",
+   "title": "The Lijnbaan",
+   "lines": [
+    "Opened on 9 October 1953: Europe's first car-free shopping street."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 385.86,
+   "t_out": 390.36,
+   "date": "1957",
+   "title": "Station of 1957",
+   "lines": [
+    "A modern station replaces the old one."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 410.06,
+   "t_out": 414.56,
+   "date": "1962",
+   "title": "Busiest port on Earth",
+   "lines": [
+    "From 1962 to 2004 Rotterdam leads the world in tonnage."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 415.6,
+   "t_out": 420.1,
+   "date": "1966",
+   "title": "Zuid grows",
+   "lines": [
+    "Housing districts spread over Charlois and IJsselmonde."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 421.78,
+   "t_out": 426.28,
+   "date": "1973",
+   "title": "Maasvlakte",
+   "lines": [
+    "New land from the sea; containers move to the coast."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 428.49,
+   "t_out": 432.99,
+   "date": "1981",
+   "title": "New Willemsbrug",
+   "lines": [
+    "The new red bridge opens 150 m upstream."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 444.56,
+   "t_out": 449.06,
+   "date": "1986",
+   "title": "Busiest container port",
+   "lines": [
+    "Rotterdam also leads Europe in containers."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 449.83,
+   "t_out": 454.33,
+   "date": "1989",
+   "title": "Kop van Zuid",
+   "lines": [
+    "Old quays on the south bank become a new district."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 466.37,
+   "t_out": 470.87,
+   "date": "2000",
+   "title": "KPN Tower",
+   "lines": [
+    "A leaning telecom tower rises on the Wilhelminapier."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 494.69,
+   "t_out": 499.19,
+   "date": "2013",
+   "title": "Maasvlakte 2",
+   "lines": [
+    "A second land reclamation extends the port into the sea (2008-2013)."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 499.29,
+   "t_out": 510.29,
+   "date": "2013",
+   "title": "De Rotterdam",
+   "lines": [
+    "Rem Koolhaas's 151 m vertical city is completed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 510.55,
+   "t_out": 521.55,
+   "date": "2014",
+   "title": "A new Centraal",
+   "lines": [
+    "The current station is in operation from 2014."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 522.82,
+   "t_out": 527.32,
+   "date": "2019",
+   "title": "A city of 651,376",
+   "lines": [
+    "The 2020 count of people living in Rotterdam."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 535.4,
+   "t_out": 539.9,
+   "date": "2025",
+   "title": "Rotterdam today",
+   "lines": [
+    "A port city of containers, bridges and towers."
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 86.43,
+   "t_out": 89.23,
+   "num": "I",
+   "title": "Waterstad and the Golden Age"
+  },
+  {
+   "t_in": 207.5,
+   "t_out": 208.8,
+   "num": "II",
+   "title": "The New Waterway"
+  },
+  {
+   "t_in": 335.26,
+   "t_out": 338.06,
+   "num": "III",
+   "title": "Bombing and Reconstruction"
+  },
+  {
+   "t_in": 407.26,
+   "t_out": 410.06,
+   "num": "IV",
+   "title": "The World's Busiest Port"
+  },
+  {
+   "t_in": 463.57,
+   "t_out": 466.37,
+   "num": "V",
+   "title": "Skyline of the Maas"
+  }
+ ],
+ "cta": {
+  "t_in": 587.5,
+  "t_out": 592.0,
+  "text": "Which city should grow next? Tell me in the comments"
+ },
+ "sources_card": {
+  "t_in": 592.0,
+  "t_out": 600.0,
+  "items": [
+   "Buildings: 3DBAG (TU Delft, CC BY 4.0), built on the BAG (Kadaster); construction years from the BAG",
+   "Water, parks and streets: © OpenStreetMap contributors (ODbL)",
+   "Before the BAG: reconstructed growth curves, not surveyed footprints",
+   "Landmarks: hand-modeled from public photos and drawings",
+   "History: Wikipedia EN (Rotterdam, Bombing of Rotterdam, Erasmus Bridge and more)",
+   "Population: census figures; earlier values are rough estimates",
+   "Music: Waking to Reality, Unicorn Heads; Monument, TrackTribe (YouTube Audio Library)"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}

@@ -38,13 +38,13 @@ PACK_SKIP = {'hist.json', 'urban_kit.json', 'landmarks_walls.json', 'buildings_c
 MODEL = {
     "version": 1,
     "city": {"slug": "", "name": "", "country": "", "lat0": 0.0, "lon0": 0.0, "radius_m": 9000,
-             "start_year": 1200, "end_year": 2026, "title": "EVOLUTION OF <CITY> | 3D City Timelapse (<YEAR>–NOW) | No AI",
+             "start_year": 1200, "end_year": 2026, "title": "<City>: <what makes it unique> | <N> Years in a 3D Timelapse",
              "data_source": "catastro", "style_preset": "mediterranean",
              "population": [], "pop_src": [], "eras": []},
     "sources": {},
     "history": {"zones": [], "walls": [], "gutting": [], "lost": [], "fires": [], "water": [], "bridges": []},
     "landmarks": [],
-    "regia": {"camera": "drone", "music": "waking_monument", "duration": "auto", "night": True, "open": {"year": 2026, "rewind_to": 1200},
+    "regia": {"preset": "story_first", "music": "waking_monument", "duration": 660,
               "soste": [], "rmin": 0.5, "rmax": 8.0},
     "montaggio": {"open": [], "title": [], "end": [], "events": []},
 }
