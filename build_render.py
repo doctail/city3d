@@ -1714,6 +1714,8 @@ YF = {f: year_at(f) for f in range(F0, F1 + 1)}; DF = {f: _dur(f) for f in range
 _LMY = sorted([(float(i_[0]), float(i_[1]), i_[2], float(i_[3]), float(i_[4])) for i_ in ((SCHED or {}).get('lm_year') or [])])
 def _lm_year(nm, f):
     t_ = (f - 1) / FPS; y_ = YF[f]; last = None; first_ = None
+    rc_ = ((SCHED or {}).get('end_plan') or {}).get('recap')
+    if rc_ and (SCHED or {}).get('lm_wait') and t_ >= rc_[0]: return y_   # opt-in (Madrid): nel recap e dopo, i monumenti rifanno gli anni con la citta' (prima a 860 c'erano gia' Palazzo e Almudena)
     for t0, t1, n_, a_, b_ in _LMY:
         if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)

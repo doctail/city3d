@@ -73,7 +73,7 @@ card("Atocha's new terminal", area(40.40608, -3.6905, 300)); card('Almudena is c
 card('March 11, 2004', area(40.40608, -3.6905, 400)); card("Spain's tallest tower", area(40.4745, -3.6875, 500))
 card('The M-30 goes underground', area(40.4000, -3.7150, 1500)); card('A city of 3.4 million', area(40.4230, -3.6950, 4000))
 card('A ridge above a small river', MAYRIT); card('Named for water', MAYRIT); card('The Virgin in the wall', area(40.4155, -3.7140, 250)); card("Why locals are 'cats'", VILLA)
-card('Isidore the farmer', VILLA); card('A bear for a symbol', VILLA); card('The woman on the roof', area(40.4196, -3.6975, 250)); card('Cervantes is buried here', area(40.4139, -3.6975, 250))
+card('Isidore the farmer', VILLA); card('A bear for a symbol', VILLA); card('The woman on the roof', area(40.4188, -3.7000, 250)); card('Cervantes is buried here', area(40.4139, -3.6975, 250))
 card('A farmer becomes a saint', PM); card('Las Meninas', ALC); card('The oldest restaurant', PM); card('Saving a masterpiece', ALC); card('The trail of the Rastro', area(40.4090, -3.7075, 350))
 card("'From Madrid to heaven'", ARRAB); card('Goya paints a picnic', area(40.4110, -3.7180, 700)); card('The Third of May', SOL); card('Chotis in the meadow', area(40.4020, -3.7170, 500))
 card('Churros past midnight', area(40.4169, -3.7069, 200)); card('A mouse with an address', area(40.4175, -3.7068, 200)); card('Twelve grapes at midnight', SOL)
@@ -102,6 +102,9 @@ for t0, t1, n in s['zoom_t']:   # Atocha 1892 e Cibeles: crescita finita presto,
         if w[2] == n and n == 'Atocha Station': w[0], w[1], w[4] = round(t0 + 0.5, 2), round(t0 + 3.5, 2), 1856.0
 for t0, t1, n in s['zoom_t']:   # 1892: la stazione bassa del 1851 sparisce mentre sale la tettoia di ferro
     if n == 'Atocha Iron Shed': s['lm_year'].append([round(t0 + 1.0, 2), round(t0 + 2.0, 2), 'Atocha Station', 1892.0, 1893.0])
+for c in s['cards']:   # il cartello di un monumento entra quando la camera e' arrivata (lo zoom dura 3 s), non sulla veduta larga
+    for t0, t1, n in s['zoom_t']:
+        if abs(c['t_in'] - t0) < 0.6: c['t_in'] = round(c['t_in'] + 2.4, 2)
 s['qa_targets'] = {c['title']: c.get('target') for c in C}   # per qa_regia.py
 json.dump(s, open(p, 'w'))
 os.replace(p, os.path.join(od, 'schedule_long.json'))
