@@ -1,0 +1,6808 @@
+{
+ "version": 1,
+ "city": {
+  "slug": "valencia",
+  "name": "Valencia",
+  "country": "Spain",
+  "lat0": 39.4753,
+  "lon0": -0.3758,
+  "radius_m": 12000,
+  "start_year": 1238,
+  "end_year": 2026,
+  "title": "EVOLUTION OF VALENCIA | 3D City Timelapse (1238–NOW) | No AI",
+  "data_source": "catastro",
+  "data_dir": "data_valencia",
+  "style_preset": "mediterranean",
+  "population": [
+   [
+    1238,
+    20000,
+    "rough estimate"
+   ],
+   [
+    1500,
+    45000,
+    "historical estimate"
+   ],
+   [
+    1609,
+    58000,
+    "historical estimate"
+   ],
+   [
+    1787,
+    103918,
+    "census"
+   ],
+   [
+    1857,
+    106435,
+    "census"
+   ],
+   [
+    1900,
+    215687,
+    "census"
+   ],
+   [
+    1950,
+    503886,
+    "census"
+   ],
+   [
+    1981,
+    744748,
+    "census"
+   ],
+   [
+    2025,
+    841558,
+    "census"
+   ]
+  ],
+  "pop_conf": [
+   "low",
+   "medium",
+   "medium",
+   "medium",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high"
+  ],
+  "pop_src": [
+   "S34",
+   "S33",
+   "S55"
+  ],
+  "eras": [
+   [
+    1238,
+    "Kingdom of Valencia",
+    "#c9a24a"
+   ],
+   [
+    1707,
+    "Bourbon Valencia",
+    "#b5654a"
+   ],
+   [
+    1865,
+    "Modern city",
+    "#6aa0c8"
+   ],
+   [
+    1978,
+    "Democratic Spain",
+    "#7cb06a"
+   ]
+  ],
+  "data_reliable_from": 1840,
+  "polities": [
+   {
+    "y": 1238,
+    "name": "Crown of Aragon · Kingdom of Valencia",
+    "flag_colors": [
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09"
+    ],
+    "src": [
+     "S39",
+     "S49"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1377,
+    "name": "Kingdom of Valencia · Senyera coronada",
+    "flag_colors": [
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09"
+    ],
+    "src": [
+     "S46"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1479,
+    "name": "Kingdom of Valencia · Ferdinand II",
+    "flag_colors": [
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09"
+    ],
+    "src": [
+     "S49"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1707,
+    "name": "Spain · Bourbon monarchy",
+    "flag_colors": [
+     "#f4f4f0"
+    ],
+    "src": [
+     "S48"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1843,
+    "name": "Kingdom of Spain",
+    "flag_colors": [
+     "#aa151b",
+     "#f1bf00",
+     "#aa151b"
+    ],
+    "src": [
+     "S34"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1931,
+    "name": "Spain · Second Republic",
+    "flag_colors": [
+     "#aa151b",
+     "#f1bf00",
+     "#6b2d86"
+    ],
+    "src": [
+     "S34"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1939,
+    "name": "Spain · Franco regime",
+    "flag_colors": [
+     "#aa151b",
+     "#f1bf00",
+     "#aa151b"
+    ],
+    "src": [
+     "S34"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1978,
+    "name": "Spain · Democracy",
+    "flag_colors": [
+     "#aa151b",
+     "#f1bf00",
+     "#aa151b"
+    ],
+    "src": [
+     "S34"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1982,
+    "name": "Valencian Community · Spain",
+    "flag_colors": [
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09",
+     "#da121a",
+     "#fcdd09"
+    ],
+    "src": [
+     "S56"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "sources": {
+  "S1": {
+   "url": "https://www.valencia.es/documents/20142/629631/1.30+Muralla+Bajomedieval_firmado.pdf/692b554e-8ceb-f2fa-b00b-6e4de86341bc",
+   "title": "Ajuntament de Valencia, Muralla bajomedieval (BIC)",
+   "quote": "construido a partir de 1356 ... definitiva demolición en 1865"
+  },
+  "S2": {
+   "url": "https://www.valencia.es/documents/20142/629631/1.18bis++RECINTO+MURALLA+ISLAMICA+BIC_firmado.pdf/2cd4fcfd-55d6-f3ad-3c57-13379a05ea1e",
+   "title": "Ajuntament de Valencia, Recinto muralla islamica (BIC)",
+   "quote": "construida en el siglo XI bajo el reinado de Abd al-Aziz"
+  },
+  "S3": {
+   "url": "https://www.valencia.es/documents/d/guest/8-cas-torres-de-serranos",
+   "title": "Ajuntament de Valencia, Torres de Serranos",
+   "quote": "fue construida entre 1392 y 1398"
+  },
+  "S4": {
+   "url": "https://www.valencia.es/documents/20142/629631/1.34+TORRES+DE+QUART_firmado.pdf/fca347f1-c37b-b9b3-ae43-e50fc6b39a7d",
+   "title": "Ajuntament de Valencia, Torres de Quart (BIC)",
+   "quote": "Fueron concluidas en 1460"
+  },
+  "S5": {
+   "url": "https://www.valencia.es/es/-/infociudad-la-catedral",
+   "title": "Ajuntament de Valencia, La Catedral",
+   "quote": "colocandose la primera piedra en el ano 1262; Puerta de los Hierros 1703-1741"
+  },
+  "S6": {
+   "url": "https://whc.unesco.org/en/list/782",
+   "title": "UNESCO, La Lonja de la Seda de Valencia",
+   "quote": "Built from 1483 on"
+  },
+  "S7": {
+   "url": "https://en.wikipedia.org/wiki/Miguelete_Tower",
+   "title": "Wikipedia, Miguelete Tower",
+   "quote": "Construction of the tower began in 1381 and was completed in 1429"
+  },
+  "S8": {
+   "url": "https://www.valencia.es/documents/20142/629631/6.14%2BPUENTE%2BDEL%2BREAL_firmado.pdf/da8a4910-9547-c690-7ebe-d33b8df2bd8f",
+   "title": "Ajuntament de Valencia, Puente del Real",
+   "quote": "FECHA DE CONSTRUCCION: 1594-1599"
+  },
+  "S9": {
+   "url": "https://www.valencia.es/ayuntamiento/urbanismo2.nsf/0/CB19E5E0BEE2D4A7C1257FD800348566/$FILE/12-Puente%20de%20Serranos_firmado.pdf",
+   "title": "Ajuntament de Valencia, Puente de Serranos (e elenco ponti)",
+   "quote": "dispuso el 22 de Junio de 1518 su reedificacion; Mar 1592-1596; San Jose 1604-1607"
+  },
+  "S10": {
+   "url": "https://victoryepes.blogs.upv.es/wp-content/uploads/2022/07/El-Puente-del-Mar-sobre-el-viejo-cauce-del-Turia-en-Valencia.pdf",
+   "title": "UPV, El Puente del Mar",
+   "quote": "inicio oficial de las obras 8 de mayo 1592; finalizo 1596"
+  },
+  "S11": {
+   "url": "https://victoryepes.blogs.upv.es/wp-content/uploads/2024/01/Puente-de-San-Jose.pdf",
+   "title": "UPV, Puente de San Jose",
+   "quote": "obras iniciadas 30 julio 1604; terminadas 1607"
+  },
+  "S12": {
+   "url": "https://www.valencia.es/documents/20142/629631/1.55+PUENTE+TRINIDAD_firmado.pdf/b6283f42-852b-56b9-c847-f18aa0ff2164",
+   "title": "Ajuntament de Valencia, Puente de la Trinidad",
+   "quote": "ordeno en 1356 la construccion en piedra; concluido en 1402"
+  },
+  "S13": {
+   "url": "https://victoryepes.blogs.upv.es/wp-content/uploads/2022/07/El-Puente-de-Aragon-sobre-el-viejo-cauce-del-Turia-en-Valencia.pdf",
+   "title": "UPV, El Puente de Aragon",
+   "quote": "La estructura se termino de construir en 1933"
+  },
+  "S14": {
+   "url": "https://en.wikipedia.org/wiki/Bridge_of_the_Exposici%C3%B3n_Regional_Valenciana_1909",
+   "title": "Wikipedia, Exposicion bridge 1909",
+   "quote": "inaugurated on 22 May 1909"
+  },
+  "S15": {
+   "url": "https://www.archiseek.com/?p=18519",
+   "title": "Archiseek, Puente de la Exposicion (Calatrava)",
+   "quote": "Works began in 1991 ... completed in 1995"
+  },
+  "S16": {
+   "url": "https://www.visitvalencia.com/que-ver-valencia/zona-jardin-turia-valencia/puente-flores",
+   "title": "Visit Valencia, Puente de las Flores",
+   "quote": "El puente fue inaugurado en 2003"
+  },
+  "S17": {
+   "url": "https://en.wikipedia.org/wiki/City_of_Arts_and_Sciences",
+   "title": "Wikipedia, City of Arts and Sciences",
+   "quote": "Hemisferic 1998; Palau de les Arts inaugurated 9 Oct 2005; Agora 2009; Assut de l'Or Bridge (2008)"
+  },
+  "S18": {
+   "url": "https://cultural.valencia.es/en/monument/central-market/",
+   "title": "Cultural Valencia, Central Market",
+   "quote": "completion was delayed until 1928"
+  },
+  "S19": {
+   "url": "https://www.valencia.es/documents/20142/629631/3.04++ESTACION+DEL+NORTE_firmado.pdf/7352fe48-7254-7e00-2e8d-ae139ade0794",
+   "title": "Ajuntament de Valencia, Estacion del Norte",
+   "quote": "La Estacion fue inaugurada en Agosto de 1917"
+  },
+  "S20": {
+   "url": "https://en.wikipedia.org/wiki/Plaza_de_Toros_de_Valencia",
+   "title": "Wikipedia, Plaza de Toros de Valencia",
+   "quote": "Built 1850-1859; Opened June 22, 1859"
+  },
+  "S21": {
+   "url": "https://www.laliga.com/noticias/historia-mestalla-estadio-valencia-cf",
+   "title": "LaLiga, Historia de Mestalla",
+   "quote": "apertura 20 maggio 1923 con Valencia-Levante"
+  },
+  "S22": {
+   "url": "https://es.hispanopedia.com/wiki/Plaza_del_Ayuntamiento_(Valencia)",
+   "title": "Hispanopedia, Plaza del Ayuntamiento",
+   "quote": "su gran deterioro llevo a su demolicion en 1891; Palacio de Comunicaciones 1913-1922"
+  },
+  "S23": {
+   "url": "https://www.valencia.es/pensem-la/?p=606",
+   "title": "Ajuntament de Valencia, Pensem la plaça",
+   "quote": "toma su forma definitiva en 1933"
+  },
+  "S24": {
+   "url": "https://cultural.valencia.es/en/?p=143316",
+   "title": "Cultural Valencia, Plaza Redonda",
+   "quote": "inaugurated 1840 (Salvador Escrig)"
+  },
+  "S25": {
+   "url": "https://revistas.uva.es/index.php/ciudades/es/article/view/11530/7502",
+   "title": "Ciudades (UVa), riforma interna di Valencia; calle de la Paz",
+   "quote": "Calle de la Paz proposta 1866, progetto 1869, costruzione 1872-1902"
+  },
+  "S26": {
+   "url": "https://www.uv.es/arteweb/ARS%20LONGA_22/SANCHEZ_red.pdf",
+   "title": "Sanchez Munoz, Ars Longa 22, Avenida del Oeste",
+   "quote": "demolizioni dopo la Guerra Civil (anni esatti per tratto non letti)"
+  },
+  "S27": {
+   "url": "https://www.eldiario.es/comunitat-valenciana/territori-critic/plaza-reina-construccion_132_8558254.html",
+   "title": "eldiario.es, Plaza de la Reina",
+   "quote": "ultimo isolato demolito nel 1962"
+  },
+  "S28": {
+   "url": "https://maldita.es/clima/20241211/franco-desvio-turia-plan-sur-1957-salvar-vidas/",
+   "title": "Maldita.es, Plan Sur e piena del 1957",
+   "quote": "piena 13-14 ottobre 1957; Plan Sur approvato 1958"
+  },
+  "S29": {
+   "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20241031/plan-sur-colosal-obra-franquismo-desvio-cauce-turia-valencia-no-inundara_240501.html",
+   "title": "El Debate, Plan Sur",
+   "quote": "el plan comenzo a realizarse en 1964; concluyeron el 22 de diciembre de 1969"
+  },
+  "S30": {
+   "url": "https://www.valencia.es/imaginaparcdesembocadura/es/?p=809",
+   "title": "Ajuntament de Valencia, Jardin del Turia",
+   "quote": "en 1986 se abrieron al publico los primeros tramos"
+  },
+  "S31": {
+   "url": "https://es.hispanopedia.com/wiki/Ciudadela_de_Valencia",
+   "title": "Hispanopedia, Ciudadela de Valencia",
+   "quote": "torreon demolido 1901; baluarte sul fiume fino al 1958"
+  },
+  "S32": {
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Valencia_(1812)",
+   "title": "Wikipedia, Siege of Valencia (1812)",
+   "quote": "Suchet 26 dic 1811 - capitolazione 9 gen 1812"
+  },
+  "S33": {
+   "url": "https://core.ac.uk/download/71012194.pdf",
+   "title": "Ardit Lucas, popolazione di Valencia",
+   "quote": "40.000-50.000 abitanti intra-muros c.1500; 52.300-63.800 c.1609"
+  },
+  "S34": {
+   "url": "https://en.wikipedia.org/wiki/Valencia",
+   "title": "Wikipedia, Valencia",
+   "quote": "Almohad-era population perhaps about 20,000; Moriscos about a third of the kingdom in 1609; walls demolition started 20 Feb 1865; Republican capital 6 Nov 1936-31 Oct 1937; October 1957 flood 81 deaths"
+  },
+  "S35": {
+   "url": "https://www.eltemps.cat/documents/el-temps_2012_04_1453_0025_0027.pdf",
+   "title": "El Temps, annessioni dei comuni",
+   "quote": "Russafa 1877; Poblados Maritimos e Campanar 1897"
+  },
+  "S36": {
+   "url": "https://core.ac.uk/download/322903097.pdf",
+   "title": "Studio accademico su Ensanche e demolizione delle mura",
+   "quote": "propicia el derribo de las murallas en 1865"
+  },
+  "S37": {
+   "url": "https://nominatim.openstreetmap.org",
+   "title": "OpenStreetMap via Nominatim (geometrie ODbL)",
+   "quote": "poligoni e linee di barrios, piazze, strade, ponti, ruderi Muralla Arab"
+  },
+  "S38": {
+   "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/46/46900-VALENCIA/A.ES.SDGC.BU.46900.zip",
+   "title": "Catastro INSPIRE Buildings 46900",
+   "quote": "edifici con anno di costruzione"
+  },
+  "S39": {
+   "url": "https://en.wikipedia.org/wiki/Conquest_of_Valencia_(1238)",
+   "title": "Wikipedia, Conquest of Valencia",
+   "quote": "entrata trionfale di Giacomo I il 9 ottobre 1238"
+  },
+  "S40": {
+   "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos",
+   "title": "Wikipedia, Expulsion of the Moriscos",
+   "quote": "bando 1609 per il Regno di Valencia"
+  },
+  "S41": {
+   "url": "https://en.wikipedia.org/wiki/Valencia_Regional_Exhibition",
+   "title": "Wikipedia, Valencia Regional Exhibition",
+   "quote": "22 maggio-22 dicembre 1909, 16 ettari"
+  },
+  "S42": {
+   "url": "local:Valencia/validazione/CONTROLLO_STORICO_CHIUSURA.md",
+   "title": "Controllo storico di chiusura (11 nov 2026), sintesi interna",
+   "quote": "correzioni F001, A001, A002, C006, E009, G014"
+  },
+  "S43": {
+   "url": "https://www.valencia.es/documents/20142/629631/1.09+CONJUNTO+HIST%D3RICO+CIUTAT+VELLA+BIC_firmado.pdf/c48f8652-f515-2f01-c19f-8d3e0c1900c8",
+   "title": "Ajuntament de Valencia, Conjunto historico Ciutat Vella",
+   "quote": "Ensanche approvato nel 1887"
+  },
+  "S44": {
+   "url": "https://www.valenciabonita.es/2020/05/11/calles-curiosas-de-valencia/",
+   "title": "Valenciabonita, calles curiosas",
+   "quote": "calle de la Paz"
+  },
+  "S45": {
+   "url": "https://www.valenciabonita.es/2015/08/10/la-riada-del-57-valencia/",
+   "title": "Valenciabonita, la riada del 57",
+   "quote": "13-14 ottobre 1957"
+  },
+  "S46": {
+   "url": "https://es.wikipedia.org/wiki/Escudo_de_Valencia",
+   "title": "Wikipedia ES, Escudo de Valencia",
+   "quote": "1377: Pere el Cerimoniós grants the city the right to use the royal arms and the crown, in recognition of its resistance in the War of the Two Peters (1356-1365)"
+  },
+  "S47": {
+   "url": "https://en.wikipedia.org/wiki/Revolt_of_the_Brotherhoods",
+   "title": "Wikipedia, Revolt of the Brotherhoods (Germania)",
+   "quote": "1519-1523, most fighting in 1521; the revolt was defeated"
+  },
+  "S48": {
+   "url": "https://en.wikipedia.org/wiki/Nueva_Planta_decrees",
+   "title": "Wikipedia, Nueva Planta decrees",
+   "quote": "The acts abolishing the charters were promulgated in 1707 in the kingdoms of Valencia and Aragon"
+  },
+  "S49": {
+   "url": "https://es.wikipedia.org/wiki/Reino_de_Valencia",
+   "title": "Wikipedia ES, Reino de Valencia",
+   "quote": "Fueros proclaimed in 1261; colonisation of the city and its huerta by Catalans and Aragonese"
+  },
+  "S50": {
+   "url": "https://es.wikipedia.org/wiki/Jard%C3%ADn_del_Turia",
+   "title": "Wikipedia ES, Jardin del Turia",
+   "quote": "Opened 1986; 136 ha, about 8.5 km; flood of 14 October 1957"
+  },
+  "S51": {
+   "url": "https://en.wikipedia.org/wiki/2024_Spanish_floods",
+   "title": "Wikipedia, 2024 Spanish floods",
+   "quote": "29 October 2024; at least 242 dead, 234 in the province of Valencia"
+  },
+  "S52": {
+   "url": "https://es.wikipedia.org/wiki/Plaza_de_la_Almoina",
+   "title": "Wikipedia ES, Plaza de la Almoina",
+   "quote": "Main square of the Roman city (forum); after 1238 the Plaza de la Fruita and Plaza de la Llenya markets"
+  },
+  "S53": {
+   "url": "https://es.wikipedia.org/wiki/Plaza_de_la_Virgen",
+   "title": "Wikipedia ES, Plaza de la Virgen",
+   "quote": "Heir of the Roman forum; Tribunal de les Aigues meets every Thursday at the Door of the Apostles; Falles flower offering 17-18 March"
+  },
+  "S54": {
+   "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Virgen_de_los_Desamparados",
+   "title": "Wikipedia ES, Basilica de la Virgen de los Desamparados",
+   "quote": "Construction begins 1652; plan adjusted to the lot"
+  },
+  "S55": {
+   "url": "https://es.wikipedia.org/wiki/Valencia",
+   "title": "Wikipedia ES, Valencia (INE census series)",
+   "quote": "Censuses 1787 103,918; 1857 106,435; 1900 215,687; 1950 503,886; 1981 744,748 (INE)"
+  },
+  "S56": {
+   "url": "https://es.wikipedia.org/wiki/Bandera_de_la_Comunidad_Valenciana",
+   "title": "Wikipedia ES, Bandera de la Comunidad Valenciana",
+   "quote": "Originally the flag of the city of Valencia; official flag of the Valencian Community since 1982"
+  }
+ },
+ "history": {
+  "zones": [
+   {
+    "name": "Muslim walled city",
+    "ring": [
+     [
+      39.4756,
+      -0.3799
+     ],
+     [
+      39.4765,
+      -0.37985
+     ],
+     [
+      39.4768,
+      -0.37935
+     ],
+     [
+      39.4777,
+      -0.3784
+     ],
+     [
+      39.47795,
+      -0.37805
+     ],
+     [
+      39.47822,
+      -0.3776
+     ],
+     [
+      39.47815,
+      -0.375
+     ],
+     [
+      39.4778,
+      -0.373
+     ],
+     [
+      39.477,
+      -0.3716
+     ],
+     [
+      39.47613,
+      -0.37137
+     ],
+     [
+      39.4748,
+      -0.3711
+     ],
+     [
+      39.4733,
+      -0.3719
+     ],
+     [
+      39.473,
+      -0.376
+     ],
+     [
+      39.4734,
+      -0.379
+     ],
+     [
+      39.4745,
+      -0.3799
+     ]
+    ],
+    "born": [
+     1238,
+     1238
+    ],
+    "seed": null,
+    "era_height": [
+     5,
+     9
+    ],
+    "src": [
+     "S2",
+     "S37"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Boatella quarter (inside 1356 wall)",
+    "ring": [
+     [
+      39.4675,
+      -0.3815
+     ],
+     [
+      39.4678,
+      -0.3735
+     ],
+     [
+      39.4728,
+      -0.3735
+     ],
+     [
+      39.4732,
+      -0.379
+     ],
+     [
+      39.4725,
+      -0.3815
+     ]
+    ],
+    "born": [
+     1300,
+     1356
+    ],
+    "seed": [
+     39.4735,
+     -0.379
+    ],
+    "era_height": [
+     5,
+     9
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "note": "arrabal oggi dentro la cinta del 1356 (Ciutat Vella); poligono approssimato intorno a Mercat/Sant Vicent/Xativa"
+   },
+   {
+    "name": "Christian expansion within the 1356 wall",
+    "ring": [
+     [
+      39.47571,
+      -0.38416
+     ],
+     [
+      39.47377,
+      -0.38391
+     ],
+     [
+      39.47264,
+      -0.38399
+     ],
+     [
+      39.47192,
+      -0.38399
+     ],
+     [
+      39.47157,
+      -0.38392
+     ],
+     [
+      39.47064,
+      -0.38361
+     ],
+     [
+      39.4704,
+      -0.38342
+     ],
+     [
+      39.46872,
+      -0.38125
+     ],
+     [
+      39.46851,
+      -0.38076
+     ],
+     [
+      39.46825,
+      -0.38
+     ],
+     [
+      39.46813,
+      -0.37939
+     ],
+     [
+      39.46779,
+      -0.37809
+     ],
+     [
+      39.46774,
+      -0.37769
+     ],
+     [
+      39.46716,
+      -0.37545
+     ],
+     [
+      39.46712,
+      -0.37519
+     ],
+     [
+      39.46713,
+      -0.37504
+     ],
+     [
+      39.46716,
+      -0.37486
+     ],
+     [
+      39.46728,
+      -0.37466
+     ],
+     [
+      39.4696,
+      -0.37128
+     ],
+     [
+      39.4704,
+      -0.37028
+     ],
+     [
+      39.47128,
+      -0.36931
+     ],
+     [
+      39.47186,
+      -0.36873
+     ],
+     [
+      39.47212,
+      -0.36826
+     ],
+     [
+      39.47262,
+      -0.36698
+     ],
+     [
+      39.47309,
+      -0.36601
+     ],
+     [
+      39.47501,
+      -0.36753
+     ],
+     [
+      39.47644,
+      -0.36875
+     ],
+     [
+      39.47741,
+      -0.37007
+     ],
+     [
+      39.47792,
+      -0.37105
+     ],
+     [
+      39.47888,
+      -0.37249
+     ],
+     [
+      39.47917,
+      -0.37283
+     ],
+     [
+      39.47928,
+      -0.375
+     ],
+     [
+      39.47928,
+      -0.37617
+     ],
+     [
+      39.48021,
+      -0.37734
+     ],
+     [
+      39.48119,
+      -0.38018
+     ],
+     [
+      39.48109,
+      -0.38343
+     ],
+     [
+      39.48039,
+      -0.38294
+     ],
+     [
+      39.47841,
+      -0.38369
+     ],
+     [
+      39.47678,
+      -0.38402
+     ]
+    ],
+    "born": [
+     1300,
+     1400
+    ],
+    "seed": [
+     39.4764,
+     -0.3753
+    ],
+    "era_height": [
+     5,
+     10
+    ],
+    "src": [
+     "S1",
+     "S33"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Quart suburb (arrabal de Quart)",
+    "ring": [
+     [
+      39.47527,
+      -0.38362
+     ],
+     [
+      39.47477,
+      -0.38663
+     ],
+     [
+      39.47461,
+      -0.38776
+     ],
+     [
+      39.47446,
+      -0.38844
+     ],
+     [
+      39.47394,
+      -0.3919
+     ],
+     [
+      39.47396,
+      -0.39217
+     ],
+     [
+      39.47406,
+      -0.39241
+     ],
+     [
+      39.47423,
+      -0.39258
+     ],
+     [
+      39.47443,
+      -0.39266
+     ],
+     [
+      39.47464,
+      -0.39263
+     ],
+     [
+      39.47483,
+      -0.3925
+     ],
+     [
+      39.47493,
+      -0.39234
+     ],
+     [
+      39.47501,
+      -0.39209
+     ],
+     [
+      39.47552,
+      -0.38874
+     ],
+     [
+      39.47567,
+      -0.38804
+     ],
+     [
+      39.47583,
+      -0.38692
+     ],
+     [
+      39.47634,
+      -0.38384
+     ],
+     [
+      39.47634,
+      -0.3837
+     ],
+     [
+      39.4763,
+      -0.3835
+     ],
+     [
+      39.47622,
+      -0.38332
+     ],
+     [
+      39.47611,
+      -0.38318
+     ],
+     [
+      39.47591,
+      -0.38308
+     ],
+     [
+      39.4757,
+      -0.38307
+     ],
+     [
+      39.4755,
+      -0.38317
+     ],
+     [
+      39.47535,
+      -0.38337
+     ]
+    ],
+    "born": [
+     1300,
+     1600
+    ],
+    "seed": [
+     39.4759,
+     -0.3839
+    ],
+    "era_height": [
+     4,
+     8
+    ],
+    "src": [
+     "S37",
+     "S33"
+    ],
+    "conf": "low",
+    "note": "strip 60 m lungo calle de Quart (OSM) fuori dalle Torres de Quart"
+   },
+   {
+    "name": "Morvedre suburb (north of the Turia)",
+    "ring": [
+     [
+      39.48274,
+      -0.37567
+     ],
+     [
+      39.48524,
+      -0.37533
+     ],
+     [
+      39.48768,
+      -0.376
+     ],
+     [
+      39.48815,
+      -0.37603
+     ],
+     [
+      39.49209,
+      -0.37451
+     ],
+     [
+      39.49222,
+      -0.3744
+     ],
+     [
+      39.49236,
+      -0.37419
+     ],
+     [
+      39.49241,
+      -0.374
+     ],
+     [
+      39.49241,
+      -0.37372
+     ],
+     [
+      39.49233,
+      -0.37347
+     ],
+     [
+      39.49222,
+      -0.37332
+     ],
+     [
+      39.49204,
+      -0.37319
+     ],
+     [
+      39.49183,
+      -0.37317
+     ],
+     [
+      39.48801,
+      -0.37464
+     ],
+     [
+      39.48786,
+      -0.37463
+     ],
+     [
+      39.48527,
+      -0.37392
+     ],
+     [
+      39.48273,
+      -0.37427
+     ],
+     [
+      39.48138,
+      -0.37425
+     ],
+     [
+      39.48123,
+      -0.37432
+     ],
+     [
+      39.48114,
+      -0.37439
+     ],
+     [
+      39.48103,
+      -0.37454
+     ],
+     [
+      39.48098,
+      -0.37466
+     ],
+     [
+      39.48094,
+      -0.37493
+     ],
+     [
+      39.48097,
+      -0.3752
+     ],
+     [
+      39.48109,
+      -0.37542
+     ],
+     [
+      39.48126,
+      -0.37558
+     ],
+     [
+      39.48147,
+      -0.37564
+     ]
+    ],
+    "born": [
+     1300,
+     1600
+    ],
+    "seed": [
+     39.4793,
+     -0.3762
+    ],
+    "era_height": [
+     4,
+     8
+    ],
+    "src": [
+     "S37",
+     "S33"
+    ],
+    "conf": "low",
+    "note": "strip 60 m lungo calle de Sagunt (OSM), strada a nord dal ponte di Serranos verso Sagunt"
+   },
+   {
+    "name": "Russafa village",
+    "ring": [
+     [
+      39.4651,
+      -0.37315
+     ],
+     [
+      39.46372,
+      -0.37161
+     ],
+     [
+      39.46354,
+      -0.37151
+     ],
+     [
+      39.46331,
+      -0.37151
+     ],
+     [
+      39.46328,
+      -0.3713
+     ],
+     [
+      39.46318,
+      -0.37102
+     ],
+     [
+      39.46302,
+      -0.37079
+     ],
+     [
+      39.46281,
+      -0.37063
+     ],
+     [
+      39.46266,
+      -0.37057
+     ],
+     [
+      39.4625,
+      -0.37055
+     ],
+     [
+      39.46234,
+      -0.37057
+     ],
+     [
+      39.46219,
+      -0.37063
+     ],
+     [
+      39.46205,
+      -0.37073
+     ],
+     [
+      39.46192,
+      -0.37086
+     ],
+     [
+      39.46182,
+      -0.37102
+     ],
+     [
+      39.46175,
+      -0.3712
+     ],
+     [
+      39.46169,
+      -0.3715
+     ],
+     [
+      39.46169,
+      -0.3717
+     ],
+     [
+      39.46172,
+      -0.3719
+     ],
+     [
+      39.46178,
+      -0.37209
+     ],
+     [
+      39.46187,
+      -0.37226
+     ],
+     [
+      39.46198,
+      -0.37241
+     ],
+     [
+      39.46212,
+      -0.37252
+     ],
+     [
+      39.46234,
+      -0.37263
+     ],
+     [
+      39.46258,
+      -0.37264
+     ],
+     [
+      39.46281,
+      -0.37257
+     ],
+     [
+      39.46299,
+      -0.37243
+     ],
+     [
+      39.4631,
+      -0.37261
+     ],
+     [
+      39.46448,
+      -0.37416
+     ],
+     [
+      39.4649,
+      -0.37448
+     ],
+     [
+      39.46698,
+      -0.37565
+     ],
+     [
+      39.46717,
+      -0.37568
+     ],
+     [
+      39.46731,
+      -0.37564
+     ],
+     [
+      39.46744,
+      -0.37554
+     ],
+     [
+      39.46754,
+      -0.37541
+     ],
+     [
+      39.46762,
+      -0.37518
+     ],
+     [
+      39.46762,
+      -0.37493
+     ],
+     [
+      39.46755,
+      -0.37469
+     ],
+     [
+      39.46741,
+      -0.37451
+     ],
+     [
+      39.46536,
+      -0.37335
+     ]
+    ],
+    "born": [
+     1300,
+     1600
+    ],
+    "seed": [
+     39.462,
+     -0.3722
+    ],
+    "era_height": [
+     4,
+     8
+    ],
+    "src": [
+     "S37",
+     "S35"
+    ],
+    "conf": "low",
+    "note": "strip 55 m lungo calle de Russafa (OSM) piu' nucleo r 90 m presso Mercat de Russafa / San Valero (chiesa non trovata in OSM: nucleo stimato)"
+   },
+   {
+    "name": "El Grau (Vilanova del Grau)",
+    "ring": [
+     [
+      39.462,
+      -0.31802
+     ],
+     [
+      39.4617,
+      -0.31806
+     ],
+     [
+      39.46141,
+      -0.31817
+     ],
+     [
+      39.46115,
+      -0.31836
+     ],
+     [
+      39.46091,
+      -0.3186
+     ],
+     [
+      39.46072,
+      -0.3189
+     ],
+     [
+      39.46058,
+      -0.31924
+     ],
+     [
+      39.46049,
+      -0.31961
+     ],
+     [
+      39.46046,
+      -0.32
+     ],
+     [
+      39.46049,
+      -0.32039
+     ],
+     [
+      39.46058,
+      -0.32076
+     ],
+     [
+      39.46072,
+      -0.3211
+     ],
+     [
+      39.46091,
+      -0.3214
+     ],
+     [
+      39.46115,
+      -0.32164
+     ],
+     [
+      39.46141,
+      -0.32183
+     ],
+     [
+      39.4617,
+      -0.32194
+     ],
+     [
+      39.462,
+      -0.32198
+     ],
+     [
+      39.4623,
+      -0.32194
+     ],
+     [
+      39.46259,
+      -0.32183
+     ],
+     [
+      39.46285,
+      -0.32164
+     ],
+     [
+      39.46309,
+      -0.3214
+     ],
+     [
+      39.46328,
+      -0.3211
+     ],
+     [
+      39.46342,
+      -0.32076
+     ],
+     [
+      39.46351,
+      -0.32039
+     ],
+     [
+      39.46354,
+      -0.32
+     ],
+     [
+      39.46351,
+      -0.31961
+     ],
+     [
+      39.46342,
+      -0.31924
+     ],
+     [
+      39.46328,
+      -0.3189
+     ],
+     [
+      39.46309,
+      -0.3186
+     ],
+     [
+      39.46285,
+      -0.31836
+     ],
+     [
+      39.46259,
+      -0.31817
+     ],
+     [
+      39.4623,
+      -0.31806
+     ]
+    ],
+    "born": [
+     1500,
+     1800
+    ],
+    "seed": [
+     39.462,
+     -0.32
+    ],
+    "era_height": [
+     4,
+     7
+    ],
+    "src": [
+     "S35"
+    ],
+    "conf": "low",
+    "note": "nucleo r 170 m intorno a Plaça de la Sal: stimato"
+   },
+   {
+    "name": "Cabanyal-Canyamelar",
+    "ring": [
+     [
+      39.47433,
+      -0.32923
+     ],
+     [
+      39.47449,
+      -0.32918
+     ],
+     [
+      39.47463,
+      -0.3291
+     ],
+     [
+      39.47476,
+      -0.32898
+     ],
+     [
+      39.47487,
+      -0.32883
+     ],
+     [
+      39.47499,
+      -0.32856
+     ],
+     [
+      39.47503,
+      -0.32836
+     ],
+     [
+      39.47504,
+      -0.32816
+     ],
+     [
+      39.47502,
+      -0.32796
+     ],
+     [
+      39.47497,
+      -0.32776
+     ],
+     [
+      39.47489,
+      -0.32758
+     ],
+     [
+      39.47479,
+      -0.32743
+     ],
+     [
+      39.47466,
+      -0.3273
+     ],
+     [
+      39.47452,
+      -0.32721
+     ],
+     [
+      39.47437,
+      -0.32716
+     ],
+     [
+      39.47421,
+      -0.32714
+     ],
+     [
+      39.46348,
+      -0.32891
+     ],
+     [
+      39.46326,
+      -0.32902
+     ],
+     [
+      39.46313,
+      -0.32914
+     ],
+     [
+      39.46302,
+      -0.32929
+     ],
+     [
+      39.46293,
+      -0.32946
+     ],
+     [
+      39.46287,
+      -0.32966
+     ],
+     [
+      39.46285,
+      -0.32996
+     ],
+     [
+      39.46287,
+      -0.33016
+     ],
+     [
+      39.46292,
+      -0.33036
+     ],
+     [
+      39.463,
+      -0.33054
+     ],
+     [
+      39.4631,
+      -0.33069
+     ],
+     [
+      39.46323,
+      -0.33082
+     ],
+     [
+      39.46337,
+      -0.33091
+     ],
+     [
+      39.46352,
+      -0.33096
+     ],
+     [
+      39.46368,
+      -0.33098
+     ]
+    ],
+    "born": [
+     1750,
+     1837
+    ],
+    "seed": [
+     39.469,
+     -0.331
+    ],
+    "era_height": [
+     3,
+     6
+    ],
+    "src": [
+     "S35"
+    ],
+    "conf": "low",
+    "note": "strip 90 m lungo Carrer de la Barraca (OSM); Canyamelar in zona a parte"
+   },
+   {
+    "name": "Canyamelar",
+    "ring": [
+     [
+      39.47166,
+      -0.33004
+     ],
+     [
+      39.47186,
+      -0.32996
+     ],
+     [
+      39.47202,
+      -0.32978
+     ],
+     [
+      39.47211,
+      -0.32953
+     ],
+     [
+      39.47213,
+      -0.32926
+     ],
+     [
+      39.47206,
+      -0.329
+     ],
+     [
+      39.47192,
+      -0.3288
+     ],
+     [
+      39.47178,
+      -0.3287
+     ],
+     [
+      39.47157,
+      -0.32865
+     ],
+     [
+      39.46356,
+      -0.33
+     ],
+     [
+      39.46341,
+      -0.33007
+     ],
+     [
+      39.46325,
+      -0.33025
+     ],
+     [
+      39.46316,
+      -0.3305
+     ],
+     [
+      39.46314,
+      -0.3307
+     ],
+     [
+      39.46319,
+      -0.33097
+     ],
+     [
+      39.46331,
+      -0.33119
+     ],
+     [
+      39.46349,
+      -0.33133
+     ],
+     [
+      39.4637,
+      -0.33138
+     ]
+    ],
+    "born": [
+     1750,
+     1837
+    ],
+    "seed": [
+     39.4672,
+     -0.33
+    ],
+    "era_height": [
+     3,
+     6
+    ],
+    "src": [
+     "S35"
+    ],
+    "conf": "low",
+    "note": "strip 60 m lungo Carrer del Progres (OSM)"
+   }
+  ],
+  "walls": [
+   {
+    "name": "Christian wall (Pere IV)",
+    "ring": [
+     [
+      39.47571,
+      -0.38416
+     ],
+     [
+      39.47377,
+      -0.38391
+     ],
+     [
+      39.47264,
+      -0.38399
+     ],
+     [
+      39.47192,
+      -0.38399
+     ],
+     [
+      39.47157,
+      -0.38392
+     ],
+     [
+      39.47064,
+      -0.38361
+     ],
+     [
+      39.4704,
+      -0.38342
+     ],
+     [
+      39.46872,
+      -0.38125
+     ],
+     [
+      39.46851,
+      -0.38076
+     ],
+     [
+      39.46825,
+      -0.38
+     ],
+     [
+      39.46813,
+      -0.37939
+     ],
+     [
+      39.46779,
+      -0.37809
+     ],
+     [
+      39.46774,
+      -0.37769
+     ],
+     [
+      39.46716,
+      -0.37545
+     ],
+     [
+      39.46712,
+      -0.37519
+     ],
+     [
+      39.46713,
+      -0.37504
+     ],
+     [
+      39.46716,
+      -0.37486
+     ],
+     [
+      39.46728,
+      -0.37466
+     ],
+     [
+      39.4696,
+      -0.37128
+     ],
+     [
+      39.4704,
+      -0.37028
+     ],
+     [
+      39.47128,
+      -0.36931
+     ],
+     [
+      39.47186,
+      -0.36873
+     ],
+     [
+      39.47212,
+      -0.36826
+     ],
+     [
+      39.47262,
+      -0.36698
+     ],
+     [
+      39.47309,
+      -0.36601
+     ],
+     [
+      39.47501,
+      -0.36753
+     ],
+     [
+      39.47644,
+      -0.36875
+     ],
+     [
+      39.47741,
+      -0.37007
+     ],
+     [
+      39.47792,
+      -0.37105
+     ],
+     [
+      39.47888,
+      -0.37249
+     ],
+     [
+      39.47917,
+      -0.37283
+     ],
+     [
+      39.47928,
+      -0.375
+     ],
+     [
+      39.47928,
+      -0.37617
+     ],
+     [
+      39.48021,
+      -0.37734
+     ],
+     [
+      39.48119,
+      -0.38018
+     ],
+     [
+      39.48109,
+      -0.38343
+     ],
+     [
+      39.48039,
+      -0.38294
+     ],
+     [
+      39.47841,
+      -0.38369
+     ],
+     [
+      39.47678,
+      -0.38402
+     ]
+    ],
+    "built": [
+     1356,
+     1370
+    ],
+    "demolished": 1865,
+    "height": 10,
+    "width": 4,
+    "towers_every_m": 60,
+    "keep": [
+     [
+      39.47928,
+      -0.37617,
+      45
+     ],
+     [
+      39.4759,
+      -0.38393,
+      45
+     ]
+    ],
+    "src": [
+     "S1",
+     "S36",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "ring = confine OSM di Ciutat Vella (rel. 4231802) con il fronte nord corretto per passare dalle Torres de Serranos; coincide con le vie che hanno preso il posto delle mura (Guillem de Castro, Xativa, Colon). Fine lavori 1370 da altra fonte non letta; la scheda comunale non da data di fine."
+   },
+   {
+    "name": "Islamic wall",
+    "ring": [
+     [
+      39.4756,
+      -0.3799
+     ],
+     [
+      39.4765,
+      -0.37985
+     ],
+     [
+      39.4768,
+      -0.37935
+     ],
+     [
+      39.4777,
+      -0.3784
+     ],
+     [
+      39.47795,
+      -0.37805
+     ],
+     [
+      39.47822,
+      -0.3776
+     ],
+     [
+      39.47815,
+      -0.375
+     ],
+     [
+      39.4778,
+      -0.373
+     ],
+     [
+      39.477,
+      -0.3716
+     ],
+     [
+      39.47613,
+      -0.37137
+     ],
+     [
+      39.4748,
+      -0.3711
+     ],
+     [
+      39.4733,
+      -0.3719
+     ],
+     [
+      39.473,
+      -0.376
+     ],
+     [
+      39.4734,
+      -0.379
+     ],
+     [
+      39.4745,
+      -0.3799
+     ]
+    ],
+    "built": [
+     1238,
+     1238
+    ],
+    "demolished": 1400,
+    "height": 8,
+    "width": 3,
+    "towers_every_m": 45,
+    "keep": [],
+    "src": [
+     "S2",
+     "S37"
+    ],
+    "conf": "low",
+    "note": "7 ruderi OSM 'Muralla Arab' ancorano O, NO, N e E; lato sud disegnato lungo calles Comedies / Sant Vicent: stimato. Demolizione progressiva dopo il 1356: 1400 e' convenzione."
+   }
+  ],
+  "gutting": [
+   {
+    "name": "Plaza Redonda",
+    "ring": [
+     [
+      39.47361,
+      -0.37687
+     ],
+     [
+      39.47374,
+      -0.37678
+     ],
+     [
+      39.47379,
+      -0.37659
+     ],
+     [
+      39.47373,
+      -0.37641
+     ],
+     [
+      39.47358,
+      -0.37633
+     ],
+     [
+      39.47344,
+      -0.3764
+     ],
+     [
+      39.47337,
+      -0.3766
+     ],
+     [
+      39.47344,
+      -0.3768
+     ]
+    ],
+    "from": 1238,
+    "until": 1840,
+    "src": [
+     "S24",
+     "S37"
+    ],
+    "conf": "high"
+   },
+   {
+    "name": "Calle de la Paz",
+    "ring": [
+     [
+      39.47385,
+      -0.3752
+     ],
+     [
+      39.47293,
+      -0.37064
+     ],
+     [
+      39.47287,
+      -0.37054
+     ],
+     [
+      39.47278,
+      -0.37052
+     ],
+     [
+      39.4727,
+      -0.3706
+     ],
+     [
+      39.47269,
+      -0.37072
+     ],
+     [
+      39.4736,
+      -0.37525
+     ],
+     [
+      39.47365,
+      -0.37534
+     ],
+     [
+      39.47373,
+      -0.37537
+     ],
+     [
+      39.47381,
+      -0.37532
+     ]
+    ],
+    "from": 1238,
+    "until": 1872,
+    "src": [
+     "S25",
+     "S44",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "OSM ha due soli tratti 'Carrer de la Pau': il collegamento e' retto. Apertura 1872-1902 a tratti (nodo medio 1872)."
+   },
+   {
+    "name": "Plaza del Ayuntamiento (convent of San Francisco site)",
+    "ring": [
+     [
+      39.46986,
+      -0.37661
+     ],
+     [
+      39.47039,
+      -0.37659
+     ],
+     [
+      39.47045,
+      -0.37629
+     ],
+     [
+      39.47043,
+      -0.37587
+     ],
+     [
+      39.47027,
+      -0.37575
+     ],
+     [
+      39.46909,
+      -0.37537
+     ],
+     [
+      39.46905,
+      -0.37538
+     ],
+     [
+      39.46903,
+      -0.37543
+     ],
+     [
+      39.46902,
+      -0.37666
+     ],
+     [
+      39.46907,
+      -0.3771
+     ],
+     [
+      39.46911,
+      -0.37712
+     ],
+     [
+      39.46968,
+      -0.37708
+     ],
+     [
+      39.46972,
+      -0.37703
+     ],
+     [
+      39.46983,
+      -0.377
+     ],
+     [
+      39.46986,
+      -0.37695
+     ]
+    ],
+    "from": 1238,
+    "until": 1891,
+    "src": [
+     "S22",
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Plaza del Ayuntamiento (Pescadores district)",
+    "ring": [
+     [
+      39.47173,
+      -0.37701
+     ],
+     [
+      39.47174,
+      -0.37709
+     ],
+     [
+      39.47179,
+      -0.3771
+     ],
+     [
+      39.47227,
+      -0.37675
+     ],
+     [
+      39.47229,
+      -0.37671
+     ],
+     [
+      39.47228,
+      -0.37663
+     ],
+     [
+      39.47225,
+      -0.3766
+     ],
+     [
+      39.47121,
+      -0.37639
+     ],
+     [
+      39.47042,
+      -0.37586
+     ],
+     [
+      39.47036,
+      -0.37588
+     ],
+     [
+      39.47036,
+      -0.37631
+     ],
+     [
+      39.47044,
+      -0.37633
+     ],
+     [
+      39.47067,
+      -0.37648
+     ],
+     [
+      39.47065,
+      -0.3766
+     ],
+     [
+      39.47039,
+      -0.37661
+     ],
+     [
+      39.47036,
+      -0.37664
+     ],
+     [
+      39.47035,
+      -0.37699
+     ],
+     [
+      39.47038,
+      -0.37703
+     ]
+    ],
+    "from": 1238,
+    "until": 1907,
+    "src": [
+     "S22",
+     "S37"
+    ],
+    "conf": "low",
+    "note": "divisione convento/Pescadores per latitudine: stima; fonte secondaria"
+   },
+   {
+    "name": "Avenida del Oeste",
+    "ring": [
+     [
+      39.47197,
+      -0.37951
+     ],
+     [
+      39.46902,
+      -0.37937
+     ],
+     [
+      39.46895,
+      -0.37939
+     ],
+     [
+      39.46889,
+      -0.37945
+     ],
+     [
+      39.46886,
+      -0.37952
+     ],
+     [
+      39.46885,
+      -0.37961
+     ],
+     [
+      39.4689,
+      -0.37976
+     ],
+     [
+      39.46895,
+      -0.37981
+     ],
+     [
+      39.46902,
+      -0.37983
+     ],
+     [
+      39.47191,
+      -0.37996
+     ],
+     [
+      39.47202,
+      -0.37991
+     ],
+     [
+      39.47208,
+      -0.3798
+     ],
+     [
+      39.47209,
+      -0.37971
+     ],
+     [
+      39.47207,
+      -0.37963
+     ],
+     [
+      39.47203,
+      -0.37955
+     ]
+    ],
+    "from": 1238,
+    "until": 1945,
+    "src": [
+     "S26",
+     "S37"
+    ],
+    "conf": "low",
+    "note": "anno stimato (demolizioni dopo il 1939); solo i due tratti OSM trovati, in mezzo retto"
+   },
+   {
+    "name": "Plaza de la Reina",
+    "ring": [
+     [
+      39.47392,
+      -0.37599
+     ],
+     [
+      39.47471,
+      -0.37588
+     ],
+     [
+      39.4753,
+      -0.37558
+     ],
+     [
+      39.47532,
+      -0.37554
+     ],
+     [
+      39.47528,
+      -0.37547
+     ],
+     [
+      39.4753,
+      -0.37537
+     ],
+     [
+      39.47508,
+      -0.37495
+     ],
+     [
+      39.47505,
+      -0.37492
+     ],
+     [
+      39.47437,
+      -0.37501
+     ],
+     [
+      39.47415,
+      -0.375
+     ],
+     [
+      39.47365,
+      -0.37518
+     ],
+     [
+      39.47362,
+      -0.37524
+     ],
+     [
+      39.47373,
+      -0.37581
+     ]
+    ],
+    "from": 1238,
+    "until": 1962,
+    "src": [
+     "S27",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "1962 = ultimo isolato demolito; parti dell'isolato davanti alla Cattedrale furono demolite gia' nell'800 (date non trovate)"
+   }
+  ],
+  "lost": [
+   {
+    "name": "Convent of San Francisco",
+    "ring": [
+     [
+      39.46983,
+      -0.37658
+     ],
+     [
+      39.47037,
+      -0.37658
+     ],
+     [
+      39.47037,
+      -0.37762
+     ],
+     [
+      39.46983,
+      -0.37762
+     ]
+    ],
+    "from": 1239,
+    "to": 1891,
+    "h": 14,
+    "src": [
+     "S22"
+    ],
+    "conf": "medium",
+    "note": "ubicazione e impronta stimate (sito della Plaza del Ayuntamiento)"
+   },
+   {
+    "name": "Ciudadela",
+    "ring": [
+     [
+      39.4725,
+      -0.36582
+     ],
+     [
+      39.47422,
+      -0.36767
+     ],
+     [
+      39.47356,
+      -0.37067
+     ],
+     [
+      39.47144,
+      -0.37067
+     ],
+     [
+      39.47078,
+      -0.36767
+     ]
+    ],
+    "from": 1715,
+    "to": 1901,
+    "h": 12,
+    "src": [
+     "S31"
+    ],
+    "conf": "low",
+    "note": "pentagono bastionato: data di inizio non verificata (anni 1710 dopo il 1707), ubicazione approssimata a est di Plaza Tetuan, torreon fino al 1901, baluardo sul fiume fino al 1958"
+   }
+  ],
+  "fires": [
+   {
+    "name": "Siege of 1812",
+    "ring": [
+     [
+      39.47,
+      -0.39
+     ],
+     [
+      39.4795,
+      -0.39
+     ],
+     [
+      39.48,
+      -0.383
+     ],
+     [
+      39.4705,
+      -0.383
+     ]
+    ],
+    "y": 1811.98,
+    "y1": 1812.03,
+    "destroy": false,
+    "flames": 0,
+    "smoke": 6,
+    "src": [
+     "S32"
+    ],
+    "conf": "medium",
+    "note": "solo fumo sul fronte ovest delle mura (Torres de Quart); danni per quartiere non trovati"
+   }
+  ],
+  "water": [
+   {
+    "name": "New Turia channel (field)",
+    "ring": [
+     [
+      39.42419,
+      -0.33445
+     ],
+     [
+      39.42423,
+      -0.33458
+     ],
+     [
+      39.42412,
+      -0.33464
+     ],
+     [
+      39.42757,
+      -0.34426
+     ],
+     [
+      39.43328,
+      -0.36064
+     ],
+     [
+      39.43385,
+      -0.36287
+     ],
+     [
+      39.43446,
+      -0.36846
+     ],
+     [
+      39.43646,
+      -0.38925
+     ],
+     [
+      39.43691,
+      -0.39182
+     ],
+     [
+      39.43727,
+      -0.39328
+     ],
+     [
+      39.43777,
+      -0.39488
+     ],
+     [
+      39.43822,
+      -0.39617
+     ],
+     [
+      39.43889,
+      -0.39781
+     ],
+     [
+      39.43984,
+      -0.39963
+     ],
+     [
+      39.44065,
+      -0.40092
+     ],
+     [
+      39.442,
+      -0.40267
+     ],
+     [
+      39.44373,
+      -0.4046
+     ],
+     [
+      39.44546,
+      -0.40616
+     ],
+     [
+      39.45864,
+      -0.41575
+     ],
+     [
+      39.46187,
+      -0.41838
+     ],
+     [
+      39.46302,
+      -0.41901
+     ],
+     [
+      39.4802,
+      -0.43174
+     ],
+     [
+      39.48041,
+      -0.43191
+     ],
+     [
+      39.48073,
+      -0.43245
+     ],
+     [
+      39.48121,
+      -0.43257
+     ],
+     [
+      39.48147,
+      -0.43093
+     ],
+     [
+      39.4816,
+      -0.43104
+     ],
+     [
+      39.48196,
+      -0.43069
+     ],
+     [
+      39.48165,
+      -0.43016
+     ],
+     [
+      39.46383,
+      -0.41693
+     ],
+     [
+      39.46272,
+      -0.41632
+     ],
+     [
+      39.45957,
+      -0.41376
+     ],
+     [
+      39.44642,
+      -0.40418
+     ],
+     [
+      39.44484,
+      -0.40276
+     ],
+     [
+      39.44322,
+      -0.40096
+     ],
+     [
+      39.44202,
+      -0.39939
+     ],
+     [
+      39.4413,
+      -0.39824
+     ],
+     [
+      39.44045,
+      -0.39661
+     ],
+     [
+      39.43985,
+      -0.39515
+     ],
+     [
+      39.43944,
+      -0.39397
+     ],
+     [
+      39.43898,
+      -0.39249
+     ],
+     [
+      39.43866,
+      -0.3912
+     ],
+     [
+      39.43824,
+      -0.38885
+     ],
+     [
+      39.43626,
+      -0.36817
+     ],
+     [
+      39.43562,
+      -0.36233
+     ],
+     [
+      39.43497,
+      -0.35979
+     ],
+     [
+      39.42921,
+      -0.34329
+     ],
+     [
+      39.42576,
+      -0.33366
+     ],
+     [
+      39.42494,
+      -0.33415
+     ]
+    ],
+    "from": -9999,
+    "to": 1964,
+    "c": "field",
+    "src": [
+     "S29",
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "New Turia channel (construction site)",
+    "ring": [
+     [
+      39.42419,
+      -0.33445
+     ],
+     [
+      39.42423,
+      -0.33458
+     ],
+     [
+      39.42412,
+      -0.33464
+     ],
+     [
+      39.42757,
+      -0.34426
+     ],
+     [
+      39.43328,
+      -0.36064
+     ],
+     [
+      39.43385,
+      -0.36287
+     ],
+     [
+      39.43446,
+      -0.36846
+     ],
+     [
+      39.43646,
+      -0.38925
+     ],
+     [
+      39.43691,
+      -0.39182
+     ],
+     [
+      39.43727,
+      -0.39328
+     ],
+     [
+      39.43777,
+      -0.39488
+     ],
+     [
+      39.43822,
+      -0.39617
+     ],
+     [
+      39.43889,
+      -0.39781
+     ],
+     [
+      39.43984,
+      -0.39963
+     ],
+     [
+      39.44065,
+      -0.40092
+     ],
+     [
+      39.442,
+      -0.40267
+     ],
+     [
+      39.44373,
+      -0.4046
+     ],
+     [
+      39.44546,
+      -0.40616
+     ],
+     [
+      39.45864,
+      -0.41575
+     ],
+     [
+      39.46187,
+      -0.41838
+     ],
+     [
+      39.46302,
+      -0.41901
+     ],
+     [
+      39.4802,
+      -0.43174
+     ],
+     [
+      39.48041,
+      -0.43191
+     ],
+     [
+      39.48073,
+      -0.43245
+     ],
+     [
+      39.48121,
+      -0.43257
+     ],
+     [
+      39.48147,
+      -0.43093
+     ],
+     [
+      39.4816,
+      -0.43104
+     ],
+     [
+      39.48196,
+      -0.43069
+     ],
+     [
+      39.48165,
+      -0.43016
+     ],
+     [
+      39.46383,
+      -0.41693
+     ],
+     [
+      39.46272,
+      -0.41632
+     ],
+     [
+      39.45957,
+      -0.41376
+     ],
+     [
+      39.44642,
+      -0.40418
+     ],
+     [
+      39.44484,
+      -0.40276
+     ],
+     [
+      39.44322,
+      -0.40096
+     ],
+     [
+      39.44202,
+      -0.39939
+     ],
+     [
+      39.4413,
+      -0.39824
+     ],
+     [
+      39.44045,
+      -0.39661
+     ],
+     [
+      39.43985,
+      -0.39515
+     ],
+     [
+      39.43944,
+      -0.39397
+     ],
+     [
+      39.43898,
+      -0.39249
+     ],
+     [
+      39.43866,
+      -0.3912
+     ],
+     [
+      39.43824,
+      -0.38885
+     ],
+     [
+      39.43626,
+      -0.36817
+     ],
+     [
+      39.43562,
+      -0.36233
+     ],
+     [
+      39.43497,
+      -0.35979
+     ],
+     [
+      39.42921,
+      -0.34329
+     ],
+     [
+      39.42576,
+      -0.33366
+     ],
+     [
+      39.42494,
+      -0.33415
+     ]
+    ],
+    "from": 1964,
+    "to": 1969.97,
+    "c": "site",
+    "src": [
+     "S29",
+     "S42"
+    ],
+    "conf": "medium",
+    "note": "cantiere: 'site' = terra nuda ocra forzata (con 'urban' i pochi edifici catastali dentro l'anello frammentavano la fase); acqua dal 22 dic 1969 (base OSM)"
+   },
+   {
+    "name": "Old Turia bed (dry) 1",
+    "ring": [
+     [
+      39.45567,
+      -0.34802
+     ],
+     [
+      39.45553,
+      -0.34748
+     ],
+     [
+      39.45519,
+      -0.3469
+     ],
+     [
+      39.45491,
+      -0.34624
+     ],
+     [
+      39.45458,
+      -0.34498
+     ],
+     [
+      39.45448,
+      -0.34362
+     ],
+     [
+      39.45461,
+      -0.34218
+     ],
+     [
+      39.45449,
+      -0.34214
+     ],
+     [
+      39.4545,
+      -0.34208
+     ],
+     [
+      39.45411,
+      -0.342
+     ],
+     [
+      39.45398,
+      -0.34275
+     ],
+     [
+      39.45385,
+      -0.34461
+     ],
+     [
+      39.45421,
+      -0.347
+     ],
+     [
+      39.45431,
+      -0.3473
+     ],
+     [
+      39.45441,
+      -0.34758
+     ],
+     [
+      39.45508,
+      -0.34848
+     ],
+     [
+      39.45497,
+      -0.34855
+     ],
+     [
+      39.45466,
+      -0.34824
+     ],
+     [
+      39.45446,
+      -0.34873
+     ],
+     [
+      39.45441,
+      -0.34869
+     ],
+     [
+      39.45442,
+      -0.3488
+     ],
+     [
+      39.45431,
+      -0.34889
+     ],
+     [
+      39.45496,
+      -0.34987
+     ],
+     [
+      39.45559,
+      -0.35002
+     ],
+     [
+      39.45703,
+      -0.35218
+     ],
+     [
+      39.45696,
+      -0.35255
+     ],
+     [
+      39.45701,
+      -0.35276
+     ],
+     [
+      39.45767,
+      -0.35374
+     ],
+     [
+      39.4582,
+      -0.35396
+     ],
+     [
+      39.4584,
+      -0.35465
+     ],
+     [
+      39.45889,
+      -0.35588
+     ],
+     [
+      39.45912,
+      -0.35628
+     ],
+     [
+      39.45939,
+      -0.35785
+     ],
+     [
+      39.45958,
+      -0.35846
+     ],
+     [
+      39.46136,
+      -0.35983
+     ],
+     [
+      39.46191,
+      -0.36016
+     ],
+     [
+      39.4614,
+      -0.35782
+     ],
+     [
+      39.461,
+      -0.35752
+     ],
+     [
+      39.46104,
+      -0.35745
+     ],
+     [
+      39.46098,
+      -0.35723
+     ],
+     [
+      39.46098,
+      -0.35691
+     ],
+     [
+      39.46043,
+      -0.35584
+     ],
+     [
+      39.4602,
+      -0.35516
+     ],
+     [
+      39.46,
+      -0.35429
+     ],
+     [
+      39.45963,
+      -0.35392
+     ],
+     [
+      39.45951,
+      -0.35347
+     ],
+     [
+      39.45955,
+      -0.3533
+     ],
+     [
+      39.45617,
+      -0.34842
+     ],
+     [
+      39.45595,
+      -0.34833
+     ]
+    ],
+    "from": 1969.97,
+    "to": 1986,
+    "c": "field",
+    "src": [
+     "S29",
+     "S30",
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Jardi del Turia 1",
+    "ring": [
+     [
+      39.45567,
+      -0.34802
+     ],
+     [
+      39.45553,
+      -0.34748
+     ],
+     [
+      39.45519,
+      -0.3469
+     ],
+     [
+      39.45491,
+      -0.34624
+     ],
+     [
+      39.45458,
+      -0.34498
+     ],
+     [
+      39.45448,
+      -0.34362
+     ],
+     [
+      39.45461,
+      -0.34218
+     ],
+     [
+      39.45449,
+      -0.34214
+     ],
+     [
+      39.4545,
+      -0.34208
+     ],
+     [
+      39.45411,
+      -0.342
+     ],
+     [
+      39.45398,
+      -0.34275
+     ],
+     [
+      39.45385,
+      -0.34461
+     ],
+     [
+      39.45421,
+      -0.347
+     ],
+     [
+      39.45431,
+      -0.3473
+     ],
+     [
+      39.45441,
+      -0.34758
+     ],
+     [
+      39.45508,
+      -0.34848
+     ],
+     [
+      39.45497,
+      -0.34855
+     ],
+     [
+      39.45466,
+      -0.34824
+     ],
+     [
+      39.45446,
+      -0.34873
+     ],
+     [
+      39.45441,
+      -0.34869
+     ],
+     [
+      39.45442,
+      -0.3488
+     ],
+     [
+      39.45431,
+      -0.34889
+     ],
+     [
+      39.45496,
+      -0.34987
+     ],
+     [
+      39.45559,
+      -0.35002
+     ],
+     [
+      39.45703,
+      -0.35218
+     ],
+     [
+      39.45696,
+      -0.35255
+     ],
+     [
+      39.45701,
+      -0.35276
+     ],
+     [
+      39.45767,
+      -0.35374
+     ],
+     [
+      39.4582,
+      -0.35396
+     ],
+     [
+      39.4584,
+      -0.35465
+     ],
+     [
+      39.45889,
+      -0.35588
+     ],
+     [
+      39.45912,
+      -0.35628
+     ],
+     [
+      39.45939,
+      -0.35785
+     ],
+     [
+      39.45958,
+      -0.35846
+     ],
+     [
+      39.46136,
+      -0.35983
+     ],
+     [
+      39.46191,
+      -0.36016
+     ],
+     [
+      39.4614,
+      -0.35782
+     ],
+     [
+      39.461,
+      -0.35752
+     ],
+     [
+      39.46104,
+      -0.35745
+     ],
+     [
+      39.46098,
+      -0.35723
+     ],
+     [
+      39.46098,
+      -0.35691
+     ],
+     [
+      39.46043,
+      -0.35584
+     ],
+     [
+      39.4602,
+      -0.35516
+     ],
+     [
+      39.46,
+      -0.35429
+     ],
+     [
+      39.45963,
+      -0.35392
+     ],
+     [
+      39.45951,
+      -0.35347
+     ],
+     [
+      39.45955,
+      -0.3533
+     ],
+     [
+      39.45617,
+      -0.34842
+     ],
+     [
+      39.45595,
+      -0.34833
+     ]
+    ],
+    "from": 1986,
+    "to": 99999,
+    "c": "park",
+    "src": [
+     "S30",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "parco aperto a tratti 1986-2000 circa: qui in blocco (ripiego accettato)"
+   },
+   {
+    "name": "Old Turia bed (dry) 2",
+    "ring": [
+     [
+      39.46309,
+      -0.36052
+     ],
+     [
+      39.46342,
+      -0.35912
+     ],
+     [
+      39.46337,
+      -0.3591
+     ],
+     [
+      39.46339,
+      -0.35892
+     ],
+     [
+      39.46167,
+      -0.35783
+     ],
+     [
+      39.46223,
+      -0.36033
+     ],
+     [
+      39.46302,
+      -0.36064
+     ],
+     [
+      39.46305,
+      -0.36051
+     ]
+    ],
+    "from": 1969.97,
+    "to": 1986,
+    "c": "field",
+    "src": [
+     "S29",
+     "S30",
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Jardi del Turia 2",
+    "ring": [
+     [
+      39.46309,
+      -0.36052
+     ],
+     [
+      39.46342,
+      -0.35912
+     ],
+     [
+      39.46337,
+      -0.3591
+     ],
+     [
+      39.46339,
+      -0.35892
+     ],
+     [
+      39.46167,
+      -0.35783
+     ],
+     [
+      39.46223,
+      -0.36033
+     ],
+     [
+      39.46302,
+      -0.36064
+     ],
+     [
+      39.46305,
+      -0.36051
+     ]
+    ],
+    "from": 1986,
+    "to": 99999,
+    "c": "park",
+    "src": [
+     "S30",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "parco aperto a tratti 1986-2000 circa: qui in blocco (ripiego accettato)"
+   },
+   {
+    "name": "Old Turia bed (dry) 3",
+    "ring": [
+     [
+      39.46868,
+      -0.36374
+     ],
+     [
+      39.46877,
+      -0.3618
+     ],
+     [
+      39.46698,
+      -0.36073
+     ],
+     [
+      39.46672,
+      -0.36096
+     ],
+     [
+      39.4664,
+      -0.36109
+     ],
+     [
+      39.46564,
+      -0.36071
+     ],
+     [
+      39.46544,
+      -0.36024
+     ],
+     [
+      39.46541,
+      -0.35997
+     ],
+     [
+      39.46381,
+      -0.35911
+     ],
+     [
+      39.46369,
+      -0.35923
+     ],
+     [
+      39.46336,
+      -0.36063
+     ],
+     [
+      39.46341,
+      -0.36064
+     ],
+     [
+      39.46338,
+      -0.36078
+     ],
+     [
+      39.46448,
+      -0.36122
+     ],
+     [
+      39.4645,
+      -0.36117
+     ]
+    ],
+    "from": 1969.97,
+    "to": 1986,
+    "c": "field",
+    "src": [
+     "S29",
+     "S30",
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Jardi del Turia 3",
+    "ring": [
+     [
+      39.46868,
+      -0.36374
+     ],
+     [
+      39.46877,
+      -0.3618
+     ],
+     [
+      39.46698,
+      -0.36073
+     ],
+     [
+      39.46672,
+      -0.36096
+     ],
+     [
+      39.4664,
+      -0.36109
+     ],
+     [
+      39.46564,
+      -0.36071
+     ],
+     [
+      39.46544,
+      -0.36024
+     ],
+     [
+      39.46541,
+      -0.35997
+     ],
+     [
+      39.46381,
+      -0.35911
+     ],
+     [
+      39.46369,
+      -0.35923
+     ],
+     [
+      39.46336,
+      -0.36063
+     ],
+     [
+      39.46341,
+      -0.36064
+     ],
+     [
+      39.46338,
+      -0.36078
+     ],
+     [
+      39.46448,
+      -0.36122
+     ],
+     [
+      39.4645,
+      -0.36117
+     ]
+    ],
+    "from": 1986,
+    "to": 99999,
+    "c": "park",
+    "src": [
+     "S30",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "parco aperto a tratti 1986-2000 circa: qui in blocco (ripiego accettato)"
+   },
+   {
+    "name": "Old Turia bed (dry) 4",
+    "ring": [
+     [
+      39.47065,
+      -0.36502
+     ],
+     [
+      39.47133,
+      -0.36349
+     ],
+     [
+      39.47045,
+      -0.36277
+     ],
+     [
+      39.46903,
+      -0.36196
+     ],
+     [
+      39.46895,
+      -0.36392
+     ],
+     [
+      39.46954,
+      -0.36431
+     ],
+     [
+      39.46956,
+      -0.36425
+     ],
+     [
+      39.47017,
+      -0.36459
+     ]
+    ],
+    "from": 1969.97,
+    "to": 1986,
+    "c": "field",
+    "src": [
+     "S29",
+     "S30",
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Jardi del Turia 4",
+    "ring": [
+     [
+      39.47065,
+      -0.36502
+     ],
+     [
+      39.47133,
+      -0.36349
+     ],
+     [
+      39.47045,
+      -0.36277
+     ],
+     [
+      39.46903,
+      -0.36196
+     ],
+     [
+      39.46895,
+      -0.36392
+     ],
+     [
+      39.46954,
+      -0.36431
+     ],
+     [
+      39.46956,
+      -0.36425
+     ],
+     [
+      39.47017,
+      -0.36459
+     ]
+    ],
+    "from": 1986,
+    "to": 99999,
+    "c": "park",
+    "src": [
+     "S30",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "parco aperto a tratti 1986-2000 circa: qui in blocco (ripiego accettato)"
+   },
+   {
+    "name": "Old Turia bed (dry) 5",
+    "ring": [
+     [
+      39.47245,
+      -0.36662
+     ],
+     [
+      39.47324,
+      -0.36503
+     ],
+     [
+      39.47151,
+      -0.36365
+     ],
+     [
+      39.47083,
+      -0.36519
+     ]
+    ],
+    "from": 1969.97,
+    "to": 1986,
+    "c": "field",
+    "src": [
+     "S29",
+     "S30",
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Jardi del Turia 5",
+    "ring": [
+     [
+      39.47245,
+      -0.36662
+     ],
+     [
+      39.47324,
+      -0.36503
+     ],
+     [
+      39.47151,
+      -0.36365
+     ],
+     [
+      39.47083,
+      -0.36519
+     ]
+    ],
+    "from": 1986,
+    "to": 99999,
+    "c": "park",
+    "src": [
+     "S30",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "parco aperto a tratti 1986-2000 circa: qui in blocco (ripiego accettato)"
+   },
+   {
+    "name": "Old Turia bed (dry) 6",
+    "ring": [
+     [
+      39.47443,
+      -0.4062
+     ],
+     [
+      39.4746,
+      -0.40486
+     ],
+     [
+      39.47606,
+      -0.39747
+     ],
+     [
+      39.47838,
+      -0.39218
+     ],
+     [
+      39.47958,
+      -0.38825
+     ],
+     [
+      39.48182,
+      -0.38352
+     ],
+     [
+      39.48225,
+      -0.3825
+     ],
+     [
+      39.48261,
+      -0.38142
+     ],
+     [
+      39.48284,
+      -0.38033
+     ],
+     [
+      39.48268,
+      -0.37774
+     ],
+     [
+      39.48261,
+      -0.37743
+     ],
+     [
+      39.48244,
+      -0.37694
+     ],
+     [
+      39.48155,
+      -0.37528
+     ],
+     [
+      39.48137,
+      -0.37515
+     ],
+     [
+      39.48132,
+      -0.37496
+     ],
+     [
+      39.48038,
+      -0.37361
+     ],
+     [
+      39.4797,
+      -0.37231
+     ],
+     [
+      39.47884,
+      -0.3714
+     ],
+     [
+      39.47849,
+      -0.37055
+     ],
+     [
+      39.47706,
+      -0.36836
+     ],
+     [
+      39.47709,
+      -0.36832
+     ],
+     [
+      39.47669,
+      -0.36796
+     ],
+     [
+      39.47674,
+      -0.36786
+     ],
+     [
+      39.47376,
+      -0.36546
+     ],
+     [
+      39.47299,
+      -0.36702
+     ],
+     [
+      39.4732,
+      -0.36719
+     ],
+     [
+      39.47318,
+      -0.36724
+     ],
+     [
+      39.47479,
+      -0.36851
+     ],
+     [
+      39.47555,
+      -0.36925
+     ],
+     [
+      39.47563,
+      -0.36927
+     ],
+     [
+      39.47661,
+      -0.37029
+     ],
+     [
+      39.47729,
+      -0.37132
+     ],
+     [
+      39.47954,
+      -0.37512
+     ],
+     [
+      39.47963,
+      -0.37504
+     ],
+     [
+      39.47995,
+      -0.37561
+     ],
+     [
+      39.48003,
+      -0.37607
+     ],
+     [
+      39.48087,
+      -0.37763
+     ],
+     [
+      39.48103,
+      -0.37805
+     ],
+     [
+      39.48136,
+      -0.3794
+     ],
+     [
+      39.4814,
+      -0.37938
+     ],
+     [
+      39.48154,
+      -0.38019
+     ],
+     [
+      39.48072,
+      -0.38261
+     ],
+     [
+      39.47941,
+      -0.38504
+     ],
+     [
+      39.47834,
+      -0.38749
+     ],
+     [
+      39.47842,
+      -0.38754
+     ],
+     [
+      39.47816,
+      -0.38813
+     ],
+     [
+      39.47721,
+      -0.39137
+     ],
+     [
+      39.47484,
+      -0.3967
+     ],
+     [
+      39.47333,
+      -0.40445
+     ],
+     [
+      39.47303,
+      -0.40701
+     ],
+     [
+      39.47344,
+      -0.40702
+     ],
+     [
+      39.47356,
+      -0.40712
+     ],
+     [
+      39.47383,
+      -0.40841
+     ],
+     [
+      39.474,
+      -0.40897
+     ],
+     [
+      39.47461,
+      -0.40996
+     ],
+     [
+      39.4749,
+      -0.41026
+     ],
+     [
+      39.47503,
+      -0.41021
+     ],
+     [
+      39.47561,
+      -0.41027
+     ],
+     [
+      39.47774,
+      -0.40963
+     ],
+     [
+      39.47921,
+      -0.41007
+     ],
+     [
+      39.48018,
+      -0.41027
+     ],
+     [
+      39.48093,
+      -0.41067
+     ],
+     [
+      39.48124,
+      -0.41057
+     ],
+     [
+      39.48151,
+      -0.41007
+     ],
+     [
+      39.48147,
+      -0.40996
+     ],
+     [
+      39.48017,
+      -0.40884
+     ],
+     [
+      39.47838,
+      -0.40846
+     ],
+     [
+      39.47839,
+      -0.40839
+     ],
+     [
+      39.4781,
+      -0.40833
+     ],
+     [
+      39.47813,
+      -0.40815
+     ],
+     [
+      39.47615,
+      -0.40751
+     ],
+     [
+      39.47608,
+      -0.40744
+     ],
+     [
+      39.47619,
+      -0.40663
+     ]
+    ],
+    "from": 1969.97,
+    "to": 1986,
+    "c": "field",
+    "src": [
+     "S29",
+     "S30",
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Jardi del Turia 6",
+    "ring": [
+     [
+      39.47443,
+      -0.4062
+     ],
+     [
+      39.4746,
+      -0.40486
+     ],
+     [
+      39.47606,
+      -0.39747
+     ],
+     [
+      39.47838,
+      -0.39218
+     ],
+     [
+      39.47958,
+      -0.38825
+     ],
+     [
+      39.48182,
+      -0.38352
+     ],
+     [
+      39.48225,
+      -0.3825
+     ],
+     [
+      39.48261,
+      -0.38142
+     ],
+     [
+      39.48284,
+      -0.38033
+     ],
+     [
+      39.48268,
+      -0.37774
+     ],
+     [
+      39.48261,
+      -0.37743
+     ],
+     [
+      39.48244,
+      -0.37694
+     ],
+     [
+      39.48155,
+      -0.37528
+     ],
+     [
+      39.48137,
+      -0.37515
+     ],
+     [
+      39.48132,
+      -0.37496
+     ],
+     [
+      39.48038,
+      -0.37361
+     ],
+     [
+      39.4797,
+      -0.37231
+     ],
+     [
+      39.47884,
+      -0.3714
+     ],
+     [
+      39.47849,
+      -0.37055
+     ],
+     [
+      39.47706,
+      -0.36836
+     ],
+     [
+      39.47709,
+      -0.36832
+     ],
+     [
+      39.47669,
+      -0.36796
+     ],
+     [
+      39.47674,
+      -0.36786
+     ],
+     [
+      39.47376,
+      -0.36546
+     ],
+     [
+      39.47299,
+      -0.36702
+     ],
+     [
+      39.4732,
+      -0.36719
+     ],
+     [
+      39.47318,
+      -0.36724
+     ],
+     [
+      39.47479,
+      -0.36851
+     ],
+     [
+      39.47555,
+      -0.36925
+     ],
+     [
+      39.47563,
+      -0.36927
+     ],
+     [
+      39.47661,
+      -0.37029
+     ],
+     [
+      39.47729,
+      -0.37132
+     ],
+     [
+      39.47954,
+      -0.37512
+     ],
+     [
+      39.47963,
+      -0.37504
+     ],
+     [
+      39.47995,
+      -0.37561
+     ],
+     [
+      39.48003,
+      -0.37607
+     ],
+     [
+      39.48087,
+      -0.37763
+     ],
+     [
+      39.48103,
+      -0.37805
+     ],
+     [
+      39.48136,
+      -0.3794
+     ],
+     [
+      39.4814,
+      -0.37938
+     ],
+     [
+      39.48154,
+      -0.38019
+     ],
+     [
+      39.48072,
+      -0.38261
+     ],
+     [
+      39.47941,
+      -0.38504
+     ],
+     [
+      39.47834,
+      -0.38749
+     ],
+     [
+      39.47842,
+      -0.38754
+     ],
+     [
+      39.47816,
+      -0.38813
+     ],
+     [
+      39.47721,
+      -0.39137
+     ],
+     [
+      39.47484,
+      -0.3967
+     ],
+     [
+      39.47333,
+      -0.40445
+     ],
+     [
+      39.47303,
+      -0.40701
+     ],
+     [
+      39.47344,
+      -0.40702
+     ],
+     [
+      39.47356,
+      -0.40712
+     ],
+     [
+      39.47383,
+      -0.40841
+     ],
+     [
+      39.474,
+      -0.40897
+     ],
+     [
+      39.47461,
+      -0.40996
+     ],
+     [
+      39.4749,
+      -0.41026
+     ],
+     [
+      39.47503,
+      -0.41021
+     ],
+     [
+      39.47561,
+      -0.41027
+     ],
+     [
+      39.47774,
+      -0.40963
+     ],
+     [
+      39.47921,
+      -0.41007
+     ],
+     [
+      39.48018,
+      -0.41027
+     ],
+     [
+      39.48093,
+      -0.41067
+     ],
+     [
+      39.48124,
+      -0.41057
+     ],
+     [
+      39.48151,
+      -0.41007
+     ],
+     [
+      39.48147,
+      -0.40996
+     ],
+     [
+      39.48017,
+      -0.40884
+     ],
+     [
+      39.47838,
+      -0.40846
+     ],
+     [
+      39.47839,
+      -0.40839
+     ],
+     [
+      39.4781,
+      -0.40833
+     ],
+     [
+      39.47813,
+      -0.40815
+     ],
+     [
+      39.47615,
+      -0.40751
+     ],
+     [
+      39.47608,
+      -0.40744
+     ],
+     [
+      39.47619,
+      -0.40663
+     ]
+    ],
+    "from": 1986,
+    "to": 99999,
+    "c": "park",
+    "src": [
+     "S30",
+     "S37"
+    ],
+    "conf": "medium",
+    "note": "parco aperto a tratti 1986-2000 circa: qui in blocco (ripiego accettato)"
+   },
+   {
+    "name": "Platform: Hemisferic 1",
+    "ring": [
+     [
+      39.456792,
+      -0.354348
+     ],
+     [
+      39.45698,
+      -0.354392
+     ],
+     [
+      39.456995,
+      -0.354415
+     ],
+     [
+      39.457046,
+      -0.354358
+     ],
+     [
+      39.457031,
+      -0.354336
+     ],
+     [
+      39.45704,
+      -0.35433
+     ],
+     [
+      39.457029,
+      -0.354148
+     ],
+     [
+      39.45699,
+      -0.353927
+     ],
+     [
+      39.456909,
+      -0.353726
+     ],
+     [
+      39.456807,
+      -0.353584
+     ],
+     [
+      39.456694,
+      -0.353489
+     ],
+     [
+      39.456529,
+      -0.353408
+     ],
+     [
+      39.456391,
+      -0.353369
+     ],
+     [
+      39.456385,
+      -0.35338
+     ],
+     [
+      39.456369,
+      -0.353357
+     ],
+     [
+      39.456319,
+      -0.353414
+     ],
+     [
+      39.456334,
+      -0.353437
+     ],
+     [
+      39.456325,
+      -0.353443
+     ],
+     [
+      39.456342,
+      -0.353682
+     ],
+     [
+      39.45639,
+      -0.353896
+     ],
+     [
+      39.456455,
+      -0.354046
+     ],
+     [
+      39.456558,
+      -0.354188
+     ],
+     [
+      39.456671,
+      -0.354284
+     ]
+    ],
+    "from": 1997.3,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Museu de les Ciencies 1",
+    "ring": [
+     [
+      39.456659,
+      -0.352609
+     ],
+     [
+      39.456554,
+      -0.352449
+     ],
+     [
+      39.456707,
+      -0.352284
+     ],
+     [
+      39.455462,
+      -0.350376
+     ],
+     [
+      39.45531,
+      -0.350541
+     ],
+     [
+      39.455205,
+      -0.35038
+     ],
+     [
+      39.454956,
+      -0.35065
+     ],
+     [
+      39.455061,
+      -0.35081
+     ],
+     [
+      39.454908,
+      -0.350975
+     ],
+     [
+      39.456152,
+      -0.352882
+     ],
+     [
+      39.456305,
+      -0.352718
+     ],
+     [
+      39.45641,
+      -0.352878
+     ]
+    ],
+    "from": 1998,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17",
+     "S42"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Palau de les Arts 1",
+    "ring": [
+     [
+      39.458101,
+      -0.356688
+     ],
+     [
+      39.458185,
+      -0.357002
+     ],
+     [
+      39.458407,
+      -0.356904
+     ],
+     [
+      39.458324,
+      -0.35659
+     ],
+     [
+      39.458364,
+      -0.356543
+     ],
+     [
+      39.458416,
+      -0.356442
+     ],
+     [
+      39.458453,
+      -0.356323
+     ],
+     [
+      39.458473,
+      -0.35619
+     ],
+     [
+      39.458476,
+      -0.356048
+     ],
+     [
+      39.458462,
+      -0.355902
+     ],
+     [
+      39.458432,
+      -0.355757
+     ],
+     [
+      39.458387,
+      -0.355619
+     ],
+     [
+      39.458329,
+      -0.355493
+     ],
+     [
+      39.458259,
+      -0.355383
+     ],
+     [
+      39.45818,
+      -0.355294
+     ],
+     [
+      39.458094,
+      -0.355228
+     ],
+     [
+      39.458005,
+      -0.35519
+     ],
+     [
+      39.457951,
+      -0.355184
+     ],
+     [
+      39.457823,
+      -0.354704
+     ],
+     [
+      39.457601,
+      -0.354802
+     ],
+     [
+      39.457728,
+      -0.355282
+     ],
+     [
+      39.457688,
+      -0.355329
+     ],
+     [
+      39.457636,
+      -0.35543
+     ],
+     [
+      39.457599,
+      -0.355549
+     ],
+     [
+      39.457579,
+      -0.355682
+     ],
+     [
+      39.457576,
+      -0.355824
+     ],
+     [
+      39.457589,
+      -0.35597
+     ],
+     [
+      39.457619,
+      -0.356115
+     ],
+     [
+      39.457664,
+      -0.356252
+     ],
+     [
+      39.457723,
+      -0.356379
+     ],
+     [
+      39.457793,
+      -0.356489
+     ],
+     [
+      39.457872,
+      -0.356578
+     ],
+     [
+      39.457958,
+      -0.356644
+     ],
+     [
+      39.458047,
+      -0.356682
+     ]
+    ],
+    "from": 1997.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Agora 1",
+    "ring": [
+     [
+      39.454092,
+      -0.350214
+     ],
+     [
+      39.454112,
+      -0.350192
+     ],
+     [
+      39.454169,
+      -0.350181
+     ],
+     [
+      39.45418,
+      -0.350198
+     ],
+     [
+      39.454236,
+      -0.350139
+     ],
+     [
+      39.454225,
+      -0.350121
+     ],
+     [
+      39.454243,
+      -0.350051
+     ],
+     [
+      39.454263,
+      -0.350029
+     ],
+     [
+      39.45425,
+      -0.350008
+     ],
+     [
+      39.454264,
+      -0.349861
+     ],
+     [
+      39.454259,
+      -0.349703
+     ],
+     [
+      39.454232,
+      -0.349567
+     ],
+     [
+      39.454209,
+      -0.349508
+     ],
+     [
+      39.454144,
+      -0.349408
+     ],
+     [
+      39.454102,
+      -0.349369
+     ],
+     [
+      39.454003,
+      -0.349311
+     ],
+     [
+      39.453884,
+      -0.349278
+     ],
+     [
+      39.453768,
+      -0.34927
+     ],
+     [
+      39.453755,
+      -0.349249
+     ],
+     [
+      39.453734,
+      -0.349271
+     ],
+     [
+      39.453677,
+      -0.349282
+     ],
+     [
+      39.453666,
+      -0.349265
+     ],
+     [
+      39.45361,
+      -0.349325
+     ],
+     [
+      39.453622,
+      -0.349342
+     ],
+     [
+      39.453603,
+      -0.349412
+     ],
+     [
+      39.453583,
+      -0.349434
+     ],
+     [
+      39.453596,
+      -0.349455
+     ],
+     [
+      39.453582,
+      -0.349603
+     ],
+     [
+      39.453587,
+      -0.34976
+     ],
+     [
+      39.453614,
+      -0.349896
+     ],
+     [
+      39.453637,
+      -0.349955
+     ],
+     [
+      39.453702,
+      -0.350055
+     ],
+     [
+      39.453791,
+      -0.350127
+     ],
+     [
+      39.453901,
+      -0.350172
+     ],
+     [
+      39.454078,
+      -0.350194
+     ]
+    ],
+    "from": 2008.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Platform: Oceanografic 1",
+    "ring": [
+     [
+      39.453095,
+      -0.347544
+     ],
+     [
+      39.453124,
+      -0.347561
+     ],
+     [
+      39.453171,
+      -0.347437
+     ],
+     [
+      39.45327,
+      -0.347486
+     ],
+     [
+      39.453282,
+      -0.347449
+     ],
+     [
+      39.453312,
+      -0.347435
+     ],
+     [
+      39.453277,
+      -0.347305
+     ],
+     [
+      39.453374,
+      -0.347249
+     ],
+     [
+      39.453362,
+      -0.347212
+     ],
+     [
+      39.453375,
+      -0.347175
+     ],
+     [
+      39.453279,
+      -0.347115
+     ],
+     [
+      39.453318,
+      -0.346987
+     ],
+     [
+      39.453289,
+      -0.346972
+     ],
+     [
+      39.453278,
+      -0.346934
+     ],
+     [
+      39.453177,
+      -0.346979
+     ],
+     [
+      39.453133,
+      -0.346853
+     ],
+     [
+      39.453104,
+      -0.346869
+     ],
+     [
+      39.453076,
+      -0.346852
+     ],
+     [
+      39.453029,
+      -0.346975
+     ],
+     [
+      39.45293,
+      -0.346926
+     ],
+     [
+      39.452918,
+      -0.346963
+     ],
+     [
+      39.452888,
+      -0.346977
+     ],
+     [
+      39.452923,
+      -0.347107
+     ],
+     [
+      39.452825,
+      -0.347163
+     ],
+     [
+      39.452838,
+      -0.3472
+     ],
+     [
+      39.452824,
+      -0.347237
+     ],
+     [
+      39.452921,
+      -0.347297
+     ],
+     [
+      39.452882,
+      -0.347425
+     ],
+     [
+      39.452911,
+      -0.347441
+     ],
+     [
+      39.452922,
+      -0.347479
+     ],
+     [
+      39.453023,
+      -0.347434
+     ],
+     [
+      39.453066,
+      -0.347559
+     ]
+    ],
+    "from": 2001.5,
+    "to": 99999,
+    "c": "urban",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "bridges": [
+   {
+    "name": "Puente de la Exposicion (1909)",
+    "line": [
+     [
+      39.47273,
+      -0.36681
+     ],
+     [
+      39.47349,
+      -0.36523
+     ]
+    ],
+    "w": 12,
+    "y": 1909.38,
+    "d": 1957.78,
+    "src": [
+     "S14",
+     "S28"
+    ],
+    "conf": "medium",
+    "note": "ponte in cemento del 1909 sul sito del ponte attuale (linea OSM del ponte di Calatrava): sito esatto non verificato; crolla nella piena del 13-14 ott 1957"
+   },
+   {
+    "name": "Puente de la Exposicion (Calatrava, La Peineta)",
+    "line": [
+     [
+      39.47273,
+      -0.36681
+     ],
+     [
+      39.47349,
+      -0.36523
+     ]
+    ],
+    "w": 20,
+    "y": 1995,
+    "d": null,
+    "src": [
+     "S15"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Puente de Aragon",
+    "line": [
+     [
+      39.4689,
+      -0.36181
+     ],
+     [
+      39.46881,
+      -0.36391
+     ]
+    ],
+    "w": 30,
+    "y": 1933,
+    "d": null,
+    "src": [
+     "S13"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Puente de las Flores",
+    "line": [
+     [
+      39.47142,
+      -0.36357
+     ],
+     [
+      39.47159,
+      -0.36319
+     ]
+    ],
+    "w": 24,
+    "y": 2003,
+    "d": null,
+    "src": [
+     "S16"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Pont de l'Assut de l'Or",
+    "line": [
+     [
+      39.45375,
+      -0.3512
+     ],
+     [
+      39.45579,
+      -0.34816
+     ]
+    ],
+    "w": 37.6,
+    "y": 2008,
+    "d": null,
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "floods": [
+   {
+    "name": "1957 flood (low centre, old-river districts)",
+    "ring": [
+     [
+      39.47571,
+      -0.38416
+     ],
+     [
+      39.47377,
+      -0.38391
+     ],
+     [
+      39.47192,
+      -0.38399
+     ],
+     [
+      39.47157,
+      -0.38392
+     ],
+     [
+      39.47064,
+      -0.38361
+     ],
+     [
+      39.4704,
+      -0.38342
+     ],
+     [
+      39.46872,
+      -0.38125
+     ],
+     [
+      39.46851,
+      -0.38076
+     ],
+     [
+      39.46825,
+      -0.38
+     ],
+     [
+      39.46813,
+      -0.37939
+     ],
+     [
+      39.46779,
+      -0.37809
+     ],
+     [
+      39.46774,
+      -0.37769
+     ],
+     [
+      39.46716,
+      -0.37545
+     ],
+     [
+      39.46713,
+      -0.37504
+     ],
+     [
+      39.46716,
+      -0.37486
+     ],
+     [
+      39.46728,
+      -0.37466
+     ],
+     [
+      39.4696,
+      -0.37128
+     ],
+     [
+      39.4704,
+      -0.37028
+     ],
+     [
+      39.47186,
+      -0.36873
+     ],
+     [
+      39.47212,
+      -0.36826
+     ],
+     [
+      39.47262,
+      -0.36698
+     ],
+     [
+      39.47309,
+      -0.36601
+     ],
+     [
+      39.47501,
+      -0.36753
+     ],
+     [
+      39.47644,
+      -0.36875
+     ],
+     [
+      39.47741,
+      -0.37007
+     ],
+     [
+      39.47792,
+      -0.37105
+     ],
+     [
+      39.47888,
+      -0.37249
+     ],
+     [
+      39.47917,
+      -0.37283
+     ],
+     [
+      39.48148,
+      -0.37678
+     ],
+     [
+      39.48158,
+      -0.37736
+     ],
+     [
+      39.48207,
+      -0.37926
+     ],
+     [
+      39.48214,
+      -0.38026
+     ],
+     [
+      39.48205,
+      -0.38087
+     ],
+     [
+      39.48183,
+      -0.38153
+     ],
+     [
+      39.48109,
+      -0.38343
+     ],
+     [
+      39.48039,
+      -0.38294
+     ],
+     [
+      39.47841,
+      -0.38369
+     ],
+     [
+      39.47678,
+      -0.38402
+     ]
+    ],
+    "y": 1957.78,
+    "y1": 1957.8,
+    "depth": 1.5,
+    "src": [
+     "S28",
+     "S45",
+     "S42"
+    ],
+    "conf": "low"
+   }
+  ]
+ },
+ "landmarks": [
+  {
+   "name": "Cathedral",
+   "kind": "profile_stack",
+   "at": [
+    39.47557,
+    -0.37511
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/cathedral.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1262,
+     "y1": 1300,
+     "groups": [
+      "body",
+      "roof",
+      "crossing",
+      "facade"
+     ]
+    },
+    {
+     "y": 1703,
+     "y1": 1741,
+     "groups": [
+      "hierros"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S5"
+   ],
+   "conf": "high",
+   "note": "OSM way 135630267; Puerta de los Hierros 1703-1741 come fase del portale"
+  },
+  {
+   "name": "Micalet",
+   "kind": "bell_tower",
+   "at": [
+    39.47532,
+    -0.37562
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 50,
+    "octagonal": true,
+    "style": "flat"
+   },
+   "phases": [
+    {
+     "y": 1381,
+     "y1": 1429
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7",
+    "S5"
+   ],
+   "conf": "medium",
+   "note": "stessa impronta catastale della Cattedrale: campanile modellato sopra, footprint non duplicato"
+  },
+  {
+   "name": "Basilica of the Virgin",
+   "kind": "church_dome",
+   "at": [
+    39.47623,
+    -0.37482
+   ],
+   "footprint": "auto",
+   "params": {},
+   "phases": [
+    {
+     "y": 1652,
+     "y1": 1667
+    }
+   ],
+   "label": false,
+   "src": [
+    "S37"
+   ],
+   "conf": "low",
+   "note": "date da memoria, non in sources: da verificare"
+  },
+  {
+   "name": "Torres de Serrans",
+   "kind": "profile_stack",
+   "at": [
+    39.47928,
+    -0.37617
+   ],
+   "footprint": "auto",
+   "params": {
+    "keep_after_wall": true,
+    "file": "cities/valencia/models/serrans.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1392,
+     "y1": 1398
+    }
+   ],
+   "label": true,
+   "src": [
+    "S3"
+   ],
+   "conf": "high"
+  },
+  {
+   "name": "Torres de Quart",
+   "kind": "profile_stack",
+   "at": [
+    39.4759,
+    -0.38393
+   ],
+   "footprint": "auto",
+   "params": {
+    "keep_after_wall": true,
+    "file": "cities/valencia/models/quart.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1441,
+     "y1": 1460
+    }
+   ],
+   "label": true,
+   "src": [
+    "S4"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "La Llotja de la Seda",
+   "kind": "profile_stack",
+   "at": [
+    39.47443,
+    -0.37826
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/llotja.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1483,
+     "y1": 1498
+    }
+   ],
+   "label": true,
+   "src": [
+    "S6"
+   ],
+   "conf": "medium",
+   "note": "UNESCO 1482/1483-1533; sala principale aperta 1498"
+  },
+  {
+   "name": "Palau de la Generalitat",
+   "kind": "palace_courtyard",
+   "at": [
+    39.477,
+    -0.3745
+   ],
+   "footprint": "none",
+   "params": {},
+   "phases": [
+    {
+     "y": 1421,
+     "y1": 1579
+    }
+   ],
+   "label": false,
+   "src": [
+    "S37"
+   ],
+   "conf": "low",
+   "note": "punto approssimato (Plaza de Manises); date non verificate"
+  },
+  {
+   "name": "Santa Catalina tower",
+   "kind": "tower_square",
+   "at": [
+    39.47412,
+    -0.3764
+   ],
+   "footprint": "auto",
+   "params": {},
+   "phases": [
+    {
+     "y": 1688,
+     "y1": 1705
+    }
+   ],
+   "label": false,
+   "src": [
+    "S37"
+   ],
+   "conf": "low",
+   "note": "date da memoria (campanile barocco)"
+  },
+  {
+   "name": "Plaza de Toros",
+   "kind": "bullring",
+   "at": [
+    39.46644,
+    -0.3761
+   ],
+   "footprint": "auto",
+   "params": {
+    "windows": false,
+    "c": "#b5653a",
+    "tier_c": "#c9a27a"
+   },
+   "phases": [
+    {
+     "y": 1850,
+     "y1": 1859
+    }
+   ],
+   "label": true,
+   "src": [
+    "S20"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Estació del Nord",
+   "kind": "profile_stack",
+   "at": [
+    39.46613,
+    -0.37777
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/nord.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1906,
+     "y1": 1917
+    }
+   ],
+   "label": true,
+   "src": [
+    "S19"
+   ],
+   "conf": "medium",
+   "note": "anno catastale dell'edificio al punto (2026/2020) non affidabile: il kit usa le fasi, non l'anno del catasto."
+  },
+  {
+   "name": "Mercat Central",
+   "kind": "profile_stack",
+   "at": [
+    39.47349,
+    -0.37891
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/mercat.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1915,
+     "y1": 1928
+    }
+   ],
+   "label": true,
+   "src": [
+    "S18",
+    "S42"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Mercat de Colón",
+   "kind": "hall_market",
+   "at": [
+    39.46895,
+    -0.36836
+   ],
+   "footprint": "auto",
+   "params": {},
+   "phases": [
+    {
+     "y": 1914,
+     "y1": 1916
+    }
+   ],
+   "label": false,
+   "src": [
+    "S37"
+   ],
+   "conf": "low",
+   "note": "date da memoria"
+  },
+  {
+   "name": "Estadio de Mestalla",
+   "kind": "stadium",
+   "at": [
+    39.47453,
+    -0.35816
+   ],
+   "footprint": "auto",
+   "params": {},
+   "phases": [
+    {
+     "y": 1923.3,
+     "y1": 1923.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "S21"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Palacio de Comunicaciones (Correos)",
+   "kind": "profile_stack",
+   "at": [
+    39.46946,
+    -0.37551
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/correos.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1913,
+     "y1": 1922
+    }
+   ],
+   "label": true,
+   "src": [
+    "S22"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "City Hall (Casa Consistorial)",
+   "kind": "profile_stack",
+   "at": [
+    39.4698,
+    -0.3772
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/cityhall.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1906.5,
+     "y1": 1933
+    }
+   ],
+   "label": true,
+   "src": [
+    "S22",
+    "S23"
+   ],
+   "conf": "low",
+   "note": "prima pietra 30 giu 1906; assetto attuale 1965-67 non modellato"
+  },
+  {
+   "name": "Hemisferic",
+   "kind": "profile_stack",
+   "at": [
+    39.45668,
+    -0.35388
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/hemisferic.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1997.3,
+     "y1": 1998.3
+    }
+   ],
+   "label": true,
+   "src": [
+    "S17"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Museu de les Ciencies",
+   "kind": "profile_stack",
+   "at": [
+    39.45564,
+    -0.3513
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/museu.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1998,
+     "y1": 2000.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "S17",
+    "S42"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Umbracle",
+   "kind": "modern_shell",
+   "at": [
+    39.4556,
+    -0.35417
+   ],
+   "footprint": "auto",
+   "params": {
+    "shape": "arches"
+   },
+   "phases": [
+    {
+     "y": 2000.5,
+     "y1": 2001.5
+    }
+   ],
+   "label": false,
+   "src": [
+    "S17"
+   ],
+   "conf": "low",
+   "note": "2000 o 2001"
+  },
+  {
+   "name": "Oceanografic",
+   "kind": "profile_stack",
+   "at": [
+    39.45305,
+    -0.34718
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/oceanografic.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 2001.5,
+     "y1": 2002.95
+    }
+   ],
+   "label": true,
+   "src": [
+    "S17"
+   ],
+   "conf": "low",
+   "note": "2002 (12 dic) o 2003 anno catastale dell'edificio al punto (2026/2020) non affidabile: il kit usa le fasi, non l'anno del catasto."
+  },
+  {
+   "name": "Palau de les Arts",
+   "kind": "modern_shell",
+   "at": [
+    39.45803,
+    -0.35591
+   ],
+   "footprint": "auto",
+   "params": {
+    "shape": "helmet"
+   },
+   "phases": [
+    {
+     "y": 1997.5,
+     "y1": 2005.8
+    }
+   ],
+   "label": true,
+   "src": [
+    "S17"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Agora",
+   "kind": "profile_stack",
+   "at": [
+    39.45391,
+    -0.34974
+   ],
+   "footprint": "auto",
+   "params": {
+    "file": "cities/valencia/models/agora.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 2008.5,
+     "y1": 2009.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "S17"
+   ],
+   "conf": "medium",
+   "note": "anno catastale dell'edificio al punto (2026/2020) non affidabile: il kit usa le fasi, non l'anno del catasto."
+  },
+  {
+   "name": "Puente de Serranos (stone)",
+   "kind": "bridge_arches",
+   "at": [
+    39.48064,
+    -0.37534
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 20.3,
+    "length_m": 159
+   },
+   "phases": [
+    {
+     "y": 1518,
+     "y1": 1521
+    }
+   ],
+   "label": true,
+   "src": [
+    "S9"
+   ],
+   "conf": "medium",
+   "line": [
+    [
+     39.47996,
+     -0.37565
+    ],
+    [
+     39.48132,
+     -0.37503
+    ]
+   ]
+  },
+  {
+   "name": "Puente del Mar",
+   "kind": "bridge_arches",
+   "at": [
+    39.47026,
+    -0.36367
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 15.5,
+    "length_m": 167
+   },
+   "phases": [
+    {
+     "y": 1592,
+     "y1": 1596
+    }
+   ],
+   "label": true,
+   "src": [
+    "S10",
+    "S9"
+   ],
+   "conf": "high",
+   "line": [
+    [
+     39.47021,
+     -0.36464
+    ],
+    [
+     39.47032,
+     -0.3627
+    ]
+   ]
+  },
+  {
+   "name": "Puente del Real",
+   "kind": "bridge_arches",
+   "at": [
+    39.47637,
+    -0.36882
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 33.2,
+    "length_m": 172
+   },
+   "phases": [
+    {
+     "y": 1594,
+     "y1": 1599
+    }
+   ],
+   "label": true,
+   "src": [
+    "S8"
+   ],
+   "conf": "high",
+   "line": [
+    [
+     39.47576,
+     -0.36945
+    ],
+    [
+     39.47697,
+     -0.36819
+    ]
+   ]
+  },
+  {
+   "name": "Puente de San Jose",
+   "kind": "bridge_arches",
+   "at": [
+    39.48218,
+    -0.38032
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 12.3,
+    "length_m": 145
+   },
+   "phases": [
+    {
+     "y": 1604,
+     "y1": 1607
+    }
+   ],
+   "label": true,
+   "src": [
+    "S11",
+    "S9"
+   ],
+   "conf": "high",
+   "line": [
+    [
+     39.48153,
+     -0.38023
+    ],
+    [
+     39.48283,
+     -0.3804
+    ]
+   ]
+  },
+  {
+   "name": "Puente de la Trinidad",
+   "kind": "bridge_arches",
+   "at": [
+    39.47899,
+    -0.37266
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 24.7,
+    "length_m": 157
+   },
+   "phases": [
+    {
+     "y": 1356,
+     "y1": 1402
+    }
+   ],
+   "label": true,
+   "src": [
+    "S12"
+   ],
+   "conf": "medium",
+   "note": "ponte in pietra come landmark (non in history.bridges per non duplicare il impalcato)",
+   "line": [
+    [
+     39.47959,
+     -0.37217
+    ],
+    [
+     39.47839,
+     -0.37314
+    ]
+   ]
+  }
+ ],
+ "regia": {
+  "music": "waking_monument",
+  "duration": 511.5,
+  "night": true,
+  "open": {
+   "year": 2026,
+   "rewind_to": 1238,
+   "story_lead": 3.4
+  },
+  "soste": [
+   {
+    "y0": 1703,
+    "y1": 1741,
+    "dur": 4,
+    "caption": "The baroque Iron Gate (1703-41)",
+    "target": "Cathedral",
+    "shot": "close",
+    "fx": "bell",
+    "src": [
+     "S5"
+    ],
+    "conf": "high"
+   },
+   {
+    "y0": 1811.98,
+    "y1": 1812.03,
+    "dur": 7,
+    "caption": "Siege of 1812 (1811-12)",
+    "target": "fire:Siege of 1812",
+    "shot": "wide",
+    "fx": "cannon",
+    "src": [
+     "S32"
+    ],
+    "conf": "medium",
+    "note": "solo fumo, nessun crollo; didascalia datata"
+   },
+   {
+    "y0": 1840,
+    "y1": 1842,
+    "dur": 3.5,
+    "caption": "Plaza Redonda (1840)",
+    "target": "area:[39.47358,-0.37660,200]",
+    "shot": "top",
+    "fx": "stone",
+    "src": [
+     "S24"
+    ],
+    "conf": "high"
+   },
+   {
+    "y0": 1850,
+    "y1": 1859,
+    "dur": 4,
+    "caption": "The bullring (1850-59)",
+    "target": "Plaza de Toros",
+    "shot": "medium",
+    "fx": "crowd",
+    "src": [
+     "S20"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y0": 1887,
+    "y1": 1900,
+    "dur": 5,
+    "caption": "The Ensanche (1887)",
+    "target": "area:[39.4680,-0.3700,1600]",
+    "shot": "top",
+    "fx": "build",
+    "src": [
+     "S43",
+     "S36"
+    ],
+    "conf": "high",
+    "note": "contiene la sosta 1891 (come in regia)"
+   },
+   {
+    "y0": 1891,
+    "y1": 1892,
+    "dur": 3.5,
+    "caption": "A convent becomes the main square (1891)",
+    "target": "area:[39.4703,-0.3769,280]",
+    "shot": "medium",
+    "fx": "crash",
+    "src": [
+     "S22"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y0": 1906,
+    "y1": 1917,
+    "dur": 4.5,
+    "caption": "North Station (1906-17)",
+    "target": "Estació del Nord",
+    "shot": "medium",
+    "fx": "train",
+    "src": [
+     "S19"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y0": 1915,
+    "y1": 1928,
+    "dur": 4.5,
+    "caption": "Central Market (1915-28)",
+    "target": "Mercat Central",
+    "shot": "medium",
+    "fx": "crowd",
+    "src": [
+     "S18",
+     "S42"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y0": 1923.3,
+    "y1": 1923.5,
+    "dur": 3.5,
+    "caption": "Mestalla stadium (1923)",
+    "target": "Estadio de Mestalla",
+    "shot": "medium",
+    "fx": "crowd",
+    "src": [
+     "S21"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y0": 1931,
+    "y1": 1933,
+    "dur": 4,
+    "caption": "City Hall square (1931-33)",
+    "target": "area:[39.4703,-0.3769,320]",
+    "shot": "medium",
+    "fx": "build",
+    "src": [
+     "S23",
+     "S42"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y0": 1957.78,
+    "y1": 1957.8,
+    "dur": 12,
+    "caption": "THE GREAT FLOOD (14 October 1957)",
+    "target": "area:[39.4760,-0.3730,1500]",
+    "shot": "medium",
+    "fx": "water",
+    "src": [
+     "S28",
+     "S45",
+     "S42"
+    ],
+    "conf": "low",
+    "note": "effetto acqua da provare; ponte 1909 sparisce"
+   },
+   {
+    "y0": 1964,
+    "y1": 1969.97,
+    "dur": 10,
+    "caption": "PLAN SUR: THE RIVER IS MOVED (1964-69)",
+    "target": "area:[39.4454,-0.3933,5200]",
+    "shot": "wide",
+    "fx": "dig",
+    "src": [
+     "S29",
+     "S42"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y0": 2001,
+    "y1": 2009,
+    "dur": 6,
+    "caption": "Oceanogràfic, Palau de les Arts, Àgora (2001-09)",
+    "target": "Palau de les Arts",
+    "shot": "medium",
+    "fx": "chime",
+    "src": [
+     "S17"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "rmin": 0.5,
+  "rmax": 8.0,
+  "pacing": "story"
+ },
+ "montaggio": {
+  "style": "mattia",
+  "open": [
+   "VALENCIA TODAY",
+   "841,558 people"
+  ],
+  "title": [
+   "VALENCIA",
+   "1238 TO NOW"
+  ],
+  "end": [
+   "VALENCIA · 788 YEARS",
+   "WHICH CITY NEXT?"
+  ],
+  "events": [],
+  "cards": [
+   {
+    "y": 1238.0,
+    "title": "Balansiya surrenders",
+    "lines": [
+     "The capitulation is signed on 22 September 1238. Jaume I (James I of Aragon) enters the city on 9 October.",
+     "That day is still the Valencian Community holiday."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S39"
+    ],
+    "conf": "high",
+    "target": "Muslim walled city",
+    "shot": "medium"
+   },
+   {
+    "y": 1238.85,
+    "title": "The city empties",
+    "lines": [
+     "Muslims who wish to leave may go south of the Xúquer (Júcar). One estimate says 50,000 do.",
+     "Houses are shared out to settlers from Aragon and Catalonia in the Llibre del Repartiment."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S39",
+     "S34"
+    ],
+    "conf": "medium",
+    "target": "Muslim walled city",
+    "shot": "top",
+    "note": "50,000 is a single secondary figure (Wikipedia Valencia); other sources let Muslims stay under Christian rule"
+   },
+   {
+    "y": 1239,
+    "title": "A new Valencia",
+    "lines": [
+     "Valencia's Jews receive a quarter of their own, walled in 1390.",
+     "The city refills with new neighbors, new laws and a new language: Catalan."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S34",
+     "S39"
+    ],
+    "conf": "medium",
+    "target": "Muslim walled city",
+    "shot": "medium"
+   },
+   {
+    "y": 1261,
+    "title": "The Furs of Valencia",
+    "lines": [
+     "The laws proclaimed in 1261 give the kingdom its own legal order inside the Crown of Aragon.",
+     "Settlers also farm l'Horta, the irrigated garden watered by the Turia's canals."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S49"
+    ],
+    "conf": "medium",
+    "target": "area:[39.4770,-0.3700,1800]",
+    "shot": "wide"
+   },
+   {
+    "y": 1262,
+    "title": "The Cathedral and the water court",
+    "lines": [
+     "The Great Mosque, made a church in 1238, gives way to the Cathedral.",
+     "At its Door of the Apostles, the Tribunal de les Aigües still meets every Thursday to settle irrigation disputes."
+    ],
+    "hold_s": 6.5,
+    "src": [
+     "S5",
+     "S53",
+     "S39"
+    ],
+    "conf": "high",
+    "target": "Cathedral",
+    "shot": "medium"
+   },
+   {
+    "y": 1348,
+    "title": "The Black Death",
+    "lines": [
+     "Plague decimates the population in 1348. Epidemics, wars and riots follow for years."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S34"
+    ],
+    "conf": "high",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "top",
+    "sober": true
+   },
+   {
+    "y": 1356,
+    "title": "A war, a bigger wall",
+    "lines": [
+     "As the War of the Two Peters with Castile begins, Valencia raises a new wall around a city far larger than the Islamic one.",
+     "Only Torres de Serrans and Torres de Quart will survive."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S1",
+     "S46"
+    ],
+    "conf": "medium",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "top"
+   },
+   {
+    "y": 1377,
+    "title": "The Senyera coronada",
+    "lines": [
+     "Peter IV rewards the city's resistance to Castile with the right to use the royal arms and the crown.",
+     "The four red bars on gold now wear a crown. Before 1377 the city used the bars without one."
+    ],
+    "hold_s": 8,
+    "src": [
+     "S46",
+     "S56"
+    ],
+    "conf": "medium",
+    "target": "Cathedral",
+    "shot": "medium",
+    "note": "ES Wikipedia (Escudo de Valencia); primary document not read"
+   },
+   {
+    "y": 1398,
+    "title": "Torres de Serrans",
+    "lines": [
+     "The Serranos Towers, finished in 1398, are the northern gate of the city, beside the Turia."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S3"
+    ],
+    "conf": "high",
+    "target": "Torres de Serrans",
+    "shot": "close"
+   },
+   {
+    "y": 1429,
+    "title": "El Micalet",
+    "lines": [
+     "The Cathedral's bell tower, the Miguelete, takes almost fifty years to build, from 1381 to 1429."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S7"
+    ],
+    "conf": "medium",
+    "target": "Micalet",
+    "shot": "close"
+   },
+   {
+    "y": 1460,
+    "title": "Torres de Quart",
+    "lines": [
+     "The western gate, built from 1441 to 1460 (Quart Towers), is the other gate that will outlive the walls."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S4",
+     "S1"
+    ],
+    "conf": "medium",
+    "target": "Torres de Quart",
+    "shot": "close"
+   },
+   {
+    "y": 1483,
+    "title": "La Llotja de la Seda",
+    "lines": [
+     "The Silk Exchange: a trading hall for the silk that made the city rich.",
+     "Today it is a UNESCO World Heritage Site."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S6"
+    ],
+    "conf": "high",
+    "target": "La Llotja de la Seda",
+    "shot": "medium"
+   },
+   {
+    "y": 1500,
+    "title": "The largest city of the Crown",
+    "lines": [
+     "In the 15th century Valencia becomes the most populous city of the Crown of Aragon.",
+     "Around 1500, about 45,000 people live behind the walls."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S34",
+     "S33"
+    ],
+    "conf": "medium",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "top"
+   },
+   {
+    "y": 1519,
+    "title": "The Germania",
+    "lines": [
+     "Craft guilds, armed to protect the city during the plague of 1519, turn against the nobles and the government of Charles V.",
+     "Once defeated, the revolt leaves the nobility dependent on royal power."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S47"
+    ],
+    "conf": "high",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "medium"
+   },
+   {
+    "y": 1526,
+    "title": "Forced conversions",
+    "lines": [
+     "Charles V orders the Muslim vassals of the kingdom to convert in 1526."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S34"
+    ],
+    "conf": "high",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "top",
+    "sober": true
+   },
+   {
+    "y": 1607,
+    "title": "Stone bridges over the Turia",
+    "lines": [
+     "By 1607 stone bridges cross the river at Serrans, Mar, Real and Sant Josep, joining the older Trinitat."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S9",
+     "S10",
+     "S8",
+     "S11",
+     "S12"
+    ],
+    "conf": "medium",
+    "target": "area:[39.4770,-0.3700,900]",
+    "shot": "wide"
+   },
+   {
+    "y": 1609,
+    "title": "The Moriscos are expelled",
+    "lines": [
+     "Philip III decrees the expulsion on 9 April 1609. In the Kingdom of Valencia the Moriscos are about a third of the people.",
+     "In 1613 the city's exchange bank, the Taula de canvi, goes bankrupt."
+    ],
+    "hold_s": 8,
+    "src": [
+     "S40",
+     "S34"
+    ],
+    "conf": "high",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "top",
+    "sober": true
+   },
+   {
+    "y": 1667,
+    "title": "The Basilica and the Falles",
+    "lines": [
+     "The Basilica of the Mare de Déu dels Desemparats, begun in 1652, stands on the east side of the old forum square.",
+     "Each March, during the Falles, falleros bring flowers to the Virgin here on the 17th and 18th."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S54",
+     "S53",
+     "S52"
+    ],
+    "conf": "medium",
+    "target": "Basilica of the Virgin",
+    "shot": "medium"
+   },
+   {
+    "y": 1706.07,
+    "title": "The English ride in",
+    "lines": [
+     "On 24 January 1706 English cavalry under the Earl of Peterborough enter Valencia.",
+     "The city sides with Charles of Austria, who promised to respect its laws."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S34"
+    ],
+    "conf": "high",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "medium"
+   },
+   {
+    "y": 1707,
+    "title": "The Furs are abolished",
+    "lines": [
+     "After the Bourbon victory at Almansa on 25 April 1707, Philip V repeals the Furs, Valencia's own laws, as punishment.",
+     "The Nueva Planta decrees fold the kingdom into the Crown of Castile."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S34",
+     "S48"
+    ],
+    "conf": "high",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "top",
+    "sober": true
+   },
+   {
+    "y": 1758,
+    "title": "A prosperous Bourbon city",
+    "lines": [
+     "From 1758 to 1802 Valencia enjoys a period of affluence under Charles III. Silk is its main industry.",
+     "The Palau de Justícia is one of its monuments."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S34"
+    ],
+    "conf": "medium",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "top",
+    "note": "1758 = start of the period cited by Wikipedia; no single event"
+   },
+   {
+    "y": 1808,
+    "title": "The city rises",
+    "lines": [
+     "On 23 May 1808 Valencians rise in arms against the French.",
+     "Marshal Moncey's 9,000 men fail twice to take the city, on 26-28 June."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S34"
+    ],
+    "conf": "high",
+    "target": "Torres de Quart",
+    "shot": "wide"
+   },
+   {
+    "y": 1812.03,
+    "title": "Suchet takes Valencia",
+    "lines": [
+     "After a siege that began on 3 November 1811, Marshal Suchet forces General Blake to surrender in January 1812.",
+     "Joseph Bonaparte moves his court here that summer. The French leave in July 1813."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S32",
+     "S34"
+    ],
+    "conf": "high",
+    "target": "fire:Siege of 1812",
+    "shot": "wide"
+   },
+   {
+    "y": 1865.14,
+    "title": "The walls come down",
+    "lines": [
+     "Demolition of the 1356 wall begins on 20 February 1865.",
+     "Only Torres de Serrans and Torres de Quart are left standing."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S34",
+     "S1"
+    ],
+    "conf": "high",
+    "target": "Christian expansion within the 1356 wall",
+    "shot": "top"
+   },
+   {
+    "y": 1868.5,
+    "title": "The Citadel goes",
+    "lines": [
+     "The demolition of the old citadel, east of the center, ends after the Glorious Revolution of 1868."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S34",
+     "S31"
+    ],
+    "conf": "medium",
+    "target": "area:[39.4725,-0.3658,400]",
+    "shot": "medium"
+   },
+   {
+    "y": 1873,
+    "title": "Capital of a canton",
+    "lines": [
+     "During the Cantonal rebellion of 1873, Valencia is the capital of the short-lived Valencian Canton."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S34"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1877,
+    "title": "Russafa joins the city",
+    "lines": [
+     "Russafa, Patraix, Benimaclet and Beniferri are annexed.",
+     "The city grows past the walls that have just come down."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S55",
+     "S35"
+    ],
+    "conf": "high",
+    "target": "Russafa village",
+    "shot": "medium"
+   },
+   {
+    "y": 1897,
+    "title": "The seaside towns join",
+    "lines": [
+     "El Grau, Cabanyal and Campanar are annexed. The city now reaches the sea."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S35"
+    ],
+    "conf": "medium",
+    "target": "El Grau (Vilanova del Grau)",
+    "shot": "wide"
+   },
+   {
+    "y": 1900,
+    "title": "A city of 215,687",
+    "lines": [
+     "The silk industry is gone, but Valencia exports wine and citrus.",
+     "The 1900 census counts 215,687 people."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S34",
+     "S55"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1909,
+    "title": "The Regional Exhibition",
+    "lines": [
+     "From 22 May to 22 December 1909 a fair shows the progress of Valencian farming and industry.",
+     "A concrete bridge is built over the Turia for it. A flood will destroy it in 1957."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S41",
+     "S34"
+    ],
+    "conf": "high",
+    "target": "area:[39.4735,-0.3670,600]",
+    "shot": "medium"
+   },
+   {
+    "y": 1936.85,
+    "title": "Capital of the Republic",
+    "lines": [
+     "On 6 November 1936 the Spanish Republican government moves to Valencia.",
+     "It stays until 31 October 1937."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S34"
+    ],
+    "conf": "high",
+    "target": "City Hall (Casa Consistorial)",
+    "shot": "medium",
+    "sober": true
+   },
+   {
+    "y": 1939.25,
+    "title": "The war ends",
+    "lines": [
+     "On 30 March 1939 Valencia surrenders and Nationalist troops enter the city."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S34"
+    ],
+    "conf": "high",
+    "sober": true
+   },
+   {
+    "y": 1950,
+    "title": "Half a million",
+    "lines": [
+     "The 1950 census counts 503,886 people.",
+     "Seven years later the river will flood the city."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S55"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1957.77,
+    "title": "The Turia floods",
+    "lines": [
+     "On 14 October 1957 the river floods the city. At least 81 people die.",
+     "The 1909 Exposition bridge is destroyed."
+    ],
+    "hold_s": 7,
+    "src": [
+     "S34",
+     "S41",
+     "S50"
+    ],
+    "conf": "high",
+    "target": "area:[39.4760,-0.3730,1500]",
+    "shot": "top",
+    "note": "S50 (ES Wikipedia) says about a hundred dead; we use the lower, firmer figure",
+    "sober": true
+   },
+   {
+    "y": 1961,
+    "title": "The Plan Sur",
+    "lines": [
+     "A 1961 law approves the Plan Sur: send the Turia around the city in a new channel to the south."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S28",
+     "S29",
+     "S42"
+    ],
+    "conf": "medium",
+    "target": "area:[39.4454,-0.3933,5200]",
+    "shot": "wide",
+    "note": "approval 22 Jul 1958, law 21 Dec 1961 from the internal control note; primary text not read"
+   },
+   {
+    "y": 1962,
+    "title": "A city of immigrants",
+    "lines": [
+     "The economy recovers in the early 1960s and the city grows fast, with workers drawn by major urban projects."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S34",
+     "S55"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1969.97,
+    "title": "The river is moved",
+    "lines": [
+     "On 22 December 1969 the Turia is switched into its new channel, south of the city.",
+     "The old riverbed is left dry: almost nine kilometers through the center."
+    ],
+    "hold_s": 6.5,
+    "src": [
+     "S42",
+     "S28",
+     "S50"
+    ],
+    "conf": "medium",
+    "target": "area:[39.4454,-0.3933,5200]",
+    "shot": "wide"
+   },
+   {
+    "y": 1970,
+    "title": "Growing fast",
+    "lines": [
+     "The 1970 census counts 648,003 people, almost 30 percent more than in 1960."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S55"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1982,
+    "title": "The Senyera becomes official",
+    "lines": [
+     "After a long dispute over identity, the 1982 Statute of Autonomy makes the Senyera coronada, with a blue stripe at the hoist, the flag of the Valencian Community.",
+     "It was the city's own flag before it was the region's."
+    ],
+    "hold_s": 6.5,
+    "src": [
+     "S56"
+    ],
+    "conf": "medium",
+    "target": "Cathedral",
+    "shot": "medium"
+   },
+   {
+    "y": 1986,
+    "title": "A garden in the riverbed",
+    "lines": [
+     "The first stretches of the Jardí del Túria open in 1986. Ricardo Bofill designs its central stretch.",
+     "Today the park covers 136 hectares along almost nine kilometers."
+    ],
+    "hold_s": 6.5,
+    "src": [
+     "S50"
+    ],
+    "conf": "high",
+    "target": "area:[39.4720,-0.3640,1800]",
+    "shot": "top"
+   },
+   {
+    "y": 1989,
+    "title": "Calatrava arrives",
+    "lines": [
+     "The Pont Nou d'Octubre, Santiago Calatrava's first bridge in Valencia, crosses the old riverbed in 1989."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S50"
+    ],
+    "conf": "medium",
+    "target": "area:[39.4720,-0.3640,1800]",
+    "shot": "wide"
+   },
+   {
+    "y": 1998,
+    "title": "Ciutat de les Arts i les Ciències",
+    "lines": [
+     "The City of Arts and Sciences rises at the seaward end of the old riverbed. The Hemisfèric opens in 1998.",
+     "The Museu de les Ciències, Palau de les Arts and the Oceanogràfic follow."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S17"
+    ],
+    "conf": "medium",
+    "target": "Hemisferic",
+    "shot": "medium"
+   },
+   {
+    "y": 2007,
+    "title": "The America's Cup",
+    "lines": [
+     "Valencia is the first European city to host the America's Cup, in 2007."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S34"
+    ],
+    "conf": "high",
+    "target": "area:[39.4590,-0.3200,900]",
+    "shot": "wide"
+   },
+   {
+    "y": 2024.83,
+    "title": "DANA, 29 October 2024",
+    "lines": [
+     "Flash floods strike the towns south of the city. More than 230 people die in the province of Valencia.",
+     "We remember them."
+    ],
+    "hold_s": 8,
+    "src": [
+     "S51"
+    ],
+    "conf": "high",
+    "target": "area:[39.4350,-0.4000,6000]",
+    "shot": "top",
+    "note": "sober: no water, no music change claimed here; no statement on the Plan Sur's role",
+    "sober": true
+   },
+   {
+    "y": 2025,
+    "title": "Valencia today",
+    "lines": [
+     "841,558 people live here, in the third-largest city in Spain."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S34"
+    ],
+    "conf": "high"
+   }
+  ],
+  "chapters": [
+   {
+    "y": 1238,
+    "title": "Conquest and Settlement"
+   },
+   {
+    "y": 1356,
+    "title": "Walls, Silk and Gold"
+   },
+   {
+    "y": 1519,
+    "title": "Revolt, Exile and Decline"
+   },
+   {
+    "y": 1812,
+    "title": "The Walls Come Down"
+   },
+   {
+    "y": 1957,
+    "title": "The River Is Moved"
+   },
+   {
+    "y": 1986,
+    "title": "The River Becomes a Garden"
+   }
+  ],
+  "cta": "Which city should grow next? Tell me in the comments",
+  "sources_card": {
+   "seconds": 8,
+   "max": 14,
+   "no_ai": "NO AI: every frame is rendered from open data",
+   "items": [
+    "Ajuntament de València: city walls, towers, Cathedral and bridges (heritage files)",
+    "UNESCO World Heritage: La Lonja de la Seda",
+    "Universitat Politècnica de València: historic bridges",
+    "Wikipedia (ES, EN, CA): history of Valencia and its monuments",
+    "INE censuses; M. Ardit Lucas, population estimates",
+    "Buildings: Dirección General del Catastro (CC BY 4.0)",
+    "Terrain: Copernicus DEM",
+    "Streets, water and walls: © OpenStreetMap contributors (ODbL)",
+    "3D models (CC BY 4.0): see the video description",
+    "Music: \"Waking to Reality\", Unicorn Heads; \"Monument\", TrackTribe"
+   ]
+  },
+  "label_years": true,
+  "title_at": [
+   9.5,
+   10.0,
+   11.2,
+   11.7
+  ],
+  "subscribe_t": 171.5,
+  "brand": "TIMELAPSE CITIES",
+  "label_area": [
+   260,
+   1660,
+   230,
+   900
+  ]
+ },
+ "qa": {
+  "accept": [
+   {
+    "check": "corridoi",
+    "where": [
+     39.4714,
+     -0.3299,
+     120,
+     24
+    ],
+    "reason": "modern street through the 19th-century Cabanyal strip; accepted"
+   }
+  ]
+ }
+}
