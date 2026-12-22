@@ -20,7 +20,7 @@ for k in ('drone', 'max_duration', 'lens'): st['regia'].pop(k, None)
 from kit.geo import apply_preset
 st = apply_preset(st)
 st['regia']['rmax'] = 40.0
-st['regia']['early'] = {'until_year': 1520, 'hold_scale': 0.75, 'hold_min': 3.8}   # secoli antichi: schede piu' brevi (il borgo cambia poco)
+st['regia']['early'] = {'until_year': 1520, 'hold_scale': 0.9, 'hold_min': 4.5}   # secoli antichi: schede piu' brevi (il borgo cambia poco)
 S, C = st['regia']['soste'], st['montaggio']['cards']
 
 def area(la, lo, r): return f'area:[{la},{lo},{r}]'
@@ -41,7 +41,7 @@ def card(title, target, lm=None, **kw):
     raise SystemExit('scheda mancante: ' + title)
 
 # --- soste: zoom sul monumento che cresce (anno della citta' fermo)
-sosta(860.0, target=MAYRIT, dur=6.0)
+sosta(860.0, y0=860.01, y1=860.01, target=MAYRIT, dur=6.0)   # dopo il cartello di geografia (primo entro 5 s)
 sosta(1561.0, target=ALC)
 sosta(1085.0, target=MAYRIT)
 sosta(1617.0, target=PM, dur=9.0, orbit_d=420.0, orbit_el=42.0)
