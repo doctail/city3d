@@ -2132,6 +2132,111 @@
     "sober": true
    },
    {
+    "y": 197,
+    "title": "Rome fights over Gaul",
+    "lines": [
+     "In AD 197 Septimius Severus defeats Clodius Albinus near Lugdunum.",
+     "The city is sacked in the aftermath."
+    ],
+    "hold_s": 6.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 443,
+    "title": "Burgundians in Sapaudia",
+    "lines": [
+     "In 443 Rome settles the Burgundians in the region of Lyon.",
+     "Lyon later becomes one of their royal cities."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 534,
+    "title": "Burgundians and Franks",
+    "lines": [
+     "Lyon, a Burgundian royal city, falls to the Franks in 534.",
+     "The old hill town shrinks toward the Saône."
+    ],
+    "hold_s": 6.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 798,
+    "title": "Charlemagne's archbishop",
+    "lines": [
+     "Archbishop Leidrade, from 798, restores churches and schools in Lyon."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 843,
+    "title": "A kingdom in the middle",
+    "lines": [
+     "The Treaty of Verdun in 843 places Lyon in the realm of Lothair.",
+     "It is not yet French."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 1032,
+    "title": "An empire's western edge",
+    "lines": [
+     "In 1032 Lyon passes with the Kingdom of Burgundy to the Holy Roman Empire.",
+     "The archbishops rule the city."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 1107,
+    "title": "A Romanesque abbey",
+    "lines": [
+     "The abbey church of Saint-Martin d'Ainay is consecrated in 1107.",
+     "It is one of the oldest churches still standing in Lyon."
+    ],
+    "hold_s": 8.0,
+    "src": [
+     "S50",
+     "S16"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
     "y": 1180,
     "title": "Saint-Jean rises",
     "lines": [
@@ -2160,6 +2265,52 @@
     "shot": "close",
     "target": "Saint-Jean Cathedral",
     "note": "S11 nomina i due concili ma la pagina letta non ne riporta l'anno: date da verificare"
+   },
+   {
+    "y": 1274,
+    "title": "A second council",
+    "lines": [
+     "The Second Council of Lyon (1274) tries to reunite the Eastern and Western churches.",
+     "It meets in Saint-Jean."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 1303,
+    "title": "The church of the merchants",
+    "lines": [
+     "Saint-Nizier is rebuilt in the Gothic style between about 1303 and 1480.",
+     "Its twin spires, here approximated, belong to the 19th century."
+    ],
+    "hold_s": 8.0,
+    "src": [
+     "S49",
+     "S16"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 1312,
+    "title": "Lyon joins France",
+    "lines": [
+     "Lyon is annexed to the French crown in 1312.",
+     "The royal city is born on the Saône and the Rhône."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
    },
    {
     "y": 1461,
@@ -2632,6 +2783,36 @@
     "shot": "top",
     "target": "Croix-Rousse slopes and plateau",
     "note": "S14 parla di 'area'; il sito UNESCO e' piu' ampio: da verificare"
+   },
+   {
+    "y": 2008,
+    "title": "A tower named Oxygen",
+    "lines": [
+     "The 115 m Tour Oxygène joins the Part-Dieu skyline around 2010."
+    ],
+    "hold_s": 8.0,
+    "src": [
+     "S48",
+     "S16"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
+   },
+   {
+    "y": 2013.5,
+    "title": "The tallest in Lyon",
+    "lines": [
+     "The Incity tower rises to 202 m with its tip, built 2013-15."
+    ],
+    "hold_s": 8.0,
+    "src": [
+     "S45",
+     "S16"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Lyon"
    },
    {
     "y": 2014,
