@@ -12,6 +12,8 @@
   "title": "EVOLUTION OF SEVILLE | 3D City Timelapse (1248-NOW) | No AI",
   "data_source": "custom",
   "data_dir": "data_sevilla",
+  "ships": "cities/sevilla/traffic.json",
+  "style": {"water_rough": 0.35, "water_spec": 0.0},
   "style_preset": "mediterranean",
   "population": [
    [
@@ -5025,18 +5027,14 @@
  "landmarks": [
   {
    "name": "Giralda",
-   "kind": "tower_square",
+   "kind": "profile_stack",
    "at": [
     37.386191,
     -5.992555
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "w": 13,
-    "h": 96,
-    "roof": "lantern",
-    "belfry": true,
-    "c": "limestone"
+    "file": "cities/sevilla/models/giralda.json"
    },
    "phases": [
     {
@@ -5044,19 +5042,38 @@
      "y1": 1198,
      "groups": [
       "found",
-      "body"
+      "shaft"
      ]
     },
     {
-     "y": 1558,
-     "y1": 1568,
+     "y": 1196,
+     "y1": 1198,
      "groups": [
-      "belfry",
-      "roof",
-      "spire",
-      "dome",
-      "lantern",
-      "merlons"
+      "almo"
+     ],
+     "d": 1558
+    },
+    {
+     "y": 1197,
+     "y1": 1198,
+     "groups": [
+      "yamur"
+     ],
+     "d": 1356
+    },
+    {
+     "y": 1400,
+     "y1": 1401,
+     "groups": [
+      "cross"
+     ],
+     "d": 1558
+    },
+    {
+     "y": 1568,
+     "y1": 1568.01,
+     "groups": [
+      "pin"
      ]
     }
    ],
@@ -5066,20 +5083,311 @@
     "S3",
     "S4"
    ],
-   "note": "Almohad minaret ordered 1184, finished 10 March 1198 (S3); Renaissance belfry 1558-1568 by Hernán Ruiz the Younger (S3), ~95-96 m with the belfry (S3). Width 13 m and the body/belfry split are approximations [Guessing]; the 1356-1400 loss of the spheres is not modelled."
+   "note": "Minareto 1184-1198 (13,6 x 50,51 m + corpo 6,83 x 14,39 m, sfere), sfere cadute 1356, croce e campana 1400, campanario 1558-1568, cima 94,7 m (es.wikipedia Giralda)."
   },
   {
    "name": "Great Mosque",
-   "kind": "generic_footprint",
+   "kind": "profile_stack",
    "at": [
-    37.386426,
-    -5.993312
+    37.385796,
+    -5.993095
    ],
-   "footprint": "auto",
+   "footprint": [
+    [
+     37.386586,
+     -5.993986
+    ],
+    [
+     37.386673,
+     -5.992694
+    ],
+    [
+     37.386245,
+     -5.992638
+    ],
+    [
+     37.386258,
+     -5.992485
+    ],
+    [
+     37.386135,
+     -5.992469
+    ],
+    [
+     37.386128,
+     -5.99255
+    ],
+    [
+     37.386011,
+     -5.992537
+    ],
+    [
+     37.386015,
+     -5.99248
+    ],
+    [
+     37.386005,
+     -5.992445
+    ],
+    [
+     37.385984,
+     -5.992431
+    ],
+    [
+     37.385927,
+     -5.992423
+    ],
+    [
+     37.38592,
+     -5.992399
+    ],
+    [
+     37.385899,
+     -5.992369
+    ],
+    [
+     37.385857,
+     -5.992344
+    ],
+    [
+     37.385802,
+     -5.992351
+    ],
+    [
+     37.38577,
+     -5.992379
+    ],
+    [
+     37.38576,
+     -5.992403
+    ],
+    [
+     37.385708,
+     -5.992396
+    ],
+    [
+     37.385684,
+     -5.992403
+    ],
+    [
+     37.38567,
+     -5.992424
+    ],
+    [
+     37.385661,
+     -5.992493
+    ],
+    [
+     37.385578,
+     -5.992483
+    ],
+    [
+     37.385589,
+     -5.992352
+    ],
+    [
+     37.385303,
+     -5.99232
+    ],
+    [
+     37.385252,
+     -5.992365
+    ],
+    [
+     37.38521,
+     -5.992901
+    ],
+    [
+     37.38539,
+     -5.992918
+    ],
+    [
+     37.385385,
+     -5.992938
+    ],
+    [
+     37.385391,
+     -5.992953
+    ],
+    [
+     37.385403,
+     -5.992958
+    ],
+    [
+     37.385394,
+     -5.993093
+    ],
+    [
+     37.385377,
+     -5.9931
+    ],
+    [
+     37.385353,
+     -5.993137
+    ],
+    [
+     37.385196,
+     -5.993105
+    ],
+    [
+     37.385158,
+     -5.993593
+    ],
+    [
+     37.385195,
+     -5.993649
+    ],
+    [
+     37.385341,
+     -5.993666
+    ],
+    [
+     37.385331,
+     -5.993808
+    ],
+    [
+     37.385394,
+     -5.993812
+    ],
+    [
+     37.385391,
+     -5.99384
+    ],
+    [
+     37.385471,
+     -5.993852
+    ],
+    [
+     37.385472,
+     -5.993841
+    ],
+    [
+     37.385485,
+     -5.993842
+    ],
+    [
+     37.385502,
+     -5.993814
+    ],
+    [
+     37.385528,
+     -5.993817
+    ],
+    [
+     37.38554,
+     -5.993851
+    ],
+    [
+     37.385551,
+     -5.993852
+    ],
+    [
+     37.385551,
+     -5.993864
+    ],
+    [
+     37.385559,
+     -5.993865
+    ],
+    [
+     37.385559,
+     -5.99388
+    ],
+    [
+     37.385621,
+     -5.993888
+    ],
+    [
+     37.385641,
+     -5.993882
+    ],
+    [
+     37.385639,
+     -5.993914
+    ],
+    [
+     37.385671,
+     -5.993918
+    ],
+    [
+     37.385673,
+     -5.993885
+    ],
+    [
+     37.385788,
+     -5.9939
+    ],
+    [
+     37.385785,
+     -5.993931
+    ],
+    [
+     37.385819,
+     -5.993935
+    ],
+    [
+     37.385821,
+     -5.993904
+    ],
+    [
+     37.385835,
+     -5.993906
+    ],
+    [
+     37.385835,
+     -5.993913
+    ],
+    [
+     37.3859,
+     -5.993923
+    ],
+    [
+     37.385904,
+     -5.993904
+    ],
+    [
+     37.385911,
+     -5.993906
+    ],
+    [
+     37.385912,
+     -5.993893
+    ],
+    [
+     37.385923,
+     -5.993893
+    ],
+    [
+     37.385939,
+     -5.993864
+    ],
+    [
+     37.385965,
+     -5.993867
+    ],
+    [
+     37.385967,
+     -5.993883
+    ],
+    [
+     37.385978,
+     -5.993887
+    ],
+    [
+     37.385978,
+     -5.993901
+    ],
+    [
+     37.385992,
+     -5.993903
+    ],
+    [
+     37.385992,
+     -5.993915
+    ]
+   ],
    "params": {
-    "h": 16,
-    "roof": "flat",
-    "c": "limestone"
+    "file": "cities/sevilla/models/great_mosque.json"
    },
    "phases": [
     {
@@ -5092,25 +5400,316 @@
    "src": [
     "S4"
    ],
-   "note": "S4: the new mosque was dedicated in 1182 and completed in 1198 (phase 1182-1198); \"Christianized mosque\" 1248-1401; city leaders decided to replace it in July 1401. Demolition window 1402-1434 is a modelling choice tied to the Cathedral works (S4: work began 1402). Height 16 m = legacy [Guessing].",
+   "note": "Moschea almohade: sala a 17 navate (tetti a due falde) e sahn a nord con aranci, sull'impronta catastale della Cattedrale; altezze [Guessing].",
    "demolished": [
     1402,
     1434
-   ]
+   ],
+   "clear": true
   },
   {
    "name": "Cathedral",
-   "kind": "cathedral",
+   "kind": "profile_stack",
    "at": [
     37.385796,
     -5.993095
    ],
-   "footprint": "auto",
+   "footprint": [
+    [
+     37.386586,
+     -5.993986
+    ],
+    [
+     37.386673,
+     -5.992694
+    ],
+    [
+     37.386245,
+     -5.992638
+    ],
+    [
+     37.386258,
+     -5.992485
+    ],
+    [
+     37.386135,
+     -5.992469
+    ],
+    [
+     37.386128,
+     -5.99255
+    ],
+    [
+     37.386011,
+     -5.992537
+    ],
+    [
+     37.386015,
+     -5.99248
+    ],
+    [
+     37.386005,
+     -5.992445
+    ],
+    [
+     37.385984,
+     -5.992431
+    ],
+    [
+     37.385927,
+     -5.992423
+    ],
+    [
+     37.38592,
+     -5.992399
+    ],
+    [
+     37.385899,
+     -5.992369
+    ],
+    [
+     37.385857,
+     -5.992344
+    ],
+    [
+     37.385802,
+     -5.992351
+    ],
+    [
+     37.38577,
+     -5.992379
+    ],
+    [
+     37.38576,
+     -5.992403
+    ],
+    [
+     37.385708,
+     -5.992396
+    ],
+    [
+     37.385684,
+     -5.992403
+    ],
+    [
+     37.38567,
+     -5.992424
+    ],
+    [
+     37.385661,
+     -5.992493
+    ],
+    [
+     37.385578,
+     -5.992483
+    ],
+    [
+     37.385589,
+     -5.992352
+    ],
+    [
+     37.385303,
+     -5.99232
+    ],
+    [
+     37.385252,
+     -5.992365
+    ],
+    [
+     37.38521,
+     -5.992901
+    ],
+    [
+     37.38539,
+     -5.992918
+    ],
+    [
+     37.385385,
+     -5.992938
+    ],
+    [
+     37.385391,
+     -5.992953
+    ],
+    [
+     37.385403,
+     -5.992958
+    ],
+    [
+     37.385394,
+     -5.993093
+    ],
+    [
+     37.385377,
+     -5.9931
+    ],
+    [
+     37.385353,
+     -5.993137
+    ],
+    [
+     37.385196,
+     -5.993105
+    ],
+    [
+     37.385158,
+     -5.993593
+    ],
+    [
+     37.385195,
+     -5.993649
+    ],
+    [
+     37.385341,
+     -5.993666
+    ],
+    [
+     37.385331,
+     -5.993808
+    ],
+    [
+     37.385394,
+     -5.993812
+    ],
+    [
+     37.385391,
+     -5.99384
+    ],
+    [
+     37.385471,
+     -5.993852
+    ],
+    [
+     37.385472,
+     -5.993841
+    ],
+    [
+     37.385485,
+     -5.993842
+    ],
+    [
+     37.385502,
+     -5.993814
+    ],
+    [
+     37.385528,
+     -5.993817
+    ],
+    [
+     37.38554,
+     -5.993851
+    ],
+    [
+     37.385551,
+     -5.993852
+    ],
+    [
+     37.385551,
+     -5.993864
+    ],
+    [
+     37.385559,
+     -5.993865
+    ],
+    [
+     37.385559,
+     -5.99388
+    ],
+    [
+     37.385621,
+     -5.993888
+    ],
+    [
+     37.385641,
+     -5.993882
+    ],
+    [
+     37.385639,
+     -5.993914
+    ],
+    [
+     37.385671,
+     -5.993918
+    ],
+    [
+     37.385673,
+     -5.993885
+    ],
+    [
+     37.385788,
+     -5.9939
+    ],
+    [
+     37.385785,
+     -5.993931
+    ],
+    [
+     37.385819,
+     -5.993935
+    ],
+    [
+     37.385821,
+     -5.993904
+    ],
+    [
+     37.385835,
+     -5.993906
+    ],
+    [
+     37.385835,
+     -5.993913
+    ],
+    [
+     37.3859,
+     -5.993923
+    ],
+    [
+     37.385904,
+     -5.993904
+    ],
+    [
+     37.385911,
+     -5.993906
+    ],
+    [
+     37.385912,
+     -5.993893
+    ],
+    [
+     37.385923,
+     -5.993893
+    ],
+    [
+     37.385939,
+     -5.993864
+    ],
+    [
+     37.385965,
+     -5.993867
+    ],
+    [
+     37.385967,
+     -5.993883
+    ],
+    [
+     37.385978,
+     -5.993887
+    ],
+    [
+     37.385978,
+     -5.993901
+    ],
+    [
+     37.385992,
+     -5.993903
+    ],
+    [
+     37.385992,
+     -5.993915
+    ]
+   ],
    "params": {
-    "nave_h": 38,
-    "aisle_h": 25,
-    "facade_towers": 0,
-    "tower_ref": "Giralda"
+    "file": "cities/sevilla/models/cathedral.json"
    },
    "phases": [
     {
@@ -5118,68 +5717,153 @@
      "y1": 1506
     },
     {
+     "y": 1434,
+     "y1": 1434.6,
+     "groups": [
+      "patio"
+     ]
+    },
+    {
      "y": 1513,
      "y1": 1519,
      "groups": [
       "crossing"
      ]
+    },
+    {
+     "y": 1551,
+     "y1": 1575,
+     "groups": [
+      "royal"
+     ]
     }
    ],
    "label": true,
-   "conf": "high",
+   "conf": "medium",
    "src": [
     "S4",
     "S1"
    ],
-   "note": "S4: work began in 1402 and continued for over a century; the crossing lantern (designed 1513) was completed in 1519; \"one of the largest churches in the world and the largest Gothic cathedral\". S1: begun after 1401 and finished in 1506. Nave 38 m = [Guessing]. The legacy/scheda start 1434 (Ysambert in charge) is replaced by 1402."
+   "note": "Gotico a 5 navate 116 x 76 m con archi rampanti, cimborrio (1513-1519), Capilla Real 1551-1575 (es.wikipedia), Patio de los Naranjos; altezze 25/34-37 m [Likely].",
+   "clear": true
   },
   {
    "name": "Torre del Oro",
-   "kind": "tower_round",
+   "kind": "profile_stack",
    "at": [
-    37.38242,
-    -5.99623
+    37.382403,
+    -5.996316
    ],
-   "footprint": "auto",
+   "footprint": [
+    [
+     37.382484,
+     -5.996354
+    ],
+    [
+     37.382488,
+     -5.996295
+    ],
+    [
+     37.38247,
+     -5.996248
+    ],
+    [
+     37.382429,
+     -5.996214
+    ],
+    [
+     37.382387,
+     -5.99621
+    ],
+    [
+     37.38235,
+     -5.996232
+    ],
+    [
+     37.382321,
+     -5.996284
+    ],
+    [
+     37.382318,
+     -5.996336
+    ],
+    [
+     37.382336,
+     -5.996384
+    ],
+    [
+     37.382377,
+     -5.996419
+    ],
+    [
+     37.382419,
+     -5.996423
+    ],
+    [
+     37.382458,
+     -5.9964
+    ]
+   ],
    "params": {
-    "rad": 7.5,
-    "h": 36,
-    "top": "crenel",
-    "seg": 12,
-    "c": "sand"
+    "file": "cities/sevilla/models/torre_del_oro.json"
    },
    "phases": [
     {
      "y": 1220,
-     "y1": 1221
+     "y1": 1221,
+     "groups": [
+      "b1"
+     ],
+     "d": 1760.01
+    },
+    {
+     "y": 1364,
+     "y1": 1369,
+     "groups": [
+      "b2"
+     ],
+     "d": 1760.01
+    },
+    {
+     "y": 1760,
+     "y1": 1760.01,
+     "groups": [
+      "pin"
+     ]
     }
    ],
    "label": true,
-   "conf": "high",
+   "conf": "medium",
    "src": [
     "S5"
    ],
-   "note": "S5: built 1220-1221 with a twelve-sided base; third level rebuilt in 1760 after the 1755 earthquake. Radius 7.5 m and height 36 m are approximations [Guessing] (legacy 38 m). The 1760 top is not modelled as a second phase."
+   "note": "Dodecagono 15,2 m, totale 36,75 m (es.wikipedia); 2o corpo regno di Pietro I (anni 1364-1369 [Guessing] nella seconda meta' del XIV sec.), 3o corpo 1760."
   },
   {
    "name": "Real Alcázar",
-   "kind": "palace_courtyard",
+   "kind": "profile_stack",
    "at": [
-    37.383088,
-    -5.990301
+    37.38348,
+    -5.991196
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "l": 120,
-    "w": 100,
-    "h": 14,
-    "wing_w": 16,
-    "corner_towers": true
+    "file": "cities/sevilla/models/alcazar.json"
    },
    "phases": [
     {
      "y": 1150,
-     "y1": 1200
+     "y1": 1200,
+     "groups": [
+      "almo"
+     ]
+    },
+    {
+     "y": 1364,
+     "y1": 1366,
+     "groups": [
+      "peter"
+     ]
     }
    ],
    "label": true,
@@ -5187,49 +5871,257 @@
    "src": [
     "S6"
    ],
-   "note": "S6: the Almohads developed Seville as capital from c.1150 and built the Al-Muwarak palace on the Alcázar site; the Palace of Peter dates from 1364-1366 (inscriptions, S6, not modelled as a phase). The 1150-1200 span is a modelling choice [Guessing]; no cadastre building within 30 m: params 120 x 100 m, orientation unset [Guessing]."
+   "note": "Recinto almohade merlato con Puerta del Leon, giardini, palazzo di Pietro I (1364-1366) con patio de las Doncellas 21 x 15 m; disposizione interna [Guessing] (nessuna impronta catastale)."
   },
   {
    "name": "Maestranza Bullring",
-   "kind": "bullring",
+   "kind": "profile_stack",
    "at": [
-    37.385958,
-    -5.99805
+    37.385934,
+    -5.998413
    ],
-   "footprint": "auto",
+   "footprint": [
+    [
+     37.386138,
+     -5.998964
+    ],
+    [
+     37.386208,
+     -5.998924
+    ],
+    [
+     37.386304,
+     -5.998832
+    ],
+    [
+     37.386373,
+     -5.998723
+    ],
+    [
+     37.3864,
+     -5.998644
+    ],
+    [
+     37.386407,
+     -5.998644
+    ],
+    [
+     37.386435,
+     -5.998503
+    ],
+    [
+     37.38644,
+     -5.998372
+    ],
+    [
+     37.386428,
+     -5.998264
+    ],
+    [
+     37.386423,
+     -5.998267
+    ],
+    [
+     37.386357,
+     -5.998091
+    ],
+    [
+     37.386305,
+     -5.998019
+    ],
+    [
+     37.386335,
+     -5.99798
+    ],
+    [
+     37.386366,
+     -5.998086
+    ],
+    [
+     37.386423,
+     -5.998055
+    ],
+    [
+     37.386363,
+     -5.997944
+    ],
+    [
+     37.386384,
+     -5.997919
+    ],
+    [
+     37.386302,
+     -5.997802
+    ],
+    [
+     37.386223,
+     -5.997903
+    ],
+    [
+     37.386264,
+     -5.99794
+    ],
+    [
+     37.38625,
+     -5.99796
+    ],
+    [
+     37.386211,
+     -5.997923
+    ],
+    [
+     37.386127,
+     -5.997876
+    ],
+    [
+     37.386128,
+     -5.997859
+    ],
+    [
+     37.386101,
+     -5.997845
+    ],
+    [
+     37.386112,
+     -5.99776
+    ],
+    [
+     37.3859,
+     -5.997778
+    ],
+    [
+     37.385907,
+     -5.997859
+    ],
+    [
+     37.385789,
+     -5.997894
+    ],
+    [
+     37.385765,
+     -5.997816
+    ],
+    [
+     37.385659,
+     -5.997864
+    ],
+    [
+     37.385558,
+     -5.997942
+    ],
+    [
+     37.385452,
+     -5.998107
+    ],
+    [
+     37.385429,
+     -5.998242
+    ],
+    [
+     37.385421,
+     -5.998384
+    ],
+    [
+     37.385434,
+     -5.998522
+    ],
+    [
+     37.385466,
+     -5.998654
+    ],
+    [
+     37.385519,
+     -5.998775
+    ],
+    [
+     37.385571,
+     -5.998856
+    ],
+    [
+     37.385567,
+     -5.998863
+    ],
+    [
+     37.385695,
+     -5.998991
+    ],
+    [
+     37.3857,
+     -5.998983
+    ],
+    [
+     37.385767,
+     -5.999028
+    ],
+    [
+     37.385878,
+     -5.999067
+    ],
+    [
+     37.386008,
+     -5.999082
+    ],
+    [
+     37.386113,
+     -5.999067
+    ],
+    [
+     37.386167,
+     -5.999044
+    ]
+   ],
    "params": {
-    "h": 16
+    "file": "cities/sevilla/models/maestranza.json"
    },
    "phases": [
     {
      "y": 1761,
-     "y1": 1881
+     "y1": 1766,
+     "groups": [
+      "p1"
+     ]
+    },
+    {
+     "y": 1767,
+     "y1": 1768,
+     "groups": [
+      "wood"
+     ],
+     "d": 1881
+    },
+    {
+     "y": 1781,
+     "y1": 1785,
+     "groups": [
+      "p2"
+     ]
+    },
+    {
+     "y": 1845,
+     "y1": 1881,
+     "groups": [
+      "p3"
+     ]
     }
    ],
    "label": true,
    "conf": "medium",
    "src": [
     "S37",
-    "S1",
     "S60"
    ],
-   "note": "S37: inner portal built 1761-1765; construction paralysed 1766-1784; architect commissioned in 1876 to finish it (the 19th century). S1: designed in 1761. The end 1881 is from the scheda (S60, not re-fetched). Height 16 m = legacy."
+   "note": "Impronta del Catasto, 30 campate, arena 63 m [Guessing]; Puerta del Principe a ovest; 1761-66, 1781-85, 1845-81 (scheda/realmaestranza); quali settori per fase e gradinate di legno [Guessing]."
   },
   {
    "name": "Pontoon bridge",
-   "kind": "generic_footprint",
+   "kind": "profile_stack",
    "at": [
     37.386535,
     -6.002757
    ],
    "footprint": "none",
    "params": {
-    "l": 150,
-    "w": 5.5,
-    "h": 1.4,
-    "roof": "flat",
-    "c": "wood",
-    "ang": 0
+    "file": "cities/sevilla/models/pontoon.json"
    },
    "phases": [
     {
@@ -5243,28 +6135,37 @@
     "S9",
     "S62"
    ],
-   "note": "S9: pontoon bridge first built by the Moors in the 12th century, lasted ~700 years until the Isabel II bridge (1852). 1171 is from the scheda (S62, not re-fetched). Axis and length approximated [Guessing]; box model.",
-   "demolished": 1852
+   "note": "Ponte di barche 40 m a monte del ponte di ferro (posizione [Guessing]); demolito nel 1852.",
+   "demolished": 1852,
+   "water_ok": true
   },
   {
    "name": "Isabel II Bridge",
-   "kind": "bridge_arches",
+   "kind": "profile_stack",
    "at": [
     37.386327,
     -6.002388
    ],
    "footprint": "none",
    "params": {
-    "w": 16.3,
-    "deck_z": 8,
-    "n": 3,
-    "c": "steel",
-    "deck_c": "iron"
+    "file": "cities/sevilla/models/isabel_ii.json"
    },
    "phases": [
     {
      "y": 1845,
-     "y1": 1852
+     "y1": 1852,
+     "groups": [
+      "piers",
+      "arches",
+      "deck"
+     ]
+    },
+    {
+     "y": 1924,
+     "y1": 1928,
+     "groups": [
+      "chapel"
+     ]
     }
    ],
    "label": true,
@@ -5273,17 +6174,8 @@
     "S9",
     "S39"
    ],
-   "note": "S9: completed in 1852, first solid bridge in Seville; S39: works began in 1845 when the boat bridge was moved. Iron bridge modelled with the stone-arch preset (3 spans) [Guessing]; length/width from the OSM outline.",
-   "line": [
-    [
-     37.385719,
-     -6.002923
-    ],
-    [
-     37.386934,
-     -6.001853
-    ]
-   ]
+   "note": "3 arcate di ghisa con anelli nei timpani su pile di pietra; asse e lunghezza dal contorno OSM, pelo dell'acqua da OSM; Capilla del Carmen 1924-28 (es.wikipedia).",
+   "water_ok": true
   },
   {
    "name": "Macarena walls",
@@ -5355,34 +6247,93 @@
   },
   {
    "name": "Plaza de España",
-   "kind": "palace_courtyard",
+   "kind": "profile_stack",
    "at": [
-    37.377166,
+    37.377084,
     -5.9869
    ],
-   "footprint": "auto",
+   "footprint": [
+    [
+     37.375434,
+     -5.986742
+    ],
+    [
+     37.378213,
+     -5.988417
+    ],
+    [
+     37.378317,
+     -5.988148
+    ],
+    [
+     37.378413,
+     -5.987436
+    ],
+    [
+     37.37841,
+     -5.987084
+    ],
+    [
+     37.378374,
+     -5.986872
+    ],
+    [
+     37.377869,
+     -5.985211
+    ],
+    [
+     37.377646,
+     -5.985081
+    ],
+    [
+     37.3763,
+     -5.985625
+    ],
+    [
+     37.376146,
+     -5.985722
+    ],
+    [
+     37.375992,
+     -5.985864
+    ],
+    [
+     37.375901,
+     -5.985967
+    ],
+    [
+     37.375538,
+     -5.98647
+    ]
+   ],
    "params": {
-    "l": 180,
-    "w": 70,
-    "h": 22,
-    "wing_w": 20,
-    "corner_towers": true,
-    "tower_top": "dome"
+    "file": "cities/sevilla/models/plaza_espana.json"
    },
    "phases": [
     {
      "y": 1914,
-     "y1": 1929
+     "y1": 1919,
+     "groups": [
+      "canal"
+     ]
+    },
+    {
+     "y": 1915,
+     "y1": 1928,
+     "groups": [
+      "main",
+      "towers"
+     ]
     }
    ],
    "label": true,
-   "conf": "low",
+   "conf": "medium",
    "src": [
     "S15",
     "S40",
     "S61"
    ],
-   "note": "S15: \"built in 1928 for the Ibero-American Exposition of 1929\"; S40: built for the 1929 Exposition. The 1914 start is the scheda/BOE project year (S61, not re-fetched) -> conf low. Real plan is a semicircle: the courtyard preset (180 x 70 m, orientation unset) is an approximation [Guessing]; no cadastre building within 30 m."
+   "note": "Emiciclo dall'impronta del Catasto, torri 70 m, ria di OSM e 4 ponti (es.wikipedia: lavori 1914, ria 1919, edificio 1928)."
   },
   {
    "name": "Los Remedios",
@@ -5439,19 +6390,14 @@
   },
   {
    "name": "Barqueta Bridge",
-   "kind": "bridge_arches",
+   "kind": "profile_stack",
    "at": [
     37.404366,
     -5.9973
    ],
    "footprint": "none",
    "params": {
-    "w": 21.5,
-    "deck_z": 9,
-    "n": 1,
-    "c": "white",
-    "deck_c": "white",
-    "rise": 6
+    "file": "cities/sevilla/models/barqueta.json"
    },
    "phases": [
     {
@@ -5464,33 +6410,19 @@
    "src": [
     "S18"
    ],
-   "note": "S18: built 1989-1992 for Expo 92. The real bridge is a single steel arch with hangers: modelled with the arch preset, no hangers [Guessing]; axis from the OSM outline.",
-   "line": [
-    [
-     37.404947,
-     -5.998323
-    ],
-    [
-     37.403786,
-     -5.996277
-    ]
-   ]
+   "note": "Arco centrale che si apre in due gambe per estremita', pendini; asse dal contorno OSM, freccia 30 m [Guessing].",
+   "water_ok": true
   },
   {
    "name": "Alamillo Bridge",
-   "kind": "bridge_arches",
+   "kind": "profile_stack",
    "at": [
-    37.413352,
-    -5.992498
+    37.413347,
+    -5.990563
    ],
    "footprint": "none",
    "params": {
-    "w": 24,
-    "deck_z": 10,
-    "n": 1,
-    "c": "white",
-    "deck_c": "white",
-    "rise": 6
+    "file": "cities/sevilla/models/alamillo.json"
    },
    "phases": [
     {
@@ -5503,17 +6435,8 @@
    "src": [
     "S17"
    ],
-   "note": "S17: construction began in 1989, completed 1992 (design concept 1987). The cable-stayed pylon (140 m in the legacy) cannot be made by a preset: deck only; the bespoke legacy geometry in bridges_sevilla.py remains the model of record.",
-   "line": [
-    [
-     37.413363,
-     -5.992048
-    ],
-    [
-     37.413391,
-     -5.989221
-    ]
-   ]
+   "note": "Pilone 140 m inclinato 32 gradi, 13 coppie di stralli, campata 200 m (wikipedia); asse dal contorno OSM.",
+   "water_ok": true
   },
   {
    "name": "Centenario Bridge",
@@ -5555,18 +6478,111 @@
   },
   {
    "name": "Metropol Parasol",
-   "kind": "park_structure",
+   "kind": "profile_stack",
    "at": [
     37.393087,
     -5.991784
    ],
-   "footprint": "none",
+   "footprint": [
+    [
+     37.392427,
+     -5.991682
+    ],
+    [
+     37.39244,
+     -5.99177
+    ],
+    [
+     37.392455,
+     -5.991809
+    ],
+    [
+     37.39258,
+     -5.992045
+    ],
+    [
+     37.392606,
+     -5.992083
+    ],
+    [
+     37.392637,
+     -5.992111
+    ],
+    [
+     37.392671,
+     -5.992128
+    ],
+    [
+     37.393142,
+     -5.992168
+    ],
+    [
+     37.393621,
+     -5.992134
+    ],
+    [
+     37.393655,
+     -5.992129
+    ],
+    [
+     37.393717,
+     -5.992087
+    ],
+    [
+     37.393741,
+     -5.992053
+    ],
+    [
+     37.393771,
+     -5.991967
+    ],
+    [
+     37.393771,
+     -5.991872
+    ],
+    [
+     37.393741,
+     -5.991786
+    ],
+    [
+     37.393484,
+     -5.991454
+    ],
+    [
+     37.393451,
+     -5.991424
+    ],
+    [
+     37.393415,
+     -5.991406
+    ],
+    [
+     37.393377,
+     -5.991399
+    ],
+    [
+     37.392925,
+     -5.991422
+    ],
+    [
+     37.392526,
+     -5.991484
+    ],
+    [
+     37.392475,
+     -5.991523
+    ],
+    [
+     37.392455,
+     -5.991555
+    ],
+    [
+     37.39244,
+     -5.991594
+    ]
+   ],
    "params": {
-    "kind": "pergola",
-    "l": 150,
-    "w": 70,
-    "h": 26,
-    "c": "wood"
+    "file": "cities/sevilla/models/metropol.json"
    },
    "phases": [
     {
@@ -5575,24 +6591,103 @@
     }
    ],
    "label": true,
-   "conf": "high",
+   "conf": "medium",
    "src": [
     "S20"
    ],
-   "note": "S20: construction began 26 June 2005, completed April 2011, about 150 x 70 m, ~26 m high (legacy 32 m). Pergola preset approximates the waffle canopy."
+   "note": "6 parasoli, 150 x 70 m, 26-28 m (es.wikipedia); posizione dei funghi e onde [Guessing]."
   },
   {
    "name": "Torre Sevilla",
-   "kind": "skyscraper",
+   "kind": "profile_stack",
    "at": [
-    37.391305,
-    -6.010585
+    37.391278,
+    -6.010348
    ],
-   "footprint": "auto",
+   "footprint": [
+    [
+     37.391215,
+     -6.010053
+    ],
+    [
+     37.391287,
+     -6.010048
+    ],
+    [
+     37.391324,
+     -6.010059
+    ],
+    [
+     37.391391,
+     -6.010107
+    ],
+    [
+     37.391445,
+     -6.010184
+    ],
+    [
+     37.391479,
+     -6.010281
+    ],
+    [
+     37.391489,
+     -6.010386
+    ],
+    [
+     37.391473,
+     -6.010486
+    ],
+    [
+     37.391456,
+     -6.010531
+    ],
+    [
+     37.391406,
+     -6.010602
+    ],
+    [
+     37.391341,
+     -6.010643
+    ],
+    [
+     37.391269,
+     -6.010648
+    ],
+    [
+     37.391197,
+     -6.010617
+    ],
+    [
+     37.391165,
+     -6.010589
+    ],
+    [
+     37.391111,
+     -6.010512
+    ],
+    [
+     37.391077,
+     -6.010415
+    ],
+    [
+     37.391068,
+     -6.01031
+    ],
+    [
+     37.391084,
+     -6.01021
+    ],
+    [
+     37.391123,
+     -6.010126
+    ],
+    [
+     37.39115,
+     -6.010094
+    ]
+   ],
    "params": {
-    "h": 180,
-    "crown": "flat",
-    "podium_h": 12
+    "file": "cities/sevilla/models/torre_sevilla.json"
    },
    "phases": [
     {
@@ -5601,11 +6696,11 @@
     }
    ],
    "label": true,
-   "conf": "high",
+   "conf": "medium",
    "src": [
     "S21"
    ],
-   "note": "S21: construction started March 2008, completed 2015, 180.5 m, tallest building in Andalusia."
+   "note": "180,5 m, ultimo piano 157,2 m, pianta ellittica, lamelle color terracotta (es.wikipedia); diametri 44 x 36 m e rastremazione [Guessing]."
   },
   {
    "name": "Santa Justa station",
@@ -5691,6 +6786,542 @@
    ],
    "note": "S38: a three-aisle market was built in the middle of the square during the French invasion; 1820 = scheda (S52, not re-fetched). Southern third demolished 1948, rest in 1973 (S38, S20). The 1973 end is modelled; box size from the legacy lost-building code.",
    "demolished": 1973
+  },
+  {
+   "name": "Navigation Pavilion",
+   "label": false,
+   "kind": "profile_stack",
+   "at": [
+    37.394262,
+    -6.007778
+   ],
+   "footprint": [
+    [
+     37.393616,
+     -6.008215
+    ],
+    [
+     37.393975,
+     -6.008121
+    ],
+    [
+     37.393986,
+     -6.008188
+    ],
+    [
+     37.393996,
+     -6.008196
+    ],
+    [
+     37.394893,
+     -6.007953
+    ],
+    [
+     37.394898,
+     -6.007942
+    ],
+    [
+     37.394878,
+     -6.007824
+    ],
+    [
+     37.394994,
+     -6.007793
+    ],
+    [
+     37.395,
+     -6.007784
+    ],
+    [
+     37.394918,
+     -6.007296
+    ],
+    [
+     37.394909,
+     -6.00729
+    ],
+    [
+     37.393859,
+     -6.007562
+    ],
+    [
+     37.393851,
+     -6.007574
+    ],
+    [
+     37.393857,
+     -6.007609
+    ],
+    [
+     37.393633,
+     -6.007668
+    ],
+    [
+     37.393607,
+     -6.007531
+    ],
+    [
+     37.393504,
+     -6.007555
+    ],
+    [
+     37.393499,
+     -6.007568
+    ],
+    [
+     37.393607,
+     -6.008208
+    ]
+   ],
+   "params": {
+    "file": "cities/sevilla/models/expo_navigation.json"
+   },
+   "phases": [
+    {
+     "y": 1990,
+     "y1": 1992
+    }
+   ],
+   "conf": "medium",
+   "src": [
+    "S16"
+   ],
+   "note": "Padiglione della Navigazione (Vazquez Consuegra, copertura curva, max 20 m) e torre Schindler ~60 m: impronte del Catasto (1992), es.wikipedia Pabellon de la Navegacion."
+  },
+  {
+   "name": "Belfry of the Giralda",
+   "label": false,
+   "kind": "profile_stack",
+   "at": [
+    37.386191,
+    -5.992555
+   ],
+   "footprint": [
+    [
+     37.386117,
+     -5.992631
+    ],
+    [
+     37.38613,
+     -5.992462
+    ],
+    [
+     37.386265,
+     -5.992479
+    ],
+    [
+     37.386252,
+     -5.992648
+    ]
+   ],
+   "params": {
+    "file": "cities/sevilla/models/giralda_belfry.json"
+   },
+   "phases": [
+    {
+     "y": 1558,
+     "y1": 1568
+    }
+   ],
+   "conf": "medium",
+   "src": [
+    "S3",
+    "S4"
+   ],
+   "note": "Campanario rinascimentale di Hernan Ruiz (1558-1568), 50,5 -> 94,7 m."
+  },
+  {
+   "name": "Golden Tower of 1760",
+   "label": false,
+   "kind": "profile_stack",
+   "at": [
+    37.382403,
+    -5.996316
+   ],
+   "footprint": [
+    [
+     37.382484,
+     -5.996354
+    ],
+    [
+     37.382488,
+     -5.996295
+    ],
+    [
+     37.38247,
+     -5.996248
+    ],
+    [
+     37.382429,
+     -5.996214
+    ],
+    [
+     37.382387,
+     -5.99621
+    ],
+    [
+     37.38235,
+     -5.996232
+    ],
+    [
+     37.382321,
+     -5.996284
+    ],
+    [
+     37.382318,
+     -5.996336
+    ],
+    [
+     37.382336,
+     -5.996384
+    ],
+    [
+     37.382377,
+     -5.996419
+    ],
+    [
+     37.382419,
+     -5.996423
+    ],
+    [
+     37.382458,
+     -5.9964
+    ]
+   ],
+   "params": {
+    "file": "cities/sevilla/models/torre_del_oro_1760.json"
+   },
+   "phases": [
+    {
+     "y": 1760,
+     "y1": 1760.01,
+     "groups": [
+      "b1",
+      "b2"
+     ]
+    },
+    {
+     "y": 1760,
+     "y1": 1760.6,
+     "groups": [
+      "b3"
+     ]
+    }
+   ],
+   "conf": "medium",
+   "src": [
+    "S5"
+   ],
+   "note": "La torre com'e' dal 1760 (tre corpi)."
+  },
+  {
+   "name": "Parasol podium",
+   "label": false,
+   "kind": "profile_stack",
+   "at": [
+    37.393404,
+    -5.991784
+   ],
+   "footprint": [
+    [
+     37.393655,
+     -5.992199
+    ],
+    [
+     37.393675,
+     -5.992118
+    ],
+    [
+     37.393674,
+     -5.992081
+    ],
+    [
+     37.393658,
+     -5.991997
+    ],
+    [
+     37.393694,
+     -5.99192
+    ],
+    [
+     37.393698,
+     -5.991848
+    ],
+    [
+     37.393678,
+     -5.991777
+    ],
+    [
+     37.393652,
+     -5.991741
+    ],
+    [
+     37.393626,
+     -5.99172
+    ],
+    [
+     37.393622,
+     -5.991701
+    ],
+    [
+     37.393629,
+     -5.991685
+    ],
+    [
+     37.393643,
+     -5.991679
+    ],
+    [
+     37.393685,
+     -5.991692
+    ],
+    [
+     37.393751,
+     -5.991694
+    ],
+    [
+     37.393753,
+     -5.991671
+    ],
+    [
+     37.393778,
+     -5.991676
+    ],
+    [
+     37.393817,
+     -5.991643
+    ],
+    [
+     37.393826,
+     -5.99161
+    ],
+    [
+     37.393819,
+     -5.991577
+    ],
+    [
+     37.393784,
+     -5.991534
+    ],
+    [
+     37.393769,
+     -5.991531
+    ],
+    [
+     37.393782,
+     -5.991411
+    ],
+    [
+     37.393746,
+     -5.991397
+    ],
+    [
+     37.393699,
+     -5.991398
+    ],
+    [
+     37.393677,
+     -5.991404
+    ],
+    [
+     37.393678,
+     -5.991441
+    ],
+    [
+     37.393621,
+     -5.991445
+    ],
+    [
+     37.393621,
+     -5.99143
+    ],
+    [
+     37.393566,
+     -5.991434
+    ],
+    [
+     37.393505,
+     -5.991414
+    ],
+    [
+     37.393477,
+     -5.991415
+    ],
+    [
+     37.39344,
+     -5.991446
+    ],
+    [
+     37.393414,
+     -5.991532
+    ],
+    [
+     37.393394,
+     -5.991535
+    ],
+    [
+     37.393352,
+     -5.991478
+    ],
+    [
+     37.39327,
+     -5.991452
+    ],
+    [
+     37.393209,
+     -5.991458
+    ],
+    [
+     37.393142,
+     -5.99148
+    ],
+    [
+     37.393091,
+     -5.991518
+    ],
+    [
+     37.393073,
+     -5.991558
+    ],
+    [
+     37.393069,
+     -5.991611
+    ],
+    [
+     37.39308,
+     -5.991658
+    ],
+    [
+     37.393104,
+     -5.991694
+    ],
+    [
+     37.393105,
+     -5.991722
+    ],
+    [
+     37.393095,
+     -5.991741
+    ],
+    [
+     37.393062,
+     -5.991757
+    ],
+    [
+     37.393037,
+     -5.991785
+    ],
+    [
+     37.393019,
+     -5.991824
+    ],
+    [
+     37.393012,
+     -5.991869
+    ],
+    [
+     37.39302,
+     -5.991991
+    ],
+    [
+     37.39304,
+     -5.992044
+    ],
+    [
+     37.393067,
+     -5.992084
+    ],
+    [
+     37.393114,
+     -5.992127
+    ],
+    [
+     37.393142,
+     -5.992135
+    ],
+    [
+     37.393166,
+     -5.992118
+    ],
+    [
+     37.393191,
+     -5.992049
+    ],
+    [
+     37.393231,
+     -5.992047
+    ],
+    [
+     37.393246,
+     -5.992095
+    ],
+    [
+     37.393241,
+     -5.992151
+    ],
+    [
+     37.393254,
+     -5.992166
+    ],
+    [
+     37.39328,
+     -5.992167
+    ],
+    [
+     37.393342,
+     -5.992152
+    ],
+    [
+     37.393389,
+     -5.992127
+    ],
+    [
+     37.393407,
+     -5.99209
+    ],
+    [
+     37.393406,
+     -5.992037
+    ],
+    [
+     37.393427,
+     -5.992024
+    ],
+    [
+     37.393442,
+     -5.992046
+    ],
+    [
+     37.393457,
+     -5.992159
+    ],
+    [
+     37.393453,
+     -5.992175
+    ],
+    [
+     37.39366,
+     -5.99221
+    ],
+    [
+     37.393664,
+     -5.9922
+    ]
+   ],
+   "params": {
+    "file": "cities/sevilla/models/metropol_podium.json"
+   },
+   "phases": [
+    {
+     "y": 2005.5,
+     "y1": 2008
+    }
+   ],
+   "conf": "medium",
+   "src": [
+    "S20"
+   ],
+   "note": "Basamento (impronta del Catasto 2011)."
   }
  ],
  "qa": {

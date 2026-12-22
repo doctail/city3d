@@ -33,6 +33,9 @@ Which city should we build next? Tell us in the comments.
 
 Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Water, bridges and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses from 1842; earlier figures are historical estimates. Buildings before about 1850, the city walls, the river courses before the 1948-1982 works and the landmarks are illustrative reconstructions, not surveyed footprints.
 Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
+3D models (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
+- "Giralda model" by tesshs11 (https://sketchfab.com/3d-models/none-45073f5b6b5a426790c80a5d418eab9c) — modified (cut above 50.5 m, rescaled, recolored).
+- "The Gold Tower of Seville - Torre del Oro" by davsersan (https://sketchfab.com/3d-models/none-c1b24b71036f414881d033f8b5cd4a9d) — modified (rescaled, recolored).
 Rendered in Blender.
 
 #Seville #Sevilla #CityEvolution #Timelapse

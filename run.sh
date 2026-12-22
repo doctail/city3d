@@ -39,7 +39,7 @@ else
   else
   $PY hist_$CITY.py $D
   fi
-  if [ "$CITY" = "sevilla" ] && [ ! -f $D/post_sevilla.ok ]; then   # una volta sola: acqua a fasi e ponti modificano i dati in place
+  if [ "$CITY" = "sevilla" ] && [ ! -f cities/sevilla/story.json ] && [ ! -f $D/post_sevilla.ok ]; then   # 22 dic: con la story kit i dati di _src sono gia' trattati (cities/sevilla/qa/fix)   # una volta sola: acqua a fasi e ponti modificano i dati in place
     $PY osm_extra.py $D city_sevilla.json $D/osm_export.geojson
     $PY water_sevilla.py $D
     $PY bridges_sevilla.py $D city_sevilla.json $D/osm_export.geojson
