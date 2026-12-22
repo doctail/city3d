@@ -12,7 +12,7 @@ Cambi (SOLO `cam`; anni, schede, soste, zoom, lm_year, durata identici; notte ug
 | camera ferma (pos<300 m e sguardo<150 m in 8 s, anno +10) 10-45 s | 0 | 7 istanti (14-17, 23-25 s: la camera scorre ma piano, <150 m di sguardo in 8 s) |
 | intervalli senza scheda/evento > 8 s | 0 | 0; anno monotono: si (anni non toccati) |
 | velocita camera 9-37 s | - | mediana 64 m/s, max 426 m/s (raccordo 9-9,5 s) |
-Raccordo: a 36 e 37 s distanza posizione nuovo/vecchio = 0,00 m; per t > 36 la camera e' IDENTICA (max differenza 0) salvo i 4 whip (68-69, 73-74, 93-94, 100-101 s). Schede/testi non spostati. `piano.json`: 6.971 fotogrammi (erano 6.662): tutti i fotogrammi 1-865 + i 4 whip pieni (655 + 309 nuovi; il tar ha 6.783 + 309). Da rendere sul pod: fotogrammi 218-865 + 4 whip = 748 (1-217 hanno camera e anni identici).
+Raccordo: a 36 e 37 s distanza posizione nuovo/vecchio = 0,00 m; per t > 36 la camera e' IDENTICA (max differenza 0) salvo i 4 whip (68-69, 73-74, 93-94, 100-101 s). Schede/testi non spostati. `piano.json`: 6.971 fotogrammi (erano 6.662): tutti i fotogrammi 1-865 + i 4 whip pieni (tutti i 1-865 + i 4 whip; 309 in piu' del vecchio piano; il tar passa da 6.783 a 7.092). Da rendere sul pod: fotogrammi 218-865 + 4 whip = 748 (1-217 hanno camera e anni identici).
 Non verificabile qui: l'aspetto reale (niente bpy): solo frustum 35 mm e un foglio schematico dei footprint; il contact sheet dei fotogrammi veri decide (GO_LONG.md sez. 6).
 
 
