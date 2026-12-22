@@ -43,16 +43,23 @@ def serrans():
     for T in (L, Rg):
         r.prism(T.buffer(1.2, join_style=2), 0, 3.0, ST2, STO, 0.02, 'found')
         r.prism(T, 3.0, 27.0, GT, STO, 0.1, 'towers')
-        r.prism(T.buffer(1.5, join_style=2), 27.0, 28.4, ST2, STO, 0.55, 'towers')      # ballatoio su beccatelli
-        r.prism(T.buffer(1.3, join_style=2), 28.4, 30.2, GT, STO, 0.6, 'top', top='#9a866a')
-        crown(r, T.buffer(1.3, join_style=2), 30.2, GT, 0.85)
-    B = F.rect(-5, 7, -10, 5)
-    r.prism(B, 0, 22.0, GT, STO, 0.3, 'body', top='#9a866a')
-    arch(r, F, 1.0, 5.1, 7.0, 12.5, 0.0, DK, 0.45, 'body')
-    arch(r, F, 1.0, -10.1, 7.0, 12.5, 0.0, DK, 0.45, 'body')
-    r.prism(F.rect(-5.4, 7.4, 4.6, 6.0), 15.0, 18.6, ST2, STO, 0.5, 'body')            # loggia traforata sopra l'arco
-    for i in range(5): r.prism(F.rect(-4.2 + i * 2.3, -3.0 + i * 2.3, 5.8, 6.2), 15.6, 18.0, DK, STO, 0.52, 'body')
-    crown(r, B, 22.0, GT, 0.8)
+        r.prism(T.buffer(1.5, join_style=2), 27.0, 28.4, ST2, STO, 0.35, 'towers')      # ballatoio su beccatelli
+        r.prism(T.buffer(1.3, join_style=2), 28.4, 30.2, GT, STO, 0.36, 'towers', top='#9a866a')
+        crown(r, T.buffer(1.3, join_style=2), 30.2, GT, 0.45, mw=1.9, mh=2.6, gap=1.7, g='towers')
+    B = F.rect(-5, 7, -10, 9)
+    r.prism(B, 0, 22.0, GT, STO, 0.12, 'body', top='#9a866a')
+    arch(r, F, 1.0, 9.1, 9.6, 14.6, 0.0, ST2, 0.2, 'body', d=0.4)                     # ghiera chiara/scura attorno al portale
+    arch(r, F, 1.0, 9.3, 7.2, 13.0, 0.0, DK, 0.24, 'body', d=0.6)
+    arch(r, F, 1.0, -10.1, 7.0, 12.5, 0.0, DK, 0.24, 'body')
+    r.prism(F.rect(-5.4, 7.4, 8.6, 10.4), 15.2, 20.0, ST2, STO, 0.3, 'body')           # galleria traforata sopra l'arco
+    for i in range(6): r.prism(F.rect(-4.6 + i * 2.0, -3.4 + i * 2.0, 10.2, 10.7), 16.0, 19.2, DK, STO, 0.32, 'body')
+    crown(r, B, 22.0, GT, 0.4)
+    for T in (L, Rg):                                                                 # beccatelli scuri sotto il ballatoio
+        ring = T.buffer(1.0, join_style=2).exterior
+        n = int(ring.length / 3.0)
+        for i in range(n):
+            q = ring.interpolate((i + 0.5) / n, normalized=True)
+            r.prism(circ(q.x, q.y, 0.75, 4), 24.6, 27.0, DK, STO, 0.34, 'towers')
     for a in (-17.0, 19.0):
         for z0 in (8.0, 18.0): arch(r, F, a, 15.1, 2.2, 4.5, z0, DK, 0.5, 'towers')
     for a in (-16.0, 1.0, 18.0):                                                        # retro aperto: arconi su piu' piani (lato citta')
@@ -343,8 +350,20 @@ def museu():
 def oceanografic():
     """l'edificio a ninfea: 8 petali bianchi sottili che salgono verso l'esterno (Los Submarinos)."""
     r = R(); cx, cy = 2457.0, -2454.0; W = '#f3f3ec'
-    r.cyl(cx, cy, 27.0, 0, 1.0, '#4aa3c4', STO, 0.02, 'found', 32)
-    r.cyl(cx, cy, 10.0, 1.0, 6.0, '#3d6f8c', STO, 0.15, 'body', 16)
+    r.cyl(cx, cy, 27.0, 0, 1.0, '#e4e2da', STO, 0.02, 'found', 32)
+    r.cyl(cx, cy, 10.0, 1.0, 6.5, '#8fb4c4', WIN, 0.1, 'body', 16)
+    Fo = Fr(cx, cy, -40.0)
+    x, y = Fo.at(-72, -18)                                                    # voliera: sfera a reticolo
+    r.cyl(x, y, 17.0, 0, 2.0, '#cfd3cf', STO, 0.04, 'found', 24); r.dome(x, y, 16.0, 2.0, 24.0, '#8fa6ad', STO, 0.15, 'sphere')
+    for k in range(10):
+        a = math.radians(36 * k)
+        pts = [(16.4, 2.0), (15.0, 11.0), (11.5, 19.0), (6.0, 24.5), (0.2, 26.6)]
+        for (r0, z0), (r1, z1) in zip(pts, pts[1:]):
+            r.beam((x + r0 * math.cos(a), y + r0 * math.sin(a), z0), (x + r1 * math.cos(a), y + r1 * math.sin(a), z1), 0.7, 0.7, W, STO, 0.2, 'sphere')
+    for u, v, L, Wd, f in ((58, 26, 46, 18, 0.2), (30, -58, 58, 16, 0.25), (-30, 56, 36, 16, 0.3)):   # padiglioni bassi a volta bianca
+        r.prism(Fo.rect(u - L / 2, u + L / 2, v - Wd / 2, v + Wd / 2), 0, 5.0, '#b9c6c9', WIN, f, 'body')
+        for i, (k, z) in enumerate(((1.04, 6.2), (0.8, 7.6), (0.48, 8.6))):
+            r.prism(Fo.rect(u - L / 2 * 1.04, u + L / 2 * 1.04, v - Wd / 2 * k, v + Wd / 2 * k), 5.0 + i * 1.2, z, W, STO, f + 0.02, 'roof')
     for k in range(8):
         a = math.radians(45 * k + 1)
         def P(rr, da=0.0, z=None): q = (cx + rr * math.cos(a + da), cy + rr * math.sin(a + da)); return q if z is None else (*q, z)
@@ -380,7 +399,101 @@ def agora():
     r.save(M + 'agora.json', src='conoscenza generale (ellisse appuntita alta ~70 m, rivestimento blu); orientamento stimato', conf='low')
 
 
+# ------------------------------------------------------------------ strutture demolite e vasche (22 dic)
+CITADEL = [(39.4725, -0.36582), (39.47422, -0.36767), (39.47356, -0.37067), (39.47144, -0.37067), (39.47078, -0.36767)]   # S31, conf low
+CONVENT_RING = None
+
+
+def _xy(ll):
+    from kit import geo
+    P = geo.Proj.of(json.load(open('cities/valencia/story.json')))
+    return P.ring([list(p) for p in ll])
+
+
+def _strip(a, b, w):
+    """muro di larghezza w sul segmento a-b."""
+    dx, dy = b[0] - a[0], b[1] - a[1]; l = math.hypot(dx, dy); nx, ny = -dy / l * w / 2, dx / l * w / 2
+    return Polygon([(a[0] + nx, a[1] + ny), (b[0] + nx, b[1] + ny), (b[0] - nx, b[1] - ny), (a[0] - nx, a[1] - ny)])
+
+
+def citadel():
+    r = R(); V = _xy(CITADEL); n = len(V)
+    cx, cy = sum(p[0] for p in V) / n, sum(p[1] for p in V) / n
+    mix = lambda a, b, t: (a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)
+    V = [(p[0] - 22, p[1] - 26) for p in (mix((cx, cy), v, 0.83) for v in V)]                                   # baluardi fuori dall'alveo del fiume
+    cx, cy = cx - 22, cy - 26
+    I = [mix((cx, cy), v, 0.70) for v in V]                                   # angoli della cortina
+    WL, WD, TOP, IN = '#d2bd92', '#8d7a58', '#8a9a55', '#cdbb93'
+    r.prism(Polygon(I), 0, 0.5, IN, STO, 0.02, 'found')
+    bast = []
+    for i in range(n):
+        a, v, p, q = I[i], V[i], I[i - 1], I[(i + 1) % n]
+        s0, s1 = mix(a, p, 0.26), mix(a, q, 0.26)
+        out = (v[0] - a[0], v[1] - a[1])
+        e0 = (s0[0] + out[0] * 0.45, s0[1] + out[1] * 0.45); e1 = (s1[0] + out[0] * 0.45, s1[1] + out[1] * 0.45)
+        bast.append((s0, e0, v, e1, s1))
+        B = Polygon([s0, e0, v, e1, s1, a])
+        r.prism(B.buffer(2.5, join_style=2), 0, 3.0, WD, STO, 0.04, 'found')
+        r.prism(B, 3.0, 9.0, WL, STO, 0.2, 'body', top=TOP)
+        for k, (x0, x1) in enumerate(((s0, e0), (e0, v), (v, e1), (e1, s1))):
+            r.prism(_strip(x0, x1, 5.0), 9.0, 13.5, WL, STO, 0.5, 'body', top=WD)
+        r.cyl(v[0], v[1], 4.5, 9.0, 17.0, WL, STO, 0.7, 'top', 8); r.cone(v[0], v[1], 5.2, 0.3, 17.0, 22.0, TILE2, STO, 0.75, 'top', 8)   # garitta
+    for i in range(n):
+        a, b = bast[i][4], bast[(i + 1) % n][0]
+        r.prism(_strip(a, b, 14.0), 0, 10.0, WL, STO, 0.3, 'body', top=WD)
+        r.prism(_strip(a, b, 4.0), 10.0, 13.0, WL, STO, 0.6, 'body', top=WD)
+        m = mix(I[i], I[(i + 1) % n], 0.5)
+        s0, s1 = mix((cx, cy), I[i], 0.72), mix((cx, cy), I[(i + 1) % n], 0.72)
+        h0, h1 = mix(s0, s1, 0.14), mix(s0, s1, 0.86)                        # caserme attorno alla piazza d'armi
+        ang = math.degrees(math.atan2(h1[1] - h0[1], h1[0] - h0[0])); L = math.hypot(h1[0] - h0[0], h1[1] - h0[1])
+        F = Fr((h0[0] + h1[0]) / 2, (h0[1] + h1[1]) / 2, ang)
+        r.prism(F.rect(-L / 2, L / 2, -9, 9), 0, 11.0, '#e6d6ae', WIN, 0.55, 'towers', top=TILE)
+        r.gable(F, -L / 2, L / 2, -9, 9, 11.0, 5.0, '#e6d6ae', TILE, 0.65, 'roof')
+    F = Fr(cx, cy, 20.0)
+    r.prism(F.rect(-14, 14, -9, 9), 0, 13.0, '#efe6cf', STO, 0.75, 'towers'); r.gable(F, -14, 14, -9, 9, 13.0, 6.0, '#efe6cf', TILE, 0.8, 'roof')
+    r.save(M + 'citadel.json', src='pentagono S31 + conoscenza generale delle cittadelle bastionate (mura, baluardi, piazza d\'armi)', conf='low')
+
+
+def convent():
+    r = R(); F = Fr(-111.5, -575.0, 0.0)
+    ST_ = '#d9c7a0'
+    r.prism(F.rect(-44, 44, -30, 30), 0, 0.4, '#c2ae88', STO, 0.02, 'found')
+    r.prism(F.rect(-44, 44, -29, -12), 0, 16.0, ST_, STO, 0.15, 'body'); r.gable(F, -44, 44, -29, -12, 16.0, 7.0, ST_, TILE2, 0.4, 'roof')   # chiesa
+    for s0, s1, t0, t1, al in ((-44, 44, 16, 29, 'u'), (-44, -31, -12, 16, 'v'), (13, 26, -12, 16, 'v'), (31, 44, -12, 16, 'v')):   # chiostro
+        r.prism(F.rect(s0, s1, t0, t1), 0, 9.5, '#e6d6ae', WIN, 0.3, 'body'); r.gable(F, s0, s1, t0, t1, 9.5, 3.6, '#e6d6ae', TILE, 0.55, 'roof', al)
+    r.prism(F.rect(-31, 13, -12, 16), 0.4, 0.8, '#5f7a3a', STO, 0.6, 'court')
+    x, y = F.at(-9, 2); r.cyl(x, y, 3.0, 0.8, 1.8, '#5f93b5', STO, 0.65, 'court', 12)
+    T = F.rect(30, 42, -29, -17)
+    r.prism(T, 0, 26.0, ST_, STO, 0.7, 'towers'); r.hip(T, 26.0, 8.0, TILE2, 0.8, 'roof')
+    for a, t in ((36, -29.1), (36, -16.9)): arch(r, F, a, t, 3.0, 5.0, 19.0, DK, 0.75, 'towers')
+    r.save(M + 'convent.json', src='area del convento (S22) + pianta generica di convento (chiesa, chiostro, campanile)', conf='low')
+
+
+def arts_pools():
+    """vasche basse e pulite della Citta' delle Arti, lungo l'asse (u verso SE, v verso il Jardi)."""
+    r = R(); F = Fr(1883, -2058, -41.0); WA, RIM = '#5f93b5', '#eceae2'
+    def pool(u0, u1, v0, v1, rr, f, hole=None):
+        g = F.rect(u0 + rr, u1 - rr, v0 + rr, v1 - rr).buffer(rr, 8)
+        r.prism(g.buffer(3.0), 0, 0.25, RIM, STO, f, 'found')
+        r.prism(g, 0, 0.45, WA, STO, f + 0.01, 'found')
+    from shapely.ops import unary_union as uu
+    st = json.load(open('cities/valencia/story.json'))
+    from kit import geo
+    P = geo.Proj.of(st)
+    jardi = uu([Polygon(P.ring(w['ring'])).buffer(0) for w in st['history']['water'] if w['name'].startswith('Jardi')])
+    G = F.poly([(-370, -90), (-330, -120), (760, -120), (790, -60), (760, 100), (-300, 100), (-370, 60)]).difference(jardi)
+    for g in getattr(G, 'geoms', [G]):
+        if g.area > 500: r.prism(g.simplify(2), 0, 0.19, '#bfb6a2', STO, 0.0, 'found')
+    pool(-340, -135, -62, 56, 50, 0.02)       # attorno al Palau
+    pool(-82, 98, -48, 46, 30, 0.1)           # specchio dell'Hemisferic
+    pool(108, 322, -46, 4, 14, 0.2)           # lato sud del museo
+    cx, cy = F.to_local(2457.0, -2454.0)
+    pool(cx - 62, cx + 66, cy - 44, cy + 40, 36, 0.3)   # laguna dell'Oceanografic
+    r.save(M + 'arts_pools.json', src='conoscenza generale: vasche semplificate, non rilevate', conf='low')
+
+
 ALL = dict(serrans=serrans, quart=quart, cathedral=cathedral, llotja=llotja, mercat=mercat, nord=nord, cityhall=cityhall, correos=correos,
-           hemisferic=hemisferic, museu=museu, oceanografic=oceanografic, agora=agora)
+           hemisferic=hemisferic, museu=museu, oceanografic=oceanografic, agora=agora,
+           citadel=citadel, convent=convent, arts_pools=arts_pools)
 if __name__ == '__main__':
     for n in sys.argv[1:] or ALL: ALL[n]()

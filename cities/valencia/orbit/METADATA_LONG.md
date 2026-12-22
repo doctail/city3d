@@ -254,18 +254,15 @@ CAPÍTULOS
 SOURCES AND LICENSES
 - Buildings: Dirección General del Catastro, INSPIRE Buildings (CC BY 4.0).
 - Terrain: Copernicus DEM (free and open license).
+- Sea and port areas: ESA WorldCover 10 m 2021 v200, © ESA WorldCover project, contains modified Copernicus Sentinel data (CC BY 4.0).
 - Streets, water, walls and bridges: © OpenStreetMap contributors (ODbL).
 - History: Ajuntament de València (heritage files on walls, towers, Cathedral and bridges), UNESCO World Heritage (La Lonja de la Seda), Universitat Politècnica de València (bridges), Wikipedia ES/EN/CA. Population: INE censuses and M. Ardit Lucas for early modern estimates.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
 
-[[CC BY 3D MODELS: keep only the lines of the models actually in the render]]
 3D models (CC BY 4.0, modified: cropped, rescaled, simplified, recolored):
-"Valencia Church Model" by vmiguel - https://sketchfab.com/3d-models/valencia-church-model-3b1e73347fd04215860fd7aafe87fa2b
 "Palau de les Arts Valencia" by wipek - https://sketchfab.com/3d-models/palau-de-les-arts-valencia-9cbcaf206bb2428fbdd0fc3b0d9d69de
 "CaixaForum València - Àgora" by wipek - https://sketchfab.com/3d-models/caixaforum-valencia-agora-11f7274e85a245d3b1091a4e7c89de0e
-"L' Umbracle Model" by Abdelrahman Yasser - https://sketchfab.com/3d-models/l-umbracle-model-09b506ffcd7548bc8ab9a656068b99c4
 License: https://creativecommons.org/licenses/by/4.0/
-[[END 3D MODELS]]
 
 Corrections are welcome in the comments.
 ```
@@ -301,7 +298,7 @@ Si veis una fecha, una calle o un nombre que no cuadra, decídmelo: prefiero cor
 ```
 Primo commento:
 ```
-Fuentes y límites: edificios del Catastro, terreno de Copernicus, calles y agua de OpenStreetMap; las fuentes históricas están en la descripción. Las formas de los monumentos son simplificadas y el trazado de las murallas antiguas es aproximado. La música es de la biblioteca de audio de YouTube.
+Fuentes y límites: edificios del Catastro, terreno de Copernicus, mar y puerto de ESA WorldCover, calles y agua de OpenStreetMap; las fuentes históricas están en la descripción. Las formas de los monumentos son simplificadas y el trazado de las murallas antiguas es aproximado. La música es de la biblioteca de audio de YouTube.
 ```
 Regole: leggere le regole del subreddit sull'autopromozione (se in dubbio, scrivere prima ai mod); un post al giorno; r/spain il giorno dopo; non chiedere voti.
 

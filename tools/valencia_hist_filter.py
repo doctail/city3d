@@ -24,3 +24,29 @@ for name in ('hist', 'buildings'):
             if dry: b['y'] = dry[0]; moved += 1; keep.append(b)
     json.dump(keep, open(f'{D}/{name}.json', 'w'))
     print(f'[filtro acqua] {name}: {len(B)} -> {len(keep)}, spostati {moved}')
+
+# Cittadella (1715-1901) e convento di San Francisco (1239-1891): sono modelli (mura e cortile), niente case dentro mentre esistono
+def ring_xy(ll):
+    from kit import geo
+    return Polygon(geo.Proj.of(json.load(open('cities/valencia/story.json'))).ring(ll))
+
+
+AREE = [(ring_xy([[39.4725, -0.36582], [39.47422, -0.36767], [39.47356, -0.37067], [39.47144, -0.37067], [39.47078, -0.36767]]), 1715, 1901),
+        (Polygon([(-156, -605), (-67, -605), (-67, -545), (-156, -545)]), 1239, 1891)]
+for name in ('hist', 'buildings'):
+    B = json.load(open(f'{D}/{name}.json')); keep = []; n = 0
+    for b in B:
+        if len(b['r']) < 3: keep.append(b); continue
+        c = Point(sum(p[0] for p in b['r']) / len(b['r']), sum(p[1] for p in b['r']) / len(b['r']))
+        for g, a_, z_ in AREE:
+            d = b.get('d') or 99999
+            if not g.buffer(5).contains(c) or b['y'] >= z_ or d <= a_: continue
+            n += 1
+            if name == 'buildings': b['y'] = z_ + 1; break
+            if d > z_ + 1: keep.append(dict(b, y=z_ + 1))   # dopo la demolizione il lotto torna com'era
+            if b['y'] < a_: b['d'] = a_
+            else: b = None
+            break
+        if b is not None: keep.append(b)
+    json.dump(keep, open(f'{D}/{name}.json', 'w'))
+    print(f'[aree demolite] {name}: {n}')

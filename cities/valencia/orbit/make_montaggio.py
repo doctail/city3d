@@ -19,7 +19,7 @@ st['montaggio']['sources_card']['items'] = [   # in inglese: i titoli di story.s
     'Ajuntament de València: city walls, towers, Cathedral and bridges (heritage files)', 'UNESCO World Heritage: La Lonja de la Seda',
     'Universitat Politècnica de València: historic bridges', 'Wikipedia (ES, EN, CA): history of Valencia and its monuments',
     'INE censuses; M. Ardit Lucas, population estimates', 'Buildings: Dirección General del Catastro (CC BY 4.0)',
-    'Terrain: Copernicus DEM', 'Streets, water and walls: © OpenStreetMap contributors (ODbL)',
+    'Terrain: Copernicus DEM; sea and port: ESA WorldCover 2021 (CC BY 4.0)', 'Streets, water and walls: © OpenStreetMap contributors (ODbL)',
     '3D models (CC BY 4.0): see the video description', 'Music: "Waking to Reality", Unicorn Heads; "Monument", TrackTribe']
 # effetti sonori: solo le soste rimaste nella schedule, nello stesso ordine
 caps = [x[4] for x in S['soste']]

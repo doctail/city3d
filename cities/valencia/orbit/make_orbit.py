@@ -91,7 +91,7 @@ PAN = [['The Furs of Valencia', 39.4770, -0.3700, 0.6, 1.0],
        ['Stone bridges over the Turia', 39.4768, -0.3710, 0.9, 1.15],
        ['The Citadel goes', 39.4725, -0.3658, 1.0, 0.65],
        ['Russafa joins the city', 39.4625, -0.3725, 0.85, 1.0],
-       ['The seaside towns join', 39.4680, -0.3340, 0.8, 1.35],
+       ['The seaside towns join', 39.4668, -0.3240, 1.0, 0.82],
        ['The Ensanche (1887)', 39.4680, -0.3700, 0.7, 1.0],
        ['A convent becomes the main square (1891)', 39.4703, -0.3769, 1.0, 0.6],
        ['Mestalla stadium (1923)', 39.47453, -0.35816, 1.0, 0.55],
@@ -108,6 +108,10 @@ PAN = [['The Furs of Valencia', 39.4770, -0.3700, 0.6, 1.0],
 # b) anni che corrono durante una scheda (mura che cadono, parco): [titolo scheda, anno finale]
 RAMP = {'Balansiya surrenders': 1238.8, 'The walls come down': 1868.0, 'A garden in the riverbed': 1988.5}
 RAMP_T = 6.5   # s di raccordo del pan
+PAN_LATO = {'The seaside towns join': -80}   # camera da sud: Cabanyal al centro, mare a destra, citta' a sinistra
+TIGHT = {'Hemisferic': 0.78, 'Oceanografic': 0.9}
+# monumenti vicini che crescono nella stessa sosta (la scheda li nomina): [nome dello zoom, monumento, anno iniziale, anno finale]
+VICINI = [['Hemisferic', 'Museu de les Ciencies', 1998.0, 2000.9], ['Oceanografic', 'Palau de les Arts', 2001.0, 2005.8], ['Oceanografic', 'Agora', 2008.5, 2009.5]]
 pr = RK.Proj.of(st)
 for fn in ('schedule_valencia.json', 'schedule_valencia_night.json'):
     p = os.path.join(OUT, fn); s = json.load(open(p))
@@ -130,10 +134,10 @@ for fn in ('schedule_valencia.json', 'schedule_valencia_night.json'):
         tg = G + q * (np.array([x, y, 0.0]) - G) * np.array([1.0, 1.0, 0.0])
         Gn += W[:, j:j + 1] * tg; scale += W[:, j] * sc
     Pn = Gn + (P - G) * scale[:, None]
-    for a, b, n in s['zoom_t']:   # il giro accosta il lato buono del monumento (rotazione attorno al punto guardato, raccordi lenti)
-        if n not in LATO: continue
+    for a, b, n in s['zoom_t'] + [[*win[k], k] for k in PAN_LATO]:   # il giro accosta il lato buono (rotazione attorno al punto guardato, raccordi lenti)
+        if n not in LATO and n not in PAN_LATO: continue
         V = Pn - Gn; mid = int(np.argmin(abs(T - (a + b) / 2)))
-        d = max(-ROT_MAX, min(ROT_MAX, wrap(LATO[n] - math.degrees(math.atan2(V[mid, 1], V[mid, 0])))))
+        d = max(-ROT_MAX, min(ROT_MAX, wrap(LATO.get(n, PAN_LATO.get(n)) - math.degrees(math.atan2(V[mid, 1], V[mid, 0])))))
         u = np.clip((T - (a + 3 - ROT_T)) / ROT_T, 0, 1); v = np.clip((T - (b - 3)) / ROT_T, 0, 1)
         w = u * u * (3 - 2 * u) * (1 - v * v * (3 - 2 * v))
         th = np.radians(d) * w; hx = V[:, 0] * np.cos(th) - V[:, 1] * np.sin(th); hy = V[:, 0] * np.sin(th) + V[:, 1] * np.cos(th)
@@ -141,6 +145,11 @@ for fn in ('schedule_valencia.json', 'schedule_valencia_night.json'):
             dist = np.linalg.norm(V, axis=1); h = np.maximum(np.hypot(hx, hy), 1e-6); el = np.arctan2(V[:, 2], h)
             el = el + (np.radians(ELEV[n]) - el) * w; hx, hy = hx / h * dist * np.cos(el), hy / h * dist * np.cos(el); V[:, 2] = dist * np.sin(el)
         Pn = Gn + np.stack([hx, hy, V[:, 2]], 1)
+    for a, b, n in s['zoom_t']:   # Citta' delle Arti: un po' piu' stretti
+        if n not in TIGHT: continue
+        u = np.clip((T - (a - 1)) / 4, 0, 1); v = np.clip((T - (b - 3)) / 4, 0, 1)
+        w = u * u * (3 - 2 * u) * (1 - v * v * (3 - 2 * v))
+        Pn = Gn + (Pn - Gn) * (1 - (1 - TIGHT[n]) * w)[:, None]
     s['cam'] = [[k[0], [round(float(v), 1) for v in Pn[i]], [round(float(v), 1) for v in Gn[i]], k[3]] for i, k in enumerate(s['cam'])]
     if not fn.endswith('_night.json'):
         for name, y1 in RAMP.items():
@@ -150,7 +159,9 @@ for fn in ('schedule_valencia.json', 'schedule_valencia_night.json'):
             Y = sorted(Y + [[round(a + 0.1, 3), y0], [round(b - 0.01, 3), y1]])
             s['years'] = Y
     # margine di crescita (come Parigi): a fine finestra le ultime parti non devono essere ancora a meta'
-    s['lm_year'] = [[a, b, n, y0, round(y1 + 0.25 * (y1 - y0), 3)] for a, b, n, y0, y1 in s['lm_year']]
+    # il cantiere finisce al 45% della finestra: i fotogrammi centrali della sosta mostrano il monumento finito (22 dic: a meta' cantiere erano blocchi)
+    s['lm_year'] = s['lm_year'] + [[a, b, m, y0, y1] for a, b, n, _p, _q in s['lm_year'] for z, m, y0, y1 in VICINI if z == n]
+    s['lm_year'] = [[a, b, n, y0, round(y1 + 1.2 * (y1 - y0), 3)] for a, b, n, y0, y1 in s['lm_year']]
     json.dump(s, open(os.path.join(OUT, fn.replace('valencia', 'long').replace('long_long', 'long')), 'w'))
     os.remove(p)
 with open(os.path.join(DATA, 'landmarks.json'), 'rb') as f, gzip.GzipFile(os.path.join(OUT, 'landmarks.json.gz'), 'wb', mtime=0) as g: g.write(f.read())

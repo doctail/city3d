@@ -2401,70 +2401,7 @@
     "note": "1962 = ultimo isolato demolito; parti dell'isolato davanti alla Cattedrale furono demolite gia' nell'800 (date non trovate)"
    }
   ],
-  "lost": [
-   {
-    "name": "Convent of San Francisco",
-    "ring": [
-     [
-      39.46983,
-      -0.37658
-     ],
-     [
-      39.47037,
-      -0.37658
-     ],
-     [
-      39.47037,
-      -0.37762
-     ],
-     [
-      39.46983,
-      -0.37762
-     ]
-    ],
-    "from": 1239,
-    "to": 1891,
-    "h": 14,
-    "src": [
-     "S22"
-    ],
-    "conf": "medium",
-    "note": "ubicazione e impronta stimate (sito della Plaza del Ayuntamiento)"
-   },
-   {
-    "name": "Ciudadela",
-    "ring": [
-     [
-      39.4725,
-      -0.36582
-     ],
-     [
-      39.47422,
-      -0.36767
-     ],
-     [
-      39.47356,
-      -0.37067
-     ],
-     [
-      39.47144,
-      -0.37067
-     ],
-     [
-      39.47078,
-      -0.36767
-     ]
-    ],
-    "from": 1715,
-    "to": 1901,
-    "h": 12,
-    "src": [
-     "S31"
-    ],
-    "conf": "low",
-    "note": "pentagono bastionato: data di inizio non verificata (anni 1710 dopo il 1707), ubicazione approssimata a est di Plaza Tetuan, torreon fino al 1901, baluardo sul fiume fino al 1958"
-   }
-  ],
+  "lost": [],
   "fires": [
    {
     "name": "Siege of 1812",
@@ -12891,6 +12828,90 @@
      -0.37314
     ]
    ]
+  },
+  {
+   "name": "Ciudadela",
+   "kind": "profile_stack",
+   "at": [
+    39.47253,
+    -0.36868
+   ],
+   "footprint": "none",
+   "clear": false,
+   "params": {
+    "file": "cities/valencia/models/citadel.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1715,
+     "y1": 1720
+    }
+   ],
+   "label": false,
+   "src": [
+    "S31"
+   ],
+   "conf": "low",
+   "demolished": [
+    1868,
+    1901
+   ]
+  },
+  {
+   "name": "Convent of San Francisco",
+   "kind": "profile_stack",
+   "at": [
+    39.4701,
+    -0.3771
+   ],
+   "footprint": "none",
+   "clear": false,
+   "params": {
+    "file": "cities/valencia/models/convent.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1239,
+     "y1": 1240
+    }
+   ],
+   "label": false,
+   "src": [
+    "S22"
+   ],
+   "conf": "low",
+   "demolished": [
+    1890.4,
+    1891
+   ]
+  },
+  {
+   "name": "Arts pools",
+   "kind": "profile_stack",
+   "at": [
+    39.4555,
+    -0.3525
+   ],
+   "footprint": "none",
+   "clear": false,
+   "params": {
+    "file": "cities/valencia/models/arts_pools.json",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1997,
+     "y1": 1998
+    }
+   ],
+   "label": false,
+   "src": [
+    "S17"
+   ],
+   "conf": "low",
+   "water_ok": true
   }
  ],
  "regia": {
