@@ -90,12 +90,9 @@ RK.run(st, data_dir=DATA, out_dir=OUT, write=True, quiet=True)
 PAN = [['The Furs of Valencia', 39.4770, -0.3700, 0.6, 1.0],
        ['Stone bridges over the Turia', 39.4768, -0.3710, 0.9, 1.15],
        ['A hospital for the mad', 39.4702, -0.3815, 0.8, 0.8],
-       ["The fishermen's village burns", 39.4700, -0.3290, 0.55, 2.2],
-       ['Oranges go to sea', 39.4610, -0.3265, 0.55, 2.2],
-       ['Sorolla, painter of light', 39.4690, -0.3285, 0.55, 2.2],
        ['The Citadel goes', 39.4725, -0.3658, 1.0, 0.65],
        ['Russafa joins the city', 39.4625, -0.3725, 0.85, 1.0],
-       ['The seaside towns join', 39.4668, -0.3240, 0.55, 2.1],
+       ['The seaside towns join', 39.4668, -0.3240, 1.0, 0.85],
        ['The Ensanche (1887)', 39.4680, -0.3700, 0.7, 1.0],
        ['A convent becomes the main square (1891)', 39.4703, -0.3769, 1.0, 0.6],
        ['Mestalla stadium (1923)', 39.47453, -0.35816, 0.65, 1.0],
@@ -137,6 +134,8 @@ for fn in ('schedule_valencia.json',):
         x, y = pr.L(la, lo)
         tg = G + q * (np.array([x, y, 0.0]) - G) * np.array([1.0, 1.0, 0.0])
         Gn += W[:, j:j + 1] * tg; scale += W[:, j] * sc
+        if math.hypot(x, y) > 2500:   # trasferimento lungo (mare): a meta' strada la camera si alza e tiene in quadro citta' e arrivo, mai solo campi
+            scale += 4.0 * W[:, j] * (1 - W[:, j]) * 1.1
     Pn = Gn + (P - G) * scale[:, None]
     for a, b, n in s['zoom_t'] + [[*win[k], k] for k in PAN_LATO]:   # il giro accosta il lato buono (rotazione attorno al punto guardato, raccordi lenti)
         if n not in LATO and n not in PAN_LATO: continue

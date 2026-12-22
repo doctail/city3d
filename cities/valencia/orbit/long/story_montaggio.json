@@ -13749,22 +13749,6 @@
     "shot": "medium"
    },
    {
-    "y": 1796,
-    "title": "The fishermen's village burns",
-    "lines": [
-     "Cabanyal lives by the sea: barraques of reed and straw, boats hauled up by oxen.",
-     "In February 1796 a fire destroys about ninety homes."
-    ],
-    "hold_s": 6,
-    "src": [
-     "S71"
-    ],
-    "conf": "medium",
-    "kind": "people",
-    "shot": "medium",
-    "target": "area:[39.4700,-0.3290,600]"
-   },
-   {
     "y": 1808,
     "title": "The city rises",
     "lines": [
@@ -13813,10 +13797,10 @@
    },
    {
     "y": 1856,
-    "title": "Oranges go to sea",
+    "title": "Valencian oranges",
     "lines": [
-     "The first orange groves are recent: Carcaixent, about 1781.",
-     "By 1850 Valencian oranges are sailing from the port to Liverpool."
+     "The first orange groves are recent: Carcaixent, south of here, about 1781.",
+     "By 1850 Valencian oranges are sailing from the city's port to Liverpool."
     ],
     "hold_s": 5.5,
     "src": [
@@ -13824,14 +13808,13 @@
     ],
     "conf": "medium",
     "kind": "food",
-    "shot": "wide",
-    "target": "area:[39.4600,-0.3270,700]"
+    "shot": "wide"
    },
    {
     "y": 1863,
     "title": "Sorolla, painter of light",
     "lines": [
-     "Born here in 1863, orphaned at two, Joaquín Sorolla grows up to paint the light of these beaches."
+     "Born in this city in 1863 and orphaned at two, Joaquín Sorolla grows up to become the painter of Mediterranean light."
     ],
     "hold_s": 5.5,
     "src": [
@@ -13904,15 +13887,18 @@
     "y": 1897,
     "title": "The seaside towns join",
     "lines": [
-     "El Grau, Cabanyal and Campanar are annexed. The city now reaches the sea."
+     "Cabanyal was a fishing village of barraques: in 1796 a fire destroyed about ninety homes.",
+     "In 1897 El Grau, Cabanyal and Campanar join Valencia. The city now reaches the sea."
     ],
-    "hold_s": 5,
+    "hold_s": 7.5,
     "src": [
-     "S35"
+     "S35",
+     "S71"
     ],
     "conf": "medium",
     "target": "El Grau (Vilanova del Grau)",
-    "shot": "wide"
+    "shot": "wide",
+    "kind": "people"
    },
    {
     "y": 1898,

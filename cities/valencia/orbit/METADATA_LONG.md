@@ -23,24 +23,24 @@ CHAPTERS
 0:34 I · Conquest and Settlement
 1:02 The Cathedral and the water court (1262)
 1:35 II · Walls, Silk and Gold (1356)
-1:56 Torres de Serrans (1398)
-2:28 The Holy Chalice (1437)
-2:57 La Llotja de la Seda (1483)
-3:14 A Borgia pope (1492)
-3:32 III · Revolt, Exile and Decline (1519)
-4:02 The Moriscos are expelled (1609)
-4:43 The Furs are abolished (1707)
-4:58 The first Falles
-5:28 IV · The Walls Come Down (1812)
-5:52 Paella and oranges
-6:14 The walls come down (1865)
+1:57 Torres de Serrans (1398)
+2:29 The Holy Chalice (1437)
+2:58 La Llotja de la Seda (1483)
+3:16 A Borgia pope (1492)
+3:34 III · Revolt, Exile and Decline (1519)
+4:04 The Moriscos are expelled (1609)
+4:46 The Furs are abolished (1707)
+5:01 The first Falles
+5:24 IV · The Walls Come Down (1812)
+5:49 Paella and oranges
+6:10 The walls come down (1865)
 7:19 The Regional Exhibition (1909)
 7:36 Valencia CF and Mestalla (1919-23)
 8:05 Capital of the Republic (1936)
 8:26 V · The River Is Moved: the 1957 flood
 8:42 The Plan Sur (1961)
 9:16 VI · The River Becomes a Garden (1986)
-9:31 City of Arts and Sciences (1998)
+9:30 City of Arts and Sciences (1998)
 10:12 DANA, 29 October 2024
 10:52 Sources
 ```
@@ -65,24 +65,24 @@ CAPÍTULOS
 0:34 I · Conquista y repoblación
 1:02 La Catedral y el Tribunal de las Aguas (1262)
 1:35 II · Murallas, seda y oro (1356)
-1:56 Torres de Serranos (1398)
-2:28 El Santo Cáliz (1437)
-2:57 La Lonja de la Seda (1483)
-3:14 Un papa Borgia (1492)
-3:32 III · Revuelta, exilio y decadencia (1519)
-4:02 La expulsión de los moriscos (1609)
-4:43 Abolición de los Fueros (1707)
-4:58 Las primeras Fallas
-5:28 IV · Caen las murallas (1812)
-5:52 La paella y las naranjas
-6:14 Se derriban las murallas (1865)
+1:57 Torres de Serranos (1398)
+2:29 El Santo Cáliz (1437)
+2:58 La Lonja de la Seda (1483)
+3:16 Un papa Borgia (1492)
+3:34 III · Revuelta, exilio y decadencia (1519)
+4:04 La expulsión de los moriscos (1609)
+4:46 Abolición de los Fueros (1707)
+5:01 Las primeras Fallas
+5:24 IV · Caen las murallas (1812)
+5:49 La paella y las naranjas
+6:10 Se derriban las murallas (1865)
 7:19 La Exposición Regional (1909)
 7:36 Valencia CF y Mestalla (1919-23)
 8:05 Capital de la República (1936)
 8:26 V · El río se desvía: la riada de 1957
 8:42 El Plan Sur (1961)
 9:16 VI · El río se convierte en jardín (1986)
-9:31 Ciudad de las Artes y las Ciencias (1998)
+9:30 Ciudad de las Artes y las Ciencias (1998)
 10:12 DANA, 29 de octubre de 2024
 10:52 Fuentes
 ```
@@ -107,24 +107,24 @@ CHAPITRES
 0:34 I · Conquête et peuplement
 1:02 La cathédrale et le tribunal des eaux (1262)
 1:35 II · Remparts, soie et or (1356)
-1:56 Les tours de Serrans (1398)
-2:28 Le Saint Calice (1437)
-2:57 La Lonja de la Soie (1483)
-3:14 Un pape Borgia (1492)
-3:32 III · Révolte, exil et déclin (1519)
-4:02 Les Morisques sont expulsés (1609)
-4:43 Abolition des Fueros (1707)
-4:58 Les premières Fallas
-5:28 IV · Les remparts tombent (1812)
-5:52 La paella et les oranges
-6:14 Démolition des remparts (1865)
+1:57 Les tours de Serrans (1398)
+2:29 Le Saint Calice (1437)
+2:58 La Lonja de la Soie (1483)
+3:16 Un pape Borgia (1492)
+3:34 III · Révolte, exil et déclin (1519)
+4:04 Les Morisques sont expulsés (1609)
+4:46 Abolition des Fueros (1707)
+5:01 Les premières Fallas
+5:24 IV · Les remparts tombent (1812)
+5:49 La paella et les oranges
+6:10 Démolition des remparts (1865)
 7:19 L'Exposition régionale (1909)
 7:36 Valencia CF et Mestalla (1919-23)
 8:05 Capitale de la République (1936)
 8:26 V · Le fleuve est détourné : la crue de 1957
 8:42 Le Plan Sud (1961)
 9:16 VI · Le fleuve devient un jardin (1986)
-9:31 Cité des Arts et des Sciences (1998)
+9:30 Cité des Arts et des Sciences (1998)
 10:12 DANA, 29 octobre 2024
 10:52 Sources
 ```
@@ -149,24 +149,24 @@ CAPITOLI
 0:34 I · Conquista e ripopolamento
 1:02 La Cattedrale e il tribunale delle acque (1262)
 1:35 II · Mura, seta e oro (1356)
-1:56 Torres de Serrans (1398)
-2:28 Il Santo Calice (1437)
-2:57 La Loggia della Seta (1483)
-3:14 Un papa Borgia (1492)
-3:32 III · Rivolta, esilio e declino (1519)
-4:02 L'espulsione dei moriscos (1609)
-4:43 L'abolizione dei Fueros (1707)
-4:58 Le prime Fallas
-5:28 IV · Cadono le mura (1812)
-5:52 La paella e le arance
-6:14 Si abbattono le mura (1865)
+1:57 Torres de Serrans (1398)
+2:29 Il Santo Calice (1437)
+2:58 La Loggia della Seta (1483)
+3:16 Un papa Borgia (1492)
+3:34 III · Rivolta, esilio e declino (1519)
+4:04 L'espulsione dei moriscos (1609)
+4:46 L'abolizione dei Fueros (1707)
+5:01 Le prime Fallas
+5:24 IV · Cadono le mura (1812)
+5:49 La paella e le arance
+6:10 Si abbattono le mura (1865)
 7:19 L'Esposizione regionale (1909)
 7:36 Valencia CF e Mestalla (1919-23)
 8:05 Capitale della Repubblica (1936)
 8:26 V · Il fiume viene spostato: l'alluvione del 1957
 8:42 Il Plan Sur (1961)
 9:16 VI · Il fiume diventa un giardino (1986)
-9:31 Città delle Arti e delle Scienze (1998)
+9:30 Città delle Arti e delle Scienze (1998)
 10:12 DANA, 29 ottobre 2024
 10:52 Fonti
 ```
@@ -191,24 +191,24 @@ KAPITEL
 0:34 I · Eroberung und Besiedlung
 1:02 Die Kathedrale und das Wassergericht (1262)
 1:35 II · Mauern, Seide und Gold (1356)
-1:56 Torres de Serrans (1398)
-2:28 Der Heilige Kelch (1437)
-2:57 Die Seidenbörse (1483)
-3:14 Ein Borgia-Papst (1492)
-3:32 III · Aufstand, Vertreibung und Niedergang (1519)
-4:02 Die Vertreibung der Morisken (1609)
-4:43 Abschaffung der Fueros (1707)
-4:58 Die ersten Fallas
-5:28 IV · Die Mauern fallen (1812)
-5:52 Paella und Orangen
-6:14 Abriss der Stadtmauern (1865)
+1:57 Torres de Serrans (1398)
+2:29 Der Heilige Kelch (1437)
+2:58 Die Seidenbörse (1483)
+3:16 Ein Borgia-Papst (1492)
+3:34 III · Aufstand, Vertreibung und Niedergang (1519)
+4:04 Die Vertreibung der Morisken (1609)
+4:46 Abschaffung der Fueros (1707)
+5:01 Die ersten Fallas
+5:24 IV · Die Mauern fallen (1812)
+5:49 Paella und Orangen
+6:10 Abriss der Stadtmauern (1865)
 7:19 Die Regionalausstellung (1909)
 7:36 Valencia CF und Mestalla (1919-23)
 8:05 Hauptstadt der Republik (1936)
 8:26 V · Der Fluss wird verlegt: die Flut von 1957
 8:42 Der Plan Sur (1961)
 9:16 VI · Aus dem Fluss wird ein Garten (1986)
-9:31 Stadt der Künste und Wissenschaften (1998)
+9:30 Stadt der Künste und Wissenschaften (1998)
 10:12 DANA, 29. Oktober 2024
 10:52 Quellen
 ```
@@ -233,24 +233,24 @@ CAPÍTULOS
 0:34 I · Conquista e povoamento
 1:02 A Catedral e o tribunal das águas (1262)
 1:35 II · Muralhas, seda e ouro (1356)
-1:56 Torres de Serrans (1398)
-2:28 O Santo Cálice (1437)
-2:57 A Lonja da Seda (1483)
-3:14 Um papa Bórgia (1492)
-3:32 III · Revolta, exílio e declínio (1519)
-4:02 A expulsão dos mouriscos (1609)
-4:43 Abolição dos Foros (1707)
-4:58 As primeiras Fallas
-5:28 IV · As muralhas caem (1812)
-5:52 Paella e laranjas
-6:14 A demolição das muralhas (1865)
+1:57 Torres de Serrans (1398)
+2:29 O Santo Cálice (1437)
+2:58 A Lonja da Seda (1483)
+3:16 Um papa Bórgia (1492)
+3:34 III · Revolta, exílio e declínio (1519)
+4:04 A expulsão dos mouriscos (1609)
+4:46 Abolição dos Foros (1707)
+5:01 As primeiras Fallas
+5:24 IV · As muralhas caem (1812)
+5:49 Paella e laranjas
+6:10 A demolição das muralhas (1865)
 7:19 A Exposição Regional (1909)
 7:36 Valencia CF e Mestalla (1919-23)
 8:05 Capital da República (1936)
 8:26 V · O rio é desviado: a enchente de 1957
 8:42 O Plan Sur (1961)
 9:16 VI · O rio vira jardim (1986)
-9:31 Cidade das Artes e das Ciências (1998)
+9:30 Cidade das Artes e das Ciências (1998)
 10:12 DANA, 29 de outubro de 2024
 10:52 Fontes
 ```

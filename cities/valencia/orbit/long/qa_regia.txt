@@ -1,25 +1,25 @@
-(a) vuoti > 10 s: nessuno (massimo fra schede/soste 9.0 s)
+(a) vuoti > 10 s: nessuno (massimo fra schede/soste 9.5 s)
 (b) camera ferma > 8 s con anno che avanza > 10: nessuna
-(c) soggetto in quadro per 75 voci: tutte
+(c) soggetto in quadro per 74 voci: tutte
 (d) primi 20 s: mare/acqua massimo 0% del terreno inquadrato; terreno con edifici entro ~150 m minimo 75%
 (e) anni all'indietro (13 s -> notte): 0
-    zoom   62.4-  73.4 anno  1262.0 Cathedral                          distanza   270 m, altezza 55 m
-    zoom  116.6- 126.6 anno  1398.0 Torres de Serrans                  distanza   173 m, altezza 33 m
-    zoom  137.3- 147.3 anno  1429.0 Micalet                            distanza   177 m, altezza 57 m
-    zoom  148.2- 156.2 anno  1437.0 Cathedral                          distanza   270 m, altezza 55 m
-    zoom  158.6- 168.6 anno  1460.0 Torres de Quart                    distanza   178 m, altezza 32 m
-    zoom  177.4- 187.4 anno  1483.0 La Llotja de la Seda               distanza   238 m, altezza 32 m
-    zoom  194.9- 202.9 anno  1492.0 Cathedral                          distanza   437 m, altezza 55 m
-    zoom  267.9- 276.9 anno  1703.0 Cathedral                          distanza   196 m, altezza 55 m
-    zoom  343.5- 352.5 anno  1850.0 Plaza de Toros                     distanza   237 m, altezza 17 m
-    zoom  430.3- 439.3 anno  1906.0 Estació del Nord                   distanza   355 m, altezza 30 m
-    zoom  447.3- 456.3 anno  1915.0 Mercat Central                     distanza   262 m, altezza 47 m
-    zoom  470.4- 479.4 anno  1931.7 City Hall (Casa Consistorial)      distanza   249 m, altezza 54 m
-    zoom  571.1- 581.1 anno  1998.0 Hemisferic                         distanza   206 m, altezza 28 m
-    zoom  581.4- 590.4 anno  2001.0 Oceanografic                       distanza   427 m, altezza 26 m
-    zoom  596.7- 604.7 anno  2009.0 Cathedral                          distanza   268 m, altezza 55 m
+    zoom   62.5-  73.5 anno  1262.0 Cathedral                          distanza   270 m, altezza 55 m
+    zoom  117.5- 127.5 anno  1398.0 Torres de Serrans                  distanza   173 m, altezza 33 m
+    zoom  138.4- 148.4 anno  1429.0 Micalet                            distanza   177 m, altezza 57 m
+    zoom  149.3- 157.3 anno  1437.0 Cathedral                          distanza   270 m, altezza 55 m
+    zoom  159.8- 169.8 anno  1460.0 Torres de Quart                    distanza   178 m, altezza 32 m
+    zoom  178.9- 188.9 anno  1483.0 La Llotja de la Seda               distanza   238 m, altezza 32 m
+    zoom  196.4- 204.4 anno  1492.0 Cathedral                          distanza   437 m, altezza 55 m
+    zoom  270.6- 279.6 anno  1703.0 Cathedral                          distanza   196 m, altezza 55 m
+    zoom  340.0- 349.0 anno  1850.0 Plaza de Toros                     distanza   237 m, altezza 17 m
+    zoom  429.7- 438.7 anno  1906.0 Estació del Nord                   distanza   355 m, altezza 30 m
+    zoom  446.7- 455.7 anno  1915.0 Mercat Central                     distanza   262 m, altezza 47 m
+    zoom  469.9- 478.9 anno  1931.7 City Hall (Casa Consistorial)      distanza   249 m, altezza 54 m
+    zoom  570.9- 580.9 anno  1998.0 Hemisferic                         distanza   206 m, altezza 28 m
+    zoom  581.2- 590.2 anno  2001.0 Oceanografic                       distanza   427 m, altezza 26 m
+    zoom  596.6- 604.6 anno  2009.0 Cathedral                          distanza   268 m, altezza 55 m
 (f) 15 zoom, fuori centro: nessuno
-(g) scorrimento massimo fuori dagli zoom: 1683 m/s = 0.45 distanze/s a t=592
-(h) rotazione massima 20 gradi/s (giro normale 0,9)
-voci 75, zoom 15, durata 660.0 s, notte 627.5
+(g) scorrimento massimo fuori dagli zoom: 1524 m/s = 0.23 distanze/s a t=591
+(h) rotazione massima 19 gradi/s (giro normale 0,9)
+voci 74, zoom 15, durata 660.0 s, notte 627.5
 ESITO: VERDE
