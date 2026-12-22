@@ -252,8 +252,8 @@ if [ "$MODE" = "full" ]; then
   if [ "${NOFILL:-0}" = "1" ]; then   # pacchetto per il PC: fotogrammi veri + piani; ricostruzione, tramonto e video in locale
     step "5/5 pacchetto per il PC (NOFILL)"
     cp out/full_r/years.json out/years.json
-    tar -cf out/lyon_pod.tar -C out full_r $( [ "$NT" -gt 0 ] && echo night_r ) plan_day.json $( [ "$NT" -gt 0 ] && echo plan_night.json ) years.json && ls -lh out/lyon_pod.tar
-    step "FINITO"; echo "Scarica da city3d/out: lyon_pod.tar. Poi spegni il pod."; exit 0
+    tar -cf out/${CITY}_pod.tar -C out full_r $( [ "$NT" -gt 0 ] && echo night_r ) plan_day.json $( [ "$NT" -gt 0 ] && echo plan_night.json ) years.json && ls -lh out/${CITY}_pod.tar
+    step "FINITO"; echo "Scarica da city3d/out: ${CITY}_pod.tar. Poi spegni il pod."; exit 0
   fi
   step "5/5 video"
   bash pack.sh out/full   # eventuali png di vecchie partenze -> jpg
