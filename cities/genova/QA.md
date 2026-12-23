@@ -55,3 +55,15 @@
 - Gate LIGHT: 22 fogli guardati uno per uno (un fotogramma ogni 2,5 s; il movimento tra i fotogrammi no). Esito GIALLO, 7 fogli con difetti minori in `QA_LIGHT_genova.md`.
 - regia_check OK (tempo morto solo 627-648), view_gate OK, gate acqua PASS, test 6 falliti noti / 62 ok, `data_genova_src` rifatto.
 - `kit qa`: WARN ritmo nuovo, 3 intervalli fra stimoli oltre 15 s (190-206, 270-287, 469-485; massimo 16,8, prima 14,6).
+
+## 5° giro (23/12): difetti corretti
+- 10 cartelli nuovi (1056, 1206, 1381, 1435, 1492, 1729, 1840, 1876, 1922, 1984), fonti S38-S47 in story.json: massimo 2,4 s senza nulla a schermo (prima 9,1); `kit qa` ritmo PASS (14,4 s fra due avvii). S38 (1056) letto solo nel riassunto di ricerca; S42 (Colombo 1492) e S41 (Ponza) non aperti: URL Wikipedia, fatti noti / riassunto di ricerca.
+- Mago: fiamme piu' grandi e distinte, senza chiazza (`fire_scale`, `fire_spots`, `fire_no_ground`, opt-in). Palazzo del Comune gia' in piedi a inizio sosta. Porta Soprana, Commenda, Porto Antico: inquadrature corrette. Diamante: focale lunga (`hero.mm`, opt-in).
+- SUBSCRIBE sopra il cartello nel preset story_first.
+- Restano (QA_LIGHT_genova.md, GIALLO): Diamante 6:52-7:05 con citta' piccola e tagliata in alto; 1:00 abitato oltre il bordo; viste quasi fisse (faro, teatro, 8:30-8:52, 9:30-9:47); Carignano su prato.
+
+## Verifica fonti (23/12)
+- Pagine aperte: 1206, 1435, 1492, 1984 confermati; 1840 via en.wikipedia Il Cannone (museidigenova.it non raggiungibile), testo ridotto a quanto dice; 1056 riscritto su it.wikipedia Storia di Genova.
+- Via Cantore: it.wikipedia Sampierdarena (1935, inaugurata 15/5/1938), nota e confidenza aggiornate.
+- Popolazione pre-1861: nessuna fonte verificata, tutte "rough estimate"; le fonti divergono (1300: 55.000-100.000).
+- Restano da fonti secondarie non ricontrollate: Diamante 1756-58, Villa del Principe 1529-33, Principe 1854/1860, Manegoldo 1191.

@@ -148,11 +148,11 @@ const Stop = ({EV, cfg, s}) => { const tok = mkTok(cfg.tok_exclude);
     </div></div>); };
 
 // Subscribe animato: entra, clic, diventa "SUBSCRIBED" con campanella
-const Subscribe = ({t0, s}) => { const u = s - t0; if (t0 == null || u < 0 || u > 5.2) return null;
+const Subscribe = ({t0, s, up}) => { const u = s - t0; if (t0 == null || u < 0 || u > 5.2) return null;
   const k = Math.min(1, u / 0.45, (5.2 - u) / 0.45); const click = u > 2.0; const press = interpolate(u, [1.8, 2.0, 2.15], [1, 0.92, 1], clampI);
   const ring = click ? Math.sin((u - 2.1) * 22) * Math.max(0, 1 - (u - 2.1) / 1.3) * 18 : 0;
   const cx = interpolate(u, [0.5, 1.8], [90, 24], {...clampI, easing: (x) => 1 - Math.pow(1 - x, 3)}), cy = interpolate(u, [0.5, 1.8], [70, 20], clampI);
-  return (<div style={{position: 'absolute', right: 80, bottom: 150, opacity: k, transform: `translateX(${(1 - k) * 60}px)`}}>
+  return (<div style={{position: 'absolute', right: 80, bottom: up ? 260 : 150, opacity: k, transform: `translateX(${(1 - k) * 60}px)`}}>
     <div style={{position: 'relative', display: 'flex', alignItems: 'center', gap: 16, transform: `scale(${press})`}}>
       <div style={{padding: '16px 30px', borderRadius: 40, background: click ? 'rgba(80,80,84,0.92)' : '#E62117', font: '900 30px Montserrat', color: '#fff', letterSpacing: 2, boxShadow: '0 4px 18px rgba(0,0,0,0.5)'}}>{click ? '✓ SUBSCRIBED' : 'SUBSCRIBE'}</div>
       <div style={{width: 62, height: 62, borderRadius: 31, background: 'rgba(12,14,16,0.7)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 34, transform: `rotate(${ring}deg)`, transformOrigin: '50% 12%'}}>🔔</div>
@@ -209,7 +209,7 @@ export const Overlay = ({cfg, data: D, bg = false}) => {
   return (<AbsoluteFill>
     {bg && <OffthreadVideo src={staticFile(cfg.preview_video)} style={{width: 1920, height: 1080}} />}
     {ks > 0 && <AbsoluteFill style={{background: `rgba(${T.sepia_rgb.join(',')},${0.34 * ks})`}} />}
-    {kh > 0 && <AbsoluteFill style={{opacity: kh}}><Hud C={cfg.city} year={y} M={M} /><Labels D={D} cfg={cfg} s={s} f={f + 1} year={y} /><Cap EV={D.eventi} s={s} />{card && !chap && (M ? !stopAt(EVx, cfg, s) && <CardM e={card} k={win(card, s, 0.25)} full={cfg.card_full} /> : <Card e={card} k={win(card, s)} />)}{rc && <Recap e={EVx.recap} k={win(EVx.recap, s, 0.8)} />}{chap && <Chapter e={chap} k={kch} />}<Stop EV={D.eventi} cfg={cfg} s={s} /><Subscribe t0={cfg.t.subscribe ?? D.eventi.subscribe_t} s={s} /></AbsoluteFill>}
+    {kh > 0 && <AbsoluteFill style={{opacity: kh}}><Hud C={cfg.city} year={y} M={M} /><Labels D={D} cfg={cfg} s={s} f={f + 1} year={y} /><Cap EV={D.eventi} s={s} />{card && !chap && (M ? !stopAt(EVx, cfg, s) && <CardM e={card} k={win(card, s, 0.25)} full={cfg.card_full} /> : <Card e={card} k={win(card, s)} />)}{rc && <Recap e={EVx.recap} k={win(EVx.recap, s, 0.8)} />}{chap && <Chapter e={chap} k={kch} />}<Stop EV={D.eventi} cfg={cfg} s={s} /><Subscribe t0={cfg.t.subscribe ?? D.eventi.subscribe_t} s={s} up={cfg.card_full} /></AbsoluteFill>}
     <Open open={cfg.text.open} s={s} />
     {kt > 0 && <Title text={cfg.text} k={kt} />}
     {ke > 0 && <End text={cfg.text} k={ke} />}

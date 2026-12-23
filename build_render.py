@@ -947,14 +947,16 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
             cols_ = [emat('fs_red', (0.75, 0.09, 0.01), 2.0), emat('fs_or', (1.0, 0.32, 0.03), 2.6), emat('fs_ye', (1.0, 0.68, 0.12), 3.0)]
             bm_ = bmesh.new()
             bm_.faces.new([bm_.verts.new((x, y, 0.9)) for x, y in list(pg.buffer(-22).exterior.coords)[:-1]])
-            o_ = obj(f'fs_ground_{int(y0_)}', bm_, char_); VIS.append((o_, 'window', (y0_ - 0.0004, y1_ + 0.15)))
+            fsc_ = float((CITY.get('fire_scale') or {}).get(fi_.get('name'), 1.0))   # opt-in (Genova): fiamme e fumo piu' grandi
+            if fi_.get('name') in (CITY.get('fire_no_ground') or []): bm_.free()   # opt-in: niente chiazza scura a spigoli
+            else: o_ = obj(f'fs_ground_{int(y0_)}', bm_, char_); VIS.append((o_, 'window', (y0_ - 0.0004, y1_ + 0.15)))
             x0_, yy0_, x1_, yy1_ = pg.bounds; mx_, my_ = (x1_ - x0_) * 0.22, (yy1_ - yy0_) * 0.22
-            spots_ = [(frnd.uniform(x0_ + mx_, x1_ - mx_), frnd.uniform(yy0_ + my_, yy1_ - my_)) for _ in range(46)]
+            spots_ = [(frnd.uniform(x0_ + mx_, x1_ - mx_), frnd.uniform(yy0_ + my_, yy1_ - my_)) for _ in range(int((CITY.get('fire_spots') or {}).get(fi_.get('name'), 46)))]
             for j_, (nk_, r0_, h0_, h1_) in enumerate(((3, 5.2, 16, 40), (3, 3.6, 14, 32), (2, 2.1, 10, 22))):
                 bm_ = bmesh.new()
                 for px, py in spots_:
                     for _ in range(nk_):
-                        h_ = frnd.uniform(h0_, h1_); r_ = r0_ * frnd.uniform(0.6, 1.3); lean_ = frnd.uniform(-0.25, 0.25)
+                        h_ = frnd.uniform(h0_, h1_) * fsc_; r_ = r0_ * frnd.uniform(0.6, 1.3) * fsc_; lean_ = frnd.uniform(-0.25, 0.25)
                         M_ = _M.Matrix.Translation((px + frnd.uniform(-6, 6), py + frnd.uniform(-6, 6), 6 + j_ * 1.5 + h_ / 2)) @ _M.Matrix.Rotation(lean_, 4, 'Y')
                         bmesh.ops.create_cone(bm_, cap_ends=True, segments=5, radius1=r_, radius2=0.1, depth=h_, matrix=M_)
                 o_ = obj(f'fs_flames{j_}_{int(y0_)}', bm_, cols_[j_]); VIS.append((o_, 'window', (y0_, y1_ + 0.125)))
@@ -964,9 +966,9 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                 except Exception: pass
                 bm_ = bmesh.new()
                 for _ in range(34):
-                    z_ = z0_ + frnd.uniform(0, 45); px, py = frnd.choice(spots_)
+                    z_ = (z0_ + frnd.uniform(0, 45)) * fsc_; px, py = frnd.choice(spots_)
                     M_ = _M.Matrix.Translation((px + z_ * 0.42 + frnd.uniform(-10, 10), py + frnd.uniform(-12, 12), z_))
-                    bmesh.ops.create_icosphere(bm_, subdivisions=2, radius=frnd.uniform(4, 7) + j_ * 2.5, matrix=M_)
+                    bmesh.ops.create_icosphere(bm_, subdivisions=2, radius=(frnd.uniform(4, 7) + j_ * 2.5) * fsc_, matrix=M_)
                 for f_ in bm_.faces: f_.smooth = True
                 o_ = obj(f'fs_smoke{j_}_{int(y0_)}', bm_, sm_); VIS.append((o_, 'window', (y0_ + 0.004, y1_ + 0.25)))
             _fl = (CITY.get('fire_follow_lm') or {}).get(fi_.get('name'))
