@@ -1,9 +1,7 @@
 # Siviglia Short 1 (18 s)
 Sorgente: sevilla_full.mp4, secondi 294-310 (scelti sul LIGHT).
-## Scarica la grafica
-```
-curl.exe -L -o sevilla_s1_short_overlay.webm https://raw.githubusercontent.com/doctail/city3d/main/cities/sevilla/delivery/shorts/sevilla_s1_short_overlay.webm
-```
+## Grafica
+Scarica `sevilla_s1_short_overlay.webm` dalla chat in C:\Users\farig\Downloads (il repo è privato: curl dà 404).
 ## Montaggio (cmd, da C:\Users\farig\Downloads)
 ```
 ffmpeg -y -ss 294 -t 16 -i sevilla_full.mp4 -c:v libvpx-vp9 -i sevilla_s1_short_overlay.webm -ss 60 -t 18 -i "C:\Users\farig\Downloads\Monument - TrackTribe.mp3" -filter_complex "[0:v]setpts=PTS*1.03125,fps=24,tpad=stop_mode=clone:stop_duration=1.5,eq=saturation=0.80:contrast=1.03,colorbalance=rm=-0.05:bm=0.05:rh=-0.07:gh=-0.01:bh=0.07,split[s1][s2];[s1]scale=-2:1920,crop=1080:1920,boxblur=40:5,eq=brightness=-0.12[bg];[s2]scale=1080:608[fg];[bg][fg]overlay=0:656[m];[m][1:v]overlay=format=auto,format=yuv420p[v];[2:a]afade=t=in:d=0.1,afade=t=out:st=16.5:d=1.5,loudnorm=I=-14:TP=-1.5:LRA=11[a]" -map "[v]" -map [a] -c:v libx264 -preset slow -crf 18 -c:a aac -b:a 192k -t 18 -movflags +faststart seville_short_1.mp4
