@@ -1,15 +1,15 @@
 # Valencia: 2 Short (Timelapse Cities) — GO NON ANCORA DATO
 
-Commit di render: `d2c65a6` (deve essere su main). 816 + 816 fotogrammi 1080x1920, 8 campioni. Fogli di prova: `../orbit/qa/short1_sheet.jpg`, `short2_sheet.jpg`.
-Costo [stima, non misurata su A40 per questi Short]: 1.632 x 2,1-2,5 s = 57-68 min + 2 scene e installazione = 1,2-1,6 h, circa 0,6-1,0 EUR a 0,5-0,6 EUR/h.
+Commit di render: `d34f0e3` (deve essere su main). 624 + 624 fotogrammi 1080x1920 (26 s), 8 campioni. Fogli di prova: `../orbit/qa/short1_sheet.jpg`, `short2_sheet.jpg`.
+Costo [stima, non misurata su A40 per questi Short]: 1.248 x 2,1-2,5 s = 44-52 min + 2 scene e installazione = 0,9-1,3 h, circa 0,5-0,8 EUR a 0,5-0,6 EUR/h.
 
 ## 1. Lancio (pod A40)
 ```
 cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city3d; } && cd city3d && git fetch -q origin && git checkout -q main && git pull -q --ff-only && bash cities/valencia/delivery/go_shorts.sh
 ```
-Atteso dopo 60 s: `lanciato (commit d2c65a6)`.
+Atteso dopo 60 s: `lanciato (commit d34f0e3)`.
 
-## 2. Avanzamento (ogni Short arriva a 816; alla fine stampa PRONTO)
+## 2. Avanzamento (ogni Short arriva a 624; alla fine stampa PRONTO)
 ```
 cd /workspace/city3d; ls out/short1 2>/dev/null | wc -l; ls out/short2 2>/dev/null | wc -l; grep -a -E "uso:|PRONTO|STOP|ERRORE|rror" shorts.log | tail -5 | cut -c1-200
 ```

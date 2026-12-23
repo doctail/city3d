@@ -1,7 +1,7 @@
 #!/bin/bash
-# Valencia: 2 Short verticali (816 + 816 fotogrammi 1080x1920, 8 campioni). Il GO lo da' la chat.
+# Valencia: 2 Short verticali (624 + 624 fotogrammi 1080x1920, 8 campioni). Il GO lo da' la chat.
 # Si ferma con "STOP:" o "ERRORE:" (exit diverso da 0) se GPU, commit, file o rilancio non vanno.
-PIN=d2c65a6
+PIN=d34f0e3
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
@@ -14,6 +14,6 @@ git diff --quiet HEAD -- $FILES || { echo "STOP: file di render modificati a man
 for f in buildings land parks roads dem landmarks; do ls data_valencia_src/$f.*.gz >/dev/null 2>&1 || { echo "STOP: manca data_valencia_src/$f"; exit 4; }; done
 { [ -e out/short1 ] || [ -e out/short2 ] || pgrep -f "run.sh shorts" >/dev/null; } && { echo "STOP: out/short1|2 esiste o un render e' attivo: e' un RILANCIO. NON rilanciare: scrivere in chat la riga di errore."; exit 5; }
 rm -rf data_valencia   # si rigenera da data_valencia_src
-nohup bash -c "env CITY=valencia BPYV=5.3.1 SAMPLES=8 bash run.sh shorts && cd out && N1=\$(ls short1/*.jpg | wc -l) N2=\$(ls short2/*.jpg | wc -l) && [ \$N1 = 816 ] && [ \$N2 = 816 ] && tar -cf valencia_shorts.tar valencia_short1.mp4 valencia_short2.mp4 valencia_short1_light.mp4 valencia_short2_light.mp4 && echo PRONTO valencia_shorts.tar || echo ERRORE: short incompleti" > /workspace/city3d/shorts.log 2>&1 < /dev/null &
+nohup bash -c "env CITY=valencia BPYV=5.3.1 SAMPLES=8 bash run.sh shorts && cd out && N1=\$(ls short1/*.jpg | wc -l) N2=\$(ls short2/*.jpg | wc -l) && [ \$N1 = 624 ] && [ \$N2 = 624 ] && tar -cf valencia_shorts.tar valencia_short1.mp4 valencia_short2.mp4 valencia_short1_light.mp4 valencia_short2_light.mp4 && echo PRONTO valencia_shorts.tar || echo ERRORE: short incompleti" > /workspace/city3d/shorts.log 2>&1 < /dev/null &
 sleep 60
 if pgrep -f "run.sh shorts" >/dev/null; then echo "lanciato (commit $PIN)"; else echo "ERRORE: il render si e' fermato"; grep -a . /workspace/city3d/shorts.log | tail -15 | cut -c1-200; exit 6; fi
