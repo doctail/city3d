@@ -52,7 +52,6 @@ Monti da una parte, mare dall'altra: guarda Genova crescere in quella striscia d
 
 ## Non verificato (controllare prima della pubblicazione)
 - Forme dei monumenti semplificate, orientamenti stimati.
-- Via Cantore (data di apertura non trovata).
-- Popolazione prima del 1861 = stime grossolane (HUD le marca); 1951, 2011, 2025 non ricontrollati.
+- Popolazione prima del 1861 = stime grossolane senza fonte verificata (HUD: rough estimate); le fonti divergono molto (1300: 55.000-100.000). 1951, 2011, 2025 non ricontrollati.
 - Vecchia linea di costa (tools/coast.py), date dei riempimenti, mura e quartieri: tracciati a mano.
 - Video Paper Cities su Genova non trovato con la ricerca web: nessun confronto diretto.

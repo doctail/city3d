@@ -1216,6 +1216,7 @@ def hero_shots(sched, D, HR):
                     rot = lambda q, z: [ox + (q[0] - ox) * ca - (q[1] - oy) * sa, oy + (q[0] - ox) * sa + (q[1] - oy) * ca, z]
                     p, tg = rot(h['cam'], h['cam'][2]), rot((lx, ly), zc)
             k[1] = [round(q + (p_ - q) * u, 1) for q, p_ in zip(k[1], p)]
+            if 'mm' in h: k[3] = round(k[3] + (float(h['mm']) - k[3]) * u, 2)   # opt-in (Genova): focale lunga nell'inquadratura (avvicina la citta' lontana dietro il forte)
             k[1][2] = round(k[1][2] + float(h.get('lift', 0.0)) * 4.0 * u * (1.0 - u), 1)   # opt-in: la camera sale a meta' raccordo (niente inquadratura di solo mare)
             ut = u ** float(h.get('tg_pow_out', h.get('tg_pow', 1.0)) if k[0] > b else h.get('tg_pow', 1.0))   # opt-in: nel raccordo lo sguardo resta sulla citta' piu' a lungo (niente inquadratura di solo mare)
             k[2] = [round(q + (t_ - q) * ut, 1) for q, t_ in zip(k[2], tg)]

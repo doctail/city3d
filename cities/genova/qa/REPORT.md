@@ -1,6 +1,6 @@
 # QA genova
 
-Generato da `python -m kit.qa` il 2026-12-23 13:29. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-23 14:57. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -8,12 +8,12 @@ Generato da `python -m kit.qa` il 2026-12-23 13:29. Esito complessivo: **WARN**
 | b) DATA | PASS |
 | c) Densita' storica | PASS |
 | d) Corridoi vuoti | WARN |
-| e) Costo e schedule | WARN |
+| e) Costo e schedule | PASS |
 
 ## a) Story e fonti
 
 - **PASS** chiavi city
-- **PASS** 37 fonti
+- **PASS** 47 fonti
 - **PASS** date con fonte
 - **WARN** date fuori dall'intervallo del video
   - history.walls[3] New Walls (Mura Nuove): 99999; history.water[0] Inner harbour quays: 9999; history.water[1] Inner harbour quays: 9999; history.water[2] Inner harbour quays: 9999; history.water[3] Inner harbour quays: 9999; history.water[4] Inner harbour quays: 9999; history.water[5] Inner harbour quays: 9999; history.water[6] Inner harbour quays: 9999
@@ -111,18 +111,18 @@ Generato da `python -m kit.qa` il 2026-12-23 13:29. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (3 s)
-  - oggetti citta' 1780, cambi in tutto il video 54879, max in un fotogramma 1004 (~12 s), costo dei soli cambi ~0.18 h (budget 1.0 h)
-- **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
-  - vuoto massimo 16.8 s (270-287 s); 3 oltre 15 s: 190-206, 270-287, 469-485
+- **PASS** costo dei cambi (2 s)
+  - oggetti citta' 1780, cambi in tutto il video 53654, max in un fotogramma 1004 (~12 s), costo dei soli cambi ~0.18 h (budget 1.0 h)
+- **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
+  - vuoto massimo 14.4 s (265-279 s)
 - **PASS** ritmo: anni/s per minuto
-  - 0:00 19.05 | 1:00  7.63 | 2:00  1.32 | 3:00  1.97 | 4:00  3.48 | 5:00  1.61 | 6:00  2.56 | 7:00  1.22 | 8:00  1.49 | 9:00  1.20 | 10:00  0.57
+  - 0:00 23.00 | 1:00  3.97 | 2:00  1.03 | 3:00  2.39 | 4:00  3.06 | 5:00  1.61 | 6:00  2.56 | 7:00  1.38 | 8:00  1.37 | 9:00  1.17 | 10:00  0.57
 - **PASS** 9 soste ben formate
 - **PASS** soste ordinate e non sovrapposte
 - **PASS** didascalie "Titolo (data)"
 - **PASS** soste e cartelli sugli anni della story (0,01)
 - **PASS** evento forte entro 45 s
-  - primo a 20.8 s
+  - primo a 19.8 s
 
 ## Immagini
 
