@@ -142,6 +142,9 @@ def _extra(k):
     r = math.radians(g); vx, vy = k[1][0] - k[2][0], k[1][1] - k[2][1]
     return [k[0], [round(k[2][0] + vx * math.cos(r) + vy * math.sin(r), 1), round(k[2][1] - vx * math.sin(r) + vy * math.cos(r), 1), k[1][2]], k[2], k[3]]
 s['cam'] = [_extra(k) for k in s['cam']]
+# il cartello "finito" esce a palazzo gia' cresciuto (zoom 251-265 s), non sul cantiere
+for c in s['cards']:
+    if c['title'] == 'The Royal Palace is done': c['t_in'], c['t_out'] = 254.6, 261.6
 s['qa_targets'] = {c['title']: c.get('target') for c in C}   # per qa_regia.py
 json.dump(s, open(p, 'w'))
 os.replace(p, os.path.join(od, 'schedule_long.json'))
