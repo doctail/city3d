@@ -1,7 +1,7 @@
 #!/bin/bash
 # Madrid LONG: render rado 660 s (cities/madrid/orbit/long/piano.json: 8.382 fotogrammi, niente notte). Il GO lo da' la chat.
 # Si ferma con "STOP:" o "ERRORE:" (exit diverso da 0) se GPU, commit, file o rilancio non vanno.
-PIN=d316b28
+PIN=ab0f8f2
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
@@ -9,7 +9,7 @@ nvidia-smi --query-gpu=name --format=csv,noheader | grep -q A40 && [ "$CU" = "0"
 echo "BANNER: $(git log -1 --oneline)"
 git merge-base --is-ancestor $PIN HEAD || { echo "STOP: manca il commit $PIN (codice vecchio o branch non unito)."; exit 3; }
 FILES="run.sh build_render.py kit tools city_madrid.json hist_madrid.py data_madrid_src cities/madrid/story.json cities/madrid/orbit/long"
-git diff --quiet $PIN HEAD -- $FILES || { echo "STOP: i file di render sono cambiati dopo $PIN. Chiedere in chat."; exit 4; }
+git diff --quiet $PIN HEAD -- $FILES ':(exclude)*.md' || { echo "STOP: i file di render sono cambiati dopo $PIN. Chiedere in chat."; exit 4; }
 git diff --quiet HEAD -- $FILES || { echo "STOP: file di render modificati a mano sul pod. Chiedere in chat."; exit 4; }
 for f in buildings land parks roads dem landmarks; do ls data_madrid_src/$f.*.gz >/dev/null 2>&1 || { echo "STOP: manca data_madrid_src/$f"; exit 4; }; done
 [ -s cities/madrid/orbit/long/schedule_long.json ] && [ -s cities/madrid/orbit/long/piano.json ] || { echo "STOP: mancano schedule o piano"; exit 4; }

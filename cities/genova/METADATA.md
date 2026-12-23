@@ -18,12 +18,12 @@ Which city should grow next? Tell me in the comments.
 CHAPTERS
 0:00 A village above a cove (500 BC)
 1:12 I · Rome and the long dark
-2:53 II · The Superb
-5:10 III · Doges, bankers, admirals
-6:53 IV · The walls on the ridges
-7:55 V · From Napoleon to Italy
-9:04 VI · Port of the world
-9:50 VII · Today
+2:47 II · The Superb
+5:16 III · Doges, bankers, admirals
+6:58 IV · The walls on the ridges
+7:57 V · From Napoleon to Italy
+9:06 VI · Port of the world
+9:51 VII · Today
 
 SOURCES AND LICENSES
 - Buildings, streets, parks: © OpenStreetMap contributors (ODbL).
@@ -46,9 +46,13 @@ Trova il tuo quartiere: quando compare? E cosa ho sbagliato di Genova? Nel centr
 Genova: una città stretta tra monti e mare | 2.500 anni in 3D
 Monti da una parte, mare dall'altra: guarda Genova crescere in quella striscia dal villaggio ligure sul colle di Castello a oggi. Lanterna, mura sui crinali, porto, pesto, jeans. Nessuna immagine generata da IA; è una ricostruzione approssimata.
 
+## Verifiche (23/12/2026)
+- OSM (Liguria pbf): posizioni di Lanterna, Palazzo San Giorgio, Forte Sperone (era 450 m a nord), Forte Diamante, Villa del Principe, Torre Piacentini (1940, 108 m), Matitone (1992, 108 m).
+- Web (fonti secondarie): Forte Diamante 1756-58, Villa del Principe 1529-33, Piazza Principe 1854/1860, primo podesta' Manegoldo 1191.
+
 ## Non verificato (controllare prima della pubblicazione)
-- Posizioni/forme stimate: Lanterna, Palazzo San Giorgio, Forti Sperone e Diamante, monumenti semplificati.
-- Date da memoria: Forte Diamante 1756-58, Villa del Principe 1529, Piazza Principe 1853-60, Torre Piacentini 1940, Matitone 1992, Via Cantore.
+- Forme dei monumenti semplificate, orientamenti stimati.
+- Via Cantore (data di apertura non trovata).
 - Popolazione prima del 1861 = stime grossolane (HUD le marca); 1951, 2011, 2025 non ricontrollati.
-- Moli, riempimenti (1885-1960), mura e quartieri: tracciati a mano; date dei riempimenti approssimate.
+- Vecchia linea di costa (tools/coast.py), date dei riempimenti, mura e quartieri: tracciati a mano.
 - Video Paper Cities su Genova non trovato con la ricerca web: nessun confronto diretto.

@@ -1,0 +1,55 @@
+[build] edifici 45956 (0s, 432 MB)
+[build] predecessori storici 5408 (0s, 440 MB)
+[build] rilievo sotto gli edifici: max 999 m (2s, 450 MB)
+[build] monumenti: 932 parti; tolti 20 edifici nelle impronte (7s, 454 MB)
+/home/user/city3d/build_render.py:76: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('city'); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new; b = N['Principled BSDF']
+[build] città in 1803 blocchi per anno, 583971 vertici (10s, 527 MB)
+/home/user/city3d/build_render.py:272: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('land_' + mode); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new; b = N['Principled BSDF']
+[build] terra in 1 blocchi (12s, 593 MB)
+[build] suolo urbano dalle impronte: 174204 triangoli in 154 decenni (125s, 1030 MB)
+/home/user/city3d/build_render.py:55: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']
+/home/user/city3d/build_render.py:262: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('laguna'); m.use_nodes = True; N = m.node_tree.nodes; L = m.node_tree.links.new; b = N['Principled BSDF']
+[build] terra a fasi 33 poligoni in 5 finestre (125s, 1030 MB)
+[build] strade 18728 (126s, 1062 MB)
+[build] ponti 1 (126s, 1062 MB)
+/home/user/city3d/build_render.py:851: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m_ = bpy.data.materials.new(name); m_.use_nodes = True; nt_ = m_.node_tree; N_ = nt_.nodes
+[build] incendi 5 (126s, 1062 MB)
+[build] boschi 0 celle in 0 blocchi (126s, 1062 MB)
+[build] isolati 15081 (132s, 1087 MB)
+[build] parchi 119 (132s, 1095 MB)
+[build] terra 15 poligoni (132s, 1095 MB)
+[build] monumenti costruiti: 932 parti (133s, 1096 MB)
+[build] rilievo applicato: 1413668 vertici, massimo 1213 m (155s, 1610 MB)
+[build] monumenti: parti staccate dalla scena: 776 (155s, 1610 MB)
+[build] monumenti uniti: 932 -> 354 oggetti (155s, 1610 MB)
+[build] alberi cotti: 906523 vertici (157s, 1669 MB)
+/home/user/city3d/build_render.py:1614: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True
+[build] navi: 46 istanze, 7 scartate (terra) ['sail#3 corsia cove: tocca la terra del 1900', 'cargo#1 corsia outer: tocca la terra del 1970', 'cargo#3 corsia outer: tocca la terra del 1970', 'cargo#5 corsia outer: tocca la terra del 2026', 'cruise#1 corsia outer: tocca la terra del 2000'] (162s, 1669 MB)
+[build] blocchi: 1803 città, 786 statici (162s, 1669 MB)
+[build] dati di costruzione liberati (163s, 1143 MB)
+[build] CPU (163s, 1143 MB)
+[build] denoiser nessuno (163s, 1143 MB)
+[build] render 1 -> 128 480x270 4 campioni (163s, 1143 MB)
+02:45.220  render           | Saved: '/home/user/city3d/cities/genova/qa/frames/0009.jpg'
+[build] fotogramma 9: 2.3s (anno -500)
+02:46.229  render           | Saved: '/home/user/city3d/cities/genova/qa/frames/0025.jpg'
+[build] fotogramma 25: 1.0s (anno -400)
+02:47.561  render           | Saved: '/home/user/city3d/cities/genova/qa/frames/0041.jpg'
+[build] fotogramma 41: 1.3s (anno 1800)
+02:48.842  render           | Saved: '/home/user/city3d/cities/genova/qa/frames/0057.jpg'
+[build] fotogramma 57: 1.3s (anno 1900)
+02:50.291  render           | Saved: '/home/user/city3d/cities/genova/qa/frames/0073.jpg'
+[build] fotogramma 73: 1.5s (anno 2026)
+02:51.889  render           | Saved: '/home/user/city3d/cities/genova/qa/frames/0089.jpg'
+[build] fotogramma 89: 1.6s (anno 1118)
+02:53.344  render           | Saved: '/home/user/city3d/cities/genova/qa/frames/0105.jpg'
+[build] fotogramma 105: 1.5s (anno 1160)
+02:54.766  render           | Saved: '/home/user/city3d/cities/genova/qa/frames/0121.jpg'
+[build] fotogramma 121: 1.4s (anno 1291)
+[build] FATTO 8 fotogrammi, 1.48s a fotogramma (174s, 1767 MB)
