@@ -9,7 +9,7 @@ H = os.path.dirname(os.path.abspath(__file__)); k = json.load(open(f'{H}/public/
 k['short'] = {'n': round(dur * 24), 'a': a, 'b': b}; k['text']['short_tag'] = head
 if name: k['text']['short_name'] = name
 E = k['city']['ERAS']
-if not any(e[0] == 1813 for e in E):  # kit_rotterdam: 'French era' 1795-1872 sbagliata dopo il 1813
+if slug == 'rotterdam' and not any(e[0] == 1813 for e in E):  # kit_rotterdam: 'French era' 1795-1872 sbagliata dopo il 1813
     E[:] = [[e[0], 'Batavian and French era', e[2]] if e[0] == 1795 else e for e in E]; E.insert(E.index(next(e for e in E if e[0] == 1795)) + 1, [1813, 'Kingdom of the Netherlands', '#8fa7bd'])
 k['files'] = dict(k['files']); json.dump(k, open(f'{H}/public/kit_{slug}_{tag}.json', 'w'), ensure_ascii=False, indent=1)
 print('ok', f'public/kit_{slug}_{tag}.json', 'SP =', round((dur - 1.5) / (b - a), 5))
