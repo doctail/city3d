@@ -1,14 +1,14 @@
 #!/bin/bash
 # Valencia LONG: render rado 660 s (cities/valencia/orbit/long/piano.json: 7.345 fotogrammi, niente notte). Il GO lo da' la chat.
 # Si ferma con "STOP:" o "ERRORE:" (exit diverso da 0) se GPU, commit, file o rilancio non vanno.
-PIN=9c37230
+PIN=9089970
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
 nvidia-smi --query-gpu=name --format=csv,noheader | grep -q A40 && [ "$CU" = "0" ] || { echo "STOP: serve A40 con cuInit = 0. Termina il pod e cambia regione/host."; exit 2; }
 echo "BANNER: $(git log -1 --oneline)"
 git merge-base --is-ancestor $PIN HEAD || { echo "STOP: manca il commit $PIN (codice vecchio o branch non unito)."; exit 3; }
-FILES="run.sh build_render.py kit tools city_valencia.json hist_valencia.py data_valencia_src cities/valencia/story.json cities/valencia/orbit/long cities/valencia/models schedule_valencia.json"
+FILES="run.sh build_render.py kit tools city_valencia.json hist_valencia.py data_valencia_src cities/valencia/story.json cities/valencia/orbit/long cities/valencia/models schedule_valencia.json :(exclude)kit/tests :(exclude)kit/view_gate.py :(exclude)kit/regia_kit.py :(exclude)kit/regia_check.py :(exclude)kit/REGIA_STORY_FIRST.md"
 git diff --quiet $PIN HEAD -- $FILES || { echo "STOP: i file di render sono cambiati dopo $PIN. Chiedere in chat."; exit 4; }
 git diff --quiet HEAD -- $FILES || { echo "STOP: file di render modificati a mano sul pod. Chiedere in chat."; exit 4; }
 for f in buildings land parks roads dem landmarks; do ls data_valencia_src/$f.*.gz >/dev/null 2>&1 || { echo "STOP: manca data_valencia_src/$f"; exit 4; }; done
