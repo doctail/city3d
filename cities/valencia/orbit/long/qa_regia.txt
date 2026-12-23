@@ -19,7 +19,7 @@
     zoom  581.2- 590.2 anno  2001.0 Oceanografic                       distanza   427 m, altezza 26 m
     zoom  596.6- 604.6 anno  2009.0 Cathedral                          distanza   263 m, altezza 55 m
 (f) 15 zoom, fuori centro: nessuno
-(g) scorrimento massimo fuori dagli zoom: 789 m/s = 0.90 distanze/s a t=570
+(g) scorrimento massimo fuori dagli zoom: 1059 m/s = 0.66 distanze/s a t=407
 (h) rotazione massima 22 gradi/s (giro normale 0,9)
 voci 74, zoom 15, durata 660.0 s, notte 627.5
 ESITO: VERDE

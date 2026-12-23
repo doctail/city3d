@@ -44,9 +44,9 @@ def card(title, **kw):
 DROP = [1238.0, 1923.3, 1262, 1356, 1381, 1392, 1441, 1483, 1518, 1865, 1909.38, 1986, 1995]
 R['soste'] = [s for s in R['soste'] if not any(abs(s['y0'] - y) < 0.01 for y in DROP)]
 # 2) soste rimaste: l'anno non va mai all'indietro (y1 = y0), il monumento cresce con le sue fasi (lm_year)
-sosta(1703, y1=1703, lm_y0=1703, lm_y1=1741, dur=9)   # Puerta de los Hierros
+sosta(1703, y1=1703, lm_y0=1736, lm_y1=1741, dur=9)   # Puerta de los Hierros
 sosta(1811.98, dur=5)
-sosta(1850, y1=1850, lm_y0=1850, lm_y1=1859, dur=9)
+sosta(1850, y1=1850, lm_y0=1855, lm_y1=1859, dur=9)
 sosta(1887, y1=1890.9, dur=6)
 sosta(1891, y1=1892)
 sosta(1906, y1=1906, lm_y0=1906, lm_y1=1917, dur=9)
@@ -180,16 +180,18 @@ for fn in ('schedule_valencia.json',):
     focus(hold(*win['The baroque Iron Gate (1703-41)'], [34.0, -10.0, 14.0], 125.0, -120.0, 49.0, -0.8), 5.5, 6.0)
     # Hemisferic fermo in quadro per tutta la sua scheda
     g_, d_, a_, e_ = at(win['Ciutat de les Arts i les Ciències'][0] + 4.5)
-    focus([k + [False] for k in hold(*win['Ciutat de les Arts i les Ciències'], g_, 265.0, -76.0, 25.0)], 3.0, 3.2)
+    a, b = win['Ciutat de les Arts i les Ciències']
+    focus([[a - 0.4, g_, 1600.0, -84.0, 36.0, False], [a + 1.5, g_, 265.0, -77.0, 25.0, False], [b, g_, 265.0, -73.0, 25.0, False]], 3.0, 3.2)
     # mare: prima citta' e Cabanyal insieme (camera da nord), poi il villaggio; mai solo campi
     cab = [*pr.L(39.4700, -0.3285), 15.0]; mid = [(cab[0] + 0.0) / 2, (cab[1] - 350.0) / 2, 15.0]
     a, b = win['The seaside towns join']
-    focus([[a - 0.3, mid, 6600.0, 90.0, 46.0], [a + 0.8, mid, 6600.0, 90.0, 46.0], [a + 4.3, cab, 1900.0, 80.0, 40.0], [b - 1.0, cab, 1800.0, 76.0, 40.0]], 3.0, 3.5)
+    c0 = win['A convent becomes the main square (1891)'][0]; sq = [*pr.L(39.4703, -0.3769), 10.0]
+    focus([[c0, sq, 1000.0, 68.0, 42.0], [a - 0.9, sq, 1000.0, 74.0, 42.0], [a + 1.4, mid, 6600.0, 90.0, 46.0], [a + 2.0, mid, 6600.0, 90.0, 46.0], [a + 4.4, cab, 1900.0, 80.0, 40.0], [b - 1.0, cab, 1800.0, 76.0, 40.0]], 2.0, 3.5)
     # piena tenuta ferma, poi Plan Sur piu' vicino, da sud: citta' dietro, canale in primo piano
     g_, d_, a_, e_ = at(win['The Turia floods'][0] + 2.0)
-    focus([k + [False] for k in hold(win['The Turia floods'][0] + 2.0, win['THE GREAT FLOOD (14 October 1957)'][1], g_, d_, a_, e_)], 2.0, 1.0)
-    gs = [*pr.L(39.4545, -0.3830), 10.0]   # a meta' fra centro e nuovo alveo: citta' in alto, canale in primo piano
-    focus(hold(win['The Plan Sur'][0], win['The river is moved'][1], gs, 5600.0, -102.0, 52.0, -0.5), 3.5, 3.5)
+    focus([k + [False] for k in hold(win['The Turia floods'][0] + 2.0, win['The Plan Sur'][1] - 1.5, g_, d_, a_, e_)], 2.0, 4.0)
+    gs = [*pr.L(39.4525, -0.3850), 10.0]   # a meta' fra centro e nuovo alveo: citta' in alto, canale in primo piano
+    focus(hold(win['PLAN SUR: THE RIVER IS MOVED (1964-69)'][0] + 0.8, win['The river is moved'][1], gs, 5900.0, -106.0, 53.0, -0.15), 6.0, 3.5)
     # primi 30 s: si parte vicini e di lato, la camera gira e si apre
     V = Pn - Gn; e = np.sin(np.clip(T / 30.0, 0, 1) * math.pi / 2); th = np.radians(42.0 * (1 - e)); k_ = 0.6 + 0.4 * e
     Pn = Gn + np.stack([V[:, 0] * np.cos(th) - V[:, 1] * np.sin(th), V[:, 0] * np.sin(th) + V[:, 1] * np.cos(th), V[:, 2]], 1) * k_[:, None]
@@ -205,6 +207,11 @@ for fn in ('schedule_valencia.json',):
     # il cantiere finisce al 45% della finestra: i fotogrammi centrali della sosta mostrano il monumento finito (22 dic: a meta' cantiere erano blocchi)
     s['lm_year'] = s['lm_year'] + [[a, b, m, y0, y1] for a, b, n, _p, _q in s['lm_year'] for z, m, y0, y1 in VICINI if z == n]
     s['lm_year'] = [[a, b, n, y0, round(y1 + 1.2 * (y1 - y0), 3)] for a, b, n, y0, y1 in s['lm_year']]
+    for r in s['lm_year']:   # la Porta di Ferro c'e' per tutta la sua scheda; l'arena cresce gia' da inizio zoom
+        for t0, t1, n in s['zoom_t']:
+            if r[2] == n and t0 <= r[0] <= t1:
+                if abs(t0 - win['The baroque Iron Gate (1703-41)'][0]) < 1: r[0], r[1], r[3], r[4] = t0, t1, 1741.5, 1741.6
+                elif n == 'Plaza de Toros': r[0], r[1] = t0, t1
     from kit import view_gate as VG   # dopo pan e rotazioni: la citta' resta in campo
     PTS = VG.points(DATA)
     if os.environ.get('PRELOCK'): json.dump(s, open(os.environ['PRELOCK'], 'w'))
