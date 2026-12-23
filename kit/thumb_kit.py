@@ -43,7 +43,7 @@ def compose(left, right, title, ly, ry, lbox, rbox, out, ts=118, lx=215, rx=1065
     txt((lx, 85), ly, ts, YELLOW, 10)
     txt((rx, 85), ry, ts, YELLOW, 10)
     txt((W // 2, 85), '›', 100, (255, 255, 255), 8)
-    size = 205 if len(title) <= 9 else int(205 * 9 / len(title))
+    size = 176 if len(title) <= 9 else int(176 * 9 / len(title))
     txt((W // 2, 615), title, size, (255, 255, 255), 14)
     im.filter(ImageFilter.UnsharpMask(1, 60, 2)).save(out, quality=95)
 
