@@ -22,7 +22,7 @@ CARD = {
  'A city on a great': (-400, -100, 1.0), 'The ships that': (-750, -100), '"It has not': (-90, 280), 'The skull over': (270, -60),
  '15,000 books': (-700, 650), 'The gardeners': (230, 1750), 'Cervantes': (-150, 350), 'Velázquez': (280, 700), 'Murillo': (250, -100),
  'Don Juan': (100, 100), 'A rich man': (-310, -190), 'Merchants from': (-200, -150), 'The Black Death': (0, 700), 'Kings on': (-60, -10), 'Yellow fever': (-100, 500), 'Two potters': 'Giralda', 'Figaro': (-60, -20), 'A poet': (-320, 1230), 'Carmen rolls': (170, -575),
- 'The April Fair': (480, -650), 'Football on': (-600, -1750), 'Cruzcampo': (2450, 190), 'The bullfighter': (-1000, 0), '"Long live': (940, -2500),
+ 'The April Fair': (480, -650), 'Football on': (-600, -1750), 'Cruzcampo': (2450, 190), 'The bullfighter': (-1000, 0), '"Long live': (0, -700),
  'The world comes': (-1100, 3200), 'Marmalade': (-100, 200), 'Seven out': (1850, -200), 'Earthquake': 'Giralda', "Peter's palace": 'Real Alcázar',
  'A Christian crown': (-20, 0), '"They will think': (-60, -20), 'The Inquisition': (-900, -150), 'Gateway to the Americas': (-350, -300),
  'Magellan': (-500, -550), 'A new top': (-12, 0), 'The lagoon': (-110, 1330), 'The Great Plague': (100, 800),
@@ -104,6 +104,7 @@ os.makedirs(OUT, exist_ok=True)
 r = RK.run(st, data_dir=DATA, out_dir=OUT, regia_dir='cities/sevilla/orbit', write=True, quiet=True)
 RM = json.load(open('cities/sevilla/models/real_models.json'))   # modelli Sketchfab CC BY (cities/sevilla/MODELLI_SKETCHFAB.md)
 s_ = json.load(open(f'{OUT}/schedule_sevilla.json')); s_['real_models'] = RM
+s_['lm_recap'] = True   # nel recap i monumenti rinascono con la citta'
 s_['duration_auto'] = True   # sfx_kit: playlist A>B>A (la musica e' piu' corta del video)
 # monumento visibile gia' durante l'avvicinamento (niente campo vuoto): la sua fase parte con lo zoom, da uno stato gia' riconoscibile
 for l in s_['lm_year']:

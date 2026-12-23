@@ -449,7 +449,7 @@ def add_bld(bm, col, vyear, vdie, b):
     # sulla posizione (non usa rnd): senza la chiave nulla cambia.
     RMX = ST.get('roof_mix'); patio_ = None; flat_ = False
     long_ = bool(RMX) and poly.length > 500 and poly.area / poly.length < 6   # nastro lungo e sottile = tratto di mura nel Catasto: color pietra, non casa
-    if long_: wc = srgb(RMX.get('wall_long', '#c9a06c')); rc = wc
+    if long_: wc = srgb(RMX.get('wall_long', '#c9a06c')); rc = wc; wa = 0.05   # niente finestre sulle mura
     if RMX and not long_ and not gl and not b.get('lm') and not b.get('ind'):
         cx_, cy_ = ring[0]; cell_ = float(RMX.get('cell', 90))
         cr_ = random.Random(int(cx_ // cell_) * 73856093 ^ int(cy_ // cell_) * 19349663)   # isolato
@@ -1743,7 +1743,7 @@ _LMY = sorted([(float(i_[0]), float(i_[1]), i_[2], float(i_[3]), float(i_[4])) f
 def _lm_year(nm, f):
     t_ = (f - 1) / FPS; y_ = YF[f]; last = None; first_ = None
     rc_ = ((SCHED or {}).get('end_plan') or {}).get('recap')
-    if rc_ and (SCHED or {}).get('lm_wait') and t_ >= rc_[0]: return y_   # opt-in (Madrid): nel recap e dopo, i monumenti rifanno gli anni con la citta' (prima a 860 c'erano gia' Palazzo e Almudena)
+    if rc_ and ((SCHED or {}).get('lm_wait') or (SCHED or {}).get('lm_recap')) and t_ >= rc_[0]: return y_   # opt-in (Madrid): nel recap e dopo, i monumenti rifanno gli anni con la citta' (prima a 860 c'erano gia' Palazzo e Almudena)
     for t0, t1, n_, a_, b_ in _LMY:
         if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
