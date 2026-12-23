@@ -1246,7 +1246,7 @@ if os.path.exists(f'{DATA}/floods.json'):
     _fl = json.load(open(f'{DATA}/floods.json')); _fm = wm.copy(); _fp = _fm.node_tree.nodes['Principled BSDF']
     if ST.get('flood_water'):
         for l_ in list(_fp.inputs['Base Color'].links): _fm.node_tree.links.remove(l_)
-        _fp.inputs['Base Color'].default_value = (*srgb(ST['flood_water']), 1); _fp.inputs['Roughness'].default_value = 0.25
+        _fp.inputs['Base Color'].default_value = (*srgb(ST['flood_water']), 1); _fp.inputs['Roughness'].default_value = ST.get('flood_rough', 0.25)
     for fl_ in _fl:
         pg_ = Polygon(fl_['r']).buffer(0); gx0_, gy0_, gx1_, gy1_ = pg_.bounds; cs_ = float(fl_.get('cs', 30.0)); nx_ = int((gx1_ - gx0_) / cs_) + 2; ny_ = int((gy1_ - gy0_) / cs_) + 2
         def zf_(i, j):

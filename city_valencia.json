@@ -130,6 +130,7 @@
   "smoke": "#3a3532",
   "smoke_alpha": 0.85,
   "flood_water": "#946d3c",
+  "flood_rough": 0.9,
   "water": "#0e4f63",
   "water2": "#1a6f82",
   "water_rough": 0.02,

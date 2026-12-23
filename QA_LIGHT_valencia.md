@@ -1,0 +1,24 @@
+# QA LIGHT valencia: un verdetto per foglio (OK oppure difetto con minutaggio)
+
+- 0:00-0:27 `out/qa_light_valencia/sheet_00.jpg` => difetto lieve: 0:00-0:27 inquadratura quasi immobile
+- 0:30-0:57 `out/qa_light_valencia/sheet_01.jpg` => OK
+- 1:00-1:27 `out/qa_light_valencia/sheet_02.jpg` => OK
+- 1:30-1:57 `out/qa_light_valencia/sheet_03.jpg` => OK
+- 2:00-2:27 `out/qa_light_valencia/sheet_04.jpg` => OK
+- 2:30-2:57 `out/qa_light_valencia/sheet_05.jpg` => OK
+- 3:00-3:27 `out/qa_light_valencia/sheet_06.jpg` => OK
+- 3:30-3:57 `out/qa_light_valencia/sheet_07.jpg` => OK
+- 4:00-4:27 `out/qa_light_valencia/sheet_08.jpg` => OK
+- 4:30-4:57 `out/qa_light_valencia/sheet_09.jpg` => difetto: 4:32-4:37 card Porta di Ferro, la porta non si distingue (inquadrato il Micalet)
+- 5:00-5:27 `out/qa_light_valencia/sheet_10.jpg` => OK
+- 5:30-5:57 `out/qa_light_valencia/sheet_11.jpg` => OK
+- 6:00-6:27 `out/qa_light_valencia/sheet_12.jpg` => OK
+- 6:30-6:57 `out/qa_light_valencia/sheet_13.jpg` => difetto: 6:45-6:47 trasferimento verso il mare quasi tutto campi (card a schermo)
+- 7:00-7:27 `out/qa_light_valencia/sheet_14.jpg` => OK
+- 7:30-7:57 `out/qa_light_valencia/sheet_15.jpg` => OK
+- 8:00-8:27 `out/qa_light_valencia/sheet_16.jpg` => OK
+- 8:30-8:57 `out/qa_light_valencia/sheet_17.jpg` => difetto lieve: 8:40-9:00 citta piccola e slavata (vista larga per il Plan Sur)
+- 9:00-9:27 `out/qa_light_valencia/sheet_18.jpg` => OK
+- 9:30-9:57 `out/qa_light_valencia/sheet_19.jpg` => difetto: 9:32 Hemisferic tagliato dal bordo, 9:37 solo vasche con la sua card
+- 10:00-10:27 `out/qa_light_valencia/sheet_20.jpg` => OK
+- 10:30-10:57 `out/qa_light_valencia/sheet_21.jpg` => OK

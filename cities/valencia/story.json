@@ -707,12 +707,6 @@
    "title": "Wikipedia, History of Valencia CF",
    "quote": "founded 18 March 1919; first president decided by a coin toss; Mestalla opened 20 May 1923, Valencia 1-0 Levante",
    "note": "letto il 22/12/2026 nel riassunto di ricerca web"
-  },
-  "S77": {
-   "url": "https://en.wikipedia.org/wiki/Tirant_lo_Blanch",
-   "title": "Wikipedia, Tirant lo Blanch",
-   "quote": "in Don Quixote chapter 6 the book is spared from burning by the priest",
-   "note": "letto il 22/12/2026 nel riassunto di ricerca web"
   }
  },
  "history": {
@@ -13515,8 +13509,7 @@
     "y": 1250,
     "title": "Orxata, from tiger nuts",
     "lines": [
-     "The tiger nut came to these fields with Al-Andalus.",
-     "Orxata is made from it, and the chufa of l'Horta Nord now has a protected origin."
+     "Orxata is made from tiger nuts, a crop that came to these fields with Al-Andalus."
     ],
     "hold_s": 5.5,
     "src": [
@@ -13531,7 +13524,7 @@
     "y": 1255,
     "title": "'That is gold, girl!'",
     "lines": [
-     "A girl offers the king a white drink. He calls it gold: 'això és or, xata!'",
+     "Legend: a girl offers the king a white drink and he calls it gold, 'això és or, xata!'",
      "A sweet story about the name orxata. Almost surely invented."
     ],
     "hold_s": 5.5,
@@ -13656,8 +13649,7 @@
     "y": 1409,
     "title": "A hospital for the mad",
     "lines": [
-     "Friar Jofré sees a man with a mental illness being beaten in the street.",
-     "He founds the Hospital dels Ignocents, often called the first of its kind in Europe."
+     "Friar Jofré sees a mentally ill man beaten in the street, and founds a hospital for them."
     ],
     "hold_s": 6.5,
     "src": [
@@ -13686,8 +13678,8 @@
     "y": 1437,
     "title": "The Holy Chalice",
     "lines": [
-     "King Alfonso the Magnanimous leaves a stone cup to the Cathedral.",
-     "Many believe it is the cup of the Last Supper: a matter of faith, not proof."
+     "King Alfonso leaves a cup to the Cathedral: many believe it is the one from the Last Supper.",
+     "A matter of faith, not proof."
     ],
     "hold_s": 6.5,
     "src": [
@@ -13747,13 +13739,11 @@
     "y": 1490,
     "title": "Tirant lo Blanch",
     "lines": [
-     "A tale of knights, love and war by Joanot Martorell comes off a Valencia press.",
-     "Cervantes later has a priest save it from the fire in Don Quixote."
+     "A tale of knights, love and war by Joanot Martorell comes off a Valencia press."
     ],
     "hold_s": 5.5,
     "src": [
-     "S66",
-     "S77"
+     "S66"
     ],
     "conf": "medium",
     "kind": "legend",
@@ -13763,8 +13753,7 @@
     "y": 1492,
     "title": "A Borgia pope",
     "lines": [
-     "Rodrigo Borgia, in charge of the Church of Valencia since 1458, becomes its first archbishop.",
-     "A few weeks later he is Pope Alexander VI."
+     "Rodrigo Borgia, Valencia's first archbishop, becomes Pope Alexander VI weeks later."
     ],
     "hold_s": 5.5,
     "src": [
@@ -13974,8 +13963,8 @@
     "y": 1856,
     "title": "Valencian oranges",
     "lines": [
-     "The first orange groves are recent: Carcaixent, south of here, about 1781.",
-     "By 1850 Valencian oranges are sailing from the city's port to Liverpool."
+     "By 1850 Valencian oranges are sailing from the city's port to Liverpool.",
+     "The first orange groves are recent: Carcaixent, south of here, about 1781."
     ],
     "hold_s": 5.5,
     "src": [
@@ -14062,8 +14051,8 @@
     "y": 1897,
     "title": "The seaside towns join",
     "lines": [
-     "Cabanyal was a fishing village of barraques: in 1796 a fire destroyed about ninety homes.",
-     "In 1897 El Grau, Cabanyal and Campanar join Valencia. The city now reaches the sea."
+     "Cabanyal, where fire razed some ninety barraques in 1796, joins Valencia with El Grau and Campanar.",
+     "The city now reaches the sea."
     ],
     "hold_s": 7.5,
     "src": [
@@ -14138,8 +14127,7 @@
     "y": 1924,
     "title": "Mestalla stadium (1923)",
     "lines": [
-     "On 20 May 1923 Mestalla opens with Valencia against Levante, the city rival.",
-     "Valencia wins 1-0."
+     "On 20 May 1923 Mestalla opens: Valencia beats city rival Levante 1-0."
     ],
     "hold_s": 5.5,
     "src": [
@@ -14366,7 +14354,7 @@
     "y": 2024.83,
     "title": "DANA, 29 October 2024",
     "lines": [
-     "Flash floods strike the towns south of the city. More than 230 people die in the province of Valencia.",
+     "Flash floods hit the towns south of the city: more than 230 people die in the province.",
      "We remember them."
     ],
     "hold_s": 8,
