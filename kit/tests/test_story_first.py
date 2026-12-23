@@ -29,6 +29,14 @@ def main():
     assert VG.check(sc, d) == [], VG.check(sc, d)
     assert RC.story_first_checks(S, sc) == [], RC.story_first_checks(S, sc)
 
+    a, b = sc['end_plan']['recap']
+    rk = [k for k in sc['cam'] if a <= k[0] <= b]
+    assert rk and all(k[1] == rk[0][1] and k[2] == rk[0][2] for k in rk), 'recap: camera ferma'
+    blind = json.loads(json.dumps(sc))
+    for c in blind['cam']:
+        if a <= c[0] <= b: c[1][0] += 8000; c[2][0] += 8000
+    assert VG.check(blind, d), 'il gate deve guardare anche il recap'
+
     lost = json.loads(json.dumps(sc))   # camera che guarda 8 km a fianco: il gate deve vederlo, lock deve correggerlo
     for c in lost['cam']:
         if 100 <= c[0] <= 130: c[1][0] += 8000; c[2][0] += 8000

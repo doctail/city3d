@@ -65,7 +65,7 @@ def _end(sched):
 
 
 def _recap(sched, t):
-    """Il recap finale e' un punto di vista fisso voluto (la citta' parte piccola): non si giudica e non si tocca."""
+    """lock() non tocca il recap: lo mette fix_recap(). Il gate invece lo giudica come il resto."""
     r = (sched.get('end_plan') or {}).get('recap')
     return bool(r) and r[0] - 0.5 <= t <= r[1] + 0.5
 
@@ -76,7 +76,6 @@ def series(sched, P, step=1.0):
     for t in ts:
         c = cam[min(int(np.searchsorted(ct, t)), len(cam) - 1)]
         yr = float(np.interp(t, Y[:, 0], Y[:, 1]))
-        if _recap(sched, t): cov.append(1.0); continue
         if t < PROLOGUE and not ((P[:, 2] <= yr) & (P[:, 3] > yr)).any(): cov.append(1.0); continue
         cov.append(coverage(P, yr, c[1], c[2], c[3] if len(c) > 3 else sched.get('lens', 35)))
     return ts, np.array(cov)
@@ -138,6 +137,33 @@ def lock(sched, P, thr=THR, step=0.5, rounds=3):
     if w_tot.any():
         sched['cam'] = [[round(float(ts[i]), 3), [round(float(x), 1) for x in pos[i]], [round(float(x), 1) for x in tgt[i]], mm[i]] for i in range(n)]
     return float((w_tot > 0.5).sum() * step)
+
+
+def fix_recap(sched, P, thr=THR, blend=3.0):
+    """Recap davvero da un punto fisso: centrato sul nucleo di partenza, il piu' largo possibile che lo tenga in campo.
+    La camera ci arriva nei `blend` s prima del recap e poi non si muove fino alla fine."""
+    rec = (sched.get('end_plan') or {}).get('recap')
+    if not rec: return
+    r0 = float(rec[0]); Y = np.array(sched['years'], float); old = sched['cam']; ct = np.array([c[0] for c in old])
+    y0 = float(np.interp(r0 + 0.1, Y[:, 0], Y[:, 1]))
+    q = P[(P[:, 2] <= y0) & (P[:, 3] > y0)]
+    if not len(q): return
+    c, _ = cluster(q)
+    last = old[min(int(np.searchsorted(ct, r0 - blend)), len(old) - 1)]
+    az = math.atan2(last[1][0] - last[2][0], last[1][1] - last[2][1]); el = math.radians(52); mm = last[3] if len(last) > 3 else 35
+    tg = [float(c[0]), float(c[1]), float(last[2][2])]
+    at = lambda d: [tg[0] + d * math.cos(el) * math.sin(az), tg[1] + d * math.cos(el) * math.cos(az), tg[2] + d * math.sin(el)]
+    cand = [(d, coverage(P, y0, at(d), tg, mm)) for d in np.geomspace(8000.0, 180.0, 40)]
+    d = next((d for d, v in cand if v >= thr * 1.5), max(cand, key=lambda x: x[1])[0])
+    pos = [round(float(v), 1) for v in at(d)]; tg = [round(v, 1) for v in tg]
+    out = [k for k in old if k[0] < r0 - blend]
+    for t in np.arange(max(0.0, r0 - blend), r0, 0.25):
+        u = (t - (r0 - blend)) / blend; u = u * u * (3 - 2 * u)
+        out.append([round(float(t), 3), [round(a + (b - a) * u, 1) for a, b in zip(last[1], pos)],
+                    [round(a + (b - a) * u, 1) for a, b in zip(last[2], tg)], mm])
+    out += [[round(float(t), 3), pos, tg, mm] for t in np.arange(r0, float(sched['duration']), 0.5)]
+    out.append([float(sched['duration']), pos, tg, mm])
+    sched['cam'] = out
 
 
 def main(argv):
