@@ -1202,6 +1202,8 @@ if CITY.get('vegetation'):
     if _VC.get('skip_water'):   # opt-in (Genova): niente alberi dove la terra nasce dopo il 1248 (mare prima dei riempimenti)
         for ph_ in _PH:
             if ph_['from'] > 1248: VY[_cxy(Polygon(ph_['r']).buffer(10), X, Y)] = 0
+    for cx_, cy_, cr_ in _VC.get('skip_circles', []):   # opt-in (Genova): radure (la punta della Lanterna e' roccia)
+        VY[_vn.hypot(X - cx_, Y - cy_) < cr_] = 0
     keep_ = VY > 1250; X, Y, SC, K, VY = X[keep_], Y[keep_], SC[keep_], K[keep_], VY[keep_]
     # tre forme di albero (tonda, pioppo stretto e alto, ombrello basso tipo pino/olivo), base della chioma a terra;
     # scala, rotazione e tono casuali per albero; la forma si sceglie per zona (rive: piu' pioppi; vega: piu' ombrelli)
@@ -1384,7 +1386,7 @@ if LM:
     for pt in _lp:
         o_, zb = _lmesh(pt)
         if pt.get('noshadow') or (pt['t'] == 'beam' and pt['w'] < 0.6 and pt['h'] < 0.6): o_.visible_shadow = False   # stralli e tiranti: le ombre lunghe col sole basso disegnavano triangoli neri sui campi
-        PARTS.append({'nm': pt.get('name'), 'obj': o_, 'z0': zb, 'zg': zb, 'b0': pt['y'], 'b1': pt['y'], 'd0': pt.get('d'), 'd1': pt.get('d')})
+        PARTS.append({'nm': pt.get('name'), 'obj': o_, 'z0': zb, 'zg': zb, 'gz': pt.get('gz'), 'b0': pt['y'], 'b1': pt['y'], 'd0': pt.get('d'), 'd1': pt.get('d')})
     log('monumenti costruiti:', len(PARTS), 'parti')
     if NIGHT and LM.get('lights'):   # lampadine di Tivoli: solo di notte
         _lc = [(1.0, 0.85, 0.55), (1.0, 0.25, 0.20), (0.35, 1.0, 0.45), (0.45, 0.65, 1.0)]
@@ -1452,7 +1454,7 @@ if dem_at:
         o_ = pt['obj']; me_ = o_.data; _done_me.add(me_.name); n_ = len(me_.vertices)
         if not n_: continue
         co_ = _np.empty(n_ * 3); me_.vertices.foreach_get('co', co_); co_ = co_.reshape(-1, 3)
-        dc_ = float(dem_at(co_[:, 0], co_[:, 1]).min()); pt['z0'] += dc_; o_.location.z += dc_
+        dc_ = float(dem_at(*pt['gz'])) if pt.get('gz') else float(dem_at(co_[:, 0], co_[:, 1]).min()); pt['z0'] += dc_   # gz (opt-in, Genova): tutte le parti del monumento alla stessa quota; o_.location.z += dc_
     for o_ in bpy.data.objects:
         # fuori: acqua, edifici (gia' alzati), modelli istanziati (albero: e' un prototipo all'origine, non un oggetto in scena)
         if o_.type != 'MESH' or o_.hide_render or o_.name.startswith('water') or o_.name.startswith('city_') or o_.data.name in _done_me: continue

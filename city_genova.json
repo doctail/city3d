@@ -245,6 +245,13 @@
    "#466030"
   ],
   "scale_mul": 1.25,
-  "skip_water": true
+  "skip_water": true,
+  "skip_circles": [
+   [
+    -2335,
+    -240,
+    260
+   ]
+  ]
  }
 }

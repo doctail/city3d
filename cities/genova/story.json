@@ -645,7 +645,14 @@
      "#466030"
     ],
     "scale_mul": 1.25,
-    "skip_water": true
+    "skip_water": true,
+    "skip_circles": [
+     [
+      -2335,
+      -240,
+      260
+     ]
+    ]
    }
   }
  },
@@ -7765,20 +7772,18 @@
  "landmarks": [
   {
    "name": "Cathedral of San Lorenzo",
-   "kind": "cathedral",
+   "kind": "genova_sanlorenzo",
    "at": [
     44.4076,
     8.93163
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "l": 68,
-    "w": 30,
-    "nave_h": 24,
-    "aisle_h": 15,
-    "facade_towers": 1,
-    "c": "limestone",
-    "ang": 35
+    "l": 105,
+    "w": 50,
+    "nave_h": 36,
+    "tower_h": 66,
+    "ang": -25
    },
    "phases": [
     {
@@ -7791,7 +7796,7 @@
     "S7"
    ],
    "conf": "high",
-   "note": "Shape simplified; size and orientation estimated [not verified]."
+   "note": "Shape stylised; size exaggerated (about 1.5-2x) to read from the high camera. Orientation approximate [not verified]."
   },
   {
    "name": "Porta Soprana",
@@ -7867,12 +7872,74 @@
     "w": 16,
     "h": 80,
     "rock": 46,
-    "c": "limestone"
+    "c": "limestone",
+    "apron": [
+     [
+      141,
+      178
+     ],
+     [
+      105,
+      127
+     ],
+     [
+      137,
+      19
+     ],
+     [
+      96,
+      12
+     ],
+     [
+      58,
+      -14
+     ],
+     [
+      44,
+      -86
+     ],
+     [
+      -42,
+      -113
+     ],
+     [
+      -98,
+      -54
+     ],
+     [
+      -120,
+      22
+     ],
+     [
+      -150,
+      49
+     ],
+     [
+      -84,
+      167
+     ],
+     [
+      -89,
+      209
+     ],
+     [
+      -22,
+      226
+     ],
+     [
+      44,
+      223
+     ],
+     [
+      107,
+      200
+     ]
+    ]
    },
    "phases": [
     {
-     "y": 1127.9,
-     "y1": 1129
+     "y": 1126.8,
+     "y1": 1128.0
     }
    ],
    "label": true,
@@ -7884,23 +7951,23 @@
   },
   {
    "name": "Commenda di San Giovanni di Pre",
-   "kind": "church",
+   "kind": "genova_commenda",
    "at": [
     44.41578,
     8.92204
    ],
    "footprint": "none",
    "params": {
-    "l": 50,
-    "w": 20,
-    "tower_h": 38,
-    "c": "stone",
-    "ang": -35
+    "l": 80,
+    "w": 38,
+    "h": 25,
+    "tower_h": 56,
+    "ang": 0
    },
    "phases": [
     {
-     "y": 1180,
-     "y1": 1182
+     "y": 1178.5,
+     "y1": 1179.9
     }
    ],
    "label": true,
@@ -7908,7 +7975,7 @@
     "S10"
    ],
    "conf": "medium",
-   "note": "Shape simplified; size and orientation estimated [not verified]."
+   "note": "Shape stylised; size exaggerated (about 1.5-2x) to read from the high camera. Orientation approximate [not verified]."
   },
   {
    "name": "Palazzo San Giorgio",
@@ -7997,20 +8064,16 @@
   },
   {
    "name": "Santa Maria Assunta di Carignano",
-   "kind": "church_dome",
+   "kind": "genova_carignano",
    "at": [
     44.40207,
     8.93497
    ],
    "footprint": "none",
    "params": {
-    "size": 50,
-    "base_h": 22,
-    "drum_r": 10,
-    "drum_h": 14,
-    "dome_hz": 13,
-    "c": "plaster",
-    "ang": 35
+    "size": 80,
+    "base_h": 26,
+    "ang": 10
    },
    "phases": [
     {
@@ -8023,26 +8086,27 @@
     "S29"
    ],
    "conf": "high",
-   "note": "Shape simplified; size and orientation estimated [not verified]."
+   "note": "Shape stylised; size exaggerated (about 1.5-2x) to read from the high camera. Orientation approximate [not verified]."
   },
   {
    "name": "Forte Sperone",
-   "kind": "castle",
+   "kind": "genova_fort",
    "at": [
     44.43993,
     8.92781
    ],
    "footprint": "none",
    "params": {
-    "l": 190,
-    "w": 110,
-    "h": 30,
-    "ang": 60
+    "shape": "wedge",
+    "l": 270,
+    "w": 170,
+    "h": 36,
+    "ang": 90
    },
    "phases": [
     {
-     "y": 1630,
-     "y1": 1633
+     "y": 1628,
+     "y1": 1632.8
     }
    ],
    "label": true,
@@ -8050,26 +8114,27 @@
     "S2"
    ],
    "conf": "low",
-   "note": "Position from OSM. Shape simplified; size and orientation estimated [not verified]. Size exaggerated (about 2x) to read from the high camera."
+   "note": "Shape stylised; size exaggerated (about 1.5-2x) to read from the high camera. Orientation approximate [not verified]."
   },
   {
    "name": "Forte Diamante",
-   "kind": "castle",
+   "kind": "genova_fort",
    "at": [
     44.46124,
     8.93956
    ],
    "footprint": "none",
    "params": {
-    "l": 110,
-    "w": 110,
-    "h": 26,
+    "shape": "star",
+    "l": 220,
+    "w": 220,
+    "h": 36,
     "ang": 20
    },
    "phases": [
     {
-     "y": 1756,
-     "y1": 1758
+     "y": 1755,
+     "y1": 1756.9
     }
    ],
    "label": true,
@@ -8077,28 +8142,26 @@
     "S2"
    ],
    "conf": "medium",
-   "note": "Position from OSM; dates 1756-58 checked (web). Shape simplified. Size exaggerated (about 2x) to read from the high camera."
+   "note": "Shape stylised; size exaggerated (about 1.5-2x) to read from the high camera. Orientation approximate [not verified]."
   },
   {
    "name": "Teatro Carlo Felice",
-   "kind": "generic_footprint",
+   "kind": "genova_opera",
    "at": [
     44.40813,
     8.93484
    ],
    "footprint": "none",
    "params": {
-    "l": 65,
-    "w": 42,
-    "h": 24,
-    "roof": "gable",
-    "c": "plaster",
-    "ang": -55
+    "l": 90,
+    "w": 56,
+    "h": 26,
+    "ang": 90
    },
    "phases": [
     {
      "y": 1826,
-     "y1": 1828
+     "y1": 1827.9
     }
    ],
    "label": true,
@@ -8106,7 +8169,7 @@
     "S21"
    ],
    "conf": "high",
-   "note": "Shape simplified; size and orientation estimated [not verified]."
+   "note": "Shape stylised; size exaggerated (about 1.5-2x) to read from the high camera. Orientation approximate [not verified]."
   },
   {
    "name": "Staglieno Cemetery",
@@ -8346,8 +8409,8 @@
     ],
     "conf": "medium",
     "weight": "max",
-    "lm_y0": 1629.95,
-    "lm_y1": 1634.91
+    "lm_y0": 1640,
+    "lm_y1": 1640
    },
    {
     "y0": 1757,
@@ -8362,8 +8425,8 @@
     ],
     "conf": "low",
     "weight": 4,
-    "lm_y0": 1755.95,
-    "lm_y1": 1759.31
+    "lm_y0": 1760,
+    "lm_y1": 1760
    },
    {
     "y0": 1830,
@@ -8506,17 +8569,36 @@
       -1500,
       0
      ],
-     "tg_pow": 4
+     "tg_pow": 4,
+     "tg_pow_out": 0.6,
+     "tail": 0.8,
+     "blend_out": 2.0
     },
     {
      "target": "Commenda di San Giovanni di Pre",
      "titles": [
       "A hostel for pilgrims"
      ],
-     "d": 330,
-     "h": 105,
-     "sweep": 60,
-     "lift": 700
+     "cam": [
+      -1159,
+      1098,
+      166
+     ],
+     "look": [
+      -928,
+      947
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 35,
+     "blend": 2.5,
+     "lift": 400,
+     "pivot": [
+      -929,
+      948
+     ]
     },
     {
      "target": "Lanterna",
@@ -8533,22 +8615,34 @@
       0
      ],
      "blend": 4,
-     "tg_pow": 4
+     "tg_pow": 4,
+     "tg_pow_out": 8
     },
     {
      "target": "Cathedral of San Lorenzo",
      "titles": [
       "A shell in the cathedral"
      ],
-     "d": 240,
-     "h": 310,
-     "city": [
-      -235,
-      62
+     "cam": [
+      -470,
+      126,
+      247
      ],
-     "sweep": 60,
-     "deg_s": 0,
-     "blend": 3.0
+     "look": [
+      -200,
+      70
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 40,
+     "blend": 3.0,
+     "lift": 0,
+     "pivot": [
+      -220,
+      76
+     ]
     },
     {
      "target": "Porta Soprana",
@@ -8558,7 +8652,9 @@
      "d": 150,
      "h": 95,
      "sweep": 70,
-     "blend": 3.0
+     "blend": 3.0,
+     "tail": -5.0,
+     "blend_out": 4.0
     },
     {
      "target": "Forte Sperone",
@@ -8567,16 +8663,25 @@
       "The New Walls on the ridges (1626-1639)"
      ],
      "cam": [
-      700,
-      -4200,
-      3400
+      -822,
+      4318,
+      909
      ],
      "look": [
-      -500,
-      700
+      31,
+      2465
      ],
-     "sweep": 35,
-     "blend": 4.0
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 30,
+     "blend": 4.0,
+     "lift": 600,
+     "pivot": [
+      -492,
+      3618
+     ]
     },
     {
      "target": "Forte Diamante",
@@ -8584,16 +8689,25 @@
       "Forte Diamante guards the ridge (1750s)"
      ],
      "cam": [
-      800,
-      -6500,
-      5200
+      692,
+      6585,
+      1092
      ],
      "look": [
-      -300,
-      1500
+      -141,
+      4419
      ],
-     "sweep": 25,
-     "blend": 4.0
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 30,
+     "blend": 4.5,
+     "lift": 600,
+     "pivot": [
+      442,
+      5985
+     ]
     },
     {
      "target": "Aquarium of Genoa",
@@ -8610,9 +8724,63 @@
      ],
      "blend": 3.0,
      "lift": 500
+    },
+    {
+     "target": "Santa Maria Assunta di Carignano",
+     "titles": [
+      "Santa Maria di Carignano (1552-1603)"
+     ],
+     "cam": [
+      -222,
+      -656,
+      270
+     ],
+     "look": [
+      144,
+      -530
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 50,
+     "blend": 3.0,
+     "lift": 300,
+     "pivot": [
+      68,
+      -556
+     ]
+    },
+    {
+     "target": "Teatro Carlo Felice",
+     "titles": [
+      "The Carlo Felice opens",
+      "Teatro Carlo Felice (1828)"
+     ],
+     "cam": [
+      -23,
+      -166,
+      193
+     ],
+     "look": [
+      76,
+      98
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 50,
+     "blend": 3.0,
+     "lift": 300,
+     "pivot": [
+      67,
+      74
+     ]
     }
    ]
-  }
+  },
+  "lm_recap": true
  },
  "montaggio": {
   "style": "mattia",
@@ -8933,8 +9101,8 @@
     "conf": "low",
     "target": "Lanterna",
     "shot": "medium",
-    "lm_y0": 1127.85,
-    "lm_y1": 1129.77
+    "lm_y0": 1128.5,
+    "lm_y1": 1128.5
    },
    {
     "y": 1155,
@@ -9098,8 +9266,8 @@
     "kind": "tradition",
     "target": "Palazzo San Giorgio",
     "shot": "medium",
-    "lm_y0": 1259.95,
-    "lm_y1": 1263.31
+    "lm_y0": 1262.5,
+    "lm_y1": 1262.5
    },
    {
     "y": 1451,
@@ -9310,8 +9478,8 @@
     "kind": "tradition",
     "target": "Teatro Carlo Felice",
     "shot": "medium",
-    "lm_y0": 1825.95,
-    "lm_y1": 1829.31
+    "lm_y0": 1830,
+    "lm_y1": 1830
    },
    {
     "y": 1847,
@@ -9481,8 +9649,8 @@
     "target": "Aquarium of Genoa",
     "shot": "medium",
     "chapter": "Today",
-    "lm_y0": 1990.95,
-    "lm_y1": 1992.71
+    "lm_y0": 1992.5,
+    "lm_y1": 1992.5
    },
    {
     "y": 2007,

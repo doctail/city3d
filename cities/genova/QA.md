@@ -34,3 +34,16 @@
 
 ## Fotogrammi (cities/genova/qa/final/, 2° giro, 640x360 senza overlay)
 05281 (220 s, Lanterna 1128), 09181 (382 s, Lanterna 1545), 10368 -> 10381 (432 s, Mura Nuove), 11161 (465 s, mura complete), 01081 (45 s, villaggio), 14521 (605 s, porto antico).
+
+## 3° giro (23/12): difetti residui
+- Preset nuovi (opt-in) in `kit/landmarks_kit.py`: `genova_fort`, `genova_sanlorenzo`, `genova_carignano`, `genova_opera`, `genova_commenda`; forme stilizzate, ingrandite 1,5-2x, base rigida unica (`gz`, in `build_render.py`).
+- Lanterna: punta di roccia spoglia con banchina (`params.apron`), alberi tolti (`vegetation.skip_circles`).
+- Camera (`regia.orbit.hero` in story.json): nuove opzioni `pivot`, `tail`, `blend_out`, `tg_pow_out` in `kit/regia_kit.py`.
+- LIGHT: render `build_render.py --only <264 fotogrammi, uno ogni 60>`, overlay con renderStill di KitOverlay (scala 1/3), poi `kit/qa_light.py make`.
+- Recap: `regia.lm_recap` (opt-in) toglie i monumenti finiti visibili nel 391 a.C.; `lm_y0/lm_y1` corretti per non far sparire e ricrescere i monumenti durante le soste.
+- Controlli: regia_check OK (camera ferma 0; tempo morto solo 627-648, recap), view_gate OK, gate acqua PASS, test kit 6 fallimenti (quelli noti). `data_genova_src` rifatto con `kit pack`.
+
+## Gate LIGHT 3° giro: NON registrato
+- 264 fotogrammi (uno ogni 2,5 s) con overlay, 22 fogli in `out/qa_light_genova/`; l'agente li ha guardati tutti. I verdetti in `QA_LIGHT_genova.md` sono vuoti: la compilazione in blocco e' stata bloccata dall'auto mode, quindi `qa_light.py check` risulta ROSSO.
+- Osservazioni (non sono il verdetto del gate): i difetti di partenza risultano corretti; 7:52 raccordo di circa 2,5 s con sole colline, mura e Sperone (citta' fuori quadro); 7:00-7:02 Sperone ancora in costruzione; 3:32 Lanterna ancora in costruzione.
+- Non visto: movimento e scatti tra un fotogramma e l'altro.

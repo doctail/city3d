@@ -245,7 +245,7 @@ class Ctx:
 # ================================================================== PRESET
 PRESETS = {}
 # preset in pietra: senza finestre "da ufficio" (a=0.05) salvo params.windows; palazzi/chiese a cupola/edifici dal 1800 con finestre
-STONE_KINDS = {'lanterna_genova', 'tower_square', 'tower', 'tower_round', 'bell_tower', 'campanile', 'cathedral', 'church', 'gate_towers', 'gate',
+STONE_KINDS = {'lanterna_genova', 'genova_sanlorenzo', 'genova_carignano', 'genova_opera', 'genova_commenda', 'genova_fort', 'tower_square', 'tower', 'tower_round', 'bell_tower', 'campanile', 'cathedral', 'church', 'gate_towers', 'gate',
                'castle', 'wall_segment', 'walls', 'bridge_arches', 'bridge'}
 STONE_BEFORE = {'theatre': 1800, 'theater': 1800, 'roman_theatre': 1800, 'palace_courtyard': 1800, 'palace': 1800, 'church_dome': 1800, 'central_church': 1800, 'bullring': 1800,
                 'arena': 1800, 'amphitheatre': 1800, 'generic_footprint': 1800, 'footprint': 1800, 'building': 1800}
@@ -397,6 +397,18 @@ def lanterna_genova(ctx):
     """Lanterna di Genova: scoglio irregolare, casa del guardiano, due fusti quadrati con terrazze merlate e lanterna a cupola."""
     B, F = Builder(ctx), ctx.F
     x, y = F.cx, F.cy; h = float(ctx.g('h', 77.0)); w = float(ctx.g('w', 16.0)); c = ctx.g('c', 'limestone'); rk = float(ctx.g('rock', 46.0))
+    apron = ctx.g('apron', None)   # opt-in: punta di roccia spoglia [[dx,dy] m dal faro] con banchina sul bordo
+    if apron:
+        pg = Polygon([(x + p[0], y + p[1]) for p in apron]).buffer(0)
+        B.prism(pg, -4.0, 3.0, '#e6dcc3', A_STONE, 0.0, 'found', simp=0)   # banchina
+        B.prism(pg.buffer(-14.0, join_style=2), 2.0, 11.0, '#a9a49a', A_STONE, 0.02, 'found', simp=0)   # scoglio spoglio
+        B.prism(pg.buffer(-48.0, join_style=2), 10.0, 14.0, '#c6c0b2', A_STONE, 0.04, 'found', simp=0)
+        import random as _rnd
+        r_ = _rnd.Random(3); n_ = 0; bx0, by0, bx1, by1 = pg.bounds
+        while n_ < 45:
+            px, py, rr = r_.uniform(bx0, bx1), r_.uniform(by0, by1), r_.uniform(4, 11)
+            if not pg.buffer(-14).contains(Point(px, py)) or math.hypot(px - x, py - y) < rk * 1.1: continue
+            B.cone(px, py, rr, rr * 0.3, 8.0, 10.0 + rr * r_.uniform(0.6, 1.2), r_.choice(('#8d8a83', '#a19d94', '#77746e')), A_STONE, 0.05, 'found', seg=6); n_ += 1
     z = 0.0
     for i, (k, dz, cc) in enumerate(((1.0, 4.0, '#a8987c'), (0.74, 4.0, '#bba98a'), (0.52, 3.0, '#cbbd9e'))):   # scoglio a gradoni
         ring = [F.at(rk * k * (1 + 0.28 * math.sin(3 * a + i) + 0.14 * math.sin(7 * a + 2 * i)) * math.cos(a),
@@ -420,6 +432,147 @@ def lanterna_genova(ctx):
     B.cyl(wx, wy, r + 0.8, z2 + 10.0, z2 + 11.0, 'iron', A_STONE, 0.9, 'lantern', seg=10)
     B.dome(wx, wy, r, z2 + 11.0, r * 1.1, col('iron'), f=0.94)
     B.cone(wx, wy, 0.5, 0.1, z2 + 11.0 + r, z2 + 17.0 + r, 'iron', f=0.97, g='lantern', seg=6)
+    return B
+
+
+# ------------------------------------------------------------------ Genova (opt-in: solo con questi kind)
+def _striped(B, q, z0, z1, f, g, step=3.2, c1='#f2eee2', c2='#33343a'):
+    """Muro a fasce bianche e nere (marmo e ardesia)."""
+    z, i = z0, 0
+    while z < z1 - 0.05:
+        B.prism(q, z, min(z + step, z1), c1 if i % 2 == 0 else c2, A_STONE, f, g, simp=0); z += step; i += 1
+
+
+def _piazza(B, F, s0, s1, t0, t1, c='#e9dfc4'):
+    B.prism(F.rect(s0, s1, t0, t1), -3.0, 0.8, c, A_STONE, 0.0, 'found', simp=0)
+
+
+@preset('genova_sanlorenzo')
+def genova_sanlorenzo(ctx):
+    """San Lorenzo: facciata a fasce (verso -u), una torre con cupolino, navata a tetto rosso, piazza chiara."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(95.0, 44.0); h = float(ctx.g('nave_h', 34.0)); x0, x1 = -L / 2, L / 2
+    _piazza(B, F, x0 - 55, x1 + 14, -W / 2 - 18, W / 2 + 18)
+    for t0, t1 in ((-W / 2, -W * 0.24), (W * 0.24, W / 2)):   # navate laterali
+        _striped(B, F.rect(x0 + 4, x1 - 8, t0, t1), 0, h * 0.6, 0.15, 'body')
+        B.prism(F.rect(x0 + 4, x1 - 8, t0, t1), h * 0.6, h * 0.6 + 1.5, 'stone', A_STONE, 0.3, 'roof', simp=0)
+    _striped(B, F.rect(x0 + 4, x1 - 8, -W * 0.24, W * 0.24), 0, h, 0.35, 'body')
+    B.gable(F, x0 + 4, x1 - 8, -W * 0.24, W * 0.24, h, W * 0.16, '#f2eee2', col('red'), 0.45)
+    B.cyl(*F.at(x1 - 8, 0), W * 0.24, 0, h * 0.8, '#f2eee2', A_STONE, 0.4, 'body', seg=16)
+    _striped(B, F.rect(x0, x0 + 6, -W / 2, W / 2), 0, h * 0.72, 0.6, 'facade', step=2.8)   # facciata
+    _striped(B, F.rect(x0, x0 + 6, -W * 0.27, W * 0.27), h * 0.72, h * 1.12, 0.65, 'facade', step=2.8)
+    B.gable(F, x0, x0 + 6, -W * 0.27, W * 0.27, h * 1.12, W * 0.15, '#f2eee2', '#f2eee2', 0.7)
+    for t, r in ((0.0, 4.6), (-W * 0.34, 2.8), (W * 0.34, 2.8)):   # portali
+        B.prism(F.rect(x0 - 0.8, x0 + 0.2, t - r, t + r), 0, r * 2.6, '#1d1a18', A_STONE, 0.75, 'facade', simp=0)
+    B.prism(F.rect(x0 - 0.9, x0, -4.5, 4.5), h * 0.72, h * 0.72 + 9, '#2a2c38', A_STONE, 0.75, 'facade', simp=0)   # rosone
+    th = float(ctx.g('tower_h', 62.0)); tt = W * 0.34
+    q = F.rect(x0, x0 + 14, tt - 2, tt + 12)
+    _striped(B, q, 0, th, 0.55, 'tower', step=4.0, c2='#8d8a80')
+    B.prism(q.buffer(1.0, join_style=2), th, th + 2, 'stone', A_STONE, 0.8, 'tower', simp=0)
+    cx, cy = F.at(x0 + 7, tt + 5)
+    B.cyl(cx, cy, 5.0, th + 2, th + 9, '#f2eee2', A_WIN, 0.85, 'tower', seg=8); B.dome(cx, cy, 5.2, th + 9, 6.5, '#6f7f86', f=0.92, g='dome')
+    return B
+
+
+@preset('genova_carignano')
+def genova_carignano(ctx):
+    """Santa Maria di Carignano: croce greca bianca, grande cupola, quattro cupolette, due campanili in facciata (verso -u)."""
+    B, F = Builder(ctx), ctx.F
+    w = float(ctx.g('size', 74.0)); bh = float(ctx.g('base_h', 26.0)); c = '#f4efe2'; dc = '#5f7884'; h2 = w / 2
+    _piazza(B, F, -h2 - 45, h2 + 16, -h2 - 16, h2 + 16)
+    B.prism(F.rect(-h2, h2, -h2, h2), 0.8, bh * 0.75, c, A_WIN, 0.15, 'body', top='#b9b4a8', simp=0)
+    for q, al in ((F.rect(-h2, h2, -w * 0.2, w * 0.2), 'u'), (F.rect(-w * 0.2, w * 0.2, -h2, h2), 'v')):
+        B.prism(q, bh * 0.75, bh, c, A_WIN, 0.3, 'body', simp=0)
+    B.gable(F, -h2, h2, -w * 0.2, w * 0.2, bh, w * 0.09, c, col('red'), 0.4)
+    B.gable(F, -w * 0.2, w * 0.2, -h2, h2, bh, w * 0.09, c, col('red'), 0.42, along='v')
+    x, y = F.cx, F.cy; rd = w * 0.2
+    B.cyl(x, y, rd, bh, bh + 22, c, A_WIN, 0.55, 'drum', seg=20); openings_ring(B, x, y, rd + 0.1, bh + 9, bh + 18, 0.57, 'drum', n=10, ow=rd * 0.22)
+    B.cyl(x, y, rd + 1.2, bh + 22, bh + 24, c, A_STONE, 0.6, 'drum', seg=20)
+    B.dome(x, y, rd, bh + 24, rd * 1.2, dc, f=0.72, g='dome'); zt = bh + 24 + rd * 1.2
+    B.cyl(x, y, rd * 0.22, zt - 0.6, zt + 8, c, A_WIN, 0.84, 'lantern', seg=8); B.dome(x, y, rd * 0.27, zt + 8, 5, dc, f=0.88, g='lantern')
+    for s in (-0.3, 0.3):
+        for t in (-0.3, 0.3):
+            px, py = F.at(s * w, t * w)
+            B.cyl(px, py, w * 0.075, bh * 0.75, bh + 7, c, A_WIN, 0.6, 'drum', seg=10); B.dome(px, py, w * 0.08, bh + 7, w * 0.09, dc, f=0.75, g='dome')
+    for t in (-h2 + 6, h2 - 6):   # campanili gemelli
+        q = F.rect(-h2 - 2, -h2 + 11, t - 6.5, t + 6.5)
+        B.prism(q, 0.8, bh + 24, c, A_WIN, 0.5, 'tower', simp=0)
+        openings(B, F, -h2 + 4.5, t, 13, bh + 13, bh + 20, 0.6, 'tower', n=1, ow=4)
+        B.prism(q.buffer(1.0, join_style=2), bh + 24, bh + 26, c, A_STONE, 0.7, 'tower', simp=0)
+        px, py = F.at(-h2 + 4.5, t); B.dome(px, py, 6.0, bh + 26, 10, dc, f=0.9, g='dome')
+    B.prism(F.rect(-h2 - 1.5, -h2 + 0.5, -5, 5), 0.8, 14, '#2b2620', A_STONE, 0.8, 'facade', simp=0)
+    return B
+
+
+@preset('genova_opera')
+def genova_opera(ctx):
+    """Carlo Felice del 1828: pronao di colonne con frontone (verso -u), corpo color ocra, tetto d'ardesia alto."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(84.0, 52.0); h = float(ctx.g('h', 25.0)); x0, x1 = -L / 2, L / 2; wc = '#e8c27c'; st = '#f6f1e4'; sl = '#4d5661'
+    _piazza(B, F, x0 - 48, x1 + 8, -W / 2 - 12, W / 2 + 12)
+    B.prism(F.rect(x0 + 13, x1, -W / 2, W / 2), 0.8, h, wc, A_WIN, 0.15, 'body', simp=0)
+    B.prism(F.rect(x0 + 12, x1 + 1, -W / 2 - 1, W / 2 + 1), h, h + 2.2, st, A_STONE, 0.35, 'body', simp=0)
+    B.gable(F, x0 + 16, x1 - 2, -W / 2 + 3, W / 2 - 3, h + 2.2, 9, wc, sl, 0.45)
+    B.prism(F.rect(x1 - 30, x1 - 8, -W * 0.36, W * 0.36), h, h + 15, wc, A_WIN, 0.5, 'body', top=sl, simp=0)   # torre scenica
+    B.gable(F, x1 - 30, x1 - 8, -W * 0.36, W * 0.36, h + 15, 6, wc, sl, 0.9)
+    B.prism(F.rect(x0 - 3, x0 + 13, -W * 0.4, W * 0.4), 0.8, 3.0, st, A_STONE, 0.55, 'facade', simp=0)
+    for i in range(6):   # colonne doriche
+        px, py = F.at(x0, -W * 0.34 + i * W * 0.68 / 5)
+        B.cyl(px, py, 2.1, 3.0, h - 4, st, A_STONE, 0.65, 'facade', seg=10)
+    B.prism(F.rect(x0 + 11, x0 + 13, -W * 0.36, W * 0.36), 3.0, h - 4, '#5a4636', A_STONE, 0.6, 'facade', simp=0)
+    B.prism(F.rect(x0 - 3, x0 + 14, -W * 0.4, W * 0.4), h - 4, h, st, A_STONE, 0.75, 'facade', simp=0)
+    B.gable(F, x0 - 3, x0 + 14, -W * 0.4, W * 0.4, h, 10, st, st, 0.85)
+    return B
+
+
+@preset('genova_commenda')
+def genova_commenda(ctx):
+    """Commenda di Pre: ospizio di pietra a tre ordini di logge e chiesa romanica con campanile a guglia."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(72.0, 34.0); h = float(ctx.g('h', 24.0)); c = '#d9c39a'; rc = col('red'); x0, x1 = -L / 2, L / 2
+    _piazza(B, F, x0 - 10, x1 + 24, -W / 2 - 22, W / 2 + 10)
+    B.prism(F.rect(x0, x1, -W / 2 + 8, W / 2), 0.8, h, c, A_STONE, 0.15, 'body', simp=0)
+    B.gable(F, x0, x1, -W / 2 + 8, W / 2, h, 9, c, rc, 0.4)
+    for k in range(3):   # logge: archi scuri fra pilastri chiari
+        z = 1.5 + k * 7.0
+        B.prism(F.rect(x0 + 2, x1 - 2, -W / 2 + 6.8, -W / 2 + 8), z, z + 5.0, '#3b2a1e', A_STONE, 0.42 + 0.1 * k, 'facade', simp=0)
+        for i in range(8):
+            s = x0 + 2 + i * (L - 4) / 7
+            B.prism(F.rect(s - 1.1, s + 1.1, -W / 2 + 5.6, -W / 2 + 8), z, z + 5.0, c, A_STONE, 0.44 + 0.1 * k, 'facade', simp=0)
+        B.prism(F.rect(x0, x1, -W / 2 + 5.4, -W / 2 + 8), z + 5.0, z + 7.0, '#efe2c2', A_STONE, 0.47 + 0.1 * k, 'facade', simp=0)
+    q = F.rect(x1 + 2, x1 + 16, -7, 7); th = float(ctx.g('tower_h', 52.0))
+    B.prism(q, 0.8, th, c, A_STONE, 0.5, 'tower', simp=0)
+    for z in (th - 8, th - 18): openings(B, F, x1 + 9, 0, 14, z, z + 5.5, 0.7, 'tower', n=2, ow=2.6)
+    cx, cy = F.at(x1 + 9, 0)
+    B.cone(cx, cy, 8.5, 0.3, th, th + 22, '#7c6a5a', A_STONE, 0.9, 'spire', seg=8)
+    for sx in (-5.5, 5.5):
+        for sy in (-5.5, 5.5):
+            px, py = F.at(x1 + 9 + sx, sy); B.cone(px, py, 2.0, 0.1, th, th + 9, '#7c6a5a', A_STONE, 0.92, 'spire', seg=6)
+    return B
+
+
+@preset('genova_fort')
+def genova_fort(ctx):
+    """Forte genovese: spalto spoglio, bastioni a scarpa (stella o cuneo), caserma a tre piani con tetto rosso, garitte."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(180.0, 180.0); h = float(ctx.g('h', 34.0)); c = '#ecdcb4'; rc = col('red'); a, b = L / 2, W / 2
+    if ctx.g('shape', 'star') == 'star':
+        unit = [(math.cos(i * math.pi / 4) * (1.0 if i % 2 == 0 else 0.62), math.sin(i * math.pi / 4) * (1.0 if i % 2 == 0 else 0.62)) for i in range(8)]
+    else:   # cuneo (Sperone: punta verso +u)
+        unit = [(1.0, 0.0), (0.35, 0.75), (-0.85, 0.85), (-1.0, 0.3), (-1.0, -0.3), (-0.85, -0.85), (0.35, -0.75)]
+    ring_ = lambda k: F.poly([(a * k * u, b * k * v) for u, v in unit])
+    B.prism(ring_(1.28), -60.0, 1.5, '#b49a72', A_STONE, 0.0, 'found', simp=0)
+    for i, k in enumerate((1.08, 1.03, 0.98)):
+        B.prism(ring_(k), 1.5 + i * h / 6, 1.5 + (i + 1) * h / 6, '#cdb78c', A_STONE, 0.1 + 0.05 * i, 'walls', simp=0)
+    B.prism(ring_(0.94), h * 0.5 + 1.5, h, c, A_STONE, 0.3, 'walls', top='#c9b48a', simp=0)
+    B.merlons(ring_(0.94), h, c, f=0.55, mh=5.0, mw=5.0, gap=5.0, depth=3.0, maxn=60)
+    for u, v in unit[::2] if len(unit) == 8 else (unit[0], unit[2], unit[5]):
+        px, py = F.at(a * 0.9 * u, b * 0.9 * v); B.cyl(px, py, 7, h - 4, h + 11, c, A_STONE, 0.6, 'towers', seg=10); B.cone(px, py, 8, 0.3, h + 11, h + 20, rc, f=0.65, g='towers', seg=10)
+    ka, kb = a * 0.38, b * 0.28; kh = float(ctx.g('keep_h', h + 30.0))
+    B.prism(F.rect(-ka, ka, -kb, kb), h, kh, '#f3e6c4', A_STONE, 0.45, 'keep', simp=0)
+    for z in (h + 7, h + 18):
+        openings(B, F, 0, 0, kb * 2, z, z + 5, 0.5, 'keep', n=2, ow=4.0)
+    B.gable(F, -ka - 2, ka + 2, -kb - 2, kb + 2, kh, kb * 0.6, '#f3e6c4', rc, 0.8)
     return B
 
 
@@ -1707,6 +1860,8 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
     ctx.windows = bool(win)
     B = PRESETS[kind](ctx)
     parts = assign_years(B.parts, lm)
+    if kind.startswith('genova_'):
+        for p in parts: p['gz'] = [_r2(F.cx), _r2(F.cy)]   # base rigida unica sul rilievo
     for p in parts: p['name'] = name
     parts = [dict(sorted(p.items())) for p in parts]
     top = max(part_top(p) for p in parts) if parts else 0.0
