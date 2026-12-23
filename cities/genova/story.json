@@ -1,0 +1,3554 @@
+{
+ "version": 1,
+ "city": {
+  "slug": "genova",
+  "name": "Genoa",
+  "country": "Italy",
+  "lat0": 44.4071,
+  "lon0": 8.934,
+  "radius_m": 10000,
+  "start_year": -500,
+  "end_year": 2026,
+  "title": "Genoa: A City Trapped Between Mountains and Sea | 2,500 Years in 3D",
+  "data_source": "custom",
+  "data_dir": "data_genova",
+  "style_preset": "mediterranean",
+  "population": [
+   [
+    -500,
+    1000,
+    "rough estimate"
+   ],
+   [
+    -150,
+    4000,
+    "rough estimate"
+   ],
+   [
+    100,
+    8000,
+    "rough estimate"
+   ],
+   [
+    600,
+    5000,
+    "rough estimate"
+   ],
+   [
+    950,
+    10000,
+    "rough estimate"
+   ],
+   [
+    1100,
+    30000,
+    "rough estimate"
+   ],
+   [
+    1300,
+    80000,
+    "historical estimate"
+   ],
+   [
+    1350,
+    60000,
+    "rough estimate"
+   ],
+   [
+    1530,
+    60000,
+    "rough estimate"
+   ],
+   [
+    1650,
+    100000,
+    "historical estimate"
+   ],
+   [
+    1657,
+    50000,
+    "historical estimate"
+   ],
+   [
+    1799,
+    160000,
+    "historical estimate"
+   ],
+   [
+    1801,
+    130000,
+    "historical estimate"
+   ],
+   [
+    1861,
+    241158,
+    "census"
+   ],
+   [
+    1901,
+    377610,
+    "census"
+   ],
+   [
+    1926,
+    580000,
+    "census"
+   ],
+   [
+    1951,
+    688447,
+    "census"
+   ],
+   [
+    1971,
+    816872,
+    "census"
+   ],
+   [
+    1981,
+    762895,
+    "census"
+   ],
+   [
+    1991,
+    678771,
+    "census"
+   ],
+   [
+    2001,
+    610307,
+    "census"
+   ],
+   [
+    2011,
+    586180,
+    "census"
+   ],
+   [
+    2025,
+    563000,
+    "rough estimate"
+   ]
+  ],
+  "pop_conf": [
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "high",
+   "high",
+   "high",
+   "low",
+   "high",
+   "high",
+   "high",
+   "high",
+   "low",
+   "low"
+  ],
+  "pop_src": [
+   "S3",
+   "S23",
+   "S34"
+  ],
+  "eras": [
+   [
+    -500,
+    "Ligurian and Roman Genua",
+    "#c9a24a"
+   ],
+   [
+    476,
+    "Early Middle Ages",
+    "#9c7a52"
+   ],
+   [
+    1099,
+    "Commune and Superba",
+    "#b5654a"
+   ],
+   [
+    1339,
+    "Republic of the Doges",
+    "#a03a3a"
+   ],
+   [
+    1797,
+    "Napoleon and Savoy",
+    "#7cb06a"
+   ],
+   [
+    1861,
+    "Port of Italy",
+    "#c98a4a"
+   ],
+   [
+    1946,
+    "Republic",
+    "#c9c1b0"
+   ]
+  ],
+  "data_reliable_from": 1800,
+  "polities": [
+   {
+    "y": -500,
+    "name": "Genuates · Ligurian trading village",
+    "flag_colors": [
+     "#6b8e4e",
+     "#c9a24a"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": -197,
+    "name": "Roman Republic",
+    "flag_colors": [
+     "#a50f15",
+     "#d4af37"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": -27,
+    "name": "Roman Empire",
+    "flag_colors": [
+     "#a50f15",
+     "#5b2a86"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 476,
+    "name": "Kingdom of Odoacer",
+    "flag_colors": [
+     "#7a1f1f",
+     "#d4af37"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 493,
+    "name": "Ostrogothic Kingdom",
+    "flag_colors": [
+     "#5a3d8a",
+     "#d4af37"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 553,
+    "name": "Byzantine Empire",
+    "flag_colors": [
+     "#5b2a86",
+     "#d4af37"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 643.9,
+    "name": "Lombard Kingdom",
+    "flag_colors": [
+     "#2f6b3a",
+     "#ffffff"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 774,
+    "name": "Carolingian county",
+    "flag_colors": [
+     "#1f3f9e",
+     "#d4af37"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 888,
+    "name": "Kingdom of Italy · Obertenghi March",
+    "flag_colors": [
+     "#d4af37",
+     "#1a1a1a"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 958,
+    "name": "Self-governing city · royal charter",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1099,
+    "name": "Commune of Genoa · consuls",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1191,
+    "name": "Commune of Genoa · podesta",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1270,
+    "name": "Captains of the People",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1339.9,
+    "name": "Republic of Genoa · first Doge",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1396.8,
+    "name": "French lordship",
+    "flag_colors": [
+     "#1f3f9e",
+     "#d4af37"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1409,
+    "name": "Republic of Genoa",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1421,
+    "name": "Milanese lordship",
+    "flag_colors": [
+     "#ffffff",
+     "#1f3f9e"
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1436,
+    "name": "Republic of Genoa",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1458,
+    "name": "French lordship",
+    "flag_colors": [
+     "#1f3f9e",
+     "#d4af37"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1461,
+    "name": "Republic of Genoa",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1464,
+    "name": "Milanese lordship (Sforza)",
+    "flag_colors": [
+     "#ffffff",
+     "#1f3f9e"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1478,
+    "name": "Republic of Genoa",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1488,
+    "name": "Milanese lordship (Sforza)",
+    "flag_colors": [
+     "#ffffff",
+     "#1f3f9e"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1499,
+    "name": "French domination",
+    "flag_colors": [
+     "#1f3f9e",
+     "#d4af37"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1528,
+    "name": "Republic of Genoa · Doria constitution",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1797.4,
+    "name": "Ligurian Republic",
+    "flag_colors": [
+     "#cf142b",
+     "#ffffff",
+     "#1f3f9e"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1805.4,
+    "name": "French Empire",
+    "flag_colors": [
+     "#1f3f9e",
+     "#ffffff",
+     "#cf142b"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1814.3,
+    "name": "Restored Genoese Republic",
+    "flag_colors": [
+     "#ffffff",
+     "#cf142b",
+     "#ffffff"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1815,
+    "name": "Kingdom of Sardinia",
+    "flag_colors": [
+     "#1f3f9e",
+     "#ffffff"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1861.2,
+    "name": "Kingdom of Italy",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1943.7,
+    "name": "German occupation · Italian Social Republic",
+    "flag_colors": [
+     "#333333",
+     "#777777"
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1945.32,
+    "name": "Liberation · National Liberation Committee",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1946.45,
+    "name": "Italian Republic",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "high"
+   }
+  ],
+  "osm_pbf": "https://download.openstreetmap.fr/extracts/europe/italy/liguria-latest.osm.pbf",
+  "istat_basi": "https://www.istat.it/storage/cartografia/basi_territoriali/WGS_84_UTM/2011/R07_11_WGS84.zip",
+  "istat_dati": "https://www.istat.it/storage/cartografia/variabili-censuarie/dati-cpa_2011.zip",
+  "dem_base": 2.0,
+  "dem_exag": 1.2,
+  "land_half_m": 40000,
+  "min_area_m2": 12
+ },
+ "sources": {
+  "S1": {
+   "url": "https://it.wikipedia.org/wiki/Storia_di_Genova",
+   "title": "Wikipedia IT, Storia di Genova",
+   "quote": "oppidum detto di Castello (Sarzano) fondato agli inizi del V secolo a.C.; distrutta nel 205 a.C. da Magone; 958 diploma di Berengario; 935 saraceni"
+  },
+  "S2": {
+   "url": "https://it.wikipedia.org/wiki/Mura_di_Genova",
+   "title": "Wikipedia IT, Mura di Genova",
+   "quote": "mura 848-889; 1155-1163 Barbarossa; 1320-1327 e 1347-1350; Mura Nuove 1626-1639; 19.560 m, 903 ettari"
+  },
+  "S3": {
+   "url": "https://en.wikipedia.org/wiki/Genoa",
+   "title": "Wikipedia EN, Genoa"
+  },
+  "S4": {
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+   "title": "Wikipedia EN, Republic of Genoa"
+  },
+  "S5": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Genoa",
+   "title": "Wikipedia EN, History of Genoa"
+  },
+  "S6": {
+   "url": "https://it.wikipedia.org/wiki/Lanterna_di_Genova",
+   "title": "Wikipedia IT, Lanterna di Genova",
+   "quote": "costruita probabilmente nel 1128, ricostruita nel 1543; 77 m"
+  },
+  "S7": {
+   "url": "https://it.wikipedia.org/wiki/Cattedrale_di_Genova",
+   "title": "Wikipedia IT, Cattedrale di Genova",
+   "quote": "consacrata il 10 ottobre 1118; bomba navale 9 febbraio 1941 inesplosa (replica)"
+  },
+  "S8": {
+   "url": "https://it.wikipedia.org/wiki/Porta_Soprana",
+   "title": "Wikipedia IT, Porta Soprana",
+   "quote": "1155; restauri d'Andrade 1882-1914"
+  },
+  "S9": {
+   "url": "https://it.wikipedia.org/wiki/Palazzo_Ducale_(Genova)",
+   "title": "Wikipedia IT, Palazzo Ducale"
+  },
+  "S10": {
+   "url": "https://it.wikipedia.org/wiki/Commenda_di_San_Giovanni_di_Pr%C3%A9",
+   "title": "Wikipedia IT, Commenda di San Giovanni di Prè",
+   "quote": "lavori dal 1180"
+  },
+  "S11": {
+   "url": "https://it.wikipedia.org/wiki/Sacro_Catino",
+   "title": "Wikipedia IT, Sacro Catino",
+   "quote": "creduto di smeraldo; cristallo bizantino; restaurato 2017"
+  },
+  "S12": {
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo",
+   "title": "Wikipedia EN, Marco Polo",
+   "quote": "captured by the Genoese (probably 1296)"
+  },
+  "S13": {
+   "url": "https://en.wikipedia.org/wiki/Jeans",
+   "title": "Wikipedia EN, Jeans",
+   "quote": "Genoa 16th century; Genes, origin of the word jeans"
+  },
+  "S14": {
+   "url": "https://it.wikipedia.org/wiki/Pesto_alla_genovese",
+   "title": "Wikipedia IT, Pesto alla genovese",
+   "quote": "prima ricetta scritta 1852"
+  },
+  "S15": {
+   "url": "https://it.wikipedia.org/wiki/Focaccia_genovese",
+   "title": "Wikipedia IT, Focaccia genovese",
+   "quote": "il vescovo Matteo Gambaro proibì di consumarla in chiesa"
+  },
+  "S16": {
+   "url": "https://it.wikipedia.org/wiki/Goffredo_Mameli",
+   "title": "Wikipedia IT, Goffredo Mameli",
+   "quote": "Genova 5 settembre 1827; Canto degli Italiani 1847"
+  },
+  "S17": {
+   "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Paganini",
+   "title": "Wikipedia EN, Niccolò Paganini",
+   "quote": "born in Genoa 27 October 1782"
+  },
+  "S18": {
+   "url": "https://en.wikipedia.org/wiki/Genoa_CFC",
+   "title": "Wikipedia EN, Genoa CFC",
+   "quote": "founded 7 September 1893; nine championships"
+  },
+  "S19": {
+   "url": "https://en.wikipedia.org/wiki/U.C._Sampdoria",
+   "title": "Wikipedia EN, Sampdoria",
+   "quote": "formed 12 August 1946; scudetto 1991"
+  },
+  "S20": {
+   "url": "https://it.wikipedia.org/wiki/Cimitero_monumentale_di_Staglieno",
+   "title": "Wikipedia IT, Staglieno",
+   "quote": "aperto 2 gennaio 1851; Mazzini; Mark Twain"
+  },
+  "S21": {
+   "url": "https://it.wikipedia.org/wiki/Teatro_Carlo_Felice",
+   "title": "Wikipedia IT, Teatro Carlo Felice",
+   "quote": "inaugurato 7 aprile 1828"
+  },
+  "S22": {
+   "url": "https://it.wikipedia.org/wiki/Ferrovia_Torino-Genova",
+   "title": "Wikipedia IT, Ferrovia Torino-Genova",
+   "quote": "1845-1853"
+  },
+  "S23": {
+   "url": "https://it.wikipedia.org/wiki/Grande_Genova",
+   "title": "Wikipedia IT, Grande Genova",
+   "quote": "1874 sei comuni; 1926 diciannove comuni; 335.000 -> 580.000"
+  },
+  "S24": {
+   "url": "https://it.wikipedia.org/wiki/Ponte_Morandi",
+   "title": "Wikipedia IT, Ponte Morandi",
+   "quote": "1963-1967; crollo 14 agosto 2018, 43 morti; San Giorgio 3 agosto 2020"
+  },
+  "S25": {
+   "url": "https://it.wikipedia.org/wiki/Acquario_di_Genova",
+   "title": "Wikipedia IT, Acquario di Genova",
+   "quote": "inaugurato 1992, Renzo Piano"
+  },
+  "S26": {
+   "url": "https://it.wikipedia.org/wiki/Porto_Antico_di_Genova",
+   "title": "Wikipedia IT, Porto Antico",
+   "quote": "restauro 1992 per le Colombiadi"
+  },
+  "S27": {
+   "url": "https://it.wikipedia.org/wiki/Aeroporto_di_Genova-Sestri",
+   "title": "Wikipedia IT, Aeroporto di Genova",
+   "quote": "iniziato 1954, inaugurato 1962"
+  },
+  "S28": {
+   "url": "https://it.wikipedia.org/wiki/Castelletto_(Genova)",
+   "title": "Wikipedia IT, Castelletto",
+   "quote": "prime notizie 952, torre 1161"
+  },
+  "S29": {
+   "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Genova)",
+   "title": "Wikipedia IT, Santa Maria Assunta di Carignano",
+   "quote": "prima pietra 1552, cupola 1603"
+  },
+  "S30": {
+   "url": "https://it.wikipedia.org/wiki/Assedio_di_Genova_(1800)",
+   "title": "Wikipedia IT, Assedio di Genova",
+   "quote": "19 aprile - 4 giugno 1800"
+  },
+  "S31": {
+   "url": "https://it.wikipedia.org/wiki/Moti_di_Genova",
+   "title": "Wikipedia IT, Sacco di Genova",
+   "quote": "aprile 1849"
+  },
+  "S32": {
+   "url": "https://it.wikipedia.org/wiki/Funicolare_Sant%27Anna",
+   "title": "Wikipedia IT, Funicolare Sant'Anna",
+   "quote": "inaugurata 26 novembre 1891"
+  },
+  "S33": {
+   "url": "https://en.wikipedia.org/wiki/Port_of_Genoa",
+   "title": "Port of Genoa (Wikipedia / Ports of Genoa history)",
+   "quote": "Molo Vecchio; Molo Nuovo 1630s; Galliera donation 1875/76"
+  },
+  "S34": {
+   "url": "https://www.istat.it/it/files/2011/11/analisi-storica-1861-2011.pdf",
+   "title": "Census series (ISTAT / study of Genoa population)",
+   "quote": "1861 241,158; 1901 377,610 (current limits)"
+  },
+  "S35": {
+   "url": "https://it.wikipedia.org/wiki/Genova",
+   "title": "Wikipedia IT, Genova",
+   "quote": "tra la costa e i rilievi dell'Appennino; Strade Nuove e Rolli UNESCO 2006"
+  },
+  "S36": {
+   "url": "https://en.wikipedia.org/wiki/Syrus_of_Genoa",
+   "title": "Wikipedia EN, Syrus of Genoa / San Siro",
+   "quote": "bishop of the 4th century; legend of the basilisk in the well"
+  }
+ },
+ "qa": {
+  "accept": [
+   {
+    "check": "corridoi",
+    "where": [
+     44.40389,
+     8.9297,
+     150,
+     150
+    ],
+    "reason": "modern street shape on the Castello hill; accepted"
+   },
+   {
+    "check": "corridoi",
+    "where": [
+     44.41078,
+     8.8916,
+     600,
+     300
+    ],
+    "reason": "modern avenues of Sampierdarena not filled by gutting; accepted, to check in the light render"
+   }
+  ]
+ },
+ "history": {
+  "zones": [
+   {
+    "name": "Castello oppidum",
+    "ring": [
+     [
+      44.4033,
+      8.929
+     ],
+     [
+      44.4045,
+      8.9262
+     ],
+     [
+      44.4068,
+      8.927
+     ],
+     [
+      44.4074,
+      8.93
+     ],
+     [
+      44.4064,
+      8.9335
+     ],
+     [
+      44.4042,
+      8.9338
+     ]
+    ],
+    "born": [
+     -500,
+     -500
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      -500,
+      3,
+      5
+     ],
+     [
+      900,
+      6,
+      10
+     ],
+     [
+      1200,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   },
+   {
+    "name": "Roman Genua by the cove",
+    "ring": [
+     [
+      44.4064,
+      8.9268
+     ],
+     [
+      44.4092,
+      8.9283
+     ],
+     [
+      44.4094,
+      8.9325
+     ],
+     [
+      44.4074,
+      8.934
+     ],
+     [
+      44.4064,
+      8.9335
+     ],
+     [
+      44.4074,
+      8.93
+     ]
+    ],
+    "born": [
+     -190,
+     100
+    ],
+    "seed": [
+     44.4058,
+     8.9295
+    ],
+    "era_height": [
+     [
+      -200,
+      4,
+      6
+     ],
+     [
+      900,
+      7,
+      11
+     ],
+     [
+      1200,
+      10,
+      16
+     ]
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   },
+   {
+    "name": "Early medieval city (inside the 9th century walls)",
+    "ring": [
+     [
+      44.4092,
+      8.9283
+     ],
+     [
+      44.4112,
+      8.9292
+     ],
+     [
+      44.4108,
+      8.9335
+     ],
+     [
+      44.409,
+      8.9352
+     ],
+     [
+      44.4072,
+      8.9355
+     ],
+     [
+      44.4074,
+      8.934
+     ],
+     [
+      44.4094,
+      8.9325
+     ]
+    ],
+    "born": [
+     500,
+     900
+    ],
+    "seed": [
+     44.4075,
+     8.931
+    ],
+    "era_height": [
+     [
+      500,
+      5,
+      8
+     ],
+     [
+      1100,
+      10,
+      16
+     ]
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   },
+   {
+    "name": "The Borgo, walled in 1155",
+    "ring": [
+     [
+      44.4112,
+      8.9292
+     ],
+     [
+      44.4133,
+      8.927
+     ],
+     [
+      44.4142,
+      8.9285
+     ],
+     [
+      44.4125,
+      8.9335
+     ],
+     [
+      44.4108,
+      8.9335
+     ]
+    ],
+    "born": [
+     950,
+     1150
+    ],
+    "seed": [
+     44.411,
+     8.93
+    ],
+    "era_height": [
+     9,
+     16
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   },
+   {
+    "name": "Fourteenth century enlargement (Pre and Carignano slopes)",
+    "ring": [
+     [
+      44.4133,
+      8.927
+     ],
+     [
+      44.4168,
+      8.9195
+     ],
+     [
+      44.4183,
+      8.921
+     ],
+     [
+      44.4155,
+      8.928
+     ],
+     [
+      44.4142,
+      8.9285
+     ]
+    ],
+    "born": [
+     1150,
+     1340
+    ],
+    "seed": [
+     44.4133,
+     8.927
+    ],
+    "era_height": [
+     8,
+     14
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   },
+   {
+    "name": "Eastern slope of Sant'Andrea and Piccapietra",
+    "ring": [
+     [
+      44.4072,
+      8.9355
+     ],
+     [
+      44.409,
+      8.9352
+     ],
+     [
+      44.4098,
+      8.9378
+     ],
+     [
+      44.406,
+      8.9395
+     ],
+     [
+      44.404,
+      8.937
+     ],
+     [
+      44.405,
+      8.9345
+     ]
+    ],
+    "born": [
+     1200,
+     1340
+    ],
+    "seed": [
+     44.4065,
+     8.934
+    ],
+    "era_height": [
+     8,
+     14
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   },
+   {
+    "name": "Sampierdarena village",
+    "ring": [
+     [
+      44.4098,
+      8.8855
+     ],
+     [
+      44.412,
+      8.8855
+     ],
+     [
+      44.4118,
+      8.896
+     ],
+     [
+      44.4096,
+      8.8965
+     ]
+    ],
+    "born": [
+     1100,
+     1550
+    ],
+    "seed": null,
+    "era_height": [
+     5,
+     9
+    ],
+    "src": [
+     "S23"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   },
+   {
+    "name": "Boccadasse fishing village",
+    "ring": [
+     [
+      44.389,
+      8.9735
+     ],
+     [
+      44.391,
+      8.9735
+     ],
+     [
+      44.3912,
+      8.977
+     ],
+     [
+      44.389,
+      8.977
+     ]
+    ],
+    "born": [
+     1100,
+     1500
+    ],
+    "seed": null,
+    "era_height": [
+     5,
+     9
+    ],
+    "src": [
+     "S35"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   },
+   {
+    "name": "Sestri Ponente village",
+    "ring": [
+     [
+      44.4245,
+      8.845
+     ],
+     [
+      44.4275,
+      8.845
+     ],
+     [
+      44.4275,
+      8.853
+     ],
+     [
+      44.4245,
+      8.853
+     ]
+    ],
+    "born": [
+     900,
+     1500
+    ],
+    "seed": null,
+    "era_height": [
+     5,
+     9
+    ],
+    "src": [
+     "S23"
+    ],
+    "conf": "low",
+    "note": "Hand-drawn ring [approximate]."
+   }
+  ],
+  "walls": [
+   {
+    "name": "Walls of the 9th century",
+    "built": [
+     850,
+     885
+    ],
+    "demolished": 1160,
+    "height": 8,
+    "width": 3,
+    "towers_every_m": 60,
+    "src": [
+     "S2"
+    ],
+    "conf": "low",
+    "line": [
+     [
+      44.4052,
+      8.9334
+     ],
+     [
+      44.4072,
+      8.9355
+     ],
+     [
+      44.409,
+      8.9352
+     ],
+     [
+      44.4108,
+      8.9335
+     ],
+     [
+      44.4112,
+      8.9292
+     ]
+    ],
+    "note": "Route sketched by hand [approximate]."
+   },
+   {
+    "name": "Barbarossa walls",
+    "built": [
+     1155,
+     1163
+    ],
+    "demolished": 1890,
+    "height": 10,
+    "width": 3.5,
+    "towers_every_m": 70,
+    "src": [
+     "S2",
+     "S8"
+    ],
+    "conf": "medium",
+    "line": [
+     [
+      44.404,
+      8.931
+     ],
+     [
+      44.4048,
+      8.9342
+     ],
+     [
+      44.40557,
+      8.93446
+     ],
+     [
+      44.4078,
+      8.9358
+     ],
+     [
+      44.4097,
+      8.9352
+     ],
+     [
+      44.4106,
+      8.934
+     ],
+     [
+      44.4125,
+      8.9335
+     ],
+     [
+      44.4142,
+      8.929
+     ],
+     [
+      44.41295,
+      8.92722
+     ]
+    ],
+    "keep": [
+     [
+      44.40557,
+      8.93446,
+      45
+     ],
+     [
+      44.41295,
+      8.92722,
+      45
+     ]
+    ],
+    "note": "Route sketched by hand [approximate]."
+   },
+   {
+    "name": "Walls of 1320-1350",
+    "built": [
+     1320,
+     1350
+    ],
+    "demolished": 1890,
+    "height": 10,
+    "width": 3.5,
+    "towers_every_m": 90,
+    "src": [
+     "S2"
+    ],
+    "conf": "low",
+    "line": [
+     [
+      44.4,
+      8.9335
+     ],
+     [
+      44.404,
+      8.937
+     ],
+     [
+      44.406,
+      8.9395
+     ],
+     [
+      44.41,
+      8.9378
+     ],
+     [
+      44.413,
+      8.9345
+     ],
+     [
+      44.415,
+      8.9305
+     ],
+     [
+      44.4183,
+      8.921
+     ],
+     [
+      44.4168,
+      8.9195
+     ]
+    ],
+    "note": "Route sketched by hand [approximate]."
+   },
+   {
+    "name": "New Walls (Mura Nuove)",
+    "built": [
+     1630,
+     1639
+    ],
+    "demolished": 99999,
+    "height": 12,
+    "width": 8,
+    "towers_every_m": 260,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "line": [
+     [
+      44.4068,
+      8.904
+     ],
+     [
+      44.4085,
+      8.903
+     ],
+     [
+      44.413,
+      8.9038
+     ],
+     [
+      44.4181,
+      8.9047
+     ],
+     [
+      44.424,
+      8.9075
+     ],
+     [
+      44.4298,
+      8.9109
+     ],
+     [
+      44.4345,
+      8.917
+     ],
+     [
+      44.4383,
+      8.9208
+     ],
+     [
+      44.444,
+      8.9272
+     ],
+     [
+      44.438,
+      8.9335
+     ],
+     [
+      44.432,
+      8.9395
+     ],
+     [
+      44.425,
+      8.9425
+     ],
+     [
+      44.4175,
+      8.944
+     ],
+     [
+      44.411,
+      8.9455
+     ],
+     [
+      44.404,
+      8.945
+     ],
+     [
+      44.399,
+      8.942
+     ],
+     [
+      44.3988,
+      8.937
+     ],
+     [
+      44.401,
+      8.932
+     ],
+     [
+      44.4033,
+      8.929
+     ]
+    ],
+    "note": "Route sketched by hand [approximate]."
+   }
+  ],
+  "gutting": [
+   {
+    "name": "Via Cantore, a modern avenue through Sampierdarena",
+    "ring": [
+     [
+      44.41096,
+      8.8879
+     ],
+     [
+      44.41096,
+      8.8957
+     ],
+     [
+      44.4106,
+      8.8957
+     ],
+     [
+      44.4106,
+      8.8879
+     ]
+    ],
+    "from": 1100,
+    "until": 1935,
+    "src": [
+     "S23"
+    ],
+    "conf": "low",
+    "note": "Opening date [not verified]."
+   }
+  ],
+  "lost": [],
+  "fires": [
+   {
+    "name": "Mago destroys Genoa",
+    "ring": [
+     [
+      44.40682836982088,
+      8.927536647055422
+     ],
+     [
+      44.40682836982088,
+      8.932063352944578
+     ],
+     [
+      44.40357163017912,
+      8.932063352944578
+     ],
+     [
+      44.40357163017912,
+      8.927536647055422
+     ]
+    ],
+    "y": -205.0,
+    "y1": -204.94,
+    "destroy": false,
+    "flames": 25,
+    "smoke": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "note": "Effect only; area symbolic."
+   },
+   {
+    "name": "Saracen raid",
+    "ring": [
+     [
+      44.41121394970146,
+      8.92722753227261
+     ],
+     [
+      44.41121394970146,
+      8.934772467727388
+     ],
+     [
+      44.40578605029853,
+      8.934772467727388
+     ],
+     [
+      44.40578605029853,
+      8.92722753227261
+     ]
+    ],
+    "y": 935.3,
+    "y1": 935.3599999999999,
+    "destroy": false,
+    "flames": 25,
+    "smoke": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "note": "Effect only; area symbolic."
+   },
+   {
+    "name": "French bombardment",
+    "ring": [
+     [
+      44.411570924552194,
+      8.924341395150957
+     ],
+     [
+      44.411570924552194,
+      8.935658604849042
+     ],
+     [
+      44.403429075447804,
+      8.935658604849042
+     ],
+     [
+      44.403429075447804,
+      8.924341395150957
+     ]
+    ],
+    "y": 1684.38,
+    "y1": 1684.44,
+    "destroy": false,
+    "flames": 45,
+    "smoke": 5,
+    "src": [
+     "S3"
+    ],
+    "conf": "medium",
+    "note": "Effect only; area symbolic."
+   },
+   {
+    "name": "Naval shelling of 1941",
+    "ring": [
+     [
+      44.41252324950244,
+      8.923712607533963
+     ],
+     [
+      44.41252324950244,
+      8.936287392466037
+     ],
+     [
+      44.40347675049756,
+      8.936287392466037
+     ],
+     [
+      44.40347675049756,
+      8.923712607533963
+     ]
+    ],
+    "y": 1941.11,
+    "y1": 1941.1699999999998,
+    "destroy": false,
+    "flames": 30,
+    "smoke": 5,
+    "src": [
+     "S7"
+    ],
+    "conf": "medium",
+    "note": "Effect only; area symbolic."
+   },
+   {
+    "name": "Air raids of 1942-44",
+    "ring": [
+     [
+      44.41542789940293,
+      8.897454871048561
+     ],
+     [
+      44.41542789940293,
+      8.912545128951438
+     ],
+     [
+      44.404572100597065,
+      8.912545128951438
+     ],
+     [
+      44.404572100597065,
+      8.897454871048561
+     ]
+    ],
+    "y": 1942.8,
+    "y1": 1942.86,
+    "destroy": false,
+    "flames": 30,
+    "smoke": 5,
+    "src": [
+     "S7"
+    ],
+    "conf": "low",
+    "note": "Effect only; area symbolic."
+   }
+  ],
+  "water": [
+   {
+    "name": "Inner harbour quays",
+    "ring": [
+     [
+      44.4152,
+      8.914
+     ],
+     [
+      44.4152,
+      8.9215
+     ],
+     [
+      44.4146,
+      8.9236
+     ],
+     [
+      44.4128,
+      8.9263
+     ],
+     [
+      44.4108,
+      8.9268
+     ],
+     [
+      44.4093,
+      8.927
+     ],
+     [
+      44.4088,
+      8.9255
+     ],
+     [
+      44.409,
+      8.9215
+     ],
+     [
+      44.407,
+      8.918
+     ],
+     [
+      44.409,
+      8.91
+     ],
+     [
+      44.414,
+      8.91
+     ]
+    ],
+    "from": 1885,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S33"
+    ],
+    "conf": "low",
+    "note": "Modern landfill or quay: water before the date. Outline and date approximate."
+   },
+   {
+    "name": "Old mole and Porto Antico piers",
+    "ring": [
+     [
+      44.4088,
+      8.9255
+     ],
+     [
+      44.4093,
+      8.927
+     ],
+     [
+      44.408,
+      8.9272
+     ],
+     [
+      44.4072,
+      8.9255
+     ],
+     [
+      44.408,
+      8.923
+     ]
+    ],
+    "from": 1890,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S26",
+     "S33"
+    ],
+    "conf": "low",
+    "note": "Modern landfill or quay: water before the date. Outline and date approximate."
+   },
+   {
+    "name": "Western outer harbour",
+    "ring": [
+     [
+      44.409,
+      8.91
+     ],
+     [
+      44.407,
+      8.918
+     ],
+     [
+      44.405,
+      8.9225
+     ],
+     [
+      44.399,
+      8.927
+     ],
+     [
+      44.394,
+      8.927
+     ],
+     [
+      44.394,
+      8.906
+     ],
+     [
+      44.403,
+      8.906
+     ]
+    ],
+    "from": 1900,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S33"
+    ],
+    "conf": "low",
+    "note": "Modern landfill or quay: water before the date. Outline and date approximate."
+   },
+   {
+    "name": "Sampierdarena port basins",
+    "ring": [
+     [
+      44.4092,
+      8.882
+     ],
+     [
+      44.4092,
+      8.902
+     ],
+     [
+      44.404,
+      8.903
+     ],
+     [
+      44.403,
+      8.906
+     ],
+     [
+      44.394,
+      8.906
+     ],
+     [
+      44.394,
+      8.882
+     ]
+    ],
+    "from": 1930,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S33"
+    ],
+    "conf": "low",
+    "note": "Modern landfill or quay: water before the date. Outline and date approximate."
+   },
+   {
+    "name": "Cornigliano, airport and steelworks landfill",
+    "ring": [
+     [
+      44.4092,
+      8.882
+     ],
+     [
+      44.394,
+      8.882
+     ],
+     [
+      44.394,
+      8.822
+     ],
+     [
+      44.4255,
+      8.822
+     ],
+     [
+      44.424,
+      8.84
+     ],
+     [
+      44.42,
+      8.852
+     ],
+     [
+      44.417,
+      8.864
+     ],
+     [
+      44.414,
+      8.872
+     ]
+    ],
+    "from": 1954,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S27"
+    ],
+    "conf": "low",
+    "note": "Modern landfill or quay: water before the date. Outline and date approximate."
+   },
+   {
+    "name": "Fair waterfront at the Foce",
+    "ring": [
+     [
+      44.3955,
+      8.938
+     ],
+     [
+      44.3955,
+      8.948
+     ],
+     [
+      44.39,
+      8.948
+     ],
+     [
+      44.39,
+      8.938
+     ]
+    ],
+    "from": 1960,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S3"
+    ],
+    "conf": "low",
+    "note": "Modern landfill or quay: water before the date. Outline and date approximate."
+   }
+  ],
+  "bridges": [
+   {
+    "name": "Morandi viaduct",
+    "line": [
+     [
+      44.4259,
+      8.8795
+     ],
+     [
+      44.426,
+      8.896
+     ]
+    ],
+    "w": 18,
+    "y": 1967,
+    "d": 2018.62,
+    "src": [
+     "S24"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Genoa San Giorgio bridge",
+    "line": [
+     [
+      44.4259,
+      8.8796
+     ],
+     [
+      44.42598,
+      8.896
+     ]
+    ],
+    "w": 25,
+    "y": 2020.6,
+    "d": null,
+    "src": [
+     "S24"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "landmarks": [
+  {
+   "name": "Cathedral of San Lorenzo",
+   "kind": "cathedral",
+   "at": [
+    44.4076,
+    8.93163
+   ],
+   "footprint": "auto",
+   "params": {
+    "l": 68,
+    "w": 30,
+    "nave_h": 24,
+    "aisle_h": 15,
+    "facade_towers": 1,
+    "c": "limestone",
+    "ang": 35
+   },
+   "phases": [
+    {
+     "y": 1100,
+     "y1": 1118
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "high",
+   "note": "Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Porta Soprana",
+   "kind": "gate_towers",
+   "at": [
+    44.40557,
+    8.93446
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 30,
+    "tower_r": 5.5,
+    "gap": 6,
+    "depth": 8,
+    "arch_w": 5,
+    "arch_h": 10,
+    "ang": 50
+   },
+   "phases": [
+    {
+     "y": 1154,
+     "y1": 1158
+    }
+   ],
+   "label": true,
+   "src": [
+    "S8"
+   ],
+   "conf": "high",
+   "note": "Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Porta dei Vacca",
+   "kind": "gate_towers",
+   "at": [
+    44.41295,
+    8.92722
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 24,
+    "tower_r": 4.5,
+    "gap": 6,
+    "depth": 8,
+    "arch_w": 5,
+    "arch_h": 9,
+    "ang": -50
+   },
+   "phases": [
+    {
+     "y": 1155,
+     "y1": 1160
+    }
+   ],
+   "label": true,
+   "src": [
+    "S2"
+   ],
+   "conf": "medium",
+   "note": "Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Lanterna",
+   "kind": "lighthouse",
+   "at": [
+    44.40453,
+    8.90444
+   ],
+   "footprint": "none",
+   "params": {
+    "rad": 6,
+    "h": 77,
+    "c": "limestone",
+    "band_c": "limestone"
+   },
+   "phases": [
+    {
+     "y": 1127.9,
+     "y1": 1129
+    }
+   ],
+   "label": true,
+   "src": [
+    "S6"
+   ],
+   "conf": "medium",
+   "note": "Position from memory [not verified]; medieval tower drawn like the 1543 one."
+  },
+  {
+   "name": "Commenda di San Giovanni di Pre",
+   "kind": "church",
+   "at": [
+    44.41578,
+    8.92204
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 50,
+    "w": 20,
+    "tower_h": 38,
+    "c": "stone",
+    "ang": -35
+   },
+   "phases": [
+    {
+     "y": 1180,
+     "y1": 1182
+    }
+   ],
+   "label": true,
+   "src": [
+    "S10"
+   ],
+   "conf": "medium",
+   "note": "Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Palazzo San Giorgio",
+   "kind": "palace_courtyard",
+   "at": [
+    44.40917,
+    8.9284
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 55,
+    "w": 32,
+    "wing_w": 10,
+    "h": 20,
+    "c": "#c9785a",
+    "ang": 75
+   },
+   "phases": [
+    {
+     "y": 1260,
+     "y1": 1262
+    }
+   ],
+   "label": true,
+   "src": [
+    "S9"
+   ],
+   "conf": "medium",
+   "note": "Position estimated. Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Palazzo Ducale",
+   "kind": "palace_courtyard",
+   "at": [
+    44.40757,
+    8.93374
+   ],
+   "footprint": "auto",
+   "params": {
+    "l": 75,
+    "w": 55,
+    "wing_w": 16,
+    "h": 24,
+    "ang": 35
+   },
+   "phases": [
+    {
+     "y": 1291,
+     "y1": 1294
+    }
+   ],
+   "label": true,
+   "src": [
+    "S9"
+   ],
+   "conf": "medium",
+   "note": "Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Villa del Principe",
+   "kind": "palace_courtyard",
+   "at": [
+    44.41605,
+    8.91777
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 90,
+    "w": 26,
+    "wing_w": 9,
+    "h": 15,
+    "ang": -25
+   },
+   "phases": [
+    {
+     "y": 1529,
+     "y1": 1533
+    }
+   ],
+   "label": true,
+   "src": [
+    "S4"
+   ],
+   "conf": "low",
+   "note": "Date [not verified]. Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Santa Maria Assunta di Carignano",
+   "kind": "church_dome",
+   "at": [
+    44.40207,
+    8.93497
+   ],
+   "footprint": "none",
+   "params": {
+    "size": 50,
+    "base_h": 22,
+    "drum_r": 10,
+    "drum_h": 14,
+    "dome_hz": 13,
+    "c": "plaster",
+    "ang": 35
+   },
+   "phases": [
+    {
+     "y": 1552,
+     "y1": 1603
+    }
+   ],
+   "label": true,
+   "src": [
+    "S29"
+   ],
+   "conf": "high",
+   "note": "Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Forte Sperone",
+   "kind": "castle",
+   "at": [
+    44.444,
+    8.9272
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 90,
+    "w": 50,
+    "h": 14,
+    "ang": 60
+   },
+   "phases": [
+    {
+     "y": 1630,
+     "y1": 1633
+    }
+   ],
+   "label": true,
+   "src": [
+    "S2"
+   ],
+   "conf": "low",
+   "note": "Position and shape estimated [not verified]."
+  },
+  {
+   "name": "Forte Diamante",
+   "kind": "castle",
+   "at": [
+    44.46124,
+    8.93956
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 45,
+    "w": 45,
+    "h": 12,
+    "ang": 20
+   },
+   "phases": [
+    {
+     "y": 1756,
+     "y1": 1758
+    }
+   ],
+   "label": true,
+   "src": [
+    "S2"
+   ],
+   "conf": "low",
+   "note": "Dates 1756-58 from memory [not verified]."
+  },
+  {
+   "name": "Teatro Carlo Felice",
+   "kind": "generic_footprint",
+   "at": [
+    44.40813,
+    8.93484
+   ],
+   "footprint": "auto",
+   "params": {
+    "l": 65,
+    "w": 42,
+    "h": 24,
+    "roof": "gable",
+    "c": "plaster",
+    "ang": -55
+   },
+   "phases": [
+    {
+     "y": 1826,
+     "y1": 1828
+    }
+   ],
+   "label": true,
+   "src": [
+    "S21"
+   ],
+   "conf": "high",
+   "note": "Shape simplified; size and orientation estimated [not verified]."
+  },
+  {
+   "name": "Staglieno Cemetery",
+   "kind": "church_dome",
+   "at": [
+    44.4314,
+    8.94988
+   ],
+   "footprint": "none",
+   "params": {
+    "size": 32,
+    "base_h": 10,
+    "drum_r": 9,
+    "drum_h": 6,
+    "dome_hz": 8,
+    "c": "limestone"
+   },
+   "phases": [
+    {
+     "y": 1844,
+     "y1": 1851
+    }
+   ],
+   "label": true,
+   "src": [
+    "S20"
+   ],
+   "conf": "low",
+   "note": "Pantheon chapel only, approximate."
+  },
+  {
+   "name": "Piazza Principe",
+   "kind": "station",
+   "at": [
+    44.417,
+    8.921
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 110,
+    "w": 45,
+    "h": 17,
+    "ang": 0
+   },
+   "phases": [
+    {
+     "y": 1853,
+     "y1": 1860
+    }
+   ],
+   "label": true,
+   "src": [
+    "S22"
+   ],
+   "conf": "low",
+   "note": "Station dates [not verified]."
+  },
+  {
+   "name": "Torre Piacentini",
+   "kind": "skyscraper",
+   "at": [
+    44.40474,
+    8.9359
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 28,
+    "w": 28,
+    "h": 108,
+    "c": "brick"
+   },
+   "phases": [
+    {
+     "y": 1937,
+     "y1": 1940
+    }
+   ],
+   "label": true,
+   "src": [
+    "S3"
+   ],
+   "conf": "low",
+   "note": "Built c. 1940, 108 m (OSM height); date from memory [not verified]."
+  },
+  {
+   "name": "Matitone",
+   "kind": "skyscraper",
+   "at": [
+    44.41112,
+    8.90666
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 30,
+    "w": 30,
+    "h": 109,
+    "plan": "octagon"
+   },
+   "phases": [
+    {
+     "y": 1990,
+     "y1": 1992
+    }
+   ],
+   "label": true,
+   "src": [
+    "S3"
+   ],
+   "conf": "low",
+   "note": "Date from memory [not verified]."
+  },
+  {
+   "name": "Aquarium of Genoa",
+   "kind": "generic_footprint",
+   "at": [
+    44.41018,
+    8.92633
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 110,
+    "w": 32,
+    "h": 18,
+    "roof": "flat",
+    "c": "glass",
+    "ang": -10
+   },
+   "phases": [
+    {
+     "y": 1991,
+     "y1": 1992
+    }
+   ],
+   "label": true,
+   "src": [
+    "S25"
+   ],
+   "conf": "high",
+   "note": "Shape simplified; size and orientation estimated [not verified]."
+  }
+ ],
+ "regia": {
+  "preset": "story_first",
+  "music": "waking_monument",
+  "duration": 660,
+  "soste": [
+   {
+    "y0": 1118,
+    "y1": 1118.6,
+    "dur": 6,
+    "caption": "Cathedral of San Lorenzo (1118)",
+    "target": "Cathedral of San Lorenzo",
+    "shot": "medium",
+    "fx": "bell",
+    "src": [
+     "S7"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1160,
+    "y1": 1160.6,
+    "dur": 6,
+    "caption": "Porta Soprana, gate of the walls (1155)",
+    "target": "Porta Soprana",
+    "shot": "close",
+    "fx": "hammer",
+    "src": [
+     "S8",
+     "S2"
+    ],
+    "conf": "medium",
+    "weight": 8
+   },
+   {
+    "y0": 1291,
+    "y1": 1291.6,
+    "dur": 6,
+    "caption": "The Commune's palace (1291)",
+    "target": "Palazzo Ducale",
+    "shot": "medium",
+    "fx": "crowd",
+    "src": [
+     "S9"
+    ],
+    "conf": "medium",
+    "weight": 5
+   },
+   {
+    "y0": 1545,
+    "y1": 1545.6,
+    "dur": 7,
+    "caption": "The Lanterna rebuilt (1543)",
+    "target": "Lanterna",
+    "shot": "wide",
+    "fx": "water",
+    "src": [
+     "S6"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1603.5,
+    "y1": 1604,
+    "dur": 6,
+    "caption": "Santa Maria di Carignano (1552-1603)",
+    "target": "Santa Maria Assunta di Carignano",
+    "shot": "medium",
+    "fx": "bell",
+    "src": [
+     "S29"
+    ],
+    "conf": "high",
+    "weight": 6
+   },
+   {
+    "y0": 1633,
+    "y1": 1636,
+    "dur": 8,
+    "caption": "The New Walls on the ridges (1626-1639)",
+    "target": "Forte Sperone",
+    "shot": "wide",
+    "fx": "hammer",
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "weight": "max"
+   },
+   {
+    "y0": 1757,
+    "y1": 1758,
+    "dur": 5,
+    "caption": "Forte Diamante guards the ridge (1750s)",
+    "target": "Forte Diamante",
+    "shot": "medium",
+    "fx": "hammer",
+    "src": [
+     "S2"
+    ],
+    "conf": "low",
+    "weight": 4
+   },
+   {
+    "y0": 1830,
+    "y1": 1830.6,
+    "dur": 5,
+    "caption": "Teatro Carlo Felice (1828)",
+    "target": "Teatro Carlo Felice",
+    "shot": "close",
+    "fx": "crowd",
+    "src": [
+     "S21"
+    ],
+    "conf": "high",
+    "weight": 5
+   },
+   {
+    "y0": 1992.6,
+    "y1": 1993,
+    "dur": 6,
+    "caption": "The Old Harbor reborn (1992)",
+    "target": "Aquarium of Genoa",
+    "shot": "medium",
+    "fx": "water",
+    "src": [
+     "S25",
+     "S26"
+    ],
+    "conf": "high",
+    "weight": 8
+   }
+  ],
+  "rmin": 0.5,
+  "rmax": 8.0,
+  "orbit": {
+   "deg_s": 0.9,
+   "el": 36,
+   "dem": true,
+   "terrain_z": true,
+   "c_path": [
+    [
+     -500,
+     -334,
+     -210
+    ],
+    [
+     100,
+     -318,
+     -99
+    ],
+    [
+     1100,
+     -239,
+     188
+    ],
+    [
+     1500,
+     -318,
+     265
+    ],
+    [
+     1630,
+     -636,
+     984
+    ],
+    [
+     1800,
+     -557,
+     542
+    ],
+    [
+     1900,
+     -716,
+     542
+    ],
+    [
+     1970,
+     -2306,
+     873
+    ],
+    [
+     2026,
+     -1750,
+     763
+    ]
+   ],
+   "alt_path": [
+    [
+     -500,
+     550
+    ],
+    [
+     100,
+     700
+    ],
+    [
+     1100,
+     900
+    ],
+    [
+     1500,
+     1100
+    ],
+    [
+     1630,
+     2300
+    ],
+    [
+     1800,
+     2000
+    ],
+    [
+     1900,
+     2400
+    ],
+    [
+     2026,
+     2800
+    ]
+   ]
+  }
+ },
+ "montaggio": {
+  "style": "mattia",
+  "channel": "Timelapse Cities",
+  "open": [],
+  "title": [
+   "GENOA",
+   "500 BC TO NOW"
+  ],
+  "end": [
+   "GENOA · 2,500 YEARS",
+   "WHICH CITY NEXT?"
+  ],
+  "label_years": true,
+  "cards": [
+   {
+    "y": -500,
+    "title": "A hill, a cove, a wall of mountains",
+    "lines": [
+     "On Castello hill, Ligurians keep a fortified village above a sheltered cove.",
+     "Behind them: the Apennines. In front: the sea."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "target": "area:[44.4051,8.9298,260]",
+    "shot": "medium"
+   },
+   {
+    "y": -420,
+    "title": "Who founded it?",
+    "lines": [
+     "The Genuates, a Ligurian people, are the likely founders.",
+     "Digs also found Etruscan remains."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[44.4051,8.9298,260]",
+    "shot": "medium"
+   },
+   {
+    "y": -300,
+    "title": "Janus, a knee or a mouth?",
+    "lines": [
+     "Nobody knows what 'Genua' means: a knee, a river mouth,",
+     "the two-faced god Janus, or an Etruscan 'new city'."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": -205,
+    "title": "Hannibal's brother burns it",
+    "lines": [
+     "Genoa sided with Rome. In 205 BC Mago Barca destroyed it.",
+     "Rome rebuilt it."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": -150,
+    "title": "A Roman trading post",
+    "lines": [
+     "Strabo calls it the market of the Ligurians."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": -120,
+    "title": "Walled by nature",
+    "lines": [
+     "The Apennines rise straight from the shore.",
+     "Flat land is scarce: the city will climb."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S35"
+    ],
+    "conf": "medium",
+    "kind": "saying"
+   },
+   {
+    "y": -10,
+    "title": "A corner of Augustus' Italy",
+    "lines": [
+     "Genoa and Liguria form the ninth region of Roman Italy."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 100,
+    "title": "Roman Genua",
+    "lines": [
+     "The town spreads from Castello hill toward today's cathedral and the cove."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "chapter": "Rome and the long dark"
+   },
+   {
+    "y": 230,
+    "title": "Centuries of silence",
+    "lines": [
+     "Few records survive from these years.",
+     "What you see here is a reconstruction."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 360,
+    "title": "The bishop and the basilisk",
+    "lines": [
+     "Legend: Bishop Siro drives a basilisk out of a well",
+     "beside his church. A plaque still marks the spot."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S36"
+    ],
+    "conf": "low",
+    "kind": "legend"
+   },
+   {
+    "y": 476,
+    "title": "Rome's Western Empire ends",
+    "lines": [
+     "Genoa passes to Odoacer, then to the Goths."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 550,
+    "title": "A port for Byzantium",
+    "lines": [
+     "After the Gothic War the emperors of the East hold the coast."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 569,
+    "title": "Milan's archbishop flees here",
+    "lines": [
+     "When the Lombards take Milan, the archbishop moves to Genoa,",
+     "still held by Byzantium."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 643,
+    "title": "The Lombards arrive",
+    "lines": [
+     "King Rothari conquers all of Liguria."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 774,
+    "title": "Under Charlemagne",
+    "lines": [
+     "Liguria becomes a county of the new empire."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 880,
+    "title": "The first walls we can date",
+    "lines": [
+     "Built around 848-889, with money from the Carolingians."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 935,
+    "title": "Saracen raid",
+    "lines": [
+     "In 935 raiders put the city to fire and sword."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 958,
+    "title": "Free from dukes and counts",
+    "lines": [
+     "A royal charter guarantees the Genoese their lands and liberties."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S4",
+     "S1"
+    ],
+    "conf": "medium",
+    "chapter": "The Superb"
+   },
+   {
+    "y": 985,
+    "title": "A saint moves inside the walls",
+    "lines": [
+     "Fearing theft, Bishop Landolfo carries Saint Siro's remains",
+     "into the walled city."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 1016,
+    "title": "Genoa and Pisa, allies",
+    "lines": [
+     "Together they smash an Andalusian fleet. Later they will be rivals."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1099,
+    "title": "The Commune is born",
+    "lines": [
+     "Neighborhood associations swear one pact: the Compagna.",
+     "Crusader crossbowmen sail for Jerusalem."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S4",
+     "S1"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1101,
+    "title": "The emerald that was not",
+    "lines": [
+     "Genoese bring home a green bowl from Caesarea, believed to be emerald,",
+     "even the Holy Grail. It is glass."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S11"
+    ],
+    "conf": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 1128,
+    "title": "A tower for the sailors",
+    "lines": [
+     "A first lighthouse rises on the western headland: the Lanterna."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S6"
+    ],
+    "conf": "low",
+    "target": "Lanterna",
+    "shot": "medium"
+   },
+   {
+    "y": 1155,
+    "title": "Walls in a hurry",
+    "lines": [
+     "Fearing Emperor Frederick Barbarossa, the whole city builds:",
+     "the chronicler says the key push took 53 days."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Porta Soprana",
+    "shot": "close"
+   },
+   {
+    "y": 1180,
+    "title": "A hostel for pilgrims",
+    "lines": [
+     "The Commenda shelters travelers bound for the Holy Land."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S10"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Commenda di San Giovanni di Pre",
+    "shot": "medium"
+   },
+   {
+    "y": 1230,
+    "title": "Bread in church",
+    "lines": [
+     "People ate focaccia even at weddings and funerals,",
+     "until Bishop Matteo Gambaro banned it during services."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S15"
+    ],
+    "conf": "low",
+    "kind": "food"
+   },
+   {
+    "y": 1261,
+    "title": "Keys to the Black Sea",
+    "lines": [
+     "An alliance with Byzantium opens Galata, Caffa and the Black Sea."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S1",
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1284,
+    "title": "Meloria: Pisa is broken",
+    "lines": [
+     "93 Genoese galleys crush the Pisan fleet."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1298,
+    "title": "A prisoner tells a story",
+    "lines": [
+     "In a Genoese jail, the Venetian Marco Polo dictates his travels",
+     "to a cellmate, Rustichello of Pisa."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S12"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1339,
+    "title": "Genoa's first Doge",
+    "lines": [
+     "Simone Boccanegra is chosen. The office will last until 1797."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S4",
+     "S9"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "chapter": "Doges, bankers, admirals"
+   },
+   {
+    "y": 1348,
+    "title": "The ships bring the plague",
+    "lines": [
+     "From Caffa, Genoese ships carry the Black Death west."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S3"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1350,
+    "title": "A bigger ring",
+    "lines": [
+     "New walls, about 4.5 km around 155 hectares.",
+     "Petrarch soon calls Genoa 'La Superba', the Proud."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "saying"
+   },
+   {
+    "y": 1407,
+    "title": "The bank that ran an empire",
+    "lines": [
+     "The Bank of Saint George opens: among the oldest state deposit banks."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S3",
+     "S4"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Palazzo San Giorgio",
+    "shot": "medium"
+   },
+   {
+    "y": 1451,
+    "title": "A wool weaver's son",
+    "lines": [
+     "Christopher Columbus is born in Genoa around this year."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S3"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1507,
+    "title": "A fortress against the city",
+    "lines": [
+     "The French king builds a fort at the foot of the Lanterna,",
+     "to keep the Genoese in line."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S6"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1528,
+    "title": "Andrea Doria's republic",
+    "lines": [
+     "The admiral switches to Spain and rewrites the constitution.",
+     "Doges now serve two years."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S3",
+     "S4"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1543,
+    "title": "The Lanterna we know",
+    "lines": [
+     "Rebuilt with money from the Bank of Saint George: 77 m tall."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S6"
+    ],
+    "conf": "high",
+    "target": "Lanterna",
+    "shot": "close"
+   },
+   {
+    "y": 1550,
+    "title": "Strada Nuova",
+    "lines": [
+     "The richest families line one new street with palaces,",
+     "today part of the UNESCO 'Rolli'."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S35"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "area:[44.411,8.9325,220]",
+    "shot": "medium"
+   },
+   {
+    "y": 1590,
+    "title": "Denim's grandfather",
+    "lines": [
+     "Genoa sells a tough cotton cloth for work clothes.",
+     "In French, Genoa is Genes: hence 'jeans'."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S13"
+    ],
+    "conf": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 1630,
+    "title": "A wall over the mountains",
+    "lines": [
+     "New ramparts run along the ridges around the whole amphitheater:",
+     "about 12.6 km uphill, plus the sea front."
+    ],
+    "hold_s": 6,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "chapter": "The walls on the ridges"
+   },
+   {
+    "y": 1656,
+    "title": "The plague of 1656",
+    "lines": [
+     "About half the city dies, perhaps more."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S3",
+     "S5"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1684,
+    "title": "Bombs from the sea",
+    "lines": [
+     "Louis XIV's fleet shells Genoa. The Doge must go to Versailles",
+     "to apologize, though the law forbids him to leave."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S3"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1746,
+    "title": "A stone against an empire",
+    "lines": [
+     "Tradition: a boy nicknamed Balilla throws a stone at Austrian soldiers",
+     "and the city rises. No document of the time names him."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S3"
+    ],
+    "conf": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 1782,
+    "title": "The devil's violinist",
+    "lines": [
+     "Niccolo Paganini is born in the old alleys."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S17"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1797,
+    "title": "The Republic falls",
+    "lines": [
+     "After seven centuries, Napoleon's Ligurian Republic takes over."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S3",
+     "S4"
+    ],
+    "conf": "medium",
+    "chapter": "From Napoleon to Italy"
+   },
+   {
+    "y": 1800,
+    "title": "Starved under siege",
+    "lines": [
+     "Austrians and the British blockade Massena's garrison.",
+     "Some 30,000 people die of hunger and disease."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S3",
+     "S30"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1815,
+    "title": "Given to Savoy",
+    "lines": [
+     "The Congress of Vienna hands Genoa to the Kingdom of Sardinia."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1828,
+    "title": "The Carlo Felice opens",
+    "lines": [
+     "The new opera house opens with a premiere by Bellini."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S21"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Teatro Carlo Felice",
+    "shot": "medium"
+   },
+   {
+    "y": 1847,
+    "title": "Italy's anthem",
+    "lines": [
+     "A 20-year-old Genoese, Goffredo Mameli, writes 'Fratelli d'Italia'."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S16"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1852,
+    "title": "Pesto, on paper",
+    "lines": [
+     "'La Vera Cuciniera Genovese' prints the first written recipe:",
+     "basil and garlic in a mortar."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S14"
+    ],
+    "conf": "medium",
+    "kind": "food"
+   },
+   {
+    "y": 1854,
+    "title": "Through the mountains",
+    "lines": [
+     "A railway finally links Genoa to Turin."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S22"
+    ],
+    "conf": "medium",
+    "target": "Piazza Principe",
+    "shot": "medium"
+   },
+   {
+    "y": 1860,
+    "title": "The Thousand set sail",
+    "lines": [
+     "From Quarto, Garibaldi's volunteers leave to conquer the South."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S3"
+    ],
+    "conf": "low",
+    "kind": "people",
+    "target": "area:[44.3886,8.9957,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1893,
+    "title": "Italy's oldest football club",
+    "lines": [
+     "British residents found Genoa Cricket and Athletic Club."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S18"
+    ],
+    "conf": "medium",
+    "kind": "sport",
+    "chapter": "Port of the world"
+   },
+   {
+    "y": 1898,
+    "title": "The first champions",
+    "lines": [
+     "Genoa wins Italy's first championship, then eight more."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S18"
+    ],
+    "conf": "medium",
+    "kind": "sport"
+   },
+   {
+    "y": 1926,
+    "title": "Greater Genoa",
+    "lines": [
+     "Nineteen towns are merged. From 335,000 to 580,000 people overnight."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S23"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1941,
+    "title": "A shell in the cathedral",
+    "lines": [
+     "A British naval shell pierces San Lorenzo and does not explode."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S7"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "target": "Cathedral of San Lorenzo",
+    "shot": "close"
+   },
+   {
+    "y": 1945,
+    "title": "The city frees itself",
+    "lines": [
+     "The German command surrenders to the partisans before the Allies arrive."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S3"
+    ],
+    "conf": "low",
+    "kind": "people"
+   },
+   {
+    "y": 1962,
+    "title": "A runway on the sea",
+    "lines": [
+     "The airport is built on land taken from the water."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S27"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1991,
+    "title": "Sampdoria's scudetto",
+    "lines": [
+     "The other club of the city wins Serie A."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S19"
+    ],
+    "conf": "medium",
+    "kind": "sport"
+   },
+   {
+    "y": 1992,
+    "title": "Back to the old harbor",
+    "lines": [
+     "For Columbus's 500th anniversary, Renzo Piano reopens the waterfront."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S26",
+     "S25"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Aquarium of Genoa",
+    "shot": "medium",
+    "chapter": "Today"
+   },
+   {
+    "y": 2007,
+    "title": "Pesto by mortar",
+    "lines": [
+     "Since 2007 Genoa hosts the world championship of mortar-made pesto."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S14"
+    ],
+    "conf": "medium",
+    "kind": "food"
+   },
+   {
+    "y": 2018,
+    "title": "The Morandi bridge falls",
+    "lines": [
+     "14 August 2018: 43 dead. A new bridge by Renzo Piano opens in 2020."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S24"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "events": [],
+  "recap": {
+   "seconds": 20,
+   "text": "2,500 years between the mountains and the sea"
+  },
+  "cta": "Which city should grow next? Tell me in the comments",
+  "sources_card": {
+   "seconds": 8,
+   "max": 14,
+   "no_ai": "NO AI: every frame is rendered from open data",
+   "items": [
+    "Buildings, streets, parks: © OpenStreetMap contributors (ODbL)",
+    "Old town ages: Comune di Genova, building periods (CC BY 4.0), by century",
+    "Other ages: ISTAT 2011 census sections, statistical",
+    "Terrain: Copernicus GLO-30 DEM (ESA / European Commission), exaggerated",
+    "History: Wikipedia EN/IT (sources in the description)",
+    "Ancient city, walls and harbor: approximate reconstruction"
+   ]
+  }
+ },
+ "_notes": [
+  "Ring e tracciati disegnati a mano; date dei moli/riempimenti approssimate (conf low). Voci 'not verified' nelle note dei monumenti."
+ ]
+}
