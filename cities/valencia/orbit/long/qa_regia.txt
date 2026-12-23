@@ -1,7 +1,7 @@
 (a) vuoti > 10 s: nessuno (massimo fra schede/soste 9.5 s)
 (b) camera ferma > 8 s con anno che avanza > 10: nessuna
 (c) soggetto in quadro per 74 voci: tutte
-(d) primi 20 s: mare/acqua massimo 0% del terreno inquadrato; terreno con edifici entro ~150 m minimo 78%
+(d) primi 20 s: mare massimo 0% del terreno inquadrato; terreno con edifici entro ~150 m minimo 22%
 (e) anni all'indietro (13 s -> notte): 0
     zoom   62.5-  73.5 anno  1262.0 Cathedral                          distanza   265 m, altezza 55 m
     zoom  117.5- 127.5 anno  1398.0 Torres de Serrans                  distanza   173 m, altezza 33 m

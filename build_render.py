@@ -768,6 +768,8 @@ if _ph_items:
     # stessi materiali della terra di base (campi a toppe, tessuto urbano): una tinta piatta si vedeva come striscia dritta
     _phm = {'field': land_mat('fields'), 'urban': (mat('ph_urban', srgb(ST['urban_phase']), 0.95) if ST.get('urban_phase') else land_mat('urban')),   # Siviglia: tinta unita (il mosaico a celle era per NYC)
             'site': mat('ph_site', srgb(ST.get('site_ground', '#a5774a')), 1.0),   # cantiere: terra nuda ocra
+            'drybed': mat('ph_drybed', srgb(ST.get('drybed_ground', '#9c8a66')), 1.0),   # alveo abbandonato (Valencia 1970-85): ghiaia chiara
+            'dig': mat('ph_dig', srgb(ST.get('dig_ground', '#4a2f1d')), 1.0),   # scavo aperto (Valencia Plan Sur): terra scura
             'park': mat('ph_park', srgb(ST.get('park_ground', '#5f8a3e')), 1.0), 'marsh': marsh_mat(),
             'rock': mat('ph_rock', srgb(ST.get('rock_ground', '#a89c86')), 1.0)}   # roccia calcarea (Marsiglia, basi dei forti, 16 dic): grigio-beige, piu' scuro delle mura
     for i_, ((f_, t_, c_), rings_) in enumerate(sorted(_ph_items.items())):

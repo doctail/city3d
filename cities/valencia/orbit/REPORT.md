@@ -13,6 +13,11 @@ Monumenti: `data_valencia_src/landmarks.json.gz` rigenerato (il pod usa quello).
 Inquadrature scritte per tempo in fondo a `make_orbit.py` (blocco c): primi 30 s in movimento, Porta di Ferro da vicino (modello arricchito in `tools/valencia_profiles.py`), Hemisferic fermo per la sua scheda, piazza del convento prima del mare, alluvione tenuta nella scheda del 1961 e poi Plan Sur con il nuovo alveo in quadro.
 Gate LIGHT: VERDE (22 fogli, uno ogni 2,5 s).
 
+## Secondo giro: Plan Sur e primi 20 s
+- Edifici "spariti" nella vista larga: nel render non c'è culling né LOD né foschia sugli edifici (tutti i 38.235 caricati). È il dato: nel 1961 sono nati 17.434 edifici catastali + 4.125 predecessori (il catasto ha l'anno dell'edificio attuale; il demolito è coperto solo in parte da hist), e verso sud c'era davvero huerta. Alla distanza di prima (5,9 km da sud) si vedeva quasi solo la parte rada.
+- Plan Sur: camera su centro + nuovo alveo (5,5 km, az -45→-65); cantiere che avanza a 14 tratti 1964-68,9 (`tools/valencia_plansur.py`, scrive in story.json history.water: argini ocra, scavo scuro), acqua dal 22/12/1969; vecchio letto asciutto 1970-85 in ghiaia (`drybed` in build_render.py).
+- Primi 20 s: città con il Turia in quadro; qa_regia (d) conta solo il mare (x > 3 km), non il fiume.
+
 ## Note
 - L'overlay mostra solo la prima riga di ogni card: la prima riga deve reggere da sola.
 - Piena 1957: `flood_rough` 0.9 in city_valencia.json toglie i riflessi bianchi (default 0.25 invariato per le altre città).

@@ -82,10 +82,10 @@ for t in np.arange(0, 20.01, 1.0):
             v = f + r * i * HX + u * j * HY
             if v[2] >= -1e-3: continue
             q = p + v * (-p[2] / v[2]); n += 1
-            w += not L.contains(Point(q[0], q[1]))
+            w += q[0] > 3000 and not L.contains(Point(q[0], q[1]))   # solo mare (a est): il Turia in primo piano e' voluto
             c += any(b_ <= y_ < d_ for k in (-1, 0, 1) for m in (-1, 0, 1) for b_, d_ in cell.get((int(q[0] // 100) + k, int(q[1] // 100) + m), []))
     wm = max(wm, w / n); um = min(um, c / n)
-print(f'(d) primi 20 s: mare/acqua massimo {100 * wm:.0f}% del terreno inquadrato; terreno con edifici entro ~150 m minimo {100 * um:.0f}%'); ok &= wm < 0.1
+print(f'(d) primi 20 s: mare massimo {100 * wm:.0f}% del terreno inquadrato; terreno con edifici entro ~150 m minimo {100 * um:.0f}%'); ok &= wm < 0.1
 # (e)
 dy = np.diff([yr(t) for t in np.arange(13.0, T, 0.05)]); print(f'(e) anni all\'indietro (13 s -> notte): {int((dy < -0.05).sum())}'); ok &= not (dy < -0.05).any()
 # (f) zoom: monumento al centro durante la sosta, camera sopra 45 m

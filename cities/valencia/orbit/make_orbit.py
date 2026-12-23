@@ -187,14 +187,16 @@ for fn in ('schedule_valencia.json',):
     a, b = win['The seaside towns join']
     c0 = win['A convent becomes the main square (1891)'][0]; sq = [*pr.L(39.4703, -0.3769), 10.0]
     focus([[c0, sq, 1000.0, 68.0, 42.0], [a - 0.9, sq, 1000.0, 74.0, 42.0], [a + 1.4, mid, 6600.0, 90.0, 46.0], [a + 2.0, mid, 6600.0, 90.0, 46.0], [a + 4.4, cab, 1900.0, 80.0, 40.0], [b - 1.0, cab, 1800.0, 76.0, 40.0]], 2.0, 3.5)
-    # piena tenuta ferma, poi Plan Sur piu' vicino, da sud: citta' dietro, canale in primo piano
+    # piena tenuta ferma
     g_, d_, a_, e_ = at(win['The Turia floods'][0] + 2.0)
     focus([k + [False] for k in hold(win['The Turia floods'][0] + 2.0, win['The Plan Sur'][1] - 1.5, g_, d_, a_, e_)], 2.0, 4.0)
-    gs = [*pr.L(39.4525, -0.3850), 10.0]   # a meta' fra centro e nuovo alveo: citta' in alto, canale in primo piano
-    focus(hold(win['PLAN SUR: THE RIVER IS MOVED (1964-69)'][0] + 0.8, win['The river is moved'][1], gs, 5900.0, -106.0, 53.0, -0.15), 6.0, 3.5)
+    # Plan Sur: citta' densa al centro, nuovo alveo a sinistra (cantiere che avanza, poi acqua), vecchio letto a destra; giro lento
+    focus(hold(win['PLAN SUR: THE RIVER IS MOVED (1964-69)'][0] + 0.8, win['The river is moved'][1], [-700.0, -2100.0, 10.0], 5500.0, -45.0, 49.0, -1.2), 6.0, 3.5)
     # primi 30 s: si parte vicini e di lato, la camera gira e si apre
     V = Pn - Gn; e = np.sin(np.clip(T / 30.0, 0, 1) * math.pi / 2); th = np.radians(42.0 * (1 - e)); k_ = 0.6 + 0.4 * e
     Pn = Gn + np.stack([V[:, 0] * np.cos(th) - V[:, 1] * np.sin(th), V[:, 0] * np.sin(th) + V[:, 1] * np.cos(th), V[:, 2]], 1) * k_[:, None]
+    # primi 20 s: la citta' CON il Turia (fiume in primo piano e di lato)
+    focus([[0.0, [150.0, 300.0, 10.0], 1350.0, 100.0, 36.0], [10.0, [150.0, 300.0, 10.0], 1550.0, 80.0, 36.0], [20.0, [100.0, 250.0, 10.0], 1800.0, 62.0, 38.0]], 1.0, 14.0)
     s['cam'] = [[k[0], [round(float(v), 1) for v in Pn[i]], [round(float(v), 1) for v in Gn[i]], k[3]] for i, k in enumerate(s['cam'])]
     if True:
         for name, y1 in RAMP.items():
