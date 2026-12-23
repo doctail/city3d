@@ -270,11 +270,7 @@
   ]
  },
  "shorts": [
-  [
-   "A",
-   1,
-   12276,
-   18
-  ]
+  ["1", 1, 816, 1, "schedule_valencia_short1.json"],
+  ["2", 1, 816, 1, "schedule_valencia_short2.json"]
  ]
 }
