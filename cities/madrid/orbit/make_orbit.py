@@ -112,11 +112,13 @@ for c in s['cards']:   # il cartello di un monumento entra quando la camera e' a
 r0 = s['end_plan']['recap'][0]   # recap: punto di vista fisso da subito (la camera in transito inquadrava 3 s di soli campi)
 pose = min(s['cam'], key=lambda k: abs(k[0] - (r0 + 4.0)))
 s['cam'] = [[k[0], pose[1], pose[2], pose[3]] if r0 <= k[0] <= r0 + 4.0 else k for k in s['cam']]
-# apertura (0-80 s): il borgo murato e' il soggetto, sempre intero; la camera gira (4 gradi/s) e scopre il Manzanares. [t, x, y, distanza, inclinazione]
-OPEN = [[0, -915, 95, 450, 29], [6, -912, 85, 520, 30], [10, -905, 60, 700, 31], [27, -905, 45, 820, 35], [40, -910, 30, 840, 37], [46, -990, 20, 1030, 38], [52, -890, -40, 1150, 38],
+# apertura (0-80 s): il borgo murato e' il soggetto, sempre intero; la camera gira e scopre il Manzanares. [t, x, y, distanza, inclinazione]
+OPEN = [[0, -925, 130, 330, 27], [3, -922, 122, 345, 25], [6, -915, 100, 410, 21], [9, -910, 75, 490, 23], [12, -905, 65, 620, 28], [16, -905, 55, 780, 32], [27, -905, 45, 820, 35], [40, -910, 30, 840, 37], [46, -990, 20, 1030, 38], [52, -890, -40, 1150, 38],
         [58, -800, -130, 1700, 38], [64, -720, -160, 1850, 38], [71, -520, -200, 2150, 38], [80, -450, -200, 2350, 38]]
 def _az(k): return math.degrees(math.atan2(k[1][0] - k[2][0], k[1][1] - k[2][1]))
-k80 = min(s['cam'], key=lambda k: abs(k[0] - 80.0)); A0 = _az(k80) % 360 + 360 - 4.0 * 80.0
+k80 = min(s['cam'], key=lambda k: abs(k[0] - 80.0)); E80 = _az(k80) % 360
+E80 += 360 * round((450 - E80) / 360)
+RATE = (E80 - 130.0) / 75.0; A0 = 130.0 - 5.0 * RATE   # a 5 s si guarda a ovest (fiume), a 80 s si riprende l'orbita
 def _interp(t, i): return next((a[i] + (b[i] - a[i]) * (t - a[0]) / (b[0] - a[0]) for a, b in zip(OPEN, OPEN[1:]) if a[0] <= t <= b[0]), OPEN[-1][i])
 def _open(k):
     t = k[0]
@@ -124,8 +126,8 @@ def _open(k):
     u = min(max((t - 80.0) / 18.0, 0.0), 1.0); u = u * u * (3 - 2 * u)   # raccordo con l'orbita
     tx, ty, d, el = (_interp(min(t, 80.0), i) for i in (1, 2, 3, 4))
     v = [a - b for a, b in zip(k[1], k[2])]; d0 = math.sqrt(sum(x * x for x in v)); el0 = math.degrees(math.asin(v[2] / d0))
-    da = (_az(k) - (A0 + 4.0 * t) + 180) % 360 - 180
-    az = math.radians(A0 + 4.0 * t + u * da)
+    da = (_az(k) - (A0 + RATE * t) + 180) % 360 - 180
+    w = min(max((t - 6.0) / 16.0, 0.0), 1.0); az = math.radians(A0 + RATE * t - 40.0 * (1.0 - w * w * (3 - 2 * w)) + u * da)   # all'inizio guarda a ovest: il fiume in alto
     tx, ty, d, el = tx + u * (k[2][0] - tx), ty + u * (k[2][1] - ty), d + u * (d0 - d), math.radians(el + u * (el0 - el))
     tg = [round(tx, 1), round(ty, 1), k[2][2]]
     return [k[0], [round(tx + d * math.cos(el) * math.sin(az), 1), round(ty + d * math.cos(el) * math.cos(az), 1), round(tg[2] + d * math.sin(el), 1)], tg, k[3]]
