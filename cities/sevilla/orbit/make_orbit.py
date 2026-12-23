@@ -1,15 +1,16 @@
-"""Siviglia Long 'camera alta rotante' (formula Timelapse Cities). La storia (cities/sevilla/story.json) NON viene modificata:
-soggetti delle schede, override e percorso del centro stanno qui. Uso (dalla radice del repo):
-  python3 cities/sevilla/orbit/make_orbit.py [data_dir] [out_dir]   -> out_dir/schedule_long.json, _night, piano*.json, orbit/regia.txt
+"""Siviglia Long 'camera alta rotante' (Timelapse Cities, regole story_first del 22/12: si parte dal 1248, niente notte, recap 20 s).
+La storia (cartelli, kind, titolo) sta in cities/sevilla/story.json; soggetti delle schede e percorso del centro stanno qui. Uso (dalla radice del repo):
+  python3 cities/sevilla/orbit/make_orbit.py [data_dir] [out_dir]   -> out_dir/schedule_long.json, piano*.json, orbit/regia.txt
 Il centro e la quota del giro seguono nel TEMPO (orbit.t_path) il soggetto della scheda sullo schermo; fra le schede la citta' dell'anno."""
 import copy, json, os, subprocess, sys
 import numpy as np
 from kit import regia_kit as RK
+from kit.geo import load_story
 
 DATA = sys.argv[1] if len(sys.argv) > 1 else 'data_sevilla'
 OUT = sys.argv[2] if len(sys.argv) > 2 else 'cities/sevilla/orbit/long'
-DUR = int(os.environ.get('DUR', 585)); NIGHT = DUR - 15
-OVR = {'camera': 'orbit_high', 'duration': DUR, 'night_t': NIGHT, 'open': {'year': 2026, 'rewind_to': 1248, 'story_lead': 0.3},
+DUR = int(os.environ.get('DUR', 660))
+OVR = {'duration': DUR,
        'orbit': {'deg_s': 0.9, 'alt': 1200, 'el': 38, 'zoom_in': 3.0, 'zoom_out': 3.0, 'hold_min': 2.0, 'terrain_z': True}}
 # citta' dell'anno: [anno, x, y, quota]  (metri, origine = city.lat0/lon0; nucleo murato a nord della Cattedrale, poi espansione a est)
 CITY = [[1248, 30, 420, 760], [1500, 20, 480, 860], [1800, 60, 480, 1050], [1900, 80, 450, 1150], [1930, 150, 200, 1400],
@@ -17,8 +18,13 @@ CITY = [[1248, 30, 420, 760], [1500, 20, 480, 860], [1800, 60, 480, 1050], [1900
 PAN, PULL, VMAX = 0.8, 0.22, 260.0
 # soggetto di ogni scheda (chiave = inizio del titolo): nome di monumento (= zoom) oppure (x, y) della zona; assente = citta' dell'anno
 CARD = {
- 'Ferdinand III takes': (-100, 150), 'The king dies': 'Real Alcázar', 'Earthquake': 'Giralda', "Peter's palace": 'Real Alcázar',
- 'A Christian crown': (-20, 0), 'Cathedral works': (-60, -20), 'The Inquisition': (-900, -150), 'Gateway to the Americas': (-350, -300),
+ 'Ferdinand III takes': (-100, 150), 'The king dies': 'Real Alcázar',
+ 'A city on a great': (-400, -100, 1.0), 'The ships that': (-750, -100), '"It has not': (-90, 280), 'The skull over': (270, -60),
+ '15,000 books': (-700, 650), 'The gardeners': (230, 1750), 'Cervantes': (-150, 350), 'Velázquez': (280, 700), 'Murillo': (250, -100),
+ 'Don Juan': (100, 100), 'A rich man': (-310, -190), 'Merchants from': (-200, -150), 'The Black Death': (0, 700), 'Kings on': (-60, -10), 'Yellow fever': (-100, 500), 'Two potters': 'Giralda', 'Figaro': (-60, -20), 'A poet': (-320, 1230), 'Carmen rolls': (170, -575),
+ 'The April Fair': (480, -650), 'Football on': (-600, -1750), 'Cruzcampo': (2450, 190), 'The bullfighter': (-1000, 0), '"Long live': (940, -2500),
+ 'The world comes': (-1100, 3200), 'Marmalade': (-100, 200), 'Seven out': (1850, -200), 'Earthquake': 'Giralda', "Peter's palace": 'Real Alcázar',
+ 'A Christian crown': (-20, 0), '"They will think': (-60, -20), 'The Inquisition': (-900, -150), 'Gateway to the Americas': (-350, -300),
  'Magellan': (-500, -550), 'A new top': (-12, 0), 'The lagoon': (-110, 1330), 'The Great Plague': (100, 800),
  'Trade moves': (-500, -450), 'Royal Tobacco': (170, -575), 'Lisbon earthquake': (-180, -200), 'Torre del Oro': 'Torre del Oro',
  'The Maestranza': 'Maestranza Bullring', 'French occupation': (0, 300), 'Encarnación convent': (56, 762), 'A market square': 'Encarnación',
@@ -27,12 +33,12 @@ CARD = {
  'The Guadalquivir floods': (-850, -200), 'The river will move': (-1300, 300), 'Ibero-American': (488, -950),
  'Spanish Civil': (0, 300), 'Chapina is plugged': (-1250, 800), 'Los Remedios': (-750, -1100), 'Tamarguillo': (1100, 850),
  'Another flood': (-650, -600),  'Encarnación market': (56, 762), 'Expo bridges': (-200, 2100), 'The plug moves': (-500, 2800),
- 'Santa Justa': 'Santa Justa station', 'Centenario Bridge': (-150, -2600, 1.15), 'Expo 92 opens': (-900, 1900),
- 'High-speed rail': (1480, 560), 'Isla': (-1025, 2030), 'Metropol': 'Metropol Parasol', 'Torre Sevilla': (-1586, 552)}
+ 'High-speed rail': 'Santa Justa station', 'Expo 92 opens': (-900, 1900),
+ 'Isla': (-1025, 2030), 'Metropol': 'Metropol Parasol', 'Torre Sevilla': (-1586, 552)}
 # soste della story: soggetto della camera per quelle senza monumento, e fasi del monumento durante la sosta (lm_year)
 # y0/y1 delle soste ritoccati perche' l'anno non torni indietro (la scheda successiva ha anno minore della fine sosta)
 SOSTA = {'Seville under': {'y1': 1248.5},
-         'The Great Mosque': {'y0': 1402.2, 'lm_y0': 1402.0, 'lm_y1': 1519.5},
+         'The Great Mosque': {'y0': 1402.2, 'y1': 1433.0, 'lm_y0': 1402.0, 'lm_y1': 1519.5},
          'The Casa de': {'y1': 1503.0},
          'The Giralda': {'y1': 1558.0, 'lm_y0': 1557.9, 'lm_y1': 1568.1},
          'The walls': {'y0': 1868.1},
@@ -40,12 +46,10 @@ SOSTA = {'Seville under': {'y1': 1248.5},
          'The river is moved': {'y0': 1981.3, 'y1': 1983.0, 'dur': 9.0, 'target': 'xy:[-1500,900,1.6]'},
          'Expo 92': {'y0': 1992.3, 'y1': 1992.3, 'lm_y0': 1989.0, 'lm_y1': 1992.2},
          'Torre Sevilla': {'y0': 2015.0, 'y1': 2015.0, 'lm_y0': 2008.5, 'lm_y1': 2015.2}}
-DROP = ('Centenario Bridge',)   # 4 km a sud fra Santa Justa e la Cartuja: la camera non ci arriva; il ponte e' gia' nella scheda "Expo bridges rise"
-CARD_Y = {'High-speed rail': 1992.29}   # subito dopo Santa Justa (stesso posto), prima del blocco Cartuja
-CARD_HOLD = {'A city of about': 9.0}   # tratto scoperto di 10,2 s
+CARD_HOLD = {}
 CARD_SHOT = {'A market square': 'top'}   # mercato basso fra le case: si vede solo dall'alto
 CARD_LM = {'Torre del Oro': {'lm_y0': 1759.0, 'lm_y1': 1760.6}, 'The Maestranza': {'lm_y0': 1761.0, 'lm_y1': 1881.0}, 'Isabel II Bridge opens': {'lm_y0': 1845.0, 'lm_y1': 1852.1},
-           'Santa Justa': {'lm_y0': 1989.0, 'lm_y1': 1991.4}, 'Centenario': {'lm_y0': 1989.0, 'lm_y1': 1991.9},
+           'High-speed rail': {'lm_y0': 1989.0, 'lm_y1': 1991.4}, 'Centenario': {'lm_y0': 1989.0, 'lm_y1': 1991.9},
            'Metropol': {'lm_y0': 2006.8, 'lm_y1': 2011.4}, 'A market': {'lm_y0': 1819.9, 'lm_y1': 1820.6}}
 
 EARLY = {'Maestranza Bullring': 1765.5, 'Plaza de España': 1919.5, 'Santa Justa station': 1990.4, 'Alamillo Bridge': 1990.6}
@@ -56,11 +60,10 @@ def pick(table, title):
     k = max((k for k in table if title.startswith(k)), key=len, default=None); return table.get(k)
 
 def story():
-    st = json.load(open('cities/sevilla/story.json'))
+    st = load_story('sevilla')
     st['regia'].update(copy.deepcopy(OVR)); st['regia'].pop('drone', None); st['regia'].pop('max_duration', None)
-    st['montaggio']['cards'] = [c for c in st['montaggio']['cards'] if not c['title'].startswith(DROP)]
     for c in st['montaggio']['cards']:
-        c['y'] = pick(CARD_Y, c['title']) or c['y']; c['shot'] = pick(CARD_SHOT, c['title']) or c.get('shot', 'medium')
+        c['shot'] = pick(CARD_SHOT, c['title']) or c.get('shot', 'medium')
         c['hold_s'] = pick(CARD_HOLD, c['title']) or c.get('hold_s')
         v = pick(CARD, c['title'])
         if v is not None: c['target'] = v if isinstance(v, str) else f'xy:[{v[0]},{v[1]},{v[2] if len(v) > 2 else 1}]'   # per le zone il 3o valore e' il moltiplicatore di quota
@@ -100,16 +103,16 @@ st['regia']['orbit']['t_path'] = t_path(r1, D)
 os.makedirs(OUT, exist_ok=True)
 r = RK.run(st, data_dir=DATA, out_dir=OUT, regia_dir='cities/sevilla/orbit', write=True, quiet=True)
 RM = json.load(open('cities/sevilla/models/real_models.json'))   # modelli Sketchfab CC BY (cities/sevilla/MODELLI_SKETCHFAB.md)
-for a in ('', '_night'):
-    s_ = json.load(open(f'{OUT}/schedule_sevilla{a}.json')); s_['real_models'] = RM
-    s_['duration_auto'] = True   # sfx_kit: playlist A>B>A (musica 511,5 s, video 585 s)
-    # la moschea scompare insieme alla crescita della Cattedrale (l'anno della citta' e' fermo): stesse fasi lm_year
-    # monumento visibile gia' durante l'avvicinamento (niente campo vuoto): la sua fase parte con lo zoom, da uno stato gia' riconoscibile
-    for l in s_['lm_year']:
-        if l[2] in EARLY:
-            l[0] = round(l[0] - 2.6, 2); l[3] = EARLY[l[2]]
-    s_['lm_year'] += [[l[0], l[1], 'Great Mosque', l[3], l[4]] for l in s_['lm_year'] if l[2] == 'Cathedral']
-    json.dump(s_, open(f'{OUT}/schedule_long{a or ""}.json', 'w')); os.remove(f'{OUT}/schedule_sevilla{a}.json')
+s_ = json.load(open(f'{OUT}/schedule_sevilla.json')); s_['real_models'] = RM
+s_['duration_auto'] = True   # sfx_kit: playlist A>B>A (la musica e' piu' corta del video)
+# monumento visibile gia' durante l'avvicinamento (niente campo vuoto): la sua fase parte con lo zoom, da uno stato gia' riconoscibile
+for l in s_['lm_year']:
+    if l[2] in EARLY:
+        l[0] = round(l[0] - 2.6, 2); l[3] = EARLY[l[2]]
+# la moschea scompare insieme alla crescita della Cattedrale (l'anno della citta' e' fermo): stesse fasi lm_year
+s_['lm_year'] += [[l[0], l[1], 'Great Mosque', l[3], l[4]] for l in s_['lm_year'] if l[2] == 'Cathedral']
+json.dump(s_, open(f'{OUT}/schedule_long.json', 'w')); os.remove(f'{OUT}/schedule_sevilla.json')
+R0 = s_['end_plan']['recap'][0]   # il recap rifa' tutti gli anni in 20 s: sempre fotogrammi veri
 for step, name in ((4, 'piano'), (6, 'piano_step6')):
-    subprocess.run([sys.executable, 'tools/render_sparse.py', 'plan', f'{OUT}/schedule_long.json', f'{OUT}/{name}.json', '--step', str(step), '--full', '0:20', f'{NIGHT - 3}:{DUR}'], check=True)
+    subprocess.run([sys.executable, 'tools/render_sparse.py', 'plan', f'{OUT}/schedule_long.json', f'{OUT}/{name}.json', '--step', str(step), '--full', '0:20', f'{int(R0) - 1}:{DUR}'], check=True)
 print('avvisi:', r['warnings']); print('zoom', len(r['sched']['zoom_t']), 'lm_year', [l[2] for l in r['sched']['lm_year']])

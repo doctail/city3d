@@ -445,10 +445,30 @@ def add_bld(bm, col, vyear, vdie, b):
         if _rf in ST['roof_rf']: rpal = ST['roof_rf'][_rf]
     if b.get('ind') and ST.get('roof_ind') and not gl and not b.get('lm'): pal, rpal = ST.get('wall_ind', pal), ST['roof_ind']   # capannoni/magazzini (hist_kit water_clip.industrial): tetti in lamiera/ardesia, muri mattone-tan
     wc = srgb(rnd.choice(pal)); rc = srgb(rnd.choice(rpal)); wa = 0.5 if gl else 1.0
+    # tetti misti (opt-in style.roof_mix, Siviglia 23/12): terrazze piane (azoteas) fra le tegole, quota diversa per isolato, cortili. Caso deterministico
+    # sulla posizione (non usa rnd): senza la chiave nulla cambia.
+    RMX = ST.get('roof_mix'); patio_ = None; flat_ = False
+    long_ = bool(RMX) and poly.length > 500 and poly.area / poly.length < 6   # nastro lungo e sottile = tratto di mura nel Catasto: color pietra, non casa
+    if long_: wc = srgb(RMX.get('wall_long', '#c9a06c')); rc = wc
+    if RMX and not long_ and not gl and not b.get('lm') and not b.get('ind'):
+        cx_, cy_ = ring[0]; cell_ = float(RMX.get('cell', 90))
+        cr_ = random.Random(int(cx_ // cell_) * 73856093 ^ int(cy_ // cell_) * 19349663)   # isolato
+        br_ = random.Random(int(round(cx_ * 10)) * 83492791 ^ int(round(cy_ * 10)) * 2654435761)   # edificio
+        share_ = RMX.get('flat_old', 0.4) if ys < ST.get('era_split', 1900) else RMX.get('flat_new', 0.8)
+        share_ = min(0.97, max(0.0, share_ + cr_.uniform(-1, 1) * RMX.get('spread', 0.3)))
+        flat_ = br_.random() < share_
+        if flat_: rc = srgb(br_.choice(RMX['flat']))
+        k_ = 1.0 + cr_.uniform(-1, 1) * RMX.get('shade', 0.1) + br_.uniform(-1, 1) * RMX.get('shade', 0.1) * 0.5
+        rc = tuple(min(1.0, c_ * k_) for c_ in rc)
+        if poly.area > RMX.get('patio_min', 110) and br_.random() < RMX.get('patio', 0.0):   # cortile (patio) come rientro scuro/verde sul tetto
+            q_ = poly.representative_point(); f_ = RMX.get('patio_size', 0.32); h_ = math.sqrt(poly.area) * f_ / 2
+            sq_ = Polygon([(q_.x - h_, q_.y - h_), (q_.x + h_, q_.y - h_), (q_.x + h_, q_.y + h_), (q_.x - h_, q_.y + h_)])
+            if poly.contains(sq_): patio_ = (list(sq_.exterior.coords)[:4], srgb(br_.choice(RMX['patio_col'])))
     if ys < ST.get('no_windows_before', -99999): wa = 0.05   # Roma: case antiche e medievali senza finestre (stile Latos)
     z0_ = b.get('_z', 0.0) - b.get('_band', 0.0)   # quota del suolo rispetto alla fascia dell'oggetto (rilievo)
     vb = [bm.verts.new((x, yy, z0_ - (1.0 if dem_at else 0.0))) for x, yy in ring]   # con rilievo: muri 1 m sotto il suolo (pendii)
     pitched = (old and ys < 1840) or (ST.get('pitched_until') and ys < ST['pitched_until'] and poly.area < ST.get('pitched_max_area', 600) and not b.get('lm'))
+    if flat_ or long_: pitched = False
     # mansarda (Parigi, style.mansard): tetto in zinco/ardesia (rf='z' dalla BDNB): muri fino a h - mh, poi falda ripida rientrata
     if ST.get('mansard') and (b.get('rf') == 'z' or (ST.get('roof_rf') and not b.get('rf') and ys < 1930 and (ring[0][0] ** 2 + ring[0][1] ** 2) < ST.get('roof_rf_core', 4500) ** 2)) and not pitched and not gl and h > 11 and poly.area > 40 and len(ring) <= 40:
         mh = min(5.5, 0.32 * h); ins = min(2.2, math.sqrt(poly.area) * 0.12); n_ = len(ring); inner = []
@@ -480,6 +500,10 @@ def add_bld(bm, col, vyear, vdie, b):
             return
     vt = [bm.verts.new((x, yy, z0_ + h)) for x, yy in ring]; h = h + z0_
     vyear += [y] * (2 * len(ring)); vdie += [dd] * (2 * len(ring))
+    if patio_ and not pitched:
+        pv_ = [bm.verts.new((x, yy, h + 0.15)) for x, yy in patio_[0]]; vyear += [y] * 4; vdie += [dd] * 4
+        f = bm.faces.new(pv_)
+        for l in f.loops: l[col] = (*patio_[1], 0.0)
     if pitched:   # case antiche: tetto a falde (piramide sul centroide)
         rc2 = srgb(rnd.choice(ST['roof_old'] if ST.get('era_split') else OLDROOF)); cx, cy = poly.centroid.x, poly.centroid.y
         ap = bm.verts.new((cx, cy, h + min(6.0, math.sqrt(poly.area) * 0.45))); vyear.append(y); vdie.append(dd)
