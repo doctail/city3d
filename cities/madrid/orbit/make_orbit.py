@@ -112,6 +112,11 @@ for c in s['cards']:   # il cartello di un monumento entra quando la camera e' a
 r0 = s['end_plan']['recap'][0]   # recap: punto di vista fisso da subito (la camera in transito inquadrava 3 s di soli campi)
 pose = min(s['cam'], key=lambda k: abs(k[0] - (r0 + 4.0)))
 s['cam'] = [[k[0], pose[1], pose[2], pose[3]] if r0 <= k[0] <= r0 + 4.0 else k for k in s['cam']]
+def _turn(k):   # primi 50 s: la camera parte a est del castello (guarda a ovest, verso scarpata e Manzanares) e si riallinea girando
+    u = min(max((k[0] - 8.0) / 42.0, 0.0), 1.0); a = math.radians(-110.0 * (1.0 - u * u * (3 - 2 * u)))
+    vx, vy = k[1][0] - k[2][0], k[1][1] - k[2][1]   # azimut = atan2(x, y)
+    return [k[0], [round(k[2][0] + vx * math.cos(a) + vy * math.sin(a), 1), round(k[2][1] - vx * math.sin(a) + vy * math.cos(a), 1), k[1][2]], k[2], k[3]]
+s['cam'] = [_turn(k) if k[0] < 50.0 else k for k in s['cam']]
 s['qa_targets'] = {c['title']: c.get('target') for c in C}   # per qa_regia.py
 json.dump(s, open(p, 'w'))
 os.replace(p, os.path.join(od, 'schedule_long.json'))
