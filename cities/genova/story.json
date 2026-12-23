@@ -653,7 +653,14 @@
       260
      ]
     ]
-   }
+   },
+   "fire_soft": [
+    "Mago destroys Genoa",
+    "Saracen raid",
+    "French bombardment",
+    "Naval shelling of 1941",
+    "Air raids of 1942-44"
+   ]
   }
  },
  "sources": {
@@ -1564,20 +1571,20 @@
     "name": "Mago destroys Genoa",
     "ring": [
      [
-      44.40682836982088,
-      8.927536647055422
+      44.4062,
+      8.9284
      ],
      [
-      44.40682836982088,
-      8.932063352944578
+      44.4062,
+      8.9312
      ],
      [
-      44.40357163017912,
-      8.932063352944578
+      44.4042,
+      8.9312
      ],
      [
-      44.40357163017912,
-      8.927536647055422
+      44.4042,
+      8.9284
      ]
     ],
     "y": -205.0,
@@ -1595,24 +1602,24 @@
     "name": "Saracen raid",
     "ring": [
      [
-      44.41121394970146,
-      8.92722753227261
+      44.409,
+      8.9298
      ],
      [
-      44.41121394970146,
-      8.934772467727388
+      44.409,
+      8.9326
      ],
      [
-      44.40578605029853,
-      8.934772467727388
+      44.4068,
+      8.9326
      ],
      [
-      44.40578605029853,
-      8.92722753227261
+      44.4068,
+      8.9298
      ]
     ],
-    "y": 935.3,
-    "y1": 935.3599999999999,
+    "y": 934.99,
+    "y1": 935.05,
     "destroy": false,
     "flames": 25,
     "smoke": 5,
@@ -7814,12 +7821,13 @@
     "arch_w": 5,
     "arch_h": 10,
     "ang": 50,
-    "tower_plan": "round"
+    "tower_plan": "round",
+    "wings": 34
    },
    "phases": [
     {
-     "y": 1154,
-     "y1": 1158
+     "y": 1152,
+     "y1": 1154.5
     }
    ],
    "label": true,
@@ -7979,18 +7987,16 @@
   },
   {
    "name": "Palazzo San Giorgio",
-   "kind": "palace_courtyard",
+   "kind": "genova_sangiorgio",
    "at": [
     44.40917,
     8.92878
    ],
    "footprint": "none",
    "params": {
-    "l": 55,
-    "w": 32,
-    "wing_w": 10,
-    "h": 20,
-    "c": "#c9785a",
+    "l": 90,
+    "w": 56,
+    "h": 34,
     "ang": 75
    },
    "phases": [
@@ -8105,8 +8111,8 @@
    },
    "phases": [
     {
-     "y": 1628,
-     "y1": 1632.8
+     "y": 1626,
+     "y1": 1629
     }
    ],
    "label": true,
@@ -8606,7 +8612,7 @@
       "The Lanterna we know",
       "The Lanterna rebuilt (1543)"
      ],
-     "d": 700,
+     "d": 950,
      "h": 300,
      "sweep": 110,
      "lift": 900,
@@ -8649,12 +8655,16 @@
      "titles": [
       "Porta Soprana, gate of the walls (1155)"
      ],
-     "d": 150,
-     "h": 95,
+     "d": 260,
+     "h": 125,
      "sweep": 70,
      "blend": 3.0,
      "tail": -5.0,
-     "blend_out": 4.0
+     "blend_out": 4.0,
+     "city": [
+      -100,
+      0
+     ]
     },
     {
      "target": "Forte Sperone",
@@ -8663,13 +8673,13 @@
       "The New Walls on the ridges (1626-1639)"
      ],
      "cam": [
-      -822,
-      4318,
-      909
+      -900,
+      4700,
+      1150
      ],
      "look": [
       31,
-      2465
+      2300
      ],
      "city": [
       -200,
@@ -8681,7 +8691,8 @@
      "pivot": [
       -492,
       3618
-     ]
+     ],
+     "blend_out": 4.0
     },
     {
      "target": "Forte Diamante",
@@ -8689,13 +8700,13 @@
       "Forte Diamante guards the ridge (1750s)"
      ],
      "cam": [
-      692,
-      6585,
-      1092
+      1000,
+      8200,
+      1750
      ],
      "look": [
       -141,
-      4419
+      4000
      ],
      "city": [
       -200,
@@ -8707,7 +8718,8 @@
      "pivot": [
       442,
       5985
-     ]
+     ],
+     "blend_out": 4.0
     },
     {
      "target": "Aquarium of Genoa",
@@ -8778,9 +8790,82 @@
       74
      ]
     }
+   ],
+   "early": {
+    "until_t": 78,
+    "pan": 1.0,
+    "pull": 0.3
+   },
+   "alt_pull": true,
+   "d_keys": [
+    [
+     0,
+     1.7
+    ],
+    [
+     8,
+     1.6
+    ],
+    [
+     14,
+     0.8
+    ],
+    [
+     20,
+     0.85
+    ],
+    [
+     27,
+     1.6
+    ],
+    [
+     33,
+     0.75
+    ],
+    [
+     40,
+     0.85
+    ],
+    [
+     47,
+     1.5
+    ],
+    [
+     55,
+     0.75
+    ],
+    [
+     63,
+     1.3
+    ],
+    [
+     72,
+     0.85
+    ],
+    [
+     85,
+     1.0
+    ],
+    [
+     660,
+     1.0
+    ]
    ]
   },
-  "lm_recap": true
+  "lm_recap": true,
+  "early": {
+   "until_year": 900,
+   "hold_scale": 0.75,
+   "hold_min": 3.8,
+   "rate_mul": 7.0
+  },
+  "rate_bands": [
+   [
+    1800,
+    1995,
+    0.4
+   ]
+  ]
  },
  "montaggio": {
   "style": "mattia",
@@ -8839,7 +8924,9 @@
      "S1"
     ],
     "conf": "medium",
-    "kind": "legend"
+    "kind": "legend",
+    "target": "area:[44.4060,8.9293,250]",
+    "shot": "medium"
    },
    {
     "y": -205,
@@ -8853,33 +8940,9 @@
      "S1"
     ],
     "conf": "medium",
-    "kind": "people"
-   },
-   {
-    "y": -150,
-    "title": "A Roman trading post",
-    "lines": [
-     "Strabo calls it the market of the Ligurians."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S1"
-    ],
-    "conf": "medium"
-   },
-   {
-    "y": -120,
-    "title": "Walled by nature",
-    "lines": [
-     "The Apennines rise straight from the shore.",
-     "Flat land is scarce: the city will climb."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S35"
-    ],
-    "conf": "medium",
-    "kind": "saying"
+    "kind": "people",
+    "target": "area:[44.4051,8.9298,260]",
+    "shot": "medium"
    },
    {
     "y": -10,
@@ -8891,7 +8954,9 @@
     "src": [
      "S1"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "target": "area:[44.4070,8.9290,300]",
+    "shot": "medium"
    },
    {
     "y": 100,
@@ -8904,20 +8969,9 @@
      "S1"
     ],
     "conf": "medium",
-    "chapter": "Rome and the long dark"
-   },
-   {
-    "y": 230,
-    "title": "Centuries of silence",
-    "lines": [
-     "Few records survive from these years.",
-     "What you see here is a reconstruction."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S1"
-    ],
-    "conf": "low"
+    "chapter": "Rome and the long dark",
+    "target": "area:[44.4078,8.9305,320]",
+    "shot": "medium"
    },
    {
     "y": 360,
@@ -8931,7 +8985,9 @@
      "S36"
     ],
     "conf": "low",
-    "kind": "legend"
+    "kind": "legend",
+    "target": "area:[44.4076,8.93163,220]",
+    "shot": "medium"
    },
    {
     "y": 476,
@@ -8943,19 +8999,9 @@
     "src": [
      "S1"
     ],
-    "conf": "medium"
-   },
-   {
-    "y": 550,
-    "title": "A port for Byzantium",
-    "lines": [
-     "After the Gothic War the emperors of the East hold the coast."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S1"
-    ],
-    "conf": "medium"
+    "conf": "medium",
+    "target": "area:[44.4051,8.9298,500]",
+    "shot": "medium"
    },
    {
     "y": 569,
@@ -8969,7 +9015,9 @@
      "S1"
     ],
     "conf": "medium",
-    "kind": "people"
+    "kind": "people",
+    "target": "area:[44.4085,8.9300,250]",
+    "shot": "medium"
    },
    {
     "y": 643,
@@ -8981,19 +9029,9 @@
     "src": [
      "S1"
     ],
-    "conf": "medium"
-   },
-   {
-    "y": 774,
-    "title": "Under Charlemagne",
-    "lines": [
-     "Liguria becomes a county of the new empire."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S1"
-    ],
-    "conf": "low"
+    "conf": "medium",
+    "target": "area:[44.4060,8.9340,320]",
+    "shot": "medium"
    },
    {
     "y": 880,
@@ -9005,7 +9043,9 @@
     "src": [
      "S2"
     ],
-    "conf": "low"
+    "conf": "low",
+    "target": "area:[44.4095,8.9315,300]",
+    "shot": "medium"
    },
    {
     "y": 935,
@@ -9101,8 +9141,8 @@
     "conf": "low",
     "target": "Lanterna",
     "shot": "medium",
-    "lm_y0": 1128.5,
-    "lm_y1": 1128.5
+    "lm_y0": 1159,
+    "lm_y1": 1159
    },
    {
     "y": 1155,
@@ -9119,8 +9159,8 @@
     "kind": "people",
     "target": "Porta Soprana",
     "shot": "close",
-    "lm_y0": 1153.95,
-    "lm_y1": 1160.51
+    "lm_y0": 1188,
+    "lm_y1": 1188
    },
    {
     "y": 1180,
@@ -9696,7 +9736,8 @@
     "History: Wikipedia EN/IT (sources in the description)",
     "Ancient city, walls and harbor: approximate reconstruction"
    ]
-  }
+  },
+  "subscribe_t": 102
  },
  "_notes": [
   "Ring e tracciati disegnati a mano; date dei moli/riempimenti approssimate (conf low). Voci 'not verified' nelle note dei monumenti."

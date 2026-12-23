@@ -245,7 +245,7 @@ class Ctx:
 # ================================================================== PRESET
 PRESETS = {}
 # preset in pietra: senza finestre "da ufficio" (a=0.05) salvo params.windows; palazzi/chiese a cupola/edifici dal 1800 con finestre
-STONE_KINDS = {'lanterna_genova', 'genova_sanlorenzo', 'genova_carignano', 'genova_opera', 'genova_commenda', 'genova_fort', 'tower_square', 'tower', 'tower_round', 'bell_tower', 'campanile', 'cathedral', 'church', 'gate_towers', 'gate',
+STONE_KINDS = {'lanterna_genova', 'genova_sangiorgio', 'genova_sanlorenzo', 'genova_carignano', 'genova_opera', 'genova_commenda', 'genova_fort', 'tower_square', 'tower', 'tower_round', 'bell_tower', 'campanile', 'cathedral', 'church', 'gate_towers', 'gate',
                'castle', 'wall_segment', 'walls', 'bridge_arches', 'bridge'}
 STONE_BEFORE = {'theatre': 1800, 'theater': 1800, 'roman_theatre': 1800, 'palace_courtyard': 1800, 'palace': 1800, 'church_dome': 1800, 'central_church': 1800, 'bullring': 1800,
                 'arena': 1800, 'amphitheatre': 1800, 'generic_footprint': 1800, 'footprint': 1800, 'building': 1800}
@@ -401,14 +401,8 @@ def lanterna_genova(ctx):
     if apron:
         pg = Polygon([(x + p[0], y + p[1]) for p in apron]).buffer(0)
         B.prism(pg, -4.0, 3.0, '#e6dcc3', A_STONE, 0.0, 'found', simp=0)   # banchina
-        B.prism(pg.buffer(-14.0, join_style=2), 2.0, 11.0, '#a9a49a', A_STONE, 0.02, 'found', simp=0)   # scoglio spoglio
-        B.prism(pg.buffer(-48.0, join_style=2), 10.0, 14.0, '#c6c0b2', A_STONE, 0.04, 'found', simp=0)
-        import random as _rnd
-        r_ = _rnd.Random(3); n_ = 0; bx0, by0, bx1, by1 = pg.bounds
-        while n_ < 45:
-            px, py, rr = r_.uniform(bx0, bx1), r_.uniform(by0, by1), r_.uniform(4, 11)
-            if not pg.buffer(-14).contains(Point(px, py)) or math.hypot(px - x, py - y) < rk * 1.1: continue
-            B.cone(px, py, rr, rr * 0.3, 8.0, 10.0 + rr * r_.uniform(0.6, 1.2), r_.choice(('#8d8a83', '#a19d94', '#77746e')), A_STONE, 0.05, 'found', seg=6); n_ += 1
+        for k_, (d_, z0_, z1_, cc_) in enumerate(((-14.0, 2.0, 6.0, '#b7ae97'), (-32.0, 5.0, 9.0, '#c4bba3'), (-52.0, 8.0, 12.0, '#d0c8b0'))):   # scoglio a terrazze, liscio
+            B.prism(pg.buffer(d_).buffer(8.0).buffer(-8.0), z0_, z1_, cc_, A_STONE, 0.02 * k_, 'found', simp=0)
     z = 0.0
     for i, (k, dz, cc) in enumerate(((1.0, 4.0, '#a8987c'), (0.74, 4.0, '#bba98a'), (0.52, 3.0, '#cbbd9e'))):   # scoglio a gradoni
         ring = [F.at(rk * k * (1 + 0.28 * math.sin(3 * a + i) + 0.14 * math.sin(7 * a + 2 * i)) * math.cos(a),
@@ -573,6 +567,37 @@ def genova_fort(ctx):
     for z in (h + 7, h + 18):
         openings(B, F, 0, 0, kb * 2, z, z + 5, 0.5, 'keep', n=2, ow=4.0)
     B.gable(F, -ka - 2, ka + 2, -kb - 2, kb + 2, kh, kb * 0.6, '#f3e6c4', rc, 0.8)
+    return B
+
+
+@preset('genova_sangiorgio')
+def genova_sangiorgio(ctx):
+    """Palazzo San Giorgio: corpo rinascimentale dipinto verso il mare (-v: cornici, finestre, timpano con orologio) e blocco medievale in mattoni merlato dietro."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(90.0, 56.0); h = float(ctx.g('h', 34.0)); rc = col('red'); a, b = L / 2, W / 2
+    cream, brick, trim, ochre = '#f4e7c3', '#a9674a', '#fbf6e6', '#d9a95b'
+    _piazza(B, F, -a - 8, a + 8, -b - 12, b + 6)
+    front = F.rect(-a, a, -b, 0.0); back = F.rect(-a * 0.82, a * 0.82, 0.0, b)
+    B.prism(front, 0.8, 7.0, '#cfc3a4', A_STONE, 0.1, 'body', simp=0)   # portico di pietra
+    B.prism(front, 7.0, h, cream, A_STONE, 0.3, 'body', simp=0)
+    for z in (7.0, h * 0.58, h - 1.6):
+        B.prism(front.buffer(1.0, join_style=2), z, z + 1.6, ochre, A_STONE, 0.4, 'body', simp=0)
+    n = 9
+    for j in range(n):
+        s = -a + L * (j + 0.5) / n
+        B.prism(F.rect(s - 2.6, s + 2.6, -b - 0.5, -b + 0.5), 1.0, 5.6, 'dark', A_STONE, 0.15, 'body', simp=0)   # arcate
+        for z0, z1 in ((h * 0.30, h * 0.50), (h * 0.68, h * 0.86)):
+            B.prism(F.rect(s - 2.6, s + 2.6, -b - 0.4, -b + 0.4), z0 - 0.8, z1 + 0.8, trim, A_STONE, 0.45, 'body', simp=0)
+            B.prism(F.rect(s - 1.5, s + 1.5, -b - 0.7, -b + 0.4), z0, z1, 'dark', A_STONE, 0.5, 'body', simp=0)
+    B.hip(front.buffer(1.2, join_style=2), h, 8.0, rc, 0.7, 'roof')
+    B.gable(F, -a * 0.24, a * 0.24, -b - 1.5, -b + 9.0, h, 12.0, trim, rc, 0.8, 'roof', along='v')   # timpano
+    B.prism(F.rect(-4.0, 4.0, -b - 2.2, -b - 1.4), h + 1.0, h + 8.0, '#2f4a6b', A_STONE, 0.85, 'top', simp=0)   # orologio
+    B.prism(back, 0.8, h * 0.86, brick, A_STONE, 0.35, 'body', simp=0)
+    B.merlons(back, h * 0.86, brick, f=0.85, mh=3.4, mw=3.0, gap=3.0, depth=1.6, maxn=50)
+    for j in range(6):
+        s = -a * 0.82 + L * 0.82 * (j + 0.5) / 6
+        for z in (h * 0.3, h * 0.6):
+            B.prism(F.rect(s - 2.0, s + 2.0, b - 0.4, b + 0.5), z, z + 6.0, trim, A_STONE, 0.5, 'body', simp=0)
     return B
 
 
@@ -824,6 +849,13 @@ def gate_towers(ctx):
         if sx1 - sx0 > 0.2: B.prism(F.rect(-sx1, -sx0, -dep / 2, dep / 2), zz, ah, c, A_STONE, 0.52, 'body', simp=0)
     B.prism(F.rect(-gi, gi, -dep / 2 - 0.5, dep / 2 + 0.5), bh, bh + 1.0, c, A_STONE, 0.78, 'top', simp=0)
     if mer: B.merlons(F.rect(-gi, gi, -dep / 2 - 0.5, dep / 2 + 0.5), bh + 1.0, c, f=0.9, maxn=16)
+    wl = float(ctx.g('wings', 0.0))   # opt-in: tronchi di mura ai lati delle torri (senza, restano due cilindri isolati)
+    if wl > 0:
+        s0 = gap / 2 + r * 1.7
+        for sg in (-1, 1):
+            q = F.rect(min(sg * s0, sg * (s0 + wl)), max(sg * s0, sg * (s0 + wl)), -2.0, 2.0)
+            B.prism(q, 0, h * 0.45, c, A_STONE, 0.35, 'body', simp=0)
+            if mer: B.merlons(q, h * 0.45, c, f=0.9, maxn=20)
     B.beam(F.p3(-aw / 2 - 0.3, dep / 2 + 0.3, ah * 0.5), F.p3(aw / 2 + 0.3, dep / 2 + 0.3, ah * 0.5), 0.1, ah, 'dark', A_STONE, 0.55, 'body')   # porta scura
     return B
 

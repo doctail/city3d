@@ -306,7 +306,7 @@ def end_plan_of(story, story_mode):
     return recap, cta, src
 
 
-def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=None):
+def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=None, bands=None):
     """Pacing story: rewind fino a y_start, pausa 'lead', poi per ogni voce (cartello o sosta, per anno) corsa + sosta a 0,2 anni/s.
     Ritorna YEARS, SOSTA_T come Timeline.build. La velocita' di corsa e' ricavata dal tempo libero (tetto 25 anni/s, con avviso)."""
     YEARS, SOSTA_T = [], []
@@ -323,7 +323,8 @@ def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=N
     free = end_t - t0 - hold_t - 0.04 * n_jump
     # opt-in regia.early {until_year, rate_mul}: le corse che finiscono entro until_year vanno rate_mul volte piu' veloci (anni piu' rapidi nell'inizio); assente = invariato
     E_UY, E_MUL = (float(early['until_year']), float(early.get('rate_mul', 1.0))) if early else (-1e9, 1.0)
-    mulf = lambda y0_: E_MUL if y0_ <= E_UY else 1.0
+    # opt-in regia.rate_bands [[da_anno, a_anno, mul]]: le corse che finiscono nella fascia vanno mul volte piu' veloci (mul < 1 = piu' tempo ai secoli che crescono)
+    mulf = lambda y0_: E_MUL if y0_ <= E_UY else next((float(m) for a_, b_, m in (bands or []) if a_ < y0_ <= b_), 1.0)
     total = sum(max(0.0, y0 - c) / mulf(y0) for (y0, _, _), c in zip(items, [y_start] + [i[1] for i in items[:-1]])) + max(0.0, 2026.0 - cur)
     JUMP = 0.04   # taglio netto quando la voce successiva sta prima dell'anno corrente
     if free <= 0.5:
@@ -763,7 +764,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         if drone:
             YEARS, SOSTA_T, tinfo = build_story_drone(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, D, focus, dcfg, fin, natural=auto, rmin=rmin)
         else:
-            YEARS, SOSTA_T = build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=R.get('early'))
+            YEARS, SOSTA_T = build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=R.get('early'), bands=R.get('rate_bands'))
     else:
         TL = Timeline(D, rmin, rmax, warn)
         YEARS, SOSTA_T = TL.build(FIXED, SOSTE, tail)

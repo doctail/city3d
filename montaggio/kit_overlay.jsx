@@ -34,10 +34,11 @@ const oneLine = (t) => { t = String(t || '').trim(); if (t.length <= 96) return 
   if (t.length <= 125) return t;
   const cl = [...t.matchAll(/[,;]\s/g)].map((m) => m.index).filter((i) => i >= 45 && i <= 110); return cl.length ? t.slice(0, cl[cl.length - 1]) + '.' : t.slice(0, t.lastIndexOf(' ', 110)) + '...'; };
 // cartello compatto: in basso al centro, sopra la timeline; max 900 px; titolo oro 30 px + una riga 22 px
-const CardM = ({e, k}) => (<div style={{position: 'absolute', left: 0, right: 0, bottom: 96, paddingRight: 80, boxSizing: 'border-box', display: 'flex', justifyContent: 'flex-end', opacity: k, transform: `translateY(${(1 - k) * 8}px)`}}>
-  <div style={{maxWidth: 860, boxSizing: 'border-box', padding: '12px 28px 14px', borderRadius: 12, background: 'rgba(12,14,16,0.84)', borderLeft: `5px solid ${e.sober ? GREY : ACC}`, boxShadow: '0 4px 22px rgba(0,0,0,0.35)', textAlign: 'left'}}>
+// full (cfg.card_full, preset story_first): tutte le righe per intero, niente seconda riga persa
+const CardM = ({e, k, full}) => (<div style={{position: 'absolute', left: 0, right: 0, bottom: 96, paddingRight: 80, boxSizing: 'border-box', display: 'flex', justifyContent: 'flex-end', opacity: k, transform: `translateY(${(1 - k) * 8}px)`}}>
+  <div style={{maxWidth: full ? 1000 : 860, boxSizing: 'border-box', padding: '12px 28px 14px', borderRadius: 12, background: 'rgba(12,14,16,0.84)', borderLeft: `5px solid ${e.sober ? GREY : ACC}`, boxShadow: '0 4px 22px rgba(0,0,0,0.35)', textAlign: 'left'}}>
     <div style={{font: '900 30px Montserrat', color: e.sober ? GREY : ACC, lineHeight: 1.15}}>{e.date} <span style={{opacity: 0.8}}>·</span> {e.title}</div>
-    {e.lines && e.lines.length ? <div style={{font: '500 22px Montserrat', color: INK, lineHeight: 1.3, marginTop: 6}}>{oneLine(e.lines[0])}</div> : null}
+    {e.lines && e.lines.length ? (full ? e.lines : [oneLine(e.lines[0])]).map((l, i) => <div key={i} style={{font: '500 22px Montserrat', color: INK, lineHeight: 1.3, marginTop: i ? 0 : 6}}>{l}</div>) : null}
   </div></div>);
 
 const Chapter = ({e, k}) => (<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: k, background: `radial-gradient(ellipse at center, rgba(10,10,12,${0.62 * k}), rgba(10,10,12,0.12) 78%)`, paddingBottom: 60}}>
@@ -208,7 +209,7 @@ export const Overlay = ({cfg, data: D, bg = false}) => {
   return (<AbsoluteFill>
     {bg && <OffthreadVideo src={staticFile(cfg.preview_video)} style={{width: 1920, height: 1080}} />}
     {ks > 0 && <AbsoluteFill style={{background: `rgba(${T.sepia_rgb.join(',')},${0.34 * ks})`}} />}
-    {kh > 0 && <AbsoluteFill style={{opacity: kh}}><Hud C={cfg.city} year={y} M={M} /><Labels D={D} cfg={cfg} s={s} f={f + 1} year={y} /><Cap EV={D.eventi} s={s} />{card && !chap && (M ? !stopAt(EVx, cfg, s) && <CardM e={card} k={win(card, s, 0.25)} /> : <Card e={card} k={win(card, s)} />)}{rc && <Recap e={EVx.recap} k={win(EVx.recap, s, 0.8)} />}{chap && <Chapter e={chap} k={kch} />}<Stop EV={D.eventi} cfg={cfg} s={s} /><Subscribe t0={cfg.t.subscribe ?? D.eventi.subscribe_t} s={s} /></AbsoluteFill>}
+    {kh > 0 && <AbsoluteFill style={{opacity: kh}}><Hud C={cfg.city} year={y} M={M} /><Labels D={D} cfg={cfg} s={s} f={f + 1} year={y} /><Cap EV={D.eventi} s={s} />{card && !chap && (M ? !stopAt(EVx, cfg, s) && <CardM e={card} k={win(card, s, 0.25)} full={cfg.card_full} /> : <Card e={card} k={win(card, s)} />)}{rc && <Recap e={EVx.recap} k={win(EVx.recap, s, 0.8)} />}{chap && <Chapter e={chap} k={kch} />}<Stop EV={D.eventi} cfg={cfg} s={s} /><Subscribe t0={cfg.t.subscribe ?? D.eventi.subscribe_t} s={s} /></AbsoluteFill>}
     <Open open={cfg.text.open} s={s} />
     {kt > 0 && <Title text={cfg.text} k={kt} />}
     {ke > 0 && <End text={cfg.text} k={ke} />}
