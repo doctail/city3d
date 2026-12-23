@@ -199,7 +199,7 @@
   ],
   "urban_dark": "#e3d7bf",
   "site_ground": "#a79f8f",
-  "water_spec": 0.15
+  "water_spec": 0.0
  },
  "cover": {
   "cam": [
@@ -224,5 +224,27 @@
    15840,
    22
   ]
- ]
+ ],
+ "vegetation": {
+  "box": [
+   -7000,
+   -4000,
+   7000,
+   7000
+  ],
+  "vega_r": 7000,
+  "vega_step": 30,
+  "vega_clump": 0.52,
+  "river_w": 45,
+  "river_step": 18,
+  "orchard_step": 14,
+  "colors": [
+   "#3f5a26",
+   "#4d6b2e",
+   "#5d7a35",
+   "#466030"
+  ],
+  "scale_mul": 1.25,
+  "skip_water": true
+ }
 }

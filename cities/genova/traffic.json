@@ -161,6 +161,32 @@
    ],
    "width": 90,
    "from": 1900
+  },
+  "lantern": {
+   "line": [
+    [
+     44.3985,
+     8.8985
+    ],
+    [
+     44.4012,
+     8.9038
+    ],
+    [
+     44.4035,
+     8.9085
+    ],
+    [
+     44.4062,
+     8.9105
+    ],
+    [
+     44.4085,
+     8.9125
+    ]
+   ],
+   "width": 160,
+   "to": 1880
   }
  },
  "classes": {
@@ -177,7 +203,8 @@
    "lanes": [
     "cove",
     "bay",
-    "offshore"
+    "offshore",
+    "lantern"
    ],
    "density": [
     [
@@ -227,7 +254,8 @@
    "lanes": [
     "cove",
     "bay",
-    "offshore"
+    "offshore",
+    "lantern"
    ],
    "mode": "pingpong",
    "density": [
@@ -275,7 +303,8 @@
     "offshore",
     "bay",
     "beach",
-    "cove"
+    "cove",
+    "lantern"
    ],
    "density": [
     [

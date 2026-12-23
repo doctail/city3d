@@ -381,9 +381,12 @@ def walls_parts(ctx, rnd):
                 left -= 1
                 kept = any(math.hypot(mx - kx, my - ky) <= kr for kx, ky, kr in keep)
                 extra = {'d': yd} if (dem and not kept) else {}
-                seg = LineString([pa, pb]).buffer(W / 2, cap_style=2)
-                parts.append(dict(name=name, t='prism', r=_ring_out(seg), z0=0.0, z1=H, c=col, top=col, a=0.05, y=yb,
-                                  cx=round(mx, 2), cy=round(my, 2), wall=1, **extra))
+                m_ = max(1, math.ceil(L / n / float(w['seg_m']))) if w.get('seg_m') else 1   # opt-in walls.seg_m: cortina a pezzi corti che seguono il rilievo
+                for j in range(m_):
+                    qa = (pa[0] + (pb[0] - pa[0]) * j / m_, pa[1] + (pb[1] - pa[1]) * j / m_); qb = (pa[0] + (pb[0] - pa[0]) * (j + 1) / m_, pa[1] + (pb[1] - pa[1]) * (j + 1) / m_)
+                    seg = LineString([qa, qb]).buffer(W / 2, cap_style=2 if m_ == 1 else 3)
+                    parts.append(dict(name=name, t='prism', r=_ring_out(seg), z0=0.0, z1=H, c=col, top=col, a=0.05, y=yb,
+                                      cx=round((qa[0] + qb[0]) / 2, 2), cy=round((qa[1] + qb[1]) / 2, 2), wall=1, **extra))
                 if ev > 0:
                     hs = max(W, 3.5); vx, vy = -uy, ux
                     sq = [[round(pa[0] + sx * hs * ux + sy * hs * vx, 2), round(pa[1] + sx * hs * uy + sy * hs * vy, 2)]

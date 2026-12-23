@@ -1,0 +1,24 @@
+# QA LIGHT genova: un verdetto per foglio (OK oppure difetto con minutaggio)
+
+- 0:00-0:27 `out/qa_light_genova/sheet_00.jpg` => OK
+- 0:30-0:57 `out/qa_light_genova/sheet_01.jpg` => OK
+- 1:00-1:27 `out/qa_light_genova/sheet_02.jpg` => OK
+- 1:30-1:57 `out/qa_light_genova/sheet_03.jpg` => OK
+- 2:00-2:27 `out/qa_light_genova/sheet_04.jpg` => OK
+- 2:30-2:57 `out/qa_light_genova/sheet_05.jpg` => OK
+- 3:00-3:27 `out/qa_light_genova/sheet_06.jpg` => OK
+- 3:30-3:57 `out/qa_light_genova/sheet_07.jpg` => DIFETTO: 3:32-3:35 Lanterna non ancora costruita (solo lo scoglio); 3:45 fuori quadro nel raccordo
+- 4:00-4:27 `out/qa_light_genova/sheet_08.jpg` => DIFETTO: 4:15 Commenda non ancora costruita; 4:17-4:22 piccola e bassa, quasi sotto l'HUD
+- 4:30-4:57 `out/qa_light_genova/sheet_09.jpg` => OK
+- 5:00-5:27 `out/qa_light_genova/sheet_10.jpg` => OK
+- 5:30-5:57 `out/qa_light_genova/sheet_11.jpg` => OK
+- 6:00-6:27 `out/qa_light_genova/sheet_12.jpg` => OK
+- 6:30-6:57 `out/qa_light_genova/sheet_13.jpg` => DIFETTO: 6:32 citta' solo sul bordo alto; 6:47-6:52 Santa Maria di Carignano non riconoscibile
+- 7:00-7:27 `out/qa_light_genova/sheet_14.jpg` => DIFETTO: 7:05-7:15 Forte Sperone minuscolo sul bordo alto (le mura si leggono bene)
+- 7:30-7:57 `out/qa_light_genova/sheet_15.jpg` => DIFETTO: 7:40-7:50 Forte Diamante non riconoscibile
+- 8:00-8:27 `out/qa_light_genova/sheet_16.jpg` => DIFETTO: 8:15-8:27 Carlo Felice e' un blocco bianco generico
+- 8:30-8:57 `out/qa_light_genova/sheet_17.jpg` => DIFETTO: 8:30-8:35 Carlo Felice blocco generico
+- 9:00-9:27 `out/qa_light_genova/sheet_18.jpg` => DIFETTO: 9:25-9:27 San Lorenzo non si distingue tra i tetti
+- 9:30-9:57 `out/qa_light_genova/sheet_19.jpg` => DIFETTO: 9:30-9:35 San Lorenzo non si distingue tra i tetti
+- 10:00-10:27 `out/qa_light_genova/sheet_20.jpg` => OK
+- 10:30-10:57 `out/qa_light_genova/sheet_21.jpg` => OK

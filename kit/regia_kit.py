@@ -1199,15 +1199,20 @@ def hero_shots(sched, D, HR):
         for k in out:
             u = ss((k[0] - (a - IN)) / IN) * (1.0 - ss((k[0] - b) / IN))
             if u <= 0: continue
-            w = min(1.0, max(0.0, (k[0] - a) / max(b - a, 1e-9))); an = az - sw / 2 + sw * w; d = h['d'] * (1.25 - 0.4 * w)
-            p = [L['x'] + d * math.cos(an), L['y'] + d * math.sin(an), zm + h['h']]
+            w = min(1.0, max(0.0, (k[0] - a) / max(b - a, 1e-9))); an = az - sw / 2 + sw * w; d = h.get('d', 1000.0) * (1.25 - 0.4 * w)
+            p = [L['x'] + d * math.cos(an), L['y'] + d * math.sin(an), zm + h.get('h', 300.0)]
             dm = math.hypot(L['x'] - p[0], L['y'] - p[1]); dc = math.hypot(C[0] - p[0], C[1] - p[1])
             hm = math.atan2(L['y'] - p[1], L['x'] - p[0]); hc = math.atan2(C[1] - p[1], C[0] - p[0])
             yaw = hm + 0.5 * math.atan2(math.sin(hc - hm), math.cos(hc - hm))
             pitch = 0.5 * (math.atan2(p[2] - zm, dm) + math.atan2(p[2] - zc, dc))   # sotto l'orizzonte
             r = (p[2] - zc) / math.tan(pitch); tg = [p[0] + r * math.cos(yaw), p[1] + r * math.sin(yaw), zc]
+            if 'cam' in h:   # opt-in (Genova): punto di vista esplicito [x,y,z] verso look [x,y] (citta' davanti, forte sul crinale dietro); gira di sweep attorno a look
+                lx, ly = h['look']; an = math.atan2(h['cam'][1] - ly, h['cam'][0] - lx) - sw / 2 + sw * w; d = math.hypot(h['cam'][0] - lx, h['cam'][1] - ly)
+                p = [lx + d * math.cos(an), ly + d * math.sin(an), h['cam'][2]]; tg = [lx, ly, zc]
             k[1] = [round(q + (p_ - q) * u, 1) for q, p_ in zip(k[1], p)]
-            k[2] = [round(q + (t_ - q) * u, 1) for q, t_ in zip(k[2], tg)]
+            k[1][2] = round(k[1][2] + float(h.get('lift', 0.0)) * 4.0 * u * (1.0 - u), 1)   # opt-in: la camera sale a meta' raccordo (niente inquadratura di solo mare)
+            ut = u ** float(h.get('tg_pow', 1.0))   # opt-in: nel raccordo lo sguardo resta sulla citta' piu' a lungo (niente inquadratura di solo mare)
+            k[2] = [round(q + (t_ - q) * ut, 1) for q, t_ in zip(k[2], tg)]
     return out
 
 
