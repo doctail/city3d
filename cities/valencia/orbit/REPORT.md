@@ -10,8 +10,8 @@
 Monumenti: `data_valencia_src/landmarks.json.gz` rigenerato (il pod usa quello).
 
 ## Correzioni del gate LIGHT (23/12)
-Inquadrature scritte per tempo in fondo a `make_orbit.py` (blocco c): primi 30 s in movimento, Porta di Ferro da vicino (modello arricchito in `tools/valencia_profiles.py`), Hemisferic fermo per la sua scheda, Cabanyal senza pan sui soli campi, Plan Sur con il nuovo alveo in quadro.
-Restano brevi: circa 1 s di soli campi e vasche a 9:30, prima che sorga l'Hemisferic.
+Inquadrature scritte per tempo in fondo a `make_orbit.py` (blocco c): primi 30 s in movimento, Porta di Ferro da vicino (modello arricchito in `tools/valencia_profiles.py`), Hemisferic fermo per la sua scheda, piazza del convento prima del mare, alluvione tenuta nella scheda del 1961 e poi Plan Sur con il nuovo alveo in quadro.
+Gate LIGHT: VERDE (22 fogli, uno ogni 2,5 s).
 
 ## Note
 - L'overlay mostra solo la prima riga di ogni card: la prima riga deve reggere da sola.
