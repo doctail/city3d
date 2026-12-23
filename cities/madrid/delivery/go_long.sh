@@ -1,5 +1,5 @@
 #!/bin/bash
-# Madrid LONG: render rado 660 s (cities/madrid/orbit/long/piano.json: 7.655 fotogrammi, niente notte). Il GO lo da' la chat.
+# Madrid LONG: render rado 660 s (cities/madrid/orbit/long/piano.json: 8.376 fotogrammi, niente notte). Il GO lo da' la chat.
 # Si ferma con "STOP:" o "ERRORE:" (exit diverso da 0) se GPU, commit, file o rilancio non vanno.
 PIN=9001288
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }

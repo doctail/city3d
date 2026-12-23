@@ -1,7 +1,7 @@
 #!/bin/bash
-# Una riga ogni 60 s: fotogrammi fatti / 7.655, s/fotogramma, fine stimata. Si ferma da sola.
+# Una riga ogni 60 s: fotogrammi fatti / 8.376, s/fotogramma, fine stimata. Si ferma da sola.
 cd /workspace/city3d || exit 1
-TOT=7655; S0=$(date +%s)
+TOT=8376; S0=$(date +%s)
 while :; do
   pgrep -f "run.sh full" >/dev/null || { if grep -a -q "=== FINITO" full.log && [ -s out/madrid_pod.tar ]; then echo "FINITO: scaricare out/madrid_pod.tar"; else echo "ERRORE: run.sh non c'e' piu' e il render non e' finito"; grep -a -E "STOP|INCOMPLET|ERRORE|rror|Killed" full.log | tail -8 | cut -c1-200; fi; break; }
   T=$(ls out/full_r 2>/dev/null | grep -c jpg)
