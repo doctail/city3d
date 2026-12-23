@@ -152,35 +152,35 @@
   "bulb_size": 1.6,
   "no_windows_before": 1300,
   "wall_old": [
-   "#dcbf98",
-   "#d6b38a",
+   "#f4f0e6",
+   "#efe9db",
+   "#e9dfc8",
+   "#f2eee4",
    "#e2c8a4",
-   "#d0aa80",
+   "#d9b370",
    "#ece6d8",
-   "#f1ece2",
-   "#d2ad5f",
-   "#bd8459"
+   "#dcbf98"
   ],
   "roof_old": [
-   "#c47a52",
-   "#bb6f49",
-   "#cc8660",
-   "#b56a45",
-   "#c27d58"
+   "#b9714c",
+   "#a96544",
+   "#c08259",
+   "#9d6247",
+   "#b88561"
   ],
   "wall_new": [
-   "#dcc4a0",
-   "#d6b892",
+   "#f1ede3",
+   "#e9e2d2",
    "#e2ceae",
    "#eeeae1",
-   "#e7e0d1",
-   "#cfae86",
-   "#e6d6ba"
+   "#d9c3a0",
+   "#d2ad6c",
+   "#f3f0e8"
   ],
   "roof_new": [
-   "#c48460",
-   "#b8775a",
-   "#cc9070",
+   "#b97a58",
+   "#a9704f",
+   "#c29274",
    "#ab9c88",
    "#bfae98"
   ],
@@ -194,7 +194,32 @@
   ],
   "urban_dark": "#e3d7bf",
   "water_spec": 0.0,
-  "exp_night": 0.8
+  "exp_night": 0.8,
+  "roof_mix": {
+   "cell": 90,
+   "flat_old": 0.45,
+   "flat_new": 0.75,
+   "spread": 0.3,
+   "shade": 0.1,
+   "flat": [
+    "#e8e2d4",
+    "#d8d0c0",
+    "#c9b9a0",
+    "#bdb4a6",
+    "#cf9d7e",
+    "#efeae0",
+    "#a8a196"
+   ],
+   "patio": 0.3,
+   "patio_min": 110,
+   "patio_size": 0.34,
+   "patio_col": [
+    "#3f4a30",
+    "#5a5347",
+    "#4d6136",
+    "#6b5a48"
+   ]
+  }
  },
  "cover": {
   "cam": [

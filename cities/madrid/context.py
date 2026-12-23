@@ -171,6 +171,15 @@ for _ in range(34):   # casali intorno alla prima Atocha
     x, y = 1100 + rnd.uniform(-260, 260), -1200 + rnd.uniform(-230, 230)
     if math.hypot(x - 1100, y + 1200) > 100: house(x, y, rnd.uniform(-0.2, 0.2) + 0.5, 1700, 1935)
 
+# ---------- 1109: campo almoravide sotto le mura (tradizione del Campo del Moro, S73): tende e stendardi per il tempo del cartello ----------
+cx_, cy_ = -1330.0, 215.0
+for k in range(90):
+    x, y = cx_ + rnd.uniform(-130, 120), cy_ + rnd.uniform(-190, 190)
+    a = rnd.uniform(-0.3, 0.3); g = rect(x, y, 11, 8, a)
+    if add('r', rnd.choice(['#f2ead8', '#f2ead8', '#d9cdb0', '#a8342c']), 1105, g, 1126, 1.4, 6.5, ring(g), d=1126) and k % 7 == 0:
+        add('b', '#5a3a22', 1105, rect(x + 9, y, 0.9, 0.9, 0), 1126, 0.0, 15.0, ring(rect(x + 9, y, 0.9, 0.9, 0)), d=1126)
+        add('b', '#a8342c', 1105, rect(x + 12, y, 6, 0.7, 0), 1126, 11.0, 15.0, ring(rect(x + 12, y, 6, 0.7, 0)), d=1126)
+
 # ---------- cantieri: basamento, ponteggi e gru dove il monumento deve ancora salire ----------
 story = json.load(open('cities/madrid/story.json'))
 for lm in story['landmarks']:

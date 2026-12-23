@@ -9,11 +9,79 @@
   "radius_m": 16000,
   "start_year": 1248,
   "end_year": 2026,
-  "title": "EVOLUTION OF SEVILLE | 3D City Timelapse (1248-NOW) | No AI",
+  "title": "Seville: The City That Moved Its River | 3D Timelapse 1248–2026",
   "data_source": "custom",
   "data_dir": "data_sevilla",
   "ships": "cities/sevilla/traffic.json",
-  "style": {"water_rough": 0.35, "water_spec": 0.0, "night_street": 2.6, "night_win": 9.0, "night_win_off": 0.4, "night_bld_off": 1.3, "moon": 0.35, "exp_night": 0.8, "night_sky": 0.05},
+  "style": {
+   "water_rough": 0.35,
+   "water_spec": 0.0,
+   "night_street": 2.6,
+   "night_win": 9.0,
+   "night_win_off": 0.4,
+   "night_bld_off": 1.3,
+   "moon": 0.35,
+   "exp_night": 0.8,
+   "night_sky": 0.05,
+   "wall_old": [
+    "#f4f0e6",
+    "#efe9db",
+    "#e9dfc8",
+    "#f2eee4",
+    "#e2c8a4",
+    "#d9b370",
+    "#ece6d8",
+    "#dcbf98"
+   ],
+   "wall_new": [
+    "#f1ede3",
+    "#e9e2d2",
+    "#e2ceae",
+    "#eeeae1",
+    "#d9c3a0",
+    "#d2ad6c",
+    "#f3f0e8"
+   ],
+   "roof_old": [
+    "#b9714c",
+    "#a96544",
+    "#c08259",
+    "#9d6247",
+    "#b88561"
+   ],
+   "roof_new": [
+    "#b97a58",
+    "#a9704f",
+    "#c29274",
+    "#ab9c88",
+    "#bfae98"
+   ],
+   "roof_mix": {
+    "cell": 90,
+    "flat_old": 0.45,
+    "flat_new": 0.75,
+    "spread": 0.3,
+    "shade": 0.1,
+    "flat": [
+     "#e8e2d4",
+     "#d8d0c0",
+     "#c9b9a0",
+     "#bdb4a6",
+     "#cf9d7e",
+     "#efeae0",
+     "#a8a196"
+    ],
+    "patio": 0.3,
+    "patio_min": 110,
+    "patio_size": 0.34,
+    "patio_col": [
+     "#3f4a30",
+     "#5a5347",
+     "#4d6136",
+     "#6b5a48"
+    ]
+   }
+  },
   "style_preset": "mediterranean",
   "population": [
    [
@@ -817,6 +885,146 @@
    "claim": "scheda D: census series 1842-2021 (de facto and de jure); the de jure figures match the INE table reproduced by Wikipedia EN",
    "fetched": false,
    "note": "cited in data_sevilla_src/scheda_validazione_storica.md; host not reachable from the agent proxy, so NOT verified here: dates taken only from it stay conf low"
+  },
+  "S70": {
+   "url": "https://en.wikipedia.org/wiki/Ram%C3%B3n_de_Bonifaz",
+   "title": "Wikipedia EN, Ramón de Bonifaz",
+   "quote": "Bonifaz famously broke the city"
+  },
+  "S71": {
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Seville",
+   "title": "Wikipedia EN, Siege of Seville",
+   "quote": "On 3 May the Castilian fleet broke the pontoon bridge linking Seville and Triana."
+  },
+  "S72": {
+   "url": "https://en.wikipedia.org/wiki/NO8DO",
+   "title": "Wikipedia EN, NO8DO",
+   "quote": "a phrase traditionally explained by the loyalty Seville showed to Alfonso X … Modern scholarship, however, has rejected both the medieval dating"
+  },
+  "S73": {
+   "url": "https://en.wikipedia.org/wiki/Seville_Cathedral",
+   "title": "Wikipedia EN, Seville Cathedral",
+   "quote": "According to local oral tradition, the members of the cathedral chapter said … those who see it finished will take us for mad"
+  },
+  "S74": {
+   "url": "https://es.wikipedia.org/wiki/Susona",
+   "title": "Wikipedia ES, Susona",
+   "quote": "La leyenda cuenta que Susona … su cabeza fuera colgada de la puerta de su casa"
+  },
+  "S75": {
+   "url": "https://en.wikipedia.org/wiki/Ferdinand_Columbus",
+   "title": "Wikipedia EN, Ferdinand Columbus",
+   "quote": "amassing a personal library of over 15,000 volumes"
+  },
+  "S76": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Seville",
+   "title": "Wikipedia EN, History of Seville",
+   "quote": "The writer Miguel de Cervantes lived primarily in Seville between 1596 and 1600. … as a purveyor for the Spanish Armada, and later as a tax collector"
+  },
+  "S77": {
+   "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+   "title": "Wikipedia EN, Diego Velázquez",
+   "quote": "Velázquez was born in Seville … Sunday, 6 June 1599"
+  },
+  "S78": {
+   "url": "https://es.wikipedia.org/wiki/Semana_Santa_en_Sevilla",
+   "title": "Wikipedia ES, Semana Santa en Sevilla",
+   "quote": "Fue fundada en 1595 por el gremio de hortelanos"
+  },
+  "S79": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Seville",
+   "title": "Wikipedia EN, History of Seville",
+   "quote": "Murillo (1617–1682) was born in Seville"
+  },
+  "S80": {
+   "url": "https://en.wikipedia.org/wiki/The_Trickster_of_Seville_and_the_Stone_Guest",
+   "title": "Wikipedia EN, The Trickster of Seville and the Stone Guest",
+   "quote": "The play was first published in Spain around 1630 … the earliest fully developed dramatisation of the Don Juan legend"
+  },
+  "S81": {
+   "url": "https://en.wikipedia.org/wiki/Miguel_Ma%C3%B1ara",
+   "title": "Wikipedia EN, Miguel Mañara",
+   "quote": "was the main founder of the Hospital de la Caridad in Seville"
+  },
+  "S82": {
+   "url": "https://en.wikipedia.org/wiki/Justa_and_Rufina",
+   "title": "Wikipedia EN, Justa and Rufina",
+   "quote": "According to tradition, they are protectors of the Giralda … during the Lisbon earthquake of 1755"
+  },
+  "S83": {
+   "url": "https://en.wikipedia.org/wiki/The_Barber_of_Seville",
+   "title": "Wikipedia EN, The Barber of Seville",
+   "quote": "took place on 20 February 1816 at the Teatro Argentina, Rome"
+  },
+  "S84": {
+   "url": "https://en.wikipedia.org/wiki/Gustavo_Adolfo_B%C3%A9cquer",
+   "title": "Wikipedia EN, Gustavo Adolfo Bécquer",
+   "quote": "Gustavo Adolfo Bécquer was born in 1836, in Sevilla"
+  },
+  "S85": {
+   "url": "https://en.wikipedia.org/wiki/Carmen_%28novella%29",
+   "title": "Wikipedia EN, Carmen (novella)",
+   "quote": "Carmen is a novella by Prosper Mérimée, written and first published in 1845. … then working in the cigar factory he was guarding"
+  },
+  "S86": {
+   "url": "https://es.wikipedia.org/wiki/Feria_de_Abril",
+   "title": "Wikipedia ES, Feria de Abril",
+   "quote": "La primera Feria se inauguró el domingo 18 de abril de 1847 en el Prado de San Sebastián … Narciso Bonaplata (catalán) y José María de Ybarra (vasco)"
+  },
+  "S87": {
+   "url": "https://en.wikipedia.org/wiki/Sevilla_FC",
+   "title": "Wikipedia EN, Sevilla FC",
+   "quote": "Sevilla FC was duly formed on 25 January 1890 … celebrated Burns Night in Seville"
+  },
+  "S88": {
+   "url": "https://es.wikipedia.org/wiki/Cruzcampo",
+   "title": "Wikipedia ES, Cruzcampo",
+   "quote": "Cruzcampo es una marca de cerveza creada en Sevilla en 1904."
+  },
+  "S89": {
+   "url": "https://en.wikipedia.org/wiki/Juan_Belmonte",
+   "title": "Wikipedia EN, Juan Belmonte",
+   "quote": "his family moved to the Triana neighbourhood … he stood erect and nearly motionless"
+  },
+  "S90": {
+   "url": "https://en.wikipedia.org/wiki/Real_Betis",
+   "title": "Wikipedia EN, Real Betis",
+   "quote": "On 28 April 1935 … Betis won La Liga, to date their only top division title … Long live Betis even when they lose"
+  },
+  "S91": {
+   "url": "https://en.wikipedia.org/wiki/Bitter_orange",
+   "title": "Wikipedia EN, Bitter orange",
+   "quote": "oranges of this variety are collected from trees in Seville and shipped to Britain to be used in marmalade"
+  },
+  "S92": {
+   "url": "https://en.wikipedia.org/wiki/1999_World_Championships_in_Athletics",
+   "title": "Wikipedia EN, 1999 World Championships in Athletics",
+   "quote": "were held at the Estadio Olímpico de Sevilla"
+  },
+  "S93": {
+   "url": "https://en.wikipedia.org/wiki/Sevilla_FC",
+   "title": "Wikipedia EN, Sevilla FC",
+   "quote": "a record seven titles"
+  },
+  "S94": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Seville",
+   "title": "Wikipedia EN, History of Seville",
+   "quote": "The Battle of Salado in 1340 resulted in the opening of maritime trade between southern and northern Europe … a growing presence of Italian and Flemish merchants in Seville"
+  },
+  "S95": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Seville",
+   "title": "Wikipedia EN, History of Seville",
+   "quote": "The Black Death of 1348"
+  },
+  "S96": {
+   "url": "https://en.wikipedia.org/wiki/Seville_Cathedral",
+   "title": "Wikipedia EN, Seville Cathedral",
+   "quote": "In 1433, King John II of Castille allowed the temporary transportation of the royal bodies"
+  },
+  "S97": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Seville",
+   "title": "Wikipedia EN, History of Seville",
+   "quote": "The year 1800 in Seville saw an epidemic of yellow fever which spread over the entire city in four months, wiping out a third of the population."
   }
  },
  "history": {
@@ -5022,7 +5230,220 @@
     "note": "S16: built for Expo 92; 1991 is the legacy owner decision."
    }
   ],
-  "floods": [{"name": "Tamarguillo flood 1961", "y": 1961.85, "y1": 1962.7, "depth": 1.5, "smooth": 60, "ring": [[37.403382, -5.994113], [37.406549, -5.982242], [37.402025, -5.96811], [37.392527, -5.964718], [37.381218, -5.96924], [37.382123, -5.979981], [37.390265, -5.985068], [37.393884, -5.994113]], "conf": "low", "src": ["S53"], "note": "Schematic outline, not a survey: official figure 552 ha (about a third of the city), wall breach between Carretera de Carmona and Avenida Kansas City, water mark on the Alameda (es.hispanopedia.com 'Riada del Tamarguillo de 1961'; only search extracts read)."}, {"name": "Guadalquivir flood 1963", "y": 1963.15, "y1": 1964.0, "depth": 1.5, "ring": [[37.37337, -6.013435], [37.372435, -6.009601], [37.372212, -6.006477], [37.372322, -5.997403], [37.372512, -5.996072], [37.374485, -5.995478], [37.375302, -5.995611], [37.377583, -5.996716], [37.382532, -6.001075], [37.384859, -6.004777], [37.387185, -6.007718], [37.388415, -6.008534], [37.390329, -6.009301], [37.383852, -6.014301], [37.383417, -6.015038], [37.383297, -6.016159], [37.391467, -6.016159], [37.392527, -6.015222], [37.392527, -6.003766], [37.3911, -6.003815], [37.389675, -6.002964], [37.388598, -6.001729], [37.387737, -5.999308], [37.386656, -5.997692], [37.386137, -5.997357], [37.385303, -5.997278], [37.38173, -5.99387], [37.37748, -5.991175], [37.375501, -5.990439], [37.368902, -5.989563], [37.367196, -5.989768], [37.367196, -5.995527], [37.368049, -5.996099], [37.367789, -6.007199], [37.368258, -6.011712], [37.369177, -6.015083], [37.369097, -6.016159], [37.373598, -6.016159]], "conf": "low", "src": ["S13", "S54"], "note": "Illustrative only: the Guadalquivir over its banks on the reach beside the town. The story has no surveyed extent for 1963."}]
+  "floods": [
+   {
+    "name": "Tamarguillo flood 1961",
+    "y": 1961.85,
+    "y1": 1962.7,
+    "depth": 1.5,
+    "smooth": 60,
+    "ring": [
+     [
+      37.403382,
+      -5.994113
+     ],
+     [
+      37.406549,
+      -5.982242
+     ],
+     [
+      37.402025,
+      -5.96811
+     ],
+     [
+      37.392527,
+      -5.964718
+     ],
+     [
+      37.381218,
+      -5.96924
+     ],
+     [
+      37.382123,
+      -5.979981
+     ],
+     [
+      37.390265,
+      -5.985068
+     ],
+     [
+      37.393884,
+      -5.994113
+     ]
+    ],
+    "conf": "low",
+    "src": [
+     "S53"
+    ],
+    "note": "Schematic outline, not a survey: official figure 552 ha (about a third of the city), wall breach between Carretera de Carmona and Avenida Kansas City, water mark on the Alameda (es.hispanopedia.com 'Riada del Tamarguillo de 1961'; only search extracts read)."
+   },
+   {
+    "name": "Guadalquivir flood 1963",
+    "y": 1963.15,
+    "y1": 1964.0,
+    "depth": 1.5,
+    "ring": [
+     [
+      37.37337,
+      -6.013435
+     ],
+     [
+      37.372435,
+      -6.009601
+     ],
+     [
+      37.372212,
+      -6.006477
+     ],
+     [
+      37.372322,
+      -5.997403
+     ],
+     [
+      37.372512,
+      -5.996072
+     ],
+     [
+      37.374485,
+      -5.995478
+     ],
+     [
+      37.375302,
+      -5.995611
+     ],
+     [
+      37.377583,
+      -5.996716
+     ],
+     [
+      37.382532,
+      -6.001075
+     ],
+     [
+      37.384859,
+      -6.004777
+     ],
+     [
+      37.387185,
+      -6.007718
+     ],
+     [
+      37.388415,
+      -6.008534
+     ],
+     [
+      37.390329,
+      -6.009301
+     ],
+     [
+      37.383852,
+      -6.014301
+     ],
+     [
+      37.383417,
+      -6.015038
+     ],
+     [
+      37.383297,
+      -6.016159
+     ],
+     [
+      37.391467,
+      -6.016159
+     ],
+     [
+      37.392527,
+      -6.015222
+     ],
+     [
+      37.392527,
+      -6.003766
+     ],
+     [
+      37.3911,
+      -6.003815
+     ],
+     [
+      37.389675,
+      -6.002964
+     ],
+     [
+      37.388598,
+      -6.001729
+     ],
+     [
+      37.387737,
+      -5.999308
+     ],
+     [
+      37.386656,
+      -5.997692
+     ],
+     [
+      37.386137,
+      -5.997357
+     ],
+     [
+      37.385303,
+      -5.997278
+     ],
+     [
+      37.38173,
+      -5.99387
+     ],
+     [
+      37.37748,
+      -5.991175
+     ],
+     [
+      37.375501,
+      -5.990439
+     ],
+     [
+      37.368902,
+      -5.989563
+     ],
+     [
+      37.367196,
+      -5.989768
+     ],
+     [
+      37.367196,
+      -5.995527
+     ],
+     [
+      37.368049,
+      -5.996099
+     ],
+     [
+      37.367789,
+      -6.007199
+     ],
+     [
+      37.368258,
+      -6.011712
+     ],
+     [
+      37.369177,
+      -6.015083
+     ],
+     [
+      37.369097,
+      -6.016159
+     ],
+     [
+      37.373598,
+      -6.016159
+     ]
+    ],
+    "conf": "low",
+    "src": [
+     "S13",
+     "S54"
+    ],
+    "note": "Illustrative only: the Guadalquivir over its banks on the reach beside the town. The story has no surveyed extent for 1963."
+   }
+  ]
  },
  "landmarks": [
   {
@@ -7328,32 +7749,18 @@
   "accept": []
  },
  "regia": {
-  "camera": "drone",
+  "camera": "orbit_high",
   "music": "waking_monument",
-  "duration": "auto",
+  "duration": 660,
   "max_duration": 660,
-  "night": true,
+  "night": false,
   "pacing": "story",
   "open": {
-   "year": 2026,
-   "rewind_to": 1248
+   "year": 1248,
+   "rewind_to": 1248,
+   "story_lead": 0.3
   },
   "soste": [
-   {
-    "y0": 1248.0,
-    "y1": 1250.0,
-    "dur": 7.0,
-    "caption": "Seville under Castile (1248)",
-    "shot": "medium",
-    "target": "Real Alcázar",
-    "conf": "high",
-    "fx": "crowd",
-    "weight": 6,
-    "src": [
-     "S1",
-     "S2"
-    ]
-   },
    {
     "y0": 1401.0,
     "y1": 1434.0,
@@ -7484,7 +7891,7 @@
    "rho_max": 1400
   },
   "lens": 32,
-  "night_hold": 15
+  "preset": "story_first"
  },
  "montaggio": {
   "style": "mattia",
@@ -7504,6 +7911,33 @@
   ],
   "label_years": true,
   "cards": [
+   {
+    "y": 1248.0,
+    "title": "A city on a great river",
+    "lines": [
+     "Walls on the east bank, and a bridge of boats to Triana across the Guadalquivir."
+    ],
+    "src": [
+     "S71",
+     "S9"
+    ],
+    "hold_s": 5.0,
+    "shot": "wide"
+   },
+   {
+    "y": 1248.34,
+    "title": "The ships that broke the bridge",
+    "lines": [
+     "Admiral Bonifaz sails upriver and smashes the pontoon bridge, the city's lifeline."
+    ],
+    "src": [
+     "S70",
+     "S71"
+    ],
+    "hold_s": 5.5,
+    "shot": "medium",
+    "kind": "people"
+   },
    {
     "y": 1248.89,
     "title": "Ferdinand III takes Seville",
@@ -7526,7 +7960,21 @@
     "src": [
      "S2"
     ],
-    "conf": "high"
+    "conf": "high",
+    "kind": "people"
+   },
+   {
+    "y": 1283.0,
+    "title": "\"It has not abandoned me\"",
+    "lines": [
+     "Legend says the king gave Seville its NO8DO emblem for staying loyal. Historians doubt it."
+    ],
+    "src": [
+     "S72"
+    ],
+    "hold_s": 5.5,
+    "shot": "medium",
+    "kind": "legend"
    },
    {
     "y": 1300.0,
@@ -7534,12 +7982,36 @@
     "lines": [
      "A rough estimate puts the walled city at about 50,000 people."
     ],
-    "hold_s": 5,
+    "hold_s": 5.0,
     "src": [
      "S50"
     ],
     "conf": "low",
     "note": "Scheda D estimate, source not re-fetched; S1 says perhaps 80,000 by the end of the 12th century."
+   },
+   {
+    "y": 1340.0,
+    "title": "Merchants from the north",
+    "lines": [
+     "After the Battle of Salado, Italian and Flemish traders crowd into Seville."
+    ],
+    "src": [
+     "S94"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium"
+   },
+   {
+    "y": 1348.0,
+    "title": "The Black Death",
+    "lines": [
+     "The plague reaches a city already under strain."
+    ],
+    "src": [
+     "S95"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium"
    },
    {
     "y": 1356.0,
@@ -7568,28 +8040,31 @@
     "note": "S6 calls them the probable start and completion dates."
    },
    {
-    "y": 1400.0,
-    "title": "A Christian crown",
+    "y": 1402.0,
+    "title": "\"They will think we are mad\"",
     "lines": [
-     "A cross and a bell replace the spheres on the Giralda."
+     "By oral tradition, that is what the canons said as they planned the new cathedral."
     ],
-    "hold_s": 5,
+    "hold_s": 5.5,
     "src": [
-     "S3"
+     "S4",
+     "S73"
     ],
-    "conf": "high"
+    "conf": "high",
+    "kind": "saying"
    },
    {
-    "y": 1402.0,
-    "title": "Cathedral works begin",
+    "y": 1433.0,
+    "title": "Kings on the move",
     "lines": [
-     "In 1401 city leaders decide to replace the great mosque; work starts in 1402."
+     "While the cathedral rises, Ferdinand III and other royals are moved to the cloister."
     ],
-    "hold_s": 5,
     "src": [
-     "S4"
+     "S96"
     ],
-    "conf": "high"
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "people"
    },
    {
     "y": 1478.0,
@@ -7603,6 +8078,19 @@
      "S2"
     ],
     "conf": "high"
+   },
+   {
+    "y": 1481.5,
+    "title": "The skull over the door",
+    "lines": [
+     "Legend says Susona betrayed her father's plot, then asked for her skull to hang over her door."
+    ],
+    "src": [
+     "S74"
+    ],
+    "hold_s": 5.5,
+    "shot": "medium",
+    "kind": "legend"
    },
    {
     "y": 1503.0,
@@ -7627,7 +8115,21 @@
     "src": [
      "S25"
     ],
-    "conf": "high"
+    "conf": "high",
+    "kind": "people"
+   },
+   {
+    "y": 1539.0,
+    "title": "15,000 books",
+    "lines": [
+     "Ferdinand Columbus, the explorer's son, builds one of the great libraries of his age."
+    ],
+    "src": [
+     "S75"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "people"
    },
    {
     "y": 1558.0,
@@ -7654,6 +8156,45 @@
     "conf": "high"
    },
    {
+    "y": 1595.0,
+    "title": "The gardeners' brotherhood",
+    "lines": [
+     "Market gardeners found La Esperanza Macarena, today a star of Holy Week."
+    ],
+    "src": [
+     "S78"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 1597.0,
+    "title": "Cervantes in Seville",
+    "lines": [
+     "Before Don Quixote, he buys supplies for the Armada and collects taxes here."
+    ],
+    "src": [
+     "S76"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1599.45,
+    "title": "Velázquez is born",
+    "lines": [
+     "The painter is baptized in Seville on 6 June 1599."
+    ],
+    "src": [
+     "S77"
+    ],
+    "hold_s": 4.5,
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
     "y": 1600.0,
     "title": "Golden Age Seville",
     "lines": [
@@ -7665,6 +8206,32 @@
     ],
     "conf": "low",
     "note": "Scheda D estimate, not re-fetched."
+   },
+   {
+    "y": 1617.0,
+    "title": "Murillo is born",
+    "lines": [
+     "He will become the favourite painter of the Seville church."
+    ],
+    "src": [
+     "S79"
+    ],
+    "hold_s": 4.5,
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1630.0,
+    "title": "Don Juan of Seville",
+    "lines": [
+     "A play set in this city gives the world its most famous seducer."
+    ],
+    "src": [
+     "S80"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "legend"
    },
    {
     "y": 1649.0,
@@ -7679,6 +8246,19 @@
     ],
     "conf": "medium",
     "note": "S8: up to a quarter; S1: almost half. No reliable count."
+   },
+   {
+    "y": 1663.0,
+    "title": "A rich man and the poor",
+    "lines": [
+     "Miguel Mañara devotes himself to the Hospital de la Caridad, of which he is the main founder."
+    ],
+    "src": [
+     "S81"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "people"
    },
    {
     "y": 1700.0,
@@ -7733,6 +8313,19 @@
     "note": "Date 1 November 1755 is general knowledge, not in the fetched texts: the year is sourced."
    },
    {
+    "y": 1755.9,
+    "title": "Two potters hold the tower",
+    "lines": [
+     "By tradition, Saints Justa and Rufina kept the Giralda standing in the great earthquake."
+    ],
+    "src": [
+     "S82"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "tradition"
+   },
+   {
     "y": 1760.0,
     "title": "Torre del Oro",
     "lines": [
@@ -7757,6 +8350,18 @@
      "S1"
     ],
     "conf": "medium"
+   },
+   {
+    "y": 1800.0,
+    "title": "Yellow fever",
+    "lines": [
+     "In four months an epidemic kills about a third of the city."
+    ],
+    "src": [
+     "S97"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium"
    },
    {
     "y": 1810.09,
@@ -7785,6 +8390,19 @@
     "note": "Year 1811 from the scheda (S52, not re-fetched); S38 says early 19th century, during the French invasion."
    },
    {
+    "y": 1816.0,
+    "title": "Figaro! Figaro!",
+    "lines": [
+     "Rossini's The Barber of Seville opens in Rome."
+    ],
+    "src": [
+     "S83"
+    ],
+    "hold_s": 4.5,
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
     "y": 1820.0,
     "title": "A market square",
     "lines": [
@@ -7799,42 +8417,43 @@
     "note": "Year 1820 from the scheda (S52, not re-fetched); S38 gives no year."
    },
    {
-    "y": 1836.0,
-    "title": "Church property is sold off",
+    "y": 1836.1,
+    "title": "A poet is born",
     "lines": [
-     "The Mendizábal confiscations of 1835-1837 put church property up for sale."
+     "Gustavo Adolfo Bécquer, the great Spanish Romantic."
     ],
-    "hold_s": 5,
     "src": [
-     "S2"
+     "S84"
     ],
-    "conf": "high"
+    "hold_s": 4.5,
+    "shot": "medium",
+    "kind": "people"
    },
    {
-    "y": 1842.0,
-    "title": "100,498 people",
+    "y": 1845.8,
+    "title": "Carmen rolls cigars",
     "lines": [
-     "The municipal census counts 100,498 residents."
+     "Mérimée sets his heroine to work in the Seville tobacco factory."
     ],
-    "hold_s": 8.0,
     "src": [
-     "S1"
+     "S85"
     ],
-    "conf": "high"
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "legend"
    },
    {
-    "y": 1845.0,
-    "title": "Isabel II Bridge",
+    "y": 1847.3,
+    "title": "The April Fair",
     "lines": [
-     "Work begins in 1845 on the first solid bridge in Seville.",
-     "Until then a pontoon bridge of boats, first built by the Moors in the 12th century, crosses the river."
+     "A livestock fair proposed by a Basque and a Catalan becomes the city's great party."
     ],
-    "hold_s": 4.8,
     "src": [
-     "S9",
-     "S39"
+     "S86"
     ],
-    "conf": "high"
+    "hold_s": 5.5,
+    "shot": "medium",
+    "kind": "tradition"
    },
    {
     "y": 1852.0,
@@ -7864,18 +8483,6 @@
     "note": "Scheda says demolition 1848, inauguration 1857 (S59, not re-fetched)."
    },
    {
-    "y": 1857.0,
-    "title": "112,529 people",
-    "lines": [
-     "The city has grown by 12% since 1842."
-    ],
-    "hold_s": 5,
-    "src": [
-     "S1"
-    ],
-    "conf": "high"
-   },
-   {
     "y": 1868.0,
     "title": "The walls come down",
     "lines": [
@@ -7889,42 +8496,30 @@
     "note": "Scheda: demolition 1858-c.1873 (S55, not re-fetched)."
    },
    {
-    "y": 1876.0,
-    "title": "Finishing the Maestranza",
+    "y": 1890.07,
+    "title": "Football on Burns Night",
     "lines": [
-     "An architect is hired to complete the bullring, unfinished since the 1760s."
+     "British and Spanish players found Sevilla FC on 25 January 1890."
     ],
-    "hold_s": 5,
     "src": [
-     "S37"
+     "S87"
     ],
-    "conf": "high"
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "sport"
    },
    {
-    "y": 1877.0,
-    "title": "133,247 people",
+    "y": 1904.0,
+    "title": "Cruzcampo beer",
     "lines": [
-     "Census figure."
+     "A brewery opens, chosen for the quality of the city's water."
     ],
-    "hold_s": 5,
     "src": [
-     "S1"
+     "S88"
     ],
-    "conf": "high"
-   },
-   {
-    "y": 1900.0,
-    "title": "147,271 people",
-    "lines": [
-     "The city is still mostly inside its old circuit."
-    ],
-    "hold_s": 8.0,
-    "src": [
-     "S1",
-     "S10"
-    ],
-    "conf": "medium",
-    "note": "The second line is an interpretation of the density data, not a quoted claim [Likely]."
+    "hold_s": 4.5,
+    "shot": "medium",
+    "kind": "food"
    },
    {
     "y": 1909.0,
@@ -7937,6 +8532,19 @@
      "S35"
     ],
     "conf": "high"
+   },
+   {
+    "y": 1916.0,
+    "title": "The bullfighter from Triana",
+    "lines": [
+     "Juan Belmonte changes the art by standing almost motionless, inches from the bull."
+    ],
+    "src": [
+     "S89"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "sport"
    },
    {
     "y": 1917.1,
@@ -7978,6 +8586,19 @@
     "conf": "high"
    },
    {
+    "y": 1935.32,
+    "title": "\"Long live Betis, even when they lose!\"",
+    "lines": [
+     "In 1935 Real Betis win their only Spanish league title."
+    ],
+    "src": [
+     "S90"
+    ],
+    "hold_s": 5.5,
+    "shot": "medium",
+    "kind": "saying"
+   },
+   {
     "y": 1936.54,
     "title": "Spanish Civil War",
     "lines": [
@@ -7987,18 +8608,6 @@
     "src": [
      "S2",
      "S26"
-    ],
-    "conf": "high"
-   },
-   {
-    "y": 1940.0,
-    "title": "302,300 people",
-    "lines": [
-     "Census figure."
-    ],
-    "hold_s": 8.0,
-    "src": [
-     "S1"
     ],
     "conf": "high"
    },
@@ -8081,18 +8690,6 @@
     "conf": "high"
    },
    {
-    "y": 1981.0,
-    "title": "645,817 people",
-    "lines": [
-     "Census figure."
-    ],
-    "hold_s": 5,
-    "src": [
-     "S1"
-    ],
-    "conf": "high"
-   },
-   {
     "y": 1989.0,
     "title": "Expo bridges rise",
     "lines": [
@@ -8107,39 +8704,14 @@
     "conf": "high"
    },
    {
-    "y": 1990.0,
-    "title": "The plug moves north",
-    "lines": [
-     "For Expo 92 the Chapina plug is reopened and moved to San Jerónimo."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S36"
-    ],
-    "conf": "medium",
-    "note": "S36 gives no year (\"with the Expo works\"): 1990 is a placeholder inside the works period."
-   },
-   {
     "y": 1991.33,
-    "title": "Santa Justa station",
+    "title": "High-speed rail",
     "lines": [
-     "The new railway station opens on 2 May 1991."
+     "Santa Justa station opens on 2 May 1991; the Madrid line follows in 1992."
     ],
     "hold_s": 4.5,
     "src": [
      "S22"
-    ],
-    "conf": "high"
-   },
-   {
-    "y": 1991.87,
-    "title": "Centenario Bridge",
-    "lines": [
-     "A 565 m cable-stayed bridge opens on 15 November 1991."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S19"
     ],
     "conf": "high"
    },
@@ -8152,18 +8724,6 @@
     "hold_s": 4.5,
     "src": [
      "S16"
-    ],
-    "conf": "high"
-   },
-   {
-    "y": 1992.31,
-    "title": "High-speed rail",
-    "lines": [
-     "The Madrid-Seville high-speed line opens in 1992."
-    ],
-    "hold_s": 4.5,
-    "src": [
-     "S22"
     ],
     "conf": "high"
    },
@@ -8181,16 +8741,30 @@
     "conf": "high"
    },
    {
-    "y": 2001.0,
-    "title": "684,633 people",
+    "y": 1999.6,
+    "title": "The world comes to run",
     "lines": [
-     "The city holds steady while the metro area keeps growing until 2007."
+     "Seville hosts the World Championships in Athletics on La Cartuja."
     ],
-    "hold_s": 8.0,
     "src": [
-     "S1"
+     "S92"
     ],
-    "conf": "high"
+    "hold_s": 4.5,
+    "shot": "medium",
+    "kind": "sport"
+   },
+   {
+    "y": 2005.0,
+    "title": "Marmalade oranges",
+    "lines": [
+     "Seville's bitter oranges are shipped to Britain to make marmalade."
+    ],
+    "src": [
+     "S91"
+    ],
+    "hold_s": 5.0,
+    "shot": "medium",
+    "kind": "food"
    },
    {
     "y": 2011.3,
@@ -8215,6 +8789,19 @@
      "S21"
     ],
     "conf": "high"
+   },
+   {
+    "y": 2023.4,
+    "title": "Seven out of seven",
+    "lines": [
+     "Sevilla FC win their seventh Europa League final, a record."
+    ],
+    "src": [
+     "S93"
+    ],
+    "hold_s": 4.5,
+    "shot": "medium",
+    "kind": "sport"
    },
    {
     "y": 2025.0,
@@ -8253,7 +8840,7 @@
   },
   "chapters": [
    {
-    "y": 1248,
+    "y": 1252,
     "title": "Castilian Seville"
    },
    {
@@ -8280,7 +8867,11 @@
     "y": 1975,
     "title": "Democracy and Expo 92"
    }
-  ]
+  ],
+  "recap": {
+   "seconds": 20,
+   "text": "778 years from one spot"
+  }
  },
  "legacy": {
   "metadata_file": "metadata_sevilla.md",

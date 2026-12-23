@@ -3,6 +3,7 @@
 - 929 [people] Named for water: The name Mayrit is usually linked to water channels, though scholars still argue. | S51 https://en.wikipedia.org/wiki/Madrid
 - 1085 [legend] The Virgin in the wall: Legend says the wall broke open and revealed a hidden statue, candles still lit. | S52 https://en.wikipedia.org/wiki/Virgin_of_Almudena
 - 1086 [legend] Why locals are 'cats': Legend says a soldier climbed the wall like a cat. Madrileños are still called gatos. | S53 https://www.thelocal.com/20220215/gatos-why-are-people-from-madrid-referred-to-as-cats-in-spain/
+- 1109 [legend] The Moor's field: Tradition says an Almoravid army camped below the walls in 1109: hence Campo del Moro. | S73 https://www.themakingofmadrid.com/2021/06/15/the-reconquest-of-madrid/
 - 1130 [legend] Isidore the farmer: Legend says angels ploughed his field while he prayed. | S54 https://en.wikipedia.org/wiki/Isidore_the_Laborer
 - 1222 [tradition] A bear for a symbol: A bear already stands on the town's ensign; today it reaches for a strawberry tree. | S55 https://en.wikipedia.org/wiki/Coat_of_arms_of_Madrid
 - 1383 [people] A foreign lord: John I of Castile grants the lordship of Madrid to Leo V, the exiled king of Armenia. | S1 https://en.wikipedia.org/wiki/History_of_Madrid
