@@ -39,7 +39,7 @@ else
   else
   $PY hist_$CITY.py $D
   fi
-  if [ "$CITY" = "sevilla" ] && [ ! -f $D/post_sevilla.ok ]; then   # una volta sola: acqua a fasi e ponti modificano i dati in place
+  if [ "$CITY" = "sevilla" ] && [ ! -f cities/sevilla/story.json ] && [ ! -f $D/post_sevilla.ok ]; then   # 22 dic: con la story kit i dati di _src sono gia' trattati (cities/sevilla/qa/fix)   # una volta sola: acqua a fasi e ponti modificano i dati in place
     $PY osm_extra.py $D city_sevilla.json $D/osm_export.geojson
     $PY water_sevilla.py $D
     $PY bridges_sevilla.py $D city_sevilla.json $D/osm_export.geojson
@@ -50,6 +50,8 @@ else
 fi
 # Rotterdam (18 dic): predecessori (hist.json) nati dai palazzi di oggi: tolti quelli sull'acqua (edifici sull'acqua = 0, lista CLAUDE.md). data_rotterdam_src ha gia' edifici e parchi puliti.
 if [ "$CITY" = "rotterdam" ]; then $PY tools/filtra_edifici_acqua.py $D city_rotterdam.json --centroid --hist --no-buildings; fi
+# Valencia (22 dic): mare e porto a fasi nel DATA: edifici sull'acqua per anno = 0
+if [ "$CITY" = "valencia" ]; then $PY tools/valencia_hist_filter.py $D; fi
 # strade obbligatorie (Siviglia, 26 ott 2026: video uscito senza strade). Senza DATA/roads.json il render si ferma.
 if [ "$CITY" != "nyc" ] && [ ! -s $D/roads.json ] && [ "${NOROADS:-0}" != "1" ]; then
   echo "MANCANO LE STRADE: $D/roads.json non c'e'. Generale prima (come fetch_dk_roads.py per Copenaghen) e provale in locale. Solo con OK di Fabio: NOROADS=1."; exit 1

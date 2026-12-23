@@ -1,0 +1,28 @@
+[
+ {
+  "replace": "Belfry of",
+  "nm": "Giralda",
+  "file": "cities/sevilla/models/sketchfab/giralda_belfry_prep.glb",
+  "x": -12.2,
+  "y": -0.3,
+  "height": 44.2,
+  "rot": 5.57,
+  "y0": 1558,
+  "span": 10,
+  "bands": 24,
+  "fix_normals": false
+ },
+ {
+  "replace": "Golden Tower",
+  "nm": "Torre del Oro",
+  "file": "cities/sevilla/models/sketchfab/torre_del_oro_prep.glb",
+  "x": -344.9,
+  "y": -419.0,
+  "height": 36.75,
+  "rot": 0,
+  "y0": 1760,
+  "span": 0.01,
+  "bands": 8,
+  "fix_normals": false
+ }
+]

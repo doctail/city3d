@@ -1,0 +1,1537 @@
+landmark,year,fp_m2,water_m2,pct,status
+Cathedral,1262.0,1665,0,0.0,PASS
+Cathedral,1263.52,1665,0,0.0,PASS
+Cathedral,1263.9,1665,0,0.0,PASS
+Cathedral,1265.04,1837,0,0.0,PASS
+Cathedral,1266.56,1837,0,0.0,PASS
+Cathedral,1268.91,4342,0,0.0,PASS
+Cathedral,1269.6,4342,0,0.0,PASS
+Cathedral,1270.69,4352,0,0.0,PASS
+Cathedral,1272.64,4352,0,0.0,PASS
+Cathedral,1272.86,4352,0,0.0,PASS
+Cathedral,1274.09,5046,0,0.0,PASS
+Cathedral,1277.2,5046,0,0.0,PASS
+Cathedral,1282.63,5046,0,0.0,PASS
+Cathedral,1282.73,5534,0,0.0,PASS
+Cathedral,1283.71,5534,0,0.0,PASS
+Cathedral,1284.8,5534,0,0.0,PASS
+Cathedral,1285.89,5534,0,0.0,PASS
+Cathedral,1300.0,5734,0,0.0,PASS
+Cathedral,1350.0,5734,0,0.0,PASS
+Cathedral,1400.0,5734,0,0.0,PASS
+Cathedral,1450.0,5734,0,0.0,PASS
+Cathedral,1500.0,5734,0,0.0,PASS
+Cathedral,1550.0,5734,0,0.0,PASS
+Cathedral,1600.0,5734,0,0.0,PASS
+Cathedral,1650.0,5734,0,0.0,PASS
+Cathedral,1700.0,5734,0,0.0,PASS
+Cathedral,1703.0,5777,0,0.0,PASS
+Cathedral,1705.53,5789,0,0.0,PASS
+Cathedral,1708.07,5796,0,0.0,PASS
+Cathedral,1710.6,5813,0,0.0,PASS
+Cathedral,1713.13,5847,0,0.0,PASS
+Cathedral,1720.73,5850,0,0.0,PASS
+Cathedral,1723.27,5850,0,0.0,PASS
+Cathedral,1725.8,5852,0,0.0,PASS
+Cathedral,1726.31,5861,0,0.0,PASS
+Cathedral,1728.33,5861,0,0.0,PASS
+Cathedral,1730.87,5861,0,0.0,PASS
+Cathedral,1733.4,5861,0,0.0,PASS
+Cathedral,1735.93,5867,0,0.0,PASS
+Cathedral,1736.95,5870,0,0.0,PASS
+Cathedral,1741.0,5870,0,0.0,PASS
+Cathedral,1750.0,5870,0,0.0,PASS
+Cathedral,1800.0,5870,0,0.0,PASS
+Cathedral,1850.0,5870,0,0.0,PASS
+Cathedral,1860.0,5870,0,0.0,PASS
+Cathedral,1860.01,5870,0,0.0,PASS
+Cathedral,1900.0,5870,0,0.0,PASS
+Cathedral,1910.0,5870,0,0.0,PASS
+Cathedral,1910.01,5870,0,0.0,PASS
+Cathedral,1950.0,5870,0,0.0,PASS
+Cathedral,1950.01,5870,0,0.0,PASS
+Cathedral,1964.0,5870,0,0.0,PASS
+Cathedral,1964.01,5870,0,0.0,PASS
+Cathedral,1964.38,5870,0,0.0,PASS
+Cathedral,1964.39,5870,0,0.0,PASS
+Cathedral,1964.75,5870,0,0.0,PASS
+Cathedral,1964.76,5870,0,0.0,PASS
+Cathedral,1965.13,5870,0,0.0,PASS
+Cathedral,1965.14,5870,0,0.0,PASS
+Cathedral,1965.51,5870,0,0.0,PASS
+Cathedral,1965.52,5870,0,0.0,PASS
+Cathedral,1965.88,5870,0,0.0,PASS
+Cathedral,1965.89,5870,0,0.0,PASS
+Cathedral,1966.26,5870,0,0.0,PASS
+Cathedral,1966.27,5870,0,0.0,PASS
+Cathedral,1966.64,5870,0,0.0,PASS
+Cathedral,1966.65,5870,0,0.0,PASS
+Cathedral,1967.02,5870,0,0.0,PASS
+Cathedral,1967.03,5870,0,0.0,PASS
+Cathedral,1967.39,5870,0,0.0,PASS
+Cathedral,1967.4,5870,0,0.0,PASS
+Cathedral,1967.77,5870,0,0.0,PASS
+Cathedral,1967.78,5870,0,0.0,PASS
+Cathedral,1968.15,5870,0,0.0,PASS
+Cathedral,1968.16,5870,0,0.0,PASS
+Cathedral,1968.52,5870,0,0.0,PASS
+Cathedral,1968.53,5870,0,0.0,PASS
+Cathedral,1968.9,5870,0,0.0,PASS
+Cathedral,1968.91,5870,0,0.0,PASS
+Cathedral,1969.97,5870,0,0.0,PASS
+Cathedral,1969.98,5870,0,0.0,PASS
+Cathedral,1986.0,5870,0,0.0,PASS
+Cathedral,1986.01,5870,0,0.0,PASS
+Cathedral,1990.0,5870,0,0.0,PASS
+Cathedral,1990.01,5870,0,0.0,PASS
+Cathedral,1997.3,5870,0,0.0,PASS
+Cathedral,1997.31,5870,0,0.0,PASS
+Cathedral,1997.5,5870,0,0.0,PASS
+Cathedral,1997.51,5870,0,0.0,PASS
+Cathedral,1998.0,5870,0,0.0,PASS
+Cathedral,1998.01,5870,0,0.0,PASS
+Cathedral,2000.0,5870,0,0.0,PASS
+Cathedral,2000.01,5870,0,0.0,PASS
+Cathedral,2001.5,5870,0,0.0,PASS
+Cathedral,2001.51,5870,0,0.0,PASS
+Cathedral,2006.0,5870,0,0.0,PASS
+Cathedral,2006.01,5870,0,0.0,PASS
+Cathedral,2008.5,5870,0,0.0,PASS
+Cathedral,2008.51,5870,0,0.0,PASS
+Cathedral,2010.0,5870,0,0.0,PASS
+Cathedral,2010.01,5870,0,0.0,PASS
+Cathedral,2020.0,5870,0,0.0,PASS
+Cathedral,2020.01,5870,0,0.0,PASS
+Cathedral,2026.0,5870,0,0.0,PASS
+Micalet,1381.0,244,0,0.0,PASS
+Micalet,1387.0,244,0,0.0,PASS
+Micalet,1387.5,244,0,0.0,PASS
+Micalet,1395.5,244,0,0.0,PASS
+Micalet,1396.0,244,0,0.0,PASS
+Micalet,1400.0,244,0,0.0,PASS
+Micalet,1404.0,244,0,0.0,PASS
+Micalet,1404.5,244,0,0.0,PASS
+Micalet,1414.0,244,0,0.0,PASS
+Micalet,1415.0,248,0,0.0,PASS
+Micalet,1422.0,248,0,0.0,PASS
+Micalet,1424.0,248,0,0.0,PASS
+Micalet,1428.0,248,0,0.0,PASS
+Micalet,1429.0,248,0,0.0,PASS
+Micalet,1450.0,248,0,0.0,PASS
+Micalet,1500.0,248,0,0.0,PASS
+Micalet,1550.0,248,0,0.0,PASS
+Micalet,1600.0,248,0,0.0,PASS
+Micalet,1650.0,248,0,0.0,PASS
+Micalet,1700.0,248,0,0.0,PASS
+Micalet,1750.0,248,0,0.0,PASS
+Micalet,1800.0,248,0,0.0,PASS
+Micalet,1850.0,248,0,0.0,PASS
+Micalet,1860.0,248,0,0.0,PASS
+Micalet,1860.01,248,0,0.0,PASS
+Micalet,1900.0,248,0,0.0,PASS
+Micalet,1910.0,248,0,0.0,PASS
+Micalet,1910.01,248,0,0.0,PASS
+Micalet,1950.0,248,0,0.0,PASS
+Micalet,1950.01,248,0,0.0,PASS
+Micalet,1964.0,248,0,0.0,PASS
+Micalet,1964.01,248,0,0.0,PASS
+Micalet,1964.38,248,0,0.0,PASS
+Micalet,1964.39,248,0,0.0,PASS
+Micalet,1964.75,248,0,0.0,PASS
+Micalet,1964.76,248,0,0.0,PASS
+Micalet,1965.13,248,0,0.0,PASS
+Micalet,1965.14,248,0,0.0,PASS
+Micalet,1965.51,248,0,0.0,PASS
+Micalet,1965.52,248,0,0.0,PASS
+Micalet,1965.88,248,0,0.0,PASS
+Micalet,1965.89,248,0,0.0,PASS
+Micalet,1966.26,248,0,0.0,PASS
+Micalet,1966.27,248,0,0.0,PASS
+Micalet,1966.64,248,0,0.0,PASS
+Micalet,1966.65,248,0,0.0,PASS
+Micalet,1967.02,248,0,0.0,PASS
+Micalet,1967.03,248,0,0.0,PASS
+Micalet,1967.39,248,0,0.0,PASS
+Micalet,1967.4,248,0,0.0,PASS
+Micalet,1967.77,248,0,0.0,PASS
+Micalet,1967.78,248,0,0.0,PASS
+Micalet,1968.15,248,0,0.0,PASS
+Micalet,1968.16,248,0,0.0,PASS
+Micalet,1968.52,248,0,0.0,PASS
+Micalet,1968.53,248,0,0.0,PASS
+Micalet,1968.9,248,0,0.0,PASS
+Micalet,1968.91,248,0,0.0,PASS
+Micalet,1969.97,248,0,0.0,PASS
+Micalet,1969.98,248,0,0.0,PASS
+Micalet,1986.0,248,0,0.0,PASS
+Micalet,1986.01,248,0,0.0,PASS
+Micalet,1990.0,248,0,0.0,PASS
+Micalet,1990.01,248,0,0.0,PASS
+Micalet,1997.3,248,0,0.0,PASS
+Micalet,1997.31,248,0,0.0,PASS
+Micalet,1997.5,248,0,0.0,PASS
+Micalet,1997.51,248,0,0.0,PASS
+Micalet,1998.0,248,0,0.0,PASS
+Micalet,1998.01,248,0,0.0,PASS
+Micalet,2000.0,248,0,0.0,PASS
+Micalet,2000.01,248,0,0.0,PASS
+Micalet,2001.5,248,0,0.0,PASS
+Micalet,2001.51,248,0,0.0,PASS
+Micalet,2006.0,248,0,0.0,PASS
+Micalet,2006.01,248,0,0.0,PASS
+Micalet,2008.5,248,0,0.0,PASS
+Micalet,2008.51,248,0,0.0,PASS
+Micalet,2010.0,248,0,0.0,PASS
+Micalet,2010.01,248,0,0.0,PASS
+Micalet,2020.0,248,0,0.0,PASS
+Micalet,2020.01,248,0,0.0,PASS
+Micalet,2026.0,248,0,0.0,PASS
+Basilica of the Virgin,1652.0,1225,0,0.0,PASS
+Basilica of the Virgin,1654.45,1225,0,0.0,PASS
+Basilica of the Virgin,1655.26,1225,0,0.0,PASS
+Basilica of the Virgin,1656.08,1225,0,0.0,PASS
+Basilica of the Virgin,1656.89,1225,0,0.0,PASS
+Basilica of the Virgin,1658.52,1225,0,0.0,PASS
+Basilica of the Virgin,1658.85,1225,0,0.0,PASS
+Basilica of the Virgin,1660.97,1225,0,0.0,PASS
+Basilica of the Virgin,1661.29,1225,0,0.0,PASS
+Basilica of the Virgin,1661.78,1225,0,0.0,PASS
+Basilica of the Virgin,1665.7,1225,0,0.0,PASS
+Basilica of the Virgin,1667.0,1225,0,0.0,PASS
+Basilica of the Virgin,1700.0,1225,0,0.0,PASS
+Basilica of the Virgin,1750.0,1225,0,0.0,PASS
+Basilica of the Virgin,1800.0,1225,0,0.0,PASS
+Basilica of the Virgin,1850.0,1225,0,0.0,PASS
+Basilica of the Virgin,1860.0,1225,0,0.0,PASS
+Basilica of the Virgin,1860.01,1225,0,0.0,PASS
+Basilica of the Virgin,1900.0,1225,0,0.0,PASS
+Basilica of the Virgin,1910.0,1225,0,0.0,PASS
+Basilica of the Virgin,1910.01,1225,0,0.0,PASS
+Basilica of the Virgin,1950.0,1225,0,0.0,PASS
+Basilica of the Virgin,1950.01,1225,0,0.0,PASS
+Basilica of the Virgin,1964.0,1225,0,0.0,PASS
+Basilica of the Virgin,1964.01,1225,0,0.0,PASS
+Basilica of the Virgin,1964.38,1225,0,0.0,PASS
+Basilica of the Virgin,1964.39,1225,0,0.0,PASS
+Basilica of the Virgin,1964.75,1225,0,0.0,PASS
+Basilica of the Virgin,1964.76,1225,0,0.0,PASS
+Basilica of the Virgin,1965.13,1225,0,0.0,PASS
+Basilica of the Virgin,1965.14,1225,0,0.0,PASS
+Basilica of the Virgin,1965.51,1225,0,0.0,PASS
+Basilica of the Virgin,1965.52,1225,0,0.0,PASS
+Basilica of the Virgin,1965.88,1225,0,0.0,PASS
+Basilica of the Virgin,1965.89,1225,0,0.0,PASS
+Basilica of the Virgin,1966.26,1225,0,0.0,PASS
+Basilica of the Virgin,1966.27,1225,0,0.0,PASS
+Basilica of the Virgin,1966.64,1225,0,0.0,PASS
+Basilica of the Virgin,1966.65,1225,0,0.0,PASS
+Basilica of the Virgin,1967.02,1225,0,0.0,PASS
+Basilica of the Virgin,1967.03,1225,0,0.0,PASS
+Basilica of the Virgin,1967.39,1225,0,0.0,PASS
+Basilica of the Virgin,1967.4,1225,0,0.0,PASS
+Basilica of the Virgin,1967.77,1225,0,0.0,PASS
+Basilica of the Virgin,1967.78,1225,0,0.0,PASS
+Basilica of the Virgin,1968.15,1225,0,0.0,PASS
+Basilica of the Virgin,1968.16,1225,0,0.0,PASS
+Basilica of the Virgin,1968.52,1225,0,0.0,PASS
+Basilica of the Virgin,1968.53,1225,0,0.0,PASS
+Basilica of the Virgin,1968.9,1225,0,0.0,PASS
+Basilica of the Virgin,1968.91,1225,0,0.0,PASS
+Basilica of the Virgin,1969.97,1225,0,0.0,PASS
+Basilica of the Virgin,1969.98,1225,0,0.0,PASS
+Basilica of the Virgin,1986.0,1225,0,0.0,PASS
+Basilica of the Virgin,1986.01,1225,0,0.0,PASS
+Basilica of the Virgin,1990.0,1225,0,0.0,PASS
+Basilica of the Virgin,1990.01,1225,0,0.0,PASS
+Basilica of the Virgin,1997.3,1225,0,0.0,PASS
+Basilica of the Virgin,1997.31,1225,0,0.0,PASS
+Basilica of the Virgin,1997.5,1225,0,0.0,PASS
+Basilica of the Virgin,1997.51,1225,0,0.0,PASS
+Basilica of the Virgin,1998.0,1225,0,0.0,PASS
+Basilica of the Virgin,1998.01,1225,0,0.0,PASS
+Basilica of the Virgin,2000.0,1225,0,0.0,PASS
+Basilica of the Virgin,2000.01,1225,0,0.0,PASS
+Basilica of the Virgin,2001.5,1225,0,0.0,PASS
+Basilica of the Virgin,2001.51,1225,0,0.0,PASS
+Basilica of the Virgin,2006.0,1225,0,0.0,PASS
+Basilica of the Virgin,2006.01,1225,0,0.0,PASS
+Basilica of the Virgin,2008.5,1225,0,0.0,PASS
+Basilica of the Virgin,2008.51,1225,0,0.0,PASS
+Basilica of the Virgin,2010.0,1225,0,0.0,PASS
+Basilica of the Virgin,2010.01,1225,0,0.0,PASS
+Basilica of the Virgin,2020.0,1225,0,0.0,PASS
+Basilica of the Virgin,2020.01,1225,0,0.0,PASS
+Basilica of the Virgin,2026.0,1225,0,0.0,PASS
+Torres de Serrans,1392.22,1627,0,0.0,PASS
+Torres de Serrans,1393.09,1627,0,0.0,PASS
+Torres de Serrans,1393.31,1757,0,0.0,PASS
+Torres de Serrans,1394.18,1759,0,0.0,PASS
+Torres de Serrans,1394.19,1759,0,0.0,PASS
+Torres de Serrans,1394.61,1763,0,0.0,PASS
+Torres de Serrans,1394.62,1763,0,0.0,PASS
+Torres de Serrans,1395.27,1770,0,0.0,PASS
+Torres de Serrans,1395.48,1773,0,0.0,PASS
+Torres de Serrans,1395.7,1817,0,0.0,PASS
+Torres de Serrans,1395.81,1834,0,0.0,PASS
+Torres de Serrans,1395.92,1834,0,0.0,PASS
+Torres de Serrans,1396.36,1834,0,0.0,PASS
+Torres de Serrans,1396.9,1834,0,0.0,PASS
+Torres de Serrans,1397.44,1834,0,0.0,PASS
+Torres de Serrans,1397.46,1834,0,0.0,PASS
+Torres de Serrans,1397.99,1835,0,0.0,PASS
+Torres de Serrans,1398.0,1835,0,0.0,PASS
+Torres de Serrans,1400.0,1835,0,0.0,PASS
+Torres de Serrans,1450.0,1835,0,0.0,PASS
+Torres de Serrans,1500.0,1835,0,0.0,PASS
+Torres de Serrans,1550.0,1835,0,0.0,PASS
+Torres de Serrans,1600.0,1835,0,0.0,PASS
+Torres de Serrans,1650.0,1835,0,0.0,PASS
+Torres de Serrans,1700.0,1835,0,0.0,PASS
+Torres de Serrans,1750.0,1835,0,0.0,PASS
+Torres de Serrans,1800.0,1835,0,0.0,PASS
+Torres de Serrans,1850.0,1835,0,0.0,PASS
+Torres de Serrans,1860.0,1835,0,0.0,PASS
+Torres de Serrans,1860.01,1835,0,0.0,PASS
+Torres de Serrans,1900.0,1835,0,0.0,PASS
+Torres de Serrans,1910.0,1835,0,0.0,PASS
+Torres de Serrans,1910.01,1835,0,0.0,PASS
+Torres de Serrans,1950.0,1835,0,0.0,PASS
+Torres de Serrans,1950.01,1835,0,0.0,PASS
+Torres de Serrans,1964.0,1835,0,0.0,PASS
+Torres de Serrans,1964.01,1835,0,0.0,PASS
+Torres de Serrans,1964.38,1835,0,0.0,PASS
+Torres de Serrans,1964.39,1835,0,0.0,PASS
+Torres de Serrans,1964.75,1835,0,0.0,PASS
+Torres de Serrans,1964.76,1835,0,0.0,PASS
+Torres de Serrans,1965.13,1835,0,0.0,PASS
+Torres de Serrans,1965.14,1835,0,0.0,PASS
+Torres de Serrans,1965.51,1835,0,0.0,PASS
+Torres de Serrans,1965.52,1835,0,0.0,PASS
+Torres de Serrans,1965.88,1835,0,0.0,PASS
+Torres de Serrans,1965.89,1835,0,0.0,PASS
+Torres de Serrans,1966.26,1835,0,0.0,PASS
+Torres de Serrans,1966.27,1835,0,0.0,PASS
+Torres de Serrans,1966.64,1835,0,0.0,PASS
+Torres de Serrans,1966.65,1835,0,0.0,PASS
+Torres de Serrans,1967.02,1835,0,0.0,PASS
+Torres de Serrans,1967.03,1835,0,0.0,PASS
+Torres de Serrans,1967.39,1835,0,0.0,PASS
+Torres de Serrans,1967.4,1835,0,0.0,PASS
+Torres de Serrans,1967.77,1835,0,0.0,PASS
+Torres de Serrans,1967.78,1835,0,0.0,PASS
+Torres de Serrans,1968.15,1835,0,0.0,PASS
+Torres de Serrans,1968.16,1835,0,0.0,PASS
+Torres de Serrans,1968.52,1835,0,0.0,PASS
+Torres de Serrans,1968.53,1835,0,0.0,PASS
+Torres de Serrans,1968.9,1835,0,0.0,PASS
+Torres de Serrans,1968.91,1835,0,0.0,PASS
+Torres de Serrans,1969.97,1835,0,0.0,PASS
+Torres de Serrans,1969.98,1835,0,0.0,PASS
+Torres de Serrans,1986.0,1835,0,0.0,PASS
+Torres de Serrans,1986.01,1835,0,0.0,PASS
+Torres de Serrans,1990.0,1835,0,0.0,PASS
+Torres de Serrans,1990.01,1835,0,0.0,PASS
+Torres de Serrans,1997.3,1835,0,0.0,PASS
+Torres de Serrans,1997.31,1835,0,0.0,PASS
+Torres de Serrans,1997.5,1835,0,0.0,PASS
+Torres de Serrans,1997.51,1835,0,0.0,PASS
+Torres de Serrans,1998.0,1835,0,0.0,PASS
+Torres de Serrans,1998.01,1835,0,0.0,PASS
+Torres de Serrans,2000.0,1835,0,0.0,PASS
+Torres de Serrans,2000.01,1835,0,0.0,PASS
+Torres de Serrans,2001.5,1835,0,0.0,PASS
+Torres de Serrans,2001.51,1835,0,0.0,PASS
+Torres de Serrans,2006.0,1835,0,0.0,PASS
+Torres de Serrans,2006.01,1835,0,0.0,PASS
+Torres de Serrans,2008.5,1835,0,0.0,PASS
+Torres de Serrans,2008.51,1835,0,0.0,PASS
+Torres de Serrans,2010.0,1835,0,0.0,PASS
+Torres de Serrans,2010.01,1835,0,0.0,PASS
+Torres de Serrans,2020.0,1835,0,0.0,PASS
+Torres de Serrans,2020.01,1835,0,0.0,PASS
+Torres de Serrans,2026.0,1835,0,0.0,PASS
+Torres de Quart,1441.45,899,0,0.0,PASS
+Torres de Quart,1443.23,899,0,0.0,PASS
+Torres de Quart,1447.71,912,0,0.0,PASS
+Torres de Quart,1449.94,917,0,0.0,PASS
+Torres de Quart,1450.0,917,0,0.0,PASS
+Torres de Quart,1451.06,919,0,0.0,PASS
+Torres de Quart,1451.08,919,0,0.0,PASS
+Torres de Quart,1454.41,919,0,0.0,PASS
+Torres de Quart,1456.65,919,0,0.0,PASS
+Torres de Quart,1458.88,919,0,0.0,PASS
+Torres de Quart,1460.0,919,0,0.0,PASS
+Torres de Quart,1500.0,919,0,0.0,PASS
+Torres de Quart,1550.0,919,0,0.0,PASS
+Torres de Quart,1600.0,919,0,0.0,PASS
+Torres de Quart,1650.0,919,0,0.0,PASS
+Torres de Quart,1700.0,919,0,0.0,PASS
+Torres de Quart,1750.0,919,0,0.0,PASS
+Torres de Quart,1800.0,919,0,0.0,PASS
+Torres de Quart,1850.0,919,0,0.0,PASS
+Torres de Quart,1860.0,919,0,0.0,PASS
+Torres de Quart,1860.01,919,0,0.0,PASS
+Torres de Quart,1900.0,919,0,0.0,PASS
+Torres de Quart,1910.0,919,0,0.0,PASS
+Torres de Quart,1910.01,919,0,0.0,PASS
+Torres de Quart,1950.0,919,0,0.0,PASS
+Torres de Quart,1950.01,919,0,0.0,PASS
+Torres de Quart,1964.0,919,0,0.0,PASS
+Torres de Quart,1964.01,919,0,0.0,PASS
+Torres de Quart,1964.38,919,0,0.0,PASS
+Torres de Quart,1964.39,919,0,0.0,PASS
+Torres de Quart,1964.75,919,0,0.0,PASS
+Torres de Quart,1964.76,919,0,0.0,PASS
+Torres de Quart,1965.13,919,0,0.0,PASS
+Torres de Quart,1965.14,919,0,0.0,PASS
+Torres de Quart,1965.51,919,0,0.0,PASS
+Torres de Quart,1965.52,919,0,0.0,PASS
+Torres de Quart,1965.88,919,0,0.0,PASS
+Torres de Quart,1965.89,919,0,0.0,PASS
+Torres de Quart,1966.26,919,0,0.0,PASS
+Torres de Quart,1966.27,919,0,0.0,PASS
+Torres de Quart,1966.64,919,0,0.0,PASS
+Torres de Quart,1966.65,919,0,0.0,PASS
+Torres de Quart,1967.02,919,0,0.0,PASS
+Torres de Quart,1967.03,919,0,0.0,PASS
+Torres de Quart,1967.39,919,0,0.0,PASS
+Torres de Quart,1967.4,919,0,0.0,PASS
+Torres de Quart,1967.77,919,0,0.0,PASS
+Torres de Quart,1967.78,919,0,0.0,PASS
+Torres de Quart,1968.15,919,0,0.0,PASS
+Torres de Quart,1968.16,919,0,0.0,PASS
+Torres de Quart,1968.52,919,0,0.0,PASS
+Torres de Quart,1968.53,919,0,0.0,PASS
+Torres de Quart,1968.9,919,0,0.0,PASS
+Torres de Quart,1968.91,919,0,0.0,PASS
+Torres de Quart,1969.97,919,0,0.0,PASS
+Torres de Quart,1969.98,919,0,0.0,PASS
+Torres de Quart,1986.0,919,0,0.0,PASS
+Torres de Quart,1986.01,919,0,0.0,PASS
+Torres de Quart,1990.0,919,0,0.0,PASS
+Torres de Quart,1990.01,919,0,0.0,PASS
+Torres de Quart,1997.3,919,0,0.0,PASS
+Torres de Quart,1997.31,919,0,0.0,PASS
+Torres de Quart,1997.5,919,0,0.0,PASS
+Torres de Quart,1997.51,919,0,0.0,PASS
+Torres de Quart,1998.0,919,0,0.0,PASS
+Torres de Quart,1998.01,919,0,0.0,PASS
+Torres de Quart,2000.0,919,0,0.0,PASS
+Torres de Quart,2000.01,919,0,0.0,PASS
+Torres de Quart,2001.5,919,0,0.0,PASS
+Torres de Quart,2001.51,919,0,0.0,PASS
+Torres de Quart,2006.0,919,0,0.0,PASS
+Torres de Quart,2006.01,919,0,0.0,PASS
+Torres de Quart,2008.5,919,0,0.0,PASS
+Torres de Quart,2008.51,919,0,0.0,PASS
+Torres de Quart,2010.0,919,0,0.0,PASS
+Torres de Quart,2010.01,919,0,0.0,PASS
+Torres de Quart,2020.0,919,0,0.0,PASS
+Torres de Quart,2020.01,919,0,0.0,PASS
+Torres de Quart,2026.0,919,0,0.0,PASS
+La Llotja de la Seda,1483.33,1287,0,0.0,PASS
+La Llotja de la Seda,1484.63,1287,0,0.0,PASS
+La Llotja de la Seda,1487.89,1409,0,0.0,PASS
+La Llotja de la Seda,1489.52,1409,0,0.0,PASS
+La Llotja de la Seda,1490.34,1409,0,0.0,PASS
+La Llotja de la Seda,1490.35,1409,0,0.0,PASS
+La Llotja de la Seda,1490.66,1409,0,0.0,PASS
+La Llotja de la Seda,1490.68,1409,0,0.0,PASS
+La Llotja de la Seda,1491.15,1409,0,0.0,PASS
+La Llotja de la Seda,1491.17,1409,0,0.0,PASS
+La Llotja de la Seda,1491.97,1676,0,0.0,PASS
+La Llotja de la Seda,1491.98,1676,0,0.0,PASS
+La Llotja de la Seda,1492.78,1685,0,0.0,PASS
+La Llotja de la Seda,1493.6,1690,0,0.0,PASS
+La Llotja de la Seda,1493.61,1690,0,0.0,PASS
+La Llotja de la Seda,1494.09,1691,0,0.0,PASS
+La Llotja de la Seda,1494.1,1691,0,0.0,PASS
+La Llotja de la Seda,1494.41,1722,0,0.0,PASS
+La Llotja de la Seda,1495.23,2063,0,0.0,PASS
+La Llotja de la Seda,1495.72,2144,0,0.0,PASS
+La Llotja de la Seda,1496.04,2476,0,0.0,PASS
+La Llotja de la Seda,1496.06,2476,0,0.0,PASS
+La Llotja de la Seda,1497.67,2476,0,0.0,PASS
+La Llotja de la Seda,1498.0,2476,0,0.0,PASS
+La Llotja de la Seda,1500.0,2476,0,0.0,PASS
+La Llotja de la Seda,1550.0,2476,0,0.0,PASS
+La Llotja de la Seda,1600.0,2476,0,0.0,PASS
+La Llotja de la Seda,1650.0,2476,0,0.0,PASS
+La Llotja de la Seda,1700.0,2476,0,0.0,PASS
+La Llotja de la Seda,1750.0,2476,0,0.0,PASS
+La Llotja de la Seda,1800.0,2476,0,0.0,PASS
+La Llotja de la Seda,1850.0,2476,0,0.0,PASS
+La Llotja de la Seda,1860.0,2476,0,0.0,PASS
+La Llotja de la Seda,1860.01,2476,0,0.0,PASS
+La Llotja de la Seda,1900.0,2476,0,0.0,PASS
+La Llotja de la Seda,1910.0,2476,0,0.0,PASS
+La Llotja de la Seda,1910.01,2476,0,0.0,PASS
+La Llotja de la Seda,1950.0,2476,0,0.0,PASS
+La Llotja de la Seda,1950.01,2476,0,0.0,PASS
+La Llotja de la Seda,1964.0,2476,0,0.0,PASS
+La Llotja de la Seda,1964.01,2476,0,0.0,PASS
+La Llotja de la Seda,1964.38,2476,0,0.0,PASS
+La Llotja de la Seda,1964.39,2476,0,0.0,PASS
+La Llotja de la Seda,1964.75,2476,0,0.0,PASS
+La Llotja de la Seda,1964.76,2476,0,0.0,PASS
+La Llotja de la Seda,1965.13,2476,0,0.0,PASS
+La Llotja de la Seda,1965.14,2476,0,0.0,PASS
+La Llotja de la Seda,1965.51,2476,0,0.0,PASS
+La Llotja de la Seda,1965.52,2476,0,0.0,PASS
+La Llotja de la Seda,1965.88,2476,0,0.0,PASS
+La Llotja de la Seda,1965.89,2476,0,0.0,PASS
+La Llotja de la Seda,1966.26,2476,0,0.0,PASS
+La Llotja de la Seda,1966.27,2476,0,0.0,PASS
+La Llotja de la Seda,1966.64,2476,0,0.0,PASS
+La Llotja de la Seda,1966.65,2476,0,0.0,PASS
+La Llotja de la Seda,1967.02,2476,0,0.0,PASS
+La Llotja de la Seda,1967.03,2476,0,0.0,PASS
+La Llotja de la Seda,1967.39,2476,0,0.0,PASS
+La Llotja de la Seda,1967.4,2476,0,0.0,PASS
+La Llotja de la Seda,1967.77,2476,0,0.0,PASS
+La Llotja de la Seda,1967.78,2476,0,0.0,PASS
+La Llotja de la Seda,1968.15,2476,0,0.0,PASS
+La Llotja de la Seda,1968.16,2476,0,0.0,PASS
+La Llotja de la Seda,1968.52,2476,0,0.0,PASS
+La Llotja de la Seda,1968.53,2476,0,0.0,PASS
+La Llotja de la Seda,1968.9,2476,0,0.0,PASS
+La Llotja de la Seda,1968.91,2476,0,0.0,PASS
+La Llotja de la Seda,1969.97,2476,0,0.0,PASS
+La Llotja de la Seda,1969.98,2476,0,0.0,PASS
+La Llotja de la Seda,1986.0,2476,0,0.0,PASS
+La Llotja de la Seda,1986.01,2476,0,0.0,PASS
+La Llotja de la Seda,1990.0,2476,0,0.0,PASS
+La Llotja de la Seda,1990.01,2476,0,0.0,PASS
+La Llotja de la Seda,1997.3,2476,0,0.0,PASS
+La Llotja de la Seda,1997.31,2476,0,0.0,PASS
+La Llotja de la Seda,1997.5,2476,0,0.0,PASS
+La Llotja de la Seda,1997.51,2476,0,0.0,PASS
+La Llotja de la Seda,1998.0,2476,0,0.0,PASS
+La Llotja de la Seda,1998.01,2476,0,0.0,PASS
+La Llotja de la Seda,2000.0,2476,0,0.0,PASS
+La Llotja de la Seda,2000.01,2476,0,0.0,PASS
+La Llotja de la Seda,2001.5,2476,0,0.0,PASS
+La Llotja de la Seda,2001.51,2476,0,0.0,PASS
+La Llotja de la Seda,2006.0,2476,0,0.0,PASS
+La Llotja de la Seda,2006.01,2476,0,0.0,PASS
+La Llotja de la Seda,2008.5,2476,0,0.0,PASS
+La Llotja de la Seda,2008.51,2476,0,0.0,PASS
+La Llotja de la Seda,2010.0,2476,0,0.0,PASS
+La Llotja de la Seda,2010.01,2476,0,0.0,PASS
+La Llotja de la Seda,2020.0,2476,0,0.0,PASS
+La Llotja de la Seda,2020.01,2476,0,0.0,PASS
+La Llotja de la Seda,2026.0,2476,0,0.0,PASS
+Palau de la Generalitat,1421.0,4148,0,0.0,PASS
+Palau de la Generalitat,1447.33,4148,0,0.0,PASS
+Palau de la Generalitat,1450.0,4148,0,0.0,PASS
+Palau de la Generalitat,1456.11,4148,0,0.0,PASS
+Palau de la Generalitat,1468.4,4148,0,0.0,PASS
+Palau de la Generalitat,1473.67,4148,0,0.0,PASS
+Palau de la Generalitat,1477.18,4148,0,0.0,PASS
+Palau de la Generalitat,1489.47,4148,0,0.0,PASS
+Palau de la Generalitat,1498.24,4148,0,0.0,PASS
+Palau de la Generalitat,1500.0,4148,0,0.0,PASS
+Palau de la Generalitat,1510.53,4148,0,0.0,PASS
+Palau de la Generalitat,1519.31,4148,0,0.0,PASS
+Palau de la Generalitat,1526.33,4158,0,0.0,PASS
+Palau de la Generalitat,1543.89,4158,0,0.0,PASS
+Palau de la Generalitat,1550.0,4158,0,0.0,PASS
+Palau de la Generalitat,1550.91,4158,0,0.0,PASS
+Palau de la Generalitat,1557.93,4158,0,0.0,PASS
+Palau de la Generalitat,1561.44,4158,0,0.0,PASS
+Palau de la Generalitat,1564.96,4158,0,0.0,PASS
+Palau de la Generalitat,1579.0,4158,0,0.0,PASS
+Palau de la Generalitat,1600.0,4158,0,0.0,PASS
+Palau de la Generalitat,1650.0,4158,0,0.0,PASS
+Palau de la Generalitat,1700.0,4158,0,0.0,PASS
+Palau de la Generalitat,1750.0,4158,0,0.0,PASS
+Palau de la Generalitat,1800.0,4158,0,0.0,PASS
+Palau de la Generalitat,1850.0,4158,0,0.0,PASS
+Palau de la Generalitat,1860.0,4158,0,0.0,PASS
+Palau de la Generalitat,1860.01,4158,0,0.0,PASS
+Palau de la Generalitat,1900.0,4158,0,0.0,PASS
+Palau de la Generalitat,1910.0,4158,0,0.0,PASS
+Palau de la Generalitat,1910.01,4158,0,0.0,PASS
+Palau de la Generalitat,1950.0,4158,0,0.0,PASS
+Palau de la Generalitat,1950.01,4158,0,0.0,PASS
+Palau de la Generalitat,1964.0,4158,0,0.0,PASS
+Palau de la Generalitat,1964.01,4158,0,0.0,PASS
+Palau de la Generalitat,1964.38,4158,0,0.0,PASS
+Palau de la Generalitat,1964.39,4158,0,0.0,PASS
+Palau de la Generalitat,1964.75,4158,0,0.0,PASS
+Palau de la Generalitat,1964.76,4158,0,0.0,PASS
+Palau de la Generalitat,1965.13,4158,0,0.0,PASS
+Palau de la Generalitat,1965.14,4158,0,0.0,PASS
+Palau de la Generalitat,1965.51,4158,0,0.0,PASS
+Palau de la Generalitat,1965.52,4158,0,0.0,PASS
+Palau de la Generalitat,1965.88,4158,0,0.0,PASS
+Palau de la Generalitat,1965.89,4158,0,0.0,PASS
+Palau de la Generalitat,1966.26,4158,0,0.0,PASS
+Palau de la Generalitat,1966.27,4158,0,0.0,PASS
+Palau de la Generalitat,1966.64,4158,0,0.0,PASS
+Palau de la Generalitat,1966.65,4158,0,0.0,PASS
+Palau de la Generalitat,1967.02,4158,0,0.0,PASS
+Palau de la Generalitat,1967.03,4158,0,0.0,PASS
+Palau de la Generalitat,1967.39,4158,0,0.0,PASS
+Palau de la Generalitat,1967.4,4158,0,0.0,PASS
+Palau de la Generalitat,1967.77,4158,0,0.0,PASS
+Palau de la Generalitat,1967.78,4158,0,0.0,PASS
+Palau de la Generalitat,1968.15,4158,0,0.0,PASS
+Palau de la Generalitat,1968.16,4158,0,0.0,PASS
+Palau de la Generalitat,1968.52,4158,0,0.0,PASS
+Palau de la Generalitat,1968.53,4158,0,0.0,PASS
+Palau de la Generalitat,1968.9,4158,0,0.0,PASS
+Palau de la Generalitat,1968.91,4158,0,0.0,PASS
+Palau de la Generalitat,1969.97,4158,0,0.0,PASS
+Palau de la Generalitat,1969.98,4158,0,0.0,PASS
+Palau de la Generalitat,1986.0,4158,0,0.0,PASS
+Palau de la Generalitat,1986.01,4158,0,0.0,PASS
+Palau de la Generalitat,1990.0,4158,0,0.0,PASS
+Palau de la Generalitat,1990.01,4158,0,0.0,PASS
+Palau de la Generalitat,1997.3,4158,0,0.0,PASS
+Palau de la Generalitat,1997.31,4158,0,0.0,PASS
+Palau de la Generalitat,1997.5,4158,0,0.0,PASS
+Palau de la Generalitat,1997.51,4158,0,0.0,PASS
+Palau de la Generalitat,1998.0,4158,0,0.0,PASS
+Palau de la Generalitat,1998.01,4158,0,0.0,PASS
+Palau de la Generalitat,2000.0,4158,0,0.0,PASS
+Palau de la Generalitat,2000.01,4158,0,0.0,PASS
+Palau de la Generalitat,2001.5,4158,0,0.0,PASS
+Palau de la Generalitat,2001.51,4158,0,0.0,PASS
+Palau de la Generalitat,2006.0,4158,0,0.0,PASS
+Palau de la Generalitat,2006.01,4158,0,0.0,PASS
+Palau de la Generalitat,2008.5,4158,0,0.0,PASS
+Palau de la Generalitat,2008.51,4158,0,0.0,PASS
+Palau de la Generalitat,2010.0,4158,0,0.0,PASS
+Palau de la Generalitat,2010.01,4158,0,0.0,PASS
+Palau de la Generalitat,2020.0,4158,0,0.0,PASS
+Palau de la Generalitat,2020.01,4158,0,0.0,PASS
+Palau de la Generalitat,2026.0,4158,0,0.0,PASS
+Santa Catalina tower,1688.0,234,0,0.0,PASS
+Santa Catalina tower,1690.9,234,0,0.0,PASS
+Santa Catalina tower,1694.18,234,0,0.0,PASS
+Santa Catalina tower,1697.47,234,0,0.0,PASS
+Santa Catalina tower,1700.0,234,0,0.0,PASS
+Santa Catalina tower,1701.14,234,0,0.0,PASS
+Santa Catalina tower,1701.52,234,0,0.0,PASS
+Santa Catalina tower,1704.42,234,0,0.0,PASS
+Santa Catalina tower,1705.0,234,0,0.0,PASS
+Santa Catalina tower,1750.0,234,0,0.0,PASS
+Santa Catalina tower,1800.0,234,0,0.0,PASS
+Santa Catalina tower,1850.0,234,0,0.0,PASS
+Santa Catalina tower,1860.0,234,0,0.0,PASS
+Santa Catalina tower,1860.01,234,0,0.0,PASS
+Santa Catalina tower,1900.0,234,0,0.0,PASS
+Santa Catalina tower,1910.0,234,0,0.0,PASS
+Santa Catalina tower,1910.01,234,0,0.0,PASS
+Santa Catalina tower,1950.0,234,0,0.0,PASS
+Santa Catalina tower,1950.01,234,0,0.0,PASS
+Santa Catalina tower,1964.0,234,0,0.0,PASS
+Santa Catalina tower,1964.01,234,0,0.0,PASS
+Santa Catalina tower,1964.38,234,0,0.0,PASS
+Santa Catalina tower,1964.39,234,0,0.0,PASS
+Santa Catalina tower,1964.75,234,0,0.0,PASS
+Santa Catalina tower,1964.76,234,0,0.0,PASS
+Santa Catalina tower,1965.13,234,0,0.0,PASS
+Santa Catalina tower,1965.14,234,0,0.0,PASS
+Santa Catalina tower,1965.51,234,0,0.0,PASS
+Santa Catalina tower,1965.52,234,0,0.0,PASS
+Santa Catalina tower,1965.88,234,0,0.0,PASS
+Santa Catalina tower,1965.89,234,0,0.0,PASS
+Santa Catalina tower,1966.26,234,0,0.0,PASS
+Santa Catalina tower,1966.27,234,0,0.0,PASS
+Santa Catalina tower,1966.64,234,0,0.0,PASS
+Santa Catalina tower,1966.65,234,0,0.0,PASS
+Santa Catalina tower,1967.02,234,0,0.0,PASS
+Santa Catalina tower,1967.03,234,0,0.0,PASS
+Santa Catalina tower,1967.39,234,0,0.0,PASS
+Santa Catalina tower,1967.4,234,0,0.0,PASS
+Santa Catalina tower,1967.77,234,0,0.0,PASS
+Santa Catalina tower,1967.78,234,0,0.0,PASS
+Santa Catalina tower,1968.15,234,0,0.0,PASS
+Santa Catalina tower,1968.16,234,0,0.0,PASS
+Santa Catalina tower,1968.52,234,0,0.0,PASS
+Santa Catalina tower,1968.53,234,0,0.0,PASS
+Santa Catalina tower,1968.9,234,0,0.0,PASS
+Santa Catalina tower,1968.91,234,0,0.0,PASS
+Santa Catalina tower,1969.97,234,0,0.0,PASS
+Santa Catalina tower,1969.98,234,0,0.0,PASS
+Santa Catalina tower,1986.0,234,0,0.0,PASS
+Santa Catalina tower,1986.01,234,0,0.0,PASS
+Santa Catalina tower,1990.0,234,0,0.0,PASS
+Santa Catalina tower,1990.01,234,0,0.0,PASS
+Santa Catalina tower,1997.3,234,0,0.0,PASS
+Santa Catalina tower,1997.31,234,0,0.0,PASS
+Santa Catalina tower,1997.5,234,0,0.0,PASS
+Santa Catalina tower,1997.51,234,0,0.0,PASS
+Santa Catalina tower,1998.0,234,0,0.0,PASS
+Santa Catalina tower,1998.01,234,0,0.0,PASS
+Santa Catalina tower,2000.0,234,0,0.0,PASS
+Santa Catalina tower,2000.01,234,0,0.0,PASS
+Santa Catalina tower,2001.5,234,0,0.0,PASS
+Santa Catalina tower,2001.51,234,0,0.0,PASS
+Santa Catalina tower,2006.0,234,0,0.0,PASS
+Santa Catalina tower,2006.01,234,0,0.0,PASS
+Santa Catalina tower,2008.5,234,0,0.0,PASS
+Santa Catalina tower,2008.51,234,0,0.0,PASS
+Santa Catalina tower,2010.0,234,0,0.0,PASS
+Santa Catalina tower,2010.01,234,0,0.0,PASS
+Santa Catalina tower,2020.0,234,0,0.0,PASS
+Santa Catalina tower,2020.01,234,0,0.0,PASS
+Santa Catalina tower,2026.0,234,0,0.0,PASS
+Plaza de Toros,1850.0,2486,0,0.0,PASS
+Plaza de Toros,1853.24,2623,0,0.0,PASS
+Plaza de Toros,1853.43,2719,0,0.0,PASS
+Plaza de Toros,1853.61,2816,0,0.0,PASS
+Plaza de Toros,1853.8,2913,0,0.0,PASS
+Plaza de Toros,1853.98,3009,0,0.0,PASS
+Plaza de Toros,1854.17,3106,0,0.0,PASS
+Plaza de Toros,1854.36,3202,0,0.0,PASS
+Plaza de Toros,1854.54,3299,0,0.0,PASS
+Plaza de Toros,1854.73,3395,0,0.0,PASS
+Plaza de Toros,1854.86,5296,0,0.0,PASS
+Plaza de Toros,1854.91,5360,0,0.0,PASS
+Plaza de Toros,1855.1,5424,0,0.0,PASS
+Plaza de Toros,1855.29,5488,0,0.0,PASS
+Plaza de Toros,1855.47,5552,0,0.0,PASS
+Plaza de Toros,1855.66,5616,0,0.0,PASS
+Plaza de Toros,1855.84,5680,0,0.0,PASS
+Plaza de Toros,1855.94,6687,0,0.0,PASS
+Plaza de Toros,1856.03,6751,0,0.0,PASS
+Plaza de Toros,1856.21,6815,0,0.0,PASS
+Plaza de Toros,1856.4,6879,0,0.0,PASS
+Plaza de Toros,1856.59,6943,0,0.0,PASS
+Plaza de Toros,1856.77,7007,0,0.0,PASS
+Plaza de Toros,1856.96,7071,0,0.0,PASS
+Plaza de Toros,1857.02,7260,0,0.0,PASS
+Plaza de Toros,1857.14,7324,0,0.0,PASS
+Plaza de Toros,1857.33,7388,0,0.0,PASS
+Plaza de Toros,1857.51,7452,0,0.0,PASS
+Plaza de Toros,1857.7,7516,0,0.0,PASS
+Plaza de Toros,1857.89,7580,0,0.0,PASS
+Plaza de Toros,1858.07,7644,0,0.0,PASS
+Plaza de Toros,1858.26,7709,0,0.0,PASS
+Plaza de Toros,1858.44,7773,0,0.0,PASS
+Plaza de Toros,1858.63,7837,0,0.0,PASS
+Plaza de Toros,1858.64,7837,0,0.0,PASS
+Plaza de Toros,1858.81,7901,0,0.0,PASS
+Plaza de Toros,1859.0,7938,0,0.0,PASS
+Plaza de Toros,1860.0,7938,0,0.0,PASS
+Plaza de Toros,1860.01,7938,0,0.0,PASS
+Plaza de Toros,1900.0,7938,0,0.0,PASS
+Plaza de Toros,1910.0,7938,0,0.0,PASS
+Plaza de Toros,1910.01,7938,0,0.0,PASS
+Plaza de Toros,1950.0,7938,0,0.0,PASS
+Plaza de Toros,1950.01,7938,0,0.0,PASS
+Plaza de Toros,1964.0,7938,0,0.0,PASS
+Plaza de Toros,1964.01,7938,0,0.0,PASS
+Plaza de Toros,1964.38,7938,0,0.0,PASS
+Plaza de Toros,1964.39,7938,0,0.0,PASS
+Plaza de Toros,1964.75,7938,0,0.0,PASS
+Plaza de Toros,1964.76,7938,0,0.0,PASS
+Plaza de Toros,1965.13,7938,0,0.0,PASS
+Plaza de Toros,1965.14,7938,0,0.0,PASS
+Plaza de Toros,1965.51,7938,0,0.0,PASS
+Plaza de Toros,1965.52,7938,0,0.0,PASS
+Plaza de Toros,1965.88,7938,0,0.0,PASS
+Plaza de Toros,1965.89,7938,0,0.0,PASS
+Plaza de Toros,1966.26,7938,0,0.0,PASS
+Plaza de Toros,1966.27,7938,0,0.0,PASS
+Plaza de Toros,1966.64,7938,0,0.0,PASS
+Plaza de Toros,1966.65,7938,0,0.0,PASS
+Plaza de Toros,1967.02,7938,0,0.0,PASS
+Plaza de Toros,1967.03,7938,0,0.0,PASS
+Plaza de Toros,1967.39,7938,0,0.0,PASS
+Plaza de Toros,1967.4,7938,0,0.0,PASS
+Plaza de Toros,1967.77,7938,0,0.0,PASS
+Plaza de Toros,1967.78,7938,0,0.0,PASS
+Plaza de Toros,1968.15,7938,0,0.0,PASS
+Plaza de Toros,1968.16,7938,0,0.0,PASS
+Plaza de Toros,1968.52,7938,0,0.0,PASS
+Plaza de Toros,1968.53,7938,0,0.0,PASS
+Plaza de Toros,1968.9,7938,0,0.0,PASS
+Plaza de Toros,1968.91,7938,0,0.0,PASS
+Plaza de Toros,1969.97,7938,0,0.0,PASS
+Plaza de Toros,1969.98,7938,0,0.0,PASS
+Plaza de Toros,1986.0,7938,0,0.0,PASS
+Plaza de Toros,1986.01,7938,0,0.0,PASS
+Plaza de Toros,1990.0,7938,0,0.0,PASS
+Plaza de Toros,1990.01,7938,0,0.0,PASS
+Plaza de Toros,1997.3,7938,0,0.0,PASS
+Plaza de Toros,1997.31,7938,0,0.0,PASS
+Plaza de Toros,1997.5,7938,0,0.0,PASS
+Plaza de Toros,1997.51,7938,0,0.0,PASS
+Plaza de Toros,1998.0,7938,0,0.0,PASS
+Plaza de Toros,1998.01,7938,0,0.0,PASS
+Plaza de Toros,2000.0,7938,0,0.0,PASS
+Plaza de Toros,2000.01,7938,0,0.0,PASS
+Plaza de Toros,2001.5,7938,0,0.0,PASS
+Plaza de Toros,2001.51,7938,0,0.0,PASS
+Plaza de Toros,2006.0,7938,0,0.0,PASS
+Plaza de Toros,2006.01,7938,0,0.0,PASS
+Plaza de Toros,2008.5,7938,0,0.0,PASS
+Plaza de Toros,2008.51,7938,0,0.0,PASS
+Plaza de Toros,2010.0,7938,0,0.0,PASS
+Plaza de Toros,2010.01,7938,0,0.0,PASS
+Plaza de Toros,2020.0,7938,0,0.0,PASS
+Plaza de Toros,2020.01,7938,0,0.0,PASS
+Plaza de Toros,2026.0,7938,0,0.0,PASS
+Estació del Nord,1906.57,10096,0,0.0,PASS
+Estació del Nord,1908.29,10096,0,0.0,PASS
+Estació del Nord,1908.87,10096,0,0.0,PASS
+Estació del Nord,1909.44,10096,0,0.0,PASS
+Estació del Nord,1910.0,10096,0,0.0,PASS
+Estació del Nord,1910.01,10097,0,0.0,PASS
+Estació del Nord,1911.16,11375,0,0.0,PASS
+Estació del Nord,1912.3,11431,0,0.0,PASS
+Estació del Nord,1912.88,11550,0,0.0,PASS
+Estació del Nord,1913.1,11555,0,0.0,PASS
+Estació del Nord,1914.02,11604,0,0.0,PASS
+Estació del Nord,1915.17,11604,0,0.0,PASS
+Estació del Nord,1915.74,11604,0,0.0,PASS
+Estació del Nord,1916.31,11604,0,0.0,PASS
+Estació del Nord,1916.54,11604,0,0.0,PASS
+Estació del Nord,1916.77,11604,0,0.0,PASS
+Estació del Nord,1917.0,11604,0,0.0,PASS
+Estació del Nord,1950.0,11604,0,0.0,PASS
+Estació del Nord,1950.01,11604,0,0.0,PASS
+Estació del Nord,1964.0,11604,0,0.0,PASS
+Estació del Nord,1964.01,11604,0,0.0,PASS
+Estació del Nord,1964.38,11604,0,0.0,PASS
+Estació del Nord,1964.39,11604,0,0.0,PASS
+Estació del Nord,1964.75,11604,0,0.0,PASS
+Estació del Nord,1964.76,11604,0,0.0,PASS
+Estació del Nord,1965.13,11604,0,0.0,PASS
+Estació del Nord,1965.14,11604,0,0.0,PASS
+Estació del Nord,1965.51,11604,0,0.0,PASS
+Estació del Nord,1965.52,11604,0,0.0,PASS
+Estació del Nord,1965.88,11604,0,0.0,PASS
+Estació del Nord,1965.89,11604,0,0.0,PASS
+Estació del Nord,1966.26,11604,0,0.0,PASS
+Estació del Nord,1966.27,11604,0,0.0,PASS
+Estació del Nord,1966.64,11604,0,0.0,PASS
+Estació del Nord,1966.65,11604,0,0.0,PASS
+Estació del Nord,1967.02,11604,0,0.0,PASS
+Estació del Nord,1967.03,11604,0,0.0,PASS
+Estació del Nord,1967.39,11604,0,0.0,PASS
+Estació del Nord,1967.4,11604,0,0.0,PASS
+Estació del Nord,1967.77,11604,0,0.0,PASS
+Estació del Nord,1967.78,11604,0,0.0,PASS
+Estació del Nord,1968.15,11604,0,0.0,PASS
+Estació del Nord,1968.16,11604,0,0.0,PASS
+Estació del Nord,1968.52,11604,0,0.0,PASS
+Estació del Nord,1968.53,11604,0,0.0,PASS
+Estació del Nord,1968.9,11604,0,0.0,PASS
+Estació del Nord,1968.91,11604,0,0.0,PASS
+Estació del Nord,1969.97,11604,0,0.0,PASS
+Estació del Nord,1969.98,11604,0,0.0,PASS
+Estació del Nord,1986.0,11604,0,0.0,PASS
+Estació del Nord,1986.01,11604,0,0.0,PASS
+Estació del Nord,1990.0,11604,0,0.0,PASS
+Estació del Nord,1990.01,11604,0,0.0,PASS
+Estació del Nord,1997.3,11604,0,0.0,PASS
+Estació del Nord,1997.31,11604,0,0.0,PASS
+Estació del Nord,1997.5,11604,0,0.0,PASS
+Estació del Nord,1997.51,11604,0,0.0,PASS
+Estació del Nord,1998.0,11604,0,0.0,PASS
+Estació del Nord,1998.01,11604,0,0.0,PASS
+Estació del Nord,2000.0,11604,0,0.0,PASS
+Estació del Nord,2000.01,11604,0,0.0,PASS
+Estació del Nord,2001.5,11604,0,0.0,PASS
+Estació del Nord,2001.51,11604,0,0.0,PASS
+Estació del Nord,2006.0,11604,0,0.0,PASS
+Estació del Nord,2006.01,11604,0,0.0,PASS
+Estació del Nord,2008.5,11604,0,0.0,PASS
+Estació del Nord,2008.51,11604,0,0.0,PASS
+Estació del Nord,2010.0,11604,0,0.0,PASS
+Estació del Nord,2010.01,11604,0,0.0,PASS
+Estació del Nord,2020.0,11604,0,0.0,PASS
+Estació del Nord,2020.01,11604,0,0.0,PASS
+Estació del Nord,2026.0,11604,0,0.0,PASS
+Mercat Central,1916.33,8853,0,0.0,PASS
+Mercat Central,1918.32,9083,0,0.0,PASS
+Mercat Central,1919.64,9122,0,0.0,PASS
+Mercat Central,1919.91,9198,0,0.0,PASS
+Mercat Central,1920.17,9421,0,0.0,PASS
+Mercat Central,1920.31,9421,0,0.0,PASS
+Mercat Central,1920.44,9450,0,0.0,PASS
+Mercat Central,1920.57,9450,0,0.0,PASS
+Mercat Central,1920.7,9450,0,0.0,PASS
+Mercat Central,1920.84,9450,0,0.0,PASS
+Mercat Central,1920.97,9450,0,0.0,PASS
+Mercat Central,1921.1,9450,0,0.0,PASS
+Mercat Central,1921.23,9459,0,0.0,PASS
+Mercat Central,1921.37,9459,0,0.0,PASS
+Mercat Central,1921.5,9569,0,0.0,PASS
+Mercat Central,1921.63,9569,0,0.0,PASS
+Mercat Central,1921.9,9569,0,0.0,PASS
+Mercat Central,1922.16,9569,0,0.0,PASS
+Mercat Central,1922.3,9569,0,0.0,PASS
+Mercat Central,1922.96,9569,0,0.0,PASS
+Mercat Central,1923.62,9569,0,0.0,PASS
+Mercat Central,1924.29,9569,0,0.0,PASS
+Mercat Central,1924.95,9569,0,0.0,PASS
+Mercat Central,1925.35,9569,0,0.0,PASS
+Mercat Central,1925.61,9569,0,0.0,PASS
+Mercat Central,1926.67,9569,0,0.0,PASS
+Mercat Central,1927.2,9569,0,0.0,PASS
+Mercat Central,1927.73,9569,0,0.0,PASS
+Mercat Central,1928.0,9569,0,0.0,PASS
+Mercat Central,1950.0,9569,0,0.0,PASS
+Mercat Central,1950.01,9569,0,0.0,PASS
+Mercat Central,1964.0,9569,0,0.0,PASS
+Mercat Central,1964.01,9569,0,0.0,PASS
+Mercat Central,1964.38,9569,0,0.0,PASS
+Mercat Central,1964.39,9569,0,0.0,PASS
+Mercat Central,1964.75,9569,0,0.0,PASS
+Mercat Central,1964.76,9569,0,0.0,PASS
+Mercat Central,1965.13,9569,0,0.0,PASS
+Mercat Central,1965.14,9569,0,0.0,PASS
+Mercat Central,1965.51,9569,0,0.0,PASS
+Mercat Central,1965.52,9569,0,0.0,PASS
+Mercat Central,1965.88,9569,0,0.0,PASS
+Mercat Central,1965.89,9569,0,0.0,PASS
+Mercat Central,1966.26,9569,0,0.0,PASS
+Mercat Central,1966.27,9569,0,0.0,PASS
+Mercat Central,1966.64,9569,0,0.0,PASS
+Mercat Central,1966.65,9569,0,0.0,PASS
+Mercat Central,1967.02,9569,0,0.0,PASS
+Mercat Central,1967.03,9569,0,0.0,PASS
+Mercat Central,1967.39,9569,0,0.0,PASS
+Mercat Central,1967.4,9569,0,0.0,PASS
+Mercat Central,1967.77,9569,0,0.0,PASS
+Mercat Central,1967.78,9569,0,0.0,PASS
+Mercat Central,1968.15,9569,0,0.0,PASS
+Mercat Central,1968.16,9569,0,0.0,PASS
+Mercat Central,1968.52,9569,0,0.0,PASS
+Mercat Central,1968.53,9569,0,0.0,PASS
+Mercat Central,1968.9,9569,0,0.0,PASS
+Mercat Central,1968.91,9569,0,0.0,PASS
+Mercat Central,1969.97,9569,0,0.0,PASS
+Mercat Central,1969.98,9569,0,0.0,PASS
+Mercat Central,1986.0,9569,0,0.0,PASS
+Mercat Central,1986.01,9569,0,0.0,PASS
+Mercat Central,1990.0,9569,0,0.0,PASS
+Mercat Central,1990.01,9569,0,0.0,PASS
+Mercat Central,1997.3,9569,0,0.0,PASS
+Mercat Central,1997.31,9569,0,0.0,PASS
+Mercat Central,1997.5,9569,0,0.0,PASS
+Mercat Central,1997.51,9569,0,0.0,PASS
+Mercat Central,1998.0,9569,0,0.0,PASS
+Mercat Central,1998.01,9569,0,0.0,PASS
+Mercat Central,2000.0,9569,0,0.0,PASS
+Mercat Central,2000.01,9569,0,0.0,PASS
+Mercat Central,2001.5,9569,0,0.0,PASS
+Mercat Central,2001.51,9569,0,0.0,PASS
+Mercat Central,2006.0,9569,0,0.0,PASS
+Mercat Central,2006.01,9569,0,0.0,PASS
+Mercat Central,2008.5,9569,0,0.0,PASS
+Mercat Central,2008.51,9569,0,0.0,PASS
+Mercat Central,2010.0,9569,0,0.0,PASS
+Mercat Central,2010.01,9569,0,0.0,PASS
+Mercat Central,2020.0,9569,0,0.0,PASS
+Mercat Central,2020.01,9569,0,0.0,PASS
+Mercat Central,2026.0,9569,0,0.0,PASS
+Mercat de Colón,1914.0,5034,0,0.0,PASS
+Mercat de Colón,1914.43,5034,0,0.0,PASS
+Mercat de Colón,1914.87,5094,0,0.0,PASS
+Mercat de Colón,1914.98,5094,0,0.0,PASS
+Mercat de Colón,1915.09,5094,0,0.0,PASS
+Mercat de Colón,1915.2,5094,0,0.0,PASS
+Mercat de Colón,1915.3,5159,0,0.0,PASS
+Mercat de Colón,1915.52,5159,0,0.0,PASS
+Mercat de Colón,1915.63,5178,0,0.0,PASS
+Mercat de Colón,1915.96,5178,0,0.0,PASS
+Mercat de Colón,1950.0,5178,0,0.0,PASS
+Mercat de Colón,1950.01,5178,0,0.0,PASS
+Mercat de Colón,1964.0,5178,0,0.0,PASS
+Mercat de Colón,1964.01,5178,0,0.0,PASS
+Mercat de Colón,1964.38,5178,0,0.0,PASS
+Mercat de Colón,1964.39,5178,0,0.0,PASS
+Mercat de Colón,1964.75,5178,0,0.0,PASS
+Mercat de Colón,1964.76,5178,0,0.0,PASS
+Mercat de Colón,1965.13,5178,0,0.0,PASS
+Mercat de Colón,1965.14,5178,0,0.0,PASS
+Mercat de Colón,1965.51,5178,0,0.0,PASS
+Mercat de Colón,1965.52,5178,0,0.0,PASS
+Mercat de Colón,1965.88,5178,0,0.0,PASS
+Mercat de Colón,1965.89,5178,0,0.0,PASS
+Mercat de Colón,1966.26,5178,0,0.0,PASS
+Mercat de Colón,1966.27,5178,0,0.0,PASS
+Mercat de Colón,1966.64,5178,0,0.0,PASS
+Mercat de Colón,1966.65,5178,0,0.0,PASS
+Mercat de Colón,1967.02,5178,0,0.0,PASS
+Mercat de Colón,1967.03,5178,0,0.0,PASS
+Mercat de Colón,1967.39,5178,0,0.0,PASS
+Mercat de Colón,1967.4,5178,0,0.0,PASS
+Mercat de Colón,1967.77,5178,0,0.0,PASS
+Mercat de Colón,1967.78,5178,0,0.0,PASS
+Mercat de Colón,1968.15,5178,0,0.0,PASS
+Mercat de Colón,1968.16,5178,0,0.0,PASS
+Mercat de Colón,1968.52,5178,0,0.0,PASS
+Mercat de Colón,1968.53,5178,0,0.0,PASS
+Mercat de Colón,1968.9,5178,0,0.0,PASS
+Mercat de Colón,1968.91,5178,0,0.0,PASS
+Mercat de Colón,1969.97,5178,0,0.0,PASS
+Mercat de Colón,1969.98,5178,0,0.0,PASS
+Mercat de Colón,1986.0,5178,0,0.0,PASS
+Mercat de Colón,1986.01,5178,0,0.0,PASS
+Mercat de Colón,1990.0,5178,0,0.0,PASS
+Mercat de Colón,1990.01,5178,0,0.0,PASS
+Mercat de Colón,1997.3,5178,0,0.0,PASS
+Mercat de Colón,1997.31,5178,0,0.0,PASS
+Mercat de Colón,1997.5,5178,0,0.0,PASS
+Mercat de Colón,1997.51,5178,0,0.0,PASS
+Mercat de Colón,1998.0,5178,0,0.0,PASS
+Mercat de Colón,1998.01,5178,0,0.0,PASS
+Mercat de Colón,2000.0,5178,0,0.0,PASS
+Mercat de Colón,2000.01,5178,0,0.0,PASS
+Mercat de Colón,2001.5,5178,0,0.0,PASS
+Mercat de Colón,2001.51,5178,0,0.0,PASS
+Mercat de Colón,2006.0,5178,0,0.0,PASS
+Mercat de Colón,2006.01,5178,0,0.0,PASS
+Mercat de Colón,2008.5,5178,0,0.0,PASS
+Mercat de Colón,2008.51,5178,0,0.0,PASS
+Mercat de Colón,2010.0,5178,0,0.0,PASS
+Mercat de Colón,2010.01,5178,0,0.0,PASS
+Mercat de Colón,2020.0,5178,0,0.0,PASS
+Mercat de Colón,2020.01,5178,0,0.0,PASS
+Mercat de Colón,2026.0,5178,0,0.0,PASS
+Estadio de Mestalla,1923.3,7975,0,0.0,PASS
+Estadio de Mestalla,1923.3,7975,0,0.0,PASS
+Estadio de Mestalla,1923.33,8113,0,0.0,PASS
+Estadio de Mestalla,1923.33,8226,0,0.0,PASS
+Estadio de Mestalla,1923.34,8340,0,0.0,PASS
+Estadio de Mestalla,1923.34,8453,0,0.0,PASS
+Estadio de Mestalla,1923.34,8988,0,0.0,PASS
+Estadio de Mestalla,1923.35,9427,0,0.0,PASS
+Estadio de Mestalla,1923.35,9882,0,0.0,PASS
+Estadio de Mestalla,1923.35,10356,0,0.0,PASS
+Estadio de Mestalla,1923.35,10850,0,0.0,PASS
+Estadio de Mestalla,1923.36,11362,0,0.0,PASS
+Estadio de Mestalla,1923.36,11889,0,0.0,PASS
+Estadio de Mestalla,1923.36,12421,0,0.0,PASS
+Estadio de Mestalla,1923.36,12953,0,0.0,PASS
+Estadio de Mestalla,1923.37,13477,0,0.0,PASS
+Estadio de Mestalla,1923.37,13985,0,0.0,PASS
+Estadio de Mestalla,1923.37,14473,0,0.0,PASS
+Estadio de Mestalla,1923.37,14942,0,0.0,PASS
+Estadio de Mestalla,1923.38,15392,0,0.0,PASS
+Estadio de Mestalla,1923.38,15828,0,0.0,PASS
+Estadio de Mestalla,1923.38,16257,0,0.0,PASS
+Estadio de Mestalla,1923.38,16688,0,0.0,PASS
+Estadio de Mestalla,1923.39,17128,0,0.0,PASS
+Estadio de Mestalla,1923.39,17583,0,0.0,PASS
+Estadio de Mestalla,1923.39,18056,0,0.0,PASS
+Estadio de Mestalla,1923.39,18550,0,0.0,PASS
+Estadio de Mestalla,1923.4,19063,0,0.0,PASS
+Estadio de Mestalla,1923.4,19589,0,0.0,PASS
+Estadio de Mestalla,1923.4,20122,0,0.0,PASS
+Estadio de Mestalla,1923.41,20654,0,0.0,PASS
+Estadio de Mestalla,1923.41,21177,0,0.0,PASS
+Estadio de Mestalla,1923.41,21685,0,0.0,PASS
+Estadio de Mestalla,1923.41,22148,0,0.0,PASS
+Estadio de Mestalla,1923.42,22503,0,0.0,PASS
+Estadio de Mestalla,1923.42,22839,0,0.0,PASS
+Estadio de Mestalla,1923.42,23162,0,0.0,PASS
+Estadio de Mestalla,1923.42,23376,0,0.0,PASS
+Estadio de Mestalla,1923.48,23413,0,0.0,PASS
+Estadio de Mestalla,1923.48,23429,0,0.0,PASS
+Estadio de Mestalla,1923.48,23463,0,0.0,PASS
+Estadio de Mestalla,1923.48,23497,0,0.0,PASS
+Estadio de Mestalla,1923.48,23514,0,0.0,PASS
+Estadio de Mestalla,1923.48,23548,0,0.0,PASS
+Estadio de Mestalla,1923.49,23565,0,0.0,PASS
+Estadio de Mestalla,1923.49,23599,0,0.0,PASS
+Estadio de Mestalla,1923.49,23616,0,0.0,PASS
+Estadio de Mestalla,1923.49,23650,0,0.0,PASS
+Estadio de Mestalla,1923.49,23667,0,0.0,PASS
+Estadio de Mestalla,1923.49,23701,0,0.0,PASS
+Estadio de Mestalla,1923.49,23718,0,0.0,PASS
+Estadio de Mestalla,1923.49,23752,0,0.0,PASS
+Estadio de Mestalla,1923.49,23769,0,0.0,PASS
+Estadio de Mestalla,1923.49,23803,0,0.0,PASS
+Estadio de Mestalla,1923.5,23820,0,0.0,PASS
+Estadio de Mestalla,1923.5,23854,0,0.0,PASS
+Estadio de Mestalla,1923.5,23871,0,0.0,PASS
+Estadio de Mestalla,1923.5,23905,0,0.0,PASS
+Estadio de Mestalla,1923.5,23919,0,0.0,PASS
+Estadio de Mestalla,1950.0,23919,0,0.0,PASS
+Estadio de Mestalla,1950.01,23919,0,0.0,PASS
+Estadio de Mestalla,1964.0,23919,0,0.0,PASS
+Estadio de Mestalla,1964.01,23919,0,0.0,PASS
+Estadio de Mestalla,1964.38,23919,0,0.0,PASS
+Estadio de Mestalla,1964.39,23919,0,0.0,PASS
+Estadio de Mestalla,1964.75,23919,0,0.0,PASS
+Estadio de Mestalla,1964.76,23919,0,0.0,PASS
+Estadio de Mestalla,1965.13,23919,0,0.0,PASS
+Estadio de Mestalla,1965.14,23919,0,0.0,PASS
+Estadio de Mestalla,1965.51,23919,0,0.0,PASS
+Estadio de Mestalla,1965.52,23919,0,0.0,PASS
+Estadio de Mestalla,1965.88,23919,0,0.0,PASS
+Estadio de Mestalla,1965.89,23919,0,0.0,PASS
+Estadio de Mestalla,1966.26,23919,0,0.0,PASS
+Estadio de Mestalla,1966.27,23919,0,0.0,PASS
+Estadio de Mestalla,1966.64,23919,0,0.0,PASS
+Estadio de Mestalla,1966.65,23919,0,0.0,PASS
+Estadio de Mestalla,1967.02,23919,0,0.0,PASS
+Estadio de Mestalla,1967.03,23919,0,0.0,PASS
+Estadio de Mestalla,1967.39,23919,0,0.0,PASS
+Estadio de Mestalla,1967.4,23919,0,0.0,PASS
+Estadio de Mestalla,1967.77,23919,0,0.0,PASS
+Estadio de Mestalla,1967.78,23919,0,0.0,PASS
+Estadio de Mestalla,1968.15,23919,0,0.0,PASS
+Estadio de Mestalla,1968.16,23919,0,0.0,PASS
+Estadio de Mestalla,1968.52,23919,0,0.0,PASS
+Estadio de Mestalla,1968.53,23919,0,0.0,PASS
+Estadio de Mestalla,1968.9,23919,0,0.0,PASS
+Estadio de Mestalla,1968.91,23919,0,0.0,PASS
+Estadio de Mestalla,1969.97,23919,0,0.0,PASS
+Estadio de Mestalla,1969.98,23919,0,0.0,PASS
+Estadio de Mestalla,1986.0,23919,0,0.0,PASS
+Estadio de Mestalla,1986.01,23919,0,0.0,PASS
+Estadio de Mestalla,1990.0,23919,0,0.0,PASS
+Estadio de Mestalla,1990.01,23919,0,0.0,PASS
+Estadio de Mestalla,1997.3,23919,0,0.0,PASS
+Estadio de Mestalla,1997.31,23919,0,0.0,PASS
+Estadio de Mestalla,1997.5,23919,0,0.0,PASS
+Estadio de Mestalla,1997.51,23919,0,0.0,PASS
+Estadio de Mestalla,1998.0,23919,0,0.0,PASS
+Estadio de Mestalla,1998.01,23919,0,0.0,PASS
+Estadio de Mestalla,2000.0,23919,0,0.0,PASS
+Estadio de Mestalla,2000.01,23919,0,0.0,PASS
+Estadio de Mestalla,2001.5,23919,0,0.0,PASS
+Estadio de Mestalla,2001.51,23919,0,0.0,PASS
+Estadio de Mestalla,2006.0,23919,0,0.0,PASS
+Estadio de Mestalla,2006.01,23919,0,0.0,PASS
+Estadio de Mestalla,2008.5,23919,0,0.0,PASS
+Estadio de Mestalla,2008.51,23919,0,0.0,PASS
+Estadio de Mestalla,2010.0,23919,0,0.0,PASS
+Estadio de Mestalla,2010.01,23919,0,0.0,PASS
+Estadio de Mestalla,2020.0,23919,0,0.0,PASS
+Estadio de Mestalla,2020.01,23919,0,0.0,PASS
+Estadio de Mestalla,2026.0,23919,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1913.93,2611,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1917.17,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1917.64,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1918.1,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1918.75,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1919.49,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1920.61,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1920.98,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1921.35,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1921.63,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1922.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1950.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1950.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1964.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1964.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1964.38,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1964.39,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1964.75,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1964.76,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1965.13,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1965.14,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1965.51,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1965.52,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1965.88,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1965.89,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1966.26,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1966.27,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1966.64,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1966.65,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1967.02,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1967.03,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1967.39,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1967.4,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1967.77,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1967.78,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1968.15,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1968.16,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1968.52,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1968.53,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1968.9,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1968.91,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1969.97,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1969.98,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1986.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1986.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1990.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1990.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1997.3,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1997.31,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1997.5,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1997.51,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1998.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),1998.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2000.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2000.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2001.5,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2001.51,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2006.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2006.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2008.5,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2008.51,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2010.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2010.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2020.0,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2020.01,2744,0,0.0,PASS
+Palacio de Comunicaciones (Correos),2026.0,2744,0,0.0,PASS
+City Hall (Casa Consistorial),1909.29,6706,0,0.0,PASS
+City Hall (Casa Consistorial),1910.0,6706,0,0.0,PASS
+City Hall (Casa Consistorial),1910.01,6706,0,0.0,PASS
+City Hall (Casa Consistorial),1919.05,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1920.45,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1921.84,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1923.24,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1923.8,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1925.47,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1926.03,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1927.42,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1928.82,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1929.37,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1933.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1950.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1950.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1964.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1964.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1964.38,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1964.39,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1964.75,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1964.76,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1965.13,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1965.14,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1965.51,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1965.52,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1965.88,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1965.89,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1966.26,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1966.27,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1966.64,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1966.65,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1967.02,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1967.03,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1967.39,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1967.4,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1967.77,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1967.78,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1968.15,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1968.16,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1968.52,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1968.53,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1968.9,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1968.91,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1969.97,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1969.98,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1986.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1986.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1990.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1990.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1997.3,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1997.31,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1997.5,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1997.51,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1998.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),1998.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2000.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2000.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2001.5,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2001.51,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2006.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2006.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2008.5,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2008.51,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2010.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2010.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2020.0,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2020.01,6905,0,0.0,PASS
+City Hall (Casa Consistorial),2026.0,6905,0,0.0,PASS
+Hemisferic,1997.32,3714,0,0.0,PASS
+Hemisferic,1997.4,3714,0,0.0,PASS
+Hemisferic,1997.5,3714,0,0.0,PASS
+Hemisferic,1997.51,3714,0,0.0,PASS
+Hemisferic,1997.62,3714,0,0.0,PASS
+Hemisferic,1997.88,4132,0,0.0,PASS
+Hemisferic,1997.93,4132,0,0.0,PASS
+Hemisferic,1997.98,4132,0,0.0,PASS
+Hemisferic,1998.0,4132,0,0.0,PASS
+Hemisferic,1998.01,4132,0,0.0,PASS
+Hemisferic,1998.04,4136,0,0.0,PASS
+Hemisferic,1998.14,4137,0,0.0,PASS
+Hemisferic,1998.3,4175,0,0.0,PASS
+Hemisferic,2000.0,4175,0,0.0,PASS
+Hemisferic,2000.01,4175,0,0.0,PASS
+Hemisferic,2001.5,4175,0,0.0,PASS
+Hemisferic,2001.51,4175,0,0.0,PASS
+Hemisferic,2006.0,4175,0,0.0,PASS
+Hemisferic,2006.01,4175,0,0.0,PASS
+Hemisferic,2008.5,4175,0,0.0,PASS
+Hemisferic,2008.51,4175,0,0.0,PASS
+Hemisferic,2010.0,4175,0,0.0,PASS
+Hemisferic,2010.01,4175,0,0.0,PASS
+Hemisferic,2020.0,4175,0,0.0,PASS
+Hemisferic,2020.01,4175,0,0.0,PASS
+Hemisferic,2026.0,4175,0,0.0,PASS
+Museu de les Ciencies,1998.07,16533,0,0.0,PASS
+Museu de les Ciencies,1998.5,16533,0,0.0,PASS
+Museu de les Ciencies,1998.83,16533,0,0.0,PASS
+Museu de les Ciencies,1998.9,16533,0,0.0,PASS
+Museu de les Ciencies,1998.98,16533,0,0.0,PASS
+Museu de les Ciencies,1999.04,16533,0,0.0,PASS
+Museu de les Ciencies,1999.12,16533,0,0.0,PASS
+Museu de les Ciencies,1999.19,16533,0,0.0,PASS
+Museu de les Ciencies,1999.26,16533,0,0.0,PASS
+Museu de les Ciencies,1999.33,16533,0,0.0,PASS
+Museu de les Ciencies,1999.4,16533,0,0.0,PASS
+Museu de les Ciencies,1999.47,16533,0,0.0,PASS
+Museu de les Ciencies,1999.55,16533,0,0.0,PASS
+Museu de les Ciencies,1999.61,16533,0,0.0,PASS
+Museu de les Ciencies,1999.69,16533,0,0.0,PASS
+Museu de les Ciencies,1999.76,16533,0,0.0,PASS
+Museu de les Ciencies,1999.83,16533,0,0.0,PASS
+Museu de les Ciencies,1999.9,16533,0,0.0,PASS
+Museu de les Ciencies,1999.97,16533,0,0.0,PASS
+Museu de les Ciencies,1999.98,16533,0,0.0,PASS
+Museu de les Ciencies,2000.0,16533,0,0.0,PASS
+Museu de les Ciencies,2000.01,16533,0,0.0,PASS
+Museu de les Ciencies,2000.03,16533,0,0.0,PASS
+Museu de les Ciencies,2000.04,16533,0,0.0,PASS
+Museu de les Ciencies,2000.1,16533,0,0.0,PASS
+Museu de les Ciencies,2000.12,16533,0,0.0,PASS
+Museu de les Ciencies,2000.17,16533,0,0.0,PASS
+Museu de les Ciencies,2000.19,16533,0,0.0,PASS
+Museu de les Ciencies,2000.23,16533,0,0.0,PASS
+Museu de les Ciencies,2000.26,16533,0,0.0,PASS
+Museu de les Ciencies,2000.3,16533,0,0.0,PASS
+Museu de les Ciencies,2000.33,16533,0,0.0,PASS
+Museu de les Ciencies,2000.37,16533,0,0.0,PASS
+Museu de les Ciencies,2000.4,16533,0,0.0,PASS
+Museu de les Ciencies,2000.43,16533,0,0.0,PASS
+Museu de les Ciencies,2000.47,16533,0,0.0,PASS
+Museu de les Ciencies,2000.5,16533,0,0.0,PASS
+Museu de les Ciencies,2000.55,16533,0,0.0,PASS
+Museu de les Ciencies,2000.57,16533,0,0.0,PASS
+Museu de les Ciencies,2000.61,16533,0,0.0,PASS
+Museu de les Ciencies,2000.63,16533,0,0.0,PASS
+Museu de les Ciencies,2000.69,16533,0,0.0,PASS
+Museu de les Ciencies,2000.7,16533,0,0.0,PASS
+Museu de les Ciencies,2000.76,16533,0,0.0,PASS
+Museu de les Ciencies,2000.83,17753,0,0.0,PASS
+Museu de les Ciencies,2000.9,17753,0,0.0,PASS
+Museu de les Ciencies,2001.5,17753,0,0.0,PASS
+Museu de les Ciencies,2001.51,17753,0,0.0,PASS
+Museu de les Ciencies,2006.0,17753,0,0.0,PASS
+Museu de les Ciencies,2006.01,17753,0,0.0,PASS
+Museu de les Ciencies,2008.5,17753,0,0.0,PASS
+Museu de les Ciencies,2008.51,17753,0,0.0,PASS
+Museu de les Ciencies,2010.0,17753,0,0.0,PASS
+Museu de les Ciencies,2010.01,17753,0,0.0,PASS
+Museu de les Ciencies,2020.0,17753,0,0.0,PASS
+Museu de les Ciencies,2020.01,17753,0,0.0,PASS
+Museu de les Ciencies,2026.0,17753,0,0.0,PASS
+Umbracle,2000.5,23859,0,0.0,PASS
+Umbracle,2000.71,23885,0,0.0,PASS
+Umbracle,2000.76,23885,0,0.0,PASS
+Umbracle,2000.82,23885,0,0.0,PASS
+Umbracle,2000.87,23885,0,0.0,PASS
+Umbracle,2000.92,23885,0,0.0,PASS
+Umbracle,2000.97,23885,0,0.0,PASS
+Umbracle,2001.03,23885,0,0.0,PASS
+Umbracle,2001.08,23885,0,0.0,PASS
+Umbracle,2001.13,23885,0,0.0,PASS
+Umbracle,2001.18,23885,0,0.0,PASS
+Umbracle,2001.24,23885,0,0.0,PASS
+Umbracle,2001.29,23885,0,0.0,PASS
+Umbracle,2001.34,23885,0,0.0,PASS
+Umbracle,2001.39,23885,0,0.0,PASS
+Umbracle,2001.45,23911,0,0.0,PASS
+Umbracle,2001.5,23911,0,0.0,PASS
+Umbracle,2001.51,23911,0,0.0,PASS
+Umbracle,2006.0,23911,0,0.0,PASS
+Umbracle,2006.01,23911,0,0.0,PASS
+Umbracle,2008.5,23911,0,0.0,PASS
+Umbracle,2008.51,23911,0,0.0,PASS
+Umbracle,2010.0,23911,0,0.0,PASS
+Umbracle,2010.01,23911,0,0.0,PASS
+Umbracle,2020.0,23911,0,0.0,PASS
+Umbracle,2020.01,23911,0,0.0,PASS
+Umbracle,2026.0,23911,0,0.0,PASS
+Oceanografic,2001.54,2627,0,0.0,PASS
+Oceanografic,2001.57,7414,0,0.0,PASS
+Oceanografic,2001.67,7414,0,0.0,PASS
+Oceanografic,2001.76,7414,0,0.0,PASS
+Oceanografic,2001.85,7414,0,0.0,PASS
+Oceanografic,2001.88,7414,0,0.0,PASS
+Oceanografic,2001.9,7414,0,0.0,PASS
+Oceanografic,2001.91,7414,0,0.0,PASS
+Oceanografic,2001.93,7414,0,0.0,PASS
+Oceanografic,2001.95,7414,0,0.0,PASS
+Oceanografic,2001.97,7414,0,0.0,PASS
+Oceanografic,2001.98,7414,0,0.0,PASS
+Oceanografic,2002.0,7414,0,0.0,PASS
+Oceanografic,2002.02,7546,0,0.0,PASS
+Oceanografic,2002.04,7546,0,0.0,PASS
+Oceanografic,2002.05,7546,0,0.0,PASS
+Oceanografic,2002.07,7546,0,0.0,PASS
+Oceanografic,2002.09,7546,0,0.0,PASS
+Oceanografic,2002.1,7546,0,0.0,PASS
+Oceanografic,2002.12,7546,0,0.0,PASS
+Oceanografic,2002.14,7546,0,0.0,PASS
+Oceanografic,2002.16,7546,0,0.0,PASS
+Oceanografic,2002.17,7546,0,0.0,PASS
+Oceanografic,2002.19,7546,0,0.0,PASS
+Oceanografic,2002.22,7546,0,0.0,PASS
+Oceanografic,2002.26,7546,0,0.0,PASS
+Oceanografic,2002.28,7546,0,0.0,PASS
+Oceanografic,2002.29,7546,0,0.0,PASS
+Oceanografic,2002.35,7546,0,0.0,PASS
+Oceanografic,2002.38,7546,0,0.0,PASS
+Oceanografic,2002.4,7546,0,0.0,PASS
+Oceanografic,2002.41,7546,0,0.0,PASS
+Oceanografic,2002.47,7546,0,0.0,PASS
+Oceanografic,2002.5,7546,0,0.0,PASS
+Oceanografic,2002.52,7546,0,0.0,PASS
+Oceanografic,2002.54,7546,0,0.0,PASS
+Oceanografic,2002.59,7546,0,0.0,PASS
+Oceanografic,2002.62,7546,0,0.0,PASS
+Oceanografic,2002.64,7546,0,0.0,PASS
+Oceanografic,2002.66,7546,0,0.0,PASS
+Oceanografic,2002.71,7546,0,0.0,PASS
+Oceanografic,2002.74,7546,0,0.0,PASS
+Oceanografic,2002.76,7546,0,0.0,PASS
+Oceanografic,2002.78,7546,0,0.0,PASS
+Oceanografic,2002.83,7546,0,0.0,PASS
+Oceanografic,2002.86,7546,0,0.0,PASS
+Oceanografic,2002.88,7546,0,0.0,PASS
+Oceanografic,2002.9,7546,0,0.0,PASS
+Oceanografic,2002.95,7546,0,0.0,PASS
+Oceanografic,2006.0,7546,0,0.0,PASS
+Oceanografic,2006.01,7546,0,0.0,PASS
+Oceanografic,2008.5,7546,0,0.0,PASS
+Oceanografic,2008.51,7546,0,0.0,PASS
+Oceanografic,2010.0,7546,0,0.0,PASS
+Oceanografic,2010.01,7546,0,0.0,PASS
+Oceanografic,2020.0,7546,0,0.0,PASS
+Oceanografic,2020.01,7546,0,0.0,PASS
+Oceanografic,2026.0,7546,0,0.0,PASS
+Palau de les Arts,1998.39,7812,0,0.0,PASS
+Palau de les Arts,1999.11,9535,0,0.0,PASS
+Palau de les Arts,1999.82,9535,0,0.0,PASS
+Palau de les Arts,2000.0,9535,0,0.0,PASS
+Palau de les Arts,2000.01,9535,0,0.0,PASS
+Palau de les Arts,2000.53,9535,0,0.0,PASS
+Palau de les Arts,2001.25,9535,0,0.0,PASS
+Palau de les Arts,2001.5,9535,0,0.0,PASS
+Palau de les Arts,2001.51,9535,0,0.0,PASS
+Palau de les Arts,2001.96,9535,0,0.0,PASS
+Palau de les Arts,2004.19,9730,0,0.0,PASS
+Palau de les Arts,2004.37,10031,0,0.0,PASS
+Palau de les Arts,2004.55,10171,0,0.0,PASS
+Palau de les Arts,2004.73,10171,0,0.0,PASS
+Palau de les Arts,2004.91,10171,0,0.0,PASS
+Palau de les Arts,2005.09,10171,0,0.0,PASS
+Palau de les Arts,2005.27,10171,0,0.0,PASS
+Palau de les Arts,2005.44,10563,0,0.0,PASS
+Palau de les Arts,2005.62,10958,0,0.0,PASS
+Palau de les Arts,2005.8,11168,0,0.0,PASS
+Palau de les Arts,2006.0,11168,0,0.0,PASS
+Palau de les Arts,2006.01,11168,0,0.0,PASS
+Palau de les Arts,2008.5,11168,0,0.0,PASS
+Palau de les Arts,2008.51,11168,0,0.0,PASS
+Palau de les Arts,2010.0,11168,0,0.0,PASS
+Palau de les Arts,2010.01,11168,0,0.0,PASS
+Palau de les Arts,2020.0,11168,0,0.0,PASS
+Palau de les Arts,2020.01,11168,0,0.0,PASS
+Palau de les Arts,2026.0,11168,0,0.0,PASS
+Agora,2008.52,4720,0,0.0,PASS
+Agora,2008.61,4720,0,0.0,PASS
+Agora,2008.72,4720,0,0.0,PASS
+Agora,2008.83,4720,0,0.0,PASS
+Agora,2008.93,4720,0,0.0,PASS
+Agora,2009.04,4720,0,0.0,PASS
+Agora,2009.15,4720,0,0.0,PASS
+Agora,2009.32,4722,0,0.0,PASS
+Agora,2009.33,4722,0,0.0,PASS
+Agora,2009.34,4722,0,0.0,PASS
+Agora,2009.35,4722,0,0.0,PASS
+Agora,2009.36,4722,0,0.0,PASS
+Agora,2009.37,4722,0,0.0,PASS
+Agora,2009.38,4722,0,0.0,PASS
+Agora,2009.39,4722,0,0.0,PASS
+Agora,2009.4,4722,0,0.0,PASS
+Agora,2009.41,4722,0,0.0,PASS
+Agora,2009.42,4722,0,0.0,PASS
+Agora,2009.43,4722,0,0.0,PASS
+Agora,2009.45,4722,0,0.0,PASS
+Agora,2009.46,4722,0,0.0,PASS
+Agora,2009.47,4722,0,0.0,PASS
+Agora,2009.48,4728,0,0.0,PASS
+Agora,2009.5,4728,0,0.0,PASS
+Agora,2010.0,4728,0,0.0,PASS
+Agora,2010.01,4728,0,0.0,PASS
+Agora,2020.0,4728,0,0.0,PASS
+Agora,2020.01,4728,0,0.0,PASS
+Agora,2026.0,4728,0,0.0,PASS
+Ciudadela,1715.12,38427,0,0.0,PASS
+Ciudadela,1715.25,53585,6,0.0,PASS
+Ciudadela,1716.25,53585,6,0.0,PASS
+Ciudadela,1716.88,55945,6,0.0,PASS
+Ciudadela,1718.12,55946,6,0.0,PASS
+Ciudadela,1718.44,55946,6,0.0,PASS
+Ciudadela,1718.75,55946,6,0.0,PASS
+Ciudadela,1719.06,55946,6,0.0,PASS
+Ciudadela,1719.38,56074,13,0.0,PASS
+Ciudadela,1719.69,56160,18,0.0,PASS
+Ciudadela,1720.0,56160,18,0.0,PASS
+Ciudadela,1750.0,56160,18,0.0,PASS
+Ciudadela,1800.0,56160,18,0.0,PASS
+Ciudadela,1850.0,56160,18,0.0,PASS
+Ciudadela,1860.0,56160,18,0.0,PASS
+Ciudadela,1860.01,56160,18,0.0,PASS
+Ciudadela,1867.99,56160,18,0.0,PASS
+Ciudadela,1870.05,56160,18,0.0,PASS
+Ciudadela,1872.12,56074,13,0.0,PASS
+Ciudadela,1874.18,55946,6,0.0,PASS
+Ciudadela,1876.24,55946,6,0.0,PASS
+Ciudadela,1878.3,55946,6,0.0,PASS
+Ciudadela,1880.37,55946,6,0.0,PASS
+Ciudadela,1888.62,55945,6,0.0,PASS
+Ciudadela,1892.74,53585,6,0.0,PASS
+Ciudadela,1899.34,53585,6,0.0,PASS
+Ciudadela,1900.0,38427,0,0.0,PASS
+Ciudadela,1900.16,38427,0,0.0,PASS
+Convent of San Francisco,1239.03,5885,0,0.0,PASS
+Convent of San Francisco,1239.19,5885,0,0.0,PASS
+Convent of San Francisco,1239.38,5885,0,0.0,PASS
+Convent of San Francisco,1239.5,5885,0,0.0,PASS
+Convent of San Francisco,1239.69,5885,0,0.0,PASS
+Convent of San Francisco,1239.75,5885,0,0.0,PASS
+Convent of San Francisco,1239.88,5885,0,0.0,PASS
+Convent of San Francisco,1239.94,5885,0,0.0,PASS
+Convent of San Francisco,1239.94,5885,0,0.0,PASS
+Convent of San Francisco,1240.0,5885,0,0.0,PASS
+Convent of San Francisco,1250.0,5885,0,0.0,PASS
+Convent of San Francisco,1300.0,5885,0,0.0,PASS
+Convent of San Francisco,1350.0,5885,0,0.0,PASS
+Convent of San Francisco,1400.0,5885,0,0.0,PASS
+Convent of San Francisco,1450.0,5885,0,0.0,PASS
+Convent of San Francisco,1500.0,5885,0,0.0,PASS
+Convent of San Francisco,1550.0,5885,0,0.0,PASS
+Convent of San Francisco,1600.0,5885,0,0.0,PASS
+Convent of San Francisco,1650.0,5885,0,0.0,PASS
+Convent of San Francisco,1700.0,5885,0,0.0,PASS
+Convent of San Francisco,1750.0,5885,0,0.0,PASS
+Convent of San Francisco,1800.0,5885,0,0.0,PASS
+Convent of San Francisco,1850.0,5885,0,0.0,PASS
+Convent of San Francisco,1860.0,5885,0,0.0,PASS
+Convent of San Francisco,1860.01,5885,0,0.0,PASS
+Convent of San Francisco,1890.39,5885,0,0.0,PASS
+Convent of San Francisco,1890.43,5885,0,0.0,PASS
+Convent of San Francisco,1890.43,5885,0,0.0,PASS
+Convent of San Francisco,1890.46,5885,0,0.0,PASS
+Convent of San Francisco,1890.54,5885,0,0.0,PASS
+Convent of San Francisco,1890.58,5885,0,0.0,PASS
+Convent of San Francisco,1890.69,5885,0,0.0,PASS
+Convent of San Francisco,1890.77,5885,0,0.0,PASS
+Convent of San Francisco,1890.88,5885,0,0.0,PASS
+Convent of San Francisco,1890.97,5885,0,0.0,PASS

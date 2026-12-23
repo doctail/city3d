@@ -833,6 +833,14 @@ def madrid_prado(ctx):
     return B
 
 
+def _f_by_height(B, one_group=None):
+    """Ordine di costruzione dal basso: f cresce con la quota di base (mai una parte prima del suo supporto)."""
+    zm = max(p.get('z0', 0.0) for p in B.parts) or 1.0
+    for p in B.parts:
+        z = p.get('z0', 0.0); p['_f'] = 0.0 if z <= 0.01 else 0.05 + 0.95 * z / zm
+        if one_group and p['_g'] != 'found': p['_g'] = one_group
+
+
 @preset('madrid_cibeles')
 def madrid_cibeles(ctx):
     """Palacio de Cibeles: pietra chiara, facciata simmetrica sul lato -v (verso la piazza), torre centrale alta con orologio,
@@ -877,8 +885,148 @@ def madrid_cibeles(ctx):
     B.prism(F.rect(sm - 0.45, sm + 2.8, tf - 5.3, tf - 5.0), zc - 0.45, zc + 0.45, 'dark', A_STONE, 0.95, 'towers', simp=0)
     fr = [q[0] for q in pts if q[1] < tf + 14.0]   # il fronte vero dell'impronta (irregolare): le torri d'angolo stanno attaccate al corpo
     for sg, se in ((-1, min(fr)), (1, max(fr))):
-        tower(se - sg * 6.0, tf - 2.0, 11.0, h + 13, 10.0, 0.55)   # torri d'angolo
+        tower(se - sg * 6.0, tf - 2.0, 11.0, h + 13, 10.0, 0.55)
+    for zz in (9.0, 16.5):   # marcapiani
+        B.prism(g_.buffer(0.5, join_style=2), zz, zz + 0.8, '#fffaec', A_STONE, 0.45, 'body')
+        B.prism(F.rect(sm - wf - 0.5, sm + wf + 0.5, tf - 3.5, tf - 3.0), zz, zz + 0.8, '#fffaec', A_STONE, 0.45, 'body', simp=0)
+    k_ = min(fr) + 5.0
+    while k_ <= max(fr) - 5.0:   # pinnacoli lungo il coronamento
+        if abs(k_ - sm) > cw / 2 + 2:
+            x, y = F.at(k_, tf - (2.4 if abs(k_ - sm) < wf else -0.8))
+            zt = h + (8.2 if abs(k_ - sm) < wf else 1.2)
+            B.cone(x, y, 1.1, 0.1, zt, zt + 5.5, c2, A_STONE, 0.7, 'towers', seg=6)
+        k_ += 6.5
+    for dx_ in (-1, 1):
+        for dy_ in (0, 1):
+            x, y = F.at(sm + dx_ * cw * 0.42, tf - 4.0 + dy_ * cw * 0.84 + 0.8)
+            B.cone(x, y, 1.4, 0.1, ct + 1.2, ct + 9.0, c2, A_STONE, 0.85, 'towers', seg=6)
+    for sc_, w_, z_ in ((sm, 9.0, 12.0), (sm - 11.0, 5.0, 9.0), (sm + 11.0, 5.0, 9.0)):
+        for i_ in range(3):   # archi d'ingresso a gradini
+            B.prism(F.rect(sc_ - w_ / 2 * (1 - 0.28 * i_), sc_ + w_ / 2 * (1 - 0.28 * i_), tf - 3.9, tf - 3.0), z_ - 1.0 + i_ * 1.0, z_ + i_ * 1.0, 'dark', A_STONE, 0.45, 'portal', simp=0)   # torri d'angolo
         tower(sm + sg * wf, tf - 3.8, 6.0, h + 15, 8.0, 0.6)   # torrette ai lati della torre
+    _f_by_height(B)
+    return B
+
+
+@preset('madrid_almudena')
+def madrid_almudena(ctx):
+    """Almudena: pietra chiara grigia, facciata nord (verso il Palazzo Reale) con colonne, frontone e due torri con cupolino,
+    navata e transetto a due falde, grande cupola ardesia su tamburo colonnato. Asse nord-sud; gruppi come 'cathedral'."""
+    B = Builder(ctx)
+    F = Frame(ctx.F.cx, ctx.F.cy, 0.0, 0.0, 0.0)   # s = est, t = nord
+    c, c2, rc, dc = '#e4e0d6', '#f4f1e8', col('#737b86'), col('#5f7388')
+    R = F.rect
+    B.prism(R(-33, 33, -56, 56), 0, 3.0, 'stone2', A_STONE, 0.0, 'found', simp=0)
+    B.prism(R(-22, 22, -54, -36), 3, 22, c, A_WIN, 0.15, 'apse', simp=0)
+    B.hip(R(-22, 22, -54, -36), 22, 7, rc, 0.3, 'apse')
+    for sg in (-1, 1):
+        B.prism(R(min(sg * 13, sg * 24), max(sg * 13, sg * 24), -36, 30), 3, 19, c, A_WIN, 0.2, 'nave', simp=0)
+        B.prism(R(min(sg * 13, sg * 24.6), max(sg * 13, sg * 24.6), -36, 30), 19, 20.2, c2, A_STONE, 0.25, 'nave', simp=0)
+    B.prism(R(-13, 13, -36, 34), 3, 32, c, A_WIN, 0.3, 'nave', simp=0)
+    B.gable(F, -14, 14, -36, 34, 32, 8, c, rc, 0.45, 'roof', along='t')
+    B.prism(R(-31, 31, -28, -6), 3, 30, c, A_WIN, 0.35, 'transept', simp=0)
+    B.gable(F, -31, 31, -28, -6, 30, 7, c, rc, 0.5, 'roof', along='s')
+    x, y = F.at(0, -17)
+    B.cyl(x, y, 15, 30, 46, c, A_WIN, 0.55, 'crossing', seg=16)
+    for k in range(16):
+        an = k * math.pi / 8
+        B.cyl(x + 15.8 * math.cos(an), y + 15.8 * math.sin(an), 0.9, 30, 45, c2, A_STONE, 0.6, 'crossing', seg=6)
+    B.cyl(x, y, 17, 45, 47, c2, A_STONE, 0.65, 'crossing', seg=16)
+    B.dome(x, y, 14.5, 47, 17, dc, f=0.75, g='crossing')
+    B.cyl(x, y, 3.4, 63, 70, c2, A_WIN, 0.85, 'spire', seg=8)
+    B.dome(x, y, 3.6, 70, 4, dc, f=0.9, g='spire')
+    B.cone(x, y, 0.5, 0.05, 74, 80, 'gold', f=0.95, g='spire', seg=6)
+    # facciata nord
+    B.prism(R(-17, 17, 34, 46), 3, 30, c, A_WIN, 0.55, 'facade', simp=0)
+    B.prism(R(-18, 18, 33, 49), 17, 19, c2, A_STONE, 0.65, 'facade', simp=0)
+    for z0, z1 in ((3, 17), (19, 29)):
+        for sx in (-14, -9, -4, 4, 9, 14):
+            x, y = F.at(sx, 47.5); B.cyl(x, y, 1.1, z0, z1, c2, A_STONE, 0.6, 'facade', seg=8)
+    B.prism(R(-17.5, 17.5, 33, 49), 29, 31, c2, A_STONE, 0.7, 'facade', simp=0)
+    for k in range(6):   # frontone a gradini stretti
+        hw = 13.0 * (1 - k / 6.0); B.prism(R(-hw, hw, 44, 48.5), 31 + k * 1.3, 32.3 + k * 1.3, c2, A_STONE, 0.75, 'facade', simp=0)
+    for sx in (-4, 0, 4):
+        B.prism(R(sx - 1.3, sx + 1.3, 45.9, 46.3), 3, 10 if sx == 0 else 8, 'dark', A_STONE, 0.72, 'facade', simp=0)
+    for sg in (-1, 1):
+        q = R(sg * 24 - 7, sg * 24 + 7, 32, 46)
+        B.prism(q, 3, 44, c, A_WIN, 0.6, 'towers', simp=0)
+        for zz in (17.0, 31.0, 43.0):
+            B.prism(q.buffer(0.7, join_style=2), zz, zz + 1.4, c2, A_STONE, 0.7, 'towers', simp=0)
+        x, y = F.at(sg * 24, 39)
+        for k in range(8):
+            an = k * math.pi / 4
+            B.cyl(x + 5.0 * math.cos(an), y + 5.0 * math.sin(an), 0.75, 44.4, 53, c2, A_STONE, 0.8, 'towers', seg=6)
+        B.cyl(x, y, 3.6, 44.4, 53, 'dark', A_STONE, 0.78, 'towers', seg=8)
+        B.cyl(x, y, 6.0, 53, 54.6, c2, A_STONE, 0.85, 'towers', seg=8)
+        B.dome(x, y, 5.2, 54.6, 7, dc, f=0.9, g='towers')
+        B.cone(x, y, 0.7, 0.05, 61, 68, c2, A_STONE, 0.95, 'spire', seg=6)
+    _f_by_height(B, 'nave')
+    return B
+
+
+@preset('madrid_metropolis')
+def madrid_metropolis(ctx):
+    """Edificio Metropolis: corpo chiaro, rotonda d'angolo a ovest con colonne, cupola ardesia con costoloni dorati e Vittoria."""
+    B = Builder(ctx)
+    g_ = ctx.fp if ctx.fp is not None else ctx.F.rect(-20, 20, -14, 14)
+    c, c2, dc = '#eee6d2', '#fbf7ea', col('#2f3640')
+    B.prism(g_.buffer(0.5, join_style=2), 0, 5, 'stone2', A_STONE, 0.0, 'found')
+    B.prism(g_, 5, 24, c, A_WIN, 0.2, 'body')
+    for zz in (5.0, 11.5, 24.0):
+        B.prism(g_.buffer(0.7, join_style=2), zz, zz + 0.9, c2, A_STONE, 0.35, 'body')
+    B.prism(g_.buffer(-2.5, join_style=2), 24.9, 28.5, col('slate'), A_STONE, 0.45, 'roof')
+    pts = list(g_.exterior.coords)[:-1]
+    w = min(pts, key=lambda p: p[0]); cc = g_.centroid
+    d_ = math.hypot(cc.x - w[0], cc.y - w[1]) or 1.0
+    x, y = w[0] + (cc.x - w[0]) / d_ * 6.0, w[1] + (cc.y - w[1]) / d_ * 6.0
+    B.cyl(x, y, 9.0, 0, 31, c, A_WIN, 0.4, 'towers', seg=16)
+    B.cyl(x, y, 10.4, 11.5, 13, c2, A_STONE, 0.45, 'towers', seg=16)
+    for k in range(12):
+        an = k * math.pi / 6
+        B.cyl(x + 9.9 * math.cos(an), y + 9.9 * math.sin(an), 0.75, 13, 29, c2, A_STONE, 0.5, 'towers', seg=6)
+    B.cyl(x, y, 10.8, 29, 31, c2, A_STONE, 0.6, 'towers', seg=16)
+    B.cyl(x, y, 8.2, 31, 36, c2, A_WIN, 0.65, 'towers', seg=16)
+    B.cyl(x, y, 9.0, 36, 37, 'gold', A_STONE, 0.7, 'towers', seg=16)
+    B.dome(x, y, 8.4, 37, 14, dc, f=0.75, g='domes')
+    for k in range(8):   # costoloni dorati
+        an = k * math.pi / 4 + 0.39
+        for i_ in range(1, 5):
+            t_ = i_ / 5.0; rr = 8.5 * math.cos(t_ * math.pi / 2)
+            B.cyl(x + rr * math.cos(an), y + rr * math.sin(an), 0.55, 37 + 14 * math.sin(t_ * math.pi / 2) - 1.0, 37 + 14 * math.sin(t_ * math.pi / 2) + 0.6, 'gold', A_STONE, 0.85, 'domes', seg=5)
+    B.cyl(x, y, 2.0, 50, 54, 'gold', A_STONE, 0.9, 'domes', seg=8)
+    B.cone(x, y, 1.3, 0.3, 54, 59, 'gold', f=0.95, g='domes', seg=6)
+    for sg in (-1, 1):
+        B.cone(x + sg * 2.6, y, 0.3, 1.1, 55, 59, 'gold', f=0.97, g='domes', seg=4)   # ali
+    _f_by_height(B)
+    return B
+
+
+@preset('madrid_espana')
+def madrid_espana(ctx):
+    """Edificio Espana: torte nuziale in mattone rosso con fasce e basamento di pietra bianca, ali larghe e torre centrale a gradoni."""
+    B = Builder(ctx)
+    F = ctx.F
+    L, W = ctx.dims(96.0, 40.0)
+    br, wh = '#b4553a', '#f1e9d6'
+    B.prism(F.rect(-L / 2 - 1, L / 2 + 1, -W / 2 - 1, W / 2 + 1), 0, 11, wh, A_WIN, 0.0, 'found', simp=0)
+    tiers = [(11, 38, 1.0, 1.0), (38, 60, 0.74, 0.82), (60, 82, 0.50, 0.68), (82, 100, 0.30, 0.56), (100, 108, 0.17, 0.40)]
+    for i, (z0, z1, kl, kw) in enumerate(tiers):
+        l2, w2 = L * kl / 2, W * kw / 2
+        f = 0.15 + 0.14 * i
+        B.prism(F.rect(-l2, l2, -w2, w2), z0, z1, br, A_WIN, f, 'body', simp=0)
+        B.prism(F.rect(-l2 - 0.8, l2 + 0.8, -w2 - 0.8, w2 + 0.8), z1 - 1.6, z1, wh, A_STONE, f + 0.05, 'body', simp=0)
+        if z1 - z0 > 20: B.prism(F.rect(-l2 - 0.4, l2 + 0.4, -w2 - 0.4, w2 + 0.4), (z0 + z1) / 2, (z0 + z1) / 2 + 0.9, wh, A_STONE, f + 0.04, 'body', simp=0)
+        bay = min(8.0, l2 * 0.6)
+        B.prism(F.rect(-bay, bay, -w2 - 1.0, -w2), z0, z1, wh, A_WIN, f + 0.03, 'body', simp=0)
+        B.prism(F.rect(-bay, bay, w2, w2 + 1.0), z0, z1, wh, A_WIN, f + 0.03, 'body', simp=0)
+        for sx in (-1, 1):
+            for sy in (-1, 1):
+                x, y = F.at(sx * (l2 - 1.5), sy * (w2 - 1.5))
+                B.cone(x, y, 1.4, 0.1, z1, z1 + 6.0, wh, A_STONE, f + 0.08, 'towers', seg=6)
+    x, y = F.at(0, 0)
+    B.cone(x, y, 4.5, 0.6, 108, 117, col('slate'), A_STONE, 0.95, 'towers', seg=8)
+    B.cyl(x, y, 0.5, 117, 125, 'dark', A_STONE, 0.98, 'towers', seg=5)
+    _f_by_height(B)
     return B
 
 
@@ -903,6 +1051,28 @@ def madrid_opera(ctx):
         s0, s1 = sorted((sg * (L / 2 - 3), sg * (L / 2 + 4)))
         B.prism(F.rect(s0, s1, -18, 18), h - 2, h + 1.0, 'white', A_STONE, 0.75, 'portal', simp=0)
         B.prism(F.rect(s0, s1, -18, 18), 0, 5.0, 'granite', A_STONE, 0.3, 'portal', simp=0)
+        for k in range(5):   # frontone sulle testate
+            hw_ = 14.0 * (1 - k / 5.0)
+            t0_, t1_ = sorted((sg * (L / 2 - 1), sg * (L / 2 + 3)))
+            B.prism(F.rect(t0_, t1_, -hw_, hw_), h + 1.0 + k * 1.3, h + 2.3 + k * 1.3, 'white', A_STONE, 0.8, 'portal', simp=0)
+    ring_ = list(g_.exterior.coords)
+    ccw = sum((ring_[i + 1][0] - ring_[i][0]) * (ring_[i + 1][1] + ring_[i][1]) for i in range(len(ring_) - 1)) < 0
+    for i in range(len(ring_) - 1):   # arcate al piano terra, lesene bianche e statue sul cornicione
+        (ax, ay), (bx, by) = ring_[i], ring_[i + 1]; ln = math.hypot(bx - ax, by - ay)
+        n = int(ln // 7.0)
+        if not n: continue
+        ux, uy = (bx - ax) / ln, (by - ay) / ln
+        nx, ny = (uy, -ux) if ccw else (-uy, ux)
+        for k in range(n):
+            m = (k + 0.5) * ln / n; px, py = ax + ux * m + nx * 0.9, ay + uy * m + ny * 0.9
+            for half, z0, z1 in ((1.6, 0.0, 4.6), (1.0, 4.6, 5.6)):
+                q = Polygon([(px - ux * half - nx * 0.5, py - uy * half - ny * 0.5), (px + ux * half - nx * 0.5, py + uy * half - ny * 0.5),
+                             (px + ux * half + nx * 0.2, py + uy * half + ny * 0.2), (px - ux * half + nx * 0.2, py - uy * half + ny * 0.2)])
+                B.prism(q, z0, z1, 'dark', A_STONE, 0.25, 'portal', simp=0)
+            m2 = k * ln / n; qx, qy = ax + ux * m2 + nx * 0.6, ay + uy * m2 + ny * 0.6
+            B.cyl(qx, qy, 0.7, 6.0, h, 'white', A_STONE, 0.55, 'portal', seg=6)
+            B.cone(qx, qy, 0.6, 0.2, h + 1.2, h + 3.6, 'white', A_STONE, 0.9, 'domes', seg=6)
+    _f_by_height(B)
     return B
 
 

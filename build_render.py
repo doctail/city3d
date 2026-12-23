@@ -768,6 +768,8 @@ if _ph_items:
     # stessi materiali della terra di base (campi a toppe, tessuto urbano): una tinta piatta si vedeva come striscia dritta
     _phm = {'field': land_mat('fields'), 'urban': (mat('ph_urban', srgb(ST['urban_phase']), 0.95) if ST.get('urban_phase') else land_mat('urban')),   # Siviglia: tinta unita (il mosaico a celle era per NYC)
             'site': mat('ph_site', srgb(ST.get('site_ground', '#a5774a')), 1.0),   # cantiere: terra nuda ocra
+            'drybed': mat('ph_drybed', srgb(ST.get('drybed_ground', '#9c8a66')), 1.0),   # alveo abbandonato (Valencia 1970-85): ghiaia chiara
+            'dig': mat('ph_dig', srgb(ST.get('dig_ground', '#4a2f1d')), 1.0),   # scavo aperto (Valencia Plan Sur): terra scura
             'park': mat('ph_park', srgb(ST.get('park_ground', '#5f8a3e')), 1.0), 'marsh': marsh_mat(),
             'rock': mat('ph_rock', srgb(ST.get('rock_ground', '#a89c86')), 1.0)}   # roccia calcarea (Marsiglia, basi dei forti, 16 dic): grigio-beige, piu' scuro delle mura
     for i_, ((f_, t_, c_), rings_) in enumerate(sorted(_ph_items.items())):
@@ -915,6 +917,37 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                     for f_ in bmm_.faces: f_.smooth = True
                     o_ = obj(f'bz_smoke_{k_}_{j_}', bmm_, bz_smokes[j_]); VIS.append((o_, 'window', (t0_ + 0.002, y1_ + 0.3)))
             log('incendio v2', fi_.get('name'), len(dead_), 'edifici bruciati'); continue
+        if fi_.get('name') in (CITY.get('fire_soft') or []):   # opt-in (Madrid): fiamme piccole in tre colori, terra annerita, fumo a sbuffi
+            _M = __import__('mathutils')
+            char_ = mat('fs_char', (0.045, 0.032, 0.025), 1.0, haze=False)
+            cols_ = [emat('fs_red', (0.75, 0.09, 0.01), 2.0), emat('fs_or', (1.0, 0.32, 0.03), 2.6), emat('fs_ye', (1.0, 0.68, 0.12), 3.0)]
+            bm_ = bmesh.new()
+            bm_.faces.new([bm_.verts.new((x, y, 0.9)) for x, y in list(pg.buffer(-22).exterior.coords)[:-1]])
+            o_ = obj(f'fs_ground_{int(y0_)}', bm_, char_); VIS.append((o_, 'window', (y0_ - 0.0004, y1_ + 0.15)))
+            x0_, yy0_, x1_, yy1_ = pg.bounds; mx_, my_ = (x1_ - x0_) * 0.22, (yy1_ - yy0_) * 0.22
+            spots_ = [(frnd.uniform(x0_ + mx_, x1_ - mx_), frnd.uniform(yy0_ + my_, yy1_ - my_)) for _ in range(46)]
+            for j_, (nk_, r0_, h0_, h1_) in enumerate(((3, 5.2, 16, 40), (3, 3.6, 14, 32), (2, 2.1, 10, 22))):
+                bm_ = bmesh.new()
+                for px, py in spots_:
+                    for _ in range(nk_):
+                        h_ = frnd.uniform(h0_, h1_); r_ = r0_ * frnd.uniform(0.6, 1.3); lean_ = frnd.uniform(-0.25, 0.25)
+                        M_ = _M.Matrix.Translation((px + frnd.uniform(-6, 6), py + frnd.uniform(-6, 6), 6 + j_ * 1.5 + h_ / 2)) @ _M.Matrix.Rotation(lean_, 4, 'Y')
+                        bmesh.ops.create_cone(bm_, cap_ends=True, segments=5, radius1=r_, radius2=0.1, depth=h_, matrix=M_)
+                o_ = obj(f'fs_flames{j_}_{int(y0_)}', bm_, cols_[j_]); VIS.append((o_, 'window', (y0_, y1_ + 0.125)))
+            for j_, (col_, al_, z0_) in enumerate((('#4b4541', 0.55, 30), ('#8d857d', 0.45, 75), ('#bdb6ad', 0.3, 125))):
+                sm_ = mat(f'fs_smoke{j_}', srgb(col_), 1.0); sm_.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = al_
+                try: sm_.surface_render_method = 'BLENDED'
+                except Exception: pass
+                bm_ = bmesh.new()
+                for _ in range(34):
+                    z_ = z0_ + frnd.uniform(0, 45); px, py = frnd.choice(spots_)
+                    M_ = _M.Matrix.Translation((px + z_ * 0.42 + frnd.uniform(-10, 10), py + frnd.uniform(-12, 12), z_))
+                    bmesh.ops.create_icosphere(bm_, subdivisions=2, radius=frnd.uniform(4, 7) + j_ * 2.5, matrix=M_)
+                for f_ in bm_.faces: f_.smooth = True
+                o_ = obj(f'fs_smoke{j_}_{int(y0_)}', bm_, sm_); VIS.append((o_, 'window', (y0_ + 0.004, y1_ + 0.25)))
+            _fl = (CITY.get('fire_follow_lm') or {}).get(fi_.get('name'))
+            if _fl: FIRE_LM.update({v_[0].name: _fl for v_ in VIS[_nv0:]})
+            continue
         bm_ = bmesh.new()
         try: bm_.faces.new([bm_.verts.new((x, y, 0.6)) for x, y in list(pg.exterior.coords)[:-1]])
         except ValueError: pass
@@ -1200,6 +1233,8 @@ if ST.get('water_coat'):   # city.look.water_coat: riflesso del cielo in piu' su
 if ST.get('water_glint'):   # city.look.water_glint: rugosita' minima (base e coat) -> il sole speculare sull'acqua si allarga e perde il picco (niente macchia bianca); il riflesso del cielo resta; senza chiave nulla cambia
     _pb = nt.nodes['Principled BSDF']; _pb.inputs['Roughness'].default_value = max(float(ST['water_glint']), _pb.inputs['Roughness'].default_value)
     if ST.get('water_coat'): _pb.inputs['Coat Roughness'].default_value = max(float(ST['water_glint']), _pb.inputs['Coat Roughness'].default_value)
+if 'water_spec' in ST:   # city.style.water_spec: riflesso speculare dell'acqua (0.5 = Blender); basso = niente striscia bianca di sole sul fiume; senza chiave nulla cambia
+    nt.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = float(ST['water_spec'])
 if ST.get('water2'):   # due toni d'acqua a chiazze grandi (correnti, fondali): l'acqua non e' piu' una tinta piatta
     _wn = nt.nodes.new('ShaderNodeTexNoise'); _wn.inputs['Scale'].default_value = 0.0012; _wn.inputs['Detail'].default_value = 3; nt.links.new(tc.outputs['Object'], _wn.inputs['Vector'])
     _wr = nt.nodes.new('ShaderNodeValToRGB'); nt.links.new(_wn.outputs['Fac'], _wr.inputs[0])
@@ -1215,7 +1250,7 @@ if os.path.exists(f'{DATA}/floods.json'):
     _fl = json.load(open(f'{DATA}/floods.json')); _fm = wm.copy(); _fp = _fm.node_tree.nodes['Principled BSDF']
     if ST.get('flood_water'):
         for l_ in list(_fp.inputs['Base Color'].links): _fm.node_tree.links.remove(l_)
-        _fp.inputs['Base Color'].default_value = (*srgb(ST['flood_water']), 1); _fp.inputs['Roughness'].default_value = 0.25
+        _fp.inputs['Base Color'].default_value = (*srgb(ST['flood_water']), 1); _fp.inputs['Roughness'].default_value = ST.get('flood_rough', 0.25)
     for fl_ in _fl:
         pg_ = Polygon(fl_['r']).buffer(0); gx0_, gy0_, gx1_, gy1_ = pg_.bounds; cs_ = float(fl_.get('cs', 30.0)); nx_ = int((gx1_ - gx0_) / cs_) + 2; ny_ = int((gy1_ - gy0_) / cs_) + 2
         def zf_(i, j):
@@ -1339,6 +1374,47 @@ if LM:
                 if k_ == i_: bmesh.ops.create_cube(bm_, size=ST.get('bulb_size', 0.9), matrix=__import__('mathutils').Matrix.Translation((x_, y_, z_)))
             o_ = obj(f'bulbs{i_}', bm_, _lmats[i_]); VIS.append((o_, 'appear', LM.get('lights_year', 1843)))
     json.dump(LM.get('labels', []), open(f'{OUT}/labels.json', 'w'))
+# contesto (DATA/context.json, opt-in: solo se il file esiste; Madrid: cities/madrid/context.py): campi, alberi, casali, cantieri.
+# Un oggetto per (colore, anno, fine, monumento seguito); il rilievo sotto li alza vertice per vertice come il resto del suolo.
+if os.path.exists(f'{DATA}/context.json'):
+    _cg = {}
+    for it_ in json.load(open(f'{DATA}/context.json')):
+        fol_ = it_.pop()['f'] if isinstance(it_[-1], dict) else None
+        _cg.setdefault((it_[1], it_[2] if fol_ else math.floor(it_[2] / 5) * 5, it_[3] if fol_ else math.ceil(it_[3] / 5) * 5, fol_), []).append(it_)
+    _bi = bmesh.new(); bmesh.ops.create_icosphere(_bi, subdivisions=1, radius=1.0); _bi.verts.ensure_lookup_table()
+    _iv = [tuple(v_.co) for v_ in _bi.verts]; _if = [[v_.index for v_ in f_.verts] for f_ in _bi.faces]; _bi.free()
+    _cm = {}
+    for n_, ((col_, y_, d_, fol_), its_) in enumerate(sorted(_cg.items(), key=str)):
+        V_, F_ = [], []
+        def face_(pts_):
+            k_ = len(V_); V_.extend(pts_); F_.append(list(range(k_, k_ + len(pts_))))
+        for it_ in its_:
+            kd_ = it_[0]
+            if kd_ == 'q':
+                r_ = it_[5]
+                if sum((r_[i][0] - r_[i - 1][0]) * (r_[i][1] + r_[i - 1][1]) for i in range(len(r_))) > 0: r_ = r_[::-1]
+                face_([(x_, y2_, it_[4]) for x_, y2_ in r_])
+            elif kd_ == 'b':
+                z0_, z1_, r_ = it_[4], it_[5], it_[6]
+                if sum((r_[i][0] - r_[i - 1][0]) * (r_[i][1] + r_[i - 1][1]) for i in range(len(r_))) > 0: r_ = r_[::-1]
+                face_([(x_, y2_, z1_) for x_, y2_ in r_])
+                for i in range(len(r_)):
+                    a_, b_ = r_[i - 1], r_[i]; face_([(*a_, z0_), (*b_, z0_), (*b_, z1_), (*a_, z1_)])
+            elif kd_ == 'r':
+                z_, h_, (p0, p1, p2, p3) = it_[4], it_[5], it_[6]
+                m0 = ((p0[0] + p3[0]) / 2, (p0[1] + p3[1]) / 2, z_ + h_); m1 = ((p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2, z_ + h_)
+                q0, q1, q2, q3 = [(*p_, z_) for p_ in (p0, p1, p2, p3)]
+                face_([q0, q1, m1, m0]); face_([q2, q3, m0, m1]); face_([q1, q2, m1]); face_([q3, q0, m0])
+            else:
+                x_, y2_, rr_, hh_ = it_[4:8]; k_ = len(V_)
+                V_.extend((x_ + vx * rr_, y2_ + vy * rr_, hh_ * 0.55 + vz * hh_ * 0.45) for vx, vy, vz in _iv)
+                F_.extend([k_ + i for i in f_] for f_ in _if)
+        me_ = bpy.data.meshes.new(f'ctx_{n_}'); me_.from_pydata(V_, [], F_); me_.update()
+        if col_ not in _cm: _cm[col_] = mat(f'ctx_{col_}', srgb(col_), 0.95)
+        me_.materials.append(_cm[col_]); o_ = bpy.data.objects.new(f'ctx_{n_}', me_); sc.collection.objects.link(o_)
+        VIS.append((o_, 'window', (y_, d_)))
+        if fol_: FIRE_LM[o_.name] = fol_
+    log('contesto:', len(_cg), 'oggetti')
 # ---------- rilievo (DATA/dem.npz: D = spostamento verticale in metri, griglia x0, y0, cell) ----------
 # Dopo la costruzione: il suolo (terra, strade, parchi...) sale vertice per vertice di D(x, y). L'acqua resta piatta (il DEM
 # e' gia' a zero vicino a ogni acqua). Edifici: gia' alzati rigidi alla costruzione (blocco "edifici"). Monumenti: rigidi
@@ -1479,6 +1555,32 @@ def _real_models():
         big.free(); log('modello vero', _pf[0], ':', len(bands), 'fasce')
         RM.append({'nm': r_.get('nm') or rep[0]['nm'], 'b0': float(r_['y0']), 'd0': None, 'span': float(r_['span']), 'nb': nb, 'bands': bands, 'show': r_.get('spire', {}).get('show', [[-1e9, 1e9]]), 'zb': zb})
 if LM and (SCHED or {}).get('real_models'): _real_models()
+# mesh leggere precotte per citta' (cities/<nome>/models/real/real_models.json, es. tools/valencia_real_models.py): da 'year'
+# (anno proprio del monumento) sostituiscono le parti parametriche 'replace'; prima restano quelle, con le loro fasi
+RMS = []
+def _swap_models():
+    import numpy as _n
+    d_ = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cities', str(CITY.get('name', '')).lower(), 'models', 'real')
+    if not os.path.exists(os.path.join(d_, 'real_models.json')): return
+    for r_ in json.load(open(os.path.join(d_, 'real_models.json'))):
+        old_ = [p_ for p_ in PARTS if p_['nm'] in r_['replace']]
+        if not old_: continue
+        z_ = _n.load(os.path.join(d_, r_['file'])); v_, f_, c_ = z_['v'].astype(float), z_['f'], z_['c'] / 255.0
+        zb_ = min(p_['z0'] for p_ in old_)
+        if os.path.exists(f'{DATA}/dem.npz'): v_[:, 2] += float(dem_at(v_[:, 0].mean(), v_[:, 1].mean()))   # stesso rilievo delle parti
+        bm_ = bmesh.new(); col_ = bm_.loops.layers.color.new('col')
+        vs_ = [bm_.verts.new(p_) for p_ in v_.tolist()]
+        lin_ = _n.where(c_ > 0.04045, ((c_ + 0.055) / 1.055) ** 2.4, c_ / 12.92).tolist()
+        for tri_, k_ in zip(f_.tolist(), lin_):
+            try: fc_ = bm_.faces.new([vs_[i_] for i_ in tri_])
+            except ValueError: continue
+            for l_ in fc_.loops: l_[col_] = (*k_, 0.0)   # alfa 0: niente finestre del materiale citta'
+        bm_.normal_update()
+        o_ = obj('rm_' + r_['file'].split('.')[0], bm_, CM); o_.data.color_attributes.active_color_name = 'col'
+        o_.location.z = -5000.0; ZBASE[o_.name] = zb_
+        RMS.append({'obj': o_, 'nm': r_['replace'], 'year': float(r_['year'])})
+        log('modello vero', o_.name, len(f_), 'facce dal', r_['year'])
+if LM: _swap_models()
 if CITY.get('merge_parts') and PARTS:
     from mathutils import Matrix as _Mx
     _grp = {}
@@ -1616,11 +1718,13 @@ YF = {f: year_at(f) for f in range(F0, F1 + 1)}; DF = {f: _dur(f) for f in range
 _LMY = sorted([(float(i_[0]), float(i_[1]), i_[2], float(i_[3]), float(i_[4])) for i_ in ((SCHED or {}).get('lm_year') or [])])
 def _lm_year(nm, f):
     t_ = (f - 1) / FPS; y_ = YF[f]; last = None; first_ = None
+    rc_ = ((SCHED or {}).get('end_plan') or {}).get('recap')
+    if rc_ and (SCHED or {}).get('lm_wait') and t_ >= rc_[0]: return y_   # opt-in (Madrid): nel recap e dopo, i monumenti rifanno gli anni con la citta' (prima a 860 c'erano gia' Palazzo e Almudena)
     for t0, t1, n_, a_, b_ in _LMY:
         if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
         if t_ < t0 and (SCHED or {}).get('lm_hold_start') and first_ is None: first_ = a_
-        if t_ < t0 and last is None and (SCHED or {}).get('lm_wait'): return min(y_, a_)   # opt-in (Madrid): cresce con la citta' fino ad a_ e aspetta il suo zoom (prima appariva finito e poi spariva)
+        if t_ < t0 and last is None and (SCHED or {}).get('lm_wait') and t_ >= float(SCHED.get('title_t', 0.0)): return min(y_, a_)   # nel rewind i monumenti seguono l'anno della citta'   # opt-in (Madrid): cresce con la citta' fino ad a_ e aspetta il suo zoom (prima appariva finito e poi spariva)
         if t_ > t1: last = b_
     if first_ is not None and last is None: return first_
     return max(y_, last) if last is not None else y_
@@ -1724,6 +1828,7 @@ def _prune_dead(frames, rm_veg=False, rm_parks=False, only_ab=False):
         dead = (not vis) and not only_ab
         if o_.name.startswith('veg_') and rm_veg: dead = True
         if o_.name.startswith('parks_') and rm_parks: dead = True
+        if o_.name in FIRE_LM: dead = False   # opt-in: segue l'anno del monumento, non quello della citta'
         if dead: rm_o.append(o_)
         else: keepv.append((o_, kind, thr))
     VIS = keepv
@@ -1768,8 +1873,13 @@ for _fi, f in enumerate(_FRAMES):
     for ch in CHUNKS:
         g_ = growth(ch, fv); setvis(ch['obj'], g_ < 0.002)
         if g_ >= 0.002 and abs(ch['obj'].scale.z - g_) > 1e-4: ch['obj'].scale.z = g_
+    sw_ = set()
+    for rm_ in RMS:
+        on_ = all((_lm_year(n_, fv) if _LMY else YF[fv]) >= rm_['year'] for n_ in rm_['nm'])
+        setvis(rm_['obj'], not on_)
+        if on_: sw_.update(rm_['nm'])
     for pt in PARTS:
-        g_ = growth(pt, fv); o_ = pt['obj']; hid = g_ < 0.002
+        g_ = growth(pt, fv); o_ = pt['obj']; hid = g_ < 0.002 or pt['nm'] in sw_
         if VISSET.get(o_.name) != hid: o_.location.z = -5000.0 if hid else pt['z0']; VISSET[o_.name] = hid
         if not hid and abs(o_.scale.z - g_) > 1e-4: o_.scale.z = g_
     for rm_ in RM:

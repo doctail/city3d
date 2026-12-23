@@ -43,7 +43,7 @@ import json, math, os, sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from kit.geo import ROOT, load_story, Proj, data_dir as story_data_dir   # noqa: E402
+from kit.geo import ROOT, load_story, Proj, data_dir as story_data_dir, apply_preset   # noqa: E402
 
 FPS = 24
 HOLD_RATE = 0.2       # anni/s sui cartelli (pacing story)
@@ -600,6 +600,7 @@ def build_story_drone(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, D
 
 def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=False, write=True):
     if isinstance(story, str): story = load_story(story)
+    apply_preset(story)
     city = story['city']; slug = city['slug']; R = story.get('regia', {}) or {}
     global WIDE_MIN; WIDE_MIN = float(R.get('wide_min', 600.0))
     warnings = []
@@ -999,9 +1000,15 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             if not AP: return d_o * (1.0 - float(EO.get('pull', 0.0)) * panw(t)[0] if PANS else 1.0)
             return float(np.interp(_ya(t), [p_[0] for p_ in AP], [p_[1] for p_ in AP])) / math.sin(math.radians(el_o)) * ((1.0 - float(EO.get('pull', 0.0)) * panw(t)[0]) if (PANS and OZ.get('alt_pull')) else 1.0)   # opt-in orbit.alt_pull: l'avvicinamento 'pull' vale anche con alt_path
         TZ = bool(OZ.get('terrain_z'))   # opzionale: il bersaglio del monumento include la quota del terreno (citta' con rilievo, es. Notre-Dame de la Garde)
+        TP = OZ.get('t_path')   # opt-in (Siviglia 22 dic): [[t_video, x, y, quota_m], ...] centro e quota del giro per TEMPO (segue il soggetto delle schede), al posto di c_path/alt_path
+        if TP:
+            _tpt = [p_[0] for p_ in TP]
+            def Cof(t):
+                x__, y__ = float(np.interp(t, _tpt, [p_[1] for p_ in TP])), float(np.interp(t, _tpt, [p_[2] for p_ in TP])); return (x__, y__, D.zdem(x__, y__) if TZ else 0.0)
+            def dof(t): return float(np.interp(t, _tpt, [p_[3] for p_ in TP])) / math.sin(math.radians(el_o))
         DK_ = OZ.get('d_keys')   # opt-in orbit.d_keys [[t, moltiplicatore]]: la camera si avvicina/allontana (non resta ferma sulla citta' piccola)
         _dk = (lambda t: float(np.interp(t, [k_[0] for k_ in DK_], [k_[1] for k_ in DK_]))) if DK_ else (lambda t: 1.0)
-        wps = [(t_, Cof(t_), dof(t_) * _dk(t_), el_o, azo(t_), 35) for t_ in (sorted(set(np.arange(0.0, DUR + 0.01, 4.0).tolist() + (np.arange(0.0, _te + 8.0, 1.0).tolist() if PANS or _te else []))))]
+        wps = [(t_, Cof(t_), dof(t_) * _dk(t_), el_o, azo(t_), 35) for t_ in (sorted(set(np.arange(0.0, DUR + 0.01, 4.0).tolist() + (np.arange(0.0, _te + 8.0, 1.0).tolist() if PANS or _te else []) + (np.arange(0.0, DUR, 1.0).tolist() if TP else []))))]
         ZT = []   # intervalli di zoom su monumento (per il render rado: sempre completi)
         def lerp3(a, b, u): return tuple(a[i] + (b[i] - a[i]) * u for i in range(3))
         for t0, t1, s in SOSTA_T:
@@ -1072,6 +1079,14 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         sched['end_plan'] = {'recap': [round(end_t, 2), round(end_t + recap_s, 2)] if recap_s else None,
                              'cta': [round(DUR - src_s - cta_s, 2), round(DUR - src_s, 2)] if cta_s else None,
                              'sources': [round(DUR - src_s, 2), DUR] if src_s else None}
+
+    # citta' sempre in campo (preset story_first o regia.city_lock): dove la camera guarderebbe il vuoto torna sul nucleo abitato
+    if R.get('preset') == 'story_first' or R.get('city_lock'):
+        from kit import view_gate as VG
+        P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
+        if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
+        ts_v, cov_v = VG.series(sched, P_)
+        for a_, b_ in VG.runs(ts_v, cov_v): warn(f'citta\' assente {fmt_t(a_)}-{fmt_t(b_)}: GO vietato (kit/view_gate.py)')
 
     # ---------- controlli ----------
     ts = np.arange(0, DUR, 0.25); yv = np.array([year_at(t) for t in ts]); rate = np.gradient(yv, ts)

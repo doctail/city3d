@@ -1,0 +1,24 @@
+# QA LIGHT valencia: un verdetto per foglio (OK oppure difetto con minutaggio)
+
+- 0:00-0:27 `out/qa_light_valencia/sheet_00.jpg` => OK: citta' del 1238 con il Turia in quadro per tutti i fotogrammi; titolo e prime schede leggibili
+- 0:30-0:57 `out/qa_light_valencia/sheet_01.jpg` => OK: citta' murata densa, Turia a destra; capitolo e schede leggibili
+- 1:00-1:27 `out/qa_light_valencia/sheet_02.jpg` => OK
+- 1:30-1:57 `out/qa_light_valencia/sheet_03.jpg` => OK
+- 2:00-2:27 `out/qa_light_valencia/sheet_04.jpg` => OK
+- 2:30-2:57 `out/qa_light_valencia/sheet_05.jpg` => OK
+- 3:00-3:27 `out/qa_light_valencia/sheet_06.jpg` => OK
+- 3:30-3:57 `out/qa_light_valencia/sheet_07.jpg` => OK
+- 4:00-4:27 `out/qa_light_valencia/sheet_08.jpg` => OK
+- 4:30-4:57 `out/qa_light_valencia/sheet_09.jpg` => OK (porta barocca in quadro con la sua card, 4:32-4:40)
+- 5:00-5:27 `out/qa_light_valencia/sheet_10.jpg` => OK
+- 5:30-5:57 `out/qa_light_valencia/sheet_11.jpg` => OK
+- 6:00-6:27 `out/qa_light_valencia/sheet_12.jpg` => OK
+- 6:30-6:57 `out/qa_light_valencia/sheet_13.jpg` => OK
+- 7:00-7:27 `out/qa_light_valencia/sheet_14.jpg` => OK
+- 7:30-7:57 `out/qa_light_valencia/sheet_15.jpg` => OK
+- 8:00-8:27 `out/qa_light_valencia/sheet_16.jpg` => OK
+- 8:30-8:57 `out/qa_light_valencia/sheet_17.jpg` => OK: piena 1957 con fango in citta'; 8:47 passaggio alla vista larga (canale non ancora scavato); 8:52-8:57 cantiere che avanza, vecchio letto con acqua a destra. Limite: la fascia fra centro e nuovo alveo e' rada (campi)
+- 9:00-9:27 `out/qa_light_valencia/sheet_18.jpg` => OK: nuovo alveo con acqua e vecchio letto di ghiaia chiara in quadro (9:00-9:07); 1982 alveo asciutto, 1986 giardino
+- 9:30-9:57 `out/qa_light_valencia/sheet_19.jpg` => OK (Hemisferic intero con la sua card)
+- 10:00-10:27 `out/qa_light_valencia/sheet_20.jpg` => OK
+- 10:30-10:57 `out/qa_light_valencia/sheet_21.jpg` => OK

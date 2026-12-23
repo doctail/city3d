@@ -48,8 +48,8 @@
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "None",
- "exposure": -2.2,
- "sun_el": 24,
+ "exposure": -1.0,
+ "sun_el": 34,
  "sun_rot": 230,
  "park_trees": 0.02,
  "block_trees": 0.0008,
@@ -73,12 +73,23 @@
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
  "field_colors": [
-  "#6f7a3c",
-  "#7c8442",
-  "#8c8a52",
-  "#6a7539",
-  "#94905c"
+  "#43581c",
+  "#4f661f",
+  "#617228",
+  "#7a682e",
+  "#566a20"
  ],
+ "ships": "cities/valencia/traffic.json",
+ "ground_tint": {
+  "png": "cities/valencia/ground_tint.png",
+  "box": [
+   -12000.0,
+   -12000.0,
+   12000.0,
+   12000.0
+  ],
+  "scene": "S2B_30SYJ_20250628_0_L2A"
+ },
  "style": {
   "haze": [
    0.8,
@@ -103,29 +114,30 @@
    "#d3ab82",
    "#dec09a"
   ],
-  "urban_green": "#7fb04e",
-  "hedge": "#2f6a25",
-  "blocks": "#8f8778",
-  "grass": "#6f9a3c",
-  "tree": "#3c5f26",
-  "forest_base": "#5d9c3f",
-  "park_ground": "#5f8a3e",
-  "reclaim": "#c9b993",
+  "urban_green": "#59602a",
+  "hedge": "#334318",
+  "blocks": "#827a62",
+  "grass": "#59602a",
+  "tree": "#3b4a1c",
+  "forest_base": "#46541f",
+  "park_ground": "#4f6a24",
+  "reclaim": "#9b9479",
   "urban_phase": "#b8ad98",
-  "street": "#c9b78f",
+  "street": "#b9a98c",
   "rail": "#8a8378",
   "bridge_deck": "#b9b2a4",
   "bridge_side": "#a39d92",
   "smoke": "#3a3532",
   "smoke_alpha": 0.85,
   "flood_water": "#946d3c",
-  "water": "#3d8fb0",
-  "water2": "#5aa6c4",
+  "flood_rough": 0.9,
+  "water": "#0e4f63",
+  "water2": "#1a6f82",
   "water_rough": 0.02,
   "wave_scale": 0.025,
   "wave_strength": 0.55,
-  "sky_light": 0.35,
-  "sun_energy": 5.0,
+  "sky_light": 0.167,
+  "sun_energy": 1.78,
   "sky_in_reflections": true,
   "sunset_el": 4.0,
   "sunset_sun": 9.0,
@@ -184,14 +196,60 @@
    "#bfae98"
   ],
   "urban": [
-   "#d9cbae",
-   "#d2c4a6",
-   "#ddd1b6",
-   "#cdbf9f",
-   "#d6c8aa",
-   "#cfc1a3"
+   "#746e56",
+   "#827a62",
+   "#8e826c",
+   "#978e78",
+   "#a19d89",
+   "#8e826c"
   ],
-  "urban_dark": "#e3d7bf"
+  "urban_dark": "#827a62",
+  "street_earth": "#9b9479",
+  "sun_color": [
+   1.0,
+   0.96,
+   0.9
+  ],
+  "sky_horizon": [
+   0.78,
+   0.83,
+   0.9
+  ],
+  "sky_tint": [
+   0.9,
+   0.97,
+   1.06
+  ],
+  "sky_ramp": [
+   [
+    1.68,
+    2.061,
+    2.557
+   ],
+   [
+    0.084,
+    0.477,
+    1.876
+   ],
+   [
+    1.68,
+    2.061,
+    2.557
+   ],
+   [
+    0.943,
+    1.587,
+    2.605
+   ],
+   [
+    0.345,
+    0.943,
+    2.462
+   ]
+  ],
+  "water_coat": 0.25,
+  "water_glint": 0.85,
+  "rock_ground": "#77726a"
  },
  "cover": {
   "cam": [
