@@ -177,7 +177,7 @@ for fn in ('schedule_valencia.json',):
         Pn = Gn + d[:, None] * np.stack([np.cos(el) * np.cos(a0), np.cos(el) * np.sin(a0), np.sin(el)], 1)
     hold = lambda t0, t1, G, d, az, el, drift=-0.6: [[t0, G, d, az - drift * (t1 - t0) / 2, el], [t1, G, d, az + drift * (t1 - t0) / 2, el]]
     # Porta di Ferro di fronte (la facciata guarda a SO), Micalet di lato
-    focus(hold(*win['The baroque Iron Gate (1703-41)'], [34.0, -10.0, 14.0], 125.0, -120.0, 49.0, -0.8), 5.0, 5.0)
+    focus(hold(*win['The baroque Iron Gate (1703-41)'], [34.0, -10.0, 14.0], 125.0, -120.0, 49.0, -0.8), 5.5, 6.0)
     # Hemisferic fermo in quadro per tutta la sua scheda
     g_, d_, a_, e_ = at(win['Ciutat de les Arts i les Ciències'][0] + 4.5)
     focus([k + [False] for k in hold(*win['Ciutat de les Arts i les Ciències'], g_, 265.0, -76.0, 25.0)], 3.0, 3.2)
