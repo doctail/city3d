@@ -842,7 +842,7 @@
   "S73": {
    "url": "https://www.themakingofmadrid.com/2021/06/15/the-reconquest-of-madrid/",
    "title": "The Making of Madrid, The reconquest of Madrid",
-   "quote": "1109: Almoravid troops camp below the walls of Mayrit; the area is now called Campo del Moro"
+   "quote": "(sintesi dal risultato di ricerca, pagina non aperta: host non raggiungibile) In 1109 Almoravid troops camped below the walls of Mayrit; the area is called Campo del Moro."
   }
  },
  "history": {
@@ -2513,7 +2513,8 @@
     ],
     "hold_s": 3.2,
     "src": [
-     "S3"
+     "S3",
+     "S1"
     ],
     "conf": "high"
    },
