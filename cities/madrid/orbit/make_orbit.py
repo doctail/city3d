@@ -49,7 +49,7 @@ sosta(1734.9, y0=1735.0, y1=1735.0, target=ALC, dur=11.0, orbit_d=430.0, orbit_e
 sosta(1750.0, y0=1755.3, y1=1755.3, target='Royal Palace', lm_y0=1738.0, lm_y1=1755.0, dur=14.0, orbit_d=400.0, orbit_el=36.0, orbit_az=180.0)
 sosta(1817.0, y0=1820.0, y1=1820.0, target='Museo del Prado', lm_y0=1785.0, lm_y1=1819.85, dur=11.0)
 sosta(1953.5, y0=1958.0, y1=1958.0, target='Torre de Madrid', lm_y0=1954.0, lm_y1=1957.79, dur=11.0)
-sosta(2006.8, y0=2009.6, y1=2009.6, target='Cuatro Torres: Torre Emperador', lm_y0=2004.0, lm_y1=2009.9, dur=12.0, shot='wide')
+sosta(2006.8, y0=2009.6, y1=2009.6, target='Cuatro Torres: Torre Emperador', lm_y0=2004.0, lm_y1=2009.9, dur=12.0, shot='wide', orbit_d=1150.0, orbit_el=20.0)
 sosta(1871.0, target=area(40.4225, -3.6950, 1200))
 # --- schede: bersaglio (e zoom con crescita per i monumenti)
 card('Mayrit rises on the ridge', MAYRIT); card('The Caliphate of Córdoba', MAYRIT); 
