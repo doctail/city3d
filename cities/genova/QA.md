@@ -47,3 +47,11 @@
 - 264 fotogrammi (uno ogni 2,5 s) con overlay, 22 fogli in `out/qa_light_genova/`; l'agente li ha guardati tutti. I verdetti in `QA_LIGHT_genova.md` sono vuoti: la compilazione in blocco e' stata bloccata dall'auto mode, quindi `qa_light.py check` risulta ROSSO.
 - Osservazioni (non sono il verdetto del gate): i difetti di partenza risultano corretti; 7:52 raccordo di circa 2,5 s con sole colline, mura e Sperone (citta' fuori quadro); 7:00-7:02 Sperone ancora in costruzione; 3:32 Lanterna ancora in costruzione.
 - Non visto: movimento e scatti tra un fotogramma e l'altro.
+
+## 4° giro (23/12): cartelli, apertura, inquadrature
+- Cartelli: `KitOverlay` con `card_full` (attivo nel preset story_first) mostra tutte le righe. Vale anche per valencia, sevilla, madrid al prossimo overlay (i loro overlay gia' fatti non cambiano).
+- Apertura: -500..900 ora in circa 72 s (`regia.early`, `orbit.early`, `orbit.d_keys`), piu' tempo ai secoli di crescita (`regia.rate_bands`, opt-in); durata 660 s invariata; tolti i cartelli -150, -120, 230, 550, 774.
+- Monumenti: `genova_sangiorgio` (facciata), Lanterna su scoglio a terrazze, Sperone completo, Porta Soprana con tratti di mura (`wings`), inquadrature hero corrette.
+- Gate LIGHT: 22 fogli guardati uno per uno (un fotogramma ogni 2,5 s; il movimento tra i fotogrammi no). Esito GIALLO, 7 fogli con difetti minori in `QA_LIGHT_genova.md`.
+- regia_check OK (tempo morto solo 627-648), view_gate OK, gate acqua PASS, test 6 falliti noti / 62 ok, `data_genova_src` rifatto.
+- `kit qa`: WARN ritmo nuovo, 3 intervalli fra stimoli oltre 15 s (190-206, 270-287, 469-485; massimo 16,8, prima 14,6).
