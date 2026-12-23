@@ -296,7 +296,7 @@
    },
    {
     "y": 1085,
-    "name": "Crown of Castile · Alfonso VI",
+    "name": "Crown of Castile",
     "flag_colors": [
      "#b5282b",
      "#f2c500"
@@ -365,7 +365,7 @@
    },
    {
     "y": 1814,
-    "name": "Bourbon Restoration · Ferdinand VII",
+    "name": "Bourbon Restoration",
     "flag_colors": [
      "#b5282b",
      "#f2c500"
@@ -378,7 +378,7 @@
    },
    {
     "y": 1868.74,
-    "name": "Glorious Revolution · First Republic",
+    "name": "Glorious Revolution · Democratic Sexennium",
     "flag_colors": [
      "#a50f15",
      "#f2c500",
@@ -2502,7 +2502,7 @@
    "MADRID · 1,166 YEARS",
    "WHICH CITY NEXT?"
   ],
-  "label_years": true,
+  "label_years": false,
   "events": [],
   "cards": [
    {

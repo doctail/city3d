@@ -1,0 +1,1011 @@
+{
+ "didascalie": [],
+ "soste": [
+  {
+   "t_in": 100.73,
+   "t_out": 107.73,
+   "title": "Philip II moves the court to Madrid",
+   "sub": "1561"
+  },
+  {
+   "t_in": 148.17,
+   "t_out": 157.17,
+   "title": "Plaza Mayor is completed",
+   "sub": "1619"
+  },
+  {
+   "t_in": 214.22,
+   "t_out": 225.22,
+   "title": "The Alcázar burns",
+   "sub": "1734"
+  },
+  {
+   "t_in": 251.1,
+   "t_out": 265.1,
+   "title": "The Royal Palace is finished",
+   "sub": "1755"
+  },
+  {
+   "t_in": 307.92,
+   "t_out": 318.92,
+   "title": "The Prado opens",
+   "sub": "1819"
+  },
+  {
+   "t_in": 363.14,
+   "t_out": 370.14,
+   "title": "Castro's Ensanche grid takes shape",
+   "sub": "1871"
+  },
+  {
+   "t_in": 422.46,
+   "t_out": 430.46,
+   "title": "The Gran Vía cuts through the old city",
+   "sub": "1910"
+  },
+  {
+   "t_in": 483.61,
+   "t_out": 492.61,
+   "title": "Madrid under siege",
+   "sub": "1936"
+  },
+  {
+   "t_in": 535.54,
+   "t_out": 546.54,
+   "title": "The Torre de Madrid tops Spain's skyline",
+   "sub": "1957"
+  },
+  {
+   "t_in": 604.79,
+   "t_out": 616.79,
+   "title": "Four towers redraw the skyline",
+   "sub": "2007"
+  }
+ ],
+ "subscribe_t": 245.6,
+ "cards": [
+  {
+   "t_in": 0.2,
+   "t_out": 4.2,
+   "date": "AD 860",
+   "title": "One day, an empire",
+   "lines": [
+    "This frontier fort will one day be the capital of an empire."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 4.2,
+   "t_out": 7.7,
+   "date": "AD 860",
+   "title": "A ridge above a small river",
+   "lines": [
+    "Madrid sits 650 m up on a high plateau, with mountains to the north."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 7.72,
+   "t_out": 12.22,
+   "date": "AD 864",
+   "title": "Mayrit rises on the ridge",
+   "lines": [
+    "Around 860, Emir Muhammad I builds a walled citadel over the river."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 12.24,
+   "t_out": 16.74,
+   "date": "AD 869",
+   "title": "The walls go up",
+   "lines": [
+    "Stone walls climb the ridge around the little town."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 17.79,
+   "t_out": 22.29,
+   "date": "AD 929",
+   "title": "Named for water",
+   "lines": [
+    "The name Mayrit is usually linked to water channels, though scholars still argue."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 27.49,
+   "t_out": 32.49,
+   "date": "1085",
+   "title": "Madrid passes to Castile",
+   "lines": [
+    "The town goes to Christian rule with the conquest of Toledo; historians debate 1083 or 1085."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 32.51,
+   "t_out": 37.51,
+   "date": "1085",
+   "title": "The Virgin in the wall",
+   "lines": [
+    "Legend says the wall broke open and revealed a hidden statue, candles still lit."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 37.54,
+   "t_out": 42.54,
+   "date": "1086",
+   "title": "Why locals are 'cats'",
+   "lines": [
+    "Legend says a soldier climbed the wall like a cat. Madrileños are still called gatos."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 42.56,
+   "t_out": 48.06,
+   "date": "1109",
+   "title": "The Moor's field",
+   "lines": [
+    "Tradition says an Almoravid army camped below the walls in 1109: hence Campo del Moro."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 48.08,
+   "t_out": 53.08,
+   "date": "1126",
+   "title": "A suburb beyond the wall",
+   "lines": [
+    "The Arrabal of San Martín, known from 1126, is the first suburb outside the old walls."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 53.1,
+   "t_out": 58.1,
+   "date": "1130",
+   "title": "Isidore the farmer",
+   "lines": [
+    "Legend says angels ploughed his field while he prayed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 59.5,
+   "t_out": 64.0,
+   "date": "1202",
+   "title": "A wall still unfinished",
+   "lines": [
+    "The council is still spending its fines on the new wall."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 64.02,
+   "t_out": 69.02,
+   "date": "1222",
+   "title": "A bear for a symbol",
+   "lines": [
+    "A bear already stands on the town's ensign; today it reaches for a strawberry tree."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 71.07,
+   "t_out": 77.07,
+   "date": "1309",
+   "title": "The Cortes meet in Madrid",
+   "lines": [
+    "King Ferdinand IV gathers the Cortes of Castile in the town."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 78.2,
+   "t_out": 83.2,
+   "date": "1383",
+   "title": "A foreign lord",
+   "lines": [
+    "John I of Castile grants the lordship of Madrid to Leo V, the exiled king of Armenia."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 83.85,
+   "t_out": 88.85,
+   "date": "1438",
+   "title": "A wall for the suburbs",
+   "lines": [
+    "Most likely around 1438, a second wall encloses the eastern suburbs; its exact course is uncertain."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 88.94,
+   "t_out": 93.94,
+   "date": "1480",
+   "title": "A town of 5,000",
+   "lines": [
+    "About 5,000 people live in Madrid around 1480."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 93.96,
+   "t_out": 98.96,
+   "date": "1520",
+   "title": "The Comuneros rise",
+   "lines": [
+    "Rebels depose the royal corregidor by 17 June 1520."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 107.73,
+   "t_out": 113.73,
+   "date": "1561",
+   "title": "The court settles in Madrid",
+   "lines": [
+    "Philip II moves the court; with no official declaration, Madrid becomes the de facto capital."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 114.42,
+   "t_out": 119.42,
+   "date": "1577",
+   "title": "The woman on the roof",
+   "lines": [
+    "Legend says a ghost in white walks the roof of the House of Seven Chimneys."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 122.53,
+   "t_out": 131.73,
+   "date": "1584",
+   "title": "Puente de Segovia",
+   "lines": [
+    "A stone bridge over the Manzanares, built between 1582 and 1584."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 131.99,
+   "t_out": 136.99,
+   "date": "1590",
+   "title": "Nearly 100,000 people",
+   "lines": [
+    "From some 20,000 in 1560, the new capital approaches 100,000 by 1590."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 137.47,
+   "t_out": 142.47,
+   "date": "1601",
+   "title": "The court leaves for Valladolid",
+   "lines": [
+    "The capital sits in Valladolid from 1601 to 1606, and Madrid's population reportedly halves."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 143.12,
+   "t_out": 148.12,
+   "date": "1616",
+   "title": "Where Cervantes rests",
+   "lines": [
+    "Don Quixote's author lies in a convent on today's Calle Lope de Vega; the grave was lost until 2015."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 157.17,
+   "t_out": 162.17,
+   "date": "1619",
+   "title": "Plaza Mayor is finished",
+   "lines": [
+    "Juan Gómez de Mora's arcaded square is completed in 1619."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 162.3,
+   "t_out": 167.3,
+   "date": "1622",
+   "title": "A farmer becomes a saint",
+   "lines": [
+    "Isidore is canonized. Every May 15, Madrid still celebrates him."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 167.43,
+   "t_out": 172.43,
+   "date": "1625",
+   "title": "Philip IV's wall",
+   "lines": [
+    "A brick-and-earth wall of about 13 km encloses 500 hectares, over 150 of them the royal Retiro."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 172.69,
+   "t_out": 177.69,
+   "date": "1631",
+   "title": "Fire in the Plaza Mayor",
+   "lines": [
+    "The first of several fires hits the new square in 1631."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 177.78,
+   "t_out": 182.78,
+   "date": "1633",
+   "title": "The Buen Retiro",
+   "lines": [
+    "The Count-Duke of Olivares commissions a royal park and palace in the 1630s."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 183.78,
+   "t_out": 188.78,
+   "date": "1656",
+   "title": "Las Meninas",
+   "lines": [
+    "In the old Alcázar, Velázquez paints Las Meninas."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 190.69,
+   "t_out": 195.69,
+   "date": "1700",
+   "title": "The Bourbons arrive",
+   "lines": [
+    "Habsburg rule ends in 1700; the succession war brings Philip V to the throne."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 196.78,
+   "t_out": 201.78,
+   "date": "1725",
+   "title": "The oldest restaurant",
+   "lines": [
+    "Botín opens near the Plaza Mayor. Guinness calls it the oldest in the world."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 204.89,
+   "t_out": 214.09,
+   "date": "1732",
+   "title": "Puente de Toledo",
+   "lines": [
+    "Pedro de Ribera's baroque bridge, built from 1719 to 1732."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 214.25,
+   "t_out": 219.25,
+   "date": "1734",
+   "title": "The Alcázar burns",
+   "lines": [
+    "A Christmas Eve fire destroys the old royal alcázar; it burns for four days."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 230.22,
+   "t_out": 235.22,
+   "date": "1735",
+   "title": "Saving a masterpiece",
+   "lines": [
+    "Las Meninas is rescued from the flames, damaged but alive."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 235.35,
+   "t_out": 240.35,
+   "date": "1738",
+   "title": "A new palace",
+   "lines": [
+    "Work begins in 1738 on a new Royal Palace, on the alcázar's site."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 240.44,
+   "t_out": 245.44,
+   "date": "1740",
+   "title": "The trail of the Rastro",
+   "lines": [
+    "The flea market is said to be named for the blood trail to the tanneries."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 254.6,
+   "t_out": 261.6,
+   "date": "1755",
+   "title": "The Royal Palace is done",
+   "lines": [
+    "Finished in 1755: a square plan around a great square courtyard."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 265.58,
+   "t_out": 270.58,
+   "date": "1766",
+   "title": "The Esquilache riots",
+   "lines": [
+    "Street lamps, taxes and a ban on traditional capes set off riots in March 1766."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 270.74,
+   "t_out": 275.74,
+   "date": "1770",
+   "title": "'From Madrid to heaven'",
+   "lines": [
+    "An old saying: from Madrid to heaven, with a little hole to look back."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 276.09,
+   "t_out": 281.09,
+   "date": "1778",
+   "title": "The Puerta de Alcalá",
+   "lines": [
+    "Charles III's monumental gate, inaugurated in 1778, replaces a smaller one in the city wall."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 281.53,
+   "t_out": 286.53,
+   "date": "1788",
+   "title": "Goya paints a picnic",
+   "lines": [
+    "He sketches the San Isidro meadow, with the city across the river."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 287.41,
+   "t_out": 292.41,
+   "date": "1808",
+   "title": "The Second of May",
+   "lines": [
+    "On 2 May 1808, Madrileños revolt against the French troops."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 292.6,
+   "t_out": 297.6,
+   "date": "1812",
+   "title": "The French are driven out",
+   "lines": [
+    "On 12 August 1812, English and Portuguese troops enter Madrid after the French defeat at Salamanca."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 297.66,
+   "t_out": 302.66,
+   "date": "1814",
+   "title": "The Third of May",
+   "lines": [
+    "Goya paints the men shot after the uprising of 1808."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 302.91,
+   "t_out": 307.91,
+   "date": "1819",
+   "title": "The Prado opens",
+   "lines": [
+    "The royal museum opens to the public in November 1819."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 323.07,
+   "t_out": 331.27,
+   "date": "1850",
+   "title": "The Teatro Real opens",
+   "lines": [
+    "Isabella II opens the opera house on 19 November 1850."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 334.08,
+   "t_out": 342.28,
+   "date": "1851",
+   "title": "The first railway station",
+   "lines": [
+    "Madrid's first station opens at Atocha on 9 February 1851."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 342.6,
+   "t_out": 347.6,
+   "date": "1858",
+   "title": "Water from the Lozoya",
+   "lines": [
+    "The Canal de Isabel II is inaugurated on 24 June 1858."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 347.69,
+   "t_out": 352.69,
+   "date": "1860",
+   "title": "The Ensanche plan",
+   "lines": [
+    "A royal decree of 19 July 1860 approves Carlos María de Castro's expansion plan."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 352.75,
+   "t_out": 357.75,
+   "date": "1862",
+   "title": "Puerta del Sol rebuilt",
+   "lines": [
+    "The square takes its modern shape in works from 1857 to 1862."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 358.04,
+   "t_out": 363.04,
+   "date": "1868",
+   "title": "Walls down, Retiro open",
+   "lines": [
+    "After the Glorious Revolution of September 1868, Philip IV's wall is torn down and the Retiro becomes a public park."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 370.28,
+   "t_out": 375.28,
+   "date": "1883",
+   "title": "Almudena's first stone",
+   "lines": [
+    "King Alfonso XII lays the first stone of the future cathedral on 4 April 1883."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 375.58,
+   "t_out": 380.58,
+   "date": "1890",
+   "title": "Chotis in the meadow",
+   "lines": [
+    "For San Isidro, chulapos in flat caps dance the chotis."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 383.47,
+   "t_out": 391.67,
+   "date": "1892",
+   "title": "Atocha is rebuilt",
+   "lines": [
+    "After a fire, the railway company rebuilds the station; it reopens in 1892."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 391.75,
+   "t_out": 396.75,
+   "date": "1894",
+   "title": "Churros past midnight",
+   "lines": [
+    "San Ginés opens, steps from Sol, and still serves chocolate and churros."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 396.77,
+   "t_out": 401.77,
+   "date": "1894",
+   "title": "A mouse with an address",
+   "lines": [
+    "A tale for the boy king puts the Spanish tooth mouse on Calle del Arenal."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 401.84,
+   "t_out": 406.84,
+   "date": "1896",
+   "title": "Twelve grapes at midnight",
+   "lines": [
+    "Crowds at Sol eat one grape for each chime of New Year. The habit goes national."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 407.01,
+   "t_out": 412.01,
+   "date": "1900",
+   "title": "Over half a million",
+   "lines": [
+    "The census counts 540,109 people in 1900."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 412.11,
+   "t_out": 417.11,
+   "date": "1902",
+   "title": "Real Madrid is born",
+   "lines": [
+    "A young football club that will fill stadiums for a century."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 417.16,
+   "t_out": 422.16,
+   "date": "1903",
+   "title": "And Atlético",
+   "lines": [
+    "Basque students in Madrid found the rival club."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 430.46,
+   "t_out": 435.46,
+   "date": "1910",
+   "title": "The Gran Vía begins",
+   "lines": [
+    "King Alfonso XIII opens the works in April 1910, 'an axe blow on the map'."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 438.31,
+   "t_out": 446.51,
+   "date": "1911",
+   "title": "The Metropolis Building",
+   "lines": [
+    "Inaugurated in 1911 on Alcalá Street, after five homes were demolished."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 449.65,
+   "t_out": 457.85,
+   "date": "1919",
+   "title": "Cibeles Palace opens",
+   "lines": [
+    "The new post and telegraph palace opens on 14 March 1919."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 457.87,
+   "t_out": 462.87,
+   "date": "1919",
+   "title": "The first Metro line",
+   "lines": [
+    "On 17 October 1919, Alfonso XIII opens the Metro from Sol to Cuatro Caminos, eight stops."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 463.37,
+   "t_out": 468.37,
+   "date": "1931",
+   "title": "The Second Republic",
+   "lines": [
+    "Proclaimed on 14 April 1931; that year the Casa de Campo opens to the public."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 468.6,
+   "t_out": 473.6,
+   "date": "1936",
+   "title": "The coup fails in Madrid",
+   "lines": [
+    "Workers and loyal troops storm the Cuartel de la Montaña on 20 July 1936."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 473.61,
+   "t_out": 478.61,
+   "date": "1936",
+   "title": "The first air raid",
+   "lines": [
+    "On 27–28 August 1936, Madrid is bombed from the air for the first time."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 478.61,
+   "t_out": 483.61,
+   "date": "1936",
+   "title": "The siege begins",
+   "lines": [
+    "Besieged from October 1936, Madrid sees its fiercest fighting that November."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 492.61,
+   "t_out": 497.61,
+   "date": "1936",
+   "title": "'They shall not pass'",
+   "lines": [
+    "No pasarán becomes the cry of the besieged city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 497.72,
+   "t_out": 502.72,
+   "date": "1939",
+   "title": "Madrid falls",
+   "lines": [
+    "The city falls to the Nationalists on 28 March 1939."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 505.9,
+   "t_out": 514.1,
+   "date": "1947",
+   "title": "The Bernabéu opens",
+   "lines": [
+    "Real Madrid's stadium is completed in 1947."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 514.19,
+   "t_out": 519.19,
+   "date": "1950",
+   "title": "A much bigger city",
+   "lines": [
+    "Between 1948 and 1954, Madrid annexes 13 surrounding municipalities."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 522.16,
+   "t_out": 530.36,
+   "date": "1953",
+   "title": "Edificio España",
+   "lines": [
+    "The tallest building in Spain opens on the Plaza de España in 1953."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 530.53,
+   "t_out": 535.53,
+   "date": "1957",
+   "title": "The Torre de Madrid",
+   "lines": [
+    "At 142 m and 36 floors, it is finished on 15 October 1957."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 547.06,
+   "t_out": 552.06,
+   "date": "1970",
+   "title": "The M-30 ring road",
+   "lines": [
+    "Building starts in 1970; the first two sections are completed in 1974."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 552.32,
+   "t_out": 557.32,
+   "date": "1975",
+   "title": "Franco dies",
+   "lines": [
+    "He dies on 20 November 1975; the city's population peaks the same year."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 557.45,
+   "t_out": 562.45,
+   "date": "1978",
+   "title": "A new constitution",
+   "lines": [
+    "Spain approves its democratic constitution by referendum in December 1978."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 562.5,
+   "t_out": 567.5,
+   "date": "1980",
+   "title": "La Movida",
+   "lines": [
+    "After the dictatorship, Malasaña stays up all night: music, film, freedom."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 567.98,
+   "t_out": 572.98,
+   "date": "1991",
+   "title": "Two fountains, two clubs",
+   "lines": [
+    "Real fans celebrate at Cibeles, Atlético fans at Neptune."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 573.02,
+   "t_out": 578.02,
+   "date": "1992",
+   "title": "Atocha's new terminal",
+   "lines": [
+    "The old Atocha building leaves service as a terminal in 1992."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 580.88,
+   "t_out": 589.08,
+   "date": "1993",
+   "title": "Almudena is consecrated",
+   "lines": [
+    "Pope John Paul II consecrates the cathedral on 15 June 1993."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 589.27,
+   "t_out": 594.27,
+   "date": "1997",
+   "title": "The Teatro Real reborn",
+   "lines": [
+    "It reopens as an opera house on 11 October 1997."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 594.55,
+   "t_out": 599.55,
+   "date": "2004",
+   "title": "March 11, 2004",
+   "lines": [
+    "Train bombings kill 191 people and injure 1,800."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 599.76,
+   "t_out": 604.76,
+   "date": "2008",
+   "title": "Spain's tallest tower",
+   "lines": [
+    "Torre de Cristal, 249 m, is completed on 4 December 2008."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 616.85,
+   "t_out": 621.85,
+   "date": "2011",
+   "title": "The M-30 goes underground",
+   "lines": [
+    "Tunnels bury the M-30 along the Manzanares; works end in 2010-2011 and the surface becomes a park."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 622.41,
+   "t_out": 627.41,
+   "date": "2024",
+   "title": "A city of 3.4 million",
+   "lines": [
+    "The municipal register counts 3,416,771 people."
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 14.99,
+   "t_out": 17.79,
+   "num": "I",
+   "title": "The Emir's Fortress"
+  },
+  {
+   "t_in": 24.69,
+   "t_out": 27.49,
+   "num": "II",
+   "title": "Castilian Town"
+  },
+  {
+   "t_in": 104.93,
+   "t_out": 107.73,
+   "num": "III",
+   "title": "Capital of the Empire"
+  },
+  {
+   "t_in": 187.89,
+   "t_out": 190.69,
+   "num": "IV",
+   "title": "Bourbon Madrid"
+  },
+  {
+   "t_in": 284.61,
+   "t_out": 287.41,
+   "num": "V",
+   "title": "War and Revolution"
+  },
+  {
+   "t_in": 344.89,
+   "t_out": 347.69,
+   "num": "VI",
+   "title": "Ensanche and Gran Vía"
+  },
+  {
+   "t_in": 460.57,
+   "t_out": 463.37,
+   "num": "VII",
+   "title": "Republic, Siege and Dictatorship"
+  },
+  {
+   "t_in": 549.52,
+   "t_out": 552.32,
+   "num": "VIII",
+   "title": "Democratic Capital"
+  }
+ ],
+ "recap": {
+  "t_in": 627.5,
+  "t_out": 647.5,
+  "text": "1,166 years from one spot"
+ },
+ "cta": {
+  "t_in": 647.5,
+  "t_out": 652.0,
+  "text": "Which city should grow next? Tell me in the comments"
+ },
+ "sources_card": {
+  "t_in": 652.0,
+  "t_out": 660.0,
+  "items": [
+   "Buildings: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre)",
+   "Roads, water, parks: © OpenStreetMap contributors (ODbL)",
+   "Terrain: Copernicus GLO-30 DEM (ESA / European Commission)",
+   "History: Wikipedia EN/ES (History of Madrid, Walls of Madrid, Royal Alcázar, Royal Palace and others)",
+   "Population: INE census figures (via Wikipedia ES), historical estimates",
+   "Music: Unicorn Heads, TrackTribe (YouTube Audio Library)"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}
