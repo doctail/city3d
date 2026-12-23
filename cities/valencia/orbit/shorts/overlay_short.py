@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
 """Testi + musica dei 2 Short di Valencia (Timelapse Cities). Legge valencia_short1.mp4 e valencia_short2.mp4 nella cartella,
-scrive valencia_short1_finale.mp4 e _2_finale.mp4. I tempi vengono da schedule_valencia_short*.json (lm_year).
+scrive valencia_short1_finale.mp4 e _2_finale.mp4. La durata viene da schedule_valencia_short*.json.
 Uso: python overlay_short.py CARTELLA MUSICA.mp3    (servono Pillow, numpy, ffmpeg)"""
 import json, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..'))
 FPS, W, H = 24, 1080, 1920
-# fasi: (monumento nello schedule, quale segmento in crescita, anni veri, riga di testo)
+# fasi: (inizio, fine, anno da, anno a, riga 1, fonte). I tempi seguono schedule_valencia_short*.json (controllo in check()).
+# Fonti (cities/valencia/story.json "sources"): S5 Ajuntament (Cattedrale 1262, Porta di Ferro 1703-1741), S7 Wikipedia Miguelete (1381-1429),
+# S29 El Debate (Plan Sur finito il 22/12/1969), S17 Wikipedia City of Arts and Sciences (1998, 2000, 2002 = 12/12/2002, 2005, 2009).
 SHORTS = {
     1: {'title': ['ALMOST 480 YEARS', 'TO BUILD ONE CATHEDRAL'], 'sub': 'VALENCIA, SPAIN',
-        'phases': [('Cathedral', 0, 1262, 1300, 'On the site of the Great Mosque'), ('Micalet', 0, 1381, 1429, 'The Micalet rises'),
-                   ('Cathedral', 1, 1703, 1741, 'The Iron Gate')]},
-    2: {'title': ['VALENCIA MOVED', 'ITS RIVER'], 'sub': 'THEN AN EYE OPENED IN THE OLD RIVERBED',
-        'phases': [('Hemisferic', 0, 1997, 1998, "The Hemisfèric, City of Arts and Sciences")]},
+        'phases': [(1.5, 10.0, 1262, 1300, 'On the site of the Great Mosque'), (10.0, 15.0, 1381, 1429, 'The Micalet bell tower rises'),
+                   (15.0, 23.0, 1703, 1741, 'The baroque Iron Gate')]},
+    2: {'title': ['VALENCIA MOVED', 'ITS RIVER'], 'sub': 'AND BUILT THIS IN THE OLD RIVERBED',
+        'phases': [(1.5, 5.5, 1969, 1969, 'The Turia now runs south of the city'), (5.5, 10.5, 1998, 1998, "L'Hemisfèric opens"),
+                   (10.5, 13.5, 2000, 2000, 'Museu de les Ciències, science museum'), (13.5, 17.0, 2002, 2002, "L'Oceanogràfic aquarium"),
+                   (17.0, 20.5, 2005, 2005, 'Palau de les Arts opera house'), (20.5, 23.0, 2009, 2009, "L'Àgora")]},
 }
 
 
@@ -43,14 +47,9 @@ def shade(top, bottom):
     return g
 
 
-def growth(sched, name, i):
-    g = [e for e in sched['lm_year'] if e[2] == name and e[4] > e[3]]
-    return g[i][0], g[i][1]
-
-
 def make(n, folder, music):
     cfg = SHORTS[n]; S = json.load(open(os.path.join(ROOT, 'schedule_valencia_short%d.json' % n))); DUR = S['duration']
-    ph = [(*growth(S, name, i), y0, y1, line) for name, i, y0, y1, line in cfg['phases']]
+    ph = cfg['phases']
     base = os.path.join(folder, 'valencia_short%d.mp4' % n); out = os.path.join(folder, 'valencia_short%d_finale.mp4' % n)
     if not os.path.exists(base): sys.exit('ERRORE: manca ' + base)
     cmd = ['ffmpeg', '-loglevel', 'error', '-y', '-i', base, '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (W, H), '-r', str(FPS), '-i', '-',
@@ -62,21 +61,18 @@ def make(n, folder, music):
     shades = {}
     for i in range(int(DUR * FPS)):
         t = i / FPS
-        ta = 1 - ramp(t, 4.0, 4.8)                                       # hook subito, dal primo fotogramma
-        end = ramp(t, DUR - 3.0, DUR - 2.2)
-        cur = None
-        for k, (t0, t1, y0, y1, line) in enumerate(ph):
-            stop = ph[k + 1][0] if k + 1 < len(ph) else DUR - 3.0
-            if (t0 if k else max(t0, 4.8)) <= t < stop: cur = (t0, t1, y0, y1, line, stop)
+        ta = 1 - ramp(t, 3.6, 4.2)                                       # titolo subito, dal primo fotogramma
+        end = ramp(t, DUR - 3.0, DUR - 2.4)
+        cur = next((x for x in ph if x[0] <= t < x[1]), None) if end == 0 else None
         key = (round(ta, 1), 1.0 if (cur or end) else 0.0)
         if key not in shades: shades[key] = shade(*key)
         im = shades[key].copy(); d = ImageDraw.Draw(im)
         if ta > 0:
             txt(d, 190, cfg['title'][0], True, 84, ta); txt(d, 295, cfg['title'][1], True, 76, ta); txt(d, 410, cfg['sub'], False, 40, ta)
-        if cur and end == 0:
-            t0, t1, y0, y1, line, stop = cur
-            a = min(ramp(t, max(t0, 4.8 if t0 < 4.8 else t0), max(t0, 4.8 if t0 < 4.8 else t0) + 0.4), 1 - ramp(t, stop - 0.3, stop))
-            q = ramp(t, t0, t1)
+        if cur:
+            t0, t1, y0, y1, line = cur
+            a = min(ramp(t, t0, t0 + 0.25), 1 - ramp(t, t1 - 0.2, t1))
+            q = ramp(t, t0, t1 - 0.5)
             txt(d, 1340, str(int(y0 + (y1 - y0) * q + 1e-6)), True, 140, a); txt(d, 1510, line, False, 46, a)
             d.rounded_rectangle([190, 1590, W - 190, 1600], radius=5, fill=(255, 255, 255, int(80 * a)))
             d.rounded_rectangle([190, 1590, 190 + max(10, (W - 380) * q), 1600], radius=5, fill=(255, 196, 87, int(255 * a)))

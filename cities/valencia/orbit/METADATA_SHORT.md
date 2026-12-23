@@ -1,7 +1,7 @@
-# Valencia: metadata dei 2 Short (regie `shorts/make_shorts.py`) — canale Timelapse Cities
+# Valencia: metadata dei 2 Short (regie `shorts/make_shorts.py`, 26 s) — canale Timelapse Cities
 
 `{{LONG_URL}}` = link del Long dopo la pubblicazione. Impostare il Long come "Related video". Not made for kids. `../SHORT_METADATA.md` è superato.
-Descrizione = testo della lingua + blocco SOURCES AND LICENSES (in fondo). Nei due Short non compaiono modelli 3D di terzi: nessuna attribuzione CC BY di modelli.
+Descrizione = testo della lingua + blocco SOURCES AND LICENSES (in fondo). Lo Short 2 usa i modelli di Palau e Àgora: aggiungere anche il blocco 3D MODELS; lo Short 1 no.
 
 ## Short 1 (`valencia_short1_finale.mp4`)
 
@@ -122,7 +122,7 @@ The Eye in a River That Moved | Valencia #shorts
 
 Description
 ```
-Valencia moved its river after the 1957 flood; the new channel was built in the 1960s. In 1998 an eye opened in the old riverbed: the Hemisfèric, part of the City of Arts and Sciences. 3D rendering, no AI imagery.
+Valencia moved its river after the 1957 flood; the works ended in 1969. In the old riverbed rose the City of Arts and Sciences: Hemisfèric (1998), Science Museum (2000), Oceanogràfic (2002), Palau de les Arts (2005), Àgora (2009). 3D rendering, no AI imagery.
 
 Full story of Valencia, 1238 to today: {{LONG_URL}}
 
@@ -138,7 +138,7 @@ El ojo en un río que se mudó | Valencia #shorts
 
 Description
 ```
-Valencia desvió su río tras la riada de 1957; el nuevo cauce se construyó en los años sesenta. En 1998 se abrió un ojo en el antiguo lecho: el Hemisfèric, parte de la Ciudad de las Artes y las Ciencias. Render 3D, sin imágenes de IA.
+Valencia desvió su río tras la riada de 1957; las obras terminaron en 1969. En el antiguo cauce surgió la Ciudad de las Artes y las Ciencias: Hemisfèric (1998), Museo de las Ciencias (2000), Oceanogràfic (2002), Palau de les Arts (2005), Ágora (2009). Render 3D, sin imágenes de IA.
 
 La historia completa de Valencia, de 1238 a hoy: {{LONG_URL}}
 
@@ -154,7 +154,7 @@ L'œil dans un fleuve déplacé | Valence #shorts
 
 Description
 ```
-Valence a détourné son fleuve après la crue de 1957 ; le nouveau lit a été creusé dans les années 1960. En 1998, un œil s'est ouvert dans l'ancien lit : l'Hemisfèric, dans la Cité des arts et des sciences. Rendu 3D, aucune image générée par IA.
+Valence a détourné son fleuve après la crue de 1957 ; les travaux se sont achevés en 1969. Dans l'ancien lit est née la Cité des arts et des sciences : Hemisfèric (1998), musée des sciences (2000), Oceanogràfic (2002), Palau de les Arts (2005), Àgora (2009). Rendu 3D, aucune image générée par IA.
 
 Toute l'histoire de Valence, de 1238 à aujourd'hui : {{LONG_URL}}
 
@@ -170,7 +170,7 @@ L'occhio nel fiume che si è spostato | Valencia #shorts
 
 Description
 ```
-Valencia ha deviato il suo fiume dopo l'alluvione del 1957; il nuovo alveo è stato costruito negli anni Sessanta. Nel 1998 nel vecchio letto si è aperto un occhio: l'Hemisfèric, nella Città delle Arti e delle Scienze. Render 3D, nessuna immagine generata con l'IA.
+Valencia ha deviato il suo fiume dopo l'alluvione del 1957; i lavori sono finiti nel 1969. Nel vecchio letto è nata la Città delle Arti e delle Scienze: Hemisfèric (1998), Museo delle Scienze (2000), Oceanogràfic (2002), Palau de les Arts (2005), Àgora (2009). Render 3D, nessuna immagine generata con l'IA.
 
 Tutta la storia di Valencia, dal 1238 a oggi: {{LONG_URL}}
 
@@ -186,7 +186,7 @@ Das Auge in einem verlegten Fluss | Valencia #shorts
 
 Description
 ```
-Nach der Flut von 1957 verlegte Valencia seinen Fluss; das neue Flussbett entstand in den 1960er-Jahren. 1998 öffnete sich im alten Bett ein Auge: das Hemisfèric in der Stadt der Künste und Wissenschaften. 3D-Rendering, keine KI-Bilder.
+Nach der Flut von 1957 verlegte Valencia seinen Fluss; die Arbeiten endeten 1969. Im alten Flussbett entstand die Stadt der Künste und Wissenschaften: Hemisfèric (1998), Wissenschaftsmuseum (2000), Oceanogràfic (2002), Palau de les Arts (2005), Àgora (2009). 3D-Rendering, keine KI-Bilder.
 
 Die ganze Geschichte Valencias, von 1238 bis heute: {{LONG_URL}}
 
@@ -202,7 +202,7 @@ O olho num rio que mudou de lugar | Valência #shorts
 
 Description
 ```
-Valência desviou o seu rio depois da cheia de 1957; o novo leito foi construído nos anos 1960. Em 1998 abriu-se um olho no antigo leito: o Hemisfèric, na Cidade das Artes e das Ciências. Render 3D, sem imagens de IA.
+Valência desviou o seu rio depois da cheia de 1957; as obras terminaram em 1969. No antigo leito nasceu a Cidade das Artes e das Ciências: Hemisfèric (1998), Museu das Ciências (2000), Oceanogràfic (2002), Palau de les Arts (2005), Àgora (2009). Render 3D, sem imagens de IA.
 
 A história completa de Valência, de 1238 até hoje: {{LONG_URL}}
 
@@ -226,6 +226,15 @@ SOURCES AND LICENSES
 - Terrain: Copernicus DEM (free and open license).
 - Sea and port areas: ESA WorldCover 10 m 2021 v200, © ESA WorldCover project, contains modified Copernicus Sentinel data (CC BY 4.0).
 - Streets, water, walls and bridges: © OpenStreetMap contributors (ODbL).
-- History: Ajuntament de València (heritage files), Wikipedia ES/EN/CA.
+- Dates: Ajuntament de València (Cathedral), Wikipedia (Miguelete Tower; City of Arts and Sciences), El Debate (Plan Sur works ended 1969).
 - Music: "Waking to Reality" by Unicorn Heads, YouTube Audio Library.
+```
+
+
+3D MODELS (solo Short 2)
+```
+3D models (CC BY 4.0, modified: cropped, rescaled, simplified, recolored):
+"Palau de les Arts Valencia" by wipek - https://sketchfab.com/3d-models/palau-de-les-arts-valencia-9cbcaf206bb2428fbdd0fc3b0d9d69de
+"CaixaForum València - Àgora" by wipek - https://sketchfab.com/3d-models/caixaforum-valencia-agora-11f7274e85a245d3b1091a4e7c89de0e
+License: https://creativecommons.org/licenses/by/4.0/
 ```
