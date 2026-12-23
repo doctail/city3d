@@ -8,9 +8,9 @@
 - 1383 [people] A foreign lord: John I of Castile grants the lordship of Madrid to Leo V, the exiled king of Armenia. | S1 https://en.wikipedia.org/wiki/History_of_Madrid
 - 1520 [people] The Comuneros rise: Rebels depose the royal corregidor by 17 June 1520. | S1 https://en.wikipedia.org/wiki/History_of_Madrid
 - 1577 [legend] The woman on the roof: Legend says a ghost in white walks the roof of the House of Seven Chimneys. | S56 https://www.atlasobscura.com/places/la-casa-de-las-siete-chimeneas
-- 1616 [people] Cervantes is buried here: The author of Don Quixote rests in a small convent; his grave was lost until 2015. | S58 https://en.wikipedia.org/wiki/Convent_of_the_Barefoot_Trinitarians
+- 1616 [people] Where Cervantes rests: Don Quixote's author lies in a convent on today's Calle Lope de Vega; the grave was lost until 2015. | S58 https://en.wikipedia.org/wiki/Convent_of_the_Barefoot_Trinitarians
 - 1622 [tradition] A farmer becomes a saint: Isidore is canonized. Every May 15, Madrid still celebrates him. | S54 https://en.wikipedia.org/wiki/Isidore_the_Laborer
-- 1656 [people] Las Meninas: Inside this palace, Velázquez paints Las Meninas. | S57 https://en.wikipedia.org/wiki/Las_Meninas
+- 1656 [people] Las Meninas: In the old Alcázar, Velázquez paints Las Meninas. | S57 https://en.wikipedia.org/wiki/Las_Meninas
 - 1725 [food] The oldest restaurant: Botín opens near the Plaza Mayor. Guinness calls it the oldest in the world. | S59 https://www.guinnessworldrecords.com/world-records/76907-oldest-restaurant
 - 1735 [people] Saving a masterpiece: Las Meninas is rescued from the flames, damaged but alive. | S57 https://en.wikipedia.org/wiki/Las_Meninas
 - 1740 [saying] The trail of the Rastro: The flea market is said to be named for the blood trail to the tanneries. | S60 https://en.wikipedia.org/wiki/El_Rastro

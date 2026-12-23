@@ -33,7 +33,7 @@ SOSTE (video -> anni):
   2:05.3-2:17.3  1584.0->1584.0  Puente de Segovia  [forza 0.0]
   2:17.4-2:22.4  1590.0->1590.0  Nearly 100,000 people  [forza 0.0]
   2:22.8-2:27.8  1601.0->1601.0  The court leaves for Valladolid  [forza 0.0]
-  2:28.2-2:33.2  1616.0->1616.0  Cervantes is buried here  [forza 0.0]
+  2:28.2-2:33.2  1616.0->1616.0  Where Cervantes rests  [forza 0.0]
   2:33.3-2:42.3  1617.0->1619.0  Plaza Mayor is completed (1619)  [forza 3.8, ding]
   2:42.3-2:47.3  1619.0->1619.0  Plaza Mayor is finished  [forza 0.0]
   2:47.4-2:52.4  1622.0->1622.0  A farmer becomes a saint  [forza 0.0]

@@ -73,7 +73,7 @@ card("Atocha's new terminal", area(40.40608, -3.6905, 300)); card('Almudena is c
 card('March 11, 2004', area(40.40608, -3.6905, 400)); card("Spain's tallest tower", area(40.4745, -3.6875, 500))
 card('The M-30 goes underground', area(40.4000, -3.7150, 1500)); card('A city of 3.4 million', area(40.4230, -3.6950, 4000))
 card('A ridge above a small river', MAYRIT); card('Named for water', MAYRIT); card('The Virgin in the wall', area(40.4155, -3.7140, 250)); card("Why locals are 'cats'", VILLA)
-card('Isidore the farmer', VILLA); card('A bear for a symbol', VILLA); card('The woman on the roof', area(40.4180, -3.7022, 250)); card('Cervantes is buried here', area(40.4139, -3.6975, 250))
+card('Isidore the farmer', VILLA); card('A bear for a symbol', VILLA); card('The woman on the roof', area(40.4180, -3.7022, 250)); card('Where Cervantes rests', area(40.4139, -3.6975, 250))
 card('A farmer becomes a saint', PM); card('Las Meninas', ALC); card('The oldest restaurant', PM); card('Saving a masterpiece', ALC); card('The trail of the Rastro', area(40.4090, -3.7075, 350))
 card("'From Madrid to heaven'", ARRAB); card('Goya paints a picnic', area(40.4110, -3.7180, 700)); card('The Third of May', SOL); card('Chotis in the meadow', area(40.4020, -3.7170, 500))
 card('Churros past midnight', area(40.4169, -3.7069, 200)); card('A mouse with an address', area(40.4175, -3.7068, 200)); card('Twelve grapes at midnight', SOL)
@@ -95,16 +95,19 @@ s['lm_year'] = [[a, b, n, y0, round(y1 + 0.25 * (y1 - y0), 3)] for a, b, n, y0, 
 s['lm_year'] += [[a, b, m, y0, y1] for a, b, n, y0, y1 in s['lm_year'] if n == 'Cuatro Torres: Torre Emperador' for m in ('Cuatro Torres: Torre de Cristal', 'Cuatro Torres: Torre Cepsa', 'Cuatro Torres: Torre PwC')]
 s['lm_wait'] = True
 for t0, t1, y0, y1, cap in s['soste']:   # incendio dell'Alcazar: mentre le fiamme bruciano il castello crolla dall'alto e resta rudere (le parti hanno d fra 1734.98 e 1738)
-    if cap.startswith('The Alcázar burns'): s['lm_year'] += [[round(t0, 2), round(t0 + 5.0, 2), 'Alcázar of Madrid', 1734.99, 1735.01], [round(t0 + 5.01, 2), round(t0 + 7.0, 2), 'Alcázar of Madrid', 1735.02, 1736.6]]   # 5 s di fiamme, poi rudere
+    if cap.startswith('The Alcázar burns'): s['lm_year'] += [[round(t0, 2), round(t0 + 4.0, 2), 'Alcázar of Madrid', 1734.99, 1735.0], [round(t0 + 4.01, 2), round(t0 + 6.0, 2), 'Alcázar of Madrid', 1735.0, 1737.0]]   # 4 s di fiamme, poi il crollo DENTRO le fiamme (fino a 1736.9) e il rudere
 for t0, t1, n in s['zoom_t']:   # Atocha 1892 e Cibeles: crescita finita presto, per vederli completi da vicino
     for w in s['lm_year']:
         if w[2] == n and n in ('Atocha Iron Shed', 'Cibeles Palace', 'Almudena Cathedral'): w[0], w[1] = round(t0 + 1.0, 2), round(t0 + 4.5, 2)
         if w[2] == n and n == 'Atocha Station': w[0], w[1], w[4] = round(t0 + 0.5, 2), round(t0 + 3.5, 2), 1856.0
+for t0, t1, n in s['zoom_t']:   # ogni monumento finisce presto: resta finito e vicino per almeno 2 s prima che lo zoom si riapra
+    for w in s['lm_year']:
+        if w[2].startswith(n.split(':')[0]) and w[2] not in ('Alcázar of Madrid', 'Atocha Station', 'Atocha Iron Shed') and t0 - 0.1 <= w[0] <= t1: w[0], w[1] = round(t0 + 1.0, 2), round(min(t0 + 5.5, t1 - 5.0), 2)
 for t0, t1, n in s['zoom_t']:   # 1892: la stazione bassa del 1851 sparisce mentre sale la tettoia di ferro
     if n == 'Atocha Iron Shed': s['lm_year'].append([round(t0 + 1.0, 2), round(t0 + 2.0, 2), 'Atocha Station', 1892.0, 1893.0])
 for c in s['cards']:   # il cartello di un monumento entra quando la camera e' arrivata (lo zoom dura 3 s), non sulla veduta larga
     for t0, t1, n in s['zoom_t']:
-        if abs(c['t_in'] - t0) < 0.6: c['t_in'] = round(c['t_in'] + 2.4, 2)
+        if abs(c['t_in'] - t0) < 0.6: c['t_in'] = round(c['t_in'] + 2.8, 2)
 r0 = s['end_plan']['recap'][0]   # recap: punto di vista fisso da subito (la camera in transito inquadrava 3 s di soli campi)
 pose = min(s['cam'], key=lambda k: abs(k[0] - (r0 + 4.0)))
 s['cam'] = [[k[0], pose[1], pose[2], pose[3]] if r0 <= k[0] <= r0 + 4.0 else k for k in s['cam']]

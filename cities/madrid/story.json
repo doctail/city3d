@@ -1682,7 +1682,7 @@
      ]
     ],
     "y": 1734.98,
-    "y1": 1735.02,
+    "y1": 1736.9,
     "destroy": false,
     "flames": 50,
     "smoke": 10,
@@ -3319,9 +3319,9 @@
    },
    {
     "y": 1616.0,
-    "title": "Cervantes is buried here",
+    "title": "Where Cervantes rests",
     "lines": [
-     "The author of Don Quixote rests in a small convent; his grave was lost until 2015."
+     "Don Quixote's author lies in a convent on today's Calle Lope de Vega; the grave was lost until 2015."
     ],
     "hold_s": 5.0,
     "src": [
@@ -3347,7 +3347,7 @@
     "y": 1656.0,
     "title": "Las Meninas",
     "lines": [
-     "Inside this palace, Velázquez paints Las Meninas."
+     "In the old Alcázar, Velázquez paints Las Meninas."
     ],
     "hold_s": 5.0,
     "src": [
