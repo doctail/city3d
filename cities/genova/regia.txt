@@ -1,0 +1,116 @@
+Genoa: regia automatica (kit/regia_kit.py)
+
+Durata 11:00.0  fotogrammi 15840  inquadrature 3  stacco medio ogni 220.0 s
+Musica: waking_monument  b_start 260.0  notte None
+
+ANCORE (video -> anno):
+   0:00.0   -500.00  
+   0:00.5   -500.00  
+   0:01.0   -500.00  
+  10:27.5   2026.00  
+
+SOSTE (video -> anni):
+  0:04.4-0:09.9  -500.0->-500.0  A hill, a cove, a wall of mountains  [forza 0.0]
+  0:14.5-0:19.0  -420.0->-420.0  Who founded it?  [forza 0.0]
+  0:26.0-0:30.5  -300.0->-300.0  Janus, a knee or a mouth?  [forza 0.0]
+  0:36.0-0:41.0  -205.0->-205.0  Hannibal's brother burns it  [forza 0.0]
+  0:44.1-0:48.6  -150.0->-150.0  A Roman trading post  [forza 0.0]
+  0:50.4-0:54.9  -120.0->-120.0  Walled by nature  [forza 0.0]
+  1:01.2-1:05.7  -10.0->-10.0  A corner of Augustus' Italy  [forza 0.0]
+  1:12.1-1:16.6  100.0->100.0  Roman Genua  [forza 0.0]
+  1:24.1-1:28.6  230.0->230.0  Centuries of silence  [forza 0.0]
+  1:36.1-1:41.6  360.0->360.0  The bishop and the basilisk  [forza 0.0]
+  1:48.3-1:52.8  476.0->476.0  Rome's Western Empire ends  [forza 0.0]
+  1:57.1-2:01.6  550.0->550.0  A port for Byzantium  [forza 0.0]
+  2:02.7-2:07.2  569.0->569.0  Milan's archbishop flees here  [forza 0.0]
+  2:11.5-2:16.0  643.0->643.0  The Lombards arrive  [forza 0.0]
+  2:23.6-2:28.1  774.0->774.0  Under Charlemagne  [forza 0.0]
+  2:34.2-2:38.7  880.0->880.0  The first walls we can date  [forza 0.0]
+  2:41.9-2:46.4  935.0->935.0  Saracen raid  [forza 0.0]
+  2:47.7-2:52.2  958.0->958.0  Free from dukes and counts  [forza 0.0]
+  2:53.8-2:58.3  985.0->985.0  A saint moves inside the walls  [forza 0.0]
+  3:00.1-3:04.6  1016.0->1016.0  Genoa and Pisa, allies  [forza 0.0]
+  3:09.4-3:14.4  1099.0->1099.0  The Commune is born  [forza 0.0]
+  3:14.5-3:19.0  1101.0->1101.0  The emerald that was not  [forza 0.0]
+  3:20.0-3:32.0  1118.0->1118.6  Cathedral of San Lorenzo (1118)  [forza 5.0, bell]
+  3:32.5-3:44.5  1128.0->1128.0  A tower for the sailors  [forza 0.0]
+  3:46.1-3:58.1  1155.0->1155.0  Walls in a hurry  [forza 0.0]
+  3:58.3-4:10.3  1160.0->1160.6  Porta Soprana, gate of the walls (1155)  [forza 4.0, hammer]
+  4:11.5-4:23.5  1180.0->1180.0  A hostel for pilgrims  [forza 0.0]
+  4:24.1-4:36.1  1191.0->1191.0  A stranger takes charge  [forza 0.0]
+  4:38.4-4:43.4  1230.0->1230.0  Bread in church  [forza 0.0]
+  4:45.2-4:49.7  1261.0->1261.0  Keys to the Black Sea  [forza 0.0]
+  4:51.0-4:55.5  1284.0->1284.0  Meloria: Pisa is broken  [forza 0.0]
+  4:55.9-5:07.9  1291.0->1291.6  The Commune's palace (1291)  [forza 6.0, crowd]
+  5:08.3-5:13.8  1298.0->1298.0  A prisoner tells a story  [forza 0.0]
+  5:16.1-5:20.6  1339.0->1339.0  Genoa's first Doge  [forza 0.0]
+  5:21.1-5:25.6  1348.0->1348.0  The ships bring the plague  [forza 0.0]
+  5:25.8-5:30.3  1350.0->1350.0  A bigger ring  [forza 0.0]
+  5:33.6-5:45.6  1407.0->1407.0  The bank that ran an empire  [forza 0.0]
+  5:48.1-5:52.6  1451.0->1451.0  A wool weaver's son  [forza 0.0]
+  5:55.8-6:00.3  1507.0->1507.0  A fortress against the city  [forza 0.0]
+  6:01.6-6:06.6  1528.0->1528.0  Andrea Doria's republic  [forza 0.0]
+  6:07.4-6:19.4  1543.0->1543.0  The Lanterna we know  [forza 0.0]
+  6:19.5-6:31.5  1545.0->1545.6  The Lanterna rebuilt (1543)  [forza 4.2, water]
+  6:31.8-6:36.3  1550.0->1550.0  Strada Nuova  [forza 0.0]
+  6:38.6-6:44.1  1590.0->1590.0  Denim's grandfather  [forza 0.0]
+  6:44.9-6:56.9  1603.5->1604.0  Santa Maria di Carignano (1552-1603)  [forza 5.0, bell]
+  6:58.4-7:04.4  1630.0->1630.0  A wall over the mountains  [forza 0.0]
+  7:04.6-7:16.6  1633.0->1636.0  The New Walls on the ridges (1626-1639)  [forza 4.5, hammer]
+  7:17.7-7:22.2  1656.0->1656.0  The plague of 1656  [forza 0.0]
+  7:23.8-7:29.3  1684.0->1684.0  Bombs from the sea  [forza 0.0]
+  7:32.9-7:38.4  1746.0->1746.0  A stone against an empire  [forza 0.0]
+  7:39.1-7:51.1  1757.0->1758.0  Forte Diamante guards the ridge (1750s)  [forza 4.0, hammer]
+  7:52.4-7:56.9  1782.0->1782.0  The devil's violinist  [forza 0.0]
+  7:57.8-8:02.3  1797.0->1797.0  The Republic falls  [forza 0.0]
+  8:02.5-8:07.0  1800.0->1800.0  Starved under siege  [forza 0.0]
+  8:07.9-8:12.4  1815.0->1815.0  Given to Savoy  [forza 0.0]
+  8:13.1-8:25.1  1828.0->1828.0  The Carlo Felice opens  [forza 0.0]
+  8:25.2-8:37.2  1830.0->1830.6  Teatro Carlo Felice (1828)  [forza 6.0, crowd]
+  8:38.2-8:42.7  1847.0->1847.0  Italy's anthem  [forza 0.0]
+  8:43.0-8:48.0  1852.0->1852.0  Pesto, on paper  [forza 0.0]
+  8:48.1-9:00.1  1854.0->1854.0  Through the mountains  [forza 0.0]
+  9:00.4-9:04.9  1860.0->1860.0  The Thousand set sail  [forza 0.0]
+  9:06.8-9:11.3  1893.0->1893.0  Italy's oldest football club  [forza 0.0]
+  9:11.6-9:16.1  1898.0->1898.0  The first champions  [forza 0.0]
+  9:17.7-9:22.2  1926.0->1926.0  Greater Genoa  [forza 0.0]
+  9:23.1-9:35.1  1941.0->1941.0  A shell in the cathedral  [forza 0.0]
+  9:35.3-9:39.8  1945.0->1945.0  The city frees itself  [forza 0.0]
+  9:40.8-9:45.3  1962.0->1962.0  A runway on the sea  [forza 0.0]
+  9:47.0-9:51.5  1991.0->1991.0  Sampdoria's scudetto  [forza 0.0]
+  9:51.6-10:03.6  1992.0->1992.0  Back to the old harbor  [forza 0.0]
+  10:03.6-10:15.6  1992.6->1993.0  The Old Harbor reborn (1992)  [forza 4.0, water]
+  10:16.4-10:20.9  2007.0->2007.0  Pesto by mortar  [forza 0.0]
+  10:21.5-10:27.0  2018.0->2018.0  The Morandi bridge falls  [forza 0.0]
+
+ANNO OGNI 30 s:
+  0:00   -500.0  (0.00 anni/s)
+  0:30   -300.0  (0.00 anni/s)
+  1:00    -31.3  (17.29 anni/s)
+  1:30    254.0  (17.30 anni/s)
+  2:00    550.0  (0.00 anni/s)
+  2:30    807.5  (17.28 anni/s)
+  3:00   1015.0  (10.62 anni/s)
+  3:30   1118.3  (0.15 anni/s)
+  4:00   1160.1  (0.05 anni/s)
+  4:30   1191.0  (0.00 anni/s)
+  5:00   1291.1  (0.00 anni/s)
+  5:30   1350.0  (0.00 anni/s)
+  6:00   1507.0  (0.00 anni/s)
+  6:30   1545.4  (0.15 anni/s)
+  7:00   1630.0  (0.00 anni/s)
+  7:30   1695.4  (17.29 anni/s)
+  8:00   1797.0  (0.00 anni/s)
+  8:30   1830.1  (0.00 anni/s)
+  9:00   1854.0  (5.95 anni/s)
+  9:30   1941.0  (0.00 anni/s)
+  10:00   1992.0  (0.00 anni/s)
+  10:30   -390.8  (82.89 anni/s)
+
+Velocita fuori dalle soste: mediana 17.29 anni/s, max 17.3 anni/s
+Soste: 72, 478 s (76% del giorno)
+
+AVVISI:
+  - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
+  - city_lock: camera riportata sulla citta' per 91 s
+  - hero: 7 inquadrature dedicate ai monumenti isolati

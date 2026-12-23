@@ -1085,6 +1085,8 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         from kit import view_gate as VG
         P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
+        HR = (R.get('orbit') or {}).get('hero')   # opt-in (Genova 23 dic): monumenti isolati (Lanterna, forti) che il city_lock toglieva dall'inquadratura
+        if HR: cam = sched['cam'] = hero_shots(sched, D, HR); warn(f'hero: {len(HR)} inquadrature dedicate ai monumenti isolati')
         ts_v, cov_v = VG.series(sched, P_)
         for a_, b_ in VG.runs(ts_v, cov_v): warn(f'citta\' assente {fmt_t(a_)}-{fmt_t(b_)}: GO vietato (kit/view_gate.py)')
 
@@ -1177,6 +1179,35 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         plt.tight_layout(); plt.savefig(os.path.join(regia_dir, 'regia.png')); plt.close(fig)
     except Exception as e:
         warn(f'grafico non fatto: {e}')
+    return out
+
+
+def hero_shots(sched, D, HR):
+    """regia.orbit.hero [{target, titles, d, h, sweep, blend, city:[x,y]}]: durante i cartelli/soste `titles` la camera sta oltre il monumento
+    (lato opposto alla citta'), a distanza d (carrellata 1,25d -> 0,85d) e quota h sopra di esso, girando di `sweep` gradi; lo sguardo sta a meta'
+    fra monumento e citta' (orizzonte e inclinazione), cosi' entrambi restano in campo. Il punto guardato e' portato alla quota della citta'
+    (stessa direzione), perche' view_gate proietta gli edifici sul piano del bersaglio."""
+    cam = sched['cam']; W = [(c['t_in'], c['t_out'], c['title']) for c in sched.get('cards', [])] + [(s[0], s[1], s[4]) for s in sched['soste']]
+    ss = lambda u: (lambda v: v * v * (3 - 2 * v))(min(1.0, max(0.0, u)))
+    out = [[k[0], list(k[1]), list(k[2])] + list(k[3:]) for k in cam]
+    for h in HR:
+        L = D.lmc(h['target']); wins = sorted((a, b) for a, b, n in W if n in h['titles'])
+        if L is None or not wins: raise SystemExit(f"regia.orbit.hero: bersaglio o titoli non trovati ({h['target']})")
+        a, b = wins[0][0], max(w[1] for w in wins); IN = float(h.get('blend', 4.0))
+        C = h.get('city', [-250.0, 150.0]); az = math.atan2(L['y'] - C[1], L['x'] - C[0])
+        zm = D.zdem(L['x'], L['y']) + L['h'] * 0.5; zc = D.zdem(*C) + 10.0; sw = math.radians(float(h.get('sweep', 40.0)))
+        for k in out:
+            u = ss((k[0] - (a - IN)) / IN) * (1.0 - ss((k[0] - b) / IN))
+            if u <= 0: continue
+            w = min(1.0, max(0.0, (k[0] - a) / max(b - a, 1e-9))); an = az - sw / 2 + sw * w; d = h['d'] * (1.25 - 0.4 * w)
+            p = [L['x'] + d * math.cos(an), L['y'] + d * math.sin(an), zm + h['h']]
+            dm = math.hypot(L['x'] - p[0], L['y'] - p[1]); dc = math.hypot(C[0] - p[0], C[1] - p[1])
+            hm = math.atan2(L['y'] - p[1], L['x'] - p[0]); hc = math.atan2(C[1] - p[1], C[0] - p[0])
+            yaw = hm + 0.5 * math.atan2(math.sin(hc - hm), math.cos(hc - hm))
+            pitch = 0.5 * (math.atan2(p[2] - zm, dm) + math.atan2(p[2] - zc, dc))   # sotto l'orizzonte
+            r = (p[2] - zc) / math.tan(pitch); tg = [p[0] + r * math.cos(yaw), p[1] + r * math.sin(yaw), zc]
+            k[1] = [round(q + (p_ - q) * u, 1) for q, p_ in zip(k[1], p)]
+            k[2] = [round(q + (t_ - q) * u, 1) for q, t_ in zip(k[2], tg)]
     return out
 
 

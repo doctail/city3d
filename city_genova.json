@@ -67,8 +67,8 @@
  "dur_min": 0.003,
  "merge_parts": true,
  "dem_band": 30.0,
- "bin": 6,
- "dbin": 16,
+ "bin": 10,
+ "dbin": 50,
  "rewind_hold": 4,
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
@@ -84,6 +84,7 @@
  "istat_dati": "https://www.istat.it/storage/cartografia/variabili-censuarie/dati-cpa_2011.zip",
  "dem_base": 2.0,
  "dem_exag": 1.2,
+ "ships": "cities/genova/traffic.json",
  "style": {
   "haze": [
    0.8,
@@ -196,20 +197,22 @@
    "#d6c8aa",
    "#cfc1a3"
   ],
-  "urban_dark": "#e3d7bf"
+  "urban_dark": "#e3d7bf",
+  "site_ground": "#a79f8f",
+  "water_spec": 0.15
  },
  "cover": {
   "cam": [
-   -525,
-   -3300,
-   1650,
-   0,
-   150,
+   -3666,
+   -10733,
+   5774,
+   -1829,
+   1339,
    0
   ],
   "lens": 35,
   "years": [
-   1100,
+   -500,
    2026
   ],
   "night_years": []
@@ -218,8 +221,8 @@
   [
    "A",
    1,
-   7200,
-   10
+   15840,
+   22
   ]
  ]
 }
