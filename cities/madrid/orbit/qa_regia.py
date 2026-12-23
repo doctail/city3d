@@ -20,8 +20,10 @@ def inview(t):
     if not len(pts): return 0
     z0 = camat(t)[1][2]; a, b = project(t, np.c_[pts, np.full(len(pts), z0)]); return int(((np.abs(a) < 1) & (np.abs(b) < 1)).sum())
 tt = float(sc.get('title_t', 10))
-back = [(a, b) for a, b in zip(Y, Y[1:]) if a[0] >= tt and b[1] < a[1] - 1e-6]
-print('anno indietro dopo il rewind:', len(back), back[:4])
+RC = (sc.get('end_plan') or {}).get('recap') or [DUR + 1, DUR + 1]   # recap finale: l'anno riparte e il punto di vista e' fisso, voluto
+in_rc = lambda t: RC[0] - 0.1 <= t <= RC[1] + 0.1
+back = [(a, b) for a, b in zip(Y, Y[1:]) if a[0] >= tt and not in_rc(a[0]) and b[1] < a[1] - 1e-6]
+print('anno indietro (fuori dal recap):', len(back), back[:4])
 ev = sorted([(c['t_in'], c['t_out'], c['title']) for c in sc['cards']] + [(s[0], s[1], s[4]) for s in sc['soste']]
             + [(v[0], v[1], k) for k, v in (sc.get('end_plan') or {}).items() if v])   # CTA e Sources sono schede dell'overlay
 gaps = []; cur = tt + 3
@@ -48,5 +50,5 @@ print('lm_year', [(round(a), round(b), n[:14]) for a, b, n, _, _ in sc['lm_year'
 Z = [(a, b) for a, b, _ in sc['zoom_t']]
 def near(t):   # edifici vivi entro un raggio (0,25 x distanza camera) dal punto guardato
     P, L = camat(t); y = yat(t); m = (Y0 <= y) & (D > y); return int((np.hypot(C[m, 0] - L[0], C[m, 1] - L[1]) < max(250.0, 0.25 * np.linalg.norm(P - L))).sum())
-vuoti = [(t, round(yat(t)), near(t)) for t in range(int(tt), int(DUR), 1) if not any(a <= t <= b for a, b in Z) and near(t) < 30]
+vuoti = [(t, round(yat(t)), near(t)) for t in range(int(tt), int(DUR), 1) if not any(a <= t <= b for a, b in Z) and not in_rc(t) and near(t) < 30]
 print('sguardo su terreno vuoto (fuori dagli zoom):', vuoti)

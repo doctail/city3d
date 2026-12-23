@@ -56,8 +56,10 @@ def story_first_checks(story, sc, first=5.0, gap=10.0, chapters=4, human=1 / 3):
 
 
 if __name__ == '__main__':
-    for slug in [a for a in sys.argv[1:] if not a.startswith('--')]:
-        sc = json.load(open(f'schedule_{slug}.json')); g, m = check(sc, hover_ok=2.0 if '--aware' in sys.argv else 0.0, path='--aware' in sys.argv)
+    argv = sys.argv[1:]; SF = None
+    if '--schedule' in argv: i = argv.index('--schedule'); SF = argv[i + 1]; argv = argv[:i] + argv[i + 2:]   # opt-in: lo schedule che va davvero sul pod (es. cities/<slug>/orbit/long/schedule_long.json)
+    for slug in [a for a in argv if not a.startswith('--')]:
+        sc = json.load(open(SF or f'schedule_{slug}.json')); g, m = check(sc, hover_ok=2.0 if '--aware' in sys.argv else 0.0, path='--aware' in sys.argv)
         from kit.geo import load_story
         st = load_story(slug)
         if (st.get('regia') or {}).get('preset') == 'story_first':

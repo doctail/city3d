@@ -1,0 +1,339 @@
+landmark,year,fp_m2,water_m2,pct,status
+Alcázar of Madrid,853.0,6103,0,0.0,PASS
+Alcázar of Madrid,853.94,6103,0,0.0,PASS
+Alcázar of Madrid,854.69,6103,0,0.0,PASS
+Alcázar of Madrid,855.45,6103,0,0.0,PASS
+Alcázar of Madrid,855.82,6317,0,0.0,PASS
+Alcázar of Madrid,856.2,6317,0,0.0,PASS
+Alcázar of Madrid,857.24,6317,0,0.0,PASS
+Alcázar of Madrid,857.71,6317,0,0.0,PASS
+Alcázar of Madrid,858.65,6317,0,0.0,PASS
+Alcázar of Madrid,859.31,6378,0,0.0,PASS
+Alcázar of Madrid,859.59,6382,0,0.0,PASS
+Alcázar of Madrid,860.72,6382,0,0.0,PASS
+Alcázar of Madrid,861.0,6382,0,0.0,PASS
+Alcázar of Madrid,900.0,6382,0,0.0,PASS
+Alcázar of Madrid,950.0,6382,0,0.0,PASS
+Alcázar of Madrid,1000.0,6382,0,0.0,PASS
+Alcázar of Madrid,1050.0,6382,0,0.0,PASS
+Alcázar of Madrid,1100.0,6382,0,0.0,PASS
+Alcázar of Madrid,1150.0,6382,0,0.0,PASS
+Alcázar of Madrid,1200.0,6382,0,0.0,PASS
+Alcázar of Madrid,1250.0,6382,0,0.0,PASS
+Alcázar of Madrid,1300.0,6382,0,0.0,PASS
+Alcázar of Madrid,1350.0,6382,0,0.0,PASS
+Alcázar of Madrid,1400.0,6382,0,0.0,PASS
+Alcázar of Madrid,1450.0,6382,0,0.0,PASS
+Alcázar of Madrid,1500.0,6382,0,0.0,PASS
+Alcázar of Madrid,1550.0,6382,0,0.0,PASS
+Alcázar of Madrid,1600.0,6382,0,0.0,PASS
+Alcázar of Madrid,1650.0,6382,0,0.0,PASS
+Alcázar of Madrid,1700.0,6382,0,0.0,PASS
+Alcázar of Madrid,1734.97,6382,0,0.0,PASS
+Alcázar of Madrid,1735.08,6382,0,0.0,PASS
+Alcázar of Madrid,1735.5,6382,0,0.0,PASS
+Alcázar of Madrid,1735.61,6378,0,0.0,PASS
+Alcázar of Madrid,1735.86,6317,0,0.0,PASS
+Alcázar of Madrid,1736.21,6317,0,0.0,PASS
+Alcázar of Madrid,1736.39,6317,0,0.0,PASS
+Alcázar of Madrid,1736.78,6317,0,0.0,PASS
+Alcázar of Madrid,1736.92,6317,0,0.0,PASS
+Alcázar of Madrid,1737.07,6103,0,0.0,PASS
+Alcázar of Madrid,1737.35,6103,0,0.0,PASS
+Alcázar of Madrid,1737.63,6103,0,0.0,PASS
+Alcázar of Madrid,1737.99,6103,0,0.0,PASS
+Royal Palace,1738.0,22497,0,0.0,PASS
+Royal Palace,1739.6,22497,0,0.0,PASS
+Royal Palace,1740.32,22497,0,0.0,PASS
+Royal Palace,1741.04,22497,0,0.0,PASS
+Royal Palace,1741.76,22497,0,0.0,PASS
+Royal Palace,1742.0,22806,0,0.0,PASS
+Royal Palace,1742.3,22901,0,0.0,PASS
+Royal Palace,1744.6,22901,0,0.0,PASS
+Royal Palace,1745.32,22901,0,0.0,PASS
+Royal Palace,1746.04,22901,0,0.0,PASS
+Royal Palace,1746.76,22901,0,0.0,PASS
+Royal Palace,1747.0,22901,0,0.0,PASS
+Royal Palace,1747.3,22901,0,0.0,PASS
+Royal Palace,1750.0,22901,0,0.0,PASS
+Royal Palace,1751.0,26137,0,0.0,PASS
+Royal Palace,1751.2,26137,0,0.0,PASS
+Royal Palace,1751.44,26137,0,0.0,PASS
+Royal Palace,1751.68,26137,0,0.0,PASS
+Royal Palace,1751.92,26137,0,0.0,PASS
+Royal Palace,1752.0,34751,0,0.0,PASS
+Royal Palace,1752.1,34751,0,0.0,PASS
+Royal Palace,1754.0,34751,0,0.0,PASS
+Royal Palace,1755.0,34751,0,0.0,PASS
+Royal Palace,1800.0,34751,0,0.0,PASS
+Royal Palace,1850.0,34751,0,0.0,PASS
+Royal Palace,1900.0,34751,0,0.0,PASS
+Royal Palace,1950.0,34751,0,0.0,PASS
+Royal Palace,2000.0,34751,0,0.0,PASS
+Royal Palace,2026.0,34751,0,0.0,PASS
+Museo del Prado,1785.0,11516,0,0.0,PASS
+Museo del Prado,1792.74,11516,0,0.0,PASS
+Museo del Prado,1796.62,11583,0,0.0,PASS
+Museo del Prado,1800.0,11583,0,0.0,PASS
+Museo del Prado,1808.23,11645,0,0.0,PASS
+Museo del Prado,1810.17,11916,0,0.0,PASS
+Museo del Prado,1812.11,11916,0,0.0,PASS
+Museo del Prado,1814.04,12235,0,0.0,PASS
+Museo del Prado,1815.98,12235,0,0.0,PASS
+Museo del Prado,1817.91,12236,0,0.0,PASS
+Museo del Prado,1819.85,12236,0,0.0,PASS
+Museo del Prado,1850.0,12236,0,0.0,PASS
+Museo del Prado,1900.0,12236,0,0.0,PASS
+Museo del Prado,1950.0,12236,0,0.0,PASS
+Museo del Prado,2000.0,12236,0,0.0,PASS
+Museo del Prado,2026.0,12236,0,0.0,PASS
+Almudena Cathedral,1883.26,8117,0,0.0,PASS
+Almudena Cathedral,1900.0,8117,0,0.0,PASS
+Almudena Cathedral,1950.0,8117,0,0.0,PASS
+Almudena Cathedral,1958.57,8117,0,0.0,PASS
+Almudena Cathedral,1959.79,8117,0,0.0,PASS
+Almudena Cathedral,1961.63,8117,0,0.0,PASS
+Almudena Cathedral,1965.91,8117,0,0.0,PASS
+Almudena Cathedral,1966.52,8117,0,0.0,PASS
+Almudena Cathedral,1967.13,8117,0,0.0,PASS
+Almudena Cathedral,1967.75,8117,0,0.0,PASS
+Almudena Cathedral,1967.93,8117,0,0.0,PASS
+Almudena Cathedral,1968.73,8117,0,0.0,PASS
+Almudena Cathedral,1969.52,8117,0,0.0,PASS
+Almudena Cathedral,1970.32,8117,0,0.0,PASS
+Almudena Cathedral,1971.11,8117,0,0.0,PASS
+Almudena Cathedral,1974.48,8117,0,0.0,PASS
+Almudena Cathedral,1975.34,8117,0,0.0,PASS
+Almudena Cathedral,1975.7,8117,0,0.0,PASS
+Almudena Cathedral,1976.93,8117,0,0.0,PASS
+Almudena Cathedral,1980.6,8117,0,0.0,PASS
+Almudena Cathedral,1981.58,8117,0,0.0,PASS
+Almudena Cathedral,1985.49,8117,0,0.0,PASS
+Almudena Cathedral,1986.72,8117,0,0.0,PASS
+Almudena Cathedral,1991.0,8117,0,0.0,PASS
+Almudena Cathedral,1993.45,8117,0,0.0,PASS
+Almudena Cathedral,2000.0,8117,0,0.0,PASS
+Almudena Cathedral,2026.0,8117,0,0.0,PASS
+Teatro Real,1818.31,7212,0,0.0,PASS
+Teatro Real,1823.5,7212,0,0.0,PASS
+Teatro Real,1823.81,7212,0,0.0,PASS
+Teatro Real,1824.58,7238,0,0.0,PASS
+Teatro Real,1835.41,7238,0,0.0,PASS
+Teatro Real,1836.96,7280,0,0.0,PASS
+Teatro Real,1837.73,7280,0,0.0,PASS
+Teatro Real,1837.88,7280,0,0.0,PASS
+Teatro Real,1838.73,7280,0,0.0,PASS
+Teatro Real,1839.74,7280,0,0.0,PASS
+Teatro Real,1840.75,7280,0,0.0,PASS
+Teatro Real,1841.75,7280,0,0.0,PASS
+Teatro Real,1842.37,7280,0,0.0,PASS
+Teatro Real,1843.14,7280,0,0.0,PASS
+Teatro Real,1850.0,7280,0,0.0,PASS
+Teatro Real,1850.88,7280,0,0.0,PASS
+Teatro Real,1900.0,7280,0,0.0,PASS
+Teatro Real,1950.0,7280,0,0.0,PASS
+Teatro Real,2000.0,7280,0,0.0,PASS
+Teatro Real,2026.0,7280,0,0.0,PASS
+Cibeles Palace,1907.0,13190,0,0.0,PASS
+Cibeles Palace,1907.94,13927,0,0.0,PASS
+Cibeles Palace,1908.95,13936,0,0.0,PASS
+Cibeles Palace,1909.11,13949,0,0.0,PASS
+Cibeles Palace,1909.28,13949,0,0.0,PASS
+Cibeles Palace,1909.45,13949,0,0.0,PASS
+Cibeles Palace,1909.62,13949,0,0.0,PASS
+Cibeles Palace,1909.78,13949,0,0.0,PASS
+Cibeles Palace,1910.37,13949,0,0.0,PASS
+Cibeles Palace,1911.62,13949,0,0.0,PASS
+Cibeles Palace,1911.82,13970,0,0.0,PASS
+Cibeles Palace,1912.79,13993,0,0.0,PASS
+Cibeles Palace,1912.99,13993,0,0.0,PASS
+Cibeles Palace,1913.79,14011,0,0.0,PASS
+Cibeles Palace,1913.99,14011,0,0.0,PASS
+Cibeles Palace,1914.13,14021,0,0.0,PASS
+Cibeles Palace,1914.33,14021,0,0.0,PASS
+Cibeles Palace,1914.68,14021,0,0.0,PASS
+Cibeles Palace,1914.81,14021,0,0.0,PASS
+Cibeles Palace,1915.13,14026,0,0.0,PASS
+Cibeles Palace,1915.31,14028,0,0.0,PASS
+Cibeles Palace,1915.38,14030,0,0.0,PASS
+Cibeles Palace,1915.52,14032,0,0.0,PASS
+Cibeles Palace,1915.63,14033,0,0.0,PASS
+Cibeles Palace,1915.72,14033,0,0.0,PASS
+Cibeles Palace,1915.88,14034,0,0.0,PASS
+Cibeles Palace,1915.93,14034,0,0.0,PASS
+Cibeles Palace,1916.06,14035,0,0.0,PASS
+Cibeles Palace,1916.13,14035,0,0.0,PASS
+Cibeles Palace,1916.34,14035,0,0.0,PASS
+Cibeles Palace,1916.38,14035,0,0.0,PASS
+Cibeles Palace,1916.54,14035,0,0.0,PASS
+Cibeles Palace,1916.63,14035,0,0.0,PASS
+Cibeles Palace,1916.75,14035,0,0.0,PASS
+Cibeles Palace,1916.88,14035,0,0.0,PASS
+Cibeles Palace,1917.64,14046,0,0.0,PASS
+Cibeles Palace,1917.84,14046,0,0.0,PASS
+Cibeles Palace,1919.2,14046,0,0.0,PASS
+Cibeles Palace,1950.0,14046,0,0.0,PASS
+Cibeles Palace,2000.0,14046,0,0.0,PASS
+Cibeles Palace,2026.0,14046,0,0.0,PASS
+Metropolis Building,1907.0,1786,0,0.0,PASS
+Metropolis Building,1907.61,1814,0,0.0,PASS
+Metropolis Building,1908.12,1872,0,0.0,PASS
+Metropolis Building,1908.23,1876,0,0.0,PASS
+Metropolis Building,1909.09,1876,0,0.0,PASS
+Metropolis Building,1909.16,1876,0,0.0,PASS
+Metropolis Building,1909.48,1891,0,0.0,PASS
+Metropolis Building,1909.63,1891,0,0.0,PASS
+Metropolis Building,1910.02,1891,0,0.0,PASS
+Metropolis Building,1910.1,1891,0,0.0,PASS
+Metropolis Building,1910.36,1891,0,0.0,PASS
+Metropolis Building,1910.66,1891,0,0.0,PASS
+Metropolis Building,1910.9,1891,0,0.0,PASS
+Metropolis Building,1911.06,1891,0,0.0,PASS
+Metropolis Building,1911.11,1891,0,0.0,PASS
+Metropolis Building,1911.42,1891,0,0.0,PASS
+Metropolis Building,1911.5,1891,0,0.0,PASS
+Metropolis Building,1950.0,1891,0,0.0,PASS
+Metropolis Building,2000.0,1891,0,0.0,PASS
+Metropolis Building,2026.0,1891,0,0.0,PASS
+Atocha Station,1850.5,3267,0,0.0,PASS
+Atocha Station,1850.73,3267,0,0.0,PASS
+Atocha Station,1851.11,3267,0,0.0,PASS
+Atocha Station,1892.49,3267,0,0.0,PASS
+Atocha Station,1892.55,3267,0,0.0,PASS
+Atocha Station,1892.59,3267,0,0.0,PASS
+Atocha Iron Shed,1891.0,3428,0,0.0,PASS
+Atocha Iron Shed,1891.25,3428,0,0.0,PASS
+Atocha Iron Shed,1891.38,3428,0,0.0,PASS
+Atocha Iron Shed,1891.51,3465,0,0.0,PASS
+Atocha Iron Shed,1891.57,3476,0,0.0,PASS
+Atocha Iron Shed,1891.63,3476,0,0.0,PASS
+Atocha Iron Shed,1891.7,4576,0,0.0,PASS
+Atocha Iron Shed,1891.76,4576,0,0.0,PASS
+Atocha Iron Shed,1891.89,16079,0,0.0,PASS
+Atocha Iron Shed,1891.91,16079,0,0.0,PASS
+Atocha Iron Shed,1891.95,16079,0,0.0,PASS
+Atocha Iron Shed,1891.97,16079,0,0.0,PASS
+Atocha Iron Shed,1892.0,16079,0,0.0,PASS
+Atocha Iron Shed,1900.0,16079,0,0.0,PASS
+Atocha Iron Shed,1950.0,16079,0,0.0,PASS
+Atocha Iron Shed,2000.0,16079,0,0.0,PASS
+Atocha Iron Shed,2026.0,16079,0,0.0,PASS
+Edificio España,1948.0,6072,0,0.0,PASS
+Edificio España,1948.81,6072,0,0.0,PASS
+Edificio España,1949.44,6072,0,0.0,PASS
+Edificio España,1950.0,6072,0,0.0,PASS
+Edificio España,1950.0,6072,0,0.0,PASS
+Edificio España,1950.08,6072,0,0.0,PASS
+Edificio España,1950.6,6072,0,0.0,PASS
+Edificio España,1951.04,6072,0,0.0,PASS
+Edificio España,1951.12,6072,0,0.0,PASS
+Edificio España,1951.63,6072,0,0.0,PASS
+Edificio España,1952.08,6072,0,0.0,PASS
+Edificio España,1952.15,6072,0,0.0,PASS
+Edificio España,1952.92,6072,0,0.0,PASS
+Edificio España,1953.0,6072,0,0.0,PASS
+Edificio España,1953.3,6072,0,0.0,PASS
+Edificio España,1953.38,6072,0,0.0,PASS
+Edificio España,1953.8,6072,0,0.0,PASS
+Edificio España,2000.0,6072,0,0.0,PASS
+Edificio España,2026.0,6072,0,0.0,PASS
+Torre de Madrid,1954.28,3248,0,0.0,PASS
+Torre de Madrid,1954.48,3248,0,0.0,PASS
+Torre de Madrid,1954.74,3334,0,0.0,PASS
+Torre de Madrid,1955.0,3334,0,0.0,PASS
+Torre de Madrid,1955.26,3334,0,0.0,PASS
+Torre de Madrid,1955.52,3334,0,0.0,PASS
+Torre de Madrid,1955.79,3334,0,0.0,PASS
+Torre de Madrid,1956.05,3334,0,0.0,PASS
+Torre de Madrid,1956.31,3334,0,0.0,PASS
+Torre de Madrid,1956.6,3334,0,0.0,PASS
+Torre de Madrid,1956.89,3334,0,0.0,PASS
+Torre de Madrid,1957.6,3334,0,0.0,PASS
+Torre de Madrid,1957.79,3334,0,0.0,PASS
+Torre de Madrid,2000.0,3334,0,0.0,PASS
+Torre de Madrid,2026.0,3334,0,0.0,PASS
+Cuatro Torres: Torre de Cristal,2004.29,3033,0,0.0,PASS
+Cuatro Torres: Torre de Cristal,2008.93,3033,0,0.0,PASS
+Cuatro Torres: Torre de Cristal,2026.0,3033,0,0.0,PASS
+Cuatro Torres: Torre Emperador,2004.19,2725,0,0.0,PASS
+Cuatro Torres: Torre Emperador,2007.22,2725,0,0.0,PASS
+Cuatro Torres: Torre Emperador,2026.0,2725,0,0.0,PASS
+Cuatro Torres: Torre Cepsa,2004.27,2923,0,0.0,PASS
+Cuatro Torres: Torre Cepsa,2008.5,2923,0,0.0,PASS
+Cuatro Torres: Torre Cepsa,2026.0,2923,0,0.0,PASS
+Cuatro Torres: Torre PwC,2004.35,2301,0,0.0,PASS
+Cuatro Torres: Torre PwC,2009.9,2301,0,0.0,PASS
+Cuatro Torres: Torre PwC,2026.0,2301,0,0.0,PASS
+Santiago Bernabéu Stadium,1945.45,15367,0,0.0,PASS
+Santiago Bernabéu Stadium,1945.5,15367,0,0.0,PASS
+Santiago Bernabéu Stadium,1945.85,15538,0,0.0,PASS
+Santiago Bernabéu Stadium,1945.88,15687,0,0.0,PASS
+Santiago Bernabéu Stadium,1945.91,15841,0,0.0,PASS
+Santiago Bernabéu Stadium,1945.94,16003,0,0.0,PASS
+Santiago Bernabéu Stadium,1945.98,17100,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.01,18029,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.04,18986,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.08,19977,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.11,21002,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.14,22058,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.18,23133,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.21,24216,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.24,25291,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.28,26346,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.31,27372,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.34,28363,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.37,29319,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.41,30246,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.44,31155,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.47,32057,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.51,32966,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.54,33894,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.57,34851,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.61,35843,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.64,36868,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.67,37924,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.7,38999,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.74,40081,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.77,41157,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.8,42212,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.84,43238,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.87,44203,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.9,45014,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.93,45792,0,0.0,PASS
+Santiago Bernabéu Stadium,1946.97,46546,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.0,47099,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.69,47124,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.7,47146,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.71,47169,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.72,47192,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.73,47217,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.73,47242,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.74,47269,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.75,47295,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.76,47322,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.77,47349,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.78,47374,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.79,47399,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.79,47423,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.8,47446,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.81,47468,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.82,47489,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.83,47511,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.83,47533,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.84,47556,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.85,47579,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.86,47604,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.87,47630,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.88,47656,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.88,47683,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.89,47710,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.9,47736,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.91,47762,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.92,47786,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.92,47810,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.93,47833,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.94,47855,0,0.0,PASS
+Santiago Bernabéu Stadium,1947.95,47873,0,0.0,PASS
+Santiago Bernabéu Stadium,1950.0,47873,0,0.0,PASS
+Santiago Bernabéu Stadium,2000.0,47873,0,0.0,PASS
+Santiago Bernabéu Stadium,2026.0,47873,0,0.0,PASS

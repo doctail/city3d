@@ -9,11 +9,22 @@
   "radius_m": 12000,
   "start_year": 860,
   "end_year": 2026,
-  "title": "EVOLUTION OF MADRID | 3D City Timelapse (860-NOW) | No AI",
+  "title": "How a Frontier Fort Became Spain's Capital | Madrid 860-2026 (3D, No AI)",
   "data_source": "custom",
   "data_dir": "data_madrid",
-  "style": {"smoke": "#8a837c", "smoke_alpha": 0.55},
-  "city_overrides": {"fire_follow_lm": {"Alcázar fire": "Alcázar of Madrid"}, "fire_soft": ["Alcázar fire"], "dem_edge_len": 30.0},
+  "style": {
+   "smoke": "#8a837c",
+   "smoke_alpha": 0.55
+  },
+  "city_overrides": {
+   "fire_follow_lm": {
+    "Alcázar fire": "Alcázar of Madrid"
+   },
+   "fire_soft": [
+    "Alcázar fire"
+   ],
+   "dem_edge_len": 30.0
+  },
   "style_preset": "mediterranean",
   "population": [
    [
@@ -468,7 +479,11 @@
   "data_reliable_note": "[Guessing] only 54 buildings are dated before 1850 (173 up to 1850) and 1,470 before 1900 in the cadastre extract, and the old video had the same early-years gap (historic-core fill missing). Before 1900 the city is the 'history.zones' reconstruction, not data; check the density report (QA c) before any GO."
  },
  "sources": {
-  "S50": {"url": "https://es.wikipedia.org/wiki/Cortes_de_Madrid_(1309)", "title": "Wikipedia ES, Cortes de Madrid (1309)", "quote": "celebradas en la ciudad de [[Madrid]] entre los meses de febrero y marzo de 1309, durante el reinado de [[Fernando IV de Castilla]]"},
+  "S50": {
+   "url": "https://es.wikipedia.org/wiki/Cortes_de_Madrid_(1309)",
+   "title": "Wikipedia ES, Cortes de Madrid (1309)",
+   "quote": "celebradas en la ciudad de [[Madrid]] entre los meses de febrero y marzo de 1309, durante el reinado de [[Fernando IV de Castilla]]"
+  },
   "S1": {
    "url": "https://en.wikipedia.org/wiki/History_of_Madrid",
    "title": "Wikipedia EN, History of Madrid",
@@ -713,6 +728,116 @@
    "url": "https://en.wikipedia.org/wiki/Madrid",
    "title": "Wikipedia EN, Madrid",
    "quote": "It had a population of over 3.4 million in the city proper in 2025"
+  },
+  "S51": {
+   "url": "https://en.wikipedia.org/wiki/Madrid",
+   "title": "Wikipedia EN, Madrid (geography, name)",
+   "quote": "Madrid lies on the central plateau at about 650 m, on the Manzanares; the Arabic name is linked to water streams, etymology disputed"
+  },
+  "S52": {
+   "url": "https://en.wikipedia.org/wiki/Virgin_of_Almudena",
+   "title": "Wikipedia EN, Virgin of Almudena (legend)",
+   "quote": "legend: in 1085 part of the wall collapsed and revealed the image with two lit candles"
+  },
+  "S53": {
+   "url": "https://www.thelocal.com/20220215/gatos-why-are-people-from-madrid-referred-to-as-cats-in-spain/",
+   "title": "The Local, why Madrileños are called cats",
+   "quote": "legend of a soldier who climbed the walls like a cat"
+  },
+  "S54": {
+   "url": "https://en.wikipedia.org/wiki/Isidore_the_Laborer",
+   "title": "Wikipedia EN, Isidore the Laborer",
+   "quote": "legend of angels ploughing; canonized 1622; feast 15 May"
+  },
+  "S55": {
+   "url": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Madrid",
+   "title": "Wikipedia EN, Coat of arms of Madrid",
+   "quote": "a bear appears on the town ensign around 1212-1222"
+  },
+  "S56": {
+   "url": "https://www.atlasobscura.com/places/la-casa-de-las-siete-chimeneas",
+   "title": "Atlas Obscura, House of Seven Chimneys",
+   "quote": "ghost legend of a woman in white on the roof"
+  },
+  "S57": {
+   "url": "https://en.wikipedia.org/wiki/Las_Meninas",
+   "title": "Wikipedia EN, Las Meninas",
+   "quote": "painted 1656 in the Alcázar; damaged in the 1734 fire"
+  },
+  "S58": {
+   "url": "https://en.wikipedia.org/wiki/Convent_of_the_Barefoot_Trinitarians",
+   "title": "Wikipedia EN, Convent of the Barefoot Trinitarians",
+   "quote": "Cervantes was buried here in 1616; remains identified in 2015"
+  },
+  "S59": {
+   "url": "https://www.guinnessworldrecords.com/world-records/76907-oldest-restaurant",
+   "title": "Guinness World Records, oldest restaurant",
+   "quote": "Sobrino de Botín, Calle de Cuchilleros, opened 1725"
+  },
+  "S60": {
+   "url": "https://en.wikipedia.org/wiki/El_Rastro",
+   "title": "Wikipedia EN, El Rastro",
+   "quote": "trail of blood from cattle taken to the tanneries"
+  },
+  "S61": {
+   "url": "https://www.ifema.es/visita-madrid/historia/de-madrid-al-cielo-origen",
+   "title": "IFEMA, De Madrid al cielo",
+   "quote": "verses by Quiñones de Benavente; popular under Charles III"
+  },
+  "S62": {
+   "url": "https://www.esmadrid.com/en/node/5720",
+   "title": "esMadrid, San Isidro",
+   "quote": "chulapos, chotis on the Pradera de San Isidro"
+  },
+  "S63": {
+   "url": "https://www.esmadrid.com/pt/pradera-goya",
+   "title": "esMadrid, La Pradera según Goya",
+   "quote": "1788 commission; La Pradera de San Isidro"
+  },
+  "S64": {
+   "url": "https://www.museodelprado.es/en/the-collection/art-work/the-3-of-may-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c",
+   "title": "Museo del Prado, The 3rd of May",
+   "quote": "painted 1814"
+  },
+  "S65": {
+   "url": "https://en.wikipedia.org/wiki/Chocolater%C3%ADa_San_Gin%C3%A9s",
+   "title": "Wikipedia EN, Chocolatería San Ginés",
+   "quote": "opened 1894"
+  },
+  "S66": {
+   "url": "https://en.wikipedia.org/wiki/Ratoncito_P%C3%A9rez",
+   "title": "Wikipedia EN, Ratoncito Pérez",
+   "quote": "1894 tale by Luis Coloma for Alfonso XIII; Calle del Arenal"
+  },
+  "S67": {
+   "url": "https://en.wikipedia.org/wiki/Twelve_Grapes",
+   "title": "Wikipedia EN, Twelve Grapes",
+   "quote": "practiced at Puerta del Sol from the 1890s, popularized 1909"
+  },
+  "S68": {
+   "url": "https://www.history.com/this-day-in-history/real-madrid-founded",
+   "title": "History.com, Real Madrid founded",
+   "quote": "Real Madrid founded in 1902"
+  },
+  "S69": {
+   "url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+   "title": "Wikipedia EN, Atlético Madrid",
+   "quote": "founded 26 April 1903 by Basque students"
+  },
+  "S70": {
+   "url": "https://en.wikipedia.org/wiki/Dolores_Ib%C3%A1rruri",
+   "title": "Wikipedia EN, Dolores Ibárruri",
+   "quote": "No pasarán, slogan of the defence of Madrid"
+  },
+  "S71": {
+   "url": "https://en.wikipedia.org/wiki/La_Movida_Madrile%C3%B1a",
+   "title": "Wikipedia EN, La Movida Madrileña",
+   "quote": "counterculture after Franco, centred on Malasaña"
+  },
+  "S72": {
+   "url": "https://www.barcelo.com/guia-turismo/en/spain/madrid/things-to-do/fuente-de-neptuno/",
+   "title": "Barcelo guide, Fountain of Neptune",
+   "quote": "Real Madrid fans celebrate at Cibeles, Atlético fans at Neptune"
   }
  },
  "history": {
@@ -749,7 +874,10 @@
       -3.71384
      ]
     ],
-    "born": [852, 860],
+    "born": [
+     852,
+     860
+    ],
     "seed": [
      40.41806,
      -3.71417
@@ -1074,7 +1202,10 @@
       -3.71384
      ]
     ],
-    "built": [853, 862],
+    "built": [
+     853,
+     862
+    ],
     "demolished": [
      1561,
      1620
@@ -1276,7 +1407,46 @@
    }
   ],
   "gutting": [
-   {"name": "Mayrit houses (reconstruction)", "ring": [[40.41594, -3.71556], [40.41725, -3.7155], [40.41771, -3.71467], [40.41766, -3.71337], [40.41698, -3.71284], [40.41616, -3.71296], [40.41585, -3.71384]], "from": 850, "until": 1738.0, "src": ["S3"], "conf": "low", "note": "[Guessing] houses of the Muslim town and later the old quarter beside the Alcazar, cleared for the new Royal Palace (1738). No present-day building stands here, so the lots are generated."},
+   {
+    "name": "Mayrit houses (reconstruction)",
+    "ring": [
+     [
+      40.41594,
+      -3.71556
+     ],
+     [
+      40.41725,
+      -3.7155
+     ],
+     [
+      40.41771,
+      -3.71467
+     ],
+     [
+      40.41766,
+      -3.71337
+     ],
+     [
+      40.41698,
+      -3.71284
+     ],
+     [
+      40.41616,
+      -3.71296
+     ],
+     [
+      40.41585,
+      -3.71384
+     ]
+    ],
+    "from": 850,
+    "until": 1738.0,
+    "src": [
+     "S3"
+    ],
+    "conf": "low",
+    "note": "[Guessing] houses of the Muslim town and later the old quarter beside the Alcazar, cleared for the new Royal Palace (1738). No present-day building stands here, so the lots are generated."
+   },
    {
     "name": "Gran Vía, section 1 (Alcalá to Red de San Luis)",
     "ring": [
@@ -1512,7 +1682,7 @@
      ]
     ],
     "y": 1734.98,
-    "y1": 1735.02,
+    "y1": 1736.9,
     "destroy": false,
     "flames": 50,
     "smoke": 10,
@@ -1592,14 +1762,271 @@
     1738.0
    ]
   },
-  {"name": "Royal Palace", "kind": "madrid_palace", "at": [40.41806, -3.71417], "footprint": "none", "params": {"l": 140, "w": 140, "wing_w": 32, "h": 30, "plaza_d": 85}, "phases": [{"y": 1738.0, "y1": 1755.0}], "label": true, "src": ["S11", "S12"], "conf": "medium", "note": "[Certain] built 1738-1755 on the site of the Alcazar (S11), square plan around a great square courtyard (S12). [Guessing] 140 x 140 m and 24 m are approximate; POSITION FLAGGED: no footprint within 40 m in buildings.json, so it is a preset at the Wikipedia coordinates, not on real data."},
-  {"name": "Museo del Prado", "kind": "madrid_prado", "at": [40.41382, -3.69222], "footprint": "auto", "params": {"h": 17}, "phases": [{"y": 1785.0, "y1": 1819.85}], "label": true, "src": ["S16"], "conf": "medium", "note": "[Certain] designed in 1785 by Juan de Villanueva, opened in November 1819 (S16). [Guessing] building start taken as the design year 1785; height 17 m, hip roof and colour are approximations; footprint from the cadastre (9,773 m2)."},
-  {"name": "Almudena Cathedral", "kind": "madrid_almudena", "at": [40.41569, -3.71436], "footprint": "none", "params": {"l": 104, "w": 62, "ang": -90, "nave_w": 28, "nave_h": 34, "aisle_h": 22, "facade_towers": 2, "tower_h": 52, "tower_top": "pyramid", "crossing": "dome", "c": "#eee8da", "roof_c": "#7b7f84", "dome_c": "#6e7377", "facade_proud": 0.7}, "phases": [{"y": 1883.26, "y1": 1911.0, "groups": ["found"]}, {"y": 1950.0, "y1": 1993.45, "groups": ["apse", "transept", "nave", "roof", "crossing", "facade", "towers", "spire"]}], "label": true, "src": ["S19", "S18"], "conf": "medium", "note": "[Certain] first stone 4 April 1883, crypt open in 1911, works practically abandoned until 1950, consecrated 15 June 1993 (S19); main facade faces the Royal Palace (S19). [Guessing] heights and the facade orientation (default axis, not verified in a render); footprint from the cadastre (8,303 m2)."},
-  {"name": "Teatro Real", "kind": "madrid_opera", "at": [40.41823, -3.71054], "footprint": "auto", "params": {"h": 22}, "phases": [{"y": 1818.31, "y1": 1850.88}], "label": true, "src": ["S37"], "conf": "medium", "note": "[Certain] groundbreaking 23 April 1818, opened 19 November 1850 (S37). [Guessing] height and roof are approximations; footprint from the cadastre (5,938 m2)."},
-  {"name": "Cibeles Palace", "kind": "madrid_cibeles", "at": [40.41877, -3.69183], "footprint": "auto", "params": {"h": 24}, "phases": [{"y": 1907.0, "y1": 1919.2}], "label": true, "src": ["S20"], "conf": "medium", "note": "[Certain] first stone 1907, opened 14 March 1919 (S20). [Guessing] heights and wing width; footprint from the cadastre (11,768 m2)."},
-  {"name": "Metropolis Building", "kind": "madrid_metropolis", "at": [40.41818, -3.69687], "footprint": "auto", "params": {}, "phases": [{"y": 1907.0, "y1": 1911.5}], "label": true, "src": ["S23"], "conf": "medium", "note": "[Certain] designed in 1907 and inaugurated in 1911 (S23). [Guessing] 1911.5 as the opening time within the year; height 30 m and the dome are approximations; footprint from the cadastre (1,273 m2)."},
-  {"name": "Atocha Station", "kind": "generic_footprint", "at": [40.40608, -3.6905], "footprint": "none", "params": {"l": 105, "w": 26, "ang": 28, "h": 8, "roof": "gable", "roof_h": 4, "c": "brick", "roof_c": "#7b7f84", "windows": true}, "phases": [{"y": 1850.5, "y1": 1851.11}], "label": true, "src": ["S24"], "conf": "low", "note": "[Certain] Madrid's first station opened 9 February 1851 (S24). [Guessing] a low, simple brick building with a gable roof; size and orientation approximate; replaced by the 1892 station.", "demolished": [1892.5, 1892.6]}, {"name": "Atocha Iron Shed", "kind": "station", "at": [40.40608, -3.6905], "footprint": "auto", "params": {"c": "brick", "shed_glass": "#8d9193", "shed_c": "iron", "shed_a": 0.3, "dome_c": "#6e7377", "roof_c": "#7b7f84"}, "phases": [{"y": 1891.0, "y1": 1892.0}], "label": false, "src": ["S24"], "conf": "low", "note": "[Certain] rebuilt after a fire and reopened in 1892 (S24). [Guessing] arched iron-and-glass shed and brick front as a generic station preset; 1891 start is a modelling choice; footprint from the cadastre."},
-  {"name": "Edificio España", "kind": "madrid_espana", "at": [40.42412, -3.71095], "footprint": "auto", "params": {}, "phases": [{"y": 1948.0, "y1": 1953.8}], "label": true, "src": ["S25"], "conf": "medium", "note": "[Certain] construction began 1948, opened in 1953 (S25). [Likely] height 117 m (Wikipedia infobox, not quoted in S25); setbacks default; the cadastre footprint (4,712 m2) sits ~85 m from the Wikipedia point."},
+  {
+   "name": "Royal Palace",
+   "kind": "madrid_palace",
+   "at": [
+    40.41806,
+    -3.71417
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 140,
+    "w": 140,
+    "wing_w": 32,
+    "h": 30,
+    "plaza_d": 85
+   },
+   "phases": [
+    {
+     "y": 1738.0,
+     "y1": 1755.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "S11",
+    "S12"
+   ],
+   "conf": "medium",
+   "note": "[Certain] built 1738-1755 on the site of the Alcazar (S11), square plan around a great square courtyard (S12). [Guessing] 140 x 140 m and 24 m are approximate; POSITION FLAGGED: no footprint within 40 m in buildings.json, so it is a preset at the Wikipedia coordinates, not on real data."
+  },
+  {
+   "name": "Museo del Prado",
+   "kind": "madrid_prado",
+   "at": [
+    40.41382,
+    -3.69222
+   ],
+   "footprint": "auto",
+   "params": {
+    "h": 17
+   },
+   "phases": [
+    {
+     "y": 1785.0,
+     "y1": 1819.85
+    }
+   ],
+   "label": true,
+   "src": [
+    "S16"
+   ],
+   "conf": "medium",
+   "note": "[Certain] designed in 1785 by Juan de Villanueva, opened in November 1819 (S16). [Guessing] building start taken as the design year 1785; height 17 m, hip roof and colour are approximations; footprint from the cadastre (9,773 m2)."
+  },
+  {
+   "name": "Almudena Cathedral",
+   "kind": "madrid_almudena",
+   "at": [
+    40.41569,
+    -3.71436
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 104,
+    "w": 62,
+    "ang": -90,
+    "nave_w": 28,
+    "nave_h": 34,
+    "aisle_h": 22,
+    "facade_towers": 2,
+    "tower_h": 52,
+    "tower_top": "pyramid",
+    "crossing": "dome",
+    "c": "#eee8da",
+    "roof_c": "#7b7f84",
+    "dome_c": "#6e7377",
+    "facade_proud": 0.7
+   },
+   "phases": [
+    {
+     "y": 1883.26,
+     "y1": 1911.0,
+     "groups": [
+      "found"
+     ]
+    },
+    {
+     "y": 1950.0,
+     "y1": 1993.45,
+     "groups": [
+      "apse",
+      "transept",
+      "nave",
+      "roof",
+      "crossing",
+      "facade",
+      "towers",
+      "spire"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S19",
+    "S18"
+   ],
+   "conf": "medium",
+   "note": "[Certain] first stone 4 April 1883, crypt open in 1911, works practically abandoned until 1950, consecrated 15 June 1993 (S19); main facade faces the Royal Palace (S19). [Guessing] heights and the facade orientation (default axis, not verified in a render); footprint from the cadastre (8,303 m2)."
+  },
+  {
+   "name": "Teatro Real",
+   "kind": "madrid_opera",
+   "at": [
+    40.41823,
+    -3.71054
+   ],
+   "footprint": "auto",
+   "params": {
+    "h": 22
+   },
+   "phases": [
+    {
+     "y": 1818.31,
+     "y1": 1850.88
+    }
+   ],
+   "label": true,
+   "src": [
+    "S37"
+   ],
+   "conf": "medium",
+   "note": "[Certain] groundbreaking 23 April 1818, opened 19 November 1850 (S37). [Guessing] height and roof are approximations; footprint from the cadastre (5,938 m2)."
+  },
+  {
+   "name": "Cibeles Palace",
+   "kind": "madrid_cibeles",
+   "at": [
+    40.41877,
+    -3.69183
+   ],
+   "footprint": "auto",
+   "params": {
+    "h": 24
+   },
+   "phases": [
+    {
+     "y": 1907.0,
+     "y1": 1919.2
+    }
+   ],
+   "label": true,
+   "src": [
+    "S20"
+   ],
+   "conf": "medium",
+   "note": "[Certain] first stone 1907, opened 14 March 1919 (S20). [Guessing] heights and wing width; footprint from the cadastre (11,768 m2)."
+  },
+  {
+   "name": "Metropolis Building",
+   "kind": "madrid_metropolis",
+   "at": [
+    40.41818,
+    -3.69687
+   ],
+   "footprint": "auto",
+   "params": {},
+   "phases": [
+    {
+     "y": 1907.0,
+     "y1": 1911.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "S23"
+   ],
+   "conf": "medium",
+   "note": "[Certain] designed in 1907 and inaugurated in 1911 (S23). [Guessing] 1911.5 as the opening time within the year; height 30 m and the dome are approximations; footprint from the cadastre (1,273 m2)."
+  },
+  {
+   "name": "Atocha Station",
+   "kind": "generic_footprint",
+   "at": [
+    40.40608,
+    -3.6905
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 105,
+    "w": 26,
+    "ang": 28,
+    "h": 8,
+    "roof": "gable",
+    "roof_h": 4,
+    "c": "brick",
+    "roof_c": "#7b7f84",
+    "windows": true
+   },
+   "phases": [
+    {
+     "y": 1850.5,
+     "y1": 1851.11
+    }
+   ],
+   "label": true,
+   "src": [
+    "S24"
+   ],
+   "conf": "low",
+   "note": "[Certain] Madrid's first station opened 9 February 1851 (S24). [Guessing] a low, simple brick building with a gable roof; size and orientation approximate; replaced by the 1892 station.",
+   "demolished": [
+    1892.5,
+    1892.6
+   ]
+  },
+  {
+   "name": "Atocha Iron Shed",
+   "kind": "station",
+   "at": [
+    40.40608,
+    -3.6905
+   ],
+   "footprint": "auto",
+   "params": {
+    "c": "brick",
+    "shed_glass": "#8d9193",
+    "shed_c": "iron",
+    "shed_a": 0.3,
+    "dome_c": "#6e7377",
+    "roof_c": "#7b7f84"
+   },
+   "phases": [
+    {
+     "y": 1891.0,
+     "y1": 1892.0
+    }
+   ],
+   "label": false,
+   "src": [
+    "S24"
+   ],
+   "conf": "low",
+   "note": "[Certain] rebuilt after a fire and reopened in 1892 (S24). [Guessing] arched iron-and-glass shed and brick front as a generic station preset; 1891 start is a modelling choice; footprint from the cadastre."
+  },
+  {
+   "name": "Edificio España",
+   "kind": "madrid_espana",
+   "at": [
+    40.42412,
+    -3.71095
+   ],
+   "footprint": "auto",
+   "params": {},
+   "phases": [
+    {
+     "y": 1948.0,
+     "y1": 1953.8
+    }
+   ],
+   "label": true,
+   "src": [
+    "S25"
+   ],
+   "conf": "medium",
+   "note": "[Certain] construction began 1948, opened in 1953 (S25). [Likely] height 117 m (Wikipedia infobox, not quoted in S25); setbacks default; the cadastre footprint (4,712 m2) sits ~85 m from the Wikipedia point."
+  },
   {
    "name": "Torre de Madrid",
    "kind": "deco_tower",
@@ -1608,7 +2035,29 @@
     -3.71238
    ],
    "footprint": "auto",
-   "params": {"h": 126, "podium_h": 20, "c": "white", "mast_h": 16, "tiers": [[18, 1, 1], [100, 0.62, 0.72], [126, 0.45, 0.55]]},
+   "params": {
+    "h": 126,
+    "podium_h": 20,
+    "c": "white",
+    "mast_h": 16,
+    "tiers": [
+     [
+      18,
+      1,
+      1
+     ],
+     [
+      100,
+      0.62,
+      0.72
+     ],
+     [
+      126,
+      0.45,
+      0.55
+     ]
+    ]
+   },
    "phases": [
     {
      "y": 1954.0,
@@ -1774,7 +2223,16 @@
    ],
    "conf": "low",
    "note": "[Certain] built 1582-1584 (S47). [Guessing] POSITION FLAGGED: line is centred on the water band of the DEM (about lon -3.7223), +-100 m; width and deck height are approximations.",
-   "line": [[40.413281, -3.723523], [40.413281, -3.722367]]
+   "line": [
+    [
+     40.413281,
+     -3.723523
+    ],
+    [
+     40.413281,
+     -3.722367
+    ]
+   ]
   },
   {
    "name": "Puente de Toledo",
@@ -1796,23 +2254,38 @@
    ],
    "conf": "low",
    "note": "[Certain] built 1719-1732 by Pedro de Ribera (S48). [Guessing] POSITION FLAGGED: line is centred on the DEM water band (about lon -3.7213), +-100 m.",
-   "line": [[40.398807, -3.71406], [40.398807, -3.712739]]
+   "line": [
+    [
+     40.398807,
+     -3.71406
+    ],
+    [
+     40.398807,
+     -3.712739
+    ]
+   ]
   }
  ],
  "qa": {
-  "accept": [{"check": "corridoi", "where": [40.40463, -3.67121, 200, 200], "reason": "single empty L-shaped lot in the outer Ensanche (Pacifico), 2.5 km from the centre and never a camera target: not a modern road through the old town"}]
+  "accept": [
+   {
+    "check": "corridoi",
+    "where": [
+     40.40463,
+     -3.67121,
+     200,
+     200
+    ],
+    "reason": "single empty L-shaped lot in the outer Ensanche (Pacifico), 2.5 km from the centre and never a camera target: not a modern road through the old town"
+   }
+  ]
  },
  "regia": {
   "camera": "drone",
   "music": "waking_monument",
-  "duration": "auto",
-  "max_duration": 660,
+  "duration": 660,
   "night": false,
   "pacing": "story",
-  "open": {
-   "year": 2026,
-   "rewind_to": 860
-  },
   "soste": [
    {
     "y0": 860.0,
@@ -2007,17 +2480,12 @@
    "drift_vmax": 8,
    "rho_max": 1400
   },
-  "lens": 32
+  "lens": 32,
+  "preset": "story_first"
  },
  "montaggio": {
   "channel": "TIMELAPSE CITIES",
   "style": "mattia",
-  "open": [
-   "MADRID TODAY",
-   "3,416,771 people",
-   "1,166 YEARS",
-   "Open data, reconstruction before 1900"
-  ],
   "title": [
    "MADRID",
    "860 TO NOW"
@@ -2029,15 +2497,72 @@
   "label_years": true,
   "events": [],
   "cards": [
-   {"y": 1309.0, "title": "The Cortes meet in Madrid", "lines": ["King Ferdinand IV gathers the Cortes of Castile in the town."], "hold_s": 6.0, "src": ["S50"], "conf": "medium"},
-   {"y": 1383.0, "title": "A foreign lord", "lines": ["John I of Castile grants the lordship of Madrid to Leo V, the exiled king of Armenia."], "hold_s": 5.0, "src": ["S1"], "conf": "high"},
-   {"y": 1584.0, "title": "Puente de Segovia", "lines": ["A stone bridge over the Manzanares, built between 1582 and 1584."], "hold_s": 5.0, "src": ["S47"], "conf": "high"},
-   {"y": 1732.0, "title": "Puente de Toledo", "lines": ["Pedro de Ribera's baroque bridge, built from 1719 to 1732."], "hold_s": 5.0, "src": ["S48"], "conf": "high"},
+   {
+    "y": 860.0,
+    "title": "A ridge above a small river",
+    "lines": [
+     "Madrid sits 650 m up on a high plateau, with mountains to the north."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S51"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1309.0,
+    "title": "The Cortes meet in Madrid",
+    "lines": [
+     "King Ferdinand IV gathers the Cortes of Castile in the town."
+    ],
+    "hold_s": 6.0,
+    "src": [
+     "S50"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1383.0,
+    "title": "A foreign lord",
+    "lines": [
+     "John I of Castile grants the lordship of Madrid to Leo V, the exiled king of Armenia."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S1"
+    ],
+    "conf": "high",
+    "kind": "people"
+   },
+   {
+    "y": 1584.0,
+    "title": "Puente de Segovia",
+    "lines": [
+     "A stone bridge over the Manzanares, built between 1582 and 1584."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S47"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1732.0,
+    "title": "Puente de Toledo",
+    "lines": [
+     "Pedro de Ribera's baroque bridge, built from 1719 to 1732."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S48"
+    ],
+    "conf": "high"
+   },
    {
     "y": 860.0,
     "title": "Mayrit rises on the ridge",
     "lines": [
-     "Emir Muhammad I of Córdoba orders a walled citadel above the Manzanares, sometime between 860 and 880."
+     "Around 860, Emir Muhammad I builds a walled citadel over the river."
     ],
     "hold_s": 6.0,
     "src": [
@@ -2058,19 +2583,6 @@
      "S1"
     ],
     "conf": "high"
-   },
-   {
-    "y": 1031.0,
-    "title": "The caliphate breaks apart",
-    "lines": [
-     "In 1031 it fractures into independent taifa kingdoms; Madrid lies within the Taifa of Toledo at its greatest extent."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S4",
-     "S5"
-    ],
-    "conf": "medium"
    },
    {
     "y": 1085.0,
@@ -2098,18 +2610,6 @@
     "conf": "high"
    },
    {
-    "y": 1202.0,
-    "title": "A wall still unfinished",
-    "lines": [
-     "The Fuero of 1202 still orders the council's fines spent on the wall until it is finished."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S7"
-    ],
-    "conf": "high"
-   },
-   {
     "y": 1438.0,
     "title": "A wall for the suburbs",
     "lines": [
@@ -2120,18 +2620,6 @@
      "S2"
     ],
     "conf": "medium"
-   },
-   {
-    "y": 1467.0,
-    "title": "A royal mint",
-    "lines": [
-     "The town strikes its own coins from 1467 to 1471."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S1"
-    ],
-    "conf": "high"
    },
    {
     "y": 1480.0,
@@ -2155,7 +2643,8 @@
     "src": [
      "S1"
     ],
-    "conf": "high"
+    "conf": "high",
+    "kind": "people"
    },
    {
     "y": 1561.0,
@@ -2166,18 +2655,6 @@
     "hold_s": 6.0,
     "src": [
      "S1"
-    ],
-    "conf": "high"
-   },
-   {
-    "y": 1566.0,
-    "title": "A wall for taxes and health",
-    "lines": [
-     "Philip II's wall of 1566 controls goods and guards against disease."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S2"
     ],
     "conf": "high"
    },
@@ -2314,7 +2791,8 @@
     "src": [
      "S1"
     ],
-    "conf": "high"
+    "conf": "high",
+    "kind": "tradition"
    },
    {
     "y": 1778.0,
@@ -2329,30 +2807,6 @@
     "conf": "high"
    },
    {
-    "y": 1785.0,
-    "title": "A building by Villanueva",
-    "lines": [
-     "Juan de Villanueva designs the building that will become the Prado."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S16"
-    ],
-    "conf": "high"
-   },
-   {
-    "y": 1790.0,
-    "title": "The Plaza Mayor burns again",
-    "lines": [
-     "A fire in 1790 destroys nearly a third of the square."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S13"
-    ],
-    "conf": "high"
-   },
-   {
     "y": 1808.34,
     "title": "The Second of May",
     "lines": [
@@ -2362,7 +2816,8 @@
     "src": [
      "S1"
     ],
-    "conf": "high"
+    "conf": "high",
+    "kind": "people"
    },
    {
     "y": 1812.62,
@@ -2385,18 +2840,6 @@
     "hold_s": 5.0,
     "src": [
      "S16"
-    ],
-    "conf": "high"
-   },
-   {
-    "y": 1835.5,
-    "title": "Convents are confiscated",
-    "lines": [
-     "Church property is seized in 1835-1836; convents are demolished and streets widened."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S1"
     ],
     "conf": "high"
    },
@@ -2472,18 +2915,6 @@
      "S1",
      "S9",
      "S17"
-    ],
-    "conf": "high"
-   },
-   {
-    "y": 1871.0,
-    "title": "The first trams",
-    "lines": [
-     "The Salamanca–Sol–Pozas line brings Madrid's first collective transport in 1871."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S1"
     ],
     "conf": "high"
    },
@@ -2573,18 +3004,6 @@
     "conf": "high"
    },
    {
-    "y": 1929.5,
-    "title": "The Gran Vía is complete",
-    "lines": [
-     "The last section is finished in 1929."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S21"
-    ],
-    "conf": "medium"
-   },
-   {
     "y": 1931.29,
     "title": "The Second Republic",
     "lines": [
@@ -2657,7 +3076,8 @@
     "src": [
      "S35"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "kind": "sport"
    },
    {
     "y": 1950.0,
@@ -2782,18 +3202,6 @@
     "conf": "high"
    },
    {
-    "y": 2007.22,
-    "title": "The towers rise",
-    "lines": [
-     "Torre Emperador tops out on 19 March 2007, at 230 m."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S30"
-    ],
-    "conf": "high"
-   },
-   {
     "y": 2008.93,
     "title": "Spain's tallest tower",
     "lines": [
@@ -2803,18 +3211,6 @@
     "src": [
      "S29",
      "S27"
-    ],
-    "conf": "high"
-   },
-   {
-    "y": 2009.49,
-    "title": "A hub under Sol",
-    "lines": [
-     "A commuter-rail interchange under the Puerta del Sol opens on 27 June 2009."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S15"
     ],
     "conf": "high"
    },
@@ -2842,11 +3238,323 @@
      "S49"
     ],
     "conf": "high"
+   },
+   {
+    "y": 929.5,
+    "title": "Named for water",
+    "lines": [
+     "The name Mayrit is usually linked to water channels, though scholars still argue."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S51"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1085.3,
+    "title": "The Virgin in the wall",
+    "lines": [
+     "Legend says the wall broke open and revealed a hidden statue, candles still lit."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S52"
+    ],
+    "conf": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 1086.0,
+    "title": "Why locals are 'cats'",
+    "lines": [
+     "Legend says a soldier climbed the wall like a cat. Madrileños are still called gatos."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S53"
+    ],
+    "conf": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 1130.0,
+    "title": "Isidore the farmer",
+    "lines": [
+     "Legend says angels ploughed his field while he prayed."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S54"
+    ],
+    "conf": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 1222.0,
+    "title": "A bear for a symbol",
+    "lines": [
+     "A bear already stands on the town's ensign; today it reaches for a strawberry tree."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S55"
+    ],
+    "conf": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 1577.0,
+    "title": "The woman on the roof",
+    "lines": [
+     "Legend says a ghost in white walks the roof of the House of Seven Chimneys."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S56"
+    ],
+    "conf": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 1616.0,
+    "title": "Where Cervantes rests",
+    "lines": [
+     "Don Quixote's author lies in a convent on today's Calle Lope de Vega; the grave was lost until 2015."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S58"
+    ],
+    "conf": "high",
+    "kind": "people"
+   },
+   {
+    "y": 1622.0,
+    "title": "A farmer becomes a saint",
+    "lines": [
+     "Isidore is canonized. Every May 15, Madrid still celebrates him."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S54"
+    ],
+    "conf": "high",
+    "kind": "tradition"
+   },
+   {
+    "y": 1656.0,
+    "title": "Las Meninas",
+    "lines": [
+     "In the old Alcázar, Velázquez paints Las Meninas."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S57"
+    ],
+    "conf": "high",
+    "kind": "people"
+   },
+   {
+    "y": 1725.0,
+    "title": "The oldest restaurant",
+    "lines": [
+     "Botín opens near the Plaza Mayor. Guinness calls it the oldest in the world."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S59"
+    ],
+    "conf": "high",
+    "kind": "food"
+   },
+   {
+    "y": 1735.0,
+    "title": "Saving a masterpiece",
+    "lines": [
+     "Las Meninas is rescued from the flames, damaged but alive."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S57"
+    ],
+    "conf": "high",
+    "kind": "people"
+   },
+   {
+    "y": 1740.0,
+    "title": "The trail of the Rastro",
+    "lines": [
+     "The flea market is said to be named for the blood trail to the tanneries."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S60"
+    ],
+    "conf": "medium",
+    "kind": "saying"
+   },
+   {
+    "y": 1770.0,
+    "title": "'From Madrid to heaven'",
+    "lines": [
+     "An old saying: from Madrid to heaven, with a little hole to look back."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S61"
+    ],
+    "conf": "medium",
+    "kind": "saying"
+   },
+   {
+    "y": 1788.0,
+    "title": "Goya paints a picnic",
+    "lines": [
+     "He sketches the San Isidro meadow, with the city across the river."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S63"
+    ],
+    "conf": "high",
+    "kind": "people"
+   },
+   {
+    "y": 1814.0,
+    "title": "The Third of May",
+    "lines": [
+     "Goya paints the men shot after the uprising of 1808."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S64"
+    ],
+    "conf": "high",
+    "kind": "people"
+   },
+   {
+    "y": 1890.0,
+    "title": "Chotis in the meadow",
+    "lines": [
+     "For San Isidro, chulapos in flat caps dance the chotis."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S62"
+    ],
+    "conf": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 1894.0,
+    "title": "Churros past midnight",
+    "lines": [
+     "San Ginés opens, steps from Sol, and still serves chocolate and churros."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S65"
+    ],
+    "conf": "medium",
+    "kind": "food"
+   },
+   {
+    "y": 1894.5,
+    "title": "A mouse with an address",
+    "lines": [
+     "A tale for the boy king puts the Spanish tooth mouse on Calle del Arenal."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S66"
+    ],
+    "conf": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 1896.0,
+    "title": "Twelve grapes at midnight",
+    "lines": [
+     "Crowds at Sol eat one grape for each chime of New Year. The habit goes national."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S67"
+    ],
+    "conf": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 1902.2,
+    "title": "Real Madrid is born",
+    "lines": [
+     "A young football club that will fill stadiums for a century."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S68"
+    ],
+    "conf": "high",
+    "kind": "sport"
+   },
+   {
+    "y": 1903.3,
+    "title": "And Atlético",
+    "lines": [
+     "Basque students in Madrid found the rival club."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S69"
+    ],
+    "conf": "high",
+    "kind": "sport"
+   },
+   {
+    "y": 1936.8,
+    "title": "'They shall not pass'",
+    "lines": [
+     "No pasarán becomes the cry of the besieged city."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S70"
+    ],
+    "conf": "high",
+    "kind": "saying"
+   },
+   {
+    "y": 1980.0,
+    "title": "La Movida",
+    "lines": [
+     "After the dictatorship, Malasaña stays up all night: music, film, freedom."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S71"
+    ],
+    "conf": "high",
+    "kind": "tradition"
+   },
+   {
+    "y": 1991.0,
+    "title": "Two fountains, two clubs",
+    "lines": [
+     "Real fans celebrate at Cibeles, Atlético fans at Neptune."
+    ],
+    "hold_s": 5.0,
+    "src": [
+     "S72"
+    ],
+    "conf": "medium",
+    "kind": "sport"
    }
   ],
   "chapters": [
    {
-    "y": 860,
+    "y": 929,
     "title": "The Emir's Fortress"
    },
    {

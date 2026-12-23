@@ -1231,6 +1231,8 @@ if ST.get('water_coat'):   # city.look.water_coat: riflesso del cielo in piu' su
 if ST.get('water_glint'):   # city.look.water_glint: rugosita' minima (base e coat) -> il sole speculare sull'acqua si allarga e perde il picco (niente macchia bianca); il riflesso del cielo resta; senza chiave nulla cambia
     _pb = nt.nodes['Principled BSDF']; _pb.inputs['Roughness'].default_value = max(float(ST['water_glint']), _pb.inputs['Roughness'].default_value)
     if ST.get('water_coat'): _pb.inputs['Coat Roughness'].default_value = max(float(ST['water_glint']), _pb.inputs['Coat Roughness'].default_value)
+if 'water_spec' in ST:   # city.style.water_spec: riflesso speculare dell'acqua (0.5 = Blender); basso = niente striscia bianca di sole sul fiume; senza chiave nulla cambia
+    nt.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = float(ST['water_spec'])
 if ST.get('water2'):   # due toni d'acqua a chiazze grandi (correnti, fondali): l'acqua non e' piu' una tinta piatta
     _wn = nt.nodes.new('ShaderNodeTexNoise'); _wn.inputs['Scale'].default_value = 0.0012; _wn.inputs['Detail'].default_value = 3; nt.links.new(tc.outputs['Object'], _wn.inputs['Vector'])
     _wr = nt.nodes.new('ShaderNodeValToRGB'); nt.links.new(_wn.outputs['Fac'], _wr.inputs[0])
@@ -1714,6 +1716,8 @@ YF = {f: year_at(f) for f in range(F0, F1 + 1)}; DF = {f: _dur(f) for f in range
 _LMY = sorted([(float(i_[0]), float(i_[1]), i_[2], float(i_[3]), float(i_[4])) for i_ in ((SCHED or {}).get('lm_year') or [])])
 def _lm_year(nm, f):
     t_ = (f - 1) / FPS; y_ = YF[f]; last = None; first_ = None
+    rc_ = ((SCHED or {}).get('end_plan') or {}).get('recap')
+    if rc_ and (SCHED or {}).get('lm_wait') and t_ >= rc_[0]: return y_   # opt-in (Madrid): nel recap e dopo, i monumenti rifanno gli anni con la citta' (prima a 860 c'erano gia' Palazzo e Almudena)
     for t0, t1, n_, a_, b_ in _LMY:
         if not nm.startswith(n_): continue
         if t0 <= t_ <= t1: return a_ + (b_ - a_) * (t_ - t0) / max(t1 - t0, 1e-6)
