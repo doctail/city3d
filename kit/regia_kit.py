@@ -1083,7 +1083,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     # citta' sempre in campo (preset story_first o regia.city_lock): dove la camera guarderebbe il vuoto torna sul nucleo abitato
     if R.get('preset') == 'story_first' or R.get('city_lock'):
         from kit import view_gate as VG
-        P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); cam = sched['cam']
+        P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
         ts_v, cov_v = VG.series(sched, P_)
         for a_, b_ in VG.runs(ts_v, cov_v): warn(f'citta\' assente {fmt_t(a_)}-{fmt_t(b_)}: GO vietato (kit/view_gate.py)')

@@ -16781,7 +16781,7 @@
  "regia": {
   "music": "waking_monument",
   "duration": 660,
-  "night": true,
+  "night": false,
   "open": {
    "year": 2026,
    "rewind_to": 1238,
@@ -17329,7 +17329,7 @@
     "y": 1356,
     "title": "A war, a bigger wall",
     "lines": [
-     "As the War of the Two Peters with Castile begins, Valencia raises a new wall around a city far larger than the Islamic one.",
+     "War with Castile: Valencia raises a new wall around a far larger city.",
      "Only Torres de Serrans and Torres de Quart will survive."
     ],
     "hold_s": 7,
@@ -17542,7 +17542,7 @@
     "y": 1607,
     "title": "Stone bridges over the Turia",
     "lines": [
-     "By 1607 stone bridges cross the river at Serrans, Mar, Real and Sant Josep, joining the older Trinitat."
+     "By 1607 stone bridges cross at Serrans, Mar, Real and Sant Josep."
     ],
     "hold_s": 5.5,
     "src": [
@@ -17578,7 +17578,7 @@
     "y": 1667,
     "title": "The Basilica and the Falles",
     "lines": [
-     "The Basilica of the Mare de Déu dels Desemparats, begun in 1652, stands on the east side of the old forum square.",
+     "Begun in 1652, the Basilica of the Desemparats stands on the old forum.",
      "Each March, during the Falles, falleros bring flowers to the Virgin here on the 17th and 18th."
     ],
     "hold_s": 6,
@@ -17705,7 +17705,7 @@
     "y": 1863,
     "title": "Sorolla, painter of light",
     "lines": [
-     "Born in this city in 1863 and orphaned at two, Joaquín Sorolla grows up to become the painter of Mediterranean light."
+     "Born here in 1863, orphaned at two, Sorolla paints Mediterranean light."
     ],
     "hold_s": 5.5,
     "src": [
@@ -17795,7 +17795,7 @@
     "y": 1898,
     "title": "La barraca",
     "lines": [
-     "Vicente Blasco Ibáñez, born in the city in 1867, puts the farmers of l'Horta into a novel that travels the world."
+     "Blasco Ibáñez puts l'Horta's farmers into a novel read worldwide."
     ],
     "hold_s": 5.5,
     "src": [
@@ -17978,7 +17978,7 @@
     "y": 1982,
     "title": "The Senyera becomes official",
     "lines": [
-     "After a long dispute over identity, the 1982 Statute of Autonomy makes the Senyera coronada, with a blue stripe at the hoist, the flag of the Valencian Community.",
+     "The 1982 Statute makes the crowned Senyera the Valencian flag.",
      "It was the city's own flag before it was the region's."
     ],
     "hold_s": 6.5,

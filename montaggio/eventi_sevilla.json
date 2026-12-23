@@ -1,8 +1,8 @@
 {
  "didascalie": [
   {
-   "t_in": 493.79,
-   "t_out": 498.39,
+   "t_in": 549.0,
+   "t_out": 553.6,
    "date": "1991",
    "title": "Expo 92",
    "line": "20 April – 12 October 1992",
@@ -11,59 +11,53 @@
  ],
  "soste": [
   {
-   "t_in": 9.8,
-   "t_out": 17.8,
-   "title": "Seville under Castile",
-   "sub": "1248"
-  },
-  {
-   "t_in": 96.21,
-   "t_out": 104.21,
+   "t_in": 100.66,
+   "t_out": 108.66,
    "title": "The Great Mosque gives way to the Cathedral",
    "sub": "1401"
   },
   {
-   "t_in": 124.51,
-   "t_out": 132.51,
+   "t_in": 141.16,
+   "t_out": 149.16,
    "title": "The Casa de Contratación opens the Americas trade",
    "sub": "1503"
   },
   {
-   "t_in": 152.32,
-   "t_out": 160.32,
+   "t_in": 175.17,
+   "t_out": 183.17,
    "title": "The Giralda gets its Renaissance belfry",
    "sub": "1558-1568"
   },
   {
-   "t_in": 345.41,
-   "t_out": 353.41,
+   "t_in": 413.72,
+   "t_out": 421.72,
    "title": "The walls come down",
    "sub": "from 1868"
   },
   {
-   "t_in": 383.19,
-   "t_out": 391.19,
+   "t_in": 443.83,
+   "t_out": 451.83,
    "title": "Plaza de España for the 1929 Expo",
    "sub": "1914-1929"
   },
   {
-   "t_in": 473.83,
-   "t_out": 482.83,
+   "t_in": 533.4,
+   "t_out": 542.4,
    "title": "The river is moved west: Corta de la Cartuja",
    "sub": "1975-1982"
   },
   {
-   "t_in": 506.49,
-   "t_out": 514.49,
+   "t_in": 557.26,
+   "t_out": 565.26,
    "title": "Expo 92",
    "sub": "20 April - 12 October 1992"
   },
   {
-   "t_in": 547.04,
-   "t_out": 555.04,
+   "t_in": 599.8,
+   "t_out": 607.8,
    "title": "Torre Sevilla, 180 m",
    "sub": "2015"
   }
  ],
- "subscribe_t": 204.8
+ "subscribe_t": 231.0
 }

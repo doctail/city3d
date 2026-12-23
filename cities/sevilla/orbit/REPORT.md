@@ -1,23 +1,21 @@
-# Siviglia Long, camera alta (Timelapse Cities): GO pod pronto, pod non lanciato
+# Siviglia Long, camera alta, regole story_first (23/12)
 
-**kit.view_gate OK** (giorno e notte), dopo il merge di origin/main. GO: `GO_POD_LONG.md` (commit 6c5880b).
+kit.view_gate OK, kit.regia_check story_first OK (con `--schedule`). GO: `GO_POD_LONG.md`, pod non lanciato.
 
 ## Cosa c'e'
-- 585 s, 14040 fotogrammi, notte da 570 s. Schedule: `long/schedule_long.json`, `_night`, `piano_step6.json`.
-- Rigenera: `export PYTHONPATH=.; /home/user/bl/bin/python cities/sevilla/orbit/make_orbit.py`.
-- Difetti corretti: piazza dell'Encarnacion libera (`qa/fix/water_fix.py`), alluvioni 1961/1963 visibili (sagome schematiche in `story.history.floods`), niente campi vuoti su Maestranza e Plaza de Espana, canale della Cartuja in campo, rewind con prima sosta a 9,8 s, notte piu' chiara.
-- Modelli Sketchfab (Giralda, Torre del Oro) con attribuzioni CC BY in metadata_sevilla.md.
-- Montaggio: years/eventi/labels/labs rifatti su questa regia; audio a playlist copre 585 s.
+- 660 s, 15.840 fotogrammi, parte dal 1248, niente notte, recap 20 s (627,5-647,5 s). 70 cartelli, 26 con kind umano. Schedule: `long/schedule_long.json`, `piano_step6.json`.
+- Titolo: "Seville: The City That Moved Its River (1248-2026)" (ES in metadata_sevilla.md).
+- Fatti nuovi: S70-S97 in `cities/sevilla/story.json` (citazioni controllate sul testo Wikipedia EN/ES). Leggende e tradizioni dette come tali.
+- Tetti: opt-in `style.roof_mix` (terrazze piane, tono per isolato, cortili), muri piu' bianchi. Confronto: `qa/tetti_prima_dopo.jpg`. Senza la chiave le altre citta' sono invariate.
+- Opt-in `lm_recap` nello schedule: nel recap i monumenti rinascono con la citta'.
+- Rigenera: `export PYTHONPATH=.; python cities/sevilla/orbit/make_orbit.py`.
 
-## QA
-- `qa/schedule_check.py`: nessun tratto >10 s senza scheda/sosta/zoom, anno mai indietro.
-- `kit.regia_check` (soglie per story_first): sulla schedule orbit camera lenta in 7 tratti; sullo schedule drone in radice tempo morto 453-498 s e camera ferma in 6 tratti.
-- Case dentro monumenti e corpi grandi: 0 (`qa/fix/overlap_fix.py ... --check`).
-- Edifici sull'acqua: 0 per ogni anno (`qa/water_count.py`, anche da clone pulito).
-- Fogli `qa/sheet_00..18.jpg` (ogni 2,5 s) rifatti su clone pulito; `sheet_night.jpg`; foglio proprietario `qa/proprietario.jpg`.
+## Controlli
+- regia_check senza `--schedule` legge `schedule_sevilla.json` (drone, obsoleto) e resta rosso.
+- Sullo schedule del pod, soglie vecchie di regia_check: "camera ferma" in 7 tratti (il giro e' lento); `qa/schedule_check.py`: 0.
+- Edifici sull'acqua 0 per anno, overlap_fix --check 0 (dati preparati come sul pod).
+- Fogli `qa/sheet_00..21.jpg` ogni 2,5 s (480x270, senza overlay), foglio `qa/proprietario.jpg`.
 
 ## Aperto
-- Tempo pod non misurato (stima 2,5 h, alta 4,7 h se PAR=3 non aiuta).
-- Overlay completo, LIGHT e gate `kit/qa_light.py`: dopo il render.
-- Commit di render solo sul branch, non su main.
-- es.hispanopedia.com non raggiungibile dalla rete della sessione: dato dei 552 ha letto solo da estratti di ricerca.
+- Tempo pod non misurato. Overlay, LIGHT e `kit/qa_light.py` dopo il render.
+- Commit di render solo sul branch.

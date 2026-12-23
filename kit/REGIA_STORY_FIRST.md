@@ -18,7 +18,7 @@ Gate: `python -m kit.regia_check <slug>` (ROSSO = niente GO):
 3. nessun vuoto > 10 s fra cartelli/soste;
 4. almeno 4 capitoli (il primo non sul primo cartello);
 5. almeno **un terzo** dei cartelli con `"kind"` = `people | food | legend | sport | saying | tradition`;
-6. recap finale.
+6. recap finale (20 s, anni da `start_year` a oggi, camera ferma sul nucleo di partenza; il gate lo controlla).
 
 ## Dati
 Se il gate dice "esistono solo N edifici", mancano i predecessori in `story.history.zones`: all'anno di partenza deve esserci un abitato (almeno ~100 edifici).

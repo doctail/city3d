@@ -4,7 +4,7 @@
 import json, math, runpy, sys
 import numpy as np
 from kit import regia_kit as RK
-s = json.load(open('cities/sevilla/orbit/long/schedule_long.json')); T = s['night_t']; Y = np.array(s['years'])
+s = json.load(open('cities/sevilla/orbit/long/schedule_long.json')); T = s['end_plan']['recap'][0]; Y = np.array(s['years'])
 yr = lambda t: float(np.interp(t, Y[:, 0], Y[:, 1]))
 C = s['cam']; ct = np.array([c[0] for c in C]); pos = np.array([c[1] for c in C]); tg = np.array([c[2] for c in C])
 g = np.arange(0, T, 0.25); G = np.stack([np.interp(g, ct, tg[:, i]) for i in range(3)], 1); P = np.stack([np.interp(g, ct, pos[:, i]) for i in range(3)], 1)

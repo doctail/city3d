@@ -1,37 +1,39 @@
-# Siviglia: metadati YouTube (Timelapse Cities, orbita alta, 585 s)
+# Siviglia: metadati YouTube (Timelapse Cities, orbita alta, 11:00)
 
 ## Titolo
-**EVOLUTION OF SEVILLE | 3D City Timelapse (1248–NOW) | No AI**
+**Seville: The City That Moved Its River (1248–2026)**
 
 ## Descrizione
-Watch Seville grow from the city Ferdinand III conquered in 1248 to today. 58,675 buildings from Spain's land registry (Catastro), plus the city that is gone: the walls, the mosque, the port of the Indies, the river that was moved.
+In 1248 Seville was a walled city joined to Triana by a bridge of boats. Watch it grow for 778 years, with the people and legends behind it: the admiral who broke the bridge, the skull over a door, Don Juan, Carmen, the April Fair, and the river that was moved. 58,675 buildings from Spain's land registry (Catastro), plus the city that is gone.
 
-No narration. Just the city.
+No narration. Just the city and its stories.
 
-0:00 Seville today
-0:10 1248 — Castile takes the city
-1:02 1356 — Earthquake at the Giralda
-1:36 1402 — The mosque gives way to the cathedral
-2:05 1503 — Gateway to the Americas
-2:32 1558 — The Giralda's Renaissance belfry
-3:00 1600 — Golden Age Seville
-3:17 1649 — The Great Plague
-3:43 1717 — Trade moves to Cádiz
-4:05 1760 — Torre del Oro and the Maestranza
-4:30 1810 — French occupation
-5:07 1845 — Isabel II Bridge
-5:37 1868 — The walls come down
-6:23 1914 — Plaza de España
-6:38 1927 — The river will move
-7:11 1950 — Chapina is plugged
-7:26 1961 — Floods
-7:53 1975 — The river moves west
-8:13 1991 — Santa Justa and high-speed rail
-8:26 1992 — Expo 92
-8:58 2011 — Metropol Parasol and Torre Sevilla
-9:30 Seville at night
+0:00 1248 — A walled city on the Guadalquivir
+0:34 1283 — The NO8DO legend
+1:09 1356 — Earthquake
+1:35 1402 — "They will think we are mad"
+2:02 1478 — Inquisition and the Susona legend
+2:29 1503 — Gateway to the Americas
+3:03 1558 — A new top for the Giralda
+3:23 1595 — La Macarena, Cervantes and Velázquez
+4:06 1649 — The Great Plague
+4:37 1717 — Trade moves to Cádiz
+4:55 1755 — The two potters who held the tower
+5:40 1810 — French occupation
+6:14 1845 — Carmen and the April Fair
+6:45 1868 — The walls come down
+7:04 1890 — Football and beer
+7:44 1927 — The river will move
+8:01 1935 — "Long live Betis, even when they lose!"
+8:15 1950 — The river is cut off
+8:30 1961 — Floods
+9:03 1989 — The road to Expo 92
+9:51 2011 — Las Setas and Torre Sevilla
+10:27 778 years from one spot
 
 Which city should grow next? Tell me in the comments.
+
+Facts from Wikipedia (EN/ES). Legends and traditions are labelled as such on screen.
 
 Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Water, bridges and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses from 1842; earlier figures are historical estimates. Buildings before about 1850, the city walls, the river courses before the 1948-1982 works, the landmarks and the outlines of the 1961 and 1963 floods are illustrative reconstructions, not surveyed footprints.
 Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
@@ -46,12 +48,12 @@ Rendered in Blender.
 Which city should grow next? / ¿Qué ciudad construimos después?
 
 ## Tag
-evolution of seville, seville history, history of seville, sevilla history, seville timelapse, seville 3d, seville expo 92, seville giralda, seville walls, city evolution 3d, 3d city evolution, city evolution timelapse, city evolution, historical reconstruction, spain history, andalusia, 3d timelapse, timelapse cities
+seville city that moved its river, sevilla historia, seville legends, seville history, history of seville, sevilla history, seville timelapse, seville 3d, seville expo 92, seville giralda, seville walls, city evolution 3d, 3d city evolution, city evolution timelapse, city evolution, historical reconstruction, spain history, andalusia, 3d timelapse, timelapse cities
 
 ## Impostazioni
 - Categoria: Education. Lingua: inglese. Contenuto alterato/sintetico: NO. Schermata finale: ultimi 20 s.
 - Attribuzioni (Catastro, OpenStreetMap ODbL, Copernicus, modelli CC BY, musica): nella descrizione, non toglierle.
-- Capitoli calcolati sullo schedule (`cities/sevilla/orbit/long/schedule_long.json`): da ricontrollare su years.json del pod.
+- Capitoli calcolati su `cities/sevilla/orbit/long/schedule_long.json`: da ricontrollare su years.json del pod.
 - Short, copertine, Reddit e nota stampa: da rifare sul nuovo video (i vecchi sono di Year Built).
 
 ## Audio e montaggio
@@ -60,196 +62,37 @@ evolution of seville, seville history, history of seville, sevilla history, sevi
 ## Traduzioni (titolo e descrizione)
 
 ## Spagnolo
-EVOLUCIÓN DE SEVILLA | Timelapse 3D de la ciudad (1248–HOY) | Sin IA
+**Sevilla, la ciudad que movió su río (1248–2026)**
 
-La evolución de Sevilla desde la ciudad que conquistó Fernando III en 1248 hasta hoy. 58.675 edificios del Catastro y la ciudad que ya no existe: las murallas, la mezquita, el puerto de Indias, el río desviado.
+En 1248 Sevilla era una ciudad amurallada unida a Triana por un puente de barcas. Mírala crecer durante 778 años, con su gente y sus leyendas: el almirante que rompió el puente, la calavera sobre una puerta, Don Juan, Carmen, la Feria de Abril y el río que se movió. 58.675 edificios del Catastro y la ciudad que ya no existe.
 
-Sin narración. Solo la ciudad.
+Sin narración. Solo la ciudad y sus historias.
 
-0:00 Sevilla hoy
-0:10 1248 — Castilla toma la ciudad
-1:02 1356 — Terremoto en la Giralda
-1:36 1402 — La mezquita deja paso a la catedral
-2:05 1503 — Puerta de América
-2:32 1558 — El campanario renacentista de la Giralda
-3:00 1600 — El Siglo de Oro
-3:17 1649 — La gran peste
-3:43 1717 — El comercio se va a Cádiz
-4:05 1760 — La Torre del Oro y la Maestranza
-4:30 1810 — Ocupación francesa
-5:07 1845 — Puente de Isabel II
-5:37 1868 — Caen las murallas
-6:23 1914 — Plaza de España
-6:38 1927 — El río se moverá
-7:11 1950 — El tapón de Chapina
-7:26 1961 — Las riadas
-7:53 1975 — El río se desvía al oeste
-8:13 1991 — Santa Justa y la alta velocidad
-8:26 1992 — Expo 92
-8:58 2011 — Las Setas y la Torre Sevilla
-9:30 Sevilla de noche
+0:00 1248: una ciudad amurallada junto al Guadalquivir
+0:34 1283: la leyenda del NO8DO
+1:09 1356: el terremoto
+1:35 1402: «nos tengan por locos»
+2:02 1478: la Inquisición y la leyenda de Susona
+2:29 1503: la puerta de América
+3:03 1558: el nuevo remate de la Giralda
+3:23 1595: la Macarena, Cervantes y Velázquez
+4:06 1649: la gran peste
+4:37 1717: el comercio se va a Cádiz
+4:55 1755: las dos alfareras que sostienen la torre
+5:40 1810: la ocupación francesa
+6:14 1845: Carmen y la Feria de Abril
+6:45 1868: caen las murallas
+7:04 1890: fútbol y cerveza
+7:44 1927: el plan para mover el río
+8:01 1935: ¡Viva el Betis manque pierda!
+8:15 1950: el tapón de Chapina
+8:30 1961: las riadas
+9:03 1989: camino de la Expo 92
+9:51 2011: las Setas y Torre Sevilla
+10:27 778 años desde un solo punto
 
-¿Qué ciudad construimos después? Dínoslo en los comentarios.
+¿Qué ciudad construimos después? Dímelo en los comentarios.
 
-Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Water, bridges and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses from 1842; earlier figures are historical estimates. Buildings before about 1850, the city walls, the river courses before the 1948-1982 works, the landmarks and the outlines of the 1961 and 1963 floods are illustrative reconstructions, not surveyed footprints.
-Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
-3D models (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
-- "Giralda model" by tesshs11 (https://sketchfab.com/3d-models/none-45073f5b6b5a426790c80a5d418eab9c) — modified (cut above 50.5 m, rescaled, recolored).
-- "The Gold Tower of Seville - Torre del Oro" by davsersan (https://sketchfab.com/3d-models/none-c1b24b71036f414881d033f8b5cd4a9d) — modified (rescaled, recolored).
-Rendered in Blender.
+Datos: Wikipedia (EN/ES); las leyendas y tradiciones se indican como tales. Dirección General del Catastro, © colaboradores de OpenStreetMap (ODbL), Copernicus DEM. Música: "Waking to Reality" (Unicorn Heads), "Monument" (TrackTribe). Modelos 3D CC BY 4.0: ver la descripción en inglés.
 
-## Portoghese (Brasile)
-EVOLUÇÃO DE SEVILHA | Timelapse 3D da cidade (1248–HOJE) | Sem IA
-
-A evolução de Sevilha desde a cidade conquistada por Fernando III em 1248 até hoje. 58.675 prédios do cadastro espanhol (Catastro) e a cidade que já não existe: as muralhas, a mesquita, o porto das Índias, o rio desviado.
-
-Sem narração. Só a cidade.
-
-0:00 Sevilha hoje
-0:10 1248 — Castela toma a cidade
-1:02 1356 — Terremoto na Giralda
-1:36 1402 — A mesquita dá lugar à catedral
-2:05 1503 — Porta das Américas
-2:32 1558 — O campanário renascentista da Giralda
-3:00 1600 — O Século de Ouro
-3:17 1649 — A grande peste
-3:43 1717 — O comércio vai para Cádis
-4:05 1760 — Torre del Oro e Maestranza
-4:30 1810 — Ocupação francesa
-5:07 1845 — Ponte de Isabel II
-5:37 1868 — As muralhas caem
-6:23 1914 — Plaza de España
-6:38 1927 — O rio vai mudar
-7:11 1950 — Chapina é fechada
-7:26 1961 — Enchentes
-7:53 1975 — O rio é desviado para o oeste
-8:13 1991 — Santa Justa e o trem de alta velocidade
-8:26 1992 — Expo 92
-8:58 2011 — Metropol Parasol e Torre Sevilla
-9:30 Sevilha à noite
-
-Qual cidade construímos depois? Conta pra gente nos comentários.
-
-Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Water, bridges and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses from 1842; earlier figures are historical estimates. Buildings before about 1850, the city walls, the river courses before the 1948-1982 works, the landmarks and the outlines of the 1961 and 1963 floods are illustrative reconstructions, not surveyed footprints.
-Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
-3D models (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
-- "Giralda model" by tesshs11 (https://sketchfab.com/3d-models/none-45073f5b6b5a426790c80a5d418eab9c) — modified (cut above 50.5 m, rescaled, recolored).
-- "The Gold Tower of Seville - Torre del Oro" by davsersan (https://sketchfab.com/3d-models/none-c1b24b71036f414881d033f8b5cd4a9d) — modified (rescaled, recolored).
-Rendered in Blender.
-
-## Tedesco
-ENTWICKLUNG VON SEVILLA | 3D-Zeitraffer der Stadt (1248–HEUTE) | Ohne KI
-
-Sevilla von der Stadt, die Ferdinand III. 1248 eroberte, bis heute. 58.675 Gebäude aus dem spanischen Kataster (Catastro) und die verschwundene Stadt: die Mauern, die Moschee, der Indienhafen, der verlegte Fluss.
-
-Keine Erzählstimme. Nur die Stadt.
-
-0:00 Sevilla heute
-0:10 1248 — Kastilien erobert die Stadt
-1:02 1356 — Erdbeben an der Giralda
-1:36 1402 — Die Moschee weicht der Kathedrale
-2:05 1503 — Tor nach Amerika
-2:32 1558 — Der Renaissance-Glockenturm der Giralda
-3:00 1600 — Das Goldene Zeitalter
-3:17 1649 — Die große Pest
-3:43 1717 — Der Handel zieht nach Cádiz
-4:05 1760 — Torre del Oro und Maestranza
-4:30 1810 — Französische Besatzung
-5:07 1845 — Isabel-II-Brücke
-5:37 1868 — Die Mauern fallen
-6:23 1914 — Plaza de España
-6:38 1927 — Der Fluss soll verlegt werden
-7:11 1950 — Chapina wird verschlossen
-7:26 1961 — Hochwasser
-7:53 1975 — Der Fluss wird nach Westen verlegt
-8:13 1991 — Santa Justa und der Hochgeschwindigkeitszug
-8:26 1992 — Expo 92
-8:58 2011 — Metropol Parasol und Torre Sevilla
-9:30 Sevilla bei Nacht
-
-Welche Stadt sollen wir als Nächstes bauen? Schreib es in die Kommentare.
-
-Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Water, bridges and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses from 1842; earlier figures are historical estimates. Buildings before about 1850, the city walls, the river courses before the 1948-1982 works, the landmarks and the outlines of the 1961 and 1963 floods are illustrative reconstructions, not surveyed footprints.
-Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
-3D models (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
-- "Giralda model" by tesshs11 (https://sketchfab.com/3d-models/none-45073f5b6b5a426790c80a5d418eab9c) — modified (cut above 50.5 m, rescaled, recolored).
-- "The Gold Tower of Seville - Torre del Oro" by davsersan (https://sketchfab.com/3d-models/none-c1b24b71036f414881d033f8b5cd4a9d) — modified (rescaled, recolored).
-Rendered in Blender.
-
-## Francese
-ÉVOLUTION DE SÉVILLE | Timelapse 3D de la ville (1248–AUJOURD'HUI) | Sans IA
-
-Séville, de la ville conquise par Ferdinand III en 1248 à aujourd'hui. 58 675 bâtiments du cadastre espagnol (Catastro) et la ville disparue : les remparts, la mosquée, le port des Indes, le fleuve détourné.
-
-Pas de narration. Juste la ville.
-
-0:00 Séville aujourd'hui
-0:10 1248 — La Castille prend la ville
-1:02 1356 — Séisme à la Giralda
-1:36 1402 — La mosquée cède la place à la cathédrale
-2:05 1503 — La porte des Amériques
-2:32 1558 — Le clocher Renaissance de la Giralda
-3:00 1600 — Le Siècle d'or
-3:17 1649 — La grande peste
-3:43 1717 — Le commerce part à Cadix
-4:05 1760 — La Torre del Oro et la Maestranza
-4:30 1810 — Occupation française
-5:07 1845 — Pont d'Isabelle II
-5:37 1868 — Les remparts tombent
-6:23 1914 — Plaza de España
-6:38 1927 — Le fleuve sera déplacé
-7:11 1950 — Chapina est fermée
-7:26 1961 — Les inondations
-7:53 1975 — Le fleuve est détourné vers l'ouest
-8:13 1991 — Santa Justa et la grande vitesse
-8:26 1992 — Expo 92
-8:58 2011 — Metropol Parasol et Torre Sevilla
-9:30 Séville la nuit
-
-Quelle ville construire ensuite ? Dites-le en commentaire.
-
-Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Water, bridges and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses from 1842; earlier figures are historical estimates. Buildings before about 1850, the city walls, the river courses before the 1948-1982 works, the landmarks and the outlines of the 1961 and 1963 floods are illustrative reconstructions, not surveyed footprints.
-Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
-3D models (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
-- "Giralda model" by tesshs11 (https://sketchfab.com/3d-models/none-45073f5b6b5a426790c80a5d418eab9c) — modified (cut above 50.5 m, rescaled, recolored).
-- "The Gold Tower of Seville - Torre del Oro" by davsersan (https://sketchfab.com/3d-models/none-c1b24b71036f414881d033f8b5cd4a9d) — modified (rescaled, recolored).
-Rendered in Blender.
-
-## Italiano
-EVOLUZIONE DI SIVIGLIA | Timelapse 3D della città (1248–OGGI) | Senza IA
-
-Siviglia dalla città conquistata da Ferdinando III nel 1248 a oggi. 58.675 edifici del catasto spagnolo (Catastro) e la città che non c'è più: le mura, la moschea, il porto delle Indie, il fiume spostato.
-
-Niente voce narrante. Solo la città.
-
-0:00 Siviglia oggi
-0:10 1248 — La Castiglia prende la città
-1:02 1356 — Terremoto alla Giralda
-1:36 1402 — La moschea lascia il posto alla cattedrale
-2:05 1503 — La porta delle Americhe
-2:32 1558 — Il campanile rinascimentale della Giralda
-3:00 1600 — Il Secolo d'oro
-3:17 1649 — La grande peste
-3:43 1717 — Il commercio va a Cadice
-4:05 1760 — Torre del Oro e Maestranza
-4:30 1810 — Occupazione francese
-5:07 1845 — Ponte di Isabella II
-5:37 1868 — Cadono le mura
-6:23 1914 — Plaza de España
-6:38 1927 — Il fiume sarà spostato
-7:11 1950 — La Chapina viene chiusa
-7:26 1961 — Le alluvioni
-7:53 1975 — Il fiume viene spostato a ovest
-8:13 1991 — Santa Justa e l'alta velocità
-8:26 1992 — Expo 92
-8:58 2011 — Metropol Parasol e Torre Sevilla
-9:30 Siviglia di notte
-
-Quale città costruiamo dopo? Scrivetelo nei commenti.
-
-Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Water, bridges and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses from 1842; earlier figures are historical estimates. Buildings before about 1850, the city walls, the river courses before the 1948-1982 works, the landmarks and the outlines of the 1961 and 1963 floods are illustrative reconstructions, not surveyed footprints.
-Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
-3D models (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
-- "Giralda model" by tesshs11 (https://sketchfab.com/3d-models/none-45073f5b6b5a426790c80a5d418eab9c) — modified (cut above 50.5 m, rescaled, recolored).
-- "The Gold Tower of Seville - Torre del Oro" by davsersan (https://sketchfab.com/3d-models/none-c1b24b71036f414881d033f8b5cd4a9d) — modified (rescaled, recolored).
-Rendered in Blender.
+#Sevilla #Seville #TimelapseCities
