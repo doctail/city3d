@@ -1,0 +1,362 @@
+{
+ "slug": "rotterdam",
+ "name": "Rotterdam",
+ "fps": 24,
+ "n": 14400,
+ "duration": 600.0,
+ "city": {
+  "Y0": 1340,
+  "Y1": 2026,
+  "POPMAX": 1000000,
+  "EST_UNTIL": 1800,
+  "TICKS": [
+   1400,
+   1450,
+   1500,
+   1550,
+   1600,
+   1650,
+   1700,
+   1750,
+   1800,
+   1850,
+   1900,
+   1950,
+   2000
+  ],
+  "popLabel": "CITY OF ROTTERDAM",
+  "POP": [
+   [
+    1300,
+    1000
+   ],
+   [
+    1340,
+    1500
+   ],
+   [
+    1500,
+    6000
+   ],
+   [
+    1675,
+    30000
+   ],
+   [
+    1796,
+    53212
+   ],
+   [
+    1866,
+    115277
+   ],
+   [
+    1891,
+    203500
+   ],
+   [
+    1905,
+    379017
+   ],
+   [
+    1930,
+    580000
+   ],
+   [
+    1965,
+    730000
+   ],
+   [
+    1985,
+    570000
+   ],
+   [
+    2000,
+    590000
+   ],
+   [
+    2020,
+    651376
+   ]
+  ],
+  "ERAS": [
+   [
+    1300,
+    "Counts of Holland",
+    "#c9a24a"
+   ],
+   [
+    1433,
+    "Burgundian and Habsburg Rotterdam",
+    "#9c7a52"
+   ],
+   [
+    1581.6,
+    "Dutch Republic",
+    "#d9772b"
+   ],
+   [
+    1795,
+    "Batavian and French era",
+    "#6aa0c8"
+   ],
+   [
+    1813,
+    "Kingdom of the Netherlands",
+    "#8fa7bd"
+   ],
+   [
+    1872,
+    "Seaport of the Waterway",
+    "#7cb06a"
+   ],
+   [
+    1940.37,
+    "Bombing and reconstruction",
+    "#8c8c8c"
+   ],
+   [
+    1962,
+    "World port",
+    "#c9c1b0"
+   ]
+  ],
+  "POPSRC": [
+   [
+    1300,
+    "rough estimate"
+   ],
+   [
+    1340,
+    "rough estimate"
+   ],
+   [
+    1500,
+    "rough estimate"
+   ],
+   [
+    1675,
+    "Wikipedia (1670s)"
+   ],
+   [
+    1796,
+    "census"
+   ],
+   [
+    1866,
+    "census"
+   ],
+   [
+    1891,
+    "census"
+   ],
+   [
+    1905,
+    "census"
+   ],
+   [
+    1930,
+    "estimate"
+   ],
+   [
+    1965,
+    "estimate"
+   ],
+   [
+    1985,
+    "estimate"
+   ],
+   [
+    2000,
+    "estimate"
+   ],
+   [
+    2020,
+    "census"
+   ]
+  ],
+  "POLITIES": [
+   [
+    1300,
+    "County of Holland · House of Avesnes",
+    [
+     "#f2c500",
+     "#c8102e"
+    ]
+   ],
+   [
+    1345.8,
+    "County of Holland · House of Wittelsbach",
+    [
+     "#f2c500",
+     "#c8102e"
+    ]
+   ],
+   [
+    1433,
+    "Burgundian Netherlands",
+    [
+     "#c8102e",
+     "#f2c500"
+    ]
+   ],
+   [
+    1482.2,
+    "Habsburg Netherlands",
+    [
+     "#f2c500",
+     "#000000"
+    ]
+   ],
+   [
+    1581.6,
+    "Dutch Republic · Holland",
+    [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ]
+   ],
+   [
+    1795.0,
+    "Batavian Republic",
+    [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ]
+   ],
+   [
+    1806.5,
+    "Kingdom of Holland",
+    [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ]
+   ],
+   [
+    1810.5,
+    "French Empire",
+    [
+     "#1f3a93",
+     "#ffffff",
+     "#c8102e"
+    ]
+   ],
+   [
+    1813.9,
+    "Kingdom of the Netherlands",
+    [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ]
+   ],
+   [
+    1940.37,
+    "German occupation",
+    [
+     "#2b2b2b",
+     "#c8102e"
+    ]
+   ],
+   [
+    1945.35,
+    "Kingdom of the Netherlands",
+    [
+     "#ae1c28",
+     "#ffffff",
+     "#21468b"
+    ]
+   ]
+  ],
+  "RELIABLE_FROM": 1300
+ },
+ "t": {
+  "hud": [
+   0.2,
+   0.9,
+   586.6,
+   587.5
+  ],
+  "end": [
+   610.0,
+   611.0
+  ],
+  "sepia": [
+   3.1,
+   4.7,
+   8.9,
+   10.5
+  ],
+  "title": [
+   9.7,
+   10.3,
+   12.1,
+   12.8
+  ],
+  "first_stop_at": 12.9,
+  "labels_from": 12.9,
+  "sepia_rgb": [
+   120,
+   82,
+   38
+  ]
+ },
+ "text": {
+  "open": [
+   [
+    0.3,
+    3.0,
+    "ROTTERDAM TODAY",
+    "651,376 people"
+   ],
+   [
+    3.3,
+    9.5,
+    "686 YEARS",
+    "BAG open data, early layers reconstructed"
+   ]
+  ],
+  "title_kicker": "3D TIMELAPSE",
+  "title": [
+   "ROTTERDAM",
+   "1340 TO NOW"
+  ],
+  "end": [
+   "ROTTERDAM · 726 YEARS",
+   "WHICH CITY NEXT?"
+  ],
+  "end_sub": "Tell us in the comments",
+  "brand": "TIMELAPSE CITIES",
+  "short_name": "ROTTERDAM",
+  "short_tag": "686 YEARS IN 28 SECONDS"
+ },
+ "tok_exclude": [
+  "rotterdam"
+ ],
+ "label_area": [
+  70,
+  1850,
+  230,
+  900
+ ],
+ "short": {
+  "n": 672,
+  "a": 10.5,
+  "b": 594.0
+ },
+ "files": {
+  "years": "kit_rotterdam_years.json",
+  "eventi": "kit_rotterdam_eventi.json",
+  "labels": "kit_rotterdam_labels.json",
+  "labs": "kit_rotterdam_labs.json"
+ },
+ "preview_video": "rotterdam_light.mp4",
+ "style": "mattia",
+ "rewind": {
+  "start": 3.1,
+  "arrive": 9.5
+ }
+}

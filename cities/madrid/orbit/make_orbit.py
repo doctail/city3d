@@ -134,6 +134,17 @@ def _open(k):
     tg = [round(tx, 1), round(ty, 1), k[2][2]]
     return [k[0], [round(tx + d * math.cos(el) * math.sin(az), 1), round(ty + d * math.cos(el) * math.cos(az), 1), round(tg[2] + d * math.sin(el), 1)], tg, k[3]]
 s['cam'] = [_open(k) for k in s['cam']]
+# 238-248 s e 287-302 s: l'anno avanza e l'orbita lenta sembrava ferma: un po' di giro in piu', riassorbito durante l'avvicinamento della sosta seguente
+def _ss(x): x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
+def _extra(k):
+    g = sum(D * (_ss((k[0] - a) / (b - a)) - _ss((k[0] - c) / (d - c))) for D, a, b, c, d in ((18.0, 235.0, 249.0, 250.0, 254.0), (22.0, 284.0, 304.0, 306.0, 310.5)))
+    if abs(g) < 1e-3: return k
+    r = math.radians(g); vx, vy = k[1][0] - k[2][0], k[1][1] - k[2][1]
+    return [k[0], [round(k[2][0] + vx * math.cos(r) + vy * math.sin(r), 1), round(k[2][1] - vx * math.sin(r) + vy * math.cos(r), 1), k[1][2]], k[2], k[3]]
+s['cam'] = [_extra(k) for k in s['cam']]
+# il cartello "finito" esce a palazzo gia' cresciuto (zoom 251-265 s), non sul cantiere
+for c in s['cards']:
+    if c['title'] == 'The Royal Palace is done': c['t_in'], c['t_out'] = 254.6, 261.6
 s['qa_targets'] = {c['title']: c.get('target') for c in C}   # per qa_regia.py
 json.dump(s, open(p, 'w'))
 os.replace(p, os.path.join(od, 'schedule_long.json'))

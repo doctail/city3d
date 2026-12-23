@@ -20,6 +20,14 @@ Gate: `python -m kit.regia_check <slug>` (ROSSO = niente GO):
 5. almeno **un terzo** dei cartelli con `"kind"` = `people | food | legend | sport | saying | tradition`;
 6. recap finale (20 s, anni da `start_year` a oggi, camera ferma sul nucleo di partenza; il gate lo controlla).
 
+## Titolo (vale per tutte le chat)
+- Mai "EVOLUTION OF ..." (il gate lo blocca, con `story_first`).
+- Schema: `<City>: <what makes it unique> | <N> Years in a 3D Timelapse` (inglese americano).
+- Nome della città subito, poi un'immagine che ha solo lei, poi gli anni. Es. di Mattia Maps: "How Granada Grew Under the Alhambra | 2,700 Years in a 3D Timelapse".
+- Prova: se il titolo funziona anche cambiando il nome della città, va rifatto.
+- Titolo e descrizione anche nella lingua locale.
+- Non è provato che il titolo da solo faccia views (il nostro Copenaghen a 33.100 aveva "EVOLUTION OF").
+
 ## Dati
 Se il gate dice "esistono solo N edifici", mancano i predecessori in `story.history.zones`: all'anno di partenza deve esserci un abitato (almeno ~100 edifici).
 La durata è fissa (default 660 s). La camera alta resta da mettere a punto per città (`orbit.c_path`, `alt_path`, `d_keys`).

@@ -1,6 +1,6 @@
 # Valencia Long (camera alta story_first, 660 s) — metadata YouTube, canale Timelapse Cities
 
-Capitoli presi dallo schedule `long/schedule_long.json` (eventi del montaggio, arrotondati per difetto; tutti distanti almeno 10 s). Da ricontrollare sul render finale. Copertine: dopo i modelli finali.
+Capitoli ricontrollati sullo schedule del pod (commit 9089970: recap 10:27-10:47, Sources 10:52), arrotondati per difetto, distanti almeno 10 s. Copertine: dopo i modelli finali.
 Nei blocchi sotto, il segnaposto `[[...]]` va tolto prima di incollare. Descrizione = testo della lingua + CHAPTERS + blocco SOURCES AND LICENSES (uguale per tutte, in coda).
 
 ## ENGLISH (main)
@@ -42,6 +42,7 @@ CHAPTERS
 9:16 VI · The River Becomes a Garden (1986)
 9:30 City of Arts and Sciences (1998)
 10:12 DANA, 29 October 2024
+10:27 788 years in 20 seconds
 10:52 Sources
 ```
 
@@ -84,6 +85,7 @@ CAPÍTULOS
 9:16 VI · El río se convierte en jardín (1986)
 9:30 Ciudad de las Artes y las Ciencias (1998)
 10:12 DANA, 29 de octubre de 2024
+10:27 788 años en 20 segundos
 10:52 Fuentes
 ```
 
@@ -126,6 +128,7 @@ CHAPITRES
 9:16 VI · Le fleuve devient un jardin (1986)
 9:30 Cité des Arts et des Sciences (1998)
 10:12 DANA, 29 octobre 2024
+10:27 788 ans en 20 secondes
 10:52 Sources
 ```
 
@@ -168,6 +171,7 @@ CAPITOLI
 9:16 VI · Il fiume diventa un giardino (1986)
 9:30 Città delle Arti e delle Scienze (1998)
 10:12 DANA, 29 ottobre 2024
+10:27 788 anni in 20 secondi
 10:52 Fonti
 ```
 
@@ -210,6 +214,7 @@ KAPITEL
 9:16 VI · Aus dem Fluss wird ein Garten (1986)
 9:30 Stadt der Künste und Wissenschaften (1998)
 10:12 DANA, 29. Oktober 2024
+10:27 788 Jahre in 20 Sekunden
 10:52 Quellen
 ```
 
@@ -252,6 +257,7 @@ CAPÍTULOS
 9:16 VI · O rio vira jardim (1986)
 9:30 Cidade das Artes e das Ciências (1998)
 10:12 DANA, 29 de outubro de 2024
+10:27 788 anos em 20 segundos
 10:52 Fontes
 ```
 
@@ -262,7 +268,7 @@ SOURCES AND LICENSES
 - Terrain: Copernicus DEM (free and open license).
 - Sea and port areas: ESA WorldCover 10 m 2021 v200, © ESA WorldCover project, contains modified Copernicus Sentinel data (CC BY 4.0).
 - Streets, water, walls and bridges: © OpenStreetMap contributors (ODbL).
-- History and stories: Ajuntament de València (heritage files on walls, towers, Cathedral and bridges), UNESCO (La Lonja de la Seda, Water Tribunal, Falles), Visit Valencia, Universitat de València, Valencia Plaza, Ara, Universitat Politècnica de València (bridges), Wikipedia ES/EN/CA. Population: INE censuses and M. Ardit Lucas for early modern estimates.
+- History and stories: Ajuntament de València (heritage files on walls, towers, Cathedral and bridges), UNESCO (La Lonja de la Seda, Water Tribunal, Falles), Universitat Politècnica de València (bridges), Wikipedia ES/EN/CA. Population: INE censuses and M. Ardit Lucas for early modern estimates.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
 
 3D models (CC BY 4.0, modified: cropped, rescaled, simplified, recolored):
