@@ -2,56 +2,56 @@
  "didascalie": [],
  "soste": [
   {
-   "t_in": 121.97,
-   "t_out": 133.97,
+   "t_in": 115.24,
+   "t_out": 127.24,
    "title": "Cathedral of San Lorenzo",
    "sub": "1118"
   },
   {
-   "t_in": 162.5,
-   "t_out": 174.5,
+   "t_in": 154.75,
+   "t_out": 166.75,
    "title": "Porta Soprana, gate of the walls",
    "sub": "1155"
   },
   {
-   "t_in": 226.77,
-   "t_out": 238.77,
+   "t_in": 219.81,
+   "t_out": 231.81,
    "title": "The Commune's palace",
    "sub": "1291"
   },
   {
-   "t_in": 323.5,
-   "t_out": 335.5,
+   "t_in": 322.3,
+   "t_out": 334.3,
    "title": "The Lanterna rebuilt",
    "sub": "1543"
   },
   {
-   "t_in": 351.84,
-   "t_out": 363.84,
+   "t_in": 349.21,
+   "t_out": 361.21,
    "title": "Santa Maria di Carignano",
    "sub": "1552-1603"
   },
   {
-   "t_in": 373.01,
-   "t_out": 385.01,
+   "t_in": 369.67,
+   "t_out": 381.67,
    "title": "The New Walls on the ridges",
    "sub": "1626-1639"
   },
   {
-   "t_in": 413.76,
-   "t_out": 425.76,
+   "t_in": 411.43,
+   "t_out": 423.43,
    "title": "Forte Diamante guards the ridge",
    "sub": "1750s"
   },
   {
-   "t_in": 468.56,
-   "t_out": 480.56,
+   "t_in": 463.36,
+   "t_out": 475.36,
    "title": "Teatro Carlo Felice",
    "sub": "1828"
   },
   {
-   "t_in": 601.89,
-   "t_out": 613.89,
+   "t_in": 602.7,
+   "t_out": 614.7,
    "title": "The Old Harbor reborn",
    "sub": "1992"
   }
@@ -70,8 +70,8 @@
    "sober": false
   },
   {
-   "t_in": 9.77,
-   "t_out": 13.57,
+   "t_in": 9.49,
+   "t_out": 13.29,
    "date": "420 BC",
    "title": "Who founded it?",
    "lines": [
@@ -81,8 +81,8 @@
    "sober": false
   },
   {
-   "t_in": 15.45,
-   "t_out": 19.25,
+   "t_in": 14.74,
+   "t_out": 18.54,
    "date": "300 BC",
    "title": "Janus, a knee or a mouth?",
    "lines": [
@@ -92,8 +92,8 @@
    "sober": false
   },
   {
-   "t_in": 20.73,
-   "t_out": 24.53,
+   "t_in": 19.69,
+   "t_out": 23.49,
    "date": "205 BC",
    "title": "Hannibal's brother burns it",
    "lines": [
@@ -103,8 +103,8 @@
    "sober": false
   },
   {
-   "t_in": 27.58,
-   "t_out": 31.38,
+   "t_in": 25.86,
+   "t_out": 29.66,
    "date": "10 BC",
    "title": "A corner of Augustus' Italy",
    "lines": [
@@ -113,8 +113,8 @@
    "sober": false
   },
   {
-   "t_in": 33.1,
-   "t_out": 36.9,
+   "t_in": 30.99,
+   "t_out": 34.79,
    "date": "AD 100",
    "title": "Roman Genua",
    "lines": [
@@ -123,8 +123,8 @@
    "sober": false
   },
   {
-   "t_in": 40.97,
-   "t_out": 45.09,
+   "t_in": 37.94,
+   "t_out": 42.06,
    "date": "AD 360",
    "title": "The bishop and the basilisk",
    "lines": [
@@ -134,8 +134,8 @@
    "sober": false
   },
   {
-   "t_in": 46.9,
-   "t_out": 50.7,
+   "t_in": 43.46,
+   "t_out": 47.26,
    "date": "AD 476",
    "title": "Rome's Western Empire ends",
    "lines": [
@@ -144,8 +144,8 @@
    "sober": false
   },
   {
-   "t_in": 52.15,
-   "t_out": 55.95,
+   "t_in": 48.39,
+   "t_out": 52.19,
    "date": "AD 569",
    "title": "Milan's archbishop flees here",
    "lines": [
@@ -155,8 +155,8 @@
    "sober": false
   },
   {
-   "t_in": 57.11,
-   "t_out": 60.91,
+   "t_in": 53.09,
+   "t_out": 56.89,
    "date": "AD 643",
    "title": "The Lombards arrive",
    "lines": [
@@ -165,8 +165,8 @@
    "sober": false
   },
   {
-   "t_in": 64.62,
-   "t_out": 68.42,
+   "t_in": 59.76,
+   "t_out": 63.56,
    "date": "AD 880",
    "title": "The first walls we can date",
    "lines": [
@@ -175,8 +175,8 @@
    "sober": false
   },
   {
-   "t_in": 74.44,
-   "t_out": 78.94,
+   "t_in": 68.22,
+   "t_out": 72.72,
    "date": "AD 935",
    "title": "Saracen raid",
    "lines": [
@@ -185,8 +185,8 @@
    "sober": false
   },
   {
-   "t_in": 81.45,
-   "t_out": 85.95,
+   "t_in": 74.67,
+   "t_out": 79.17,
    "date": "AD 958",
    "title": "Free from dukes and counts",
    "lines": [
@@ -195,8 +195,8 @@
    "sober": false
   },
   {
-   "t_in": 88.91,
-   "t_out": 93.41,
+   "t_in": 81.46,
+   "t_out": 85.96,
    "date": "AD 985",
    "title": "A saint moves inside the walls",
    "lines": [
@@ -206,8 +206,8 @@
    "sober": false
   },
   {
-   "t_in": 96.8,
-   "t_out": 101.3,
+   "t_in": 88.59,
+   "t_out": 93.09,
    "date": "1016",
    "title": "Genoa and Pisa, allies",
    "lines": [
@@ -216,8 +216,19 @@
    "sober": false
   },
   {
-   "t_in": 110.39,
-   "t_out": 115.39,
+   "t_in": 96.48,
+   "t_out": 100.48,
+   "date": "1056",
+   "title": "Old customs, in writing",
+   "lines": [
+    "Marquis Alberto formally confirms",
+    "the customs the Genoese already live by."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 104.13,
+   "t_out": 109.13,
    "date": "1099",
    "title": "The Commune is born",
    "lines": [
@@ -227,8 +238,8 @@
    "sober": false
   },
   {
-   "t_in": 115.6,
-   "t_out": 120.1,
+   "t_in": 109.3,
+   "t_out": 113.8,
    "date": "1101",
    "title": "The emerald that was not",
    "lines": [
@@ -238,8 +249,8 @@
    "sober": false
   },
   {
-   "t_in": 134.99,
-   "t_out": 146.99,
+   "t_in": 128.04,
+   "t_out": 140.04,
    "date": "1128",
    "title": "A tower for the sailors",
    "lines": [
@@ -248,8 +259,8 @@
    "sober": false
   },
   {
-   "t_in": 149.95,
-   "t_out": 161.95,
+   "t_in": 142.33,
+   "t_out": 154.33,
    "date": "1155",
    "title": "Walls in a hurry",
    "lines": [
@@ -259,8 +270,8 @@
    "sober": false
   },
   {
-   "t_in": 176.62,
-   "t_out": 188.62,
+   "t_in": 168.4,
+   "t_out": 180.4,
    "date": "1180",
    "title": "A hostel for pilgrims",
    "lines": [
@@ -269,8 +280,8 @@
    "sober": false
   },
   {
-   "t_in": 189.82,
-   "t_out": 201.82,
+   "t_in": 181.33,
+   "t_out": 193.33,
    "date": "1191",
    "title": "A stranger takes charge",
    "lines": [
@@ -280,8 +291,19 @@
    "sober": false
   },
   {
-   "t_in": 206.09,
-   "t_out": 211.09,
+   "t_in": 194.6,
+   "t_out": 198.6,
+   "date": "1206",
+   "title": "A pirate with a county",
+   "lines": [
+    "Enrico Pescatore, Genoese privateer and Count of Malta,",
+    "seizes much of Crete."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 200.64,
+   "t_out": 205.64,
    "date": "1230",
    "title": "Bread in church",
    "lines": [
@@ -291,8 +313,8 @@
    "sober": false
   },
   {
-   "t_in": 214.48,
-   "t_out": 218.98,
+   "t_in": 208.27,
+   "t_out": 212.77,
    "date": "1261",
    "title": "Keys to the Black Sea",
    "lines": [
@@ -301,8 +323,8 @@
    "sober": false
   },
   {
-   "t_in": 221.5,
-   "t_out": 226.0,
+   "t_in": 214.72,
+   "t_out": 219.22,
    "date": "1284",
    "title": "Meloria: Pisa is broken",
    "lines": [
@@ -311,8 +333,8 @@
    "sober": false
   },
   {
-   "t_in": 239.47,
-   "t_out": 244.97,
+   "t_in": 232.35,
+   "t_out": 237.85,
    "date": "1298",
    "title": "A prisoner tells a story",
    "lines": [
@@ -322,8 +344,8 @@
    "sober": false
   },
   {
-   "t_in": 249.46,
-   "t_out": 253.96,
+   "t_in": 241.33,
+   "t_out": 245.83,
    "date": "1339",
    "title": "Genoa's first Doge",
    "lines": [
@@ -332,8 +354,8 @@
    "sober": false
   },
   {
-   "t_in": 254.94,
-   "t_out": 259.44,
+   "t_in": 246.6,
+   "t_out": 251.1,
    "date": "1348",
    "title": "The ships bring the plague",
    "lines": [
@@ -342,8 +364,8 @@
    "sober": false
   },
   {
-   "t_in": 259.66,
-   "t_out": 264.16,
+   "t_in": 251.26,
+   "t_out": 255.76,
    "date": "1350",
    "title": "A bigger ring",
    "lines": [
@@ -353,8 +375,19 @@
    "sober": false
   },
   {
-   "t_in": 270.4,
-   "t_out": 282.4,
+   "t_in": 258.39,
+   "t_out": 262.39,
+   "date": "1381",
+   "title": "Peace with Venice",
+   "lines": [
+    "The Peace of Turin ends the War of Chioggia,",
+    "a long and bitter fight between the two sea republics."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 264.6,
+   "t_out": 276.6,
    "date": "1407",
    "title": "The bank that ran an empire",
    "lines": [
@@ -363,8 +396,19 @@
    "sober": false
   },
   {
-   "t_in": 287.21,
-   "t_out": 291.71,
+   "t_in": 278.97,
+   "t_out": 282.97,
+   "date": "1435",
+   "title": "A king captured at sea",
+   "lines": [
+    "Off Ponza, a Genoese fleet beats Alfonso V of Aragon",
+    "and takes the king prisoner."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 284.33,
+   "t_out": 288.83,
    "date": "1451",
    "title": "A wool weaver's son",
    "lines": [
@@ -373,8 +417,19 @@
    "sober": false
   },
   {
-   "t_in": 297.84,
-   "t_out": 302.34,
+   "t_in": 292.31,
+   "t_out": 296.31,
+   "date": "1492",
+   "title": "A Genoese sails west",
+   "lines": [
+    "Christopher Columbus, born in Genoa,",
+    "reaches the Americas under the Spanish flag."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 297.58,
+   "t_out": 302.08,
    "date": "1507",
    "title": "A fortress against the city",
    "lines": [
@@ -384,8 +439,8 @@
    "sober": false
   },
   {
-   "t_in": 304.64,
-   "t_out": 309.64,
+   "t_in": 303.86,
+   "t_out": 308.86,
    "date": "1528",
    "title": "Andrea Doria's republic",
    "lines": [
@@ -395,8 +450,8 @@
    "sober": false
   },
   {
-   "t_in": 311.28,
-   "t_out": 323.28,
+   "t_in": 310.13,
+   "t_out": 322.13,
    "date": "1543",
    "title": "The Lanterna we know",
    "lines": [
@@ -405,8 +460,8 @@
    "sober": false
   },
   {
-   "t_in": 335.98,
-   "t_out": 340.48,
+   "t_in": 334.67,
+   "t_out": 339.17,
    "date": "1550",
    "title": "Strada Nuova",
    "lines": [
@@ -416,8 +471,8 @@
    "sober": false
   },
   {
-   "t_in": 344.86,
-   "t_out": 350.36,
+   "t_in": 342.57,
+   "t_out": 348.07,
    "date": "1590",
    "title": "Denim's grandfather",
    "lines": [
@@ -427,8 +482,8 @@
    "sober": false
   },
   {
-   "t_in": 366.69,
-   "t_out": 372.69,
+   "t_in": 363.42,
+   "t_out": 369.42,
    "date": "1630",
    "title": "A wall over the mountains",
    "lines": [
@@ -438,8 +493,8 @@
    "sober": false
   },
   {
-   "t_in": 387.2,
-   "t_out": 391.7,
+   "t_in": 383.37,
+   "t_out": 387.87,
    "date": "1656",
    "title": "The plague of 1656",
    "lines": [
@@ -448,8 +503,8 @@
    "sober": false
   },
   {
-   "t_in": 394.77,
-   "t_out": 400.27,
+   "t_in": 390.24,
+   "t_out": 395.74,
    "date": "1684",
    "title": "Bombs from the sea",
    "lines": [
@@ -459,8 +514,19 @@
    "sober": false
   },
   {
-   "t_in": 407.05,
-   "t_out": 412.55,
+   "t_in": 399.56,
+   "t_out": 403.56,
+   "date": "1729",
+   "title": "Corsica rises",
+   "lines": [
+    "A peasant revolt over a tax starts",
+    "Corsica's long fight against Genoese rule."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 405.0,
+   "t_out": 410.5,
    "date": "1746",
    "title": "A stone against an empire",
    "lines": [
@@ -470,8 +536,8 @@
    "sober": false
   },
   {
-   "t_in": 428.38,
-   "t_out": 432.88,
+   "t_in": 425.47,
+   "t_out": 429.97,
    "date": "1782",
    "title": "The devil's violinist",
    "lines": [
@@ -480,8 +546,8 @@
    "sober": false
   },
   {
-   "t_in": 434.53,
-   "t_out": 439.03,
+   "t_in": 431.24,
+   "t_out": 435.74,
    "date": "1797",
    "title": "The Republic falls",
    "lines": [
@@ -490,8 +556,8 @@
    "sober": false
   },
   {
-   "t_in": 439.35,
-   "t_out": 443.85,
+   "t_in": 435.99,
+   "t_out": 440.49,
    "date": "1800",
    "title": "Starved under siege",
    "lines": [
@@ -501,8 +567,8 @@
    "sober": false
   },
   {
-   "t_in": 447.96,
-   "t_out": 452.46,
+   "t_in": 443.67,
+   "t_out": 448.17,
    "date": "1815",
    "title": "Given to Savoy",
    "lines": [
@@ -511,8 +577,8 @@
    "sober": false
   },
   {
-   "t_in": 456.01,
-   "t_out": 468.01,
+   "t_in": 450.93,
+   "t_out": 462.93,
    "date": "1828",
    "title": "The Carlo Felice opens",
    "lines": [
@@ -521,8 +587,19 @@
    "sober": false
   },
   {
-   "t_in": 485.05,
-   "t_out": 489.55,
+   "t_in": 477.35,
+   "t_out": 481.35,
+   "date": "1840",
+   "title": "Paganini's gift",
+   "lines": [
+    "The great violinist dies. His will leaves",
+    "his favorite violin, \"the Cannon\", to Genoa."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 482.83,
+   "t_out": 487.33,
    "date": "1847",
    "title": "Italy's anthem",
    "lines": [
@@ -531,8 +608,8 @@
    "sober": false
   },
   {
-   "t_in": 490.92,
-   "t_out": 495.92,
+   "t_in": 488.39,
+   "t_out": 493.39,
    "date": "1852",
    "title": "Pesto, on paper",
    "lines": [
@@ -542,8 +619,8 @@
    "sober": false
   },
   {
-   "t_in": 496.46,
-   "t_out": 508.46,
+   "t_in": 493.82,
+   "t_out": 505.82,
    "date": "1854",
    "title": "Through the mountains",
    "lines": [
@@ -552,8 +629,8 @@
    "sober": false
   },
   {
-   "t_in": 510.11,
-   "t_out": 514.61,
+   "t_in": 507.09,
+   "t_out": 511.59,
    "date": "1860",
    "title": "The Thousand set sail",
    "lines": [
@@ -562,8 +639,19 @@
    "sober": false
   },
   {
-   "t_in": 523.64,
-   "t_out": 528.14,
+   "t_in": 514.98,
+   "t_out": 518.98,
+   "date": "1876",
+   "title": "A duke pays for the port",
+   "lines": [
+    "The Duke of Galliera offers 20 million lire:",
+    "a new law starts the great harbor works."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 522.58,
+   "t_out": 527.08,
    "date": "1893",
    "title": "Italy's oldest football club",
    "lines": [
@@ -572,8 +660,8 @@
    "sober": false
   },
   {
-   "t_in": 529.5,
-   "t_out": 534.0,
+   "t_in": 528.14,
+   "t_out": 532.64,
    "date": "1898",
    "title": "The first champions",
    "lines": [
@@ -582,8 +670,19 @@
    "sober": false
   },
   {
-   "t_in": 541.67,
-   "t_out": 546.17,
+   "t_in": 537.73,
+   "t_out": 541.73,
+   "date": "1922",
+   "title": "Europe meets in Genoa",
+   "lines": [
+    "34 countries gather in Palazzo San Giorgio",
+    "to rebuild the postwar economy."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 542.58,
+   "t_out": 547.08,
    "date": "1926",
    "title": "Greater Genoa",
    "lines": [
@@ -592,8 +691,8 @@
    "sober": false
   },
   {
-   "t_in": 550.27,
-   "t_out": 562.27,
+   "t_in": 550.26,
+   "t_out": 562.26,
    "date": "1941",
    "title": "A shell in the cathedral",
    "lines": [
@@ -602,8 +701,8 @@
    "sober": false
   },
   {
-   "t_in": 563.36,
-   "t_out": 567.86,
+   "t_in": 563.11,
+   "t_out": 567.61,
    "date": "1945",
    "title": "The city frees itself",
    "lines": [
@@ -612,8 +711,8 @@
    "sober": false
   },
   {
-   "t_in": 572.52,
-   "t_out": 577.02,
+   "t_in": 571.21,
+   "t_out": 575.71,
    "date": "1962",
    "title": "A runway on the sea",
    "lines": [
@@ -622,8 +721,19 @@
    "sober": false
   },
   {
-   "t_in": 584.95,
-   "t_out": 589.45,
+   "t_in": 580.38,
+   "t_out": 584.38,
+   "date": "1984",
+   "title": "Songs in Genoese",
+   "lines": [
+    "Fabrizio De André releases Crêuza de mä,",
+    "an album sung entirely in the city dialect."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 585.86,
+   "t_out": 590.36,
    "date": "1991",
    "title": "Sampdoria's scudetto",
    "lines": [
@@ -632,8 +742,8 @@
    "sober": false
   },
   {
-   "t_in": 589.72,
-   "t_out": 601.72,
+   "t_in": 590.57,
+   "t_out": 602.57,
    "date": "1992",
    "title": "Back to the old harbor",
    "lines": [
@@ -642,8 +752,8 @@
    "sober": false
   },
   {
-   "t_in": 615.42,
-   "t_out": 619.92,
+   "t_in": 615.89,
+   "t_out": 620.39,
    "date": "2007",
    "title": "Pesto by mortar",
    "lines": [
@@ -652,8 +762,8 @@
    "sober": false
   },
   {
-   "t_in": 621.12,
-   "t_out": 626.62,
+   "t_in": 621.32,
+   "t_out": 626.82,
    "date": "2018",
    "title": "The Morandi bridge falls",
    "lines": [
@@ -664,44 +774,44 @@
  ],
  "chapters": [
   {
-   "t_in": 31.38,
-   "t_out": 33.1,
+   "t_in": 29.66,
+   "t_out": 30.99,
    "num": "I",
    "title": "Rome and the long dark"
   },
   {
-   "t_in": 78.94,
-   "t_out": 81.45,
+   "t_in": 72.72,
+   "t_out": 74.67,
    "num": "II",
    "title": "The Superb"
   },
   {
-   "t_in": 246.66,
-   "t_out": 249.46,
+   "t_in": 238.53,
+   "t_out": 241.33,
    "num": "III",
    "title": "Doges, bankers, admirals"
   },
   {
-   "t_in": 363.89,
-   "t_out": 366.69,
+   "t_in": 360.62,
+   "t_out": 363.42,
    "num": "IV",
    "title": "The walls on the ridges"
   },
   {
-   "t_in": 432.88,
-   "t_out": 434.53,
+   "t_in": 429.97,
+   "t_out": 431.24,
    "num": "V",
    "title": "From Napoleon to Italy"
   },
   {
-   "t_in": 520.84,
-   "t_out": 523.64,
+   "t_in": 519.78,
+   "t_out": 522.58,
    "num": "VI",
    "title": "Port of the world"
   },
   {
-   "t_in": 588.52,
-   "t_out": 589.72,
+   "t_in": 589.37,
+   "t_out": 590.57,
    "num": "VII",
    "title": "Today"
   }

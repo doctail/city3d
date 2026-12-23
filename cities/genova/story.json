@@ -660,7 +660,16 @@
     "French bombardment",
     "Naval shelling of 1941",
     "Air raids of 1942-44"
-   ]
+   ],
+   "fire_scale": {
+    "Mago destroys Genoa": 1.1
+   },
+   "fire_no_ground": [
+    "Mago destroys Genoa"
+   ],
+   "fire_spots": {
+    "Mago destroys Genoa": 16
+   }
   }
  },
  "sources": {
@@ -844,6 +853,56 @@
    "url": "https://en.wikipedia.org/wiki/Manegoldo_del_Tettuccio",
    "title": "Wikipedia EN, Manegoldo del Tettuccio",
    "quote": "first podesta of Genoa, 1191, from Brescia"
+  },
+  "S38": {
+   "url": "https://air.unimi.it/retrieve/dfa8b9a0-ba1d-748b-e053-3a05fe0a3a96/M.%20Calleri_Un%20notaio%20genovese...Oberto%20scriba%20de%20Mercato.pdf",
+   "title": "Calleri / studies on the May 1056 breve of Marquis Alberto",
+   "quote": "May 1056: Marquis Alberto confirms the customs of the Genoese (search summary)"
+  },
+  "S39": {
+   "url": "https://en.wikipedia.org/wiki/Henry,_Count_of_Malta",
+   "title": "Wikipedia EN, Henry, Count of Malta",
+   "quote": "Genoese privateer; Count of Malta from 1203; from 1206 took control of large parts of Crete"
+  },
+  "S40": {
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Turin_(1381)",
+   "title": "Wikipedia EN, Treaty of Turin (1381)",
+   "quote": "the two sides concluded peace at Turin on 8 August 1381"
+  },
+  "S41": {
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ponza_(1435)",
+   "title": "Wikipedia EN, Battle of Ponza (1435)",
+   "quote": "5 August 1435: Genoese victory, Alfonso V taken prisoner"
+  },
+  "S42": {
+   "url": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+   "title": "Wikipedia EN, Christopher Columbus",
+   "quote": "born in the Republic of Genoa; 1492 voyage under the Spanish Crown"
+  },
+  "S43": {
+   "url": "https://en.wikipedia.org/wiki/Corsican_Revolution",
+   "title": "Wikipedia EN, Corsican Revolution",
+   "quote": "The uprising began with a peasant revolt in December 1729"
+  },
+  "S44": {
+   "url": "https://www.museidigenova.it/en/paganinis-will",
+   "title": "Musei di Genova, Paganini will",
+   "quote": "violin bound to the city of Genoa to be perpetually preserved; Paganini died 1840"
+  },
+  "S45": {
+   "url": "https://it.wikipedia.org/wiki/Raffaele_De_Ferrari",
+   "title": "Wikipedia IT, Raffaele De Ferrari",
+   "quote": "venti milioni per il porto; legge del giugno 1876"
+  },
+  "S46": {
+   "url": "https://en.wikipedia.org/wiki/Genoa_Conference_(1922)",
+   "title": "Wikipedia EN, Genoa Conference (1922)",
+   "quote": "10 April to 19 May 1922; 34 countries; Palazzo San Giorgio"
+  },
+  "S47": {
+   "url": "https://en.wikipedia.org/wiki/Cr%C3%AAuza_de_m%C3%A4",
+   "title": "Wikipedia EN, Creuza de ma",
+   "quote": "released March 1984, sung entirely in the Genoese dialect"
   }
  },
  "qa": {
@@ -8029,8 +8088,8 @@
    },
    "phases": [
     {
-     "y": 1291,
-     "y1": 1294
+     "y": 1288,
+     "y1": 1290
     }
    ],
    "label": true,
@@ -8132,9 +8191,9 @@
    "footprint": "none",
    "params": {
     "shape": "star",
-    "l": 220,
-    "w": 220,
-    "h": 36,
+    "l": 320,
+    "w": 320,
+    "h": 55,
     "ang": 20
    },
    "phases": [
@@ -8369,8 +8428,8 @@
     ],
     "conf": "medium",
     "weight": 5,
-    "lm_y0": 1290.95,
-    "lm_y1": 1295.91
+    "lm_y0": 1295,
+    "lm_y1": 1295
    },
    {
     "y0": 1545,
@@ -8586,13 +8645,13 @@
       "A hostel for pilgrims"
      ],
      "cam": [
-      -1159,
-      1098,
-      166
+      -1345,
+      1250,
+      370
      ],
      "look": [
-      -928,
-      947
+      -850,
+      860
      ],
      "city": [
       -200,
@@ -8659,8 +8718,8 @@
      "h": 125,
      "sweep": 70,
      "blend": 3.0,
-     "tail": -5.0,
-     "blend_out": 4.0,
+     "tail": 0.0,
+     "blend_out": 3.0,
      "city": [
       -100,
       0
@@ -8700,26 +8759,27 @@
       "Forte Diamante guards the ridge (1750s)"
      ],
      "cam": [
-      1000,
-      8200,
-      1750
+      1540,
+      10700,
+      3000
      ],
      "look": [
-      -141,
-      4000
+      0,
+      3900
      ],
      "city": [
       -200,
       0
      ],
-     "sweep": 30,
+     "sweep": 16,
      "blend": 4.5,
      "lift": 600,
      "pivot": [
       442,
       5985
      ],
-     "blend_out": 4.0
+     "blend_out": 4.0,
+     "mm": 65
     },
     {
      "target": "Aquarium of Genoa",
@@ -8729,7 +8789,7 @@
      ],
      "d": 520,
      "h": 300,
-     "sweep": 35,
+     "sweep": 110,
      "city": [
       0,
       100
@@ -9101,6 +9161,20 @@
     "kind": "people"
    },
    {
+    "y": 1056,
+    "title": "Old customs, in writing",
+    "lines": [
+     "Marquis Alberto formally confirms",
+     "the customs the Genoese already live by."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S38"
+    ],
+    "conf": "medium",
+    "kind": "tradition"
+   },
+   {
     "y": 1099,
     "title": "The Commune is born",
     "lines": [
@@ -9198,6 +9272,20 @@
     "lm_y1": 1148
    },
    {
+    "y": 1206,
+    "title": "A pirate with a county",
+    "lines": [
+     "Enrico Pescatore, Genoese privateer and Count of Malta,",
+     "seizes much of Crete."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S39"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
     "y": 1230,
     "title": "Bread in church",
     "lines": [
@@ -9292,6 +9380,20 @@
     "kind": "saying"
    },
    {
+    "y": 1381,
+    "title": "Peace with Venice",
+    "lines": [
+     "The Peace of Turin ends the War of Chioggia,",
+     "a long and bitter fight between the two sea republics."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S40"
+    ],
+    "conf": "medium",
+    "kind": null
+   },
+   {
     "y": 1407,
     "title": "The bank that ran an empire",
     "lines": [
@@ -9310,6 +9412,20 @@
     "lm_y1": 1262.5
    },
    {
+    "y": 1435,
+    "title": "A king captured at sea",
+    "lines": [
+     "Off Ponza, a Genoese fleet beats Alfonso V of Aragon",
+     "and takes the king prisoner."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S41"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
     "y": 1451,
     "title": "A wool weaver's son",
     "lines": [
@@ -9318,6 +9434,20 @@
     "hold_s": 4.5,
     "src": [
      "S3"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1492,
+    "title": "A Genoese sails west",
+    "lines": [
+     "Christopher Columbus, born in Genoa,",
+     "reaches the Americas under the Spanish flag."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S42"
     ],
     "conf": "medium",
     "kind": "people"
@@ -9438,6 +9568,20 @@
     "kind": "people"
    },
    {
+    "y": 1729,
+    "title": "Corsica rises",
+    "lines": [
+     "A peasant revolt over a tax starts",
+     "Corsica's long fight against Genoese rule."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S43"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
     "y": 1746,
     "title": "A stone against an empire",
     "lines": [
@@ -9522,6 +9666,20 @@
     "lm_y1": 1830
    },
    {
+    "y": 1840,
+    "title": "Paganini's gift",
+    "lines": [
+     "The great violinist dies. His will leaves",
+     "his favorite violin, \"the Cannon\", to Genoa."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S44"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
     "y": 1847,
     "title": "Italy's anthem",
     "lines": [
@@ -9580,6 +9738,20 @@
     "shot": "medium"
    },
    {
+    "y": 1876,
+    "title": "A duke pays for the port",
+    "lines": [
+     "The Duke of Galliera offers 20 million lire:",
+     "a new law starts the great harbor works."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S45"
+    ],
+    "conf": "medium",
+    "kind": "people"
+   },
+   {
     "y": 1893,
     "title": "Italy's oldest football club",
     "lines": [
@@ -9605,6 +9777,20 @@
     ],
     "conf": "medium",
     "kind": "sport"
+   },
+   {
+    "y": 1922,
+    "title": "Europe meets in Genoa",
+    "lines": [
+     "34 countries gather in Palazzo San Giorgio",
+     "to rebuild the postwar economy."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S46"
+    ],
+    "conf": "medium",
+    "kind": null
    },
    {
     "y": 1926,
@@ -9659,6 +9845,20 @@
      "S27"
     ],
     "conf": "medium"
+   },
+   {
+    "y": 1984,
+    "title": "Songs in Genoese",
+    "lines": [
+     "Fabrizio De André releases Crêuza de mä,",
+     "an album sung entirely in the city dialect."
+    ],
+    "hold_s": 4,
+    "src": [
+     "S47"
+    ],
+    "conf": "medium",
+    "kind": "tradition"
    },
    {
     "y": 1991,

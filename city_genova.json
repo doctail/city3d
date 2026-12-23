@@ -260,5 +260,14 @@
   "French bombardment",
   "Naval shelling of 1941",
   "Air raids of 1942-44"
- ]
+ ],
+ "fire_scale": {
+  "Mago destroys Genoa": 1.1
+ },
+ "fire_no_ground": [
+  "Mago destroys Genoa"
+ ],
+ "fire_spots": {
+  "Mago destroys Genoa": 16
+ }
 }
