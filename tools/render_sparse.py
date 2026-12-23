@@ -78,6 +78,7 @@ def fill(plan_path, src, dst, jobs=4):
             else: cur.append(f)
         blocks.append(cur)
     blocks = [b for b in blocks if len(b) >= 2 and b[1] - b[0] > 1]
+    weak = []
     def work(b):
         if all(os.path.exists(os.path.join(dst, f'{f:0{nw}d}.jpg')) for f in range(b[0], b[-1] + 1)): return len(b)   # gia' fatto: si riprende
         gap = b[1] - b[0]; fps_in = FPS / gap
@@ -85,8 +86,16 @@ def fill(plan_path, src, dst, jobs=4):
             for k, f in enumerate(b): link(os.path.abspath(name(f)), os.path.join(t, f'{k:05d}.jpg'))
             link(os.path.abspath(name(b[-1])), os.path.join(t, f'{len(b):05d}.jpg'))   # copia dell'ultimo: l'uscita arriva fino a b[-1]
             o = os.path.join(t, 'o'); os.makedirs(o)
-            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-framerate', f'{fps_in:g}', '-i', os.path.join(t, '%05d.jpg'),
-                            '-vf', f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1', '-q:v', '2', os.path.join(o, '%05d.jpg')], check=True)
+            # 23 dic (Valencia su Windows): minterpolate puo' andare in crash (0xC0000005). Due tentativi, poi dissolvenza semplice solo su quel tratto.
+            mci = f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1'; blend = f'minterpolate=fps={FPS}:mi_mode=blend'
+            for n_try, vf in enumerate((mci, mci, blend, f'fps={FPS}')):
+                for old in os.listdir(o): os.remove(os.path.join(o, old))
+                r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-framerate', f'{fps_in:g}', '-i', os.path.join(t, '%05d.jpg'),
+                                    '-vf', vf, '-q:v', '2', os.path.join(o, '%05d.jpg')])
+                if r.returncode == 0 and os.listdir(o): break
+                print(f'tratto {b[0]}-{b[-1]}: ffmpeg fallito ({r.returncode}), tentativo {n_try + 1}', flush=True)
+            else: raise SystemExit(f'ERRORE: tratto {b[0]}-{b[-1]} non ricostruito')
+            if n_try >= 2: weak.append((b[0], b[-1]))
             outs = sorted(os.listdir(o)); span = b[-1] - b[0]
             for j in range(span + 1):
                 f = b[0] + j
@@ -96,6 +105,7 @@ def fill(plan_path, src, dst, jobs=4):
         return len(b)
     with ThreadPoolExecutor(jobs) as ex: list(ex.map(work, blocks))
     tot = len([x for x in os.listdir(dst) if x.endswith('.jpg')])
+    if weak: print(f'tratti senza compensazione del movimento: {len(weak)} {sorted(weak)}')
     print(f"finale: {tot}/{P['n']} fotogrammi in {dst}"); return tot
 
 
