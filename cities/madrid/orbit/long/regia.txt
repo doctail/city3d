@@ -10,130 +10,130 @@ ANCORE (video -> anno):
   10:27.5   2026.00  
 
 SOSTE (video -> anni):
-  0:04.4-0:08.9  860.0->860.0  A ridge above a small river  [forza 0.0]
-  0:08.9-0:14.3  860.0->860.0  Mayrit rises on the ridge  [forza 0.0]
-  0:14.3-0:19.7  860.0->860.0  Emir Muhammad I founds Mayrit (860)  [forza 4.0, hammer]
-  0:21.8-0:26.3  929.0->929.0  The Caliphate of Córdoba  [forza 0.0]
-  0:26.3-0:30.8  929.5->929.5  Named for water  [forza 0.0]
-  0:35.6-0:41.0  1085.0->1085.0  Madrid passes to Castile (1085)  [forza 5.0, bell]
-  0:41.0-0:45.5  1085.0->1085.0  Madrid passes to Castile  [forza 0.0]
-  0:45.5-0:50.0  1085.3->1085.3  The Virgin in the wall  [forza 0.0]
-  0:50.0-0:54.5  1086.0->1086.0  Why locals are 'cats'  [forza 0.0]
-  0:55.8-1:00.3  1126.0->1126.0  A suburb beyond the wall  [forza 0.0]
-  1:00.4-1:04.9  1130.0->1130.0  Isidore the farmer  [forza 0.0]
-  1:07.7-1:12.2  1222.0->1222.0  A bear for a symbol  [forza 0.0]
-  1:14.9-1:20.3  1309.0->1309.0  The Cortes meet in Madrid  [forza 0.0]
-  1:22.6-1:27.1  1383.0->1383.0  A foreign lord  [forza 0.0]
-  1:28.8-1:33.3  1438.0->1438.0  A wall for the suburbs  [forza 0.0]
-  1:34.6-1:39.1  1480.0->1480.0  A town of 5,000  [forza 0.0]
-  1:40.3-1:45.3  1520.5->1520.5  The Comuneros rise  [forza 0.0]
-  1:46.5-1:53.5  1561.0->1561.0  Philip II moves the court to Madrid (1561)  [forza 6.2, crowd]
-  1:53.5-1:59.5  1561.0->1561.0  The court settles in Madrid  [forza 0.0]
-  2:00.0-2:05.0  1577.0->1577.0  The woman on the roof  [forza 0.0]
-  2:05.3-2:17.3  1584.0->1584.0  Puente de Segovia  [forza 0.0]
-  2:17.4-2:22.4  1590.0->1590.0  Nearly 100,000 people  [forza 0.0]
-  2:22.8-2:27.8  1601.0->1601.0  The court leaves for Valladolid  [forza 0.0]
-  2:28.2-2:33.2  1616.0->1616.0  Where Cervantes rests  [forza 0.0]
-  2:33.3-2:42.3  1617.0->1619.0  Plaza Mayor is completed (1619)  [forza 3.8, ding]
-  2:42.3-2:47.3  1619.0->1619.0  Plaza Mayor is finished  [forza 0.0]
-  2:47.4-2:52.4  1622.0->1622.0  A farmer becomes a saint  [forza 0.0]
-  2:52.5-2:57.5  1625.0->1625.0  Philip IV's wall  [forza 0.0]
-  2:57.6-3:02.6  1631.0->1631.0  Fire in the Plaza Mayor  [forza 0.0]
-  3:02.7-3:07.7  1633.0->1633.0  The Buen Retiro  [forza 0.0]
-  3:08.4-3:13.4  1656.0->1656.0  Las Meninas  [forza 0.0]
-  3:14.8-3:19.8  1700.0->1700.0  The Bourbons arrive  [forza 0.0]
-  3:20.5-3:25.5  1725.0->1725.0  The oldest restaurant  [forza 0.0]
-  3:25.7-3:37.7  1732.0->1732.0  Puente de Toledo  [forza 0.0]
-  3:37.8-3:48.8  1735.0->1735.0  The Alcázar burns (1734)  [forza 9.2, fire]
-  3:48.8-3:53.8  1735.0->1735.0  The Alcázar burns  [forza 0.0]
-  3:53.8-3:58.8  1735.0->1735.0  Saving a masterpiece  [forza 0.0]
-  3:58.9-4:03.9  1738.0->1738.0  A new palace  [forza 0.0]
-  4:04.0-4:09.0  1740.0->1740.0  The trail of the Rastro  [forza 0.0]
-  4:09.4-4:14.4  1755.0->1755.0  The Royal Palace is done  [forza 0.0]
-  4:14.5-4:28.5  1755.3->1755.3  The Royal Palace is finished (1755)  [forza 7.0, bell]
-  4:28.8-4:33.8  1766.2->1766.2  The Esquilache riots  [forza 0.0]
-  4:33.9-4:38.9  1770.0->1770.0  'From Madrid to heaven'  [forza 0.0]
-  4:39.2-4:44.2  1778.0->1778.0  The Puerta de Alcalá  [forza 0.0]
-  4:44.5-4:49.5  1788.0->1788.0  Goya paints a picnic  [forza 0.0]
-  4:50.1-4:55.1  1808.3->1808.3  The Second of May  [forza 0.0]
-  4:55.2-5:00.2  1812.6->1812.6  The French are driven out  [forza 0.0]
-  5:00.3-5:05.3  1814.0->1814.0  The Third of May  [forza 0.0]
-  5:05.4-5:10.4  1819.8->1819.8  The Prado opens  [forza 0.0]
-  5:10.4-5:21.4  1820.0->1820.0  The Prado opens (1819)  [forza 4.2, ding]
-  5:22.4-5:33.4  1850.9->1850.9  The Teatro Real opens  [forza 0.0]
-  5:33.4-5:44.4  1851.1->1851.1  The first railway station  [forza 0.0]
-  5:44.6-5:49.6  1858.5->1858.5  Water from the Lozoya  [forza 0.0]
-  5:49.7-5:54.7  1860.5->1860.5  The Ensanche plan  [forza 0.0]
-  5:54.7-5:59.7  1862.0->1862.0  Puerta del Sol rebuilt  [forza 0.0]
-  5:59.9-6:04.9  1868.7->1868.7  Walls down, Retiro open  [forza 0.0]
-  6:05.0-6:12.0  1871.0->1880.0  Castro's Ensanche grid takes shape (1871)  [forza 4.2, hammer]
-  6:12.1-6:17.1  1883.3->1883.3  Almudena's first stone  [forza 0.0]
-  6:17.3-6:22.3  1890.0->1890.0  Chotis in the meadow  [forza 0.0]
-  6:22.4-6:33.4  1892.0->1892.0  Atocha is rebuilt  [forza 0.0]
-  6:33.4-6:38.4  1894.0->1894.0  Churros past midnight  [forza 0.0]
-  6:38.5-6:43.5  1894.5->1894.5  A mouse with an address  [forza 0.0]
-  6:43.5-6:48.5  1896.0->1896.0  Twelve grapes at midnight  [forza 0.0]
-  6:48.6-6:53.6  1900.0->1900.0  Over half a million  [forza 0.0]
-  6:53.7-6:58.7  1902.2->1902.2  Real Madrid is born  [forza 0.0]
-  6:58.7-7:03.7  1903.3->1903.3  And Atlético  [forza 0.0]
-  7:03.9-7:11.9  1910.2->1910.3  The Gran Vía cuts through the old city (1910)  [forza 4.5, hammer]
-  7:11.9-7:16.9  1910.3->1910.3  The Gran Vía begins  [forza 0.0]
-  7:17.0-7:28.0  1911.5->1911.5  The Metropolis Building  [forza 0.0]
-  7:28.2-7:39.2  1919.2->1919.2  Cibeles Palace opens  [forza 0.0]
-  7:39.2-7:44.2  1919.8->1919.8  The first Metro line  [forza 0.0]
-  7:44.6-7:49.6  1931.3->1931.3  The Second Republic  [forza 0.0]
-  7:49.8-7:54.8  1936.5->1936.5  The coup fails in Madrid  [forza 0.0]
-  7:54.8-7:59.8  1936.7->1936.7  The first air raid  [forza 0.0]
-  7:59.8-8:04.8  1936.8->1936.8  The siege begins  [forza 0.0]
-  8:04.8-8:13.8  1936.8->1936.8  Madrid under siege (1936)  [forza 8.8, battle]
-  8:13.8-8:18.8  1936.8->1936.8  'They shall not pass'  [forza 0.0]
-  8:18.8-8:23.8  1939.2->1939.2  Madrid falls  [forza 0.0]
-  8:24.1-8:35.1  1947.9->1947.9  The Bernabéu opens  [forza 0.0]
-  8:35.2-8:40.2  1950.0->1950.0  A much bigger city  [forza 0.0]
-  8:40.3-8:51.3  1953.8->1953.8  Edificio España  [forza 0.0]
-  8:51.4-8:56.4  1957.8->1957.8  The Torre de Madrid  [forza 0.0]
-  8:56.4-9:07.4  1958.0->1958.0  The Torre de Madrid tops Spain's skyline (1957)  [forza 5.2, whoosh]
-  9:07.8-9:12.8  1970.0->1970.0  The M-30 ring road  [forza 0.0]
-  9:13.0-9:18.0  1975.9->1975.9  Franco dies  [forza 0.0]
-  9:18.1-9:23.1  1978.9->1978.9  A new constitution  [forza 0.0]
-  9:23.1-9:28.1  1980.0->1980.0  La Movida  [forza 0.0]
-  9:28.4-9:33.4  1991.0->1991.0  Two fountains, two clubs  [forza 0.0]
-  9:33.5-9:38.5  1992.0->1992.0  Atocha's new terminal  [forza 0.0]
-  9:38.5-9:49.5  1993.5->1993.5  Almudena is consecrated  [forza 0.0]
-  9:49.6-9:54.6  1997.8->1997.8  The Teatro Real reborn  [forza 0.0]
-  9:54.8-9:59.8  2004.2->2004.2  March 11, 2004  [forza 0.0]
-  9:60.0-10:05.0  2008.9->2008.9  Spain's tallest tower  [forza 0.0]
-  10:05.0-10:17.0  2009.6->2009.6  Four towers redraw the skyline (2007)  [forza 5.5, whoosh]
-  10:17.0-10:22.0  2011.0->2011.0  The M-30 goes underground  [forza 0.0]
+  0:01.0-0:04.2  860.0->860.0  One day, an empire  [forza 0.0]
+  0:04.2-0:07.7  860.0->863.5  A ridge above a small river  [forza 0.0]
+  0:07.7-0:12.2  864.0->869.0  Mayrit rises on the ridge  [forza 0.0]
+  0:12.2-0:16.7  869.5->905.5  The walls go up  [forza 0.0]
+  0:17.8-0:22.3  929.5->965.5  Named for water  [forza 0.0]
+  0:27.5-0:32.5  1085.0->1085.0  Madrid passes to Castile  [forza 0.0]
+  0:32.5-0:37.5  1085.3->1085.3  The Virgin in the wall  [forza 0.0]
+  0:37.5-0:42.5  1086.0->1108.5  Why locals are 'cats'  [forza 0.0]
+  0:42.6-0:48.1  1109.0->1125.5  The Moor's field  [forza 0.0]
+  0:48.1-0:53.1  1126.0->1129.5  A suburb beyond the wall  [forza 0.0]
+  0:53.1-0:58.1  1130.0->1170.0  Isidore the farmer  [forza 0.0]
+  0:59.5-1:04.0  1202.0->1221.5  A wall still unfinished  [forza 0.0]
+  1:04.0-1:09.0  1222.0->1262.0  A bear for a symbol  [forza 0.0]
+  1:11.1-1:17.1  1309.0->1357.0  The Cortes meet in Madrid  [forza 0.0]
+  1:18.2-1:23.2  1383.0->1423.0  A foreign lord  [forza 0.0]
+  1:23.9-1:28.9  1438.0->1478.0  A wall for the suburbs  [forza 0.0]
+  1:28.9-1:33.9  1480.0->1520.0  A town of 5,000  [forza 0.0]
+  1:34.0-1:39.0  1520.5->1520.5  The Comuneros rise  [forza 0.0]
+  1:40.7-1:47.7  1561.0->1561.0  Philip II moves the court to Madrid (1561)  [forza 6.2, crowd]
+  1:47.7-1:53.7  1561.0->1561.0  The court settles in Madrid  [forza 0.0]
+  1:54.4-1:59.4  1577.0->1577.0  The woman on the roof  [forza 0.0]
+  1:59.7-2:11.7  1584.0->1584.0  Puente de Segovia  [forza 0.0]
+  2:12.0-2:17.0  1590.0->1590.0  Nearly 100,000 people  [forza 0.0]
+  2:17.5-2:22.5  1601.0->1601.0  The court leaves for Valladolid  [forza 0.0]
+  2:23.1-2:28.1  1616.0->1616.0  Where Cervantes rests  [forza 0.0]
+  2:28.2-2:37.2  1617.0->1619.0  Plaza Mayor is completed (1619)  [forza 3.8, ding]
+  2:37.2-2:42.2  1619.0->1619.0  Plaza Mayor is finished  [forza 0.0]
+  2:42.3-2:47.3  1622.0->1622.0  A farmer becomes a saint  [forza 0.0]
+  2:47.4-2:52.4  1625.0->1625.0  Philip IV's wall  [forza 0.0]
+  2:52.7-2:57.7  1631.0->1631.0  Fire in the Plaza Mayor  [forza 0.0]
+  2:57.8-3:02.8  1633.0->1633.0  The Buen Retiro  [forza 0.0]
+  3:03.8-3:08.8  1656.0->1656.0  Las Meninas  [forza 0.0]
+  3:10.7-3:15.7  1700.0->1700.0  The Bourbons arrive  [forza 0.0]
+  3:16.8-3:21.8  1725.0->1725.0  The oldest restaurant  [forza 0.0]
+  3:22.1-3:34.1  1732.0->1732.0  Puente de Toledo  [forza 0.0]
+  3:34.2-3:45.2  1735.0->1735.0  The Alcázar burns (1734)  [forza 9.2, fire]
+  3:45.2-3:50.2  1735.0->1735.0  The Alcázar burns  [forza 0.0]
+  3:50.2-3:55.2  1735.0->1735.0  Saving a masterpiece  [forza 0.0]
+  3:55.3-4:00.3  1738.0->1738.0  A new palace  [forza 0.0]
+  4:00.4-4:05.4  1740.0->1740.0  The trail of the Rastro  [forza 0.0]
+  4:06.1-4:11.1  1755.0->1755.0  The Royal Palace is done  [forza 0.0]
+  4:11.1-4:25.1  1755.3->1755.3  The Royal Palace is finished (1755)  [forza 7.0, bell]
+  4:25.6-4:30.6  1766.2->1766.2  The Esquilache riots  [forza 0.0]
+  4:30.7-4:35.7  1770.0->1770.0  'From Madrid to heaven'  [forza 0.0]
+  4:36.1-4:41.1  1778.0->1778.0  The Puerta de Alcalá  [forza 0.0]
+  4:41.5-4:46.5  1788.0->1788.0  Goya paints a picnic  [forza 0.0]
+  4:47.4-4:52.4  1808.3->1808.3  The Second of May  [forza 0.0]
+  4:52.6-4:57.6  1812.6->1812.6  The French are driven out  [forza 0.0]
+  4:57.7-5:02.7  1814.0->1814.0  The Third of May  [forza 0.0]
+  5:02.9-5:07.9  1819.8->1819.8  The Prado opens  [forza 0.0]
+  5:07.9-5:18.9  1820.0->1820.0  The Prado opens (1819)  [forza 4.2, ding]
+  5:20.3-5:31.3  1850.9->1850.9  The Teatro Real opens  [forza 0.0]
+  5:31.3-5:42.3  1851.1->1851.1  The first railway station  [forza 0.0]
+  5:42.6-5:47.6  1858.5->1858.5  Water from the Lozoya  [forza 0.0]
+  5:47.7-5:52.7  1860.5->1860.5  The Ensanche plan  [forza 0.0]
+  5:52.8-5:57.8  1862.0->1862.0  Puerta del Sol rebuilt  [forza 0.0]
+  5:58.0-6:03.0  1868.7->1868.7  Walls down, Retiro open  [forza 0.0]
+  6:03.1-6:10.1  1871.0->1880.0  Castro's Ensanche grid takes shape (1871)  [forza 4.2, hammer]
+  6:10.3-6:15.3  1883.3->1883.3  Almudena's first stone  [forza 0.0]
+  6:15.6-6:20.6  1890.0->1890.0  Chotis in the meadow  [forza 0.0]
+  6:20.7-6:31.7  1892.0->1892.0  Atocha is rebuilt  [forza 0.0]
+  6:31.8-6:36.8  1894.0->1894.0  Churros past midnight  [forza 0.0]
+  6:36.8-6:41.8  1894.5->1894.5  A mouse with an address  [forza 0.0]
+  6:41.8-6:46.8  1896.0->1896.0  Twelve grapes at midnight  [forza 0.0]
+  6:47.0-6:52.0  1900.0->1900.0  Over half a million  [forza 0.0]
+  6:52.1-6:57.1  1902.2->1902.2  Real Madrid is born  [forza 0.0]
+  6:57.2-7:02.2  1903.3->1903.3  And Atlético  [forza 0.0]
+  7:02.5-7:10.5  1910.2->1910.3  The Gran Vía cuts through the old city (1910)  [forza 4.5, hammer]
+  7:10.5-7:15.5  1910.3->1910.3  The Gran Vía begins  [forza 0.0]
+  7:15.5-7:26.5  1911.5->1911.5  The Metropolis Building  [forza 0.0]
+  7:26.8-7:37.8  1919.2->1919.2  Cibeles Palace opens  [forza 0.0]
+  7:37.9-7:42.9  1919.8->1919.8  The first Metro line  [forza 0.0]
+  7:43.4-7:48.4  1931.3->1931.3  The Second Republic  [forza 0.0]
+  7:48.6-7:53.6  1936.5->1936.5  The coup fails in Madrid  [forza 0.0]
+  7:53.6-7:58.6  1936.7->1936.7  The first air raid  [forza 0.0]
+  7:58.6-8:03.6  1936.8->1936.8  The siege begins  [forza 0.0]
+  8:03.6-8:12.6  1936.8->1936.8  Madrid under siege (1936)  [forza 8.8, battle]
+  8:12.6-8:17.6  1936.8->1936.8  'They shall not pass'  [forza 0.0]
+  8:17.7-8:22.7  1939.2->1939.2  Madrid falls  [forza 0.0]
+  8:23.1-8:34.1  1947.9->1947.9  The Bernabéu opens  [forza 0.0]
+  8:34.2-8:39.2  1950.0->1950.0  A much bigger city  [forza 0.0]
+  8:39.4-8:50.4  1953.8->1953.8  Edificio España  [forza 0.0]
+  8:50.5-8:55.5  1957.8->1957.8  The Torre de Madrid  [forza 0.0]
+  8:55.5-9:06.5  1958.0->1958.0  The Torre de Madrid tops Spain's skyline (1957)  [forza 5.2, whoosh]
+  9:07.1-9:12.1  1970.0->1970.0  The M-30 ring road  [forza 0.0]
+  9:12.3-9:17.3  1975.9->1975.9  Franco dies  [forza 0.0]
+  9:17.4-9:22.4  1978.9->1978.9  A new constitution  [forza 0.0]
+  9:22.5-9:27.5  1980.0->1980.0  La Movida  [forza 0.0]
+  9:28.0-9:33.0  1991.0->1991.0  Two fountains, two clubs  [forza 0.0]
+  9:33.0-9:38.0  1992.0->1992.0  Atocha's new terminal  [forza 0.0]
+  9:38.1-9:49.1  1993.5->1993.5  Almudena is consecrated  [forza 0.0]
+  9:49.3-9:54.3  1997.8->1997.8  The Teatro Real reborn  [forza 0.0]
+  9:54.5-9:59.5  2004.2->2004.2  March 11, 2004  [forza 0.0]
+  9:59.8-10:04.8  2008.9->2008.9  Spain's tallest tower  [forza 0.0]
+  10:04.8-10:16.8  2009.6->2009.6  Four towers redraw the skyline (2007)  [forza 5.5, whoosh]
+  10:16.8-10:21.8  2011.0->2011.0  The M-30 goes underground  [forza 0.0]
   10:22.4-10:27.4  2024.0->2024.0  A city of 3.4 million  [forza 0.0]
 
 ANNO OGNI 30 s:
   0:00    860.0  (0.00 anni/s)
-  0:30    929.5  (0.00 anni/s)
-  1:00   1126.0  (0.00 anni/s)
-  1:30   1438.0  (0.00 anni/s)
-  2:00   1575.7  (18.80 anni/s)
-  2:30   1616.0  (0.00 anni/s)
-  3:00   1631.0  (0.00 anni/s)
+  0:30   1085.0  (0.00 anni/s)
+  1:00   1204.2  (4.33 anni/s)
+  1:30   1488.5  (7.99 anni/s)
+  2:00   1584.0  (0.00 anni/s)
+  2:30   1617.4  (0.22 anni/s)
+  3:00   1633.0  (0.00 anni/s)
   3:30   1732.0  (0.00 anni/s)
   4:00   1738.0  (0.00 anni/s)
   4:30   1766.2  (0.00 anni/s)
-  5:00   1812.6  (1.97 anni/s)
+  5:00   1814.0  (0.00 anni/s)
   5:30   1850.9  (0.00 anni/s)
-  6:00   1868.7  (12.70 anni/s)
+  6:00   1868.7  (0.00 anni/s)
   6:30   1892.0  (0.00 anni/s)
   7:00   1903.3  (0.00 anni/s)
   7:30   1919.2  (0.00 anni/s)
-  8:00   1936.8  (0.24 anni/s)
+  8:00   1936.8  (0.00 anni/s)
   8:30   1947.9  (0.00 anni/s)
   9:00   1958.0  (0.00 anni/s)
   9:30   1991.0  (0.00 anni/s)
-  10:00   2008.9  (9.48 anni/s)
+  10:00   2008.9  (0.28 anni/s)
   10:30    910.4  (38.26 anni/s)
 
-Velocita fuori dalle soste: mediana 32.51 anni/s, max 32.5 anni/s
-Soste: 96, 588 s (94% del giorno)
+Velocita fuori dalle soste: mediana 22.96 anni/s, max 23.0 anni/s
+Soste: 97, 593 s (95% del giorno)
 
 AVVISI:
   - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
-  - pacing story: la corsa tra i cartelli servirebbe 32.5 anni/s (tetto 25): alza regia.duration o accorcia hold_s

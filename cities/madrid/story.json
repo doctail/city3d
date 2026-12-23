@@ -838,6 +838,11 @@
    "url": "https://www.barcelo.com/guia-turismo/en/spain/madrid/things-to-do/fuente-de-neptuno/",
    "title": "Barcelo guide, Fountain of Neptune",
    "quote": "Real Madrid fans celebrate at Cibeles, Atlético fans at Neptune"
+  },
+  "S73": {
+   "url": "https://www.themakingofmadrid.com/2021/06/15/the-reconquest-of-madrid/",
+   "title": "The Making of Madrid, The reconquest of Madrid",
+   "quote": "1109: Almoravid troops camp below the walls of Mayrit; the area is now called Campo del Moro"
   }
  },
  "history": {
@@ -2481,7 +2486,10 @@
    "rho_max": 1400
   },
   "lens": 32,
-  "preset": "story_first"
+  "preset": "story_first",
+  "open": {
+   "story_lead": 0.0
+  }
  },
  "montaggio": {
   "channel": "TIMELAPSE CITIES",
@@ -2499,11 +2507,23 @@
   "cards": [
    {
     "y": 860.0,
+    "title": "One day, an empire",
+    "lines": [
+     "This frontier fort will one day be the capital of an empire."
+    ],
+    "hold_s": 3.2,
+    "src": [
+     "S3"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 860.0,
     "title": "A ridge above a small river",
     "lines": [
      "Madrid sits 650 m up on a high plateau, with mountains to the north."
     ],
-    "hold_s": 5.0,
+    "hold_s": 3.5,
     "src": [
      "S51"
     ],
@@ -2559,30 +2579,17 @@
     "conf": "high"
    },
    {
-    "y": 860.0,
+    "y": 864.0,
     "title": "Mayrit rises on the ridge",
     "lines": [
      "Around 860, Emir Muhammad I builds a walled citadel over the river."
     ],
-    "hold_s": 6.0,
+    "hold_s": 4.5,
     "src": [
      "S3",
      "S2"
     ],
     "conf": "medium"
-   },
-   {
-    "y": 929.0,
-    "title": "The Caliphate of Córdoba",
-    "lines": [
-     "Abd al-Rahman III takes the title of caliph in 929; by the late 10th century Mayrit is a frontier stronghold."
-    ],
-    "hold_s": 5.0,
-    "src": [
-     "S4",
-     "S1"
-    ],
-    "conf": "high"
    },
    {
     "y": 1085.0,
@@ -3245,7 +3252,7 @@
     "lines": [
      "The name Mayrit is usually linked to water channels, though scholars still argue."
     ],
-    "hold_s": 5.0,
+    "hold_s": 4.5,
     "src": [
      "S51"
     ],
@@ -3550,6 +3557,43 @@
     ],
     "conf": "medium",
     "kind": "sport"
+   },
+   {
+    "y": 869.5,
+    "title": "The walls go up",
+    "lines": [
+     "Stone walls climb the ridge around the little town."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S8"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1109.0,
+    "title": "The Moor's field",
+    "lines": [
+     "Tradition says an Almoravid army camped below the walls in 1109: hence Campo del Moro."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S73"
+    ],
+    "conf": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 1202.0,
+    "title": "A wall still unfinished",
+    "lines": [
+     "The council is still spending its fines on the new wall."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "S7"
+    ],
+    "conf": "medium"
    }
   ],
   "chapters": [
@@ -3599,7 +3643,13 @@
     "Population: INE census figures (via Wikipedia ES), historical estimates",
     "Music: Unicorn Heads, TrackTribe (YouTube Audio Library)"
    ]
-  }
+  },
+  "title_at": [
+   3.6,
+   4.2,
+   6.0,
+   6.8
+  ]
  },
  "legacy": {
   "metadata_file": "metadata_madrid.md",
