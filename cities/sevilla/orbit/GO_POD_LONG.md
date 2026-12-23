@@ -53,7 +53,7 @@ Spegni il pod SOLO quando in `full.log` compare `FINITO` E hai scaricato `out/se
 3. Audio (le due musiche coprono i 660 s ripartendo in coda; provato con tracce finte di 295 e 216 s: -14,0 LUFS): `python3 montaggio/sfx_kit.py sevilla --A "Waking to Reality.mp3" --B "Monument.mp3" --schedule cities/sevilla/orbit/long/schedule_long.json` -> `out/sevilla_audio.m4a`.
 4. Montaggio, una riga in `cmd` con i tre file nella stessa cartella:
 ```
-ffmpeg -y -i sevilla_full.mp4 -c:v libvpx-vp9 -i sevilla_overlay.webm -i sevilla_audio.m4a -filter_complex "[0:v]eq=contrast=1.03:saturation=1.08[b];[1:v][b]scale2ref=flags=lanczos[o][b2];[b2][o]overlay=format=auto,format=yuv420p[v]" -map "[v]" -map 2:a -c:v libx264 -preset slow -crf 18 -c:a copy -shortest -movflags +faststart sevilla_finale.mp4
+ffmpeg -y -i sevilla_full.mp4 -c:v libvpx-vp9 -i sevilla_overlay.webm -i sevilla_audio.m4a -filter_complex "[0:v]eq=saturation=0.80:contrast=1.03,colorbalance=rm=-0.05:bm=0.05:rh=-0.07:gh=-0.01:bh=0.07[b];[1:v][b]scale2ref=flags=lanczos[o][b2];[b2][o]overlay=format=auto,format=yuv420p[v]" -map "[v]" -map 2:a -c:v libx264 -preset slow -crf 18 -c:a copy -shortest -movflags +faststart sevilla_finale.mp4
 ```
 5. Copertine estratte dal video; versione LIGHT CON overlay in parti e `kit/qa_light.py` (un foglio ogni 2,5 s) prima dell'ok; metadata in `metadata_sevilla.md`.
 

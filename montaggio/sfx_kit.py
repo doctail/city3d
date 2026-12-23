@@ -191,9 +191,10 @@ def main():
     ap.add_argument('--test', type=float, help='solo i primi N secondi (prova)'); ap.add_argument('--fx-db', type=float, default=0.0, help='abbassa TUTTI gli effetti di N dB (es. 10)')
     ap.add_argument('--main', help='regex sui titoli delle soste: solo quelle tengono i loro effetti; gli effetti legati alle didascalie/cartelli si tolgono')
     ap.add_argument('--attack', type=float, default=0.0, help='attacco morbido (s) applicato a ogni effetto')
+    ap.add_argument('--fx-only', action='store_true', help='solo la traccia effetti (wav->m4a, senza musica ne loudnorm): la musica si mixa sul PC')
     ap.add_argument('--b-offset', type=float, default=5.0, help='secondo di B da cui parte')
     a = ap.parse_args(); slug = a.slug
-    if not a.A or not os.path.exists(a.A): sys.exit('ERRORE: serve --A traccia.mp3 (o KIT_MUSIC_A)')
+    if not a.fx_only and (not a.A or not os.path.exists(a.A)): sys.exit('ERRORE: serve --A traccia.mp3 (o KIT_MUSIC_A)')
     pick = lambda *ps: next((p for p in ps if p and os.path.exists(p)), None)
     story_p = pick(a.story, f'{ROOT}/cities/{slug}/story.json'); sched_p = pick(a.schedule, f'{ROOT}/schedule_{slug}.json', f'{ROOT}/cities/{slug}/schedule_{slug}.json')
     ev_p = pick(a.eventi, f'{HERE}/eventi_{slug}.json'); years_p = pick(f'{HERE}/years_{slug}.json')
@@ -246,7 +247,7 @@ def main():
         else: times.append((None, None, s_.get('caption', f'#{i}'))); print(f'  [sosta {i} "{s_.get("caption")}" senza tempo]')
     # ---- fissi ----
     place(city_hum(3.2), 0.0, 0.10)                                  # citta' oggi
-    place(whoosh(min(8.0, rt - rs + 0.2)), rs, 0.22)                 # riavvolgimento
+    if story.get('regia', {}).get('preset') != 'story_first': place(whoosh(min(8.0, rt - rs + 0.2)), rs, 0.22)   # riavvolgimento
     place(boom(3.0, 90), rt, 0.20)                                   # arrivo all'anno di partenza
     sub_t = EV.get('subscribe_t')
     if sub_t is not None: place(click(), sub_t, 0.20); place(ding(), sub_t + 0.08, 0.08)
@@ -265,6 +266,14 @@ def main():
     else:
         place(city_hum(10.0), FULL - 10.0, 0.08); peal(FULL - 7.0, notes=(330.0, 262.0), gain=0.07, rounds=1)
 
+    if a.fx_only:
+        os.makedirs(a.out, exist_ok=True); w = os.path.join(a.out, f'{slug}_fx.wav'); arr = np.clip(np.stack([fx[:int(DUR * SR)]] * 2, 1), -1, 1)
+        with wave.open(w, 'w') as f:
+            f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((arr * 32767).astype('<i2').tobytes())
+        subprocess.run([FFMPEG, '-loglevel', 'error', '-y', '-i', w, '-c:a', 'aac', '-b:a', '192k', w[:-4] + '.m4a'], check=True); os.remove(w)
+        times_ = [round(t0) for t0, _, _ in times if t0 is not None]
+        for t_, n_, tag in sorted(log): print(f'   {int(t_ // 60)}:{t_ % 60:04.1f}  {n_:<10} {tag}')
+        print('fx ok', len(log), 'soste', times_, 'peak', float(np.abs(arr).max())); return
     # ---- musica: tagli A -> B (-> A), coperti dalla sosta piu' vicina ----
     def near(t):   # sosta piu' vicina a t (distanza dall'intervallo), -> inizio sosta
         c = [(0 if t0 <= t <= t1 else min(abs(t - t0), abs(t - t1)), t0) for t0, t1, _ in times if t0 is not None]
