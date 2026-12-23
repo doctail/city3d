@@ -47,7 +47,7 @@
    [
     1300,
     80000,
-    "historical estimate"
+    "rough estimate"
    ],
    [
     1350,
@@ -62,22 +62,22 @@
    [
     1650,
     100000,
-    "historical estimate"
+    "rough estimate"
    ],
    [
     1657,
     50000,
-    "historical estimate"
+    "rough estimate"
    ],
    [
     1799,
     160000,
-    "historical estimate"
+    "rough estimate"
    ],
    [
     1801,
     130000,
-    "historical estimate"
+    "rough estimate"
    ],
    [
     1861,
@@ -855,14 +855,14 @@
    "quote": "first podesta of Genoa, 1191, from Brescia"
   },
   "S38": {
-   "url": "https://air.unimi.it/retrieve/dfa8b9a0-ba1d-748b-e053-3a05fe0a3a96/M.%20Calleri_Un%20notaio%20genovese...Oberto%20scriba%20de%20Mercato.pdf",
-   "title": "Calleri / studies on the May 1056 breve of Marquis Alberto",
-   "quote": "May 1056: Marquis Alberto confirms the customs of the Genoese (search summary)"
+   "url": "https://it.wikipedia.org/wiki/Storia_di_Genova",
+   "title": "Wikipedia IT, Storia di Genova",
+   "quote": "Simile indipendenza verrà poi confermata dal marchese Alberto dei Malaspina (famiglia originata dagli Obertenghi) nel 1056"
   },
   "S39": {
    "url": "https://en.wikipedia.org/wiki/Henry,_Count_of_Malta",
    "title": "Wikipedia EN, Henry, Count of Malta",
-   "quote": "Genoese privateer; Count of Malta from 1203; from 1206 took control of large parts of Crete"
+   "quote": "\"a Genoese adventurer, privateer, and pirate\"; Count of Malta; \"From 1206, Pescatore took control of large parts of Crete.\""
   },
   "S40": {
    "url": "https://en.wikipedia.org/wiki/Treaty_of_Turin_(1381)",
@@ -872,12 +872,12 @@
   "S41": {
    "url": "https://en.wikipedia.org/wiki/Battle_of_Ponza_(1435)",
    "title": "Wikipedia EN, Battle of Ponza (1435)",
-   "quote": "5 August 1435: Genoese victory, Alfonso V taken prisoner"
+   "quote": "5 August 1435; fleet under Biagio Assereto, sent by the Duke of Milan; \"Alfonso V, King of Aragon, was captured.\""
   },
   "S42": {
    "url": "https://en.wikipedia.org/wiki/Christopher_Columbus",
    "title": "Wikipedia EN, Christopher Columbus",
-   "quote": "born in the Republic of Genoa; 1492 voyage under the Spanish Crown"
+   "quote": "born in the Republic of Genoa 1451; 1492 voyage under Isabella I and Ferdinand II, landfall 12 October 1492"
   },
   "S43": {
    "url": "https://en.wikipedia.org/wiki/Corsican_Revolution",
@@ -885,9 +885,9 @@
    "quote": "The uprising began with a peasant revolt in December 1729"
   },
   "S44": {
-   "url": "https://www.museidigenova.it/en/paganinis-will",
-   "title": "Musei di Genova, Paganini will",
-   "quote": "violin bound to the city of Genoa to be perpetually preserved; Paganini died 1840"
+   "url": "https://en.wikipedia.org/wiki/Il_Cannone_Guarnerius",
+   "title": "Wikipedia EN, Il Cannone Guarnerius",
+   "quote": "bequeathed it to the city of Genoa; Paganini 1782-1840; \"my cannon violin\""
   },
   "S45": {
    "url": "https://it.wikipedia.org/wiki/Raffaele_De_Ferrari",
@@ -902,7 +902,12 @@
   "S47": {
    "url": "https://en.wikipedia.org/wiki/Cr%C3%AAuza_de_m%C3%A4",
    "title": "Wikipedia EN, Creuza de ma",
-   "quote": "released March 1984, sung entirely in the Genoese dialect"
+   "quote": "released March 1984, sung entirely in Ligurian (Genoese dialect)"
+  },
+  "S48": {
+   "url": "https://it.wikipedia.org/wiki/Sampierdarena",
+   "title": "Wikipedia IT, Sampierdarena",
+   "quote": "Via Cantore completata per la maggior parte del percorso nel 1935; inaugurata il 15 maggio 1938"
   }
  },
  "qa": {
@@ -1618,10 +1623,10 @@
     "from": 1100,
     "until": 1935,
     "src": [
-     "S23"
+     "S48"
     ],
-    "conf": "low",
-    "note": "Opening date [not verified]."
+    "conf": "medium",
+    "note": "Mostly completed 1935, inaugurated 15 May 1938 (it.wikipedia)."
    }
   ],
   "lost": [],
@@ -9162,10 +9167,10 @@
    },
    {
     "y": 1056,
-    "title": "Old customs, in writing",
+    "title": "A promise renewed",
     "lines": [
-     "Marquis Alberto formally confirms",
-     "the customs the Genoese already live by."
+     "Marquis Alberto confirms the independence",
+     "that a royal diploma gave the city in 958."
     ],
     "hold_s": 4,
     "src": [
@@ -9670,7 +9675,7 @@
     "title": "Paganini's gift",
     "lines": [
      "The great violinist dies. His will leaves",
-     "his favorite violin, \"the Cannon\", to Genoa."
+     "his violin, \"the Cannon\", to Genoa."
     ],
     "hold_s": 4,
     "src": [
