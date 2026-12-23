@@ -1,3 +1,5 @@
+**NON LANCIARE: in revisione** (regole story_first, tetti: GO in rifacimento).
+
 # GO pod: Siviglia Long camera alta (Timelapse Cities)
 **kit.view_gate: OK** (schedule_long.json giorno e schedule_long_night.json notte, sul clone pulito).
 Commit di render: `6c5880b` (branch `claude/affectionate-brahmagupta-3kwre1`, non su main: il pod fa checkout del commit).
