@@ -69,7 +69,7 @@ card('The Second Republic', SOL); card('The coup fails in Madrid', FRONT); card(
 card('The Bernabéu opens', 'Santiago Bernabéu Stadium', (1945.45, 1947.95)); card('A much bigger city', area(40.4300, -3.6900, 3000)); card('Edificio España', 'Edificio España', (1948.0, 1953.8))
 card('The Torre de Madrid', area(40.42447, -3.71238, 300)); card('The M-30 ring road', area(40.4230, -3.6650, 3000)); card('Franco dies', SOL); card('A new constitution', SOL)
 card("Atocha's new terminal", area(40.40608, -3.6905, 300)); card('Almudena is consecrated', 'Almudena Cathedral', (1950.0, 1993.45), orbit_d=380.0, orbit_el=27.0, orbit_az=300.0); card('The Teatro Real reborn', area(40.41823, -3.71054, 250))
-card('March 11, 2004', area(40.40608, -3.6905, 400)); card("Spain's tallest tower", area(40.4660, -3.6875, 500))
+card('March 11, 2004', area(40.40608, -3.6905, 400)); card("Spain's tallest tower", area(40.4630, -3.6875, 500))
 card('The M-30 goes underground', area(40.4000, -3.7150, 1500)); card('A city of 3.4 million', area(40.4230, -3.6950, 4000))
 card('A ridge above a small river', MAYRIT); card('Named for water', MAYRIT); card('The Virgin in the wall', area(40.4155, -3.7140, 250)); card("Why locals are 'cats'", VILLA)
 card('Isidore the farmer', VILLA); card('A bear for a symbol', VILLA); card('The woman on the roof', area(40.4180, -3.7022, 250)); card('Where Cervantes rests', area(40.4139, -3.6975, 250))
