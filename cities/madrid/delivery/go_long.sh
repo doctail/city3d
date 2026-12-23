@@ -9,7 +9,7 @@ nvidia-smi --query-gpu=name --format=csv,noheader | grep -q A40 && [ "$CU" = "0"
 echo "BANNER: $(git log -1 --oneline)"
 git merge-base --is-ancestor $PIN HEAD || { echo "STOP: manca il commit $PIN (codice vecchio o branch non unito)."; exit 3; }
 FILES="run.sh build_render.py kit tools city_madrid.json hist_madrid.py data_madrid_src cities/madrid/story.json cities/madrid/orbit/long"
-git diff --quiet $PIN HEAD -- $FILES || { echo "STOP: i file di render sono cambiati dopo $PIN. Chiedere in chat."; exit 4; }
+git diff --quiet $PIN HEAD -- $FILES ':(exclude)*.md' || { echo "STOP: i file di render sono cambiati dopo $PIN. Chiedere in chat."; exit 4; }
 git diff --quiet HEAD -- $FILES || { echo "STOP: file di render modificati a mano sul pod. Chiedere in chat."; exit 4; }
 for f in buildings land parks roads dem landmarks; do ls data_madrid_src/$f.*.gz >/dev/null 2>&1 || { echo "STOP: manca data_madrid_src/$f"; exit 4; }; done
 [ -s cities/madrid/orbit/long/schedule_long.json ] && [ -s cities/madrid/orbit/long/piano.json ] || { echo "STOP: mancano schedule o piano"; exit 4; }
