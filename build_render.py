@@ -1199,6 +1199,9 @@ if CITY.get('vegetation'):
             mm_ = _cxy(Polygon(ph_['r']).buffer(0), X, Y); VY[mm_] = _vn.minimum(VY[mm_], ph_['to'])
     for bx_, yv_ in CITY.get('veg_clear', []):   # cantieri senza edifici nelle celle (Expo 92: tutta l'isola sgombrata dal 1989)
         mm_ = (X > bx_[0]) & (X < bx_[2]) & (Y > bx_[1]) & (Y < bx_[3]); VY[mm_] = _vn.minimum(VY[mm_], yv_)
+    if _VC.get('skip_water'):   # opt-in (Genova): niente alberi dove la terra nasce dopo il 1248 (mare prima dei riempimenti)
+        for ph_ in _PH:
+            if ph_['from'] > 1248: VY[_cxy(Polygon(ph_['r']).buffer(10), X, Y)] = 0
     keep_ = VY > 1250; X, Y, SC, K, VY = X[keep_], Y[keep_], SC[keep_], K[keep_], VY[keep_]
     # tre forme di albero (tonda, pioppo stretto e alto, ombrello basso tipo pino/olivo), base della chioma a terra;
     # scala, rotazione e tono casuali per albero; la forma si sceglie per zona (rive: piu' pioppi; vega: piu' ombrelli)

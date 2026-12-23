@@ -107,7 +107,7 @@ C = {'Y0': Y0, 'Y1': Y1, 'POPMAX': POPMAX, 'EST_UNTIL': EST, 'TICKS': TICKS, 'po
 yrs_n = int(round(span)); NAME = name.upper()
 
 # ---- testi ----
-op = mont.get('open', [f'{NAME} TODAY', ''])
+op = mont.get('open') or [f'{NAME} TODAY', '']
 open2 = ([op[2], op[3]] if len(op) >= 4 else [f'{yrs_n:,} YEARS', mont.get('open_sub', 'Every building in its real year.')])
 text = {
     'open': [[0.3, round(rs - 0.1, 2), op[0], op[1] if len(op) > 1 else ''], [round(rs + 0.2, 2), round(rt, 2), open2[0], open2[1]]],

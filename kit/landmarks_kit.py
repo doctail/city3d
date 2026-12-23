@@ -245,7 +245,7 @@ class Ctx:
 # ================================================================== PRESET
 PRESETS = {}
 # preset in pietra: senza finestre "da ufficio" (a=0.05) salvo params.windows; palazzi/chiese a cupola/edifici dal 1800 con finestre
-STONE_KINDS = {'tower_square', 'tower', 'tower_round', 'bell_tower', 'campanile', 'cathedral', 'church', 'gate_towers', 'gate',
+STONE_KINDS = {'lanterna_genova', 'tower_square', 'tower', 'tower_round', 'bell_tower', 'campanile', 'cathedral', 'church', 'gate_towers', 'gate',
                'castle', 'wall_segment', 'walls', 'bridge_arches', 'bridge'}
 STONE_BEFORE = {'theatre': 1800, 'theater': 1800, 'roman_theatre': 1800, 'palace_courtyard': 1800, 'palace': 1800, 'church_dome': 1800, 'central_church': 1800, 'bullring': 1800,
                 'arena': 1800, 'amphitheatre': 1800, 'generic_footprint': 1800, 'footprint': 1800, 'building': 1800}
@@ -389,6 +389,37 @@ def lighthouse(ctx):
         z0, z1 = 3 + (h - 3) * i / n, 3 + (h - 3) * (i + 1) / n
         B.cone(x, y, rad * (1 - 0.25 * i / n), rad * (1 - 0.25 * (i + 1) / n), z0, z1, c if i % 2 == 0 else c2, A_STONE, 0.15 + 0.15 * i, 'body', seg=14)
     _tower_top(B, Frame(x, y, F.ang), 0, 0, rad * 1.6, h, 'lantern', c, col('red'), 0.85, plan='round')
+    return B
+
+
+@preset('lanterna_genova')
+def lanterna_genova(ctx):
+    """Lanterna di Genova: scoglio irregolare, casa del guardiano, due fusti quadrati con terrazze merlate e lanterna a cupola."""
+    B, F = Builder(ctx), ctx.F
+    x, y = F.cx, F.cy; h = float(ctx.g('h', 77.0)); w = float(ctx.g('w', 16.0)); c = ctx.g('c', 'limestone'); rk = float(ctx.g('rock', 46.0))
+    z = 0.0
+    for i, (k, dz, cc) in enumerate(((1.0, 4.0, '#a8987c'), (0.74, 4.0, '#bba98a'), (0.52, 3.0, '#cbbd9e'))):   # scoglio a gradoni
+        ring = [F.at(rk * k * (1 + 0.28 * math.sin(3 * a + i) + 0.14 * math.sin(7 * a + 2 * i)) * math.cos(a),
+                     rk * k * (1 + 0.28 * math.sin(3 * a + i) + 0.14 * math.sin(7 * a + 2 * i)) * math.sin(a)) for a in [j * math.tau / 18 for j in range(18)]]
+        B.prism(Polygon(ring), z, z + dz, cc, A_STONE, 0.0, 'found', simp=0); z += dz
+    house = F.rect(w * 0.55, w * 0.55 + 13, -6, 6)
+    B.prism(house, z, z + 7, 'stone', A_WIN, 0.1, 'body', simp=0); B.hip(house.buffer(0.5, join_style=2), z + 7, 3.5, col('red'), 0.15, 'roof')
+    def shaft(z0, z1, ww, f, g):
+        B.prism(F.rect(-ww / 2, ww / 2, -ww / 2, ww / 2), z0, z1, c, A_STONE, f, g, simp=0)
+    def terrace(z0, ww, f):
+        sq = F.rect(-ww / 2 - 2.0, ww / 2 + 2.0, -ww / 2 - 2.0, ww / 2 + 2.0)
+        B.prism(sq, z0, z0 + 2.2, 'stone2', A_STONE, f, 'roof', simp=0); B.merlons(sq, z0 + 2.2, c, f=f + 0.02, mh=2.0, mw=1.8, gap=1.6, maxn=28)
+    z1 = z + h * 0.52
+    shaft(z, z + 3, w + 4, 0.05, 'found'); shaft(z + 3, z1, w, 0.2, 'body'); terrace(z1, w, 0.45)
+    w2 = w * 0.74; z2 = z1 + h * 0.36
+    shaft(z1 + 2.2, z2, w2, 0.6, 'belfry'); terrace(z2, w2, 0.75)
+    for zz, ww, f in ((z + h * 0.18, w, 0.25), (z + h * 0.36, w, 0.3), (z1 + h * 0.14, w2, 0.62)):
+        openings(B, F, 0, 0, ww, zz, zz + 4.0, f, 'body', n=1, ow=2.2)
+    wx, wy = F.at(0, 0); r = w2 * 0.34
+    B.cyl(wx, wy, r, z2 + 2.2, z2 + 10.0, 'glass', A_WIN, 0.85, 'lantern', seg=10)
+    B.cyl(wx, wy, r + 0.8, z2 + 10.0, z2 + 11.0, 'iron', A_STONE, 0.9, 'lantern', seg=10)
+    B.dome(wx, wy, r, z2 + 11.0, r * 1.1, col('iron'), f=0.94)
+    B.cone(wx, wy, 0.5, 0.1, z2 + 11.0 + r, z2 + 17.0 + r, 'iron', f=0.97, g='lantern', seg=6)
     return B
 
 

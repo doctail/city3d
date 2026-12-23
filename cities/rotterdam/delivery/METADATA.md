@@ -4,7 +4,7 @@ File pronti da incollare (stessa cartella): `title.txt` (+ `title_nl/it/fr.txt`)
 Impostazioni: categoria Education; lingua inglese; contenuto alterato/sintetico: NO (nessuna immagine AI; i dati sono aperti); schermata finale = ultimi 20 s; attribuzione OSM (ODbL) e 3DBAG (CC BY 4.0) obbligatoria: gia' nella descrizione, non toglierla.
 
 ## Titolo (62 caratteri)
-EVOLUTION OF ROTTERDAM | 3D City Timelapse (1340-NOW) | No AI
+Rotterdam: Wiped Out in One Afternoon, Rebuilt | 686 Years in a 3D Timelapse | 3D City Timelapse (1340-NOW) | No AI
 Traduzioni: nl `EVOLUTIE VAN ROTTERDAM | 3D-tijdlapse van de stad (1340-NU) | Geen AI` · it `EVOLUZIONE DI ROTTERDAM | Timelapse 3D della città (1340-OGGI) | Senza IA` · fr `ÉVOLUTION DE ROTTERDAM | Timelapse 3D de la ville (1340-AUJOURD'HUI) | Sans IA`.
 
 ## Descrizione EN (prima riga = promessa nei primi 150 caratteri)
