@@ -136,6 +136,15 @@ def cathedral():
     r.prism(F.rect(-51.6, -50.9, -3.6, 1.6), 0.0, 10.0, DK, STO, 0.55, 'hierros')
     r.prism(F.rect(-51.6, -50.9, -3.0, 1.0), 14.0, 18.5, DK, STO, 0.6, 'hierros')
     r.prism(F.rect(-51.5, -49.5, -4.0, 2.0), 25, 28, HW, STO, 0.75, 'hierros'); r.prism(F.rect(-51.3, -49.7, -2.5, 0.5), 28, 30.5, HW, STO, 0.8, 'hierros')
+    # ordini leggibili da lontano: cornicioni scuri, colonne chiare a tutta altezza, medaglione ovale sopra il portone
+    CO = '#8a7458'
+    for z in (11.5, 20.0):
+        r.prism(F.rect(-52.0, -50.9, -5.4, 3.4), z, z + 1.1, CO, STO, 0.65, 'hierros')
+        r.prism(F.rect(-53.4, -52.4, -10.2, -5.0), z, z + 1.0, CO, STO, 0.66, 'hierros'); r.prism(F.rect(-53.4, -52.4, 3.0, 8.2), z, z + 1.0, CO, STO, 0.66, 'hierros')
+    for t in (-5.0, -3.9, 1.9, 3.0):
+        x, y = F.at(-52.1, t); r.prism(circ(x, y, 0.55, 8), 0, 20.0, '#fbf3de', STO, 0.7, 'hierros')
+    x, y = F.at(-51.8, -1); r.prism(circ(x, y, 1.9, 10), 20.8, 24.6, '#fbf3de', STO, 0.85, 'hierros', top=CO)
+    r.prism(F.rect(-53.9, -53.4, -2.2, 0.2), 21.6, 23.8, DK, STO, 0.87, 'hierros')
     x, y = F.at(-50.5, -1); r.cone(x, y, 0.6, 0.1, 30.5, 33.5, '#c9a94a', STO, 0.95, 'hierros', 6)
     for t in (-15.0, 13.0, -9.0, 7.0):
         x, y = F.at(-53.0 if abs(t + 1) > 10 else -51.5, t); r.cone(x, y, 0.9, 0.1, 17 if abs(t + 1) > 10 else 22, 21 if abs(t + 1) > 10 else 26, HW, STO, 0.85, 'hierros', 6)

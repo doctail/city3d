@@ -43,14 +43,14 @@ for t in np.arange(0, T - 8, 0.5):
     if np.degrees(np.ptp(az[m])) < 3 and np.ptp(G[m, :2], axis=0).max() < 25 and abs(yr(t + 8) - yr(t)) > 10: bad.append(t)
 print(f'(b) camera ferma > 8 s con anno che avanza > 10: {len(bad) or "nessuna"}'); ok &= not bad
 # (c) soggetto di ogni voce: target della story (dopo gli override) o punto dichiarato qui sotto
-SUBJ = {'The Citadel goes': (39.4725, -0.3658), 'Russafa joins the city': (39.4625, -0.3725), 'The seaside towns join': (39.4690, -0.3350),
+SUBJ = {'The baroque Iron Gate (1703-41)': 'porta', 'The Citadel goes': (39.4725, -0.3658), 'Russafa joins the city': (39.4625, -0.3725), 'The seaside towns join': (39.4690, -0.3350),
         'The Turia floods': (39.4760, -0.3730), 'THE GREAT FLOOD (14 October 1957)': (39.4760, -0.3730), 'The Plan Sur': (39.4520, -0.3870),
         'PLAN SUR: THE RIVER IS MOVED (1964-69)': (39.4520, -0.3870), 'The river is moved': (39.4520, -0.3870), 'A garden in the riverbed': (39.4720, -0.3660),
         'Calatrava arrives': (39.4720, -0.3640), "The America's Cup": (39.4590, -0.3250), 'DANA, 29 October 2024': (39.4350, -0.4000),
         'Stone bridges over the Turia': (39.4770, -0.3700), 'A hospital for the mad': (39.4702, -0.3815), 'Balansiya surrenders': (39.4757, -0.3762), 'The Cathedral and the water court': 'Cathedral',
         'Torres de Serrans': 'Torres de Serrans', 'El Micalet': 'Micalet', 'Torres de Quart': 'Torres de Quart', 'La Llotja de la Seda': 'La Llotja de la Seda',
         'Ciutat de les Arts i les Ciències': 'Hemisferic',
-        'The baroque Iron Gate (1703-41)': 'Cathedral', 'The bullring (1850-59)': 'Plaza de Toros', 'North Station (1906-17)': 'Estació del Nord',
+        'The bullring (1850-59)': 'Plaza de Toros', 'North Station (1906-17)': 'Estació del Nord',
         'Central Market (1915-28)': 'Mercat Central', 'Mestalla stadium (1923)': (39.47453, -0.35816), 'City Hall square (1931-33)': 'City Hall (Casa Consistorial)',
         'Oceanogràfic, Palau de les Arts, Àgora (2001-09)': 'Oceanografic', 'The Ensanche (1887)': (39.4680, -0.3700),
         'A convent becomes the main square (1891)': (39.4703, -0.3769), 'The Regional Exhibition': (39.4735, -0.3670),
@@ -58,9 +58,10 @@ SUBJ = {'The Citadel goes': (39.4725, -0.3658), 'Russafa joins the city': (39.46
 out = []; nc = 0
 for a, b, n in sorted(ev):
     sj = SUBJ.get(n, (39.4753, -0.3758))   # non in elenco = scheda sulla citta': il centro storico deve essere in quadro
+    if sj == 'porta': sj, pt = None, (34.0, -10.0, D.zdem(34.0, -10.0) + 14.0)   # facciata della porta, non il centro della cattedrale
     if isinstance(sj, str):
         g = D.target(sj); pt = (g["x"], g["y"], D.zdem(g["x"], g["y"]) + min(g["h"] * 0.45, 220))
-    else: q_ = pr.L(*sj); pt = (*q_, D.zdem(*q_))
+    elif sj is not None: q_ = pr.L(*sj); pt = (*q_, D.zdem(*q_))
     best = min((max(abs(v) for v in ndc(t, *pt)), t) for t in np.arange(a + 0.5, b, 0.5))[0]
     nc += 1
     if best > 0.85: out.append(f'{n} ({best:.2f})')
@@ -90,7 +91,9 @@ dy = np.diff([yr(t) for t in np.arange(13.0, T, 0.05)]); print(f'(e) anni all\'i
 # (f) zoom: monumento al centro durante la sosta, camera sopra 45 m
 zz = []
 for a, b, n in s['zoom_t']:
-    g = D.target(n); m = (a + b) / 2; q = ndc(m, g["x"], g["y"], D.zdem(g["x"], g["y"]) + min(g["h"] * 0.45, 220)); p, _ = at(m)
+    g = D.target(n); m = (a + b) / 2
+    if n == 'Cathedral' and abs(a - 270.6) < 2: g = {**g, 'x': 34.0, 'y': -10.0, 'h': 33.0}   # zoom sulla Porta di Ferro: il soggetto e' la porta, non il centro della chiesa
+    q = ndc(m, g["x"], g["y"], D.zdem(g["x"], g["y"]) + min(g["h"] * 0.45, 220)); p, _ = at(m)
     d = np.linalg.norm(p - np.array([g["x"], g["y"], D.zdem(g["x"], g["y"])]))
     if max(abs(q[0]), abs(q[1])) > 0.2: zz.append(n)
     print(f'    zoom {a:6.1f}-{b:6.1f} anno {yr(m):7.1f} {n[:34]:34s} distanza {d:5.0f} m, altezza {g["h"]:.0f} m')

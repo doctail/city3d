@@ -109,11 +109,12 @@ PAN = [['The Furs of Valencia', 39.4770, -0.3700, 0.6, 1.0],
 # b) anni che corrono durante una scheda (mura che cadono, parco): [titolo scheda, anno finale]
 RAMP = {'Balansiya surrenders': 1238.8, 'The walls come down': 1868.0, 'A garden in the riverbed': 1988.5}
 RAMP_T = 6.5   # s di raccordo del pan
-PAN_LATO = {'The seaside towns join': -80}   # camera da sud: Cabanyal al centro, mare a destra, citta' a sinistra
+PAN_LATO = {}   # il mare e' inquadrato dalle correzioni per tempo (c)
 TIGHT = {'Hemisferic': 0.85, 'Oceanografic': 1.5}   # Oceanografic piu' largo: resta in quadro anche la citta'
 # monumenti vicini che crescono nella stessa sosta (la scheda li nomina): [nome dello zoom, monumento, anno iniziale, anno finale]
 VICINI = [['Hemisferic', 'Museu de les Ciencies', 1998.0, 2000.9], ['Oceanografic', 'Palau de les Arts', 2001.0, 2005.8], ['Oceanografic', 'Agora', 2008.5, 2009.5]]
 pr = RK.Proj.of(st)
+DD = RK.Data(st, DATA)
 for fn in ('schedule_valencia.json',):
     p = os.path.join(OUT, fn); s = json.load(open(p))
     win = {c['title']: (c['t_in'], c['t_out']) for c in s['cards']}
@@ -153,6 +154,45 @@ for fn in ('schedule_valencia.json',):
         u = np.clip((T - (a - 1)) / 4, 0, 1); v = np.clip((T - (b - 3)) / 4, 0, 1)
         w = u * u * (3 - 2 * u) * (1 - v * v * (3 - 2 * v))
         Pn = Gn + (Pn - Gn) * (1 - (1 - TIGHT[n]) * w)[:, None]
+    # c) correzioni del gate LIGHT: inquadrature scritte per tempo [t, [x, y, z], distanza, azimut, elevazione], raccordi ri/ro
+    def at(t):   # inquadratura corrente all'istante t (per tenerla ferma sul soggetto)
+        i = int(np.argmin(abs(T - t))); V = Pn[i] - Gn[i]; d = float(np.linalg.norm(V))
+        return Gn[i].tolist(), d, math.degrees(math.atan2(V[1], V[0])), math.degrees(math.asin(V[2] / d))
+    def focus(keys, ri, ro):
+        global Pn, Gn
+        keys = [[t, [g[0], g[1], DD.zdem(g[0], g[1]) + g[2]], d, a, e] if rel else [t, g, d, a, e] for t, g, d, a, e, rel in [(*k, True) if len(k) == 5 else k for k in keys]]
+        kt = [k[0] for k in keys]; az = np.degrees(np.unwrap(np.radians([k[3] for k in keys])))
+        V = Pn - Gn; d = np.linalg.norm(V, axis=1); a0 = np.degrees(np.arctan2(V[:, 1], V[:, 0])); el = np.degrees(np.arcsin(V[:, 2] / d))
+        u = np.clip((T - (kt[0] - ri)) / ri, 0, 1); v = np.clip((T - kt[-1]) / ro, 0, 1)
+        w = u * u * (3 - 2 * u) * (1 - v * v * (3 - 2 * v))
+        tt = np.clip(T, kt[0], kt[-1]); j = np.clip(np.searchsorted(kt, tt, side='right') - 1, 0, max(len(kt) - 2, 0))
+        x = np.clip((tt - np.array(kt)[j]) / np.maximum(np.array(kt)[np.minimum(j + 1, len(kt) - 1)] - np.array(kt)[j], 1e-6), 0, 1); x = x * x * (3 - 2 * x)
+        K = lambda c: np.array(c)[j] * (1 - x) + np.array(c)[np.minimum(j + 1, len(kt) - 1)] * x
+        G2 = np.stack([K([k[1][i] for k in keys]) for i in range(3)], 1)
+        Gn = Gn + (G2 - Gn) * (1 - (1 - w) ** 2)[:, None]   # il punto guardato arriva prima, poi la camera scende
+        # differenza di azimut continua nel tempo (mai salti di 360 gradi a meta' raccordo)
+        df = np.degrees(np.unwrap(np.radians(K(az) - a0))); m = int(np.argmin(abs(T - (kt[0] + kt[-1]) / 2))); df -= 360.0 * np.round(df[m] / 360.0)
+        d = d * (K([k[2] for k in keys]) / d) ** w; a0 = a0 + df * w; el = el + (K([k[4] for k in keys]) - el) * w
+        a0, el = np.radians(a0), np.radians(el)
+        Pn = Gn + d[:, None] * np.stack([np.cos(el) * np.cos(a0), np.cos(el) * np.sin(a0), np.sin(el)], 1)
+    hold = lambda t0, t1, G, d, az, el, drift=-0.6: [[t0, G, d, az - drift * (t1 - t0) / 2, el], [t1, G, d, az + drift * (t1 - t0) / 2, el]]
+    # Porta di Ferro di fronte (la facciata guarda a SO), Micalet di lato
+    focus(hold(*win['The baroque Iron Gate (1703-41)'], [34.0, -10.0, 14.0], 125.0, -120.0, 49.0, -0.8), 5.0, 5.0)
+    # Hemisferic fermo in quadro per tutta la sua scheda
+    g_, d_, a_, e_ = at(win['Ciutat de les Arts i les Ciències'][0] + 4.5)
+    focus([k + [False] for k in hold(*win['Ciutat de les Arts i les Ciències'], g_, 265.0, -76.0, 25.0)], 3.0, 3.2)
+    # mare: prima citta' e Cabanyal insieme (camera da nord), poi il villaggio; mai solo campi
+    cab = [*pr.L(39.4700, -0.3285), 15.0]; mid = [(cab[0] + 0.0) / 2, (cab[1] - 350.0) / 2, 15.0]
+    a, b = win['The seaside towns join']
+    focus([[a - 0.3, mid, 6600.0, 90.0, 46.0], [a + 0.8, mid, 6600.0, 90.0, 46.0], [a + 4.3, cab, 1900.0, 80.0, 40.0], [b - 1.0, cab, 1800.0, 76.0, 40.0]], 3.0, 3.5)
+    # piena tenuta ferma, poi Plan Sur piu' vicino, da sud: citta' dietro, canale in primo piano
+    g_, d_, a_, e_ = at(win['The Turia floods'][0] + 2.0)
+    focus([k + [False] for k in hold(win['The Turia floods'][0] + 2.0, win['THE GREAT FLOOD (14 October 1957)'][1], g_, d_, a_, e_)], 2.0, 1.0)
+    gs = [*pr.L(39.4545, -0.3830), 10.0]   # a meta' fra centro e nuovo alveo: citta' in alto, canale in primo piano
+    focus(hold(win['The Plan Sur'][0], win['The river is moved'][1], gs, 5600.0, -102.0, 52.0, -0.5), 3.5, 3.5)
+    # primi 30 s: si parte vicini e di lato, la camera gira e si apre
+    V = Pn - Gn; e = np.sin(np.clip(T / 30.0, 0, 1) * math.pi / 2); th = np.radians(42.0 * (1 - e)); k_ = 0.6 + 0.4 * e
+    Pn = Gn + np.stack([V[:, 0] * np.cos(th) - V[:, 1] * np.sin(th), V[:, 0] * np.sin(th) + V[:, 1] * np.cos(th), V[:, 2]], 1) * k_[:, None]
     s['cam'] = [[k[0], [round(float(v), 1) for v in Pn[i]], [round(float(v), 1) for v in Gn[i]], k[3]] for i, k in enumerate(s['cam'])]
     if True:
         for name, y1 in RAMP.items():
