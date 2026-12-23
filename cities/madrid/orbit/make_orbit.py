@@ -86,6 +86,8 @@ for s in S:   # la sosta viene PRIMA delle schede con lo stesso anno: y1 non sup
 dd = sys.argv[1] if len(sys.argv) > 1 else 'data_madrid'
 od = sys.argv[2] if len(sys.argv) > 2 else 'cities/madrid/orbit/long'
 os.makedirs(od, exist_ok=True)
+from kit import view_gate as VG
+VG.fix_recap = lambda *a_, **k_: None   # Madrid: il recap parte fermo sul forte e poi si allarga con la citta' (il punto fisso del kit la lasciava fuori quadro)
 RK.run(st, data_dir=dd, out_dir=od, regia_dir=od, write=True, quiet=False)
 p = os.path.join(od, 'schedule_madrid.json')
 s = json.load(open(p))
