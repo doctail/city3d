@@ -626,10 +626,15 @@ def chunked(name, items, z, m, kind, binw=3.0):
     groups = {}
     for ring, yv in items: groups.setdefault(int(yv // binw) if yv < 9000 else 99999, []).append(ring)
     objs = []
+    # opt-in SCHED['road_jitter'] (Short Valencia, 23 dic): i nastri delle strade si sovrappongono alla stessa quota e Cycles li rende
+    # a spicchi neri; una quota leggermente diversa per nastro (max 8 cm, binari sopra, sotto le lastre a 0,19 m) li toglie. Senza il flag nulla cambia.
+    jit_ = bool((SCHED or {}).get('road_jitter')) and name.split('_')[0] in ('streets', 'rails')
+    n_ = 0
     for k_, rings in sorted(groups.items()):
         bm_ = bmesh.new()
         for r_ in rings:
-            try: bm_.faces.new([bm_.verts.new((x, y, z)) for x, y in r_])
+            n_ += 1; zz = z + ((0.065 + (n_ % 10) * 0.001) if name.startswith('rails') else (n_ % 31) * 0.002) if jit_ else z
+            try: bm_.faces.new([bm_.verts.new((x, y, zz)) for x, y in r_])
             except ValueError: pass
         if not len(bm_.faces): bm_.free(); continue
         bmesh.ops.triangulate(bm_, faces=bm_.faces)
@@ -656,6 +661,7 @@ for rc_ in RECLAIM:
 # terra a fasi (DATA/landphases.json [{"r", "from", "to", "c": field|urban|park}]): lastra di terra visibile solo negli anni
 # [from, to); fuori dalla finestra si vede l'acqua sotto. Serve dove l'acqua va e viene (Siviglia: Tablada 1926, Chapina 1950-92)
 _PH = json.load(open(f'{DATA}/landphases.json')) if os.path.exists(f'{DATA}/landphases.json') else []
+_PH = _PH + list((SCHED or {}).get('landphases_extra', []))   # opt-in (Short Valencia): toppe di terreno solo per questa regia (specchi d'acqua che all'anno mostrato non esistono ancora)
 _ph_items = {}; _ph_cut = []
 for ph_ in _PH:
     q_ = Polygon(ph_['r']).buffer(0)
