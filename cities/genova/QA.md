@@ -73,3 +73,8 @@
 - Misure: edifici in acqua 0 nel 100, 1300, 1930, 2026; navi in porto 3 / 12 / 13 / 13 (7 navi scartate sulle rotte esterne perche' toccano terra). regia_check story_first OK (tempo morto e camera ferma solo nel recap 627-648), view_gate OK, gate acqua PASS, test 6 falliti noti / 62 ok.
 - LIGHT con overlay, 22 fogli guardati (un fotogramma ogni 2,5 s, non il movimento): GATE GIALLO, 11 fogli con difetti (`QA_LIGHT_genova.md`).
 - Difetti principali: forti senza citta' leggibile (6:05-6:20, 6:50-7:05); citta' tagliata 1:00-1:07; viste moderne pallide (9:30-9:47, 10:17-10:25); quasi fisse Lanterna 5:10-5:35 e Carlo Felice 7:32-7:55; raccordi di mare 2:07-2:22; recap ancora dall'alto.
+
+## 7° giro (24/12): difetti del 6° corretti
+- `regia.orbit.hero`: inquadrature esplicite e stacchi per Lanterna (1128 e 1543), Sperone, Diamante, Carlo Felice (due viste), Carignano, Principe; scelte cercando città visibile dietro il monumento. `h_path`: antico-medievale alzato a 800-950 (città non tagliata), moderno più vicino; foschia `haze_k` 70000, `haze_start` 2500.
+- regia_check story_first OK (tempo morto / camera ferma solo nel recap), view_gate OK, gate acqua PASS.
+- GATE LIGHT GIALLO: 4 fogli con difetti (1:00 orlo basso; 5:10-5:20 molto mare; Diamante 6:52-7:02 città piccola al margine).

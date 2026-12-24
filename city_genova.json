@@ -44,7 +44,7 @@
  "land_half_m": 40000,
  "grid_deg": 0,
  "marsh": false,
- "haze_k": 38000,
+ "haze_k": 70000,
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "None",
@@ -359,7 +359,7 @@
  "fire_spots": {
   "Mago destroys Genoa": 16
  },
- "haze_start": 1500,
+ "haze_start": 2500,
  "tall_core": {
   "x": -200,
   "y": 150,
