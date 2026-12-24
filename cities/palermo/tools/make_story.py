@@ -160,17 +160,25 @@ hist = {
   {'name': 'Air raids of 1943', 'ring': [[38.1230, 13.3640], [38.1215, 13.3725], [38.1150, 13.3720], [38.1160, 13.3640]], 'y': 1943.0, 'y1': 1943.6, 'destroy': False, 'flames': 45, 'smoke': 9, 'src': ['S10'], 'conf': 'medium'}]}
 
 # colori naturali (ordine del proprietario: niente arancio/giallo da cartone): tufo chiaro, coppi spenti
-WALL = ['#cdb898', '#d6c6a8', '#c4ae90', '#ddd3bd', '#bfa68c', '#d2bda2', '#c9b9a0', '#e2dac8']
-ROOF = ['#9c6655', '#a67262', '#8f6254', '#b08070', '#97705f', '#8c7a6e', '#a19488', '#b39a88']
-STYLE = {'flood_water': '#3d8fb0', 'flood_rough': 0.05, 'wall_old': WALL, 'wall_new': WALL, 'low': WALL, 'mid': WALL, 'wall_anc': WALL[:5],
-         'roof_old': ROOF, 'roof_new': ROOF, 'old_roof': ROOF, 'roof': ROOF, 'sun_color': [1.0, 0.93, 0.85], 'urban': ['#c9bda6', '#c2b59d', '#cdc2ac', '#beb19a', '#c6b9a2', '#bcae97'], 'urban_dark': '#cfc4ae'}
-def harbour():
+# colori dalla foto del proprietario (24/12): muri crema/ocra, cotto chiaro, terrazze piane; mare blu; monti di roccia e macchia
+WALL = ['#d9c5a1', '#cdb28a', '#e2d7bd', '#c2a57d', '#e9e1cf', '#d0bfa3', '#be9a73', '#dcceaf', '#e5dcc8', '#cbb291']
+ROOF = ['#ae7a5f', '#ba8a6c', '#a07059', '#c2997c', '#ae8872', '#b38165', '#a97a65', '#c6a68c']
+FLAT = ['#cfc8bb', '#c2bbad', '#d9d2c4', '#b7aea2', '#cebda6', '#bc9d87']
+STYLE = {'flood_water': '#2b7396', 'flood_rough': 0.06, 'wall_old': WALL, 'wall_new': WALL, 'low': WALL, 'mid': WALL, 'wall_anc': WALL[:5],
+         'roof_old': ROOF, 'roof_new': ROOF, 'old_roof': ROOF, 'roof': ROOF, 'era_split': 1900,
+         'roof_mix': {'flat_old': 0.18, 'flat_new': 0.75, 'flat': FLAT, 'shade': 0.1, 'patio': 0.15, 'patio_col': ['#8d8474', '#5f6e3f']},
+         'water': '#1d5a80', 'water2': '#2b7b9c', 'water_coat': 0.5, 'water_glint': 0.12, 'tree': '#36522a', 'grass': '#5c7438',
+         'urban': ['#d3c4a8', '#c9ba9e', '#d9ccb2', '#c4b497', '#cfc0a2', '#bdae92'], 'urban_dark': '#dbcfb8', 'street': '#cfc6b4',
+         'hill': {'z0': 60.0, 'z1': 750.0, 'maquis': '#3c4a2c', 'rock': '#706a5f', 'n0': 0.55, 'n1': 0.8}, 'haze': [0.60, 0.72, 0.86]}
+def harbour():   # moli e dighe moderni: terra visibile solo dal 1575
     from shapely.geometry import Polygon
     from shapely.ops import unary_union
     land = unary_union([Polygon(q['ext'], q['holes']) for q in json.load(open('data_palermo/land.json'))]).buffer(0)
     box = Polygon([xy(a, b) for a, b in [(38.1212, 13.3712), (38.1250, 13.3690), (38.1300, 13.3695), (38.1390, 13.3735), (38.1390, 13.3920), (38.1205, 13.3920)]])
-    g = land.intersection(box)
-    return [[ll(x, y) for x, y in list(q.simplify(3).exterior.coords)[:-1]] for q in getattr(g, 'geoms', [g]) if q.area > 500]
+    far = Polygon([xy(a, b) for a, b in [(38.1150, 13.3690), (38.1700, 13.3690), (38.1700, 13.4100), (38.1150, 13.4100)]])
+    thin = land.difference(land.buffer(-70).buffer(72)).intersection(far)
+    g = unary_union([land.intersection(box), thin])
+    return [[ll(x, y) for x, y in list(q.simplify(3).exterior.coords)[:-1]] for q in getattr(g, 'geoms', [g]) if q.area > 400]
 for i, r in enumerate(harbour(), 1):
     hist['water'].append({'name': f'Modern piers {i}', 'ring': r, 'from': 1575, 'to': 9999, 'c': 'field', 'src': ['S12'], 'conf': 'low'})
 city = {'slug': 'palermo', 'name': 'Palermo', 'country': 'Italy', 'lat0': LAT0, 'lon0': LON0, 'radius_m': 10000, 'start_year': -734, 'end_year': 2026,
@@ -179,6 +187,12 @@ city = {'slug': 'palermo', 'name': 'Palermo', 'country': 'Italy', 'lat0': LAT0, 
                 [1330, 51000, 'historical estimate'], [1480, 25000, 'rough estimate'], [1600, 100000, 'rough estimate'], [1798, 140000, 'rough estimate'],
                 [1861, 199911, 'census'], [1901, 309566, 'census'], [1931, 379905, 'census'], [1951, 490692, 'census'], [1981, 701782, 'census'], [2001, 686722, 'census'], [2021, 635439, 'census']],
  'pop_src': ['S1'], 'data_reliable_from': 1919, 'style': STYLE,
+ 'dem_exag': 1.7,
+ 'look': {'sun_el': 38, 'exposure': -2.45, 'sky_tint': [0.93, 0.97, 1.06], 'sky_gain': 2.4,
+          'sky_ramp': [[0.55, 0.68, 0.84], [0.07, 0.22, 0.62], [0.70, 0.80, 0.92], [0.36, 0.56, 0.86], [0.17, 0.40, 0.80]], 'field_colors': ['#77814a', '#8a8f55', '#9b955f', '#6d7a43', '#a59c6a']},
+ 'city_overrides': {'haze_k': 42000, 'haze_start': 3500, 'tree_scale': [2.4, 4.2], 'ships': 'cities/palermo/traffic.json',
+                    'marina': [{'line': [[38.12105, 13.36860], [38.12105, 13.37060]], 'from': 1955}, {'line': [[38.12165, 13.36870], [38.12165, 13.37090]], 'from': 1965},
+                               {'line': [[38.12045, 13.36900], [38.12045, 13.37070]], 'from': 1975}, {'line': [[38.12225, 13.36930], [38.12225, 13.37130]], 'from': 1985}]},
  'eras': [[-734, 'Phoenician Ziz', '#c9a24a'], [-254, 'Roman Panormus', '#a50f15'], [831, 'Arab Balarm', '#2f6b3a'], [1072, 'Norman kingdom', '#b5654a'],
           [1282, 'Aragon and Spain', '#a03a3a'], [1734, 'Bourbons', '#7cb06a'], [1861, 'Italy', '#c98a4a']],
  'polities': [{'y': y, 'name': n, 'flag_colors': f, 'src': ['S1'], 'conf': 'medium'} for y, n, f in [
@@ -190,9 +204,9 @@ qa = {'accept': [{'check': 'nastri', 'reason': 'ritagli di strada ai bordi del t
 story = {'version': 1, 'qa': qa, 'city': city, 'sources': sources, 'history': hist, 'landmarks': landmarks,
  'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'soste': soste, 'rmin': 0.5, 'rmax': 8.0, 'lm_recap': True,
            'orbit': {'deg_s': 2.0, 'el': 36, 'dem': True, 'terrain_z': True,
-                     'horizon': {'from_year': -734, 'mm': 30, 'pitch': 9, 'el_city': 20, 'az': [200, 262], 'period': 60, 'ramp': 3.5,
+                     'horizon': {'from_year': -734, 'mm': 30, 'pitch': 9, 'el_city': 20, 'az': [75, 215], 'period': 130, 'ramp': 3.5,
                                  'c_path': [[-734, -550, -250], [800, -150, -100], [1600, 100, 0], [1860, -100, 300], [1930, -400, 900], [1970, -1000, 2000], [2026, -1100, 2100]],
-                                 'h_path': [[-734, 1100], [800, 1800], [1600, 2200], [1860, 2700], [1930, 3200], [1970, 3900], [2026, 4200]], 'below': 4.0, 'pitch_max': 14},
+                                 'h_path': [[-734, 1000], [800, 1500], [1600, 1800], [1860, 2200], [1930, 2700], [1970, 3300], [2026, 3600]], 'below': 4.0, 'pitch_max': 14},
                      'hero': [{'target': 'Zisa', 'titles': ['The Zisa, a summer palace (1175)'], 'd': 170, 'h': 75, 'sweep': 60, 'blend': 2.5, 'blend_out': 2.5, 'city': [0, 0]}],
                      'c_path': [[-734, -550, -250], [800, -150, -100], [1600, 100, 0], [1860, -100, 300], [1930, -400, 900], [1970, -1000, 2000], [2026, -1100, 2100]],
                      'alt_path': [[-734, 550], [800, 1100], [1600, 1600], [1860, 2100], [1930, 2900], [1970, 3700], [2026, 4000]]}},
