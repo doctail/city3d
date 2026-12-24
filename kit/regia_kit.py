@@ -1014,7 +1014,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         def lerp3(a, b, u): return tuple(a[i] + (b[i] - a[i]) * u for i in range(3))
         for t0, t1, s in SOSTA_T:
             tg = s.get('_tg')
-            if tg is None or (tg.get('kind') != 'landmark' and 'orbit_d' not in s) or t1 - t0 < ZIN + ZOUT + 1.0: continue   # orbit_d sulla sosta: zoom anche su aree/incendi
+            if tg is None or (tg.get('kind') != 'landmark' and 'orbit_d' not in s and 'orbit_d' not in (s.get('_c') or {})) or t1 - t0 < ZIN + ZOUT + 1.0: continue   # orbit_d sulla sosta: zoom anche su aree/incendi
             mul, el = SHOT.get(s.get('shot', 'medium'), SHOT['medium'])
             _o = dict(s.get('_c') or {}); _o.update({k_: v_ for k_, v_ in s.items() if k_.startswith('orbit_')})   # opt-in per sosta/scheda: orbit_d (m), orbit_el (gradi), orbit_az (gradi, da dove guarda la camera)
             d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * dof(t0 + ZIN)); T3 = (tg['x'], tg['y'], (_gz(tg['x'], tg['y']) if _dem is not None else (D.zdem(tg['x'], tg['y']) if TZ else 0.0)) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale

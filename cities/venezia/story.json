@@ -265,7 +265,7 @@
     "conf": "high"
    },
    {
-    "y": 1866.8,
+    "y": 1865.99,
     "name": "Kingdom of Italy",
     "flag_colors": [
      "#009246",
@@ -422,11 +422,12 @@
    ],
    "sun_energy": 4.2,
    "emerge_field": "#5d6b47",
-   "water_spec": 0.08,
+   "water_spec": 0,
    "wave_strength": 0.35,
    "sky_light": 0.5,
    "zoom_exposure": -0.45,
-   "zoom_street": "#565b61"
+   "zoom_street": "#565b61",
+   "glint_free": true
   }
  },
  "sources": {
@@ -2822,6 +2823,27 @@
     ],
     "conf": "medium",
     "note": "Wooden bridge on the Rialto site; position approximate."
+   },
+   {
+    "name": "Rialto pontoon bridge",
+    "line": [
+     [
+      45.437897,
+      12.336135
+     ],
+     [
+      45.438148,
+      12.335697
+     ]
+    ],
+    "w": 6,
+    "y": 1181,
+    "d": 1255,
+    "src": [
+     "rialto"
+    ],
+    "conf": "medium",
+    "note": "Boat bridge of 1181; line as the wooden bridge."
    }
   ],
   "floods": [
@@ -3397,20 +3419,19 @@
   },
   {
    "name": "La Fenice",
-   "kind": "generic_footprint",
+   "kind": "profile_stack",
    "at": [
     45.43353,
     12.33346
    ],
    "footprint": "auto",
    "params": {
-    "h": 25,
-    "roof": "hip",
-    "c": "#d6d0c2",
-    "roof_c": "#8f5c4c",
-    "dome_c": "#8a949c",
-    "accent_c": "#d0ccc0",
-    "top_c": "#c2bcae"
+    "file": "cities/venezia/models/fenice.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -3423,24 +3444,52 @@
     "fenice"
    ],
    "conf": "high",
-   "note": "Stylised shape; size and orientation to check in the light render."
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
   },
   {
    "name": "Molino Stucky",
-   "kind": "generic_footprint",
+   "kind": "profile_stack",
    "at": [
     45.42775,
     12.31952
    ],
-   "footprint": "auto",
+   "footprint": [
+    [
+     45.428587,
+     12.318927
+    ],
+    [
+     45.427909,
+     12.318569
+    ],
+    [
+     45.427167,
+     12.318979
+    ],
+    [
+     45.426877,
+     12.319363
+    ],
+    [
+     45.426823,
+     12.31967
+    ],
+    [
+     45.428207,
+     12.3204
+    ],
+    [
+     45.428397,
+     12.319721
+    ]
+   ],
    "params": {
-    "h": 32,
-    "roof": "gable",
-    "c": "#94604f",
-    "roof_c": "#8f5c4c",
-    "dome_c": "#8a949c",
-    "accent_c": "#d0ccc0",
-    "top_c": "#c2bcae"
+    "file": "cities/venezia/models/molino_stucky.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -3453,7 +3502,7 @@
     "stucky"
    ],
    "conf": "high",
-   "note": "Stylised shape; size and orientation to check in the light render."
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
   },
   {
    "name": "Santa Lucia Station",
@@ -3513,7 +3562,7 @@
    {
     "y0": 1181,
     "y1": 1181.6,
-    "dur": 5,
+    "dur": 8,
     "caption": "The first Rialto crossing (1181)",
     "target": "area:[45.4380,12.3359,220]",
     "shot": "medium",
@@ -3522,7 +3571,9 @@
      "rialto"
     ],
     "conf": "medium",
-    "weight": 6
+    "weight": 6,
+    "orbit_d": 420,
+    "orbit_el": 38
    },
    {
     "y0": 1325,
@@ -3607,7 +3658,12 @@
      "fenice"
     ],
     "conf": "high",
-    "weight": 6
+    "weight": 6,
+    "lm_y0": 1793.2,
+    "lm_y1": 1793.25,
+    "orbit_az": 80,
+    "orbit_d": 230,
+    "orbit_el": 34
    },
    {
     "y0": 1846,
@@ -3884,7 +3940,12 @@
     ],
     "conf": "medium",
     "target": "St Mark's Basilica",
-    "shot": "close"
+    "shot": "close",
+    "orbit_az": 262,
+    "orbit_d": 300,
+    "orbit_el": 38,
+    "lm_y0": 1063.0,
+    "lm_y1": 1094.05
    },
    {
     "y": 1082,
@@ -3904,9 +3965,9 @@
    },
    {
     "y": 1095,
-    "title": "First gondola on record",
+    "title": "The gondola has a name",
     "lines": [
-     "The word appears in a document in 1094."
+     "The word is already written down by now."
     ],
     "hold_s": 4.5,
     "src": [
@@ -3963,7 +4024,10 @@
     ],
     "conf": "medium",
     "target": "St Mark's Basilica",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_az": 262,
+    "orbit_d": 280,
+    "orbit_el": 38
    },
    {
     "y": 1228,
@@ -3987,13 +4051,16 @@
      "A wooden bridge with a section that lifts",
      "for tall ships."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "rialto"
     ],
     "conf": "medium",
     "target": "area:[45.438,12.3345,300]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 430,
+    "orbit_el": 36,
+    "orbit_az": 200
    },
    {
     "y": 1291,
@@ -4002,14 +4069,16 @@
      "Furnaces start fires. A law sends",
      "the glassmakers to their own island."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "murano"
     ],
     "conf": "medium",
     "kind": "people",
     "target": "area:[45.458,12.353,500]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 800,
+    "orbit_el": 40
    },
    {
     "y": 1295,
@@ -4033,14 +4102,17 @@
      "A rebellion fails. Legend says an old woman",
      "stopped it by dropping a stone mortar."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "tiepolo"
     ],
     "conf": "medium",
     "kind": "legend",
     "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 450,
+    "orbit_el": 40,
+    "orbit_az": 80
    },
    {
     "y": 1340,
@@ -4087,7 +4159,12 @@
     "conf": "medium",
     "kind": "people",
     "target": "Doge's Palace",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_az": 225,
+    "orbit_d": 330,
+    "orbit_el": 34,
+    "lm_y0": 1420.0,
+    "lm_y1": 1424.05
    },
    {
     "y": 1380,
@@ -4116,7 +4193,12 @@
     ],
     "conf": "medium",
     "target": "Frari Basilica",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_az": 107,
+    "orbit_d": 330,
+    "orbit_el": 32,
+    "lm_y0": 1430.0,
+    "lm_y1": 1441.0
    },
    {
     "y": 1423,
@@ -4203,14 +4285,16 @@
      "Jews are ordered to live on one small island.",
      "The word \"ghetto\" spreads from here."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "ghetto"
     ],
     "conf": "medium",
     "kind": "people",
     "target": "area:[45.4453,12.3266,200]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 500,
+    "orbit_el": 40
    },
    {
     "y": 1520,
@@ -4219,14 +4303,16 @@
      "At its peak the Arsenal can turn out",
      "nearly one ship a day."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "arse"
     ],
     "conf": "medium",
     "kind": "people",
     "target": "area:[45.4355,12.352,350]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 750,
+    "orbit_el": 38
    },
    {
     "y": 1551,
@@ -4274,7 +4360,12 @@
     "conf": "medium",
     "kind": "tradition",
     "target": "Redentore",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_az": 0,
+    "orbit_d": 280,
+    "orbit_el": 32,
+    "lm_y0": 1586.0,
+    "lm_y1": 1592.05
    },
    {
     "y": 1600,
@@ -4322,7 +4413,12 @@
     "conf": "medium",
     "kind": "tradition",
     "target": "Santa Maria della Salute",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_az": 8,
+    "orbit_d": 320,
+    "orbit_el": 30,
+    "lm_y0": 1665.0,
+    "lm_y1": 1687.0
    },
    {
     "y": 1637,
@@ -4378,14 +4474,17 @@
      "Vivaldi teaches violin to the orphan girls",
      "of the Pieta."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "vivaldi"
     ],
     "conf": "medium",
     "kind": "people",
     "target": "area:[45.4341,12.3452,200]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 500,
+    "orbit_el": 38,
+    "orbit_az": 200
    },
    {
     "y": 1720,
@@ -4393,14 +4492,17 @@
     "lines": [
      "Caffe Florian opens. It is still there."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "florian"
     ],
     "conf": "medium",
     "kind": "food",
     "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 420,
+    "orbit_el": 42,
+    "orbit_az": 100
    },
    {
     "y": 1744,
@@ -4487,13 +4589,16 @@
     "lines": [
      "After a plebiscite the city enters the kingdom."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "hist"
     ],
     "conf": "medium",
     "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 520,
+    "orbit_el": 36,
+    "orbit_az": 150
    },
    {
     "y": 1880,
@@ -4501,13 +4606,15 @@
     "lines": [
      "New land and docks rise at Santa Marta."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "port"
     ],
     "conf": "medium",
     "target": "area:[45.434,12.311,400]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 850,
+    "orbit_el": 40
    },
    {
     "y": 1895,
@@ -4523,7 +4630,12 @@
     ],
     "conf": "medium",
     "target": "Molino Stucky",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_az": 18,
+    "orbit_d": 330,
+    "orbit_el": 30,
+    "lm_y0": 1895.9,
+    "lm_y1": 1895.95
    },
    {
     "y": 1902,
@@ -4576,13 +4688,15 @@
     "lines": [
      "A road bridge arrives at Piazzale Roma."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "liberta"
     ],
     "conf": "medium",
     "target": "area:[45.4385,12.318,300]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 750,
+    "orbit_el": 38
    },
    {
     "y": 1941,
@@ -4590,14 +4704,16 @@
     "lines": [
      "Venezia wins the Italian Cup, beating Roma."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "fc"
     ],
     "conf": "medium",
     "kind": "sport",
     "target": "area:[45.4279,12.3636,250]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 600,
+    "orbit_el": 40
    },
    {
     "y": 1945,
@@ -4620,13 +4736,16 @@
      "The worst flood on record. The square",
      "and ground floors go under."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "flood"
     ],
     "conf": "medium",
     "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 480,
+    "orbit_el": 36,
+    "orbit_az": 225
    },
    {
     "y": 1975,
@@ -4650,7 +4769,7 @@
     "lines": [
      "Carnival returns after almost two centuries."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "carnival",
      "hist"
@@ -4658,7 +4777,10 @@
     "conf": "medium",
     "kind": "tradition",
     "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 450,
+    "orbit_el": 40,
+    "orbit_az": 95
    },
    {
     "y": 1996,
@@ -4673,7 +4795,12 @@
     ],
     "conf": "medium",
     "target": "La Fenice",
-    "shot": "close"
+    "shot": "close",
+    "orbit_az": 80,
+    "orbit_d": 230,
+    "orbit_el": 34,
+    "lm_y0": 1996.0,
+    "lm_y1": 1996.0
    },
    {
     "y": 2008,
@@ -4682,13 +4809,15 @@
      "A new glass-and-steel bridge spans",
      "the Grand Canal."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "costit"
     ],
     "conf": "medium",
     "target": "area:[45.4398,12.3192,200]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 420,
+    "orbit_el": 36
    },
    {
     "y": 2020,
@@ -4732,7 +4861,7 @@
     "title": "Saving Venice"
    }
   ],
-  "label_years": true,
+  "label_years": false,
   "recap": {
    "seconds": 20,
    "text": "1,100 years on the water"
@@ -4747,6 +4876,19 @@
     "History: Wikipedia EN/IT and Port of Venice (full list in the description)",
     "Building ages are estimates by district: a reconstruction, not a survey"
    ]
-  }
+  },
+  "label_area": [
+   220,
+   1700,
+   230,
+   900
+  ],
+  "label_skip": [
+   [
+    "St Mark's Campanile",
+    1902.5,
+    1912.3
+   ]
+  ]
  }
 }

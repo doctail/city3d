@@ -200,9 +200,10 @@
    0.955
   ],
   "emerge_field": "#5d6b47",
-  "water_spec": 0.08,
+  "water_spec": 0,
   "zoom_exposure": -0.45,
-  "zoom_street": "#565b61"
+  "zoom_street": "#565b61",
+  "glint_free": true
  },
  "cover": {
   "cam": [

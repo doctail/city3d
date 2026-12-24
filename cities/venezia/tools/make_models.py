@@ -142,6 +142,45 @@ def campanile_old():                                 # prima del 1513: canna e c
 def campanile_top():
     m = M(*P.L(45.43404, 12.33904)); _top(m); m.save('campanile_top')
 
+def _M(x, y, deg):
+    m = M(x, y); a = math.radians(deg); m.u = (math.cos(a), math.sin(a)); m.v = (-m.u[1], m.u[0]); return m
+
+def fenice():                                         # La Fenice: u verso il campo (facciata neoclassica), sala, torre scenica
+    m = _M(67.1, -395.1, 20.7); W, BK, RF, DK, GD, W2 = '#ccc8bc', '#ab907f', '#8f5c4c', '#2e2420', '#b39a63', '#bab4a5'
+    def gable(a0, a1, hw, z, h, c, n=6):
+        for i in range(n): m.box(a0, a1, -hw * (1 - i / n), hw * (1 - i / n), z + h * i / n, z + h * (i + 1) / n, c)
+    m.box(-20, 28, -17, 17, 0, 17, BK); gable(-20, 28, 17.6, 17, 7, RF)                        # sala
+    m.box(-37, -20, -16, 16, 0, 28, BK); gable(-37.4, -19.6, 16.6, 28, 7, RF)                  # torre scenica
+    m.box(28, 34, -15, 15, 0, 20, W)                                                           # avancorpo di facciata
+    for b in (-7.5, -2.5, 2.5, 7.5): m.cyl(37.5, b, 0.85, 0.8, 9.5, W, 0.4, 'body')
+    m.box(34, 39, -9.5, 9.5, 0, 0.8, W2); m.box(34, 39, -9.5, 9.5, 9.5, 11, W)                 # gradino e trabeazione
+    for b in (-9, 0, 9): m.box(34, 34.4, b - 2, b + 2, 0.8 if b == 0 else 2.0, 7.5, DK); m.box(34, 34.4, b - 1.8, b + 1.8, 12.5, 17.5, DK)
+    gable(32.5, 34.6, 15.6, 20, 6, W, 8)                                                       # frontone
+    m.box(34.0, 34.8, -1.6, 1.6, 18.2, 19.8, GD)                                               # la fenice dorata
+    m.save('fenice')
+
+def stucky():                                         # Molino Stucky: fronte neogotico sul canale (v = nord), torre con cuspide, ali a timpani
+    m = _M(-1013.0, -964.0, -19.0); BK, BK2, RF, W, DK = '#94604f', '#a37f6d', '#8f5c4c', '#ccc8bc', '#2e2420'
+    def wins(a0, a1, z0, z1, dz=5.0, da=5.0, b=0.0):
+        z = z0
+        while z + 2.6 <= z1:
+            a = a0 + 2.0
+            while a + 1.8 <= a1: m.box(a, a + 1.8, b, b + 0.35, z, z + 2.6, DK); a += da
+            z += dz
+    m.box(-50, -18, -30, 0, 0, 30, BK); wins(-50, -18, 3, 28)
+    for i in range(7): m.box(-50 + i * 5, -47.4 + i * 5, -2, 0, 30, 32.6, BK2)                  # merli
+    m.box(-18, 2, -28, 2.5, 0, 45, BK); wins(-18, 2, 3, 36, b=2.5)                              # torre
+    m.box(-19, 3, -29, 3.5, 36.5, 38, W); m.box(-19, 3, -29, 3.5, 45, 46.5, W)
+    x, y = m.at(-8, -12.7); m.prim('cone', [x, y, 14.5, 0.3, 46.5, 66, RF], 0.95, 'spire'); m.H = max(m.H, 66)
+    for a in (-17, 1):
+        for b in (-27, 1.5): m.cyl(a, b, 2.2, 40, 51, BK2, 0.9, 'crown'); m.cone(a, b, 2.8, 0.1, 51, 58, RF, 0.96)
+    m.box(2, 52, -34, 0, 0, 22, BK); wins(2, 52, 3, 20)                                         # ali: tre timpani a gradoni
+    for c in (10, 27, 44):
+        for i in range(6): m.box(c - 8 * (1 - i / 6), c + 8 * (1 - i / 6), -34, 0, 22 + 1.6 * i, 23.6 + 1.6 * i, BK if i % 2 else BK2)
+        m.box(c - 0.9, c + 0.9, -1.5, 0.4, 31.6, 34.5, W)
+    m.box(-50, 52, 0, 0.6, 14.5, 15.6, W)
+    m.save('molino_stucky')
+
 def ducale():
     m = M(*P.L(45.43397, 12.340307)); W, W2, PK, PK2, DK, RF = '#d6d2c7', '#c2bcae', '#c6aaa0', '#976e64', '#3a2c27', '#9aa0a5'
     A, B = 35, 41                                                      # semilati est-ovest (u) e nord-sud (v)
@@ -252,4 +291,4 @@ def salute():
         m.box(sg * 12 - 2.2, sg * 12 + 2.2, -44, -39.6, 0, 36, W); m.cone(sg * 12, -41.8, 2.8, 0.1, 36, 44, LD, 0.9)
     m.save('salute')
 
-rialto(); salute()
+rialto(); salute(); fenice(); stucky()
