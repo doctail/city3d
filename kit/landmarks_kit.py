@@ -519,6 +519,74 @@ def genova_opera(ctx):
     return B
 
 
+@preset('palermo_massimo')
+def palermo_massimo(ctx):
+    """Teatro Massimo: scalinata e pronao di sei colonne con frontone (verso -u), tamburo colonnato, grande cupola ribassata, torre scenica."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(130.0, 90.0); x0, x1 = -L / 2, L / 2; wc = '#d9b073'; st = '#ead2a0'; dc = '#8d8a6e'; rc = '#b0603f'; h = 26.0
+    _piazza(B, F, x0 - 45, x1 + 10, -W / 2 - 14, W / 2 + 14)
+    B.prism(F.rect(x0 + 18, x1, -W / 2, W / 2), 0.8, h, wc, A_WIN, 0.15, 'body', top=rc, simp=0)
+    B.prism(F.rect(x0 + 17, x1 + 1, -W / 2 - 1, W / 2 + 1), h, h + 2, st, A_STONE, 0.3, 'body', top=rc, simp=0)
+    for k in range(4):   # scalinata
+        B.prism(F.rect(x0 - 16 + k * 3, x0 + 2, -W * 0.3, W * 0.3), 0.8 + k * 1.1, 1.9 + k * 1.1, st, A_STONE, 0.4, 'facade', simp=0)
+    for i in range(6):
+        px, py = F.at(x0, -W * 0.25 + i * W * 0.1); B.cyl(px, py, 1.9, 5.2, h - 4, st, A_STONE, 0.55, 'facade', seg=10)
+    B.prism(F.rect(x0 - 3, x0 + 19, -W * 0.3, W * 0.3), h - 4, h + 1, st, A_STONE, 0.65, 'facade', simp=0)
+    B.gable(F, x0 - 3, x0 + 19, -W * 0.3, W * 0.3, h + 1, 9, st, st, 0.7)
+    cx, cy = F.at(x0 + L * 0.42, 0); r = W * 0.33
+    B.cyl(cx, cy, r + 2, h, h + 7, wc, A_WIN, 0.6, 'drum', seg=32)
+    for i in range(24):
+        a = 2 * math.pi * i / 24; B.cyl(cx + (r + 2.4) * math.cos(a), cy + (r + 2.4) * math.sin(a), 0.8, h + 1, h + 7, st, A_STONE, 0.65, 'drum', seg=6)
+    B.cyl(cx, cy, r + 3, h + 7, h + 9, st, A_STONE, 0.7, 'drum', seg=32)
+    B.dome(cx, cy, r + 1, h + 9, r * 0.72, dc, f=0.8, g='dome')
+    B.cyl(cx, cy, 4.0, h + 8 + r * 0.72, h + 15 + r * 0.72, st, A_WIN, 0.9, 'lantern', seg=10)
+    B.prism(F.rect(x1 - 34, x1 - 6, -W * 0.34, W * 0.34), h, h + 16, wc, A_WIN, 0.5, 'body', top=rc, simp=0)
+    B.gable(F, x1 - 34, x1 - 6, -W * 0.34, W * 0.34, h + 16, 8, wc, rc, 0.75)
+    return B
+
+
+@preset('palermo_politeama')
+def palermo_politeama(ctx):
+    """Politeama: tamburo semicircolare a due ordini di colonne e arco d'ingresso (verso -u) con quadriga di bronzo."""
+    B, F = Builder(ctx), ctx.F
+    r = float(ctx.g('r', 40.0)); wc = '#e6c896'; st = '#f4ead2'; red = '#b4553c'; br = '#3f5348'
+    x, y = F.at(0, 0)
+    B.cyl(x, y, r, 0.8, 16, wc, A_WIN, 0.15, 'body', seg=36)
+    for i in range(36):
+        a = 2 * math.pi * i / 36; px, py = x + (r + 1.4) * math.cos(a), y + (r + 1.4) * math.sin(a)
+        B.cyl(px, py, 0.8, 0.8, 8.0, st, A_STONE, 0.3, 'body', seg=6); B.cyl(px, py, 0.7, 8.8, 15.0, red, A_STONE, 0.4, 'body', seg=6)
+    B.cyl(x, y, r + 2, 7.8, 8.8, st, A_STONE, 0.35, 'body', seg=36); B.cyl(x, y, r + 2, 15, 16.5, st, A_STONE, 0.45, 'body', seg=36)
+    B.cyl(x, y, r * 0.72, 16, 23, red, A_WIN, 0.55, 'drum', seg=32)
+    B.cone(x, y, r * 0.74, 3.0, 23, 30, '#9aa0a0', f=0.75, g='roof', seg=32)
+    B.prism(F.rect(-r - 9, -r + 8, -14, 14), 0.8, 28, wc, A_STONE, 0.6, 'facade', top=st, simp=0)
+    B.prism(F.rect(-r - 9.6, -r - 8, -6, 6), 0.8, 17, '#4a3a2e', A_STONE, 0.65, 'facade', simp=0)
+    B.prism(F.rect(-r - 10, -r + 9, -15, 15), 28, 30, st, A_STONE, 0.75, 'facade', simp=0)
+    for i in range(4):   # quadriga
+        B.prism(F.rect(-r - 6, -r + 0, -8 + i * 4.4, -5.6 + i * 4.4), 30, 34, br, A_STONE, 0.9, 'facade', simp=0)
+    B.cyl(*F.at(-r + 3, 0), 1.2, 30, 37, br, A_STONE, 0.95, 'facade', seg=6)
+    return B
+
+
+@preset('palermo_domes')
+def palermo_domes(ctx):
+    """Chiese arabo-normanne: blocco di pietra merlato con cupole rosse emisferiche (params n cupole, r, h)."""
+    B, F = Builder(ctx), ctx.F
+    n = int(ctx.g('n', 3)); r = float(ctx.g('r', 6.0)); h = float(ctx.g('h', 16.0)); c = '#d8b782'; red = '#c2392b'
+    step = 2 * r + 1.0; L = n * step + 2; W = 2 * r + 8
+    B.prism(F.rect(-L / 2, L / 2, -W / 2, W / 2), 0, h, c, A_STONE, 0.15, 'body', simp=0)
+    openings_ring(B, *F.at(0, 0), W / 2 + 0.05, h * 0.35, h * 0.75, 0.3, 'body', n=4, ow=2.0)
+    B.merlons(F.rect(-L / 2, L / 2, -W / 2, W / 2), h, c, f=0.45)
+    for i in range(min(n, 3) if n > 3 else n):
+        x, y = F.at(-L / 2 + 1 + step * (i + 0.5), 0)
+        B.cyl(x, y, r, h, h + r * 0.55, c, A_STONE, 0.55, 'drum', seg=20)
+        B.dome(x, y, r, h + r * 0.55, r, red, f=0.75, g='dome')
+    for j in range(max(0, n - 3)):   # cupole laterali e del campanile
+        x, y = F.at(-L / 2 + 1 + step * (0.5 + 2 * j), W / 2 + r * 0.7)
+        B.cyl(x, y, r * 0.7, 0, h * (1.0 + 0.5 * j), c, A_WIN, 0.6, 'body', seg=8)
+        B.dome(x, y, r * 0.7, h * (1.0 + 0.5 * j), r * 0.7, red, f=0.85, g='dome')
+    return B
+
+
 @preset('genova_commenda')
 def genova_commenda(ctx):
     """Commenda di Pre: ospizio di pietra a tre ordini di logge e chiesa romanica con campanile a guglia."""

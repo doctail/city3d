@@ -15,6 +15,8 @@ NO AI imagery. Every frame is rendered from open data. It is a reconstruction, n
 
 Which city should grow next? Tell me in the comments.
 
+Reference for St Mark's Square proportions: "San Marco 20M - 1cm" by studiodemarchi (Sketchfab), CC BY 4.0, https://sketchfab.com/3d-models/997891695caf458c9a2dafbfaed0c46e. Our own geometry.
+
 CHAPTERS
 0:00 A city on the mud (900)
 0:37 I · Islands of the doges
@@ -29,6 +31,8 @@ Venezia: la città costruita sull'acqua e sui pali di legno | 1.100 anni in 3D
 
 ## Descrizione (IT)
 Niente strade, niente colline, niente terra ferma: solo fango, acqua e milioni di pali. Guarda Venezia crescere nella sua laguna dall'anno 900 a oggi: Rialto, San Marco, l'Arsenale, le chiese della peste, il ponte verso la terraferma, il MOSE. E poi Marco Polo, le gondole, Vivaldi, la fuga di Casanova, il primo Ghetto, lo spritz, il baccalà. Nessuna immagine generata da IA: è una ricostruzione, le età degli edifici sono stime per zona.
+
+Riferimento per le proporzioni di piazza San Marco: "San Marco 20M - 1cm" di studiodemarchi (Sketchfab), CC BY 4.0. Geometria nostra.
 
 ## Tags
 venice, venezia, venice history, history of venice, venice 3d, city timelapse, 3d timelapse, republic of venice, serenissima, rialto bridge, st mark's basilica, venetian arsenal, venice lagoon, how venice was built, wooden piles, doge, gondola, medieval city, italy history, storia di venezia, no ai, timelapse cities
