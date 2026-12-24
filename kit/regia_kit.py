@@ -1087,6 +1087,8 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
         if R.get('lm_recap'): sched['lm_recap'] = True   # opt-in: nel recap i monumenti rifanno gli anni con la citta' (build_render)
+        HZ = (R.get('orbit') or {}).get('horizon')   # opt-in (Genova 23/12): viste larghe basse con orizzonte e cielo; le soste ravvicinate restano
+        if HZ: cam = sched['cam'] = horizon_shots(sched, D, HZ)
         HR = (R.get('orbit') or {}).get('hero')   # opt-in (Genova 23 dic): monumenti isolati (Lanterna, forti) che il city_lock toglieva dall'inquadratura
         if HR: cam = sched['cam'] = hero_shots(sched, D, HR); warn(f'hero: {len(HR)} inquadrature dedicate ai monumenti isolati')
         ts_v, cov_v = VG.series(sched, P_)
@@ -1220,6 +1222,43 @@ def hero_shots(sched, D, HR):
             k[1][2] = round(k[1][2] + float(h.get('lift', 0.0)) * 4.0 * u * (1.0 - u), 1)   # opt-in: la camera sale a meta' raccordo (niente inquadratura di solo mare)
             ut = u ** float(h.get('tg_pow_out', h.get('tg_pow', 1.0)) if k[0] > b else h.get('tg_pow', 1.0))   # opt-in: nel raccordo lo sguardo resta sulla citta' piu' a lungo (niente inquadratura di solo mare)
             k[2] = [round(q + (t_ - q) * ut, 1) for q, t_ in zip(k[2], tg)]
+    return out
+
+
+def horizon_shots(sched, D, HZ):
+    """regia.orbit.horizon {from_year, mm, pitch, el_city, az:[a,b] gradi (0 = nord, lato da cui si guarda), period s, ramp s,
+    c_path [[anno,x,y]], h_path [[anno, distanza_m]]}: fuori dagli zoom sulle soste (zoom_t) e dal recap la camera guarda la citta'
+    da lato mare, bassa (el_city gradi sul centro) con lo sguardo a `pitch` gradi: orizzonte e cielo in campo, citta' nella meta' bassa.
+    Il punto guardato e' sul piano della citta' (view_gate)."""
+    cam = sched['cam']; year = year_at_schedule(sched); ss = lambda u: (lambda v: v * v * (3 - 2 * v))(min(1.0, max(0.0, u)))
+    cp = HZ['c_path']; hp = HZ['h_path']; ramp = float(HZ.get('ramp', 3.5)); P = math.radians(float(HZ.get('pitch', 11.0)))
+    el = math.radians(float(HZ.get('el_city', 18.0))); a0, a1 = HZ.get('az', [110.0, 190.0]); per = float(HZ.get('period', 100.0))
+    Z = [(z[0], z[1]) for z in sched.get('zoom_t', [])]; rc = (sched.get('end_plan') or {}).get('recap'); fy = float(HZ.get('from_year', -1e9))
+    base = lambda y: (float(np.interp(y, [p[0] for p in cp], [p[1] for p in cp])), float(np.interp(y, [p[0] for p in cp], [p[2] for p in cp])),
+                      float(np.interp(y, [p[0] for p in hp], [p[1] for p in hp])))
+    tt = np.arange(0.0, sched['duration'] + 0.5, 0.5); S = np.array([base(year(t)) for t in tt])
+    k = np.ones(13) / 13.0; S = np.column_stack([np.convolve(np.pad(S[:, i], 6, mode='edge'), k, 'valid') for i in range(3)])   # anni a scatti: centro e distanza morbidi
+    t_fy = next((float(t) for t in tt if year(t) >= fy), sched['duration'])
+    out = []
+    for key in cam:
+        t = key[0]; w = ss((t - t_fy) / ramp)
+        for a, b in Z: w *= 1.0 - ss((t - (a - ramp)) / ramp) * (1.0 - ss((t - b) / ramp))
+        if rc: w *= 1.0 - ss((t - (rc[0] - ramp)) / ramp)
+        if w <= 0: out.append(list(key)); continue
+        cx, cy, h = (float(np.interp(t, tt, S[:, i])) for i in range(3))
+        az = math.radians((a0 + a1) / 2.0 + (a1 - a0) / 2.0 * (2 / math.pi) * math.asin(0.97 * math.sin(2 * math.pi * t / per)))   # oscillazione a velocita' quasi costante (mai ferma)
+        zc = D.zdem(cx, cy) + 10.0
+        h *= 1.0 + float(HZ.get('breath', -0.45)) * math.cos(2 * math.pi * t / per)   # in quadratura col giro: quando l'oscillazione si inverte la camera avanza o arretra
+        px, py = cx + h * math.sin(az), cy + h * math.cos(az); pz = zc + h * math.tan(el)
+        for i in range(10):   # mai dentro il rilievo e linea di vista libera fino al centro
+            u = i / 10.0; g = D.zdem(px + (cx - px) * u, py + (cy - py) * u) + (120.0 if i == 0 else 40.0)
+            if u < 0.9: pz = max(pz, (g - zc * u) / (1.0 - u))
+        Pt = min(math.radians(float(HZ.get('pitch_max', 16.0))), max(P, math.atan2(pz - zc, h) - math.radians(float(HZ.get('below', 4.0)))))   # camera alzata dal rilievo: lo sguardo scende, la citta' resta a centro-basso
+        r = (pz - zc) / math.tan(Pt); tg = [px - r * math.sin(az), py - r * math.cos(az), zc]
+        pos = [round(q + (n - q) * w, 1) for q, n in zip(key[1], (px, py, pz))]
+        look = [round(q + (n - q) * w, 1) for q, n in zip(key[2], tg)]
+        mm = key[3] if len(key) > 3 else 35.0
+        out.append([t, pos, look, round(mm + (float(HZ.get('mm', 30.0)) - mm) * w, 2)])
     return out
 
 

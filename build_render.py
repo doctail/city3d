@@ -424,7 +424,11 @@ def add_bld(bm, col, vyear, vdie, b):
     if not poly.exterior.is_ccw: ring = ring[::-1]
     old = b.get('old', False)
     if not old: polys.append(poly); polys_y.append(b['y'])
-    h = max(3.0, b['h']); y = b['y']; dd = b.get('d', 99999); ys = b.get('y_orig', y)   # ys: anno d'origine per lo stile (NYC: water_fix ritarda/ritira edifici in acqua senza cambiare il loro colore)
+    h = max(3.0, b['h']); y = b['y']; dd = b.get('d', 99999)
+    TC = CITY.get('tall_core')   # opt-in (Genova 23/12): case alte nel centro storico solo dall'anno TC['from'] (mai nell'antichita'); altezza deterministica
+    if TC and y >= TC['from'] and not b.get('lm') and h < TC['h'][0] and math.hypot(ring[0][0] - TC['x'], ring[0][1] - TC['y']) < TC['r']:
+        h = TC['h'][0] + (TC['h'][1] - TC['h'][0]) * ((abs(ring[0][0]) * 7.31 + abs(ring[0][1]) * 3.17) % 1.0)
+    ys = b.get('y_orig', y)   # ys: anno d'origine per lo stile (NYC: water_fix ritarda/ritira edifici in acqua senza cambiare il loro colore)
     gl = h > ST.get('glass_h', 90) and ys > 1955 and poly.area > ST.get('glass_min_area', 0)   # ciminiere e antenne: niente vetro
     pal = GLASS if gl else MID if h > 35 else LOW
     rpal = ROOF
@@ -444,6 +448,7 @@ def add_bld(bm, col, vyear, vdie, b):
         _rf = b.get('rf') or ('z' if (ring[0][0] ** 2 + ring[0][1] ** 2) < ST.get('roof_rf_core', 4500) ** 2 else None)
         if _rf in ST['roof_rf']: rpal = ST['roof_rf'][_rf]
     if b.get('ind') and ST.get('roof_ind') and not gl and not b.get('lm'): pal, rpal = ST.get('wall_ind', pal), ST['roof_ind']   # capannoni/magazzini (hist_kit water_clip.industrial): tetti in lamiera/ardesia, muri mattone-tan
+    if ST.get('roof_anc') and not gl and not b.get('lm') and ys < ST.get('anc_until', 600): rpal = ST['roof_anc']   # opt-in (Genova): coppi nell'antichita', poi la tavolozza normale
     wc = srgb(rnd.choice(pal)); rc = srgb(rnd.choice(rpal)); wa = 0.5 if gl else 1.0
     # tetti misti (opt-in style.roof_mix, Siviglia 23/12): terrazze piane (azoteas) fra le tegole, quota diversa per isolato, cortili. Caso deterministico
     # sulla posizione (non usa rnd): senza la chiave nulla cambia.
@@ -505,7 +510,7 @@ def add_bld(bm, col, vyear, vdie, b):
         f = bm.faces.new(pv_)
         for l in f.loops: l[col] = (*patio_[1], 0.0)
     if pitched:   # case antiche: tetto a falde (piramide sul centroide)
-        rc2 = srgb(rnd.choice(ST['roof_old'] if ST.get('era_split') else OLDROOF)); cx, cy = poly.centroid.x, poly.centroid.y
+        rc2 = srgb(rnd.choice(ST['roof_anc'] if (ST.get('roof_anc') and ys < ST.get('anc_until', 600)) else ST['roof_old'] if ST.get('era_split') else OLDROOF)); cx, cy = poly.centroid.x, poly.centroid.y
         ap = bm.verts.new((cx, cy, h + min(6.0, math.sqrt(poly.area) * 0.45))); vyear.append(y); vdie.append(dd)
         for i in range(len(ring)):
             try:
@@ -1677,7 +1682,7 @@ def sky_grad():
     p2 = WN.new('ShaderNodeMath'); p2.operation = 'POWER'; WL(mx0.outputs[0], p2.inputs[0]); p2.inputs[1].default_value = 80.0
     g1 = WN.new('ShaderNodeMath'); g1.operation = 'MULTIPLY_ADD'; WL(p1.outputs[0], g1.inputs[0]); g1.inputs[1].default_value = 0.9; WL(p2.outputs[0], g1.inputs[2])
     ad = WN.new('ShaderNodeMix'); ad.data_type = 'RGBA'; ad.blend_type = 'ADD'; ad.clamp_result = False
-    WL(g1.outputs[0], ad.inputs['Factor']); WL(rp.outputs[0], ad.inputs[6]); ad.inputs[7].default_value = (1.0, 0.72, 0.45, 1)
+    WL(g1.outputs[0], ad.inputs['Factor']); WL(rp.outputs[0], ad.inputs[6]); ad.inputs[7].default_value = (*ST.get('sky_glow_col', (1.0, 0.72, 0.45)), 1)
     # nuvole: rumore proiettato su un piano alto (prospettiva verso l'orizzonte), solo sopra l'orizzonte
     zb = WN.new('ShaderNodeMath'); zb.operation = 'ADD'; WL(sp.outputs['Z'], zb.inputs[0]); zb.inputs[1].default_value = 0.06
     pr = WN.new('ShaderNodeVectorMath'); pr.operation = 'DIVIDE'; WL(nd.outputs[0], pr.inputs[0])
@@ -1688,7 +1693,7 @@ def sky_grad():
     hz = WN.new('ShaderNodeMapRange'); WL(sp.outputs['Z'], hz.inputs['Value']); hz.inputs['From Min'].default_value = 0.015; hz.inputs['From Max'].default_value = 0.14
     cmul = WN.new('ShaderNodeMath'); cmul.operation = 'MULTIPLY'; WL(cm.outputs[0], cmul.inputs[0]); WL(hz.outputs[0], cmul.inputs[1])
     cmul2 = WN.new('ShaderNodeMath'); cmul2.operation = 'MULTIPLY'; WL(cmul.outputs[0], cmul2.inputs[0]); cmul2.inputs[1].default_value = 0.9
-    cl = WN.new('ShaderNodeMix'); cl.data_type = 'RGBA'; WL(cmul2.outputs[0], cl.inputs['Factor']); WL(ad.outputs[2], cl.inputs[6]); cl.inputs[7].default_value = (1.25, 1.05, 0.90, 1)
+    cl = WN.new('ShaderNodeMix'); cl.data_type = 'RGBA'; WL(cmul2.outputs[0], cl.inputs['Factor']); WL(ad.outputs[2], cl.inputs[6]); cl.inputs[7].default_value = (*ST.get('cloud_col', (1.25, 1.05, 0.90)), 1)
     WL(cl.outputs[2], bg2.inputs['Color'])
 if '--flat-sky' not in a and not NIGHT: sky_grad()
 if NIGHT:
