@@ -1,0 +1,762 @@
+{
+ "didascalie": [],
+ "soste": [
+  {
+   "t_in": 25.2,
+   "t_out": 31.2,
+   "title": "The town on the ridge",
+   "sub": "500 BC"
+  },
+  {
+   "t_in": 218.98,
+   "t_out": 230.98,
+   "title": "The royal palace",
+   "sub": "1140"
+  },
+  {
+   "t_in": 243.83,
+   "t_out": 255.83,
+   "title": "Red domes of San Cataldo",
+   "sub": "1160"
+  },
+  {
+   "t_in": 261.49,
+   "t_out": 273.49,
+   "title": "The Zisa, a summer palace",
+   "sub": "1175"
+  },
+  {
+   "t_in": 273.93,
+   "t_out": 285.93,
+   "title": "The cathedral",
+   "sub": "1185"
+  },
+  {
+   "t_in": 404.8,
+   "t_out": 416.8,
+   "title": "Porta Felice on the sea",
+   "sub": "1637"
+  },
+  {
+   "t_in": 418.2,
+   "t_out": 430.2,
+   "title": "Porta Nuova",
+   "sub": "1669"
+  },
+  {
+   "t_in": 488.61,
+   "t_out": 500.61,
+   "title": "The Politeama",
+   "sub": "1874"
+  },
+  {
+   "t_in": 518.62,
+   "t_out": 530.62,
+   "title": "Teatro Massimo",
+   "sub": "1897"
+  }
+ ],
+ "subscribe_t": 120.0,
+ "cards": [
+  {
+   "t_in": 4.4,
+   "t_out": 9.4,
+   "date": "734 BC",
+   "title": "A ridge between two rivers",
+   "lines": [
+    "Phoenician sailors settle a spur of rock between the Kemonia and the Papireto.",
+    "The date 734 BC is traditional."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 15.58,
+   "t_out": 20.58,
+   "date": "600 BC",
+   "title": "Ziz, \"the flower\"?",
+   "lines": [
+    "Coins point to the name Ziz. Its meaning, \"flower\",",
+    "is still debated."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 32.09,
+   "t_out": 37.09,
+   "date": "480 BC",
+   "title": "The Greeks call it \"All Harbor\"",
+   "lines": [
+    "Panormos: the sea reached deep inside, up the two river mouths."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 40.37,
+   "t_out": 45.37,
+   "date": "409 BC",
+   "title": "Raided by Syracuse",
+   "lines": [
+    "The Greek general Hermocrates loots the countryside."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 48.09,
+   "t_out": 53.09,
+   "date": "350 BC",
+   "title": "Two towns in one",
+   "lines": [
+    "The old town up the ridge, the \"new town\" down toward the harbor."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 56.5,
+   "t_out": 61.5,
+   "date": "276 BC",
+   "title": "Pyrrhus passes through",
+   "lines": [
+    "The Greek king takes the city. A year later Carthage is back."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 62.52,
+   "t_out": 67.52,
+   "date": "254 BC",
+   "title": "Rome takes Panormus",
+   "lines": [
+    "A Roman fleet besieges the city. It falls in 254 BC."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 67.7,
+   "t_out": 72.7,
+   "date": "250 BC",
+   "title": "Carthage tries again",
+   "lines": [
+    "A Carthaginian army attacks the city and is beaten."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 81.01,
+   "t_out": 86.01,
+   "date": "70 BC",
+   "title": "Cicero vs the governor",
+   "lines": [
+    "Cicero prosecutes Verres for plundering Sicily."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 87.99,
+   "t_out": 92.99,
+   "date": "27 BC",
+   "title": "A Roman colony",
+   "lines": [
+    "Theatre and mosaic houses rise near today's Piazza Vittoria."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 98.85,
+   "t_out": 103.85,
+   "date": "AD 100",
+   "title": "Grain for Rome",
+   "lines": [
+    "Ships load Sicilian wheat in the deep harbor."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 110.78,
+   "t_out": 115.78,
+   "date": "AD 250",
+   "title": "Behind Punic walls",
+   "lines": [
+    "The Roman city still lives inside the old double ring."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 124.54,
+   "t_out": 129.54,
+   "date": "AD 440",
+   "title": "The Vandals arrive",
+   "lines": [
+    "Geiseric's fleet takes the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 131.76,
+   "t_out": 136.76,
+   "date": "AD 488",
+   "title": "Under the Goths",
+   "lines": [
+    "Theodoric's Ostrogoths rule Sicily."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 138.93,
+   "t_out": 143.93,
+   "date": "AD 535",
+   "title": "Byzantine again",
+   "lines": [
+    "Belisarius sails in and wins it for Constantinople."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 151.54,
+   "t_out": 156.54,
+   "date": "AD 700",
+   "title": "A fortress town",
+   "lines": [
+    "For three centuries the city answers to Constantinople."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 162.58,
+   "t_out": 167.58,
+   "date": "AD 831",
+   "title": "The Arabs take Balarm",
+   "lines": [
+    "The city becomes the capital of Islamic Sicily."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 170.77,
+   "t_out": 175.77,
+   "date": "AD 900",
+   "title": "Street markets are born",
+   "lines": [
+    "Ballaro, Capo, Vucciria: the souk habit of Palermo.",
+    "Still loud today."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 177.47,
+   "t_out": 182.47,
+   "date": "AD 937",
+   "title": "The Kalsa",
+   "lines": [
+    "The emirs build a walled quarter by the sea:",
+    "al-Khalisa, \"the chosen one\"."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 184.14,
+   "t_out": 189.14,
+   "date": "AD 973",
+   "title": "A city of mosques",
+   "lines": [
+    "A traveller from Baghdad, Ibn Hawqal, counts hundreds of them."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 190.38,
+   "t_out": 195.38,
+   "date": "1000",
+   "title": "A sweet in a bowl",
+   "lines": [
+    "Legend: cassata takes its name from the Arabic \"qas'a\", a bowl."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 198.7,
+   "t_out": 203.7,
+   "date": "1072",
+   "title": "The Normans break in",
+   "lines": [
+    "Robert Guiscard and Roger take Palermo after a long siege."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 206.38,
+   "t_out": 218.38,
+   "date": "1130",
+   "title": "A kingdom is born",
+   "lines": [
+    "Roger II is crowned king. Palermo is his capital."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 231.46,
+   "t_out": 243.46,
+   "date": "1154",
+   "title": "The world, drawn in Palermo",
+   "lines": [
+    "The geographer al-Idrisi finishes a world atlas for King Roger."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 256.35,
+   "t_out": 261.35,
+   "date": "1174",
+   "title": "Monreale on the hill",
+   "lines": [
+    "William II starts a cathedral covered in gold mosaics."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 287.88,
+   "t_out": 299.88,
+   "date": "1230",
+   "title": "Poetry at court",
+   "lines": [
+    "Under Frederick II, poets write love lyrics in a Sicilian vernacular.",
+    "The sonnet is born in this circle."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 302.28,
+   "t_out": 307.28,
+   "date": "1282",
+   "title": "The Vespers",
+   "lines": [
+    "At evening prayer, a revolt against French rule spreads from Palermo."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 309.5,
+   "t_out": 314.5,
+   "date": "1330",
+   "title": "A shrunken capital",
+   "lines": [
+    "From many times more under the Arabs: about 51,000 people."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 320.03,
+   "t_out": 325.03,
+   "date": "1450",
+   "title": "The spleen sandwich",
+   "lines": [
+    "Pane ca' meusa: tradition says Jewish butchers first sold it.",
+    "Still a street food."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 326.97,
+   "t_out": 331.97,
+   "date": "1492",
+   "title": "The Jews are expelled",
+   "lines": [
+    "A community of centuries is forced to leave Sicily."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 333.96,
+   "t_out": 345.96,
+   "date": "1535",
+   "title": "An emperor at the gate",
+   "lines": [
+    "Charles V enters the city on his way back from Tunis.",
+    "New bastions follow."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 346.97,
+   "t_out": 351.97,
+   "date": "1557",
+   "title": "The river strikes back",
+   "lines": [
+    "The Kemonia floods the old city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 352.8,
+   "t_out": 357.8,
+   "date": "1575",
+   "title": "A new pier",
+   "lines": [
+    "The harbor moves north: a long mole is built into open sea."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 358.08,
+   "t_out": 370.08,
+   "date": "1581",
+   "title": "The Cassaro reaches the sea",
+   "lines": [
+    "The ancient main street is stretched down to the shore."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 370.54,
+   "t_out": 375.54,
+   "date": "1591",
+   "title": "The old port is filled",
+   "lines": [
+    "Silted by the rivers, the inner harbor becomes land."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 375.95,
+   "t_out": 380.95,
+   "date": "1600",
+   "title": "Via Maqueda",
+   "lines": [
+    "A straight new street cuts the city into four quarters."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 381.32,
+   "t_out": 386.32,
+   "date": "1608",
+   "title": "Quattro Canti",
+   "lines": [
+    "Four curved facades: seasons, kings and patron saints."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 387.06,
+   "t_out": 392.06,
+   "date": "1624",
+   "title": "Plague, and a saint",
+   "lines": [
+    "Bones found on Monte Pellegrino are hailed as Saint Rosalia's.",
+    "The plague fades."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 392.11,
+   "t_out": 404.11,
+   "date": "1625",
+   "title": "U Fistinu",
+   "lines": [
+    "Every July a giant float carries the \"Santuzza\" down the Cassaro."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 431.51,
+   "t_out": 436.51,
+   "date": "1700",
+   "title": "The Genius of Palermo",
+   "lines": [
+    "An old man nursing a snake: the city's unofficial patron."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 440.53,
+   "t_out": 445.53,
+   "date": "1787",
+   "title": "Goethe steps ashore",
+   "lines": [
+    "He praises Monte Pellegrino as a most beautiful headland."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 446.17,
+   "t_out": 458.17,
+   "date": "1801",
+   "title": "A new world from the palace roof",
+   "lines": [
+    "Giuseppe Piazzi discovers Ceres from the Palermo observatory."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 459.42,
+   "t_out": 464.42,
+   "date": "1828",
+   "title": "Paladins on strings",
+   "lines": [
+    "The Sicilian puppet theatre fills the alleys at night."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 465.9,
+   "t_out": 470.9,
+   "date": "1860",
+   "title": "Garibaldi takes the city",
+   "lines": [
+    "He enters on 27 May. Bourbon guns shell the streets."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 471.17,
+   "t_out": 476.17,
+   "date": "1866",
+   "title": "Seven and a half days",
+   "lines": [
+    "A revolt against the new Italian state is crushed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 476.54,
+   "t_out": 488.54,
+   "date": "1874",
+   "title": "A theatre for the people",
+   "lines": [
+    "The Politeama opens, with a bronze chariot over the door."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 501.3,
+   "t_out": 506.3,
+   "date": "1891",
+   "title": "The National Exhibition",
+   "lines": [
+    "The Florio family puts Palermo on Europe's stage."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 506.58,
+   "t_out": 518.58,
+   "date": "1897",
+   "title": "Teatro Massimo",
+   "lines": [
+    "Twenty-two years of work. It opens with Verdi's Falstaff."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 530.69,
+   "t_out": 535.69,
+   "date": "1900",
+   "title": "A football club",
+   "lines": [
+    "Founded with English residents. Pink and black arrive in 1907."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 535.96,
+   "t_out": 540.96,
+   "date": "1906",
+   "title": "Targa Florio",
+   "lines": [
+    "Vincenzo Florio launches a road race through the mountains."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 541.15,
+   "t_out": 546.15,
+   "date": "1910",
+   "title": "Via Roma",
+   "lines": [
+    "A new avenue tears through palaces, convents and alleys."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 546.24,
+   "t_out": 551.24,
+   "date": "1912",
+   "title": "Mondello, out of the marsh",
+   "lines": [
+    "A drained swamp becomes the city's beach."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 551.7,
+   "t_out": 563.7,
+   "date": "1922",
+   "title": "The sea castle comes down",
+   "lines": [
+    "The old harbor fortress is demolished."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 564.39,
+   "t_out": 569.39,
+   "date": "1937",
+   "title": "A new element",
+   "lines": [
+    "Technetium, the first man-made element, is identified in Palermo."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 569.67,
+   "t_out": 574.67,
+   "date": "1943",
+   "title": "Bombs on the old city",
+   "lines": [
+    "Air raids wreck the harbor and whole quarters of the center."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 574.85,
+   "t_out": 586.85,
+   "date": "1947",
+   "title": "Capital of an island region",
+   "lines": [
+    "The Sicilian Parliament sits in the Norman Palace."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 587.45,
+   "t_out": 592.45,
+   "date": "1960",
+   "title": "The Sack of Palermo",
+   "lines": [
+    "Villas and orange groves give way to concrete blocks."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 592.92,
+   "t_out": 597.92,
+   "date": "1970",
+   "title": "The last orchards",
+   "lines": [
+    "The Conca d'Oro, the golden basin of citrus, shrinks fast."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 598.42,
+   "t_out": 603.42,
+   "date": "1981",
+   "title": "About 700,000 people",
+   "lines": [
+    "The census peak."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 603.93,
+   "t_out": 608.93,
+   "date": "1992",
+   "title": "1992",
+   "lines": [
+    "Judges Giovanni Falcone and Paolo Borsellino are killed by the Mafia."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 609.35,
+   "t_out": 614.35,
+   "date": "2001",
+   "title": "The puppets are heritage",
+   "lines": [
+    "UNESCO lists the Sicilian puppet theatre."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 614.99,
+   "t_out": 626.99,
+   "date": "2015",
+   "title": "Arab-Norman Palermo",
+   "lines": [
+    "Palaces, churches and a bridge join the UNESCO list."
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 1.6,
+   "t_out": 4.4,
+   "num": "I",
+   "title": "Phoenicians and Romans"
+  },
+  {
+   "t_in": 159.78,
+   "t_out": 162.58,
+   "num": "II",
+   "title": "The Arab capital"
+  },
+  {
+   "t_in": 195.9,
+   "t_out": 198.7,
+   "num": "III",
+   "title": "Normans and Swabians"
+  },
+  {
+   "t_in": 299.88,
+   "t_out": 302.28,
+   "num": "IV",
+   "title": "Kings from abroad"
+  },
+  {
+   "t_in": 331.97,
+   "t_out": 333.96,
+   "num": "V",
+   "title": "The viceroys"
+  },
+  {
+   "t_in": 385.86,
+   "t_out": 387.06,
+   "num": "VI",
+   "title": "Saints and theatres"
+  },
+  {
+   "t_in": 464.42,
+   "t_out": 465.9,
+   "num": "VII",
+   "title": "The modern city"
+  },
+  {
+   "t_in": 568.47,
+   "t_out": 569.67,
+   "num": "VIII",
+   "title": "War and sack"
+  }
+ ],
+ "recap": {
+  "t_in": 627.5,
+  "t_out": 647.5,
+  "text": "2,700 years between two vanished rivers"
+ },
+ "cta": {
+  "t_in": 647.5,
+  "t_out": 652.0,
+  "text": "Which city should grow next? Tell me in the comments"
+ },
+ "sources_card": {
+  "t_in": 652.0,
+  "t_out": 660.0,
+  "items": [
+   "Buildings, streets, parks: © OpenStreetMap contributors (ODbL)",
+   "Building periods: Comune di Palermo, street-number survey 2010 (CC BY 4.0)",
+   "Terrain: Copernicus GLO-30",
+   "History: Wikipedia and local sources",
+   "Ancient city: approximate reconstruction"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}
