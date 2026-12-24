@@ -1,6 +1,6 @@
 # QA venezia
 
-Generato da `python -m kit.qa` il 2026-12-24 10:36. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-24 11:24. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -118,7 +118,7 @@ Generato da `python -m kit.qa` il 2026-12-24 10:36. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (3 s)
+- **PASS** costo dei cambi (4 s)
   - oggetti citta' 4061, cambi in tutto il video 196491, max in un fotogramma 348 (~4 s), costo dei soli cambi ~0.65 h (budget 1.0 h)
 - **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 17.5 s (443-460 s); 6 oltre 15 s: 128-143, 200-215, 222-238, 358-373, 406-422, 443-460

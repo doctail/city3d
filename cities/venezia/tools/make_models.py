@@ -26,7 +26,7 @@ UPPER = ((-18.8, 3.6, 15.4), (-9.5, 3.6, 15.4), (0.0, 5.3, 18.6), (9.5, 3.6, 15.
 def _arch(r, n=7):                                   # semicerchio a gradini: (z0, z1, semilarghezza) sopra l'imposta
     for i in range(n): yield r * i / n, r * (i + 1) / n, r * math.sqrt(max(0.0, 1 - ((i + 0.45) / n) ** 2))
 def san_marco():
-    m = M(*P.L(*SM)); W, BK, MB, DK, LD, GD, RD, R = '#ddd7c8', '#ab907f', '#e4e0d4', '#2e2420', '#aab5bd', '#b39a63', '#855a50', '#9aa4ac'
+    m = M(*P.L(*SM)); W, BK, MB, DK, LD, GD, RD, R = '#c4beb0', '#ab907f', '#ccc8bc', '#2e2420', '#848f97', '#b39a63', '#855a50', '#9aa4ac'
     m.box(-36, 36, -13, 13, 0, 20, BK, R); m.box(-13, 13, -34, -13, 0, 20, BK, R); m.box(-13, 13, 13, 34, 0, 20, BK, R)        # croce greca
     for a0, a1 in ((-34, -13), (13, 34)):
         for b0, b1 in ((-30, -13), (13, 30)): m.box(a0, a1, b0, b1, 0, 13, BK, R)                                              # cappelle d'angolo
@@ -67,7 +67,7 @@ def san_marco():
     m.save('san_marco')
 
 def san_marco_gothic():                              # aggiunte successive: cupole rialzate (XIII sec.), cavalli (1254), coronamento gotico (XIV-XV)
-    m = M(*P.L(*SM)); W, LD, GD, BZ, DK = '#e4e0d4', '#b4bfc7', '#b39a63', '#8a7a4c', '#2e2420'
+    m = M(*P.L(*SM)); W, LD, GD, BZ, DK = '#ccc8bc', '#8e999f', '#b39a63', '#8a7a4c', '#2e2420'
     for b in (-4.2, -1.45, 1.45, 4.2):                                                       # i quattro cavalli dorati sul bordo della loggia, muso a ovest
         m.box(-46.9, -44.6, b - 0.75, b + 0.75, 13.5, 15.2, W)
         for x in (-46.5, -45.0):
@@ -94,7 +94,7 @@ def san_marco_gothic():                              # aggiunte successive: cupo
         m.cyl(a, b, 0.18, z + 5.2, z + 8.2, GD, 0.95, 'lantern'); m.box(a - 0.15, a + 0.15, b - 0.9, b + 0.9, z + 7.0, z + 7.3, GD)
     m.save('san_marco_gothic')
 
-BR, BR2, CW, CDK = '#94604f', '#7f5244', '#eee6d6', '#3c2f2a'
+BR, BR2, CW, CDK = '#94604f', '#7f5244', '#cdc6b7', '#3c2f2a'
 def _shaft(m):                                       # canna in mattoni (lato 13 m, cornice a 54.5 m) con lesene e cella
     m.box(-8, 8, -8, 8, 0, 2.5, CW)
     z = 2.5
@@ -143,7 +143,7 @@ def campanile_top():
     m = M(*P.L(45.43404, 12.33904)); _top(m); m.save('campanile_top')
 
 def ducale():
-    m = M(*P.L(45.43397, 12.340307)); W, W2, PK, PK2, DK, RF = '#f3efe4', '#e2dccd', '#c6aaa0', '#976e64', '#3a2c27', '#9aa0a5'
+    m = M(*P.L(45.43397, 12.340307)); W, W2, PK, PK2, DK, RF = '#d6d2c7', '#c2bcae', '#c6aaa0', '#976e64', '#3a2c27', '#9aa0a5'
     A, B = 35, 41                                                      # semilati est-ovest (u) e nord-sud (v)
     D = 14                                                             # profondita' delle ali (cortile al centro)
     def face(side, t0, t1, out, inn, z0, z1, c):                       # pezzo su una facciata: t lungo il lato, da `out` m fuori a `inn` m dentro
@@ -200,14 +200,14 @@ san_marco(); san_marco_gothic(); campanile(); campanile_old(); campanile_top(); 
 
 def rialto():
     m = M(259.0, 102.0); ang = math.radians(141); m.u = (math.cos(ang), math.sin(ang)); m.v = (-m.u[1], m.u[0])
-    W, RF, DK = '#efe9da', '#9fa6ab', '#4b3f36'; L2 = 24.0
+    W, RF, DK = '#cfc9ba', '#9fa6ab', '#4b3f36'; L2 = 24.0
     deck = lambda s: 1.2 + 6.3 * max(0.0, 1 - abs(s) / L2)
     under = lambda s: -1.5 + 7.4 * math.sqrt(max(0.0, 1 - (s / 14.0) ** 2))
     s = -L2
     while s < L2 - 1e-6:
         c = s + 1.0; z1 = round(deck(c), 2); z0 = round(min(under(c), z1 - 0.8), 2)
         m.box(s, s + 2, -11, 11, z0, z1, W)                                            # arco unico
-        for sg in (-1, 1): m.box(s, s + 2, sg * 10.6 - 0.4, sg * 10.6 + 0.4, z1, z1 + 1.2, '#d9d0bc')
+        for sg in (-1, 1): m.box(s, s + 2, sg * 10.6 - 0.4, sg * 10.6 + 0.4, z1, z1 + 1.2, '#bab29f')
         if 4 <= abs(c) <= 20:                                                          # due file di botteghe
             for sg in (-1, 1):
                 m.box(s, s + 2, sg * 4.8 - 2.2, sg * 4.8 + 2.2, z1, z1 + 4.0, W, RF)
@@ -222,7 +222,7 @@ def rialto():
 def salute():
     global ANG
     old = ANG; ANG = math.radians(8); m = M(*P.L(45.43068, 12.33472)); ANG = old      # u = est, v = nord (facciata sul Canal Grande)
-    W, W2, LD, DK, GD = '#f1ede2', '#d9d2c2', '#8f99a3', '#3f3833', '#b39a63'
+    W, W2, LD, DK, GD = '#d3cfc4', '#bab4a5', '#8f99a3', '#3f3833', '#b39a63'
     def octa(r, z0, z1, c, top=None, g=None, b=0.0):
         m.H = max(m.H, z1)
         q = dict(z0=z0, z1=z1, c=c, top=top or c, a=STONE, r=[list(m.at(r * math.cos(math.pi / 8 + k * math.pi / 4), b + r * math.sin(math.pi / 8 + k * math.pi / 4))) for k in range(8)])
