@@ -119,8 +119,8 @@
   "smoke": "#3a3532",
   "smoke_alpha": 0.85,
   "flood_water": "#946d3c",
-  "water": "#022e2c",
-  "water2": "#034a61",
+  "water": "#033c49",
+  "water2": "#033c49",
   "water_rough": 0.02,
   "wave_scale": 0.025,
   "wave_strength": 0.35,
@@ -200,7 +200,9 @@
    0.955
   ],
   "emerge_field": "#5d6b47",
-  "water_spec": 0.08
+  "water_spec": 0.08,
+  "zoom_exposure": -0.45,
+  "zoom_street": "#565b61"
  },
  "cover": {
   "cam": [
