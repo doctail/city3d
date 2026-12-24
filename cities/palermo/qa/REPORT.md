@@ -1,6 +1,6 @@
 # QA palermo
 
-Generato da `python -m kit.qa` il 2026-12-24 12:06. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-24 12:54. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -16,7 +16,7 @@ Generato da `python -m kit.qa` il 2026-12-24 12:06. Esito complessivo: **WARN**
 - **PASS** 35 fonti
 - **PASS** date con fonte
 - **WARN** date fuori dall'intervallo del video
-  - history.water[0] Inner harbor filled in 1591: 9999; history.water[1] Modern piers 1: 9999; history.water[2] Modern piers 2: 9999; history.water[3] Modern piers 3: 9999; history.water[4] Modern piers 4: 9999; history.water[5] Modern piers 5: 9999
+  - history.water[0] Inner harbor filled in 1591: 9999; history.water[1] Modern piers 1: 9999; history.water[2] Modern piers 2: 9999; history.water[3] Modern piers 3: 9999; history.water[4] Modern piers 4: 9999; history.water[5] Modern piers 5: 9999; history.water[6] Modern piers 6: 9999; history.water[7] Modern piers 7: 9999
 
 ## b) DATA
 
@@ -89,7 +89,7 @@ Generato da `python -m kit.qa` il 2026-12-24 12:06. Esito complessivo: **WARN**
 ## e) Costo e schedule
 
 - **PASS** costo dei cambi (2 s)
-  - oggetti citta' 905, cambi in tutto il video 30911, max in un fotogramma 400 (~5 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
+  - oggetti citta' 1036, cambi in tutto il video 34432, max in un fotogramma 511 (~6 s), costo dei soli cambi ~0.11 h (budget 1.0 h)
 - **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 14.4 s (288-302 s)
 - **PASS** ritmo: anni/s per minuto

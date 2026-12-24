@@ -1,30 +1,32 @@
-# Palermo: PRE-GO (24/12/2026). Il GO NON e' dato: non accendere il pod senza il GO scritto della chat.
+# Palermo: GO DATO dal proprietario (24/12/2026). Tutti i fotogrammi (niente render rado).
 
-Commit di render `12e6374`. Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni. Pod A40, un processo.
+Commit di render `d7bd235`. Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni. Pod A40, un processo.
 
 ## Misure (locale)
 - Edifici con centro sull'acqua (mare, fiumi, moli a fasi): 0 in buildings.json e hist.json; il pod lo rifa' con `cities/palermo/qa/fix/restore_after_build.sh`.
-- Passi dati provati da clone pulito: hist + correzione acqua ok (13 predecessori in piu' del locale su ~9.270).
+- Navi (cities/palermo/traffic.json) e porticciolo sono nel file di citta' (chiavi ships, marina).
+- Passi dati provati da clone pulito: hist + correzione acqua + un fotogramma ok.
 - regia_check story_first OK (tempo morto solo 627-648, recap), view_gate OK, kit qa WARN (0 FAIL), monumenti in acqua PASS. 62 schede, nessuna senza fonte.
-- CPU 4 core 1080p 8 campioni: 14,0 s/fotogramma (6 fotogrammi, 10-18 s), costruzione 170 s. Genova 26,4, Marsiglia 28,6.
+- CPU 4 core 1080p 8 campioni: 19,2 s/fotogramma (4 fotogrammi, resa con monti/navi/porto). Marsiglia 28,6.
 
 ## Costo (stima)
-- Base A40: Marsiglia 0,8 s/fotogramma x rapporto CPU 0,49 = ~0,4 s -> 1,8 h di render; con setup, video e copertine ~2,5 h, ~1,3 EUR a 0,5 EUR/h. [Guessing sul rapporto GPU]
+- Base A40: Marsiglia 0,8 s/fotogramma x rapporto CPU 0,67 = ~0,54 s -> 2,4 h di render; con setup, video e copertine ~3,1 h, ~1,6 EUR a 0,5 EUR/h. [Guessing sul rapporto GPU]
 - Peggiore misurato su altre citta': 2,46 s -> ~11 h, ~5,5 EUR. Se la media dopo 200 fotogrammi supera 2 s: fermare e scrivere in chat.
 
-## Blocco unico (terminale del pod; SOLO dopo il GO)
+## Blocco unico (terminale del pod)
 ```
 cd /workspace 2>/dev/null || { mkdir -p /workspace && cd /workspace; }
 cat > /workspace/go_palermo.sh <<'GO'
 set -e
 cd /workspace
+unset SPARSE NOFILL STOP_AVG
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
 python3 -c "import ctypes,sys;r=ctypes.CDLL('libcuda.so.1').cuInit(0);print('cuInit =',r);sys.exit(r!=0)"
 [ -d city3d ] || git clone -q https://github.com/doctail/city3d
 cd city3d
 pgrep -f "run.sh full" >/dev/null && { echo "ERRORE: un render e' gia' attivo"; exit 1; }
 ls out/full/*.jpg >/dev/null 2>&1 && { echo "ERRORE: out/full ha gia' fotogrammi: non li cancello, scrivi in chat"; exit 1; }
-git fetch -q origin && git checkout -q 12e6374 && git diff --quiet 12e6374 && git log -1 --oneline
+git fetch -q origin && git checkout -q d7bd235 && git diff --quiet d7bd235 && git log -1 --oneline
 rm -rf data_palermo
 nohup env CITY=palermo BPYV=5.3.1 NOCOVER=1 LIGHT=1 bash run.sh full > full.log 2>&1 &
 P=$!; sleep 5; pgrep -f "run.sh full" >/dev/null && echo lanciato || { echo "ERRORE: non partito"; tail -5 full.log; exit 1; }
@@ -51,8 +53,8 @@ done
 ```
 
 ## Banner da verificare (primi minuti)
-- `12e6374` (inizio della riga di git log)
-- `VERSIONE: 12e6374 ... | schedule schedule_palermo.json: 660 s, lens 35`
+- `d7bd235` (inizio della riga di git log)
+- `VERSIONE: d7bd235 ... | schedule schedule_palermo.json: 660 s, lens 35`
 - `fotogrammi 15840, notte dal fotogramma 0, nomi %05d`
 - `uso: OPTIX`
 Altrimenti fermare (`pkill -f go_palermo.sh; pkill -f "run.sh full"; pkill -f build_render`) e mandare la riga in chat.
