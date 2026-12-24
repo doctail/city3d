@@ -1,6 +1,6 @@
 # QA venezia
 
-Generato da `python -m kit.qa` il 2026-12-24 08:21. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-24 10:36. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
