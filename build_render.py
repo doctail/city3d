@@ -364,6 +364,25 @@ def land_mat(mode='fields'):
         fout_ = _gx.outputs[2]
     # sfondo vero DOPO far_flat: far_flat appiattiva verso un tono medio proprio i colori lontani (boschi, banlieue) che servono
     if mode == 'fields' and FAR_IMG is not None: fout_ = far_land(N, L, tc, fout_, um.outputs[2], yv, b)
+    if mode == 'fields' and ST.get('hill'):   # opt-in (Palermo): macchia sui versanti, roccia calcarea dove e' ripido o in alto (dal DEM)
+        _H = ST['hill']
+        _gp = N.new('ShaderNodeNewGeometry'); _sz = N.new('ShaderNodeSeparateXYZ'); L(_gp.outputs['Position'], _sz.inputs[0])
+        _sn = N.new('ShaderNodeSeparateXYZ'); L(_gp.outputs['True Normal'], _sn.inputs[0])
+        _hn = N.new('ShaderNodeTexNoise'); _hn.inputs['Scale'].default_value = 0.006; _hn.inputs['Detail'].default_value = 6; L(tc.outputs['Object'], _hn.inputs['Vector'])
+        def _rg(src, a0, a1, b0=0.0, b1=1.0):
+            r_ = N.new('ShaderNodeMapRange'); L(src, r_.inputs['Value']); r_.inputs['From Min'].default_value = a0; r_.inputs['From Max'].default_value = a1
+            r_.inputs['To Min'].default_value = b0; r_.inputs['To Max'].default_value = b1; return r_.outputs[0]
+        def _mul(a_, b_, op='MULTIPLY'):
+            m_ = N.new('ShaderNodeMath'); m_.operation = op; L(a_, m_.inputs[0]); L(b_, m_.inputs[1]); return m_.outputs[0]
+        def _mx(f_, a_, rgb_):
+            m_ = N.new('ShaderNodeMix'); m_.data_type = 'RGBA'; L(f_, m_.inputs['Factor']); L(a_, m_.inputs[6]); m_.inputs[7].default_value = (*srgb(rgb_), 1); return m_.outputs[2]
+        _z0, _z1 = _H['z0'], _H['z1']
+        _maq = _mul(_rg(_sz.outputs['Z'], _z0, _z0 + 120.0), _rg(_hn.outputs['Fac'], 0.38, 0.55))
+        fout_ = _mx(_maq, fout_, _H.get('maquis', '#4d5a37'))
+        _steep = _mul(_rg(_sn.outputs['Z'], _H.get('n1', 0.9), _H.get('n0', 0.72), 0.0, 1.0), _rg(_sz.outputs['Z'], _z0, _z0 + 80.0))
+        _high = _mul(_rg(_sz.outputs['Z'], _z1, _z1 + 250.0), _rg(_hn.outputs['Fac'], 0.4, 0.62))
+        _rock = _mul(_steep, _high, 'MAXIMUM')
+        fout_ = _mx(_rock, fout_, _H.get('rock', '#a39a8c'))
     L(fout_ if mode == 'fields' else um.outputs[2], b.inputs['Base Color'])
     return hazeify(m)
 LAND_YEAR = []
@@ -1780,6 +1799,28 @@ if _SHP:
     log('navi:', len(_T.ships), 'istanze,', len(_T.report), 'scartate (terra)', _T.report[:5])
 
 
+# porticciolo (opt-in city 'marina', Palermo La Cala): pontili e barche piccole con albero, sull'acqua; decorazione
+if CITY.get('marina'):
+    _mr = random.Random(5); _pont = []; _hull = []; _mast = []
+    _kx = math.cos(math.radians(float(CITY['lat0']))) * 111320.0
+    _xy = lambda q: ((q[1] - float(CITY['lon0'])) * _kx, (q[0] - float(CITY['lat0'])) * 110540.0)
+    for _m in CITY['marina']:
+        (_ax, _ay), (_bx, _by) = _xy(_m['line'][0]), _xy(_m['line'][1]); _ln = math.hypot(_bx - _ax, _by - _ay)
+        _ux, _uy = (_bx - _ax) / _ln, (_by - _ay) / _ln; _vx, _vy = -_uy, _ux
+        def _box(s0, s1, t0, t1): return [(_ax + _ux * s_ + _vx * t_, _ay + _uy * s_ + _vy * t_) for s_, t_ in ((s0, t0), (s1, t0), (s1, t1), (s0, t1))]
+        _pont.append((_box(0, _ln, -1.5, 1.5), _m['from']))
+        _d = 4.0
+        while _d < _ln - 4:
+            for _sd in (1, -1):
+                if _mr.random() < 0.85:
+                    _bl = _mr.uniform(9, 17); _yb = _m['from'] + _mr.uniform(0, 12)
+                    _hull.append((_box(_d, _d + 3.6, _sd * 2.5, _sd * (2.5 + _bl)), _yb))
+                    if _mr.random() < 0.7: _mast.append((_box(_d + 1.4, _d + 2.2, _sd * (2.5 + _bl * 0.5), _sd * (3.3 + _bl * 0.5)), _yb))
+            _d += 6.0
+    chunked('pontoons', _pont, 0.5, mat('pontoon', srgb('#b9b2a4'), 0.9), 'appear')
+    chunked('yachts', _hull, 1.8, mat('yacht', srgb('#e9e6de'), 0.5), 'appear')
+    chunked('masts', _mast, 15.0, mat('mast', srgb('#cfd2d4'), 0.4), 'appear')
+
 # ---------- visibilita' per fotogramma: solo cio' che cambia viene ricalcolato ----------
 def _dur(f):
     q = max(1, FPS // 4); rate = abs(year_at(f + q) - year_at(max(1, f - q))) / (2 * q / FPS); return max(float(CITY.get('dur_min', 0.4)), min(25.0, rate * 0.6))
@@ -1841,6 +1882,7 @@ log('denoiser', sc.cycles.denoiser if sc.cycles.use_denoising else 'nessuno')
 sc.render.resolution_x = RW; sc.render.resolution_y = RH
 sc.view_settings.view_transform = CITY.get('view_transform', 'AgX'); sc.view_settings.look = CITY.get('look', 'AgX - Punchy'); sc.view_settings.exposure = float(CITY.get('exposure', -0.4))
 sc.view_settings.exposure += float(ST.get('exp_' + LIGHT, 0.0))   # compensazione per passata di luce
+_EXP0 = sc.view_settings.exposure
 # saturazione: si aggiunge al montaggio (ffmpeg eq=saturation), non qui
 EXT = opt('--ext', 1, 'jpg')   # jpg 95: ~0,7 MB a 1080p (png ~3-8 MB: 7839 fotogrammi riempiono il disco)
 _is = sc.render.image_settings; _is.file_format = 'JPEG' if EXT == 'jpg' else 'PNG'; _is.color_mode = 'RGB'
@@ -1938,6 +1980,14 @@ for _fi, f in enumerate(_FRAMES):
     path = os.path.join(OUT, f'{f:0{NW}d}.{EXT}')
     if any(os.path.exists(q_) and os.path.getsize(q_) > 0 for q_ in (os.path.join(OUT, f'{f:0{NW}d}.jpg'), os.path.join(OUT, f'{f:0{NW}d}.png'))): continue
     t_ = time.time(); sc.frame_set(f); fv = _fv(f); y_ = YF[fv]
+    if (ST.get('zoom_exposure') or ST.get('zoom_street')) and SCHED:   # opt-in (Venezia): solo nelle soste (zoom_t) esposizione piu' bassa e selciato grigio; la vista larga non cambia
+        _ts = (f - 1) / FPS; _zw = max([max(0.0, min(1.0, (_ts - z_[0]) / 3.0, (z_[1] - _ts) / 3.0)) for z_ in SCHED.get('zoom_t', [])] or [0.0])
+        sc.view_settings.exposure = _EXP0 + _zw * float(ST.get('zoom_exposure', 0.0))
+        _ms = bpy.data.materials.get('street')
+        if _ms and ST.get('zoom_street'):
+            _c0, _c1 = srgb(ST.get('street', '#e3dac6')), srgb(ST['zoom_street'])
+            for _nd in _ms.node_tree.nodes:
+                if _nd.type == 'BSDF_PRINCIPLED': _nd.inputs['Base Color'].default_value = (*[_c0[i] + _zw * (_c1[i] - _c0[i]) for i in range(3)], 1)
     _l = lens_at(f)
     if abs(cam.lens - _l) > 1e-3: cam.lens = _l
     for ch in CHUNKS:

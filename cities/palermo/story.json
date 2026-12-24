@@ -108,109 +108,259 @@
   ],
   "data_reliable_from": 1919,
   "style": {
-   "flood_water": "#3d8fb0",
-   "flood_rough": 0.05,
+   "flood_water": "#2b7396",
+   "flood_rough": 0.06,
    "wall_old": [
-    "#cdb898",
-    "#d6c6a8",
-    "#c4ae90",
-    "#ddd3bd",
-    "#bfa68c",
-    "#d2bda2",
-    "#c9b9a0",
-    "#e2dac8"
+    "#d9c5a1",
+    "#cdb28a",
+    "#e2d7bd",
+    "#c2a57d",
+    "#e9e1cf",
+    "#d0bfa3",
+    "#be9a73",
+    "#dcceaf",
+    "#e5dcc8",
+    "#cbb291"
    ],
    "wall_new": [
-    "#cdb898",
-    "#d6c6a8",
-    "#c4ae90",
-    "#ddd3bd",
-    "#bfa68c",
-    "#d2bda2",
-    "#c9b9a0",
-    "#e2dac8"
+    "#d9c5a1",
+    "#cdb28a",
+    "#e2d7bd",
+    "#c2a57d",
+    "#e9e1cf",
+    "#d0bfa3",
+    "#be9a73",
+    "#dcceaf",
+    "#e5dcc8",
+    "#cbb291"
    ],
    "low": [
-    "#cdb898",
-    "#d6c6a8",
-    "#c4ae90",
-    "#ddd3bd",
-    "#bfa68c",
-    "#d2bda2",
-    "#c9b9a0",
-    "#e2dac8"
+    "#d9c5a1",
+    "#cdb28a",
+    "#e2d7bd",
+    "#c2a57d",
+    "#e9e1cf",
+    "#d0bfa3",
+    "#be9a73",
+    "#dcceaf",
+    "#e5dcc8",
+    "#cbb291"
    ],
    "mid": [
-    "#cdb898",
-    "#d6c6a8",
-    "#c4ae90",
-    "#ddd3bd",
-    "#bfa68c",
-    "#d2bda2",
-    "#c9b9a0",
-    "#e2dac8"
+    "#d9c5a1",
+    "#cdb28a",
+    "#e2d7bd",
+    "#c2a57d",
+    "#e9e1cf",
+    "#d0bfa3",
+    "#be9a73",
+    "#dcceaf",
+    "#e5dcc8",
+    "#cbb291"
    ],
    "wall_anc": [
-    "#cdb898",
-    "#d6c6a8",
-    "#c4ae90",
-    "#ddd3bd",
-    "#bfa68c"
+    "#d9c5a1",
+    "#cdb28a",
+    "#e2d7bd",
+    "#c2a57d",
+    "#e9e1cf"
    ],
    "roof_old": [
-    "#9c6655",
-    "#a67262",
-    "#8f6254",
-    "#b08070",
-    "#97705f",
-    "#8c7a6e",
-    "#a19488",
-    "#b39a88"
+    "#ae7a5f",
+    "#ba8a6c",
+    "#a07059",
+    "#c2997c",
+    "#ae8872",
+    "#b38165",
+    "#a97a65",
+    "#c6a68c"
    ],
    "roof_new": [
-    "#9c6655",
-    "#a67262",
-    "#8f6254",
-    "#b08070",
-    "#97705f",
-    "#8c7a6e",
-    "#a19488",
-    "#b39a88"
+    "#ae7a5f",
+    "#ba8a6c",
+    "#a07059",
+    "#c2997c",
+    "#ae8872",
+    "#b38165",
+    "#a97a65",
+    "#c6a68c"
    ],
    "old_roof": [
-    "#9c6655",
-    "#a67262",
-    "#8f6254",
-    "#b08070",
-    "#97705f",
-    "#8c7a6e",
-    "#a19488",
-    "#b39a88"
+    "#ae7a5f",
+    "#ba8a6c",
+    "#a07059",
+    "#c2997c",
+    "#ae8872",
+    "#b38165",
+    "#a97a65",
+    "#c6a68c"
    ],
    "roof": [
-    "#9c6655",
-    "#a67262",
-    "#8f6254",
-    "#b08070",
-    "#97705f",
-    "#8c7a6e",
-    "#a19488",
-    "#b39a88"
+    "#ae7a5f",
+    "#ba8a6c",
+    "#a07059",
+    "#c2997c",
+    "#ae8872",
+    "#b38165",
+    "#a97a65",
+    "#c6a68c"
    ],
-   "sun_color": [
-    1.0,
-    0.93,
-    0.85
-   ],
+   "era_split": 1900,
+   "roof_mix": {
+    "flat_old": 0.18,
+    "flat_new": 0.75,
+    "flat": [
+     "#cfc8bb",
+     "#c2bbad",
+     "#d9d2c4",
+     "#b7aea2",
+     "#cebda6",
+     "#bc9d87"
+    ],
+    "shade": 0.1,
+    "patio": 0.15,
+    "patio_col": [
+     "#8d8474",
+     "#5f6e3f"
+    ]
+   },
+   "water": "#1d5a80",
+   "water2": "#2b7b9c",
+   "water_coat": 0.5,
+   "water_glint": 0.12,
+   "tree": "#36522a",
+   "grass": "#5c7438",
    "urban": [
-    "#c9bda6",
-    "#c2b59d",
-    "#cdc2ac",
-    "#beb19a",
-    "#c6b9a2",
-    "#bcae97"
+    "#d3c4a8",
+    "#c9ba9e",
+    "#d9ccb2",
+    "#c4b497",
+    "#cfc0a2",
+    "#bdae92"
    ],
-   "urban_dark": "#cfc4ae"
+   "urban_dark": "#dbcfb8",
+   "street": "#cfc6b4",
+   "hill": {
+    "z0": 60.0,
+    "z1": 750.0,
+    "maquis": "#3c4a2c",
+    "rock": "#706a5f",
+    "n0": 0.55,
+    "n1": 0.8
+   },
+   "haze": [
+    0.6,
+    0.72,
+    0.86
+   ]
+  },
+  "dem_exag": 1.7,
+  "look": {
+   "sun_el": 38,
+   "exposure": -2.45,
+   "sky_tint": [
+    0.93,
+    0.97,
+    1.06
+   ],
+   "sky_gain": 2.4,
+   "sky_ramp": [
+    [
+     0.55,
+     0.68,
+     0.84
+    ],
+    [
+     0.07,
+     0.22,
+     0.62
+    ],
+    [
+     0.7,
+     0.8,
+     0.92
+    ],
+    [
+     0.36,
+     0.56,
+     0.86
+    ],
+    [
+     0.17,
+     0.4,
+     0.8
+    ]
+   ],
+   "field_colors": [
+    "#77814a",
+    "#8a8f55",
+    "#9b955f",
+    "#6d7a43",
+    "#a59c6a"
+   ]
+  },
+  "city_overrides": {
+   "haze_k": 42000,
+   "haze_start": 3500,
+   "tree_scale": [
+    2.4,
+    4.2
+   ],
+   "ships": "cities/palermo/traffic.json",
+   "marina": [
+    {
+     "line": [
+      [
+       38.12105,
+       13.3686
+      ],
+      [
+       38.12105,
+       13.3706
+      ]
+     ],
+     "from": 1955
+    },
+    {
+     "line": [
+      [
+       38.12165,
+       13.3687
+      ],
+      [
+       38.12165,
+       13.3709
+      ]
+     ],
+     "from": 1965
+    },
+    {
+     "line": [
+      [
+       38.12045,
+       13.369
+      ],
+      [
+       38.12045,
+       13.3707
+      ]
+     ],
+     "from": 1975
+    },
+    {
+     "line": [
+      [
+       38.12225,
+       13.3693
+      ],
+      [
+       38.12225,
+       13.3713
+      ]
+     ],
+     "from": 1985
+    }
+   ]
   },
   "eras": [
    [
@@ -440,6 +590,98 @@
   "S11": {
    "url": "https://it.wikipedia.org/wiki/Peste_di_Palermo_del_1624-25",
    "title": "Wikipedia IT, plague of 1624"
+  },
+  "W-70": {
+   "url": "https://en.wikipedia.org/wiki/In_Verrem",
+   "title": "In_Verrem"
+  },
+  "W100": {
+   "url": "https://en.wikipedia.org/wiki/In_Verrem",
+   "title": "In_Verrem"
+  },
+  "W900": {
+   "url": "https://www.smarteducationunescosicilia.it/?p=48303",
+   "title": "?p=48303"
+  },
+  "W937": {
+   "url": "https://en.wikipedia.org/wiki/Kalsa",
+   "title": "Kalsa"
+  },
+  "W973": {
+   "url": "https://www.smarteducationunescosicilia.it/?p=48303",
+   "title": "?p=48303"
+  },
+  "W1000": {
+   "url": "https://en.wikipedia.org/wiki/Cassata",
+   "title": "Cassata"
+  },
+  "W1154": {
+   "url": "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi",
+   "title": "Muhammad_al-Idrisi"
+  },
+  "W1174": {
+   "url": "https://en.wikipedia.org/wiki/Monreale_Cathedral",
+   "title": "Monreale_Cathedral"
+  },
+  "W1230": {
+   "url": "https://en.wikipedia.org/wiki/Sicilian_School",
+   "title": "Sicilian_School"
+  },
+  "W1450": {
+   "url": "https://en.wikipedia.org/wiki/Pani_c%C3%A2_meusa",
+   "title": "Pani_c%C3%A2_meusa"
+  },
+  "W1492": {
+   "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Jews_from_Sicily",
+   "title": "Expulsion_of_the_Jews_from_Sicily"
+  },
+  "W1535": {
+   "url": "https://en.wikipedia.org/wiki/Porta_Nuova_(Palermo)",
+   "title": "Porta_Nuova_(Palermo)"
+  },
+  "W1575": {
+   "url": "https://arthistory.dartmouth.edu/sites/art_history.prod/files/art_history/wysiwyg/kassler-taub_urban_waterscape.pdf",
+   "title": "kassler-taub_urban_waterscape.pdf"
+  },
+  "W1700": {
+   "url": "https://en.wikipedia.org/wiki/Genius_of_Palermo",
+   "title": "Genius_of_Palermo"
+  },
+  "W1787": {
+   "url": "https://en.wikipedia.org/wiki/Mount_Pellegrino",
+   "title": "Mount_Pellegrino"
+  },
+  "W1801": {
+   "url": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+   "title": "Ceres_(dwarf_planet)"
+  },
+  "W1828": {
+   "url": "https://en.wikipedia.org/wiki/Opera_dei_Pupi",
+   "title": "Opera_dei_Pupi"
+  },
+  "W1874": {
+   "url": "https://en.wikipedia.org/wiki/Teatro_Politeama,_Palermo",
+   "title": "Teatro_Politeama,_Palermo"
+  },
+  "W1906": {
+   "url": "https://en.wikipedia.org/wiki/Targa_Florio",
+   "title": "Targa_Florio"
+  },
+  "W1912": {
+   "url": "https://en.wikipedia.org/wiki/Mondello",
+   "title": "Mondello"
+  },
+  "W1937": {
+   "url": "https://en.wikipedia.org/wiki/Technetium",
+   "title": "Technetium"
+  },
+  "W1992": {
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Falcone",
+   "title": "Giovanni_Falcone"
+  },
+  "W2001": {
+   "url": "https://en.wikipedia.org/wiki/Opera_dei_Pupi",
+   "title": "Opera_dei_Pupi"
   },
   "S12": {
    "url": "general reference, to verify",
@@ -1374,52 +1616,32 @@
     "name": "Modern piers 1",
     "ring": [
      [
-      38.13725,
-      13.3753
+      38.12304,
+      13.36906
      ],
      [
-      38.13252,
-      13.37781
+      38.12331,
+      13.36905
      ],
      [
-      38.13245,
-      13.37755
+      38.1233,
+      13.36912
      ],
      [
-      38.13271,
-      13.37742
+      38.12341,
+      13.36923
      ],
      [
-      38.13274,
-      13.37749
+      38.12343,
+      13.36944
      ],
      [
-      38.13509,
-      13.37625
+      38.12326,
+      13.3694
      ],
      [
-      38.135,
-      13.37598
-     ],
-     [
-      38.13603,
-      13.37544
-     ],
-     [
-      38.13611,
-      13.37568
-     ],
-     [
-      38.1372,
-      13.37511
-     ],
-     [
-      38.139,
-      13.37438
-     ],
-     [
-      38.139,
-      13.37459
+      38.12291,
+      13.36901
      ]
     ],
     "from": 1575,
@@ -1433,6 +1655,162 @@
    {
     "name": "Modern piers 2",
     "ring": [
+     [
+      38.12202,
+      13.36903
+     ],
+     [
+      38.12243,
+      13.36917
+     ],
+     [
+      38.12276,
+      13.36901
+     ],
+     [
+      38.12279,
+      13.36936
+     ],
+     [
+      38.12297,
+      13.36936
+     ],
+     [
+      38.12298,
+      13.36962
+     ],
+     [
+      38.12305,
+      13.36971
+     ],
+     [
+      38.12423,
+      13.36912
+     ],
+     [
+      38.1242,
+      13.369
+     ],
+     [
+      38.12445,
+      13.36932
+     ],
+     [
+      38.125,
+      13.369
+     ],
+     [
+      38.1254,
+      13.369
+     ],
+     [
+      38.12539,
+      13.36921
+     ],
+     [
+      38.12373,
+      13.37002
+     ],
+     [
+      38.12376,
+      13.37012
+     ],
+     [
+      38.12295,
+      13.37051
+     ],
+     [
+      38.12286,
+      13.37021
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 3",
+    "ring": [
+     [
+      38.13073,
+      13.37114
+     ],
+     [
+      38.13059,
+      13.37048
+     ],
+     [
+      38.13068,
+      13.37046
+     ],
+     [
+      38.13065,
+      13.37029
+     ],
+     [
+      38.13288,
+      13.36966
+     ],
+     [
+      38.13276,
+      13.369
+     ],
+     [
+      38.13292,
+      13.369
+     ],
+     [
+      38.13303,
+      13.36961
+     ],
+     [
+      38.134,
+      13.36935
+     ],
+     [
+      38.13394,
+      13.369
+     ],
+     [
+      38.13408,
+      13.369
+     ],
+     [
+      38.13414,
+      13.36931
+     ],
+     [
+      38.13531,
+      13.369
+     ],
+     [
+      38.13706,
+      13.369
+     ],
+     [
+      38.13737,
+      13.36909
+     ],
+     [
+      38.13766,
+      13.369
+     ],
+     [
+      38.13643,
+      13.37039
+     ],
+     [
+      38.13597,
+      13.36969
+     ],
+     [
+      38.13309,
+      13.37071
+     ],
      [
       38.13359,
       13.37296
@@ -1486,48 +1864,8 @@
       13.37155
      ],
      [
-      38.13261,
-      13.37066
-     ],
-     [
-      38.13313,
-      13.37089
-     ]
-    ],
-    "from": 1575,
-    "to": 9999,
-    "c": "field",
-    "src": [
-     "S12"
-    ],
-    "conf": "low"
-   },
-   {
-    "name": "Modern piers 3",
-    "ring": [
-     [
-      38.13073,
-      13.37114
-     ],
-     [
-      38.13059,
-      13.37048
-     ],
-     [
-      38.13068,
-      13.37046
-     ],
-     [
-      38.13065,
-      13.37029
-     ],
-     [
-      38.13134,
-      13.37009
-     ],
-     [
-      38.13244,
-      13.37058
+      38.13258,
+      13.37054
      ]
     ],
     "from": 1575,
@@ -1542,32 +1880,64 @@
     "name": "Modern piers 4",
     "ring": [
      [
-      38.12539,
-      13.36921
+      38.1364,
+      13.37126
      ],
      [
-      38.12373,
-      13.37002
+      38.13738,
+      13.37017
      ],
      [
-      38.12376,
-      13.37012
+      38.13726,
+      13.37058
      ],
      [
-      38.12295,
-      13.37051
+      38.13728,
+      13.37082
      ],
      [
-      38.12287,
-      13.37023
+      38.13734,
+      13.37104
      ],
      [
-      38.125,
-      13.369
+      38.13746,
+      13.37123
      ],
      [
-      38.12539,
-      13.36904
+      38.13761,
+      13.37137
+     ],
+     [
+      38.13795,
+      13.37146
+     ],
+     [
+      38.13749,
+      13.37164
+     ],
+     [
+      38.13745,
+      13.37147
+     ],
+     [
+      38.13733,
+      13.37152
+     ],
+     [
+      38.1372,
+      13.37098
+     ],
+     [
+      38.13713,
+      13.37078
+     ],
+     [
+      38.13704,
+      13.37071
+     ],
+     [
+      38.13648,
+      13.37137
      ]
     ],
     "from": 1575,
@@ -1580,6 +1950,70 @@
    },
    {
     "name": "Modern piers 5",
+    "ring": [
+     [
+      38.14321,
+      13.36903
+     ],
+     [
+      38.14373,
+      13.369
+     ],
+     [
+      38.14374,
+      13.36908
+     ],
+     [
+      38.14369,
+      13.36922
+     ],
+     [
+      38.14363,
+      13.36924
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 6",
+    "ring": [
+     [
+      38.16622,
+      13.36912
+     ],
+     [
+      38.16657,
+      13.369
+     ],
+     [
+      38.16646,
+      13.36925
+     ],
+     [
+      38.1665,
+      13.36965
+     ],
+     [
+      38.16638,
+      13.36983
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 7",
     "ring": [
      [
       38.12145,
@@ -1618,16 +2052,492 @@
       13.37174
      ],
      [
-      38.12119,
-      13.37151
+      38.12124,
+      13.37152
+     ],
+     [
+      38.12106,
+      13.37148
+     ],
+     [
+      38.12107,
+      13.37162
+     ],
+     [
+      38.12098,
+      13.37158
+     ],
+     [
+      38.12062,
+      13.37171
+     ],
+     [
+      38.1205,
+      13.37181
+     ],
+     [
+      38.12063,
+      13.37156
+     ],
+     [
+      38.12069,
+      13.37124
+     ],
+     [
+      38.12066,
+      13.37099
+     ],
+     [
+      38.12055,
+      13.37072
+     ],
+     [
+      38.12074,
+      13.37076
+     ],
+     [
+      38.12075,
+      13.3707
      ],
      [
       38.1212,
-      13.3712
+      13.37077
      ],
      [
-      38.12147,
-      13.37104
+      38.1212,
+      13.37082
+     ],
+     [
+      38.12144,
+      13.37086
+     ],
+     [
+      38.12148,
+      13.37091
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 8",
+    "ring": [
+     [
+      38.14057,
+      13.37128
+     ],
+     [
+      38.1403,
+      13.37168
+     ],
+     [
+      38.14026,
+      13.37205
+     ],
+     [
+      38.14016,
+      13.37164
+     ],
+     [
+      38.14009,
+      13.37162
+     ],
+     [
+      38.13772,
+      13.37258
+     ],
+     [
+      38.13768,
+      13.37243
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 9",
+    "ring": [
+     [
+      38.14243,
+      13.37301
+     ],
+     [
+      38.14268,
+      13.3726
+     ],
+     [
+      38.14272,
+      13.37228
+     ],
+     [
+      38.14262,
+      13.3719
+     ],
+     [
+      38.14242,
+      13.37164
+     ],
+     [
+      38.14379,
+      13.37225
+     ],
+     [
+      38.1441,
+      13.37211
+     ],
+     [
+      38.14408,
+      13.37205
+     ],
+     [
+      38.14418,
+      13.37201
+     ],
+     [
+      38.14423,
+      13.37218
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 10",
+    "ring": [
+     [
+      38.14436,
+      13.37322
+     ],
+     [
+      38.14502,
+      13.37285
+     ],
+     [
+      38.14579,
+      13.37135
+     ],
+     [
+      38.14591,
+      13.37137
+     ],
+     [
+      38.14586,
+      13.3714
+     ],
+     [
+      38.14573,
+      13.37179
+     ],
+     [
+      38.14506,
+      13.37297
+     ],
+     [
+      38.14438,
+      13.37331
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 11",
+    "ring": [
+     [
+      38.135,
+      13.37598
+     ],
+     [
+      38.13603,
+      13.37544
+     ],
+     [
+      38.13611,
+      13.37568
+     ],
+     [
+      38.1372,
+      13.37511
+     ],
+     [
+      38.14067,
+      13.3737
+     ],
+     [
+      38.14043,
+      13.37276
+     ],
+     [
+      38.14058,
+      13.37298
+     ],
+     [
+      38.14074,
+      13.3731
+     ],
+     [
+      38.14099,
+      13.37316
+     ],
+     [
+      38.14118,
+      13.37313
+     ],
+     [
+      38.14113,
+      13.37331
+     ],
+     [
+      38.14099,
+      13.37332
+     ],
+     [
+      38.14084,
+      13.37385
+     ],
+     [
+      38.13725,
+      13.3753
+     ],
+     [
+      38.13252,
+      13.37781
+     ],
+     [
+      38.13245,
+      13.37755
+     ],
+     [
+      38.13271,
+      13.37742
+     ],
+     [
+      38.13274,
+      13.37749
+     ],
+     [
+      38.13509,
+      13.37625
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 12",
+    "ring": [
+     [
+      38.14132,
+      13.37319
+     ],
+     [
+      38.14159,
+      13.37332
+     ],
+     [
+      38.14175,
+      13.37332
+     ],
+     [
+      38.14143,
+      13.37347
+     ],
+     [
+      38.14128,
+      13.37333
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 13",
+    "ring": [
+     [
+      38.14984,
+      13.37331
+     ],
+     [
+      38.15053,
+      13.37324
+     ],
+     [
+      38.15059,
+      13.3735
+     ],
+     [
+      38.15073,
+      13.37373
+     ],
+     [
+      38.15066,
+      13.37381
+     ],
+     [
+      38.15061,
+      13.37375
+     ],
+     [
+      38.15034,
+      13.37384
+     ],
+     [
+      38.1502,
+      13.37344
+     ],
+     [
+      38.14992,
+      13.37347
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 14",
+    "ring": [
+     [
+      38.14983,
+      13.37439
+     ],
+     [
+      38.15078,
+      13.37451
+     ],
+     [
+      38.1508,
+      13.37438
+     ],
+     [
+      38.15085,
+      13.3744
+     ],
+     [
+      38.15087,
+      13.37434
+     ],
+     [
+      38.15091,
+      13.37465
+     ],
+     [
+      38.15106,
+      13.37496
+     ],
+     [
+      38.15074,
+      13.3747
+     ],
+     [
+      38.1505,
+      13.37459
+     ],
+     [
+      38.14997,
+      13.37455
+     ],
+     [
+      38.14973,
+      13.37447
+     ],
+     [
+      38.14963,
+      13.37424
+     ],
+     [
+      38.14971,
+      13.37418
+     ]
+    ],
+    "from": 1575,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S12"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Modern piers 15",
+    "ring": [
+     [
+      38.14964,
+      13.37611
+     ],
+     [
+      38.15222,
+      13.37632
+     ],
+     [
+      38.1525,
+      13.37551
+     ],
+     [
+      38.15282,
+      13.37565
+     ],
+     [
+      38.15301,
+      13.37562
+     ],
+     [
+      38.15318,
+      13.37554
+     ],
+     [
+      38.1525,
+      13.37633
+     ],
+     [
+      38.15246,
+      13.37663
+     ],
+     [
+      38.14955,
+      13.3765
+     ],
+     [
+      38.14879,
+      13.37593
+     ],
+     [
+      38.14886,
+      13.37565
      ]
     ],
     "from": 1575,
@@ -2289,10 +3199,10 @@
     "pitch": 9,
     "el_city": 20,
     "az": [
-     200,
-     262
+     75,
+     215
     ],
-    "period": 60,
+    "period": 130,
     "ramp": 3.5,
     "c_path": [
      [
@@ -2334,31 +3244,31 @@
     "h_path": [
      [
       -734,
-      1100
+      1000
      ],
      [
       800,
-      1800
+      1500
      ],
      [
       1600,
-      2200
+      1800
      ],
      [
       1860,
-      2700
+      2200
      ],
      [
       1930,
-      3200
+      2700
      ],
      [
       1970,
-      3900
+      3300
      ],
      [
       2026,
-      4200
+      3600
      ]
     ],
     "below": 4.0,
@@ -2578,9 +3488,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W-70"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11330,13.35700,260]",
     "shot": "medium",
     "kind": "people"
@@ -2617,13 +3527,13 @@
     "y": 100,
     "title": "Grain for Rome",
     "lines": [
-     "Ships load Sicilian wheat in the deep harbor."
+     "Sicily is one of the great grain provinces that feed Rome."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W100"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11950,13.36800,300]",
     "shot": "medium",
     "kind": "food"
@@ -2718,14 +3628,14 @@
     "y": 900,
     "title": "Street markets are born",
     "lines": [
-     "Ballaro, Capo, Vucciria: the souk habit of Palermo.",
+     "Ballaro: some food markets still sit where Arab writers saw them.",
      "Still loud today."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W900"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11250,13.36000,200]",
     "shot": "medium",
     "kind": "food"
@@ -2739,9 +3649,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W937"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11420,13.36900,300]",
     "shot": "medium",
     "kind": "people"
@@ -2750,13 +3660,13 @@
     "y": 973,
     "title": "A city of mosques",
     "lines": [
-     "A traveller from Baghdad, Ibn Hawqal, counts hundreds of them."
+     "The traveller Ibn Hawqal writes of hundreds of them."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W973"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "people"
@@ -2769,9 +3679,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1000"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "food"
@@ -2811,13 +3721,13 @@
     "y": 1154,
     "title": "The world, drawn in Palermo",
     "lines": [
-     "The geographer al-Idrisi finishes a world atlas for King Roger."
+     "The geographer al-Idrisi maps the known world for King Roger."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1154"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Norman Palace",
     "shot": "medium",
     "kind": "people"
@@ -2826,13 +3736,13 @@
     "y": 1174,
     "title": "Monreale on the hill",
     "lines": [
-     "William II starts a cathedral covered in gold mosaics."
+     "William II builds a cathedral covered in gold mosaics."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1174"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11100,13.35330,200]",
     "shot": "medium",
     "kind": "legend"
@@ -2846,9 +3756,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1230"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Norman Palace",
     "shot": "medium",
     "kind": "tradition"
@@ -2892,9 +3802,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1450"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11700,13.36600,200]",
     "shot": "medium",
     "kind": "food"
@@ -2907,9 +3817,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1492"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11250,13.36300,200]",
     "shot": "medium",
     "kind": "people"
@@ -2923,9 +3833,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1535"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Porta Nuova",
     "shot": "medium",
     "kind": "people",
@@ -2949,13 +3859,13 @@
     "y": 1575,
     "title": "A new pier",
     "lines": [
-     "The harbor moves north: a long mole is built into open sea."
+     "The harbor moves north: a new mole goes out into open sea."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1575"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.12800,13.37200,400]",
     "shot": "medium"
    },
@@ -3056,9 +3966,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1700"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11700,13.36550,200]",
     "shot": "medium",
     "kind": "legend"
@@ -3071,9 +3981,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1787"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11950,13.36800,300]",
     "shot": "medium",
     "kind": "people"
@@ -3086,9 +3996,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1801"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Norman Palace",
     "shot": "medium",
     "kind": "people"
@@ -3101,9 +4011,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1828"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "tradition"
@@ -3146,9 +4056,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1874"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Politeama",
     "shot": "medium"
    },
@@ -3204,9 +4114,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1906"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.13500,13.35500,600]",
     "shot": "medium",
     "kind": "sport"
@@ -3233,9 +4143,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1912"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.20000,13.32500,600]",
     "shot": "medium",
     "kind": "tradition"
@@ -3262,9 +4172,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1937"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "people"
@@ -3349,9 +4259,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1992"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.14500,13.34800,500]",
     "shot": "medium",
     "kind": "people"
@@ -3364,9 +4274,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W2001"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "tradition"

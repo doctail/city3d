@@ -32,7 +32,7 @@ sources = {
  'S5': src(I + 'Teatro_Massimo_Vittorio_Emanuele', 'Wikipedia IT, Teatro Massimo'), 'S6': src(I + 'Palermo_Football_Club', 'Wikipedia IT, Palermo FC'),
  'S7': src(I + 'Kemonia', 'Wikipedia IT, Kemonia and Papireto'), 'S8': src(W + 'Via_Maqueda', 'Wikipedia EN, Via Maqueda and Cassaro'),
  'S9': src(W + 'Sack_of_Palermo', 'Wikipedia EN, Sack of Palermo'), 'S10': src(W + 'Bombing_of_Palermo_in_World_War_II', 'Wikipedia EN, Bombing of Palermo'),
- 'S11': src(I + 'Peste_di_Palermo_del_1624-25', 'Wikipedia IT, plague of 1624'), 'S12': src('general reference, to verify', 'To verify before publishing')}
+ 'S11': src(I + 'Peste_di_Palermo_del_1624-25', 'Wikipedia IT, plague of 1624'), 'W-70': src('https://en.wikipedia.org/wiki/In_Verrem', 'In_Verrem'), 'W100': src('https://en.wikipedia.org/wiki/In_Verrem', 'In_Verrem'), 'W900': src('https://www.smarteducationunescosicilia.it/?p=48303', '?p=48303'), 'W937': src('https://en.wikipedia.org/wiki/Kalsa', 'Kalsa'), 'W973': src('https://www.smarteducationunescosicilia.it/?p=48303', '?p=48303'), 'W1000': src('https://en.wikipedia.org/wiki/Cassata', 'Cassata'), 'W1154': src('https://en.wikipedia.org/wiki/Muhammad_al-Idrisi', 'Muhammad_al-Idrisi'), 'W1174': src('https://en.wikipedia.org/wiki/Monreale_Cathedral', 'Monreale_Cathedral'), 'W1230': src('https://en.wikipedia.org/wiki/Sicilian_School', 'Sicilian_School'), 'W1450': src('https://en.wikipedia.org/wiki/Pani_c%C3%A2_meusa', 'Pani_c%C3%A2_meusa'), 'W1492': src('https://en.wikipedia.org/wiki/Expulsion_of_the_Jews_from_Sicily', 'Expulsion_of_the_Jews_from_Sicily'), 'W1535': src('https://en.wikipedia.org/wiki/Porta_Nuova_(Palermo)', 'Porta_Nuova_(Palermo)'), 'W1575': src('https://arthistory.dartmouth.edu/sites/art_history.prod/files/art_history/wysiwyg/kassler-taub_urban_waterscape.pdf', 'kassler-taub_urban_waterscape.pdf'), 'W1700': src('https://en.wikipedia.org/wiki/Genius_of_Palermo', 'Genius_of_Palermo'), 'W1787': src('https://en.wikipedia.org/wiki/Mount_Pellegrino', 'Mount_Pellegrino'), 'W1801': src('https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)', 'Ceres_(dwarf_planet)'), 'W1828': src('https://en.wikipedia.org/wiki/Opera_dei_Pupi', 'Opera_dei_Pupi'), 'W1874': src('https://en.wikipedia.org/wiki/Teatro_Politeama,_Palermo', 'Teatro_Politeama,_Palermo'), 'W1906': src('https://en.wikipedia.org/wiki/Targa_Florio', 'Targa_Florio'), 'W1912': src('https://en.wikipedia.org/wiki/Mondello', 'Mondello'), 'W1937': src('https://en.wikipedia.org/wiki/Technetium', 'Technetium'), 'W1992': src('https://en.wikipedia.org/wiki/Giovanni_Falcone', 'Giovanni_Falcone'), 'W2001': src('https://en.wikipedia.org/wiki/Opera_dei_Pupi', 'Opera_dei_Pupi'), 'S12': src('general reference, to verify', 'To verify before publishing')}
 
 C = []   # (anno, titolo, riga1, riga2, kind, src, bersaglio, capitolo)
 def c(y, t, a, b='', kind=None, s='S12', tg=None, ch=None): C.append((y, t, a, b, kind, s, tg, ch))
@@ -44,60 +44,60 @@ c(-409, 'Raided by Syracuse', 'The Greek general Hermocrates loots the countrysi
 c(-350, 'Two towns in one', 'The old town up the ridge, the "new town" down toward the harbor.', '', 'people', 'S1', OA)
 c(-276, 'Pyrrhus passes through', 'The Greek king takes the city. A year later Carthage is back.', '', 'people', 'S1', OA)
 c(-254, 'Rome takes Panormus', 'A Roman fleet besieges the city. It falls in 254 BC.', '', 'people', 'S2', OA)
-c(-70, 'Cicero vs the governor', 'Cicero prosecutes Verres for plundering Sicily.', '', 'people', 'S12', OA)
+c(-70, 'Cicero vs the governor', 'Cicero prosecutes Verres for plundering Sicily.', '', 'people', 'W-70', OA)
 c(-27, 'A Roman colony', 'Theatre and mosaic houses rise near today\'s Piazza Vittoria.', '', None, 'S2', OA)
 c(-250, 'Carthage tries again', 'A Carthaginian army attacks the city and is beaten.', '', None, 'S1', OA)
-c(100, 'Grain for Rome', 'Ships load Sicilian wheat in the deep harbor.', '', 'food', 'S12', HB)
+c(100, 'Grain for Rome', 'Sicily is one of the great grain provinces that feed Rome.', '', 'food', 'W100', HB)
 c(250, 'Behind Punic walls', 'The Roman city still lives inside the old double ring.', '', None, 'S1', CA)
 c(440, 'The Vandals arrive', 'Geiseric\'s fleet takes the city.', '', None, 'S1', OA)
 c(535, 'Byzantine again', 'Belisarius sails in and wins it for Constantinople.', '', 'people', 'S2', HB)
 c(488, 'Under the Goths', 'Theodoric\'s Ostrogoths rule Sicily.', '', None, 'S1', CA)
 c(700, 'A fortress town', 'For three centuries the city answers to Constantinople.', '', None, 'S2', OA)
 c(831, 'The Arabs take Balarm', 'The city becomes the capital of Islamic Sicily.', '', None, 'S2', CA, 'The Arab capital')
-c(900, 'Street markets are born', 'Ballaro, Capo, Vucciria: the souk habit of Palermo.', 'Still loud today.', 'food', 'S12', 'area:[38.11250,13.36000,200]')
-c(937, 'The Kalsa', 'The emirs build a walled quarter by the sea:', 'al-Khalisa, "the chosen one".', 'people', 'S12', KA)
-c(973, 'A city of mosques', 'A traveller from Baghdad, Ibn Hawqal, counts hundreds of them.', '', 'people', 'S12', CA)
-c(1000, 'A sweet in a bowl', 'Legend: cassata takes its name from the Arabic "qas\'a", a bowl.', '', 'food', 'S12', CA)
+c(900, 'Street markets are born', 'Ballaro: some food markets still sit where Arab writers saw them.', 'Still loud today.', 'food', 'W900', 'area:[38.11250,13.36000,200]')
+c(937, 'The Kalsa', 'The emirs build a walled quarter by the sea:', 'al-Khalisa, "the chosen one".', 'people', 'W937', KA)
+c(973, 'A city of mosques', 'The traveller Ibn Hawqal writes of hundreds of them.', '', 'people', 'W973', CA)
+c(1000, 'A sweet in a bowl', 'Legend: cassata takes its name from the Arabic "qas\'a", a bowl.', '', 'food', 'W1000', CA)
 c(1072, 'The Normans break in', 'Robert Guiscard and Roger take Palermo after a long siege.', '', 'people', 'S1', KA, 'Normans and Swabians')
 c(1130, 'A kingdom is born', 'Roger II is crowned king. Palermo is his capital.', '', 'people', 'S2', 'Norman Palace')
-c(1154, 'The world, drawn in Palermo', 'The geographer al-Idrisi finishes a world atlas for King Roger.', '', 'people', 'S12', 'Norman Palace')
-c(1174, 'Monreale on the hill', 'William II starts a cathedral covered in gold mosaics.', '', 'legend', 'S12', 'area:[38.11100,13.35330,200]')
-c(1230, 'Poetry at court', 'Under Frederick II, poets write love lyrics in a Sicilian vernacular.', 'The sonnet is born in this circle.', 'tradition', 'S12', 'Norman Palace')
+c(1154, 'The world, drawn in Palermo', 'The geographer al-Idrisi maps the known world for King Roger.', '', 'people', 'W1154', 'Norman Palace')
+c(1174, 'Monreale on the hill', 'William II builds a cathedral covered in gold mosaics.', '', 'legend', 'W1174', 'area:[38.11100,13.35330,200]')
+c(1230, 'Poetry at court', 'Under Frederick II, poets write love lyrics in a Sicilian vernacular.', 'The sonnet is born in this circle.', 'tradition', 'W1230', 'Norman Palace')
 c(1282, 'The Vespers', 'At evening prayer, a revolt against French rule spreads from Palermo.', '', 'people', 'S2', CA, 'Kings from abroad')
 c(1330, 'A shrunken capital', 'From many times more under the Arabs: about 51,000 people.', '', None, 'S1', CA)
-c(1450, 'The spleen sandwich', 'Pane ca\' meusa: tradition says Jewish butchers first sold it.', 'Still a street food.', 'food', 'S12', 'area:[38.11700,13.36600,200]')
-c(1492, 'The Jews are expelled', 'A community of centuries is forced to leave Sicily.', '', 'people', 'S12', 'area:[38.11250,13.36300,200]')
-c(1535, 'An emperor at the gate', 'Charles V enters the city on his way back from Tunis.', 'New bastions follow.', 'people', 'S12', 'Porta Nuova', 'The viceroys')
+c(1450, 'The spleen sandwich', 'Pane ca\' meusa: tradition says Jewish butchers first sold it.', 'Still a street food.', 'food', 'W1450', 'area:[38.11700,13.36600,200]')
+c(1492, 'The Jews are expelled', 'A community of centuries is forced to leave Sicily.', '', 'people', 'W1492', 'area:[38.11250,13.36300,200]')
+c(1535, 'An emperor at the gate', 'Charles V enters the city on his way back from Tunis.', 'New bastions follow.', 'people', 'W1535', 'Porta Nuova', 'The viceroys')
 c(1557, 'The river strikes back', 'The Kemonia floods the old city.', '', None, 'S7', OA)
-c(1575, 'A new pier', 'The harbor moves north: a long mole is built into open sea.', '', None, 'S12', 'area:[38.12800,13.37200,400]')
+c(1575, 'A new pier', 'The harbor moves north: a new mole goes out into open sea.', '', None, 'W1575', 'area:[38.12800,13.37200,400]')
 c(1581, 'The Cassaro reaches the sea', 'The ancient main street is stretched down to the shore.', '', None, 'S8', 'Porta Felice')
 c(1591, 'The old port is filled', 'Silted by the rivers, the inner harbor becomes land.', '', None, 'S7', HB)
 c(1600, 'Via Maqueda', 'A straight new street cuts the city into four quarters.', '', None, 'S8', CA)
 c(1608, 'Quattro Canti', 'Four curved facades: seasons, kings and patron saints.', '', 'tradition', 'S8', CA)
 c(1624, 'Plague, and a saint', 'Bones found on Monte Pellegrino are hailed as Saint Rosalia\'s.', 'The plague fades.', 'legend', 'S11', CA, 'Saints and theatres')
 c(1625, 'U Fistinu', 'Every July a giant float carries the "Santuzza" down the Cassaro.', '', 'tradition', 'S11', 'Porta Felice')
-c(1700, 'The Genius of Palermo', 'An old man nursing a snake: the city\'s unofficial patron.', '', 'legend', 'S12', 'area:[38.11700,13.36550,200]')
-c(1787, 'Goethe steps ashore', 'He praises Monte Pellegrino as a most beautiful headland.', '', 'people', 'S12', HB)
-c(1801, 'A new world from the palace roof', 'Giuseppe Piazzi discovers Ceres from the Palermo observatory.', '', 'people', 'S12', 'Norman Palace')
-c(1828, 'Paladins on strings', 'The Sicilian puppet theatre fills the alleys at night.', '', 'tradition', 'S12', CA)
+c(1700, 'The Genius of Palermo', 'An old man nursing a snake: the city\'s unofficial patron.', '', 'legend', 'W1700', 'area:[38.11700,13.36550,200]')
+c(1787, 'Goethe steps ashore', 'He praises Monte Pellegrino as a most beautiful headland.', '', 'people', 'W1787', HB)
+c(1801, 'A new world from the palace roof', 'Giuseppe Piazzi discovers Ceres from the Palermo observatory.', '', 'people', 'W1801', 'Norman Palace')
+c(1828, 'Paladins on strings', 'The Sicilian puppet theatre fills the alleys at night.', '', 'tradition', 'W1828', CA)
 c(1860, 'Garibaldi takes the city', 'He enters on 27 May. Bourbon guns shell the streets.', '', 'people', 'S1', 'area:[38.11100,13.36900,250]', 'The modern city')
 c(1866, 'Seven and a half days', 'A revolt against the new Italian state is crushed.', '', None, 'S2', CA)
-c(1874, 'A theatre for the people', 'The Politeama opens, with a bronze chariot over the door.', '', None, 'S12', 'Politeama')
+c(1874, 'A theatre for the people', 'The Politeama opens, with a bronze chariot over the door.', '', None, 'W1874', 'Politeama')
 c(1891, 'The National Exhibition', 'The Florio family puts Palermo on Europe\'s stage.', '', 'people', 'S2', 'area:[38.12800,13.35500,400]')
 c(1897, 'Teatro Massimo', 'Twenty-two years of work. It opens with Verdi\'s Falstaff.', '', None, 'S5', 'Teatro Massimo')
 c(1900, 'A football club', 'Founded with English residents. Pink and black arrive in 1907.', '', 'sport', 'S6', 'area:[38.14000,13.35000,500]')
-c(1906, 'Targa Florio', 'Vincenzo Florio launches a road race through the mountains.', '', 'sport', 'S12', 'area:[38.13500,13.35500,600]')
+c(1906, 'Targa Florio', 'Vincenzo Florio launches a road race through the mountains.', '', 'sport', 'W1906', 'area:[38.13500,13.35500,600]')
 c(1910, 'Via Roma', 'A new avenue tears through palaces, convents and alleys.', '', None, 'S3', 'area:[38.11800,13.36300,250]')
-c(1912, 'Mondello, out of the marsh', 'A drained swamp becomes the city\'s beach.', '', 'tradition', 'S12', 'area:[38.20000,13.32500,600]')
+c(1912, 'Mondello, out of the marsh', 'A drained swamp becomes the city\'s beach.', '', 'tradition', 'W1912', 'area:[38.20000,13.32500,600]')
 c(1922, 'The sea castle comes down', 'The old harbor fortress is demolished.', '', None, 'S4', 'Castello a Mare')
-c(1937, 'A new element', 'Technetium, the first man-made element, is identified in Palermo.', '', 'people', 'S12', CA)
+c(1937, 'A new element', 'Technetium, the first man-made element, is identified in Palermo.', '', 'people', 'W1937', CA)
 c(1943, 'Bombs on the old city', 'Air raids wreck the harbor and whole quarters of the center.', '', None, 'S10', HB, 'War and sack')
 c(1947, 'Capital of an island region', 'The Sicilian Parliament sits in the Norman Palace.', '', None, 'S2', 'Norman Palace')
 c(1960, 'The Sack of Palermo', 'Villas and orange groves give way to concrete blocks.', '', None, 'S9', 'area:[38.14000,13.34500,500]')
 c(1970, 'The last orchards', 'The Conca d\'Oro, the golden basin of citrus, shrinks fast.', '', 'food', 'S9', 'area:[38.13000,13.32000,700]')
 c(1981, 'About 700,000 people', 'The census peak.', '', None, 'S1', 'area:[38.13500,13.34000,900]')
-c(1992, '1992', 'Judges Giovanni Falcone and Paolo Borsellino are killed by the Mafia.', '', 'people', 'S12', 'area:[38.14500,13.34800,500]')
-c(2001, 'The puppets are heritage', 'UNESCO lists the Sicilian puppet theatre.', '', 'tradition', 'S12', CA)
+c(1992, '1992', 'Judges Giovanni Falcone and Paolo Borsellino are killed by the Mafia.', '', 'people', 'W1992', 'area:[38.14500,13.34800,500]')
+c(2001, 'The puppets are heritage', 'UNESCO lists the Sicilian puppet theatre.', '', 'tradition', 'W2001', CA)
 c(2015, 'Arab-Norman Palermo', 'Palaces, churches and a bridge join the UNESCO list.', '', 'tradition', 'S1', 'San Cataldo')
 
 cards = []
@@ -160,17 +160,25 @@ hist = {
   {'name': 'Air raids of 1943', 'ring': [[38.1230, 13.3640], [38.1215, 13.3725], [38.1150, 13.3720], [38.1160, 13.3640]], 'y': 1943.0, 'y1': 1943.6, 'destroy': False, 'flames': 45, 'smoke': 9, 'src': ['S10'], 'conf': 'medium'}]}
 
 # colori naturali (ordine del proprietario: niente arancio/giallo da cartone): tufo chiaro, coppi spenti
-WALL = ['#cdb898', '#d6c6a8', '#c4ae90', '#ddd3bd', '#bfa68c', '#d2bda2', '#c9b9a0', '#e2dac8']
-ROOF = ['#9c6655', '#a67262', '#8f6254', '#b08070', '#97705f', '#8c7a6e', '#a19488', '#b39a88']
-STYLE = {'flood_water': '#3d8fb0', 'flood_rough': 0.05, 'wall_old': WALL, 'wall_new': WALL, 'low': WALL, 'mid': WALL, 'wall_anc': WALL[:5],
-         'roof_old': ROOF, 'roof_new': ROOF, 'old_roof': ROOF, 'roof': ROOF, 'sun_color': [1.0, 0.93, 0.85], 'urban': ['#c9bda6', '#c2b59d', '#cdc2ac', '#beb19a', '#c6b9a2', '#bcae97'], 'urban_dark': '#cfc4ae'}
-def harbour():
+# colori dalla foto del proprietario (24/12): muri crema/ocra, cotto chiaro, terrazze piane; mare blu; monti di roccia e macchia
+WALL = ['#d9c5a1', '#cdb28a', '#e2d7bd', '#c2a57d', '#e9e1cf', '#d0bfa3', '#be9a73', '#dcceaf', '#e5dcc8', '#cbb291']
+ROOF = ['#ae7a5f', '#ba8a6c', '#a07059', '#c2997c', '#ae8872', '#b38165', '#a97a65', '#c6a68c']
+FLAT = ['#cfc8bb', '#c2bbad', '#d9d2c4', '#b7aea2', '#cebda6', '#bc9d87']
+STYLE = {'flood_water': '#2b7396', 'flood_rough': 0.06, 'wall_old': WALL, 'wall_new': WALL, 'low': WALL, 'mid': WALL, 'wall_anc': WALL[:5],
+         'roof_old': ROOF, 'roof_new': ROOF, 'old_roof': ROOF, 'roof': ROOF, 'era_split': 1900,
+         'roof_mix': {'flat_old': 0.18, 'flat_new': 0.75, 'flat': FLAT, 'shade': 0.1, 'patio': 0.15, 'patio_col': ['#8d8474', '#5f6e3f']},
+         'water': '#1d5a80', 'water2': '#2b7b9c', 'water_coat': 0.5, 'water_glint': 0.12, 'tree': '#36522a', 'grass': '#5c7438',
+         'urban': ['#d3c4a8', '#c9ba9e', '#d9ccb2', '#c4b497', '#cfc0a2', '#bdae92'], 'urban_dark': '#dbcfb8', 'street': '#cfc6b4',
+         'hill': {'z0': 60.0, 'z1': 750.0, 'maquis': '#3c4a2c', 'rock': '#706a5f', 'n0': 0.55, 'n1': 0.8}, 'haze': [0.60, 0.72, 0.86]}
+def harbour():   # moli e dighe moderni: terra visibile solo dal 1575
     from shapely.geometry import Polygon
     from shapely.ops import unary_union
     land = unary_union([Polygon(q['ext'], q['holes']) for q in json.load(open('data_palermo/land.json'))]).buffer(0)
     box = Polygon([xy(a, b) for a, b in [(38.1212, 13.3712), (38.1250, 13.3690), (38.1300, 13.3695), (38.1390, 13.3735), (38.1390, 13.3920), (38.1205, 13.3920)]])
-    g = land.intersection(box)
-    return [[ll(x, y) for x, y in list(q.simplify(3).exterior.coords)[:-1]] for q in getattr(g, 'geoms', [g]) if q.area > 500]
+    far = Polygon([xy(a, b) for a, b in [(38.1150, 13.3690), (38.1700, 13.3690), (38.1700, 13.4100), (38.1150, 13.4100)]])
+    thin = land.difference(land.buffer(-70).buffer(72)).intersection(far)
+    g = unary_union([land.intersection(box), thin])
+    return [[ll(x, y) for x, y in list(q.simplify(3).exterior.coords)[:-1]] for q in getattr(g, 'geoms', [g]) if q.area > 400]
 for i, r in enumerate(harbour(), 1):
     hist['water'].append({'name': f'Modern piers {i}', 'ring': r, 'from': 1575, 'to': 9999, 'c': 'field', 'src': ['S12'], 'conf': 'low'})
 city = {'slug': 'palermo', 'name': 'Palermo', 'country': 'Italy', 'lat0': LAT0, 'lon0': LON0, 'radius_m': 10000, 'start_year': -734, 'end_year': 2026,
@@ -179,6 +187,12 @@ city = {'slug': 'palermo', 'name': 'Palermo', 'country': 'Italy', 'lat0': LAT0, 
                 [1330, 51000, 'historical estimate'], [1480, 25000, 'rough estimate'], [1600, 100000, 'rough estimate'], [1798, 140000, 'rough estimate'],
                 [1861, 199911, 'census'], [1901, 309566, 'census'], [1931, 379905, 'census'], [1951, 490692, 'census'], [1981, 701782, 'census'], [2001, 686722, 'census'], [2021, 635439, 'census']],
  'pop_src': ['S1'], 'data_reliable_from': 1919, 'style': STYLE,
+ 'dem_exag': 1.7,
+ 'look': {'sun_el': 38, 'exposure': -2.45, 'sky_tint': [0.93, 0.97, 1.06], 'sky_gain': 2.4,
+          'sky_ramp': [[0.55, 0.68, 0.84], [0.07, 0.22, 0.62], [0.70, 0.80, 0.92], [0.36, 0.56, 0.86], [0.17, 0.40, 0.80]], 'field_colors': ['#77814a', '#8a8f55', '#9b955f', '#6d7a43', '#a59c6a']},
+ 'city_overrides': {'haze_k': 42000, 'haze_start': 3500, 'tree_scale': [2.4, 4.2], 'ships': 'cities/palermo/traffic.json',
+                    'marina': [{'line': [[38.12105, 13.36860], [38.12105, 13.37060]], 'from': 1955}, {'line': [[38.12165, 13.36870], [38.12165, 13.37090]], 'from': 1965},
+                               {'line': [[38.12045, 13.36900], [38.12045, 13.37070]], 'from': 1975}, {'line': [[38.12225, 13.36930], [38.12225, 13.37130]], 'from': 1985}]},
  'eras': [[-734, 'Phoenician Ziz', '#c9a24a'], [-254, 'Roman Panormus', '#a50f15'], [831, 'Arab Balarm', '#2f6b3a'], [1072, 'Norman kingdom', '#b5654a'],
           [1282, 'Aragon and Spain', '#a03a3a'], [1734, 'Bourbons', '#7cb06a'], [1861, 'Italy', '#c98a4a']],
  'polities': [{'y': y, 'name': n, 'flag_colors': f, 'src': ['S1'], 'conf': 'medium'} for y, n, f in [
@@ -190,9 +204,9 @@ qa = {'accept': [{'check': 'nastri', 'reason': 'ritagli di strada ai bordi del t
 story = {'version': 1, 'qa': qa, 'city': city, 'sources': sources, 'history': hist, 'landmarks': landmarks,
  'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'soste': soste, 'rmin': 0.5, 'rmax': 8.0, 'lm_recap': True,
            'orbit': {'deg_s': 2.0, 'el': 36, 'dem': True, 'terrain_z': True,
-                     'horizon': {'from_year': -734, 'mm': 30, 'pitch': 9, 'el_city': 20, 'az': [200, 262], 'period': 60, 'ramp': 3.5,
+                     'horizon': {'from_year': -734, 'mm': 30, 'pitch': 9, 'el_city': 20, 'az': [75, 215], 'period': 130, 'ramp': 3.5,
                                  'c_path': [[-734, -550, -250], [800, -150, -100], [1600, 100, 0], [1860, -100, 300], [1930, -400, 900], [1970, -1000, 2000], [2026, -1100, 2100]],
-                                 'h_path': [[-734, 1100], [800, 1800], [1600, 2200], [1860, 2700], [1930, 3200], [1970, 3900], [2026, 4200]], 'below': 4.0, 'pitch_max': 14},
+                                 'h_path': [[-734, 1000], [800, 1500], [1600, 1800], [1860, 2200], [1930, 2700], [1970, 3300], [2026, 3600]], 'below': 4.0, 'pitch_max': 14},
                      'hero': [{'target': 'Zisa', 'titles': ['The Zisa, a summer palace (1175)'], 'd': 170, 'h': 75, 'sweep': 60, 'blend': 2.5, 'blend_out': 2.5, 'city': [0, 0]}],
                      'c_path': [[-734, -550, -250], [800, -150, -100], [1600, 100, 0], [1860, -100, 300], [1930, -400, 900], [1970, -1000, 2000], [2026, -1100, 2100]],
                      'alt_path': [[-734, 550], [800, 1100], [1600, 1600], [1860, 2100], [1930, 2900], [1970, 3700], [2026, 4000]]}},
