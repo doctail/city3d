@@ -9,7 +9,7 @@ FPS, W, H, DUR = 24, 1080, 1920, 28.0
 # Fonti: STORIE_FONTI.md (S11 incendio e nuovo palazzo, S57 Las Meninas, S35 Bernabeu) e story.json (corte 1561, popolazione, mura 1625).
 SHORTS = {
     1: (["REAL MADRID'S STADIUM", 'WAS BUILT AMONG EMPTY FIELDS'], 'SANTIAGO BERNABÉU, MADRID',
-        [(2.0, 8.5, '1945', 'Work starts on open ground'), (8.5, 10.5, '1947', 'The stadium opens'),
+        [(2.0, 8.5, '1944', 'Work starts on open ground'), (8.5, 10.5, '1947', 'The stadium opens'),
          (10.5, 22.0, '', 'Then Madrid grows around it'), (22.0, 25.0, '', 'Today it is deep inside the city')]),
     2: (['THE FIRE THAT GAVE', 'MADRID A NEW PALACE'], 'THE ROYAL ALCÁZAR',
         [(2.0, 6.0, '1734', 'Christmas Eve: the Alcázar burns'), (6.0, 10.0, '1734', 'Las Meninas is saved, damaged but alive'),
