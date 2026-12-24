@@ -7,13 +7,11 @@
 - Gate: view_gate, regia_check, LIGHT con overlay (qa_light). Render: tutti i fotogrammi. Colori naturali. Copertina un solo fotogramma.
 - Titolo proposto: "Palermo: A Port City That Buried Its Rivers | 2,700 Years in a 3D Timelapse" (+ italiano).
 
-## Dati (il punto debole)
-- Nessuno shapefile con l'anno per edificio trovato. Piste, NON verificate (host bloccati il 24/12):
-  - opendata Comune "Rilevazione numeri civici" (indagine 2010, secondo terzi include l'eta' di costruzione).
-  - geocatalog Comune: PPE centro storico 1989 (14 tavole JPG, da georeferenziare); PPE "tipologia edilizia storica fino al 1877" (PDF).
-  - https://coseerobe.gbvitrano.it/rielaborazione-dataset-rilevazioni-numeri-civici-della-citta-di-palermo.html
-- Base certa come Genova: ISTAT 2011 sezioni (R19 Sicilia, classi di epoca) + OSM (download.openstreetmap.fr, raggiungibile). istat.it: tunnel caduto 2 volte oggi, da riprovare.
-- Da ricostruire a mano in `history`: Paleapoli/Neapoli lungo il Cassaro tra Kemonia e Papireto; Kalsa araba; porto antico piu' profondo della Cala; mura; Castello a Mare demolito; bombe 1943; espansione anni '50-'70.
+## Dati (verificato 24/12)
+- Comune di Palermo, RNC 2010 (https://opendata.comune.palermo.it/opendata-dataset.php?dataset=365), in `data_palermo_src/rnc2010_palermo.zip`. `newedi.csv`: 63.519 edifici, punto UTM33 (EPSG:32633), `ANNI_EPOCA` in 9 classi (fino al 1918, poi 1919-45 ... dal 2006).
+- Con epoca: 66,8% del comune; 61% entro 3 km dai Quattro Canti; 46% entro 1 km. Il resto da stimare dai vicini / per zona.
+- Limiti: sono punti (le sagome vengono da OSM, download.openstreetmap.fr); "fino al 1918" e' una classe sola (3.241 edifici), quindi 2.600 anni su 2.700 sono ricostruzione in `history`: Paleapoli/Neapoli lungo il Cassaro tra Kemonia e Papireto; Kalsa araba; porto antico; mura; Castello a Mare; bombe 1943.
+- Mappe per la citta' antica (da georeferenziare, non scaricate): PPE centro storico su geocatalog.comune.palermo.it (ha risposto 403 alla ricerca API).
 
 ## Schede candidate (da verificare una per una prima della story; * = kind umano)
 | anno | scheda | fonte |
