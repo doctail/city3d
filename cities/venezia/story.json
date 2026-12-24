@@ -339,30 +339,94 @@
    "park_trees": 0.02,
    "block_trees": 0.0,
    "field_colors": [
-    "#7d8a55",
-    "#8a9060",
-    "#76834f",
-    "#939468",
-    "#808a58"
+    "#4f5c3a",
+    "#566341",
+    "#495636",
+    "#5d6845",
+    "#525e3e"
    ],
    "marsh": false,
    "no_blocks": true,
    "flat_noshadow": true,
-   "window_uv": "tangent"
+   "window_uv": "tangent",
+   "exposure": -1.9
   },
   "style": {
    "wall_old": [
-    "#dcbf98",
-    "#d6b38a",
-    "#e2c8a4",
-    "#d0aa80",
-    "#c98d6a",
-    "#d2ad5f",
-    "#bd8459",
-    "#c9785a"
+    "#c5c1b8",
+    "#b9b2a7",
+    "#cccac4",
+    "#b1a69c",
+    "#a49289",
+    "#beb9ae",
+    "#a69c92",
+    "#afa299"
    ],
-   "emerge_ground": "#8f8266",
-   "emerge_mud": "#8a7d5e"
+   "emerge_ground": "#857d70",
+   "emerge_mud": "#5f624c",
+   "wall_anc": [
+    "#c4baaa",
+    "#bdb09c",
+    "#cac3b5",
+    "#b2a190",
+    "#beb4a4"
+   ],
+   "wall_new": [
+    "#c5c2bb",
+    "#bab4a8",
+    "#cccac3",
+    "#d0ceca",
+    "#c8c6c1",
+    "#aa9f97",
+    "#c0bbb2"
+   ],
+   "roof_old": [
+    "#a28b80",
+    "#978176",
+    "#ab958b",
+    "#907c73",
+    "#9c877d"
+   ],
+   "roof_new": [
+    "#a48e83",
+    "#988378",
+    "#ad978c",
+    "#a7a099",
+    "#c0b8ae"
+   ],
+   "urban": [
+    "#8a867f",
+    "#85817a",
+    "#8e8a83",
+    "#807c76",
+    "#88847d",
+    "#827e78"
+   ],
+   "urban_dark": "#928e87",
+   "urban_phase": "#86827b",
+   "street": "#928e86",
+   "reclaim": "#a8a294",
+   "bridge_deck": "#b9b4a8",
+   "urban_green": "#4d5e3e",
+   "grass": "#485a36",
+   "park_ground": "#46573a",
+   "hedge": "#2d422c",
+   "tree": "#2f4329",
+   "forest_base": "#40553a",
+   "water": "#033c49",
+   "water2": "#033c49",
+   "sun_color": [
+    1.0,
+    0.975,
+    0.955
+   ],
+   "sun_energy": 4.2,
+   "emerge_field": "#5d6b47",
+   "water_spec": 0.08,
+   "wave_strength": 0.35,
+   "sky_light": 0.5,
+   "zoom_exposure": -0.45,
+   "zoom_street": "#565b61"
   }
  },
  "sources": {
@@ -2962,7 +3026,7 @@
    ],
    "footprint": "none",
    "params": {
-    "file": "cities/venezia/models/campanile.json",
+    "file": "cities/venezia/models/campanile_old.json",
     "facade": "stone",
     "cornice": false,
     "windows": false,
@@ -3017,6 +3081,68 @@
    "label_name": "St Mark's Campanile"
   },
   {
+   "name": "St Mark's Gothic crown",
+   "kind": "profile_stack",
+   "at": [
+    45.43455,
+    12.33982
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/san_marco_gothic.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1231,
+     "y1": 1420
+    }
+   ],
+   "label": false,
+   "src": [
+    "marco"
+   ],
+   "conf": "high",
+   "note": "Later additions: raised domes, horses, Gothic crowning."
+  },
+  {
+   "name": "St Mark's Campanile top",
+   "kind": "profile_stack",
+   "at": [
+    45.43404,
+    12.33904
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/campanile_top.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1511,
+     "y1": 1514
+    }
+   ],
+   "label": false,
+   "src": [
+    "camp"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
+   "demolished": [
+    1902.53,
+    1902.54
+   ]
+  },
+  {
    "name": "Doge's Palace",
    "kind": "profile_stack",
    "at": [
@@ -3057,7 +3183,12 @@
     "h": 30,
     "tower_plan": "square",
     "gap": 22,
-    "depth": 10
+    "depth": 10,
+    "c": "#a37f6d",
+    "roof_c": "#8f5c4c",
+    "dome_c": "#8a949c",
+    "accent_c": "#d0ccc0",
+    "top_c": "#c2bcae"
    },
    "phases": [
     {
@@ -3084,7 +3215,12 @@
     "l": 100,
     "w": 45,
     "nave_h": 28,
-    "tower_h": 70
+    "tower_h": 70,
+    "c": "#a37f6d",
+    "roof_c": "#8f5c4c",
+    "dome_c": "#8a949c",
+    "accent_c": "#d0ccc0",
+    "top_c": "#c2bcae"
    },
    "phases": [
     {
@@ -3110,7 +3246,12 @@
    "params": {
     "l": 100,
     "w": 45,
-    "nave_h": 32
+    "nave_h": 32,
+    "c": "#a37f6d",
+    "roof_c": "#8f5c4c",
+    "dome_c": "#8a949c",
+    "accent_c": "#d0ccc0",
+    "top_c": "#c2bcae"
    },
    "phases": [
     {
@@ -3176,7 +3317,11 @@
    "params": {
     "size": 44,
     "base_h": 20,
-    "c": "white"
+    "c": "#dedacc",
+    "roof_c": "#8f5c4c",
+    "dome_c": "#8a949c",
+    "accent_c": "#d0ccc0",
+    "top_c": "#c2bcae"
    },
    "phases": [
     {
@@ -3202,7 +3347,11 @@
    "params": {
     "size": 60,
     "base_h": 20,
-    "c": "white"
+    "c": "#dedacc",
+    "roof_c": "#8f5c4c",
+    "dome_c": "#8a949c",
+    "accent_c": "#d0ccc0",
+    "top_c": "#c2bcae"
    },
    "phases": [
     {
@@ -3257,7 +3406,11 @@
    "params": {
     "h": 25,
     "roof": "hip",
-    "c": "cream"
+    "c": "#d6d0c2",
+    "roof_c": "#8f5c4c",
+    "dome_c": "#8a949c",
+    "accent_c": "#d0ccc0",
+    "top_c": "#c2bcae"
    },
    "phases": [
     {
@@ -3283,7 +3436,11 @@
    "params": {
     "h": 32,
     "roof": "gable",
-    "c": "brick"
+    "c": "#94604f",
+    "roof_c": "#8f5c4c",
+    "dome_c": "#8a949c",
+    "accent_c": "#d0ccc0",
+    "top_c": "#c2bcae"
    },
    "phases": [
     {
@@ -3311,7 +3468,11 @@
     "w": 60,
     "h": 14,
     "shed": false,
-    "accent_c": "white"
+    "accent_c": "#d0ccc0",
+    "c": "#dedacc",
+    "roof_c": "#8f5c4c",
+    "dome_c": "#8a949c",
+    "top_c": "#c2bcae"
    },
    "phases": [
     {
@@ -3344,7 +3505,10 @@
      "marco"
     ],
     "conf": "high",
-    "weight": "max"
+    "weight": "max",
+    "orbit_az": 262,
+    "orbit_el": 40,
+    "orbit_d": 275
    },
    {
     "y0": 1181,

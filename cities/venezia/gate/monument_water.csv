@@ -1,93 +1,151 @@
 landmark,year,fp_m2,water_m2,pct,status
-St Mark's Basilica,1074.57,194,0,0.0,PASS
-St Mark's Basilica,1076.54,240,0,0.0,PASS
-St Mark's Basilica,1078.82,534,0,0.0,PASS
-St Mark's Basilica,1080.4,2309,0,0.0,PASS
-St Mark's Basilica,1081.98,2524,0,0.0,PASS
-St Mark's Basilica,1083.37,4608,0,0.0,PASS
-St Mark's Basilica,1084.13,4608,0,0.0,PASS
-St Mark's Basilica,1084.89,4781,0,0.0,PASS
-St Mark's Basilica,1086.72,4781,0,0.0,PASS
-St Mark's Basilica,1089.89,4781,0,0.0,PASS
-St Mark's Basilica,1091.47,4781,0,0.0,PASS
-St Mark's Basilica,1093.05,4781,0,0.0,PASS
-St Mark's Basilica,1094.0,5583,0,0.0,PASS
-St Mark's Basilica,1100.0,5583,0,0.0,PASS
-St Mark's Basilica,1150.0,5583,0,0.0,PASS
-St Mark's Basilica,1200.0,5583,0,0.0,PASS
-St Mark's Basilica,1250.0,5583,0,0.0,PASS
-St Mark's Basilica,1300.0,5583,0,0.0,PASS
-St Mark's Basilica,1350.0,5583,0,0.0,PASS
-St Mark's Basilica,1400.0,5583,0,0.0,PASS
-St Mark's Basilica,1450.0,5583,0,0.0,PASS
-St Mark's Basilica,1500.0,5583,0,0.0,PASS
-St Mark's Basilica,1550.0,5583,0,0.0,PASS
-St Mark's Basilica,1600.0,5583,0,0.0,PASS
-St Mark's Basilica,1650.0,5583,0,0.0,PASS
-St Mark's Basilica,1700.0,5583,0,0.0,PASS
-St Mark's Basilica,1750.0,5583,0,0.0,PASS
-St Mark's Basilica,1800.0,5583,0,0.0,PASS
-St Mark's Basilica,1850.0,5583,0,0.0,PASS
-St Mark's Basilica,1880.0,5583,0,0.0,PASS
-St Mark's Basilica,1880.01,5583,0,0.0,PASS
-St Mark's Basilica,1890.0,5583,0,0.0,PASS
-St Mark's Basilica,1890.01,5583,0,0.0,PASS
-St Mark's Basilica,1900.0,5583,0,0.0,PASS
-St Mark's Basilica,1900.01,5583,0,0.0,PASS
-St Mark's Basilica,1910.0,5583,0,0.0,PASS
-St Mark's Basilica,1910.01,5583,0,0.0,PASS
-St Mark's Basilica,1920.0,5583,0,0.0,PASS
-St Mark's Basilica,1920.01,5583,0,0.0,PASS
-St Mark's Basilica,1925.0,5583,0,0.0,PASS
-St Mark's Basilica,1925.01,5583,0,0.0,PASS
-St Mark's Basilica,1930.0,5583,0,0.0,PASS
-St Mark's Basilica,1930.01,5583,0,0.0,PASS
-St Mark's Basilica,1940.0,5583,0,0.0,PASS
-St Mark's Basilica,1940.01,5583,0,0.0,PASS
-St Mark's Basilica,1950.0,5583,0,0.0,PASS
-St Mark's Basilica,1950.01,5583,0,0.0,PASS
-St Mark's Basilica,1960.0,5583,0,0.0,PASS
-St Mark's Basilica,1960.01,5583,0,0.0,PASS
-St Mark's Basilica,1962.0,5583,0,0.0,PASS
-St Mark's Basilica,1962.01,5583,0,0.0,PASS
-St Mark's Basilica,1970.0,5583,0,0.0,PASS
-St Mark's Basilica,1970.01,5583,0,0.0,PASS
-St Mark's Basilica,1980.0,5583,0,0.0,PASS
-St Mark's Basilica,1980.01,5583,0,0.0,PASS
-St Mark's Basilica,1990.0,5583,0,0.0,PASS
-St Mark's Basilica,1990.01,5583,0,0.0,PASS
-St Mark's Basilica,2000.0,5583,0,0.0,PASS
-St Mark's Basilica,2000.01,5583,0,0.0,PASS
-St Mark's Basilica,2026.0,5583,0,0.0,PASS
-St Mark's Campanile,912.05,396,0,0.0,PASS
-St Mark's Campanile,912.11,396,0,0.0,PASS
-St Mark's Campanile,912.17,396,0,0.0,PASS
+St Mark's Basilica,1070.27,301,0,0.0,PASS
+St Mark's Basilica,1070.91,301,0,0.0,PASS
+St Mark's Basilica,1071.01,388,0,0.0,PASS
+St Mark's Basilica,1071.26,417,0,0.0,PASS
+St Mark's Basilica,1071.59,419,0,0.0,PASS
+St Mark's Basilica,1071.99,439,0,0.0,PASS
+St Mark's Basilica,1072.02,439,0,0.0,PASS
+St Mark's Basilica,1072.17,440,0,0.0,PASS
+St Mark's Basilica,1072.49,440,0,0.0,PASS
+St Mark's Basilica,1072.6,440,0,0.0,PASS
+St Mark's Basilica,1072.73,440,0,0.0,PASS
+St Mark's Basilica,1072.75,441,0,0.0,PASS
+St Mark's Basilica,1073.16,441,0,0.0,PASS
+St Mark's Basilica,1073.18,442,0,0.0,PASS
+St Mark's Basilica,1073.33,445,0,0.0,PASS
+St Mark's Basilica,1073.47,445,0,0.0,PASS
+St Mark's Basilica,1073.76,447,0,0.0,PASS
+St Mark's Basilica,1073.9,447,0,0.0,PASS
+St Mark's Basilica,1073.91,452,0,0.0,PASS
+St Mark's Basilica,1074.21,453,0,0.0,PASS
+St Mark's Basilica,1074.34,456,0,0.0,PASS
+St Mark's Basilica,1074.49,466,0,0.0,PASS
+St Mark's Basilica,1074.64,466,0,0.0,PASS
+St Mark's Basilica,1074.92,470,0,0.0,PASS
+St Mark's Basilica,1074.94,471,0,0.0,PASS
+St Mark's Basilica,1075.07,475,0,0.0,PASS
+St Mark's Basilica,1075.37,476,0,0.0,PASS
+St Mark's Basilica,1075.5,479,0,0.0,PASS
+St Mark's Basilica,1075.68,481,0,0.0,PASS
+St Mark's Basilica,1076.11,482,0,0.0,PASS
+St Mark's Basilica,1076.42,485,0,0.0,PASS
+St Mark's Basilica,1076.85,487,0,0.0,PASS
+St Mark's Basilica,1077.16,492,0,0.0,PASS
+St Mark's Basilica,1077.59,493,0,0.0,PASS
+St Mark's Basilica,1079.0,759,0,0.0,PASS
+St Mark's Basilica,1079.62,2781,0,0.0,PASS
+St Mark's Basilica,1080.23,2826,0,0.0,PASS
+St Mark's Basilica,1080.4,4580,0,0.0,PASS
+St Mark's Basilica,1081.95,4580,0,0.0,PASS
+St Mark's Basilica,1081.98,4792,0,0.0,PASS
+St Mark's Basilica,1082.57,4792,0,0.0,PASS
+St Mark's Basilica,1083.2,4792,0,0.0,PASS
+St Mark's Basilica,1083.83,4792,0,0.0,PASS
+St Mark's Basilica,1083.94,4792,0,0.0,PASS
+St Mark's Basilica,1084.46,4792,0,0.0,PASS
+St Mark's Basilica,1084.57,4792,0,0.0,PASS
+St Mark's Basilica,1085.1,4792,0,0.0,PASS
+St Mark's Basilica,1085.2,4792,0,0.0,PASS
+St Mark's Basilica,1085.73,4792,0,0.0,PASS
+St Mark's Basilica,1085.83,4792,0,0.0,PASS
+St Mark's Basilica,1086.36,4792,0,0.0,PASS
+St Mark's Basilica,1086.46,4792,0,0.0,PASS
+St Mark's Basilica,1086.5,4792,0,0.0,PASS
+St Mark's Basilica,1086.72,4792,0,0.0,PASS
+St Mark's Basilica,1086.87,4792,0,0.0,PASS
+St Mark's Basilica,1086.99,4792,0,0.0,PASS
+St Mark's Basilica,1087.1,4792,0,0.0,PASS
+St Mark's Basilica,1087.43,4792,0,0.0,PASS
+St Mark's Basilica,1087.73,4792,0,0.0,PASS
+St Mark's Basilica,1087.98,4792,0,0.0,PASS
+St Mark's Basilica,1088.17,4792,0,0.0,PASS
+St Mark's Basilica,1088.22,5593,0,0.0,PASS
+St Mark's Basilica,1088.36,5593,0,0.0,PASS
+St Mark's Basilica,1089.1,5593,0,0.0,PASS
+St Mark's Basilica,1089.29,5593,0,0.0,PASS
+St Mark's Basilica,1090.03,5593,0,0.0,PASS
+St Mark's Basilica,1090.22,5593,0,0.0,PASS
+St Mark's Basilica,1090.93,5593,0,0.0,PASS
+St Mark's Basilica,1090.96,5593,0,0.0,PASS
+St Mark's Basilica,1091.15,5593,0,0.0,PASS
+St Mark's Basilica,1091.89,5593,0,0.0,PASS
+St Mark's Basilica,1092.09,5593,0,0.0,PASS
+St Mark's Basilica,1092.65,5593,0,0.0,PASS
+St Mark's Basilica,1092.82,5593,0,0.0,PASS
+St Mark's Basilica,1093.02,5593,0,0.0,PASS
+St Mark's Basilica,1093.05,5593,0,0.0,PASS
+St Mark's Basilica,1093.75,5593,0,0.0,PASS
+St Mark's Basilica,1094.0,5593,0,0.0,PASS
+St Mark's Basilica,1100.0,5593,0,0.0,PASS
+St Mark's Basilica,1150.0,5593,0,0.0,PASS
+St Mark's Basilica,1200.0,5593,0,0.0,PASS
+St Mark's Basilica,1250.0,5593,0,0.0,PASS
+St Mark's Basilica,1300.0,5593,0,0.0,PASS
+St Mark's Basilica,1350.0,5593,0,0.0,PASS
+St Mark's Basilica,1400.0,5593,0,0.0,PASS
+St Mark's Basilica,1450.0,5593,0,0.0,PASS
+St Mark's Basilica,1500.0,5593,0,0.0,PASS
+St Mark's Basilica,1550.0,5593,0,0.0,PASS
+St Mark's Basilica,1600.0,5593,0,0.0,PASS
+St Mark's Basilica,1650.0,5593,0,0.0,PASS
+St Mark's Basilica,1700.0,5593,0,0.0,PASS
+St Mark's Basilica,1750.0,5593,0,0.0,PASS
+St Mark's Basilica,1800.0,5593,0,0.0,PASS
+St Mark's Basilica,1850.0,5593,0,0.0,PASS
+St Mark's Basilica,1880.0,5593,0,0.0,PASS
+St Mark's Basilica,1880.01,5593,0,0.0,PASS
+St Mark's Basilica,1890.0,5593,0,0.0,PASS
+St Mark's Basilica,1890.01,5593,0,0.0,PASS
+St Mark's Basilica,1900.0,5593,0,0.0,PASS
+St Mark's Basilica,1900.01,5593,0,0.0,PASS
+St Mark's Basilica,1910.0,5593,0,0.0,PASS
+St Mark's Basilica,1910.01,5593,0,0.0,PASS
+St Mark's Basilica,1920.0,5593,0,0.0,PASS
+St Mark's Basilica,1920.01,5593,0,0.0,PASS
+St Mark's Basilica,1925.0,5593,0,0.0,PASS
+St Mark's Basilica,1925.01,5593,0,0.0,PASS
+St Mark's Basilica,1930.0,5593,0,0.0,PASS
+St Mark's Basilica,1930.01,5593,0,0.0,PASS
+St Mark's Basilica,1940.0,5593,0,0.0,PASS
+St Mark's Basilica,1940.01,5593,0,0.0,PASS
+St Mark's Basilica,1950.0,5593,0,0.0,PASS
+St Mark's Basilica,1950.01,5593,0,0.0,PASS
+St Mark's Basilica,1960.0,5593,0,0.0,PASS
+St Mark's Basilica,1960.01,5593,0,0.0,PASS
+St Mark's Basilica,1962.0,5593,0,0.0,PASS
+St Mark's Basilica,1962.01,5593,0,0.0,PASS
+St Mark's Basilica,1970.0,5593,0,0.0,PASS
+St Mark's Basilica,1970.01,5593,0,0.0,PASS
+St Mark's Basilica,1980.0,5593,0,0.0,PASS
+St Mark's Basilica,1980.01,5593,0,0.0,PASS
+St Mark's Basilica,1990.0,5593,0,0.0,PASS
+St Mark's Basilica,1990.01,5593,0,0.0,PASS
+St Mark's Basilica,2000.0,5593,0,0.0,PASS
+St Mark's Basilica,2000.01,5593,0,0.0,PASS
+St Mark's Basilica,2026.0,5593,0,0.0,PASS
+St Mark's Campanile,912.06,396,0,0.0,PASS
+St Mark's Campanile,912.15,396,0,0.0,PASS
 St Mark's Campanile,912.24,396,0,0.0,PASS
-St Mark's Campanile,912.3,396,0,0.0,PASS
-St Mark's Campanile,912.36,396,0,0.0,PASS
-St Mark's Campanile,912.42,396,0,0.0,PASS
-St Mark's Campanile,912.48,396,0,0.0,PASS
+St Mark's Campanile,912.34,396,0,0.0,PASS
+St Mark's Campanile,912.43,396,0,0.0,PASS
 St Mark's Campanile,912.53,396,0,0.0,PASS
-St Mark's Campanile,912.55,396,0,0.0,PASS
-St Mark's Campanile,912.63,396,0,0.0,PASS
-St Mark's Campanile,912.65,396,0,0.0,PASS
-St Mark's Campanile,912.74,396,0,0.0,PASS
-St Mark's Campanile,912.75,396,0,0.0,PASS
+St Mark's Campanile,912.62,396,0,0.0,PASS
+St Mark's Campanile,912.71,396,0,0.0,PASS
 St Mark's Campanile,912.77,396,0,0.0,PASS
-St Mark's Campanile,912.78,396,0,0.0,PASS
-St Mark's Campanile,912.8,396,0,0.0,PASS
 St Mark's Campanile,912.81,396,0,0.0,PASS
 St Mark's Campanile,912.83,396,0,0.0,PASS
-St Mark's Campanile,912.84,396,0,0.0,PASS
-St Mark's Campanile,912.86,396,0,0.0,PASS
-St Mark's Campanile,912.87,396,0,0.0,PASS
-St Mark's Campanile,912.89,396,0,0.0,PASS
 St Mark's Campanile,912.9,396,0,0.0,PASS
+St Mark's Campanile,912.9,396,0,0.0,PASS
+St Mark's Campanile,912.9,396,0,0.0,PASS
+St Mark's Campanile,912.91,396,0,0.0,PASS
+St Mark's Campanile,912.91,396,0,0.0,PASS
 St Mark's Campanile,912.92,396,0,0.0,PASS
 St Mark's Campanile,912.93,396,0,0.0,PASS
+St Mark's Campanile,912.94,396,0,0.0,PASS
 St Mark's Campanile,912.95,396,0,0.0,PASS
 St Mark's Campanile,912.96,396,0,0.0,PASS
-St Mark's Campanile,912.98,396,0,0.0,PASS
+St Mark's Campanile,912.97,396,0,0.0,PASS
 St Mark's Campanile,912.98,396,0,0.0,PASS
 St Mark's Campanile,912.99,396,0,0.0,PASS
 St Mark's Campanile,913.0,396,0,0.0,PASS
@@ -126,37 +184,48 @@ St Mark's Campanile,1902.53,396,0,0.0,PASS
 St Mark's Campanile,1902.53,396,0,0.0,PASS
 St Mark's Campanile,1902.53,396,0,0.0,PASS
 St Mark's Campanile,1902.53,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1903.76,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1904.31,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1904.86,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1905.42,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1905.97,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1906.52,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1907.08,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1907.63,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1908.09,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1903.71,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1904.3,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1904.9,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1905.49,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1906.08,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1906.68,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1907.27,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1907.86,396,0,0.0,PASS
 St Mark's Campanile rebuilt,1908.23,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1908.96,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1909.15,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1909.93,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1908.46,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1908.59,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.04,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.07,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.09,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.1,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.23,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.37,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.43,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.56,396,0,0.0,PASS
 St Mark's Campanile rebuilt,1910.0,396,0,0.0,PASS
 St Mark's Campanile rebuilt,1910.01,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1910.07,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1910.2,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1910.34,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1910.47,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1910.61,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1910.74,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1910.87,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1911.01,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1911.14,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.1,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.24,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.33,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.43,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.54,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.64,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.75,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.85,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.95,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.06,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.16,396,0,0.0,PASS
 St Mark's Campanile rebuilt,1911.27,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1911.41,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1911.54,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1911.67,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1911.81,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1911.94,396,0,0.0,PASS
-St Mark's Campanile rebuilt,1912.08,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.37,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.48,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.58,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.69,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.79,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.9,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1912.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1912.11,396,0,0.0,PASS
 St Mark's Campanile rebuilt,1912.12,396,0,0.0,PASS
 St Mark's Campanile rebuilt,1912.21,396,0,0.0,PASS
 St Mark's Campanile rebuilt,1912.3,396,0,0.0,PASS
@@ -183,6 +252,114 @@ St Mark's Campanile rebuilt,1990.01,396,0,0.0,PASS
 St Mark's Campanile rebuilt,2000.0,396,0,0.0,PASS
 St Mark's Campanile rebuilt,2000.01,396,0,0.0,PASS
 St Mark's Campanile rebuilt,2026.0,396,0,0.0,PASS
+St Mark's Gothic crown,1294.34,84,0,0.0,PASS
+St Mark's Gothic crown,1300.0,84,0,0.0,PASS
+St Mark's Gothic crown,1301.38,84,0,0.0,PASS
+St Mark's Gothic crown,1303.34,219,0,0.0,PASS
+St Mark's Gothic crown,1306.47,219,0,0.0,PASS
+St Mark's Gothic crown,1311.17,272,0,0.0,PASS
+St Mark's Gothic crown,1312.34,281,0,0.0,PASS
+St Mark's Gothic crown,1321.34,281,0,0.0,PASS
+St Mark's Gothic crown,1329.17,281,0,0.0,PASS
+St Mark's Gothic crown,1346.71,2190,0,0.0,PASS
+St Mark's Gothic crown,1350.0,2190,0,0.0,PASS
+St Mark's Gothic crown,1366.0,2191,0,0.0,PASS
+St Mark's Gothic crown,1375.64,2226,0,0.0,PASS
+St Mark's Gothic crown,1385.29,2394,0,0.0,PASS
+St Mark's Gothic crown,1389.14,2395,0,0.0,PASS
+St Mark's Gothic crown,1394.93,2395,0,0.0,PASS
+St Mark's Gothic crown,1398.79,2395,0,0.0,PASS
+St Mark's Gothic crown,1400.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1404.57,2395,0,0.0,PASS
+St Mark's Gothic crown,1406.15,2395,0,0.0,PASS
+St Mark's Gothic crown,1408.06,2395,0,0.0,PASS
+St Mark's Gothic crown,1410.93,2395,0,0.0,PASS
+St Mark's Gothic crown,1414.21,2395,0,0.0,PASS
+St Mark's Gothic crown,1420.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1450.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1500.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1550.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1600.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1650.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1700.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1750.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1800.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1850.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1880.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1880.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1890.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1890.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1900.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1900.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1910.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1910.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1920.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1920.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1925.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1925.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1930.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1930.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1940.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1940.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1950.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1950.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1960.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1960.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1962.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1962.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1970.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1970.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1980.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1980.01,2395,0,0.0,PASS
+St Mark's Gothic crown,1990.0,2395,0,0.0,PASS
+St Mark's Gothic crown,1990.01,2395,0,0.0,PASS
+St Mark's Gothic crown,2000.0,2395,0,0.0,PASS
+St Mark's Gothic crown,2000.01,2395,0,0.0,PASS
+St Mark's Gothic crown,2026.0,2395,0,0.0,PASS
+St Mark's Campanile top,1512.98,328,0,0.0,PASS
+St Mark's Campanile top,1513.02,328,0,0.0,PASS
+St Mark's Campanile top,1513.05,342,0,0.0,PASS
+St Mark's Campanile top,1513.09,342,0,0.0,PASS
+St Mark's Campanile top,1513.27,342,0,0.0,PASS
+St Mark's Campanile top,1513.31,342,0,0.0,PASS
+St Mark's Campanile top,1513.34,342,0,0.0,PASS
+St Mark's Campanile top,1513.38,342,0,0.0,PASS
+St Mark's Campanile top,1513.41,342,0,0.0,PASS
+St Mark's Campanile top,1513.45,342,0,0.0,PASS
+St Mark's Campanile top,1513.48,342,0,0.0,PASS
+St Mark's Campanile top,1513.52,342,0,0.0,PASS
+St Mark's Campanile top,1513.55,342,0,0.0,PASS
+St Mark's Campanile top,1513.59,342,0,0.0,PASS
+St Mark's Campanile top,1513.62,342,0,0.0,PASS
+St Mark's Campanile top,1513.66,342,0,0.0,PASS
+St Mark's Campanile top,1513.69,342,0,0.0,PASS
+St Mark's Campanile top,1513.73,342,0,0.0,PASS
+St Mark's Campanile top,1513.76,342,0,0.0,PASS
+St Mark's Campanile top,1513.8,342,0,0.0,PASS
+St Mark's Campanile top,1513.83,342,0,0.0,PASS
+St Mark's Campanile top,1513.87,342,0,0.0,PASS
+St Mark's Campanile top,1513.9,342,0,0.0,PASS
+St Mark's Campanile top,1513.93,342,0,0.0,PASS
+St Mark's Campanile top,1513.94,342,0,0.0,PASS
+St Mark's Campanile top,1513.97,342,0,0.0,PASS
+St Mark's Campanile top,1514.0,342,0,0.0,PASS
+St Mark's Campanile top,1550.0,342,0,0.0,PASS
+St Mark's Campanile top,1600.0,342,0,0.0,PASS
+St Mark's Campanile top,1650.0,342,0,0.0,PASS
+St Mark's Campanile top,1700.0,342,0,0.0,PASS
+St Mark's Campanile top,1750.0,342,0,0.0,PASS
+St Mark's Campanile top,1800.0,342,0,0.0,PASS
+St Mark's Campanile top,1850.0,342,0,0.0,PASS
+St Mark's Campanile top,1880.0,342,0,0.0,PASS
+St Mark's Campanile top,1880.01,342,0,0.0,PASS
+St Mark's Campanile top,1890.0,342,0,0.0,PASS
+St Mark's Campanile top,1890.01,342,0,0.0,PASS
+St Mark's Campanile top,1900.0,342,0,0.0,PASS
+St Mark's Campanile top,1900.01,342,0,0.0,PASS
+St Mark's Campanile top,1902.52,342,0,0.0,PASS
+St Mark's Campanile top,1902.52,342,0,0.0,PASS
+St Mark's Campanile top,1902.52,342,0,0.0,PASS
+St Mark's Campanile top,1902.52,342,0,0.0,PASS
 Doge's Palace,1360.8,1647,0,0.0,PASS
 Doge's Palace,1364.37,1647,0,0.0,PASS
 Doge's Palace,1365.71,1685,0,0.0,PASS
@@ -438,7 +615,9 @@ Redentore,1584.01,2417,0,0.0,PASS
 Redentore,1586.09,2417,0,0.0,PASS
 Redentore,1586.41,2417,0,0.0,PASS
 Redentore,1586.89,2417,0,0.0,PASS
+Redentore,1588.8,2417,0,0.0,PASS
 Redentore,1590.72,2417,0,0.0,PASS
+Redentore,1591.36,2417,0,0.0,PASS
 Redentore,1592.0,2417,0,0.0,PASS
 Redentore,1600.0,2417,0,0.0,PASS
 Redentore,1650.0,2417,0,0.0,PASS
@@ -488,7 +667,9 @@ San Giorgio Maggiore,1592.3,4247,0,0.0,PASS
 San Giorgio Maggiore,1593.26,4247,0,0.0,PASS
 San Giorgio Maggiore,1594.7,4247,0,0.0,PASS
 San Giorgio Maggiore,1600.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1600.43,4247,0,0.0,PASS
 San Giorgio Maggiore,1606.17,4247,0,0.0,PASS
+San Giorgio Maggiore,1608.09,4247,0,0.0,PASS
 San Giorgio Maggiore,1610.0,4247,0,0.0,PASS
 San Giorgio Maggiore,1650.0,4247,0,0.0,PASS
 San Giorgio Maggiore,1700.0,4247,0,0.0,PASS
@@ -659,7 +840,9 @@ Santa Lucia Station,1860.98,2449,0,0.0,PASS
 Santa Lucia Station,1861.06,2449,0,0.0,PASS
 Santa Lucia Station,1861.21,2449,0,0.0,PASS
 Santa Lucia Station,1861.39,2449,0,0.0,PASS
+Santa Lucia Station,1861.44,2449,0,0.0,PASS
 Santa Lucia Station,1861.47,2449,0,0.0,PASS
+Santa Lucia Station,1861.5,2449,0,0.0,PASS
 Santa Lucia Station,1880.0,2449,0,0.0,PASS
 Santa Lucia Station,1880.01,2449,0,0.0,PASS
 Santa Lucia Station,1890.0,2449,0,0.0,PASS

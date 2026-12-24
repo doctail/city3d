@@ -18,48 +18,132 @@ class M:
     def cone(s, a, b, r0, r1, z0, z1, c, f, g='spire'): x, y = s.at(a, b); s.prim('cone', [x, y, r0, r1, z0, z1, c], f, g); s.H = max(s.H, z1)
     def save(s, n): json.dump(dict(height_m=s.H, slices=s.sl, prims=s.pr), open(f'{OUT}/{n}.json', 'w'))
 
+# San Marco e Campanile: proporzioni dalla nuvola laser della piazza (tools/ref/FONTE.md, CC BY); geometria e colori nostri.
+SM = (45.43455, 12.33975)
+DOMES = ((0, 0, 10.5), (-23, 0, 8.6), (23, 0, 7.6), (0, -22.5, 8.0), (0, 22.5, 8.0))
+PORTALS = ((-18.8, 3.3, 6.0), (-9.5, 3.3, 6.0), (0.0, 4.2, 6.8), (9.5, 3.3, 6.0), (18.8, 3.3, 6.0))   # (b, semiluce, imposta)
+UPPER = ((-18.8, 3.6, 15.4), (-9.5, 3.6, 15.4), (0.0, 5.3, 18.6), (9.5, 3.6, 15.4), (18.8, 3.6, 15.4))
+def _arch(r, n=7):                                   # semicerchio a gradini: (z0, z1, semilarghezza) sopra l'imposta
+    for i in range(n): yield r * i / n, r * (i + 1) / n, r * math.sqrt(max(0.0, 1 - ((i + 0.45) / n) ** 2))
 def san_marco():
-    m = M(*P.L(45.43455, 12.33975)); W, R, DK, LD, GD = '#efe6d4', '#9aa4ac', '#4a3a32', '#b8c2c8', '#e8b83a'
-    m.box(-36, 36, -13, 13, 0, 20, W, R); m.box(-13, 13, -34, -13, 0, 20, W, R); m.box(-13, 13, 13, 34, 0, 20, W, R)              # croce greca
+    m = M(*P.L(*SM)); W, BK, MB, DK, LD, GD, RD, R = '#c4beb0', '#ab907f', '#ccc8bc', '#2e2420', '#848f97', '#b39a63', '#855a50', '#9aa4ac'
+    m.box(-36, 36, -13, 13, 0, 20, BK, R); m.box(-13, 13, -34, -13, 0, 20, BK, R); m.box(-13, 13, 13, 34, 0, 20, BK, R)        # croce greca
     for a0, a1 in ((-34, -13), (13, 34)):
-        for b0, b1 in ((-30, -13), (13, 30)): m.box(a0, a1, b0, b1, 0, 13, '#e2d3bb', R)     # cappelle d'angolo
-    m.box(-43, -36, -27, 27, 0, 14, W, R)                                                    # nartece a ovest
-    for i, b in enumerate((-21, -10.5, 0, 10.5, 21)):                                        # cinque portali e lunette dorate
-        hw = 4.6 if i == 2 else 3.8
-        m.box(-43.6, -43, b - hw, b + hw, 0.3, 8.5 if i == 2 else 7.2, DK)
-        m.box(-43.8, -43, b - hw, b + hw, 9.5, 13.5, GD)
-        m.cone(-43, b, hw, 0.3, 14, 14 + hw * 1.5, W, 0.5, 'gable'); m.cone(-43, b + 5.2, 0.9, 0.1, 13, 23, W, 0.55, 'gable')
-    m.cone(-43, -26, 0.9, 0.1, 13, 23, W, 0.55, 'gable')
-    for a, b, r, hz in ((0, 0, 10.5, 13.5), (-23, 0, 8.6, 11.5), (23, 0, 7.6, 10), (0, -22.5, 8, 10.5), (0, 22.5, 8, 10.5)):
-        m.cyl(a, b, r, 19, 25, W, 0.55); m.cyl(a, b, r + 0.7, 25, 26, '#d8c9ac', 0.6)
-        m.dome(a, b, r + 0.4, 26, hz, LD, 0.75)
-        z = 26 + hz; m.cyl(a, b, 1.7, z - 0.8, z + 3, W, 0.85, 'lantern'); m.dome(a, b, 2.3, z + 3, 2.6, LD, 0.9); m.cone(a, b, 0.6, 0.05, z + 5.4, z + 9, GD, 0.95)
+        for b0, b1 in ((-30, -13), (13, 30)): m.box(a0, a1, b0, b1, 0, 13, BK, R)                                              # cappelle d'angolo
+    m.box(-40, -36, -26, 26, 0, 12.5, W, R)                                                  # fondo del nartece (pareti dei portali)
+    edges = [-26.0] + [v for b, hw, _ in PORTALS for v in (b - hw, b + hw)] + [26.0]
+    for b0, b1 in zip(edges[::2], edges[1::2]):                                              # piloni sporgenti con colonne
+        m.box(-45, -40, b0, b1, 0, 12.5, W)
+        for t in (b0 + 0.45, b1 - 0.45):
+            m.cyl(-45.4, t, 0.4, 0.8, 4.6, RD, 0.25, 'body'); m.cyl(-45.4, t, 0.4, 5.4, 9.0, MB, 0.3, 'body')
+        m.box(-45.9, -45, b0, b1, 4.6, 5.4, MB)
+    for b, hw, hs in PORTALS:                                                                # cinque portali profondi: porta, lunetta d'oro, archivolto
+        m.box(-40.5, -40, b - hw, b + hw, 0.2, hs, DK); m.box(-41.2, -40, b - hw, b + hw, hs - 0.6, hs, MB)
+        for z0, z1, w in _arch(hw):
+            m.box(-40.6, -40, b - w, b + w, hs + z0, hs + z1, GD)
+            for sg in (-1, 1):
+                m.box(-45, -40, *sorted((b + sg * w, b + sg * hw)), hs + z0, hs + z1, W)
+                m.box(-45.35, -45, *sorted((b + sg * w, b + sg * (w + 0.55))), hs + z0, hs + z1 + 0.35, RD)
+        if hs + hw < 12.5: m.box(-45, -40, b - hw, b + hw, hs + hw, 12.5, W)
+        for t in (b - hw * 0.62, b + hw * 0.62): m.box(-42.2, -41.6, t - 0.25, t + 0.25, 0.2, hs - 0.6, MB)
+    m.box(-46, -36, -27, 27, 12.5, 13.5, MB, R)                                              # terrazza (loggia dei cavalli)
+    for i in range(35): m.cyl(-45.6, -26.3 + i * 52.6 / 34, 0.22, 13.5, 14.6, MB, 0.55, 'body')
+    m.box(-45.9, -45.3, -26.8, 26.8, 14.6, 14.9, MB)
+    for b, r, zs in UPPER:                                                                   # cinque lunette superiori, fondo mosaico oro
+        for t in (b - r - 0.45, b + r + 0.45): m.box(-43, -40, t - 0.45, t + 0.45, 13.5, zs, W)
+        m.box(-42, -40, b - r, b + r, 13.5, zs, GD if b else DK)
+        for z0, z1, w in _arch(r):
+            m.box(-42, -40, b - w, b + w, zs + z0, zs + z1, GD if b else '#57718a')
+            for sg in (-1, 1): m.box(-43, -40, *sorted((b + sg * w, b + sg * (w + 0.9))), zs + z0, zs + z1 + 0.6, W)
+        m.box(-43, -40, b - r * 0.36, b + r * 0.36, zs + r, zs + r + 0.8, W)
+        if b == 0:                                                                           # grande finestrone centrale a raggiera
+            for t in (-2.6, 0.0, 2.6): m.box(-42.3, -42, t - 0.2, t + 0.2, 13.5, zs + 3.6, MB)
+            m.box(-42.3, -42, -r, r, zs - 0.2, zs + 0.3, MB)
+    for a, b, r in DOMES:                                                                    # cupole basse in piombo (stato del 1094)
+        m.cyl(a, b, r, 19, 24.5, BK, 0.55); m.cyl(a, b, r + 0.7, 24.5, 26, W, 0.6)
+        for k in range(12):
+            t = k * math.pi / 6; m.box(a + r * math.cos(t) - 0.5, a + r * math.cos(t) + 0.5, b + r * math.sin(t) - 0.5, b + r * math.sin(t) + 0.5, 21, 23.6, DK)
+        m.dome(a, b, r + 0.2, 26, r * 0.66, LD, 0.75); m.cone(a, b, 0.5, 0.05, 26 + r * 0.66, 28.5 + r * 0.66, GD, 0.95)
     m.save('san_marco')
 
-def campanile():
-    m = M(*P.L(45.43404, 12.33904)); BR, BR2, W, DK, GR, GD = '#b5563a', '#99452f', '#eee6d6', '#3c2f2a', '#5f9a80', '#e8b83a'
-    m.box(-8, 8, -8, 8, 0, 3, W)
-    z = 3.0
-    while z < 50 - 1e-6:
-        z1 = min(50, z + 6.0); m.box(-6, 6, -6, 6, z, z1, BR)
-        for t in (-3.6, 0.0, 3.6):                                   # lesene sulle quattro facce
-            for sg in (-1, 1):
-                m.box(t - 0.6, t + 0.6, sg * 6.25 - 0.3, sg * 6.25 + 0.3, z, z1, BR2); m.box(sg * 6.25 - 0.3, sg * 6.25 + 0.3, t - 0.6, t + 0.6, z, z1, BR2)
-        z = z1
-    m.box(-7, 7, -7, 7, 50, 51.5, W)
-    m.box(-5.4, 5.4, -5.4, 5.4, 51.5, 59.5, DK)                       # cella campanaria: vano scuro dietro le colonne
-    for t in (-6.0, -3.0, 0.0, 3.0, 6.0):
+def san_marco_gothic():                              # aggiunte successive: cupole rialzate (XIII sec.), cavalli (1254), coronamento gotico (XIV-XV)
+    m = M(*P.L(*SM)); W, LD, GD, BZ, DK = '#ccc8bc', '#8e999f', '#b39a63', '#8a7a4c', '#2e2420'
+    for b in (-4.2, -1.45, 1.45, 4.2):                                                       # i quattro cavalli dorati sul bordo della loggia, muso a ovest
+        m.box(-46.9, -44.6, b - 0.75, b + 0.75, 13.5, 15.2, W)
+        for x in (-46.5, -45.0):
+            for t in (-0.42, 0.42): m.box(x - 0.2, x + 0.2, b + t - 0.2, b + t + 0.2, 15.2, 17.0, BZ)
+        m.box(-46.9, -44.6, b - 0.68, b + 0.68, 16.8, 18.3, BZ); m.box(-47.5, -46.5, b - 0.38, b + 0.38, 17.8, 19.5, BZ)
+        m.box(-48.2, -47.0, b - 0.34, b + 0.34, 18.9, 19.8, BZ)
+    for b, r, zs in UPPER:                                                                   # cuspidi fiorite con statue
+        top = zs + r + 0.6; h = 5.2 if b == 0 else 3.6
+        m.cone(-42.2, b, r * 0.62, 0.15, top, top + h, W, 0.8, 'gable'); m.cyl(-42.2, b, 0.35, top + h - 0.3, top + h + 2.0, W, 0.85, 'crown')
+        m.cyl(-42.2, b, 0.55, top + h + 0.5, top + h + 1.2, GD, 0.87, 'crown')
         for sg in (-1, 1):
-            m.box(t - 0.55, t + 0.55, sg * 6 - 0.55, sg * 6 + 0.55, 51.5, 59.5, W); m.box(sg * 6 - 0.55, sg * 6 + 0.55, t - 0.55, t + 0.55, 51.5, 59.5, W)
-    m.box(-7, 7, -7, 7, 59.5, 61.5, W); m.box(-5.8, 5.8, -5.8, 5.8, 61.5, 70, BR, W); m.box(-6.6, 6.6, -6.6, 6.6, 70, 71.5, W)
-    n = 16
-    for i in range(n):                                                 # cuspide piramidale
-        h = 5.8 * (1 - i / n) + 0.3; m.box(-h, h, -h, h, 71.5 + i * 1.45, 71.5 + (i + 1) * 1.45, GR, g='crown')
-    m.cyl(0, 0, 0.7, 94.7, 96, GD, 0.97, 'crown'); m.cone(0, 0, 1.3, 0.1, 96, 99.5, GD, 0.99, 'crown')
-    m.save('campanile')
+            for k in (0.45, 0.75):
+                t = math.acos(k); m.cone(-42.6, b + sg * (r + 0.5) * math.cos(t), 0.45, 0.05, zs + (r + 0.5) * math.sin(t), zs + (r + 0.5) * math.sin(t) + 2.0, W, 0.82, 'gable')
+    for b in (-25.2, -14.15, -6.0, 6.0, 14.15, 25.2):                                        # edicole-pinnacolo tra le lunette
+        h = 23.5 if abs(b) < 7 else 21.5
+        for da in (-0.8, 0.8):
+            for db in (-0.8, 0.8): m.cyl(-42.6 + da, b + db, 0.28, h - 4, h, W, 0.7, 'body')
+        m.box(-43.6, -41.6, b - 1.1, b + 1.1, 13.5, h - 4, W); m.box(-43.6, -41.6, b - 1.1, b + 1.1, h, h + 0.6, W)
+        m.cone(-42.6, b, 1.25, 0.06, h + 0.6, h + 5.6, W, 0.75, 'spire')
+    for a, b, r in DOMES:                                                                    # cupole rialzate in piombo con lanternino
+        hz = r * 1.22
+        m.cyl(a, b, r + 0.5, 26, 27.2, W, 0.6); m.dome(a, b, r + 0.6, 27.2, hz, LD, 0.75)
+        z = 27.2 + hz; m.cyl(a, b, 1.6, z - 0.6, z + 2.8, W, 0.85, 'lantern'); m.dome(a, b, 2.2, z + 2.8, 2.6, LD, 0.9)
+        m.cyl(a, b, 0.18, z + 5.2, z + 8.2, GD, 0.95, 'lantern'); m.box(a - 0.15, a + 0.15, b - 0.9, b + 0.9, z + 7.0, z + 7.3, GD)
+    m.save('san_marco_gothic')
+
+BR, BR2, CW, CDK = '#94604f', '#7f5244', '#cdc6b7', '#3c2f2a'
+def _shaft(m):                                       # canna in mattoni (lato 13 m, cornice a 54.5 m) con lesene e cella
+    m.box(-8, 8, -8, 8, 0, 2.5, CW)
+    z = 2.5
+    while z < 54.5 - 1e-6:
+        z1 = min(54.5, z + 6.5); m.box(-6.5, 6.5, -6.5, 6.5, z, z1, BR)
+        for t in (-3.9, -1.3, 1.3, 3.9):
+            for sg in (-1, 1):
+                m.box(t - 0.45, t + 0.45, sg * 6.75 - 0.3, sg * 6.75 + 0.3, z, min(z1, 52), BR2); m.box(sg * 6.75 - 0.3, sg * 6.75 + 0.3, t - 0.45, t + 0.45, z, min(z1, 52), BR2)
+        z = z1
+    m.box(-7.3, 7.3, -7.3, 7.3, 54.5, 56, CW)
+    m.box(-5.6, 5.6, -5.6, 5.6, 56, 61.5, CDK)                                               # cella: quattro arcate per lato
+    for t in (-6.2, -3.1, 0.0, 3.1, 6.2):
+        for sg in (-1, 1):
+            hw = 1.0 if abs(t) > 6 else 0.45
+            m.box(t - hw, t + hw, sg * 6 - 0.5, sg * 6 + 0.5, 56, 61.5, CW); m.box(sg * 6 - 0.5, sg * 6 + 0.5, t - hw, t + hw, 56, 61.5, CW)
+    for t in (-4.65, -1.55, 1.55, 4.65):                                                     # archi delle arcate
+        for z0, z1, w in _arch(1.15, 4):
+            for sg in (-1, 1):
+                for q in (-1, 1):
+                    p0, p1 = sorted((t + q * w, t + q * 1.15))
+                    m.box(p0, p1, sg * 6 - 0.45, sg * 6 + 0.45, 60.3 + z0, 60.3 + z1, CW); m.box(sg * 6 - 0.45, sg * 6 + 0.45, p0, p1, 60.3 + z0, 60.3 + z1, CW)
+
+def _top(m):                                         # coronamento del 1513: cornici, attico, cuspide verde, angelo
+    GR, GD = '#708a7d', '#b39a63'
+    m.box(-7.1, 7.1, -7.1, 7.1, 61.5, 63, CW); m.box(-6.6, 6.6, -6.6, 6.6, 63, 64.5, CW); m.box(-7.3, 7.3, -7.3, 7.3, 64.5, 65.2, CW)
+    for i in range(9):
+        t = -6.6 + i * 13.2 / 8
+        for sg in (-1, 1): m.box(t - 0.22, t + 0.22, sg * 6.8 - 0.2, sg * 6.8 + 0.2, 65.2, 66.6, CW); m.box(sg * 6.8 - 0.2, sg * 6.8 + 0.2, t - 0.22, t + 0.22, 65.2, 66.6, CW)
+    m.box(-5.6, 5.6, -5.6, 5.6, 65.2, 74, BR)
+    for sg in (-1, 1):                                                                        # riquadri in pietra sulle facce dell'attico
+        m.box(-3.8, 3.8, sg * 5.65 - 0.15, sg * 5.65 + 0.15, 68, 72.5, CW); m.box(sg * 5.65 - 0.15, sg * 5.65 + 0.15, -3.8, 3.8, 68, 72.5, CW)
+    m.box(-6.3, 6.3, -6.3, 6.3, 74, 75, CW)
+    n = 18
+    for i in range(n):
+        h = 4.9 * (1 - i / n) + 0.3; m.box(-h, h, -h, h, 75 + i * 20.6 / n, 75 + (i + 1) * 20.6 / n, GR, g='crown')
+    m.cyl(0, 0, 0.7, 95.4, 96.6, GD, 0.97, 'crown'); m.cone(0, 0, 1.3, 0.1, 96.6, 98.6, GD, 0.99, 'crown')
+
+def campanile():                                     # ricostruito (1912): forma del Cinquecento
+    m = M(*P.L(45.43404, 12.33904)); _shaft(m); _top(m); m.save('campanile')
+def campanile_old():                                 # prima del 1513: canna e cella con tetto basso a piramide
+    m = M(*P.L(45.43404, 12.33904)); _shaft(m); m.box(-6.6, 6.6, -6.6, 6.6, 61.5, 62.2, CW)
+    for i in range(8):
+        h = 5.2 * (1 - i / 8) + 0.2; m.box(-h, h, -h, h, 62.2 + i * 0.7, 62.9 + i * 0.7, '#8d98a0', g='crown')
+    m.save('campanile_old')
+def campanile_top():
+    m = M(*P.L(45.43404, 12.33904)); _top(m); m.save('campanile_top')
 
 def ducale():
-    m = M(*P.L(45.43397, 12.340307)); W, W2, PK, PK2, DK, RF = '#f3efe4', '#e2dccd', '#e8a996', '#b96a58', '#3a2c27', '#9aa0a5'
+    m = M(*P.L(45.43397, 12.340307)); W, W2, PK, PK2, DK, RF = '#d6d2c7', '#c2bcae', '#c6aaa0', '#976e64', '#3a2c27', '#9aa0a5'
     A, B = 35, 41                                                      # semilati est-ovest (u) e nord-sud (v)
     D = 14                                                             # profondita' delle ali (cortile al centro)
     def face(side, t0, t1, out, inn, z0, z1, c):                       # pezzo su una facciata: t lungo il lato, da `out` m fuori a `inn` m dentro
@@ -112,18 +196,18 @@ def ducale():
             m.cyl(x, y, 0.55, 25.4, 26.8, W, 0.93, 'merlons'); m.cone(x, y, 0.75, 0.08, 26.8, 29.2, W, 0.95, 'merlons'); k += 2.4
     m.save('palazzo_ducale')
 
-san_marco(); campanile(); ducale()
+san_marco(); san_marco_gothic(); campanile(); campanile_old(); campanile_top(); ducale()
 
 def rialto():
     m = M(259.0, 102.0); ang = math.radians(141); m.u = (math.cos(ang), math.sin(ang)); m.v = (-m.u[1], m.u[0])
-    W, RF, DK = '#efe9da', '#9fa6ab', '#4b3f36'; L2 = 24.0
+    W, RF, DK = '#cfc9ba', '#9fa6ab', '#4b3f36'; L2 = 24.0
     deck = lambda s: 1.2 + 6.3 * max(0.0, 1 - abs(s) / L2)
     under = lambda s: -1.5 + 7.4 * math.sqrt(max(0.0, 1 - (s / 14.0) ** 2))
     s = -L2
     while s < L2 - 1e-6:
         c = s + 1.0; z1 = round(deck(c), 2); z0 = round(min(under(c), z1 - 0.8), 2)
         m.box(s, s + 2, -11, 11, z0, z1, W)                                            # arco unico
-        for sg in (-1, 1): m.box(s, s + 2, sg * 10.6 - 0.4, sg * 10.6 + 0.4, z1, z1 + 1.2, '#d9d0bc')
+        for sg in (-1, 1): m.box(s, s + 2, sg * 10.6 - 0.4, sg * 10.6 + 0.4, z1, z1 + 1.2, '#bab29f')
         if 4 <= abs(c) <= 20:                                                          # due file di botteghe
             for sg in (-1, 1):
                 m.box(s, s + 2, sg * 4.8 - 2.2, sg * 4.8 + 2.2, z1, z1 + 4.0, W, RF)
@@ -138,7 +222,7 @@ def rialto():
 def salute():
     global ANG
     old = ANG; ANG = math.radians(8); m = M(*P.L(45.43068, 12.33472)); ANG = old      # u = est, v = nord (facciata sul Canal Grande)
-    W, W2, LD, DK, GD = '#f1ede2', '#d9d2c2', '#8f99a3', '#3f3833', '#e8b83a'
+    W, W2, LD, DK, GD = '#d3cfc4', '#bab4a5', '#8f99a3', '#3f3833', '#b39a63'
     def octa(r, z0, z1, c, top=None, g=None, b=0.0):
         m.H = max(m.H, z1)
         q = dict(z0=z0, z1=z1, c=c, top=top or c, a=STONE, r=[list(m.at(r * math.cos(math.pi / 8 + k * math.pi / 4), b + r * math.sin(math.pi / 8 + k * math.pi / 4))) for k in range(8)])

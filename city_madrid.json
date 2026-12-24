@@ -209,14 +209,7 @@
   ],
   "night_years": []
  },
- "shorts": [
-  [
-   "A",
-   1,
-   7200,
-   10
-  ]
- ],
+ "shorts": [["all", 1, 2016, 1, "cities/madrid/orbit/shorts/schedule_shorts.json"]],
  "fire_follow_lm": {
   "Alcázar fire": "Alcázar of Madrid"
  },
