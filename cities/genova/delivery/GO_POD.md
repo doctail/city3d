@@ -1,12 +1,12 @@
 # Genova: PRE-GO (24/12/2026). Il GO NON e' dato: non accendere il pod senza il GO scritto della chat.
 
-Commit di render fissato: `deeab89` (contenuto in main). Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni, bpy 5.3.1. Pod A40, un processo.
+Commit di render DA FISSARE: sostituire `NUOVO_COMMIT` col commit in main che contiene la correzione acqua del 24/12. Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni, bpy 5.3.1. Pod A40, un processo.
 
 ## Misure (24/12, in locale, da clone pulito = passi del pod)
 - Config nei file: `dem_exag` 2.2 (rilievo gia' in `data_genova_src/dem.npz.gz`, massimo 2.224 m), navi `cities/genova/traffic.json`, foschia `haze_k` 70000 / `haze_start` 2500, tetti ardesia/grigi con 2 rossi su 8. Sfondo lontano non usato (`city_genova.json` senza `far`): il pod non ha bisogno di JRC ne' degli scratchpad.
 - Dati ricostruiti = locali, tranne `urban_kit.json` (colore del suolo urbano): 134 celle su 7.048 compaiono piu' tardi sul pod.
 - `kit qa` WARN: date 9999/99999 di comodo; centro storico >10 km (raster limitato); corridoi accettati, aree vuote e viali gia' visibili nel -500, -400, 1800, 1900, 1950. regia_check: story_first OK, tempo morto solo 627-648 (recap). view_gate OK. gate acqua monumenti PASS. `kit pack`: dati identici a quelli nel repo. costo_cambi 0,25 h (budget 1,0).
-- Edifici con centro sull'acqua: 0 fino al 1850; 1 dal 1900; 2 dal 1970 (bordo riva/banchina, 0,4 e 3,9 m fuori: 44.45075 9.02928 e 44.39530 8.98562). NON e' lo 0 richiesto.
+- Edifici con centro sull'acqua: 0 in tutti gli anni (2 di riva tolti da `qa/fix/no_water.py`; nessuna eccezione per moli storici).
 - Tempo CPU 4 core 1080p 8 campioni: Genova 26,4 s/fotogramma (anno 476: 22,8; 1646: 25,8; 1993: 30,3; 18 fotogrammi), costruzione 134 s. Marsiglia stesso comando: 28,6 s (12 fotogrammi), costruzione 612 s.
 
 ## Costo
@@ -25,7 +25,7 @@ python3 -c "import ctypes,sys;r=ctypes.CDLL('libcuda.so.1').cuInit(0);print('cuI
 cd city3d
 pgrep -f "run.sh full" >/dev/null && { echo "ERRORE: un render e' gia' attivo"; exit 1; }
 ls out/full/*.jpg >/dev/null 2>&1 && { echo "ERRORE: out/full ha gia' fotogrammi: non li cancello, scrivi in chat"; exit 1; }
-git fetch -q origin && git checkout -q deeab89 && git diff --quiet deeab89 && git log -1 --oneline
+git fetch -q origin && git checkout -q NUOVO_COMMIT && git diff --quiet NUOVO_COMMIT && git log -1 --oneline
 rm -rf data_genova
 nohup env CITY=genova BPYV=5.3.1 NOCOVER=1 LIGHT=1 bash run.sh full > full.log 2>&1 &
 P=$!; sleep 5; pgrep -f "run.sh full" >/dev/null && echo lanciato || { echo "ERRORE: non partito"; tail -5 full.log; exit 1; }
@@ -53,8 +53,8 @@ done
 ```
 
 ## Banner da verificare (primi minuti)
-- `deeab89 Genova: fix forts, pale modern views and static shots`
-- `VERSIONE: deeab89 ... | schedule schedule_genova.json: 660 s, lens 35`
+- `NUOVO_COMMIT Genova: fix forts, pale modern views and static shots`
+- `VERSIONE: NUOVO_COMMIT ... | schedule schedule_genova.json: 660 s, lens 35`
 - `fotogrammi 15840, notte dal fotogramma 0, nomi %05d`
 - `uso: OPTIX`
 Altrimenti fermare (`pkill -f go_genova.sh; pkill -f "run.sh full"; pkill -f build_render`) e mandare la riga in chat.
