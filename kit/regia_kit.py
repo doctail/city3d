@@ -1084,6 +1084,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     # citta' sempre in campo (preset story_first o regia.city_lock): dove la camera guarderebbe il vuoto torna sul nucleo abitato
     if R.get('preset') == 'story_first' or R.get('city_lock'):
         from kit import view_gate as VG
+        if (R.get('orbit') or {}).get('recap_max_d'): sched['recap_max_d'] = float(R['orbit']['recap_max_d'])   # opt-in (Venezia): recap non piu' largo di cosi' (citta' grande in campo)
         P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
         if R.get('lm_recap'): sched['lm_recap'] = True   # opt-in: nel recap i monumenti rifanno gli anni con la citta' (build_render)

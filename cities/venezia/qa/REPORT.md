@@ -1,6 +1,6 @@
 # QA venezia
 
-Generato da `python -m kit.qa` il 2026-12-24 07:23. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-24 07:59. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -27,33 +27,33 @@ Generato da `python -m kit.qa` il 2026-12-24 07:23. Esito complessivo: **WARN**
 - **PASS** roads.json
   - 15496 voci
 - **PASS** hist.json
-  - 23370 voci
+  - 23347 voci
 - **PASS** land.json
   - 1152 voci
 - **PASS** landmarks.json
-  - 1035 voci
+  - 2048 voci
 - **PASS** dem.npz
 - **PASS** anni edifici (38347)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di 900 (compaiono all'inizio): 34, d<=y: 0, ring<3: 0
-- **PASS** hist (23370 predecessori)
+- **PASS** hist (23347 predecessori)
   - senza y/d 0, d<y 0, nati dopo 2026: 0
 - **PASS** anni strade (15496 nastri)
-  - senza anno 0, dopo 2026: 0; visibili all'inizio 1157, nel 1800 8377
+  - senza anno 0, dopo 2026: 0; visibili all'inizio 1153, nel 1800 8377
 
 ## c) Densita' storica
 
 - **WARN** Rialto market island nel 900
-  - 414 edifici vivi (16/ha, copertura 16%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 1.12
+  - 412 edifici vivi (16/ha, copertura 16%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 1.12
 - **PASS** Rialto market island nel 1500
-  - 997 edifici vivi (39/ha, copertura 55%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 2.70
+  - 995 edifici vivi (39/ha, copertura 55%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 2.70
 - **PASS** Rialto market island nel 1800
   - 573 edifici vivi (23/ha, copertura 58%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 1.55
 - **WARN** San Marco nel 900
-  - 949 edifici vivi (15/ha, copertura 16%) contro 1121 (18/ha, copertura 64%) nel 2026: rapporto 0.85
+  - 953 edifici vivi (15/ha, copertura 17%) contro 1545 (24/ha, copertura 64%) nel 2026: rapporto 0.62
 - **PASS** San Marco nel 1500
-  - 2743 edifici vivi (43/ha, copertura 60%) contro 1121 (18/ha, copertura 64%) nel 2026: rapporto 2.45
+  - 3169 edifici vivi (50/ha, copertura 60%) contro 1545 (24/ha, copertura 64%) nel 2026: rapporto 2.05
 - **PASS** San Marco nel 1800
-  - 1789 edifici vivi (28/ha, copertura 62%) contro 1121 (18/ha, copertura 64%) nel 2026: rapporto 1.60
+  - 2213 edifici vivi (35/ha, copertura 62%) contro 1545 (24/ha, copertura 64%) nel 2026: rapporto 1.43
 - **WARN** Olivolo and Castello east nel 900
   - 581 edifici vivi (8/ha, copertura 10%) contro 219 (3/ha, copertura 22%) nel 2026: rapporto 2.65
 - **PASS** Olivolo and Castello east nel 1500
@@ -73,7 +73,7 @@ Generato da `python -m kit.qa` il 2026-12-24 07:23. Esito complessivo: **WARN**
 - **PASS** Santa Croce nel 1800
   - 866 edifici vivi (20/ha, copertura 41%) contro 614 (14/ha, copertura 43%) nel 2026: rapporto 1.41
 - **PASS** Dorsoduro nel 1500
-  - 2347 edifici vivi (28/ha, copertura 41%) contro 579 (7/ha, copertura 44%) nel 2026: rapporto 4.05
+  - 2348 edifici vivi (28/ha, copertura 41%) contro 579 (7/ha, copertura 44%) nel 2026: rapporto 4.06
 - **PASS** Dorsoduro nel 1800
   - 1037 edifici vivi (13/ha, copertura 43%) contro 579 (7/ha, copertura 44%) nel 2026: rapporto 1.79
 - **PASS** Cannaregio south nel 1500
@@ -91,7 +91,7 @@ Generato da `python -m kit.qa` il 2026-12-24 07:23. Esito complessivo: **WARN**
 - **PASS** Giudecca nel 1800
   - 584 edifici vivi (9/ha, copertura 27%) contro 386 (6/ha, copertura 26%) nel 2026: rapporto 1.51
 - **PASS** San Giorgio Maggiore nel 1500
-  - 86 edifici vivi (6/ha, copertura 16%) contro 39 (3/ha, copertura 22%) nel 2026: rapporto 2.21
+  - 88 edifici vivi (6/ha, copertura 16%) contro 39 (3/ha, copertura 22%) nel 2026: rapporto 2.26
 - **PASS** San Giorgio Maggiore nel 1800
   - 65 edifici vivi (4/ha, copertura 22%) contro 39 (3/ha, copertura 22%) nel 2026: rapporto 1.67
 - **PASS** Murano nel 1500
@@ -105,10 +105,10 @@ Generato da `python -m kit.qa` il 2026-12-24 07:23. Esito complessivo: **WARN**
   - #1 211x30 m a (45.43893,12.33269); #2 150x22 m a (45.43668,12.35835); #3 120x25 m a (45.43618,12.35817); #4 261x45 m a (45.43506,12.35568); #5 179x37 m a (45.43484,12.35945); #6 293x64 m a (45.43263,12.35228) — corridoi_900.png
 - **WARN** 900: 1 viali larghi gia' visibili (se aperti sventrando: gutting)
   - #8 207x20 m a (45.43377,12.35028)
-- **WARN** 1000: 9 aree vuote allungate
-  - #1 337x48 m a (45.46138,12.34729); #2 919x224 m a (45.45829,12.35167); #3 535x112 m a (45.45641,12.35827); #4 179x30 m a (45.43721,12.32918); #5 122x24 m a (45.43620,12.35817); #6 242x38 m a (45.43517,12.35563) — corridoi_1000.png
+- **WARN** 1000: 10 aree vuote allungate
+  - #1 337x48 m a (45.46138,12.34729); #2 919x225 m a (45.45829,12.35167); #3 536x113 m a (45.45641,12.35827); #4 226x37 m a (45.43744,12.32918); #5 122x24 m a (45.43620,12.35817); #6 242x38 m a (45.43517,12.35563) — corridoi_1000.png
 - **WARN** 1000: 4 viali larghi gia' visibili (se aperti sventrando: gutting)
-  - #10 344x18 m a (45.43024,12.32324); #11 273x20 m a (45.44410,12.32780); #12 238x20 m a (45.44114,12.32217); #13 231x27 m a (45.45993,12.35617)
+  - #11 344x18 m a (45.43024,12.32324); #12 273x20 m a (45.44410,12.32780); #13 238x20 m a (45.44114,12.32217); #14 231x27 m a (45.45993,12.35617)
 - **WARN** 1800: 8 aree vuote allungate
   - #1 337x48 m a (45.46138,12.34729); #2 129x30 m a (45.46113,12.35515); #3 129x14 m a (45.45945,12.35359); #4 123x24 m a (45.43620,12.35817); #5 124x14 m a (45.43605,12.31782); #6 264x27 m a (45.43517,12.35561) — corridoi_1800.png
 - **WARN** 1900: 9 aree vuote allungate
@@ -118,8 +118,8 @@ Generato da `python -m kit.qa` il 2026-12-24 07:23. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (4 s)
-  - oggetti citta' 4068, cambi in tutto il video 197206, max in un fotogramma 344 (~4 s), costo dei soli cambi ~0.66 h (budget 1.0 h)
+- **PASS** costo dei cambi (3 s)
+  - oggetti citta' 4050, cambi in tutto il video 196222, max in un fotogramma 343 (~4 s), costo dei soli cambi ~0.65 h (budget 1.0 h)
 - **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 17.5 s (443-460 s); 6 oltre 15 s: 128-143, 200-215, 222-238, 358-373, 406-422, 443-460
 - **PASS** ritmo: anni/s per minuto

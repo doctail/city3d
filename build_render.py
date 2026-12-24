@@ -88,6 +88,8 @@ def city_mat():
     anx = mm('ABSOLUTE', sn.outputs['X']); any_ = mm('ABSOLUTE', sn.outputs['Y']); anz = mm('ABSOLUTE', sn.outputs['Z'])
     wall = mm('LESS_THAN', anz, 0.5)
     u = mm('ADD', mm('MULTIPLY', sp.outputs['X'], None, any_), None, mm('MULTIPLY', sp.outputs['Y'], None, anx))
+    if CITY.get('window_uv') == 'tangent':   # opt-in (Venezia): u lungo il muro (X*ny - Y*nx); con |ny|,|nx| i muri diagonali avevano finestre a nastro
+        u = mm('SUBTRACT', mm('MULTIPLY', sp.outputs['X'], None, sn.outputs['Y']), None, mm('MULTIPLY', sp.outputs['Y'], None, sn.outputs['X']))
     fu = mm('FRACT', mm('DIVIDE', u, 3.1)); fz = mm('FRACT', mm('DIVIDE', sp.outputs['Z'], 3.6))
     mu = mm('MULTIPLY', mm('GREATER_THAN', fu, 0.24), None, mm('LESS_THAN', fu, 0.76))
     mz = mm('MULTIPLY', mm('GREATER_THAN', fz, 0.30), None, mm('LESS_THAN', fz, 0.80))
@@ -674,6 +676,12 @@ if _ph_cut:   # un solo taglio (Parigi: centinaia di zone a fasi, i tagli in ser
     from shapely.validation import make_valid as _mv
     lgeom = _mv(lgeom.difference(unary_union(_ph_cut)))
     lgeom = unary_union([g_ for g_ in getattr(lgeom, 'geoms', [lgeom]) if g_.geom_type in ('Polygon', 'MultiPolygon')])
+# opt-in (Venezia): DATA/emerge.json {"area": [{"ext", "holes"}], "tiles": [[ring, from, to, c]]}: isole che emergono dalla laguna
+EM = json.load(open(f'{DATA}/emerge.json')) if os.path.exists(f'{DATA}/emerge.json') else None
+EM_AREA = None
+if EM:
+    EM_AREA = unary_union([Polygon(r_['ext'], r_['holes']).buffer(0) for r_ in EM['area']])
+    lgeom = lgeom.difference(EM_AREA).buffer(0)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 try:
     urban_year = __import__(CITY['hist']).urban_year
@@ -787,6 +795,7 @@ if UG_FOOT:
         _r_ = CITY.get('urban_buffer_old', _UGR) if b_['y'] < CITY.get('urban_old_until', 0) else _UGR
         _grp[int(b_['y'] // 10 * 10)].append(q_.buffer(_r_, quad_segs=2))
     _land_all = unary_union([lgeom] + [Polygon(ph_['r']).buffer(0) for ph_ in _PH]) if _PH else lgeom
+    if EM: _land_all = unary_union([_land_all, EM_AREA])
     _cum = Polygon(); _ugi = 0; _ug_items = []
     for k_ in sorted(_grp):
         u_ = unary_union(_grp[k_]).buffer(_UGC, quad_segs=2).buffer(-_UGC, quad_segs=2)
@@ -820,6 +829,20 @@ if _ph_items:
         if _down: bmesh.ops.reverse_faces(bm_, faces=_down)
         o_ = obj(f'phase_{i_}', bm_, _phm.get(c_, _phm['field'])); VIS.append((o_, 'window', (f_, t_)))
     log('terra a fasi', sum(len(v) for v in _ph_items.values()), 'poligoni in', len(_ph_items), 'finestre')
+if EM:
+    _emm = {'campo': mat('em_campo', srgb(ST.get('emerge_ground', '#a89c82')), 1.0), 'mud': mat('em_mud', srgb(ST.get('emerge_mud', '#857a5c')), 1.0),
+            'field': mat('em_field', srgb(ST.get('emerge_field', '#8a8f62')), 1.0)}
+    _emg = {}
+    for r_, f_, t_, c_ in EM['tiles']: _emg.setdefault((f_, t_, c_), []).append(r_)
+    for i_, ((f_, t_, c_), rings_) in enumerate(sorted(_emg.items())):
+        bm_ = bmesh.new()
+        for r_ in rings_:
+            try: bm_.faces.new([bm_.verts.new((x, y, 0.015)) for x, y in r_])
+            except ValueError: pass
+        bm_.normal_update(); _down = [f2 for f2 in bm_.faces if f2.normal.z < 0]
+        if _down: bmesh.ops.reverse_faces(bm_, faces=_down)
+        o_ = obj(f'emerge_{i_}', bm_, _emm[c_]); o_.visible_shadow = False; VIS.append((o_, 'window', (f_, t_)))
+    log('isole emergenti', len(EM['tiles']), 'triangoli in', len(_emg), 'finestre')
 if _rec_items: REC = chunked('reclaim', _rec_items, 0.01, mat('reclaim', srgb(ST.get('reclaim', '#b9b09c')), 0.95), 'appear', binw=1.0); log('terra di riporto', len(_rec_items))
 # strade (DATA/roads.json [{"r", "y"}]): nastri chiari sul suolo, sotto gli isolati
 if os.path.exists(f'{DATA}/roads.json'):
@@ -839,6 +862,9 @@ if os.path.exists(f'{DATA}/roads.json'):
         chunked('streets', [(r_['r'], r_['y']) for r_ in _rd if not r_.get('rail')], 0.10, _sm, 'appear')
     chunked('rails', [(r_['r'], r_['y']) for r_ in _rd if r_.get('rail')], 0.10, mat('rail', srgb(ST.get('rail', '#8a8378')), 0.9), 'appear')
     log('strade', len(_rd))
+if CITY.get('flat_noshadow'):   # opt-in (Venezia): strati piatti sovrapposti (strade, parchi) senza ombra propria = niente spicchi neri
+    for o_, _k, _v in VIS:
+        if o_.name.startswith(('streets', 'rails', 'urban_g', 'land_', 'phase_')): o_.visible_shadow = False
 # ponti (DATA/bridges.json [{"r", "y"}]): impalcato rialzato sull'acqua, fianchi scuri
 def slabs(name, items, z0, z1, m_top, m_side, binw=2.0):
     if ST.get('bridge_fix'):   # Pittsburgh (story style.bridge_fix): i ponti del kit e di OSM si sovrappongono (stessa quota): facce coincidenti = impalcato nero. Per anno si unisce tutto in un solo poligono e si toglie cio' che e' gia' coperto dagli anni precedenti.
@@ -1084,6 +1110,7 @@ for r in ([] if CITY.get('blocks_by_decade') else blocks):
         _ii = _ptree.query(Polygon(r))
         if len(_ii): by = max(by, min(polys_y[i_] for i_ in _ii))
     _bit.append((r, by))
+if CITY.get('no_blocks'): _bit = []   # opt-in (Venezia): le lastre per cella coprivano corti vuote e, sovrapposte, davano strisce nere
 BO = chunked('blocks', _bit, 0.12, mat('blocks', srgb(ST.get('blocks', '#b4ab9c')), 0.9), 'appear')
 def night_glow(m_, base, peak, scale=0.035):
     """di notte il suolo urbano e gli isolati fanno la luce dei lampioni: bagliore arancio (sodio) di fondo + punti piu' forti
@@ -1123,6 +1150,7 @@ if parks:
         c_ = Polygon(r).centroid; py_ = urban_year(c_.x, c_.y) if (urban_year and hist) else 0
         for x0_, y0_, x1_, y1_, yr_ in CITY['parks']:   # parchi storici con anno noto (NYC: Central Park 1858)
             if x0_ < c_.x < x1_ and y0_ < c_.y < y1_: py_ = max(py_, yr_)
+        if EM and EM_AREA.contains(c_): py_ = max(py_, EM['open_year'])   # niente giardini che galleggiano sulla laguna
         _pit.append(([tuple(v) for v in r], py_))
     PO = chunked('parks', _pit, 0.25, mat('grass', srgb(ST.get('grass', '#5d7a3a')), 1.0), 'appear')
     tm = mat('tree', srgb(ST.get('tree', '#3d5c2a')), 0.9)

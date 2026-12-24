@@ -20,7 +20,7 @@ class M:
 
 def san_marco():
     m = M(*P.L(45.43455, 12.33975)); W, R, DK, LD, GD = '#efe6d4', '#9aa4ac', '#4a3a32', '#b8c2c8', '#e8b83a'
-    m.box(-36, 36, -13, 13, 0, 20, W, R); m.box(-13, 13, -34, 34, 0, 20, W, R)              # croce greca
+    m.box(-36, 36, -13, 13, 0, 20, W, R); m.box(-13, 13, -34, -13, 0, 20, W, R); m.box(-13, 13, 13, 34, 0, 20, W, R)              # croce greca
     for a0, a1 in ((-34, -13), (13, 34)):
         for b0, b1 in ((-30, -13), (13, 30)): m.box(a0, a1, b0, b1, 0, 13, '#e2d3bb', R)     # cappelle d'angolo
     m.box(-43, -36, -27, 27, 0, 14, W, R)                                                    # nartece a ovest
@@ -59,21 +59,57 @@ def campanile():
     m.save('campanile')
 
 def ducale():
-    m = M(*P.L(45.43397, 12.340307)); W, PK, DK, RF = '#f3efe4', '#e3b2a0', '#4b3930', '#a9aeb2'
+    m = M(*P.L(45.43397, 12.340307)); W, W2, PK, PK2, DK, RF = '#f3efe4', '#e2dccd', '#e8a996', '#b96a58', '#3a2c27', '#9aa0a5'
     A, B = 35, 41                                                      # semilati est-ovest (u) e nord-sud (v)
-    wings = ((-A, A, -B, -B + 16), (-A, A, B - 16, B), (-A, -A + 16, -B + 16, B - 16), (A - 16, A, -B + 16, B - 16))
-    for a0, a1, b0, b1 in wings:
-        m.box(a0, a1, b0, b1, 0, 12, W); m.box(a0, a1, b0, b1, 12, 25, PK, RF); m.box(a0 + 3, a1 - 3, b0 + 3, b1 - 3, 25, 28, RF)
-    def openings(z0, z1, step, w, c):                                  # facciate sud (acqua) e ovest (piazzetta)
-        a = -A + 4
-        while a <= A - 4: m.box(a - w / 2, a + w / 2, -B - 0.35, -B, z0, z1, c); a += step
-        b = -B + 4
-        while b <= B - 4: m.box(-A - 0.35, -A, b - w / 2, b + w / 2, z0, z1, c); b += step
-    openings(0.3, 5.0, 4.6, 3.0, DK); openings(6.6, 10.6, 2.3, 1.3, DK); openings(16, 21.5, 9.0, 3.4, DK)
-    for a0, a1, b0, b1 in ((-A - 0.5, A + 0.5, -B - 0.5, -B), (-A - 0.5, -A, -B, B + 0.5)):
-        m.box(a0, a1, b0, b1, 5.6, 6.4, W); m.box(a0, a1, b0, b1, 11.4, 12.4, W); m.box(a0, a1, b0, b1, 24.6, 25.6, W)
-    for k in range(-A + 1, A, 4): m.cone(k, -B + 0.2, 0.8, 0.1, 25.6, 28.6, W, 0.95, 'merlons')
-    for k in range(-B + 1, B, 4): m.cone(-A + 0.2, k, 0.8, 0.1, 25.6, 28.6, W, 0.95, 'merlons')
+    D = 14                                                             # profondita' delle ali (cortile al centro)
+    def face(side, t0, t1, out, inn, z0, z1, c):                       # pezzo su una facciata: t lungo il lato, da `out` m fuori a `inn` m dentro
+        if side in 'sn':
+            y = -B if side == 's' else B; k = -1 if side == 's' else 1
+            m.box(t0, t1, min(y + k * out, y - k * inn), max(y + k * out, y - k * inn), z0, z1, c)
+        else:
+            x = -A if side == 'w' else A; k = -1 if side == 'w' else 1
+            m.box(min(x + k * out, x - k * inn), max(x + k * out, x - k * inn), t0, t1, z0, z1, c)
+    def on(side, t, inn):                                              # punto sulla facciata, `inn` m dentro
+        return {'s': (t, -B + inn), 'n': (t, B - inn), 'w': (-A + inn, t), 'e': (A - inn, t)}[side]
+    wings = ((-A, A, -B, -B + D), (-A, A, B - D, B), (-A, -A + D, -B + D, B - D), (A - D, A, -B + D, B - D))
+    for a0, a1, b0, b1 in wings:                                       # corpo arretrato sotto (ombra di portico e loggia), pieno sopra
+        ia0, ia1 = a0 + (3.5 if a0 == -A else 0), a1 - (3.5 if a1 == A else 0); ib0, ib1 = b0 + (3.5 if b0 == -B else 0), b1 - (3.5 if b1 == B else 0)
+        m.box(ia0, ia1, ib0, ib1, 0, 12.6, DK); m.box(a0, a1, b0, b1, 12.6, 25, PK, RF)
+        m.box(a0 + 2, a1 - 2, b0 + 2, b1 - 2, 25, 26.2, RF); m.box(a0 + 4.5, a1 - 4.5, b0 + 4.5, b1 - 4.5, 26.2, 27.6, RF)
+    for side, L in (('s', A), ('n', A), ('w', B), ('e', B)):
+        n = int(round(2 * L / 5.0)); st = 2 * L / n                    # portico: colonne tozze e archi a sesto acuto
+        for i in range(n + 1):
+            t = -L + i * st; t0, t1 = max(-L, t - 0.8), min(L, t + 0.8)
+            x, y = on(side, t, 0.7)
+            m.cyl(x, y, 0.8, 0, 3.8, W, 0.3); m.cone(x, y, 0.8, 2.0, 3.8, 5.4, W, 0.35, 'gable')
+        face(side, -L, L, 0.3, 1.2, 5.4, 6.4, W)
+        st2 = st / 2                                                   # loggia: colonnine fitte, trafori (occhi scuri) e cornice
+        for i in range(2 * n + 1):
+            t = -L + i * st2
+            x, y = on(side, t, 0.4)
+            m.cyl(x, y, 0.35, 6.4, 9.6, W, 0.45); m.cone(x, y, 0.35, 1.0, 9.6, 10.4, W, 0.5, 'gable')
+        face(side, -L, L, 0.25, 0, 7.3, 7.6, W2)
+        face(side, -L, L, 0, 0.9, 10.4, 12.6, W)
+        for i in range(0, 2 * n, 2 if side in 'ne' else 1):
+            t = -L + (i + 0.5) * st2
+            face(side, t - 0.45, t + 0.45, 0.12, 0, 11.0, 12.1, DK)
+        for r in range(5 if side in 'sw' else 0):                      # facciata alta: losanghe bianche e rosso scuro
+            z = 13.9 + r * 2.2; t = -L + 1.5 + (2.0 if r % 2 else 0); j = 0
+            while t < L - 1.0:
+                c = W if (j + r // 2) % 2 == 0 else PK2
+                face(side, t - 0.45, t + 0.45, 0.1, 0, z - 1.0, z + 1.0, c); face(side, t - 1.2, t + 1.2, 0.08, 0, z - 0.4, z + 0.4, c)
+                t += 4.0; j += 1
+        nw = int(2 * L // 12) if side in 'sw' else 0                                          # grandi finestre ogivali incorniciate, balcone al centro
+        for i in range(nw):
+            t = -L + (i + 0.5) * 2 * L / nw
+            face(side, t - 2.0, t + 2.0, 0.3, 0, 15.4, 21.4, W); face(side, t - 1.4, t + 1.4, 0.4, 0, 16, 20.6, DK)
+            face(side, t - 0.8, t + 0.8, 0.4, 0, 20.6, 21.9, DK); face(side, t - 0.15, t + 0.15, 0.5, 0, 16, 20.6, W)
+        face(side, -4, 4, 1.4, 0, 14.6, 15.4, W); face(side, -0.5, 0.5, 0.7, 0, 21.9, 26, W)
+        face(side, -L, L, 0.4, 0, 12.6, 13.0, W); face(side, -L, L, 0.5, 0.4, 24.6, 25.4, W)
+        k = -L + 0.8                                                   # merlatura bianca fitta
+        while k <= L - 0.6:
+            x, y = on(side, k, 0.0)
+            m.cyl(x, y, 0.55, 25.4, 26.8, W, 0.93, 'merlons'); m.cone(x, y, 0.75, 0.08, 26.8, 29.2, W, 0.95, 'merlons'); k += 2.4
     m.save('palazzo_ducale')
 
 san_marco(); campanile(); ducale()
