@@ -413,8 +413,8 @@
    "hedge": "#2d422c",
    "tree": "#2f4329",
    "forest_base": "#40553a",
-   "water": "#022e2c",
-   "water2": "#034a61",
+   "water": "#033c49",
+   "water2": "#033c49",
    "sun_color": [
     1.0,
     0.975,
@@ -424,7 +424,9 @@
    "emerge_field": "#5d6b47",
    "water_spec": 0.08,
    "wave_strength": 0.35,
-   "sky_light": 0.5
+   "sky_light": 0.5,
+   "zoom_exposure": -0.45,
+   "zoom_street": "#565b61"
   }
  },
  "sources": {

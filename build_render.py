@@ -1841,6 +1841,7 @@ log('denoiser', sc.cycles.denoiser if sc.cycles.use_denoising else 'nessuno')
 sc.render.resolution_x = RW; sc.render.resolution_y = RH
 sc.view_settings.view_transform = CITY.get('view_transform', 'AgX'); sc.view_settings.look = CITY.get('look', 'AgX - Punchy'); sc.view_settings.exposure = float(CITY.get('exposure', -0.4))
 sc.view_settings.exposure += float(ST.get('exp_' + LIGHT, 0.0))   # compensazione per passata di luce
+_EXP0 = sc.view_settings.exposure
 # saturazione: si aggiunge al montaggio (ffmpeg eq=saturation), non qui
 EXT = opt('--ext', 1, 'jpg')   # jpg 95: ~0,7 MB a 1080p (png ~3-8 MB: 7839 fotogrammi riempiono il disco)
 _is = sc.render.image_settings; _is.file_format = 'JPEG' if EXT == 'jpg' else 'PNG'; _is.color_mode = 'RGB'
@@ -1938,6 +1939,14 @@ for _fi, f in enumerate(_FRAMES):
     path = os.path.join(OUT, f'{f:0{NW}d}.{EXT}')
     if any(os.path.exists(q_) and os.path.getsize(q_) > 0 for q_ in (os.path.join(OUT, f'{f:0{NW}d}.jpg'), os.path.join(OUT, f'{f:0{NW}d}.png'))): continue
     t_ = time.time(); sc.frame_set(f); fv = _fv(f); y_ = YF[fv]
+    if (ST.get('zoom_exposure') or ST.get('zoom_street')) and SCHED:   # opt-in (Venezia): solo nelle soste (zoom_t) esposizione piu' bassa e selciato grigio; la vista larga non cambia
+        _ts = (f - 1) / FPS; _zw = max([max(0.0, min(1.0, (_ts - z_[0]) / 3.0, (z_[1] - _ts) / 3.0)) for z_ in SCHED.get('zoom_t', [])] or [0.0])
+        sc.view_settings.exposure = _EXP0 + _zw * float(ST.get('zoom_exposure', 0.0))
+        _ms = bpy.data.materials.get('street')
+        if _ms and ST.get('zoom_street'):
+            _c0, _c1 = srgb(ST.get('street', '#e3dac6')), srgb(ST['zoom_street'])
+            for _nd in _ms.node_tree.nodes:
+                if _nd.type == 'BSDF_PRINCIPLED': _nd.inputs['Base Color'].default_value = (*[_c0[i] + _zw * (_c1[i] - _c0[i]) for i in range(3)], 1)
     _l = lens_at(f)
     if abs(cam.lens - _l) > 1e-3: cam.lens = _l
     for ch in CHUNKS:
