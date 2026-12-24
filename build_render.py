@@ -1354,8 +1354,9 @@ def _lmesh(pt):
             face((a_, b_, nb) if na is nb else (a_, b_, nb, na), cc)
     elif t_ in ('cyl', 'cone'):
         seg = int(pt.get('seg', 12)); r0 = pt.get('rad', pt.get('r0')); r1 = pt.get('rad', pt.get('r1'))
-        ra = [V(pt['cx'] + r0 * math.cos(2 * math.pi * i / seg), pt['cy'] + r0 * math.sin(2 * math.pi * i / seg), pt['z0']) for i in range(seg)]
-        rb = [V(pt['cx'] + r1 * math.cos(2 * math.pi * i / seg), pt['cy'] + r1 * math.sin(2 * math.pi * i / seg), pt['z1']) for i in range(seg)]
+        ph = pt.get('phase', 0.0)   # rotazione del poligono (rad): ottagoni allineati all'edificio (Firenze)
+        ra = [V(pt['cx'] + r0 * math.cos(ph + 2 * math.pi * i / seg), pt['cy'] + r0 * math.sin(ph + 2 * math.pi * i / seg), pt['z0']) for i in range(seg)]
+        rb = [V(pt['cx'] + r1 * math.cos(ph + 2 * math.pi * i / seg), pt['cy'] + r1 * math.sin(ph + 2 * math.pi * i / seg), pt['z1']) for i in range(seg)]
         tube([ra, rb]); face(rb, (*cc[:3], 0.0))
     elif t_ == 'dome':
         seg = 20; rings_ = []

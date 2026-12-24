@@ -585,85 +585,128 @@
   "min_area_m2": 12,
   "style": {
    "roof_old": [
-    "#b5553a",
-    "#a94a33",
-    "#c0633f",
-    "#b85c40",
-    "#c97a52",
-    "#9e4a35",
-    "#bd6a48",
-    "#c4704a"
+    "#b39282",
+    "#a8877a",
+    "#bb9a86",
+    "#ae8c7c",
+    "#c0a08c",
+    "#9f8074",
+    "#b6907e",
+    "#aa8a78"
    ],
    "roof_new": [
-    "#b5553a",
-    "#a94a33",
-    "#c0633f",
-    "#b85c40",
-    "#c97a52",
-    "#9e4a35",
-    "#bd6a48",
-    "#c4704a"
+    "#b39282",
+    "#a8877a",
+    "#bb9a86",
+    "#ae8c7c",
+    "#c0a08c",
+    "#9f8074",
+    "#b6907e",
+    "#aa8a78"
    ],
    "old_roof": [
-    "#b5553a",
-    "#a94a33",
-    "#c0633f",
-    "#b85c40",
-    "#c97a52",
-    "#9e4a35",
-    "#bd6a48",
-    "#c4704a"
+    "#b39282",
+    "#a8877a",
+    "#bb9a86",
+    "#ae8c7c",
+    "#c0a08c",
+    "#9f8074",
+    "#b6907e",
+    "#aa8a78"
    ],
    "roof": [
-    "#b5553a",
-    "#a94a33",
-    "#c0633f",
-    "#b85c40",
-    "#c97a52",
-    "#9e4a35",
-    "#bd6a48",
-    "#c4704a"
+    "#b39282",
+    "#a8877a",
+    "#bb9a86",
+    "#ae8c7c",
+    "#c0a08c",
+    "#9f8074",
+    "#b6907e",
+    "#aa8a78"
    ],
    "wall_old": [
-    "#e8c47a",
-    "#efd9a8",
-    "#f2e6c8",
-    "#e0b266",
-    "#ecd3a0",
-    "#d9a86c",
-    "#f5eede",
-    "#e4bd85"
+    "#dcc99a",
+    "#e3d6b0",
+    "#e8e2cc",
+    "#d3bd8c",
+    "#dfd0a4",
+    "#c9b290",
+    "#e6e0cf",
+    "#d9c393"
    ],
    "wall_new": [
-    "#e8c47a",
-    "#efd9a8",
-    "#f2e6c8",
-    "#e0b266",
-    "#ecd3a0",
-    "#d9a86c",
-    "#f5eede",
-    "#e4bd85"
+    "#dcc99a",
+    "#e3d6b0",
+    "#e8e2cc",
+    "#d3bd8c",
+    "#dfd0a4",
+    "#c9b290",
+    "#e6e0cf",
+    "#d9c393"
    ],
    "low": [
-    "#e8c47a",
-    "#efd9a8",
-    "#f2e6c8",
-    "#e0b266",
-    "#ecd3a0",
-    "#d9a86c",
-    "#f5eede",
-    "#e4bd85"
+    "#dcc99a",
+    "#e3d6b0",
+    "#e8e2cc",
+    "#d3bd8c",
+    "#dfd0a4",
+    "#c9b290",
+    "#e6e0cf",
+    "#d9c393"
    ],
    "mid": [
-    "#e8c47a",
-    "#efd9a8",
-    "#f2e6c8",
-    "#e0b266",
-    "#ecd3a0",
-    "#d9a86c",
-    "#f5eede",
-    "#e4bd85"
-   ]
+    "#dcc99a",
+    "#e3d6b0",
+    "#e8e2cc",
+    "#d3bd8c",
+    "#dfd0a4",
+    "#c9b290",
+    "#e6e0cf",
+    "#d9c393"
+   ],
+   "wall_anc": [
+    "#dcc99a",
+    "#e3d6b0",
+    "#e8e2cc",
+    "#d3bd8c",
+    "#dfd0a4",
+    "#c9b290",
+    "#e6e0cf",
+    "#d9c393"
+   ],
+   "water": "#565c40",
+   "water2": "#6b6d48",
+   "water_rough": 0.08,
+   "water_spec": 0.3,
+   "wave_strength": 0.25,
+   "tree": "#46553d",
+   "forest_base": "#69775c",
+   "park_ground": "#7c8560",
+   "grass": "#7d8760",
+   "urban_green": "#818c60",
+   "hedge": "#45583c",
+   "haze": [
+    1.25,
+    1.6,
+    2.05
+   ],
+   "sky_light": 0.5,
+   "sun_energy": 3.8
+  },
+  "city_overrides": {
+   "field_colors": [
+    "#77806a",
+    "#868b70",
+    "#94937a",
+    "#6f7a68",
+    "#9a957b"
+   ],
+   "haze_start": 3200,
+   "haze_k": 17000,
+   "sun_el": 32,
+   "exposure": -2.6,
+   "urban_buffer": 7.0,
+   "urban_close": 22.0
   }
  },
  "sources": {
@@ -2274,18 +2317,14 @@
   },
   {
    "name": "Baptistery of San Giovanni",
-   "kind": "church_dome",
+   "kind": "firenze_battistero",
    "at": [
-    43.7731,
-    11.255
+    43.773146,
+    11.255058
    ],
    "footprint": "none",
    "params": {
-    "size": 32,
-    "base_h": 22,
-    "c": "limestone",
-    "dome_c": "#d9d3c3",
-    "plan": "square"
+    "ang": 0.0
    },
    "phases": [
     {
@@ -2298,25 +2337,35 @@
     "S30"
    ],
    "conf": "medium",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Ponte Vecchio",
-   "kind": "bridge_arches",
+   "kind": "firenze_pontevecchio",
    "at": [
-    43.76799,
-    11.25316
+    43.768017,
+    11.253142
    ],
    "footprint": "none",
    "params": {
-    "w": 22,
-    "deck_z": 9,
-    "n": 3
+    "ang": 62.0
    },
    "phases": [
     {
      "y": 1339,
-     "y1": 1345
+     "y1": 1345,
+     "groups": [
+      "piers",
+      "arches",
+      "shops"
+     ]
+    },
+    {
+     "y": 1565,
+     "y1": 1565.6,
+     "groups": [
+      "corridor"
+     ]
     }
    ],
    "label": true,
@@ -2325,38 +2374,51 @@
     "S7"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia.",
-   "line": [
-    [
-     43.76845,
-     11.25335
-    ],
-    [
-     43.76755,
-     11.253
-    ]
-   ]
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified].",
+   "clear": true
   },
   {
    "name": "Basilica of Santa Croce",
-   "kind": "cathedral",
+   "kind": "firenze_santacroce",
    "at": [
-    43.76842,
-    11.26272
+    43.76865,
+    11.262223
    ],
    "footprint": "none",
    "params": {
-    "nave_h": 30,
-    "l": 115,
-    "w": 40,
-    "ang": -10,
-    "facade_towers": 0,
-    "transept": true
+    "ang": -29.5
    },
    "phases": [
     {
      "y": 1294,
-     "y1": 1385
+     "y1": 1385,
+     "groups": [
+      "nave",
+      "roof",
+      "transept"
+     ]
+    },
+    {
+     "y": 1300,
+     "y1": 1385,
+     "groups": [
+      "facade_old"
+     ],
+     "d": 1857
+    },
+    {
+     "y": 1842,
+     "y1": 1865,
+     "groups": [
+      "tower"
+     ]
+    },
+    {
+     "y": 1857,
+     "y1": 1863,
+     "groups": [
+      "facade"
+     ]
     }
    ],
    "label": true,
@@ -2364,27 +2426,50 @@
     "S23"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Santa Maria Novella",
-   "kind": "cathedral",
+   "kind": "firenze_smn",
    "at": [
-    43.7746,
-    11.2493
+    43.774213,
+    11.249348
    ],
    "footprint": "none",
    "params": {
-    "nave_h": 28,
-    "l": 100,
-    "w": 38,
-    "ang": -75,
-    "facade_towers": 0
+    "ang": 88.0
    },
    "phases": [
     {
      "y": 1279,
-     "y1": 1360
+     "y1": 1360,
+     "groups": [
+      "nave",
+      "roof",
+      "transept"
+     ]
+    },
+    {
+     "y": 1300,
+     "y1": 1360,
+     "groups": [
+      "facade_old"
+     ],
+     "d": 1456
+    },
+    {
+     "y": 1330,
+     "y1": 1360,
+     "groups": [
+      "tower"
+     ]
+    },
+    {
+     "y": 1456,
+     "y1": 1470,
+     "groups": [
+      "facade"
+     ]
     }
    ],
    "label": true,
@@ -2392,7 +2477,7 @@
     "S24"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Palazzo del Bargello",
@@ -2405,7 +2490,8 @@
    "params": {
     "h": 20,
     "w": 44,
-    "l": 52
+    "l": 52,
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2423,22 +2509,32 @@
   },
   {
    "name": "Palazzo Vecchio",
-   "kind": "palace_courtyard",
+   "kind": "firenze_vecchio",
    "at": [
-    43.7694,
-    11.2561
+    43.769274,
+    11.256178
    ],
    "footprint": "none",
    "params": {
-    "h": 34,
-    "w": 45,
-    "l": 55,
-    "c": "stone"
+    "ang": -12.0
    },
    "phases": [
     {
      "y": 1299,
-     "y1": 1314
+     "y1": 1314,
+     "groups": [
+      "found",
+      "body",
+      "roof",
+      "merlons"
+     ]
+    },
+    {
+     "y": 1495,
+     "y1": 1590,
+     "groups": [
+      "wing"
+     ]
     }
    ],
    "label": true,
@@ -2446,21 +2542,18 @@
     "S6"
    ],
    "conf": "medium",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Torre di Arnolfo",
-   "kind": "tower_square",
+   "kind": "firenze_arnolfo",
    "at": [
-    43.76945,
-    11.256
+    43.769247,
+    11.256028
    ],
    "footprint": "none",
    "params": {
-    "w": 10,
-    "h": 94,
-    "c": "stone",
-    "belfry": true
+    "ang": -12.0
    },
    "phases": [
     {
@@ -2473,21 +2566,18 @@
     "S6"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Giotto's Campanile",
-   "kind": "bell_tower",
+   "kind": "firenze_campanile",
    "at": [
-    43.77289,
-    11.25524
+    43.772847,
+    11.255692
    ],
    "footprint": "none",
    "params": {
-    "style": "gothic",
-    "w": 14,
-    "h": 85,
-    "plan": "square"
+    "ang": -1.0
    },
    "phases": [
     {
@@ -2500,29 +2590,50 @@
     "S48"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Florence Cathedral",
-   "kind": "cathedral",
+   "kind": "firenze_duomo",
    "at": [
-    43.77306,
-    11.25694
+    43.773123,
+    11.256974
    ],
    "footprint": "none",
    "params": {
-    "nave_h": 45,
-    "l": 153,
-    "w": 60,
-    "ang": -5,
-    "facade_towers": 0,
-    "crossing": "dome",
-    "dome_c": "#b5533c"
+    "ang": -1.0
    },
    "phases": [
     {
      "y": 1296,
-     "y1": 1380
+     "y1": 1380,
+     "groups": [
+      "nave",
+      "roof"
+     ]
+    },
+    {
+     "y": 1300,
+     "y1": 1380,
+     "groups": [
+      "facade_old"
+     ],
+     "d": 1871
+    },
+    {
+     "y": 1380,
+     "y1": 1418,
+     "groups": [
+      "tribune",
+      "drum"
+     ]
+    },
+    {
+     "y": 1871,
+     "y1": 1887,
+     "groups": [
+      "facade"
+     ]
     }
    ],
    "label": true,
@@ -2530,27 +2641,33 @@
     "S5"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Brunelleschi's Dome",
-   "kind": "church_dome",
+   "kind": "firenze_cupola",
    "at": [
-    43.77312,
-    11.25735
+    43.773123,
+    11.256974
    ],
    "footprint": "none",
    "params": {
-    "size": 55,
-    "base_h": 50,
-    "dome_c": "#b5533c",
-    "drum_r": 27,
-    "dome_hz": 45
+    "ang": -1.0
    },
    "phases": [
     {
      "y": 1420,
-     "y1": 1436
+     "y1": 1436,
+     "groups": [
+      "dome"
+     ]
+    },
+    {
+     "y": 1446,
+     "y1": 1471,
+     "groups": [
+      "lantern"
+     ]
     }
    ],
    "label": true,
@@ -2558,25 +2675,35 @@
     "S5"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Basilica of San Lorenzo",
-   "kind": "church",
+   "kind": "firenze_sanlorenzo",
    "at": [
-    43.77492,
-    11.25386
+    43.774811,
+    11.254585
    ],
    "footprint": "none",
    "params": {
-    "l": 80,
-    "w": 40,
-    "ang": -10
+    "ang": 166.0
    },
    "phases": [
     {
      "y": 1421,
-     "y1": 1461
+     "y1": 1461,
+     "groups": [
+      "nave",
+      "roof",
+      "transept"
+     ]
+    },
+    {
+     "y": 1604,
+     "y1": 1737,
+     "groups": [
+      "chapel"
+     ]
     }
    ],
    "label": true,
@@ -2584,7 +2711,7 @@
     "S45"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
    "name": "Ospedale degli Innocenti",
@@ -2597,7 +2724,8 @@
    "params": {
     "h": 14,
     "w": 50,
-    "l": 60
+    "l": 60,
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2623,7 +2751,8 @@
    "params": {
     "h": 24,
     "w": 38,
-    "l": 55
+    "l": 55,
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2649,7 +2778,8 @@
    "params": {
     "h": 28,
     "w": 40,
-    "l": 55
+    "l": 55,
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2676,7 +2806,8 @@
     "h": 30,
     "w": 60,
     "l": 200,
-    "c": "stone"
+    "c": "stone",
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2703,7 +2834,8 @@
     "h": 14,
     "w": 200,
     "l": 250,
-    "c": "brick"
+    "c": "brick",
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2729,7 +2861,8 @@
    "params": {
     "h": 22,
     "w": 45,
-    "l": 140
+    "l": 140,
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2755,7 +2888,8 @@
    "params": {
     "h": 12,
     "w": 90,
-    "l": 120
+    "l": 120,
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2781,7 +2915,8 @@
    "params": {
     "l": 28,
     "w": 20,
-    "h": 12
+    "h": 12,
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2858,7 +2993,11 @@
    "params": {
     "l": 150,
     "w": 60,
-    "h": 18
+    "h": 14,
+    "accent_c": "#a89478",
+    "c": "#bba98a",
+    "shed": false,
+    "roof_c": "#8d8880"
    },
    "phases": [
     {
@@ -2911,7 +3050,8 @@
    "params": {
     "w": 12,
     "h": 30,
-    "c": "stone"
+    "c": "stone",
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2937,7 +3077,8 @@
    "params": {
     "h": 22,
     "tower_r": 5,
-    "gap": 9
+    "gap": 9,
+    "roof_c": "#a87460"
    },
    "phases": [
     {
@@ -2963,7 +3104,8 @@
    "params": {
     "l": 50,
     "w": 24,
-    "ang": 0
+    "ang": 0,
+    "roof_c": "#a87460"
    },
    "phases": [
     {

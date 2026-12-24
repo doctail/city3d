@@ -20,3 +20,6 @@
 | Sinagoga (573k) | 0f957129651149dfa3b7e7612a830865 | sressler | CC BY | si (scan di un modellino); da decimare |
 - NON usare: 28cab827851a4cdd9cc20af998429bd9 (tag "googleearth": estratto da Google Earth). c4d456dd... e 382fa42b... (Duomo intero) di provenienza dubbia: non usare.
 - Duomo, campanile, cupola, Palazzo Vecchio: nessun modello pulito trovato; si costruiscono nel kit (profili). Accreditare gli autori CC BY in descrizione.
+
+## Monumenti (24/12/2026)
+- Costruiti nel kit (`kit/presets_firenze.py`, kind `firenze_*`), piante dalle impronte OSM; nessun modello Sketchfab usato. Dopo ogni modifica: `python -m kit.landmarks_kit build firenze data_firenze`.

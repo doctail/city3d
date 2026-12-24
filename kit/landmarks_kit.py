@@ -1723,6 +1723,8 @@ def castle(ctx):
     return B
 
 
+import kit.presets_firenze   # noqa: E402,F401  (preset 'firenze_*', opt-in)
+
 # ================================================================== anni, impronte, assemblaggio
 def _phases(lm):
     ph = lm.get('phases')
@@ -1892,7 +1894,7 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
     ctx.windows = bool(win)
     B = PRESETS[kind](ctx)
     parts = assign_years(B.parts, lm)
-    if kind.startswith('genova_'):
+    if kind.startswith(('genova_', 'firenze_')):
         for p in parts: p['gz'] = [_r2(F.cx), _r2(F.cy)]   # base rigida unica sul rilievo
     for p in parts: p['name'] = name
     parts = [dict(sorted(p.items())) for p in parts]
@@ -1997,4 +1999,5 @@ def main(argv=None):
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    from kit.landmarks_kit import main as _main   # stesso modulo dei preset esterni (kit/presets_firenze.py)
+    sys.exit(_main())
