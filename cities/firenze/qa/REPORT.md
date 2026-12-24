@@ -1,6 +1,6 @@
 # QA firenze
 
-Generato da `python -m kit.qa` il 2026-12-24 20:43. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-24 22:37. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -8,12 +8,12 @@ Generato da `python -m kit.qa` il 2026-12-24 20:43. Esito complessivo: **WARN**
 | b) DATA | PASS |
 | c) Densita' storica | PASS |
 | d) Corridoi vuoti | WARN |
-| e) Costo e schedule | WARN |
+| e) Costo e schedule | PASS |
 
 ## a) Story e fonti
 
 - **PASS** chiavi city
-- **PASS** 72 fonti
+- **PASS** 73 fonti
 - **PASS** date con fonte
 
 ## b) DATA
@@ -29,7 +29,7 @@ Generato da `python -m kit.qa` il 2026-12-24 20:43. Esito complessivo: **WARN**
 - **PASS** land.json
   - 13 voci
 - **PASS** landmarks.json
-  - 8392 voci
+  - 8745 voci
 - **PASS** dem.npz
 - **PASS** anni edifici (108790)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di -59 (compaiono all'inizio): 0, d<=y: 0, ring<3: 0
@@ -91,17 +91,17 @@ Generato da `python -m kit.qa` il 2026-12-24 20:43. Esito complessivo: **WARN**
 ## e) Costo e schedule
 
 - **PASS** costo dei cambi (6 s)
-  - oggetti citta' 2365, cambi in tutto il video 71143, max in un fotogramma 1643 (~20 s), costo dei soli cambi ~0.24 h (budget 1.0 h)
-- **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
-  - vuoto massimo 15.0 s (500-515 s); 1 oltre 15 s: 500-515
+  - oggetti citta' 2365, cambi in tutto il video 70627, max in un fotogramma 1643 (~20 s), costo dei soli cambi ~0.24 h (budget 1.0 h)
+- **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
+  - vuoto massimo 15.0 s (498-513 s)
 - **PASS** ritmo: anni/s per minuto
-  - 0:00  4.45 | 1:00 10.77 | 2:00  5.07 | 3:00  2.29 | 4:00  1.37 | 5:00  1.67 | 6:00  1.53 | 7:00  1.57 | 8:00  3.53 | 9:00  1.52 | 10:00  0.98
+  - 0:00  4.21 | 1:00 10.98 | 2:00  4.82 | 3:00  2.58 | 4:00  1.36 | 5:00  1.88 | 6:00  1.32 | 7:00  1.62 | 8:00  3.54 | 9:00  1.45 | 10:00  0.98
 - **PASS** 10 soste ben formate
 - **PASS** soste ordinate e non sovrapposte
 - **PASS** didascalie "Titolo (data)"
 - **PASS** soste e cartelli sugli anni della story (0,01)
 - **PASS** evento forte entro 45 s
-  - primo a 35.1 s
+  - primo a 34.2 s
 
 ## Immagini
 

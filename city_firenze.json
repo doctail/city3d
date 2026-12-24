@@ -292,7 +292,8 @@
    1.3,
    1.0
   ],
-  "park_lawn": "#66804a"
+  "park_lawn": "#66804a",
+  "water_glint": 0.5
  },
  "cover": {
   "cam": [
@@ -322,6 +323,20 @@
  "haze_far": [
   16000,
   34000
+ ],
+ "exposure_years": [
+  [
+   1200,
+   -3.35
+  ],
+  [
+   1500,
+   -3.0
+  ],
+  [
+   1960,
+   -2.8
+  ]
  ],
  "fields_style": "parcels",
  "parcel_scale": 0.006,

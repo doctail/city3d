@@ -739,7 +739,8 @@
     1.3,
     1.0
    ],
-   "park_lawn": "#66804a"
+   "park_lawn": "#66804a",
+   "water_glint": 0.5
   },
   "city_overrides": {
    "field_colors": [
@@ -757,6 +758,20 @@
    ],
    "sun_el": 32,
    "exposure": -3.35,
+   "exposure_years": [
+    [
+     1200,
+     -3.35
+    ],
+    [
+     1500,
+     -3.0
+    ],
+    [
+     1960,
+     -2.8
+    ]
+   ],
    "urban_buffer": 7.0,
    "urban_close": 22.0,
    "fields_style": "parcels",
@@ -1058,6 +1073,10 @@
   "S72": {
    "url": "https://it.wikipedia.org/wiki/Ponte_alle_Grazie",
    "title": "Wikipedia IT: Ponte alle Grazie"
+  },
+  "S80": {
+   "url": "https://www.vocabolariofiorentino.it/lemma/porta/2579",
+   "title": "Accademia della Crusca, Vocabolario del fiorentino contemporaneo, voce 'porta' (essere alle porte co' sassi)"
   }
  },
  "history": {
@@ -2139,7 +2158,7 @@
    "phases": [
     {
      "y": 40,
-     "y1": 100
+     "y1": 48
     }
    ],
    "label": true,
@@ -4159,6 +4178,82 @@
    ],
    "conf": "low",
    "note": "Position from OpenStreetMap; medieval weir, year estimated [not verified]."
+  },
+  {
+   "name": "Medieval bridge on the Arno",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.76856,
+     11.25346
+    ],
+    [
+     43.76746,
+     11.25282
+    ]
+   ],
+   "params": {
+    "form": "stone",
+    "spans": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "pier_w": 4.5,
+    "col": "#b9a27c",
+    "w": 9,
+    "zd": 8.0
+   },
+   "phases": [
+    {
+     "y": 90,
+     "y1": 100
+    }
+   ],
+   "label": false,
+   "src": [
+    "S8",
+    "S4"
+   ],
+   "conf": "low",
+   "note": "Forerunner of Ponte Vecchio (Roman, then medieval, swept away in 1333). Shape and arch count are a reconstruction [not verified].",
+   "demolished": 1334
+  },
+  {
+   "name": "Early basilica of San Lorenzo",
+   "kind": "church",
+   "at": [
+    43.774811,
+    11.254585
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 44,
+    "w": 20,
+    "ang": 166.0,
+    "nave_h": 13.0,
+    "tower_h": 0,
+    "facade_towers": 0,
+    "roof_c": "#a87460"
+   },
+   "phases": [
+    {
+     "y": 385,
+     "y1": 393
+    }
+   ],
+   "label": false,
+   "src": [
+    "S45"
+   ],
+   "conf": "low",
+   "note": "Consecrated in 393. Shape and size are a reconstruction [not verified].",
+   "demolished": [
+    1418,
+    1421
+   ]
   }
  ],
  "regia": {
@@ -4178,7 +4273,9 @@
      "S1"
     ],
     "conf": "low",
-    "weight": 5
+    "weight": 5,
+    "lm_y0": 44.0,
+    "lm_y1": 58.0
    },
    {
     "y0": 1130,
@@ -4292,11 +4389,13 @@
      "S31"
     ],
     "conf": "medium",
-    "weight": 6
+    "weight": 6,
+    "lm_y0": 1881.5,
+    "lm_y1": 1882.1
    },
    {
-    "y0": 1966.86,
-    "y1": 1967.4599999999998,
+    "y0": 1966.85,
+    "y1": 1966.865,
     "dur": 6,
     "caption": "The Arno in the streets (1966)",
     "target": "area:[43.7688,11.2625,450]",
@@ -4306,7 +4405,8 @@
      "S10"
     ],
     "conf": "medium",
-    "weight": "max"
+    "weight": "max",
+    "orbit_d": 900
    }
   ],
   "rmin": 0.5,
@@ -4390,7 +4490,15 @@
     "until_t": 240,
     "deg_s": 4.2,
     "ramp": 20
-   }
+   },
+   "card_zoom": true,
+   "lock_skip": [
+    "A theater under the palace",
+    "The Roman theater (AD 50)",
+    "Green and white on the hill",
+    "Ask a Florentine"
+   ],
+   "card_built": true
   },
   "gap_cap": 9.5
  },
@@ -4453,7 +4561,9 @@
     ],
     "conf": "medium",
     "target": "Roman theater",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 49.0,
+    "lm_y1": 50.0
    },
    {
     "y": 123,
@@ -4468,7 +4578,7 @@
      "S7"
     ],
     "conf": "medium",
-    "target": "area:[43.7685,11.2535,400]",
+    "target": "Medieval bridge on the Arno",
     "shot": "medium"
    },
    {
@@ -4478,14 +4588,17 @@
      "Legend says Minias, beheaded by the Romans, picked up his head,",
      "crossed the Arno and walked up the hill."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S68"
     ],
     "conf": "low",
     "kind": "legend",
-    "target": "area:[43.7690,11.2560,400]",
-    "shot": "medium"
+    "target": "area:[43.7640,11.2620,500]",
+    "shot": "medium",
+    "orbit_d": 1500,
+    "orbit_az": 150,
+    "orbit_el": 30
    },
    {
     "y": 393,
@@ -4500,8 +4613,10 @@
     ],
     "conf": "medium",
     "kind": "people",
-    "target": "Basilica of San Lorenzo",
-    "shot": "medium"
+    "target": "Early basilica of San Lorenzo",
+    "shot": "medium",
+    "lm_y0": 392.0,
+    "lm_y1": 393.5
    },
    {
     "y": 550,
@@ -4562,7 +4677,12 @@
     ],
     "conf": "medium",
     "target": "San Miniato al Monte",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1062.0,
+    "orbit_d": 750,
+    "orbit_az": 135,
+    "orbit_el": 24,
+    "lm_y1": 1101.0
    },
    {
     "y": 1078,
@@ -4593,7 +4713,7 @@
     ],
     "conf": "medium",
     "kind": "legend",
-    "target": "Florence Cathedral",
+    "target": "Baptistery of San Giovanni",
     "shot": "medium"
    },
    {
@@ -4607,7 +4727,7 @@
      "S8"
     ],
     "conf": "medium",
-    "target": "area:[43.7685,11.2535,400]",
+    "target": "Medieval bridge on the Arno",
     "shot": "medium"
    },
    {
@@ -4639,7 +4759,7 @@
     ],
     "conf": "medium",
     "kind": "saying",
-    "target": "Ponte Vecchio",
+    "target": "Medieval bridge on the Arno",
     "shot": "medium"
    },
    {
@@ -4688,7 +4808,9 @@
     ],
     "conf": "medium",
     "target": "Santa Maria Novella",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1312.0,
+    "lm_y1": 1361.0
    },
    {
     "y": 1284,
@@ -4717,7 +4839,9 @@
     ],
     "conf": "medium",
     "target": "Florence Cathedral",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1310.0,
+    "lm_y1": 1345.0
    },
    {
     "y": 1299,
@@ -4731,7 +4855,9 @@
     ],
     "conf": "medium",
     "target": "Palazzo Vecchio",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1313.0,
+    "lm_y1": 1315.0
    },
    {
     "y": 1302,
@@ -4843,7 +4969,9 @@
     "conf": "medium",
     "kind": "people",
     "target": "Florence Cathedral",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1420.0,
+    "lm_y1": 1436.0
    },
    {
     "y": 1434,
@@ -4858,7 +4986,7 @@
     ],
     "conf": "medium",
     "kind": "people",
-    "target": "Palazzo Medici Riccardi",
+    "target": "Palazzo Vecchio",
     "shot": "medium",
     "chapter": "The Medici"
    },
@@ -4869,14 +4997,15 @@
      "Amerigo Vespucci is born in Florence.",
      "A continent will carry his first name."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S55"
     ],
     "conf": "medium",
     "kind": "people",
-    "target": "Santa Maria Novella",
-    "shot": "medium"
+    "target": "area:[43.7722,11.2466,120]",
+    "shot": "medium",
+    "orbit_d": 500
    },
    {
     "y": 1458,
@@ -4892,7 +5021,9 @@
     "conf": "medium",
     "kind": "people",
     "target": "Palazzo Pitti",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1485.0,
+    "lm_y1": 1525.0
    },
    {
     "y": 1478,
@@ -4947,14 +5078,15 @@
      "Imperial guns outside, and Florence plays calcio in Piazza Santa Croce.",
      "It is still played every June."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S12"
     ],
     "conf": "medium",
     "kind": "sport",
     "target": "area:[43.76885,11.26148,200]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 500
    },
    {
     "y": 1534,
@@ -4968,7 +5100,11 @@
     ],
     "conf": "medium",
     "target": "Fortezza da Basso",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1537.05,
+    "lm_y1": 1537.1,
+    "orbit_d": 850,
+    "orbit_el": 42
    },
    {
     "y": 1550,
@@ -4984,7 +5120,11 @@
     "conf": "low",
     "kind": "saying",
     "target": "Loggia del Mercato Nuovo",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1551.0,
+    "lm_y1": 1551.1,
+    "orbit_d": 230,
+    "orbit_el": 62
    },
    {
     "y": 1557,
@@ -4992,15 +5132,16 @@
     "lines": [
      "A flood takes Santa Trinita. Ammannati gives it its famous flat arches."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S7",
      "S50"
     ],
     "conf": "medium",
-    "target": "area:[43.7685,11.2535,400]",
+    "target": "area:[43.76903,11.25033,100]",
     "shot": "medium",
-    "chapter": "The grand dukes"
+    "chapter": "The grand dukes",
+    "orbit_d": 550
    },
    {
     "y": 1559,
@@ -5040,14 +5181,15 @@
     "lines": [
      "Jews are forced into a walled quarter by the old market."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S56"
     ],
     "conf": "medium",
     "kind": "people",
     "target": "area:[43.7715,11.2548,300]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 550
    },
    {
     "y": 1581,
@@ -5093,7 +5235,11 @@
     "conf": "medium",
     "kind": "tradition",
     "target": "Loggia del Mercato Nuovo",
-    "shot": "medium"
+    "shot": "medium",
+    "lm_y0": 1551.0,
+    "lm_y1": 1551.1,
+    "orbit_d": 230,
+    "orbit_el": 62
    },
    {
     "y": 1642,
@@ -5118,14 +5264,15 @@
      "Country women come to town with paper lanterns, and city boys tease them.",
      "The Rificolona is still held every September 7."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S41"
     ],
     "conf": "medium",
     "kind": "tradition",
     "target": "area:[43.7762,11.2608,150]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 500
    },
    {
     "y": 1700,
@@ -5226,14 +5373,15 @@
      "Churches, tower houses, guild halls and the ghetto disappear.",
      "Today it is Piazza della Repubblica."
     ],
-    "hold_s": 4.0,
+    "hold_s": 5.5,
     "src": [
      "S9",
      "S56"
     ],
     "conf": "medium",
     "target": "area:[43.77139,11.25389,200]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 550
    },
    {
     "y": 1891,
@@ -5272,7 +5420,7 @@
      "Retreating German troops blow up every bridge but Ponte Vecchio.",
      "They wreck the old houses at both ends instead."
     ],
-    "hold_s": 4.0,
+    "hold_s": 5.5,
     "src": [
      "S4",
      "S7",
@@ -5282,7 +5430,8 @@
     "conf": "medium",
     "target": "area:[43.7685,11.2535,400]",
     "shot": "medium",
-    "chapter": "War, mud and today"
+    "chapter": "War, mud and today",
+    "orbit_d": 850
    },
    {
     "y": 1956,
@@ -5305,13 +5454,14 @@
     "lines": [
      "The Arno pours in. Cars float, oil stains the walls, books turn to pulp."
     ],
-    "hold_s": 4.0,
+    "hold_s": 5.5,
     "src": [
      "S10"
     ],
     "conf": "medium",
     "target": "area:[43.7688,11.2625,450]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 850
    },
    {
     "y": 1966.9,
@@ -5347,16 +5497,20 @@
     "y": 2025,
     "title": "Ask a Florentine",
     "lines": [
-     "\"Arno non cresce se Sieve non mesce\": the Arno only rises when its tributary joins in."
+     "\"Siamo alle porte co' sassi\": we are almost out of time.",
+     "The old story: latecomers threw stones at the city gates at closing."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
-     "S50"
+     "S80"
     ],
     "conf": "medium",
     "kind": "saying",
-    "target": "area:[43.7715,11.2550,1500]",
-    "shot": "wide"
+    "target": "area:[43.76619,11.26319,300]",
+    "shot": "wide",
+    "orbit_d": 800,
+    "orbit_el": 18,
+    "orbit_az": 120
    }
   ],
   "events": [],

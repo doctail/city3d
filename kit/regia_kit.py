@@ -792,7 +792,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             YL.sort(key=lambda p: p[0])
             b_, e_ = float(tg_.get('born', 9999)), float(tg_.get('built', 0))
             _ex = dict(s_.get('_c') or {}); _ex.update({k_: v_ for k_, v_ in s_.items() if k_ in ('lm_y0', 'lm_y1')})   # lm_y0/lm_y1 anche sui cartelli (Lione: fasi lunghe compresse nella sosta)
-            if 'lm_y0' in _ex or (y_start <= b_ and 0 < e_ - b_ <= 12.0):
+            if 'lm_y0' in _ex or (y_start <= b_ and 0 < e_ - b_ <= 12.0 and not (s_.get('_card') and OZ.get('card_built'))):   # card_built (opt-in): i cartelli mostrano lo stato dell'anno, senza rifare la crescita
                 LMY.append([round(ta, 2), round(tb, 2), tg_['name'], float(_ex.get('lm_y0', b_ - 0.05)), float(_ex.get('lm_y1', e_ + 0.05))])
         for t0, t1, s_ in SOSTA_T:   # cartelli (anno fermo per tutta la scheda): tengono l'anno esatto fino a 4 ms prima della fine (la rampa verso la sosta successiva non entra nella scheda)
             if not s_.get('_card') or s_.get('_creep') or t1 - t0 < 1.0: continue
@@ -1025,7 +1025,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         def lerp3(a, b, u): return tuple(a[i] + (b[i] - a[i]) * u for i in range(3))
         for t0, t1, s in SOSTA_T:
             tg = s.get('_tg')
-            if tg is None or (tg.get('kind') != 'landmark' and 'orbit_d' not in s) or t1 - t0 < ZIN + ZOUT + 1.0: continue   # orbit_d sulla sosta: zoom anche su aree/incendi
+            if tg is None or (tg.get('kind') != 'landmark' and 'orbit_d' not in s and not (OZ.get('card_zoom') and 'orbit_d' in (s.get('_c') or {}))) or t1 - t0 < ZIN + ZOUT + 1.0: continue   # orbit_d sulla sosta: zoom anche su aree/incendi
             mul, el = SHOT.get(s.get('shot', 'medium'), SHOT['medium'])
             _o = dict(s.get('_c') or {}); _o.update({k_: v_ for k_, v_ in s.items() if k_.startswith('orbit_')})   # opt-in per sosta/scheda: orbit_d (m), orbit_el (gradi), orbit_az (gradi, da dove guarda la camera)
             d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * dof(t0 + ZIN)); T3 = (tg['x'], tg['y'], (_gz(tg['x'], tg['y']) if _dem is not None else (D.zdem(tg['x'], tg['y']) if TZ else 0.0)) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
@@ -1095,6 +1095,10 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     # citta' sempre in campo (preset story_first o regia.city_lock): dove la camera guarderebbe il vuoto torna sul nucleo abitato
     if R.get('preset') == 'story_first' or R.get('city_lock'):
         from kit import view_gate as VG
+        skip_ = (R.get('orbit') or {}).get('lock_skip') or []   # opt-in (Firenze): cartelli/soste (per titolo) che il city_lock non sposta (soggetto piccolo ai margini)
+        if skip_:
+            W_ = [(c['t_in'], c['t_out'], c['title']) for c in sched.get('cards', [])] + [(x[0], x[1], x[4]) for x in sched['soste']]
+            sched['lock_skip'] = [[a_ - 5.0, b_ + 5.0] for a_, b_, n_ in W_ if n_ in skip_]
         P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
         if R.get('lm_recap'): sched['lm_recap'] = True   # opt-in: nel recap i monumenti rifanno gli anni con la citta' (build_render)

@@ -214,3 +214,7 @@ Generato da story.json. Fonti secondarie (Wikipedia EN/IT salvo dove indicato), 
 - Quote di ponti, muraglioni e mura: stime [non verificate]. Verrazzano 1968-1970: stima, fonti discordanti.
 - Seconda passata (24/12): Porta San Niccolo' modellata (torre del 1324, misure stimate); mura d'Oltrarno ricalcate su Via di Belvedere (OpenStreetMap); viale dei Colli alberato (1869).
 - Confronto dei ponti: schemi ricavati dalle fonti, non da foto (thumb.wikimedia.org non raggiungibile).
+
+## Scheda finale "Ask a Florentine" (24/12/2026)
+- Tolto "Arno non cresce se Sieve non mesce" (il proprietario, fiorentino, non lo conosce).
+- Ora: "Siamo alle porte co' sassi". S80: Accademia della Crusca, Vocabolario del fiorentino contemporaneo, voce "porta" https://www.vocabolariofiorentino.it/lemma/porta/2579 ; concordi Firenze Today https://www.firenzetoday.it/cronaca/significato-detto-porte-sassi.html e Feel Florence (Comune) https://www.feelflorence.it/en/experiences-itineraries/alle-porte-co-sassi-time-tight . Visti solo via ricerca web: le pagine non sono raggiungibili da qui. L'origine (sassi contro le porte chiuse) e' tradizione, e la scheda dice "old story".

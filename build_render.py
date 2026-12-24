@@ -1985,6 +1985,8 @@ for _fi, f in enumerate(_FRAMES):
     path = os.path.join(OUT, f'{f:0{NW}d}.{EXT}')
     if any(os.path.exists(q_) and os.path.getsize(q_) > 0 for q_ in (os.path.join(OUT, f'{f:0{NW}d}.jpg'), os.path.join(OUT, f'{f:0{NW}d}.png'))): continue
     t_ = time.time(); sc.frame_set(f); fv = _fv(f); y_ = YF[fv]
+    if CITY.get('exposure_years'):   # opt-in (Firenze) [[anno, esposizione]]: la citta' moderna, piu' fitta, non diventa scura
+        sc.view_settings.exposure = float(_np.interp(y_, *zip(*CITY['exposure_years']))) + float(ST.get('exp_' + LIGHT, 0.0))
     _l = lens_at(f)
     if _VIEWS:
         _v = _VIEWS[_fi]; path = os.path.join(OUT, f'{_v[0]}.{EXT}'); y_ = YF[fv] = float(_v[1]); co.location = _v[2:5]; tg.location = _v[5:8]; _l = float(_v[8]); DF[fv] = float(CITY.get('dur_min', 0.4))

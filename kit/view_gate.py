@@ -112,7 +112,7 @@ def lock(sched, P, thr=THR, step=0.5, rounds=3):
     smooth = lambda a: np.convolve(np.pad(a, R, mode='edge'), ker, 'valid')
     for it in range(rounds):
         cov = np.array([coverage(P, yr[i], pos[i], tgt[i], mm[i]) for i in range(n)])
-        skip = np.array([_recap(sched, t) for t in ts]); cov[skip] = 1.0
+        skip = np.array([_recap(sched, t) or any(a_ <= t <= b_ for a_, b_ in sched.get('lock_skip', [])) for t in ts]); cov[skip] = 1.0
         bad = cov < thr * 1.5
         if not (cov < thr).any(): break
         wide = np.array([bad[max(0, i - R):i + R + 1].any() for i in range(n)], float)
