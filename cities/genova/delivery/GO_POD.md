@@ -1,6 +1,6 @@
 # Genova: PRE-GO (24/12/2026). Il GO NON e' dato: non accendere il pod senza il GO scritto della chat.
 
-Commit di render DA FISSARE: sostituire `NUOVO_COMMIT` col commit in main che contiene la correzione acqua del 24/12. Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni, bpy 5.3.1. Pod A40, un processo.
+Commit di render DA FISSARE: sostituire `4be512f` col commit in main che contiene la correzione acqua del 24/12. Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni, bpy 5.3.1. Pod A40, un processo.
 
 ## Misure (24/12, in locale, da clone pulito = passi del pod)
 - Config nei file: `dem_exag` 2.2 (rilievo gia' in `data_genova_src/dem.npz.gz`, massimo 2.224 m), navi `cities/genova/traffic.json`, foschia `haze_k` 70000 / `haze_start` 2500, tetti ardesia/grigi con 2 rossi su 8. Sfondo lontano non usato (`city_genova.json` senza `far`): il pod non ha bisogno di JRC ne' degli scratchpad.
@@ -25,7 +25,7 @@ python3 -c "import ctypes,sys;r=ctypes.CDLL('libcuda.so.1').cuInit(0);print('cuI
 cd city3d
 pgrep -f "run.sh full" >/dev/null && { echo "ERRORE: un render e' gia' attivo"; exit 1; }
 ls out/full/*.jpg >/dev/null 2>&1 && { echo "ERRORE: out/full ha gia' fotogrammi: non li cancello, scrivi in chat"; exit 1; }
-git fetch -q origin && git checkout -q NUOVO_COMMIT && git diff --quiet NUOVO_COMMIT && git log -1 --oneline
+git fetch -q origin && git checkout -q 4be512f && git diff --quiet 4be512f && git log -1 --oneline
 rm -rf data_genova
 nohup env CITY=genova BPYV=5.3.1 NOCOVER=1 LIGHT=1 bash run.sh full > full.log 2>&1 &
 P=$!; sleep 5; pgrep -f "run.sh full" >/dev/null && echo lanciato || { echo "ERRORE: non partito"; tail -5 full.log; exit 1; }
@@ -53,8 +53,8 @@ done
 ```
 
 ## Banner da verificare (primi minuti)
-- `NUOVO_COMMIT Genova: fix forts, pale modern views and static shots`
-- `VERSIONE: NUOVO_COMMIT ... | schedule schedule_genova.json: 660 s, lens 35`
+- `4be512f Genova: fix forts, pale modern views and static shots`
+- `VERSIONE: 4be512f ... | schedule schedule_genova.json: 660 s, lens 35`
 - `fotogrammi 15840, notte dal fotogramma 0, nomi %05d`
 - `uso: OPTIX`
 Altrimenti fermare (`pkill -f go_genova.sh; pkill -f "run.sh full"; pkill -f build_render`) e mandare la riga in chat.
