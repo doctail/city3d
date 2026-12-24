@@ -1,6 +1,6 @@
 # Genova: PRE-GO (24/12/2026). Il GO NON e' dato: non accendere il pod senza il GO scritto della chat.
 
-Commit di render DA FISSARE: sostituire `4be512f` col commit in main che contiene la correzione acqua del 24/12. Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni, bpy 5.3.1. Pod A40, un processo.
+Commit di render `4be512f` (in main, con la correzione acqua). Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni, bpy 5.3.1. Pod A40, un processo.
 
 ## Misure (24/12, in locale, da clone pulito = passi del pod)
 - Config nei file: `dem_exag` 2.2 (rilievo gia' in `data_genova_src/dem.npz.gz`, massimo 2.224 m), navi `cities/genova/traffic.json`, foschia `haze_k` 70000 / `haze_start` 2500, tetti ardesia/grigi con 2 rossi su 8. Sfondo lontano non usato (`city_genova.json` senza `far`): il pod non ha bisogno di JRC ne' degli scratchpad.
@@ -53,7 +53,7 @@ done
 ```
 
 ## Banner da verificare (primi minuti)
-- `4be512f Genova: fix forts, pale modern views and static shots`
+- `4be512f Genova: no buildings on water`
 - `VERSIONE: 4be512f ... | schedule schedule_genova.json: 660 s, lens 35`
 - `fotogrammi 15840, notte dal fotogramma 0, nomi %05d`
 - `uso: OPTIX`
