@@ -41,7 +41,7 @@ Che cosa abbiamo sbagliato di Venezia? Le età degli edifici sono stime e la lin
 
 ## Fonti e licenze
 - Buildings, water, streets: © OpenStreetMap contributors (ODbL), via Overture Maps Foundation.
-- Terrain: Copernicus GLO-30 DEM (ESA / European Commission).
+- Terrain: flat (lagoon level), no elevation model.
 - Wikipedia IT, Storia di Venezia: https://it.wikipedia.org/wiki/Storia_di_Venezia
 - Wikipedia EN, Doge's Palace: https://en.wikipedia.org/wiki/Doge%27s_Palace
 - Wikipedia EN, St Mark's Basilica: https://en.wikipedia.org/wiki/St_Mark%27s_Basilica

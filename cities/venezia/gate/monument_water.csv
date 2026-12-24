@@ -1,0 +1,673 @@
+landmark,year,fp_m2,water_m2,pct,status
+St Mark's Basilica,1074.57,194,0,0.0,PASS
+St Mark's Basilica,1076.54,240,0,0.0,PASS
+St Mark's Basilica,1078.82,534,0,0.0,PASS
+St Mark's Basilica,1080.4,2309,0,0.0,PASS
+St Mark's Basilica,1081.98,2524,0,0.0,PASS
+St Mark's Basilica,1083.37,4608,0,0.0,PASS
+St Mark's Basilica,1084.13,4608,0,0.0,PASS
+St Mark's Basilica,1084.89,4781,0,0.0,PASS
+St Mark's Basilica,1086.72,4781,0,0.0,PASS
+St Mark's Basilica,1089.89,4781,0,0.0,PASS
+St Mark's Basilica,1091.47,4781,0,0.0,PASS
+St Mark's Basilica,1093.05,4781,0,0.0,PASS
+St Mark's Basilica,1094.0,5583,0,0.0,PASS
+St Mark's Basilica,1100.0,5583,0,0.0,PASS
+St Mark's Basilica,1150.0,5583,0,0.0,PASS
+St Mark's Basilica,1200.0,5583,0,0.0,PASS
+St Mark's Basilica,1250.0,5583,0,0.0,PASS
+St Mark's Basilica,1300.0,5583,0,0.0,PASS
+St Mark's Basilica,1350.0,5583,0,0.0,PASS
+St Mark's Basilica,1400.0,5583,0,0.0,PASS
+St Mark's Basilica,1450.0,5583,0,0.0,PASS
+St Mark's Basilica,1500.0,5583,0,0.0,PASS
+St Mark's Basilica,1550.0,5583,0,0.0,PASS
+St Mark's Basilica,1600.0,5583,0,0.0,PASS
+St Mark's Basilica,1650.0,5583,0,0.0,PASS
+St Mark's Basilica,1700.0,5583,0,0.0,PASS
+St Mark's Basilica,1750.0,5583,0,0.0,PASS
+St Mark's Basilica,1800.0,5583,0,0.0,PASS
+St Mark's Basilica,1850.0,5583,0,0.0,PASS
+St Mark's Basilica,1880.0,5583,0,0.0,PASS
+St Mark's Basilica,1880.01,5583,0,0.0,PASS
+St Mark's Basilica,1890.0,5583,0,0.0,PASS
+St Mark's Basilica,1890.01,5583,0,0.0,PASS
+St Mark's Basilica,1900.0,5583,0,0.0,PASS
+St Mark's Basilica,1900.01,5583,0,0.0,PASS
+St Mark's Basilica,1910.0,5583,0,0.0,PASS
+St Mark's Basilica,1910.01,5583,0,0.0,PASS
+St Mark's Basilica,1920.0,5583,0,0.0,PASS
+St Mark's Basilica,1920.01,5583,0,0.0,PASS
+St Mark's Basilica,1925.0,5583,0,0.0,PASS
+St Mark's Basilica,1925.01,5583,0,0.0,PASS
+St Mark's Basilica,1930.0,5583,0,0.0,PASS
+St Mark's Basilica,1930.01,5583,0,0.0,PASS
+St Mark's Basilica,1940.0,5583,0,0.0,PASS
+St Mark's Basilica,1940.01,5583,0,0.0,PASS
+St Mark's Basilica,1950.0,5583,0,0.0,PASS
+St Mark's Basilica,1950.01,5583,0,0.0,PASS
+St Mark's Basilica,1960.0,5583,0,0.0,PASS
+St Mark's Basilica,1960.01,5583,0,0.0,PASS
+St Mark's Basilica,1962.0,5583,0,0.0,PASS
+St Mark's Basilica,1962.01,5583,0,0.0,PASS
+St Mark's Basilica,1970.0,5583,0,0.0,PASS
+St Mark's Basilica,1970.01,5583,0,0.0,PASS
+St Mark's Basilica,1980.0,5583,0,0.0,PASS
+St Mark's Basilica,1980.01,5583,0,0.0,PASS
+St Mark's Basilica,1990.0,5583,0,0.0,PASS
+St Mark's Basilica,1990.01,5583,0,0.0,PASS
+St Mark's Basilica,2000.0,5583,0,0.0,PASS
+St Mark's Basilica,2000.01,5583,0,0.0,PASS
+St Mark's Basilica,2026.0,5583,0,0.0,PASS
+St Mark's Campanile,912.05,396,0,0.0,PASS
+St Mark's Campanile,912.11,396,0,0.0,PASS
+St Mark's Campanile,912.17,396,0,0.0,PASS
+St Mark's Campanile,912.24,396,0,0.0,PASS
+St Mark's Campanile,912.3,396,0,0.0,PASS
+St Mark's Campanile,912.36,396,0,0.0,PASS
+St Mark's Campanile,912.42,396,0,0.0,PASS
+St Mark's Campanile,912.48,396,0,0.0,PASS
+St Mark's Campanile,912.53,396,0,0.0,PASS
+St Mark's Campanile,912.55,396,0,0.0,PASS
+St Mark's Campanile,912.63,396,0,0.0,PASS
+St Mark's Campanile,912.65,396,0,0.0,PASS
+St Mark's Campanile,912.74,396,0,0.0,PASS
+St Mark's Campanile,912.75,396,0,0.0,PASS
+St Mark's Campanile,912.77,396,0,0.0,PASS
+St Mark's Campanile,912.78,396,0,0.0,PASS
+St Mark's Campanile,912.8,396,0,0.0,PASS
+St Mark's Campanile,912.81,396,0,0.0,PASS
+St Mark's Campanile,912.83,396,0,0.0,PASS
+St Mark's Campanile,912.84,396,0,0.0,PASS
+St Mark's Campanile,912.86,396,0,0.0,PASS
+St Mark's Campanile,912.87,396,0,0.0,PASS
+St Mark's Campanile,912.89,396,0,0.0,PASS
+St Mark's Campanile,912.9,396,0,0.0,PASS
+St Mark's Campanile,912.92,396,0,0.0,PASS
+St Mark's Campanile,912.93,396,0,0.0,PASS
+St Mark's Campanile,912.95,396,0,0.0,PASS
+St Mark's Campanile,912.96,396,0,0.0,PASS
+St Mark's Campanile,912.98,396,0,0.0,PASS
+St Mark's Campanile,912.98,396,0,0.0,PASS
+St Mark's Campanile,912.99,396,0,0.0,PASS
+St Mark's Campanile,913.0,396,0,0.0,PASS
+St Mark's Campanile,950.0,396,0,0.0,PASS
+St Mark's Campanile,1000.0,396,0,0.0,PASS
+St Mark's Campanile,1050.0,396,0,0.0,PASS
+St Mark's Campanile,1100.0,396,0,0.0,PASS
+St Mark's Campanile,1150.0,396,0,0.0,PASS
+St Mark's Campanile,1200.0,396,0,0.0,PASS
+St Mark's Campanile,1250.0,396,0,0.0,PASS
+St Mark's Campanile,1300.0,396,0,0.0,PASS
+St Mark's Campanile,1350.0,396,0,0.0,PASS
+St Mark's Campanile,1400.0,396,0,0.0,PASS
+St Mark's Campanile,1450.0,396,0,0.0,PASS
+St Mark's Campanile,1500.0,396,0,0.0,PASS
+St Mark's Campanile,1550.0,396,0,0.0,PASS
+St Mark's Campanile,1600.0,396,0,0.0,PASS
+St Mark's Campanile,1650.0,396,0,0.0,PASS
+St Mark's Campanile,1700.0,396,0,0.0,PASS
+St Mark's Campanile,1750.0,396,0,0.0,PASS
+St Mark's Campanile,1800.0,396,0,0.0,PASS
+St Mark's Campanile,1850.0,396,0,0.0,PASS
+St Mark's Campanile,1880.0,396,0,0.0,PASS
+St Mark's Campanile,1880.01,396,0,0.0,PASS
+St Mark's Campanile,1890.0,396,0,0.0,PASS
+St Mark's Campanile,1890.01,396,0,0.0,PASS
+St Mark's Campanile,1900.0,396,0,0.0,PASS
+St Mark's Campanile,1900.01,396,0,0.0,PASS
+St Mark's Campanile,1902.52,396,0,0.0,PASS
+St Mark's Campanile,1902.52,396,0,0.0,PASS
+St Mark's Campanile,1902.52,396,0,0.0,PASS
+St Mark's Campanile,1902.52,396,0,0.0,PASS
+St Mark's Campanile,1902.52,396,0,0.0,PASS
+St Mark's Campanile,1902.53,396,0,0.0,PASS
+St Mark's Campanile,1902.53,396,0,0.0,PASS
+St Mark's Campanile,1902.53,396,0,0.0,PASS
+St Mark's Campanile,1902.53,396,0,0.0,PASS
+St Mark's Campanile,1902.53,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1903.76,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1904.31,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1904.86,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1905.42,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1905.97,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1906.52,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1907.08,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1907.63,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1908.09,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1908.23,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1908.96,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.15,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1909.93,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.07,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.2,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.34,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.47,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.61,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.74,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1910.87,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.14,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.27,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.41,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.54,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.67,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.81,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1911.94,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1912.08,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1912.12,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1912.21,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1912.3,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1920.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1920.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1925.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1925.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1930.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1930.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1940.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1940.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1950.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1950.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1960.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1960.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1962.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1962.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1970.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1970.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1980.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1980.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1990.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,1990.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,2000.0,396,0,0.0,PASS
+St Mark's Campanile rebuilt,2000.01,396,0,0.0,PASS
+St Mark's Campanile rebuilt,2026.0,396,0,0.0,PASS
+Doge's Palace,1356.41,629,0,0.0,PASS
+Doge's Palace,1360.52,705,0,0.0,PASS
+Doge's Palace,1372.87,705,0,0.0,PASS
+Doge's Palace,1376.98,4880,0,0.0,PASS
+Doge's Palace,1378.15,4880,0,0.0,PASS
+Doge's Palace,1400.0,4880,0,0.0,PASS
+Doge's Palace,1404.9,4880,0,0.0,PASS
+Doge's Palace,1415.18,4880,0,0.0,PASS
+Doge's Palace,1416.95,4880,0,0.0,PASS
+Doge's Palace,1421.43,4884,0,0.0,PASS
+Doge's Palace,1424.0,4884,0,0.0,PASS
+Doge's Palace,1450.0,4884,0,0.0,PASS
+Doge's Palace,1500.0,4884,0,0.0,PASS
+Doge's Palace,1550.0,4884,0,0.0,PASS
+Doge's Palace,1600.0,4884,0,0.0,PASS
+Doge's Palace,1650.0,4884,0,0.0,PASS
+Doge's Palace,1700.0,4884,0,0.0,PASS
+Doge's Palace,1750.0,4884,0,0.0,PASS
+Doge's Palace,1800.0,4884,0,0.0,PASS
+Doge's Palace,1850.0,4884,0,0.0,PASS
+Doge's Palace,1880.0,4884,0,0.0,PASS
+Doge's Palace,1880.01,4884,0,0.0,PASS
+Doge's Palace,1890.0,4884,0,0.0,PASS
+Doge's Palace,1890.01,4884,0,0.0,PASS
+Doge's Palace,1900.0,4884,0,0.0,PASS
+Doge's Palace,1900.01,4884,0,0.0,PASS
+Doge's Palace,1910.0,4884,0,0.0,PASS
+Doge's Palace,1910.01,4884,0,0.0,PASS
+Doge's Palace,1920.0,4884,0,0.0,PASS
+Doge's Palace,1920.01,4884,0,0.0,PASS
+Doge's Palace,1925.0,4884,0,0.0,PASS
+Doge's Palace,1925.01,4884,0,0.0,PASS
+Doge's Palace,1930.0,4884,0,0.0,PASS
+Doge's Palace,1930.01,4884,0,0.0,PASS
+Doge's Palace,1940.0,4884,0,0.0,PASS
+Doge's Palace,1940.01,4884,0,0.0,PASS
+Doge's Palace,1950.0,4884,0,0.0,PASS
+Doge's Palace,1950.01,4884,0,0.0,PASS
+Doge's Palace,1960.0,4884,0,0.0,PASS
+Doge's Palace,1960.01,4884,0,0.0,PASS
+Doge's Palace,1962.0,4884,0,0.0,PASS
+Doge's Palace,1962.01,4884,0,0.0,PASS
+Doge's Palace,1970.0,4884,0,0.0,PASS
+Doge's Palace,1970.01,4884,0,0.0,PASS
+Doge's Palace,1980.0,4884,0,0.0,PASS
+Doge's Palace,1980.01,4884,0,0.0,PASS
+Doge's Palace,1990.0,4884,0,0.0,PASS
+Doge's Palace,1990.01,4884,0,0.0,PASS
+Doge's Palace,2000.0,4884,0,0.0,PASS
+Doge's Palace,2000.01,4884,0,0.0,PASS
+Doge's Palace,2026.0,4884,0,0.0,PASS
+Arsenal Gate,1457.0,753,4,0.5,PASS
+Arsenal Gate,1457.5,753,4,0.5,PASS
+Arsenal Gate,1458.0,918,4,0.4,PASS
+Arsenal Gate,1458.33,918,4,0.4,PASS
+Arsenal Gate,1458.5,919,4,0.4,PASS
+Arsenal Gate,1458.67,950,4,0.4,PASS
+Arsenal Gate,1458.73,950,4,0.4,PASS
+Arsenal Gate,1458.83,954,4,0.4,PASS
+Arsenal Gate,1459.5,954,4,0.4,PASS
+Arsenal Gate,1459.6,965,4,0.4,PASS
+Arsenal Gate,1460.0,965,4,0.4,PASS
+Arsenal Gate,1500.0,965,4,0.4,PASS
+Arsenal Gate,1550.0,965,4,0.4,PASS
+Arsenal Gate,1600.0,965,4,0.4,PASS
+Arsenal Gate,1650.0,965,4,0.4,PASS
+Arsenal Gate,1700.0,965,4,0.4,PASS
+Arsenal Gate,1750.0,965,4,0.4,PASS
+Arsenal Gate,1800.0,965,4,0.4,PASS
+Arsenal Gate,1850.0,965,4,0.4,PASS
+Arsenal Gate,1880.0,965,4,0.4,PASS
+Arsenal Gate,1880.01,965,4,0.4,PASS
+Arsenal Gate,1890.0,965,4,0.4,PASS
+Arsenal Gate,1890.01,965,4,0.4,PASS
+Arsenal Gate,1900.0,965,4,0.4,PASS
+Arsenal Gate,1900.01,965,4,0.4,PASS
+Arsenal Gate,1910.0,965,4,0.4,PASS
+Arsenal Gate,1910.01,965,4,0.4,PASS
+Arsenal Gate,1920.0,965,4,0.4,PASS
+Arsenal Gate,1920.01,965,4,0.4,PASS
+Arsenal Gate,1925.0,965,4,0.4,PASS
+Arsenal Gate,1925.01,965,4,0.4,PASS
+Arsenal Gate,1930.0,965,4,0.4,PASS
+Arsenal Gate,1930.01,965,4,0.4,PASS
+Arsenal Gate,1940.0,965,4,0.4,PASS
+Arsenal Gate,1940.01,965,4,0.4,PASS
+Arsenal Gate,1950.0,965,4,0.4,PASS
+Arsenal Gate,1950.01,965,4,0.4,PASS
+Arsenal Gate,1960.0,965,4,0.4,PASS
+Arsenal Gate,1960.01,965,4,0.4,PASS
+Arsenal Gate,1962.0,965,4,0.4,PASS
+Arsenal Gate,1962.01,965,4,0.4,PASS
+Arsenal Gate,1970.0,965,4,0.4,PASS
+Arsenal Gate,1970.01,965,4,0.4,PASS
+Arsenal Gate,1980.0,965,4,0.4,PASS
+Arsenal Gate,1980.01,965,4,0.4,PASS
+Arsenal Gate,1990.0,965,4,0.4,PASS
+Arsenal Gate,1990.01,965,4,0.4,PASS
+Arsenal Gate,2000.0,965,4,0.4,PASS
+Arsenal Gate,2000.01,965,4,0.4,PASS
+Arsenal Gate,2026.0,965,4,0.4,PASS
+Frari Basilica,1340.0,4880,0,0.0,PASS
+Frari Basilica,1348.89,4934,0,0.0,PASS
+Frari Basilica,1350.0,4934,0,0.0,PASS
+Frari Basilica,1353.33,4934,0,0.0,PASS
+Frari Basilica,1355.56,4936,0,0.0,PASS
+Frari Basilica,1357.78,4936,0,0.0,PASS
+Frari Basilica,1358.89,4936,0,0.0,PASS
+Frari Basilica,1362.22,4936,0,0.0,PASS
+Frari Basilica,1364.44,4936,0,0.0,PASS
+Frari Basilica,1366.67,4949,0,0.0,PASS
+Frari Basilica,1368.89,5031,0,0.0,PASS
+Frari Basilica,1370.0,5031,0,0.0,PASS
+Frari Basilica,1373.33,5031,0,0.0,PASS
+Frari Basilica,1375.56,5037,0,0.0,PASS
+Frari Basilica,1400.0,5037,0,0.0,PASS
+Frari Basilica,1406.67,5050,0,0.0,PASS
+Frari Basilica,1411.11,5050,0,0.0,PASS
+Frari Basilica,1413.33,5051,0,0.0,PASS
+Frari Basilica,1417.78,5134,0,0.0,PASS
+Frari Basilica,1426.67,5134,0,0.0,PASS
+Frari Basilica,1436.67,5145,0,0.0,PASS
+Frari Basilica,1440.0,5147,0,0.0,PASS
+Frari Basilica,1450.0,5147,0,0.0,PASS
+Frari Basilica,1500.0,5147,0,0.0,PASS
+Frari Basilica,1550.0,5147,0,0.0,PASS
+Frari Basilica,1600.0,5147,0,0.0,PASS
+Frari Basilica,1650.0,5147,0,0.0,PASS
+Frari Basilica,1700.0,5147,0,0.0,PASS
+Frari Basilica,1750.0,5147,0,0.0,PASS
+Frari Basilica,1800.0,5147,0,0.0,PASS
+Frari Basilica,1850.0,5147,0,0.0,PASS
+Frari Basilica,1880.0,5147,0,0.0,PASS
+Frari Basilica,1880.01,5147,0,0.0,PASS
+Frari Basilica,1890.0,5147,0,0.0,PASS
+Frari Basilica,1890.01,5147,0,0.0,PASS
+Frari Basilica,1900.0,5147,0,0.0,PASS
+Frari Basilica,1900.01,5147,0,0.0,PASS
+Frari Basilica,1910.0,5147,0,0.0,PASS
+Frari Basilica,1910.01,5147,0,0.0,PASS
+Frari Basilica,1920.0,5147,0,0.0,PASS
+Frari Basilica,1920.01,5147,0,0.0,PASS
+Frari Basilica,1925.0,5147,0,0.0,PASS
+Frari Basilica,1925.01,5147,0,0.0,PASS
+Frari Basilica,1930.0,5147,0,0.0,PASS
+Frari Basilica,1930.01,5147,0,0.0,PASS
+Frari Basilica,1940.0,5147,0,0.0,PASS
+Frari Basilica,1940.01,5147,0,0.0,PASS
+Frari Basilica,1950.0,5147,0,0.0,PASS
+Frari Basilica,1950.01,5147,0,0.0,PASS
+Frari Basilica,1960.0,5147,0,0.0,PASS
+Frari Basilica,1960.01,5147,0,0.0,PASS
+Frari Basilica,1962.0,5147,0,0.0,PASS
+Frari Basilica,1962.01,5147,0,0.0,PASS
+Frari Basilica,1970.0,5147,0,0.0,PASS
+Frari Basilica,1970.01,5147,0,0.0,PASS
+Frari Basilica,1980.0,5147,0,0.0,PASS
+Frari Basilica,1980.01,5147,0,0.0,PASS
+Frari Basilica,1990.0,5147,0,0.0,PASS
+Frari Basilica,1990.01,5147,0,0.0,PASS
+Frari Basilica,2000.0,5147,0,0.0,PASS
+Frari Basilica,2000.01,5147,0,0.0,PASS
+Frari Basilica,2026.0,5147,0,0.0,PASS
+Santi Giovanni e Paolo,1333.0,5260,0,0.0,PASS
+Santi Giovanni e Paolo,1341.62,5312,0,0.0,PASS
+Santi Giovanni e Paolo,1345.93,5312,0,0.0,PASS
+Santi Giovanni e Paolo,1348.09,5327,0,0.0,PASS
+Santi Giovanni e Paolo,1350.0,5327,0,0.0,PASS
+Santi Giovanni e Paolo,1350.24,5327,0,0.0,PASS
+Santi Giovanni e Paolo,1351.32,5327,0,0.0,PASS
+Santi Giovanni e Paolo,1354.56,5327,0,0.0,PASS
+Santi Giovanni e Paolo,1356.71,5327,0,0.0,PASS
+Santi Giovanni e Paolo,1358.87,5334,0,0.0,PASS
+Santi Giovanni e Paolo,1361.02,5384,0,0.0,PASS
+Santi Giovanni e Paolo,1362.1,5384,0,0.0,PASS
+Santi Giovanni e Paolo,1365.33,5384,0,0.0,PASS
+Santi Giovanni e Paolo,1367.49,5386,0,0.0,PASS
+Santi Giovanni e Paolo,1397.67,5393,0,0.0,PASS
+Santi Giovanni e Paolo,1400.0,5393,0,0.0,PASS
+Santi Giovanni e Paolo,1401.98,5393,0,0.0,PASS
+Santi Giovanni e Paolo,1404.13,5393,0,0.0,PASS
+Santi Giovanni e Paolo,1408.44,5497,0,0.0,PASS
+Santi Giovanni e Paolo,1417.07,5497,0,0.0,PASS
+Santi Giovanni e Paolo,1426.77,5513,0,0.0,PASS
+Santi Giovanni e Paolo,1430.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1450.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1500.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1550.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1600.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1650.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1700.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1750.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1800.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1850.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1880.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1880.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1890.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1890.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1900.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1900.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1910.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1910.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1920.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1920.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1925.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1925.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1930.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1930.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1940.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1940.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1950.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1950.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1960.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1960.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1962.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1962.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1970.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1970.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1980.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1980.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1990.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,1990.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,2000.0,5517,0,0.0,PASS
+Santi Giovanni e Paolo,2000.01,5517,0,0.0,PASS
+Santi Giovanni e Paolo,2026.0,5517,0,0.0,PASS
+Redentore,1577.3,2417,0,0.0,PASS
+Redentore,1579.7,2417,0,0.0,PASS
+Redentore,1580.5,2417,0,0.0,PASS
+Redentore,1581.3,2417,0,0.0,PASS
+Redentore,1582.09,2417,0,0.0,PASS
+Redentore,1583.69,2417,0,0.0,PASS
+Redentore,1584.01,2417,0,0.0,PASS
+Redentore,1586.09,2417,0,0.0,PASS
+Redentore,1586.41,2417,0,0.0,PASS
+Redentore,1586.89,2417,0,0.0,PASS
+Redentore,1590.72,2417,0,0.0,PASS
+Redentore,1592.0,2417,0,0.0,PASS
+Redentore,1600.0,2417,0,0.0,PASS
+Redentore,1650.0,2417,0,0.0,PASS
+Redentore,1700.0,2417,0,0.0,PASS
+Redentore,1750.0,2417,0,0.0,PASS
+Redentore,1800.0,2417,0,0.0,PASS
+Redentore,1850.0,2417,0,0.0,PASS
+Redentore,1880.0,2417,0,0.0,PASS
+Redentore,1880.01,2417,0,0.0,PASS
+Redentore,1890.0,2417,0,0.0,PASS
+Redentore,1890.01,2417,0,0.0,PASS
+Redentore,1900.0,2417,0,0.0,PASS
+Redentore,1900.01,2417,0,0.0,PASS
+Redentore,1910.0,2417,0,0.0,PASS
+Redentore,1910.01,2417,0,0.0,PASS
+Redentore,1920.0,2417,0,0.0,PASS
+Redentore,1920.01,2417,0,0.0,PASS
+Redentore,1925.0,2417,0,0.0,PASS
+Redentore,1925.01,2417,0,0.0,PASS
+Redentore,1930.0,2417,0,0.0,PASS
+Redentore,1930.01,2417,0,0.0,PASS
+Redentore,1940.0,2417,0,0.0,PASS
+Redentore,1940.01,2417,0,0.0,PASS
+Redentore,1950.0,2417,0,0.0,PASS
+Redentore,1950.01,2417,0,0.0,PASS
+Redentore,1960.0,2417,0,0.0,PASS
+Redentore,1960.01,2417,0,0.0,PASS
+Redentore,1962.0,2417,0,0.0,PASS
+Redentore,1962.01,2417,0,0.0,PASS
+Redentore,1970.0,2417,0,0.0,PASS
+Redentore,1970.01,2417,0,0.0,PASS
+Redentore,1980.0,2417,0,0.0,PASS
+Redentore,1980.01,2417,0,0.0,PASS
+Redentore,1990.0,2417,0,0.0,PASS
+Redentore,1990.01,2417,0,0.0,PASS
+Redentore,2000.0,2417,0,0.0,PASS
+Redentore,2000.01,2417,0,0.0,PASS
+Redentore,2026.0,2417,0,0.0,PASS
+San Giorgio Maggiore,1566.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1573.17,4247,0,0.0,PASS
+San Giorgio Maggiore,1575.57,4247,0,0.0,PASS
+San Giorgio Maggiore,1577.96,4247,0,0.0,PASS
+San Giorgio Maggiore,1580.35,4247,0,0.0,PASS
+San Giorgio Maggiore,1585.13,4247,0,0.0,PASS
+San Giorgio Maggiore,1586.09,4247,0,0.0,PASS
+San Giorgio Maggiore,1592.3,4247,0,0.0,PASS
+San Giorgio Maggiore,1593.26,4247,0,0.0,PASS
+San Giorgio Maggiore,1594.7,4247,0,0.0,PASS
+San Giorgio Maggiore,1600.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1606.17,4247,0,0.0,PASS
+San Giorgio Maggiore,1610.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1650.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1700.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1750.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1800.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1850.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1880.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1880.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1890.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1890.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1900.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1900.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1910.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1910.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1920.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1920.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1925.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1925.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1930.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1930.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1940.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1940.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1950.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1950.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1960.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1960.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1962.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1962.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1970.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1970.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1980.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1980.01,4247,0,0.0,PASS
+San Giorgio Maggiore,1990.0,4247,0,0.0,PASS
+San Giorgio Maggiore,1990.01,4247,0,0.0,PASS
+San Giorgio Maggiore,2000.0,4247,0,0.0,PASS
+San Giorgio Maggiore,2000.01,4247,0,0.0,PASS
+San Giorgio Maggiore,2026.0,4247,0,0.0,PASS
+Santa Maria della Salute,1634.06,1936,0,0.0,PASS
+Santa Maria della Salute,1646.31,1998,0,0.0,PASS
+Santa Maria della Salute,1648.35,2005,0,0.0,PASS
+Santa Maria della Salute,1649.71,2022,0,0.0,PASS
+Santa Maria della Salute,1650.0,2022,0,0.0,PASS
+Santa Maria della Salute,1651.41,2146,0,0.0,PASS
+Santa Maria della Salute,1653.96,2239,0,0.0,PASS
+Santa Maria della Salute,1655.15,2239,0,0.0,PASS
+Santa Maria della Salute,1656.51,2761,0,0.0,PASS
+Santa Maria della Salute,1657.05,2761,0,0.0,PASS
+Santa Maria della Salute,1659.06,2761,0,0.0,PASS
+Santa Maria della Salute,1661.61,2761,0,0.0,PASS
+Santa Maria della Salute,1661.95,2772,0,0.0,PASS
+Santa Maria della Salute,1664.13,2791,0,0.0,PASS
+Santa Maria della Salute,1664.16,2791,0,0.0,PASS
+Santa Maria della Salute,1664.67,2791,0,0.0,PASS
+Santa Maria della Salute,1669.27,2791,0,0.0,PASS
+Santa Maria della Salute,1674.37,2791,0,0.0,PASS
+Santa Maria della Salute,1674.88,2791,0,0.0,PASS
+Santa Maria della Salute,1676.92,2866,0,0.0,PASS
+Santa Maria della Salute,1679.47,2866,0,0.0,PASS
+Santa Maria della Salute,1681.0,2870,0,0.0,PASS
+Santa Maria della Salute,1700.0,2870,0,0.0,PASS
+Santa Maria della Salute,1750.0,2870,0,0.0,PASS
+Santa Maria della Salute,1800.0,2870,0,0.0,PASS
+Santa Maria della Salute,1850.0,2870,0,0.0,PASS
+Santa Maria della Salute,1880.0,2870,0,0.0,PASS
+Santa Maria della Salute,1880.01,2870,0,0.0,PASS
+Santa Maria della Salute,1890.0,2870,0,0.0,PASS
+Santa Maria della Salute,1890.01,2870,0,0.0,PASS
+Santa Maria della Salute,1900.0,2870,0,0.0,PASS
+Santa Maria della Salute,1900.01,2870,0,0.0,PASS
+Santa Maria della Salute,1910.0,2870,0,0.0,PASS
+Santa Maria della Salute,1910.01,2870,0,0.0,PASS
+Santa Maria della Salute,1920.0,2870,0,0.0,PASS
+Santa Maria della Salute,1920.01,2870,0,0.0,PASS
+Santa Maria della Salute,1925.0,2870,0,0.0,PASS
+Santa Maria della Salute,1925.01,2870,0,0.0,PASS
+Santa Maria della Salute,1930.0,2870,0,0.0,PASS
+Santa Maria della Salute,1930.01,2870,0,0.0,PASS
+Santa Maria della Salute,1940.0,2870,0,0.0,PASS
+Santa Maria della Salute,1940.01,2870,0,0.0,PASS
+Santa Maria della Salute,1950.0,2870,0,0.0,PASS
+Santa Maria della Salute,1950.01,2870,0,0.0,PASS
+Santa Maria della Salute,1960.0,2870,0,0.0,PASS
+Santa Maria della Salute,1960.01,2870,0,0.0,PASS
+Santa Maria della Salute,1962.0,2870,0,0.0,PASS
+Santa Maria della Salute,1962.01,2870,0,0.0,PASS
+Santa Maria della Salute,1970.0,2870,0,0.0,PASS
+Santa Maria della Salute,1970.01,2870,0,0.0,PASS
+Santa Maria della Salute,1980.0,2870,0,0.0,PASS
+Santa Maria della Salute,1980.01,2870,0,0.0,PASS
+Santa Maria della Salute,1990.0,2870,0,0.0,PASS
+Santa Maria della Salute,1990.01,2870,0,0.0,PASS
+Santa Maria della Salute,2000.0,2870,0,0.0,PASS
+Santa Maria della Salute,2000.01,2870,0,0.0,PASS
+Santa Maria della Salute,2026.0,2870,0,0.0,PASS
+La Fenice,1790.0,2733,49,1.8,WARN
+La Fenice,1790.75,2733,49,1.8,WARN
+La Fenice,1792.0,2733,49,1.8,WARN
+La Fenice,1800.0,2733,49,1.8,WARN
+La Fenice,1850.0,2733,49,1.8,WARN
+La Fenice,1880.0,2733,49,1.8,WARN
+La Fenice,1880.01,2733,49,1.8,WARN
+La Fenice,1890.0,2733,49,1.8,WARN
+La Fenice,1890.01,2733,49,1.8,WARN
+La Fenice,1900.0,2733,49,1.8,WARN
+La Fenice,1900.01,2733,49,1.8,WARN
+La Fenice,1910.0,2733,49,1.8,WARN
+La Fenice,1910.01,2733,49,1.8,WARN
+La Fenice,1920.0,2733,49,1.8,WARN
+La Fenice,1920.01,2733,49,1.8,WARN
+La Fenice,1925.0,2733,49,1.8,WARN
+La Fenice,1925.01,2733,49,1.8,WARN
+La Fenice,1930.0,2733,49,1.8,WARN
+La Fenice,1930.01,2733,49,1.8,WARN
+La Fenice,1940.0,2733,49,1.8,WARN
+La Fenice,1940.01,2733,49,1.8,WARN
+La Fenice,1950.0,2733,49,1.8,WARN
+La Fenice,1950.01,2733,49,1.8,WARN
+La Fenice,1960.0,2733,49,1.8,WARN
+La Fenice,1960.01,2733,49,1.8,WARN
+La Fenice,1962.0,2733,49,1.8,WARN
+La Fenice,1962.01,2733,49,1.8,WARN
+La Fenice,1970.0,2733,49,1.8,WARN
+La Fenice,1970.01,2733,49,1.8,WARN
+La Fenice,1980.0,2733,49,1.8,WARN
+La Fenice,1980.01,2733,49,1.8,WARN
+La Fenice,1990.0,2733,49,1.8,WARN
+La Fenice,1990.01,2733,49,1.8,WARN
+La Fenice,2000.0,2733,49,1.8,WARN
+La Fenice,2000.01,2733,49,1.8,WARN
+La Fenice,2026.0,2733,49,1.8,WARN
+Molino Stucky,1884.0,588,0,0.0,PASS
+Molino Stucky,1888.12,588,0,0.0,PASS
+Molino Stucky,1890.0,588,0,0.0,PASS
+Molino Stucky,1890.01,588,0,0.0,PASS
+Molino Stucky,1895.0,588,0,0.0,PASS
+Molino Stucky,1900.0,588,0,0.0,PASS
+Molino Stucky,1900.01,588,0,0.0,PASS
+Molino Stucky,1910.0,588,0,0.0,PASS
+Molino Stucky,1910.01,588,0,0.0,PASS
+Molino Stucky,1920.0,588,0,0.0,PASS
+Molino Stucky,1920.01,588,0,0.0,PASS
+Molino Stucky,1925.0,588,0,0.0,PASS
+Molino Stucky,1925.01,588,0,0.0,PASS
+Molino Stucky,1930.0,588,0,0.0,PASS
+Molino Stucky,1930.01,588,0,0.0,PASS
+Molino Stucky,1940.0,588,0,0.0,PASS
+Molino Stucky,1940.01,588,0,0.0,PASS
+Molino Stucky,1950.0,588,0,0.0,PASS
+Molino Stucky,1950.01,588,0,0.0,PASS
+Molino Stucky,1960.0,588,0,0.0,PASS
+Molino Stucky,1960.01,588,0,0.0,PASS
+Molino Stucky,1962.0,588,0,0.0,PASS
+Molino Stucky,1962.01,588,0,0.0,PASS
+Molino Stucky,1970.0,588,0,0.0,PASS
+Molino Stucky,1970.01,588,0,0.0,PASS
+Molino Stucky,1980.0,588,0,0.0,PASS
+Molino Stucky,1980.01,588,0,0.0,PASS
+Molino Stucky,1990.0,588,0,0.0,PASS
+Molino Stucky,1990.01,588,0,0.0,PASS
+Molino Stucky,2000.0,588,0,0.0,PASS
+Molino Stucky,2000.01,588,0,0.0,PASS
+Molino Stucky,2026.0,588,0,0.0,PASS
+Santa Lucia Station,1860.3,2411,0,0.0,PASS
+Santa Lucia Station,1860.6,2411,0,0.0,PASS
+Santa Lucia Station,1860.76,2411,0,0.0,PASS
+Santa Lucia Station,1860.91,2438,0,0.0,PASS
+Santa Lucia Station,1860.98,2449,0,0.0,PASS
+Santa Lucia Station,1861.06,2449,0,0.0,PASS
+Santa Lucia Station,1861.21,2449,0,0.0,PASS
+Santa Lucia Station,1861.39,2449,0,0.0,PASS
+Santa Lucia Station,1861.47,2449,0,0.0,PASS
+Santa Lucia Station,1880.0,2449,0,0.0,PASS
+Santa Lucia Station,1880.01,2449,0,0.0,PASS
+Santa Lucia Station,1890.0,2449,0,0.0,PASS
+Santa Lucia Station,1890.01,2449,0,0.0,PASS
+Santa Lucia Station,1900.0,2449,0,0.0,PASS
+Santa Lucia Station,1900.01,2449,0,0.0,PASS
+Santa Lucia Station,1910.0,2449,0,0.0,PASS
+Santa Lucia Station,1910.01,2449,0,0.0,PASS
+Santa Lucia Station,1920.0,2449,0,0.0,PASS
+Santa Lucia Station,1920.01,2449,0,0.0,PASS
+Santa Lucia Station,1925.0,2449,0,0.0,PASS
+Santa Lucia Station,1925.01,2449,0,0.0,PASS
+Santa Lucia Station,1930.0,2449,0,0.0,PASS
+Santa Lucia Station,1930.01,2449,0,0.0,PASS
+Santa Lucia Station,1940.0,2449,0,0.0,PASS
+Santa Lucia Station,1940.01,2449,0,0.0,PASS
+Santa Lucia Station,1950.0,2449,0,0.0,PASS
+Santa Lucia Station,1950.01,2449,0,0.0,PASS
+Santa Lucia Station,1960.0,2449,0,0.0,PASS
+Santa Lucia Station,1960.01,2449,0,0.0,PASS
+Santa Lucia Station,1962.0,2449,0,0.0,PASS
+Santa Lucia Station,1962.01,2449,0,0.0,PASS
+Santa Lucia Station,1970.0,2449,0,0.0,PASS
+Santa Lucia Station,1970.01,2449,0,0.0,PASS
+Santa Lucia Station,1980.0,2449,0,0.0,PASS
+Santa Lucia Station,1980.01,2449,0,0.0,PASS
+Santa Lucia Station,1990.0,2449,0,0.0,PASS
+Santa Lucia Station,1990.01,2449,0,0.0,PASS
+Santa Lucia Station,2000.0,2449,0,0.0,PASS
+Santa Lucia Station,2000.01,2449,0,0.0,PASS
+Santa Lucia Station,2026.0,2449,0,0.0,PASS

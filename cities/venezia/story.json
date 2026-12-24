@@ -327,7 +327,26 @@
     ],
     "conf": "low"
    }
-  ]
+  ],
+  "water_clip": {
+   "frac": 0.6,
+   "land_close": 0.3
+  },
+  "city_overrides": {
+   "land_close": 0.3,
+   "urban_buffer": 2.5,
+   "urban_close": 2.5,
+   "park_trees": 0.02,
+   "block_trees": 0.0,
+   "field_colors": [
+    "#7d8a55",
+    "#8a9060",
+    "#76834f",
+    "#939468",
+    "#808a58"
+   ],
+   "marsh": false
+  }
  },
  "sources": {
   "hist": {
@@ -1679,29 +1698,221 @@
     "name": "Stazione Marittima port",
     "ring": [
      [
-      45.4368,
+      45.436954,
+      12.309457
+     ],
+     [
+      45.433227,
+      12.306284
+     ],
+     [
+      45.433348,
       12.306
      ],
      [
-      45.4372,
-      12.315
+      45.4368,
+      12.306
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.437141,
+      12.313681
+     ],
+     [
+      45.431883,
+      12.309179
+     ],
+     [
+      45.432361,
+      12.308023
+     ],
+     [
+      45.43707,
+      12.312071
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.437198,
+      12.314954
+     ],
+     [
+      45.437078,
+      12.315019
      ],
      [
       45.434,
       12.3155
      ],
      [
-      45.4305,
-      12.3165
+      45.43282,
+      12.315837
      ],
      [
-      45.43,
-      12.306
+      45.432661,
+      12.31535
+     ],
+     [
+      45.432341,
+      12.315481
+     ],
+     [
+      45.431262,
+      12.315573
+     ],
+     [
+      45.431113,
+      12.311903
+     ],
+     [
+      45.430897,
+      12.311926
+     ],
+     [
+      45.43089,
+      12.311747
+     ],
+     [
+      45.431733,
+      12.309801
+     ],
+     [
+      45.432609,
+      12.3106
+     ],
+     [
+      45.43286,
+      12.310808
+     ],
+     [
+      45.432878,
+      12.310767
+     ],
+     [
+      45.433455,
+      12.311259
+     ],
+     [
+      45.434359,
+      12.312086
+     ],
+     [
+      45.434407,
+      12.312026
+     ],
+     [
+      45.434849,
+      12.312386
+     ],
+     [
+      45.435236,
+      12.312793
+     ],
+     [
+      45.43528,
+      12.312718
+     ],
+     [
+      45.435694,
+      12.313074
+     ],
+     [
+      45.437029,
+      12.31438
+     ],
+     [
+      45.437174,
+      12.314409
      ]
     ],
     "from": 1880,
     "to": 9999,
-    "c": "site",
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.432134,
+      12.316033
+     ],
+     [
+      45.432059,
+      12.315706
+     ],
+     [
+      45.432591,
+      12.315473
+     ],
+     [
+      45.432635,
+      12.315496
+     ],
+     [
+      45.432746,
+      12.315858
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.431231,
+      12.316291
+     ],
+     [
+      45.431261,
+      12.315727
+     ],
+     [
+      45.431876,
+      12.31565
+     ],
+     [
+      45.432036,
+      12.316061
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
     "src": [
      "port"
     ],
@@ -1712,25 +1923,271 @@
     "name": "Sant'Elena reclaimed land",
     "ring": [
      [
-      45.4295,
+      45.429483,
+      12.35931
+     ],
+     [
+      45.429207,
+      12.359322
+     ],
+     [
+      45.428017,
       12.359
      ],
      [
-      45.429,
-      12.368
-     ],
-     [
-      45.4235,
-      12.368
-     ],
-     [
-      45.424,
+      45.4295,
       12.359
      ]
     ],
     "from": 1925,
     "to": 9999,
-    "c": "site",
+    "c": "urban",
+    "src": [
+     "santaelena"
+    ],
+    "conf": "low",
+    "note": "1920s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sant'Elena reclaimed land",
+    "ring": [
+     [
+      45.42929,
+      12.362779
+     ],
+     [
+      45.428697,
+      12.36286
+     ],
+     [
+      45.424739,
+      12.363722
+     ],
+     [
+      45.424687,
+      12.363673
+     ],
+     [
+      45.42482,
+      12.362823
+     ],
+     [
+      45.425128,
+      12.361607
+     ],
+     [
+      45.425867,
+      12.360064
+     ],
+     [
+      45.426645,
+      12.359
+     ],
+     [
+      45.427243,
+      12.359
+     ],
+     [
+      45.429185,
+      12.359504
+     ],
+     [
+      45.429471,
+      12.35953
+     ]
+    ],
+    "from": 1925,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "santaelena"
+    ],
+    "conf": "low",
+    "note": "1920s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sant'Elena reclaimed land",
+    "ring": [
+     [
+      45.42909,
+      12.366377
+     ],
+     [
+      45.427318,
+      12.368
+     ],
+     [
+      45.427246,
+      12.368
+     ],
+     [
+      45.428102,
+      12.367237
+     ],
+     [
+      45.428219,
+      12.367082
+     ],
+     [
+      45.427836,
+      12.366077
+     ],
+     [
+      45.427904,
+      12.36604
+     ],
+     [
+      45.427864,
+      12.365883
+     ],
+     [
+      45.427835,
+      12.365865
+     ],
+     [
+      45.427754,
+      12.365937
+     ],
+     [
+      45.427704,
+      12.365741
+     ],
+     [
+      45.42766,
+      12.365762
+     ],
+     [
+      45.427706,
+      12.365948
+     ],
+     [
+      45.426926,
+      12.366212
+     ],
+     [
+      45.426661,
+      12.366354
+     ],
+     [
+      45.426651,
+      12.366295
+     ],
+     [
+      45.425403,
+      12.36671
+     ],
+     [
+      45.425263,
+      12.366587
+     ],
+     [
+      45.42517,
+      12.366348
+     ],
+     [
+      45.425264,
+      12.366277
+     ],
+     [
+      45.425084,
+      12.365734
+     ],
+     [
+      45.42518,
+      12.365713
+     ],
+     [
+      45.425174,
+      12.365654
+     ],
+     [
+      45.425036,
+      12.365686
+     ],
+     [
+      45.424949,
+      12.365421
+     ],
+     [
+      45.42506,
+      12.365366
+     ],
+     [
+      45.425055,
+      12.365316
+     ],
+     [
+      45.424966,
+      12.36534
+     ],
+     [
+      45.424794,
+      12.364827
+     ],
+     [
+      45.42466,
+      12.364202
+     ],
+     [
+      45.424664,
+      12.364066
+     ],
+     [
+      45.424746,
+      12.36391
+     ],
+     [
+      45.424883,
+      12.363859
+     ],
+     [
+      45.42883,
+      12.363065
+     ],
+     [
+      45.428846,
+      12.363265
+     ],
+     [
+      45.428772,
+      12.363267
+     ],
+     [
+      45.428744,
+      12.364571
+     ],
+     [
+      45.428667,
+      12.364566
+     ],
+     [
+      45.428664,
+      12.36464
+     ],
+     [
+      45.428742,
+      12.364645
+     ],
+     [
+      45.428735,
+      12.365605
+     ],
+     [
+      45.428757,
+      12.365684
+     ],
+     [
+      45.429032,
+      12.365995
+     ],
+     [
+      45.429103,
+      12.366148
+     ]
+    ],
+    "from": 1925,
+    "to": 9999,
+    "c": "urban",
     "src": [
      "santaelena"
     ],
@@ -1741,25 +2198,122 @@
     "name": "Tronchetto island",
     "ring": [
      [
-      45.447,
-      12.301
-     ],
-     [
-      45.447,
+      45.441557,
       12.31
      ],
      [
-      45.4395,
-      12.31
+      45.441517,
+      12.309504
+     ],
+     [
+      45.441424,
+      12.309522
+     ],
+     [
+      45.44138,
+      12.309019
+     ],
+     [
+      45.441609,
+      12.308994
+     ],
+     [
+      45.441836,
+      12.308485
+     ],
+     [
+      45.441787,
+      12.307385
+     ],
+     [
+      45.441751,
+      12.307318
      ],
      [
       45.4395,
-      12.301
+      12.305395
+     ],
+     [
+      45.4395,
+      12.302264
+     ],
+     [
+      45.442452,
+      12.304745
+     ],
+     [
+      45.443746,
+      12.305771
+     ],
+     [
+      45.44377,
+      12.305826
+     ],
+     [
+      45.443915,
+      12.307834
+     ],
+     [
+      45.443485,
+      12.30886
+     ],
+     [
+      45.443528,
+      12.308898
+     ],
+     [
+      45.443448,
+      12.309085
+     ],
+     [
+      45.443422,
+      12.309065
+     ],
+     [
+      45.443402,
+      12.309115
+     ],
+     [
+      45.443382,
+      12.309099
+     ],
+     [
+      45.443002,
+      12.31
      ]
     ],
     "from": 1960,
     "to": 9999,
-    "c": "site",
+    "c": "urban",
+    "src": [
+     "tronch"
+    ],
+    "conf": "medium",
+    "note": "Embankment 1958, filled in the 1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Tronchetto island",
+    "ring": [
+     [
+      45.4395,
+      12.31
+     ],
+     [
+      45.4395,
+      12.308161
+     ],
+     [
+      45.440879,
+      12.30934
+     ],
+     [
+      45.440933,
+      12.31
+     ]
+    ],
+    "from": 1960,
+    "to": 9999,
+    "c": "urban",
     "src": [
      "tronch"
     ],
@@ -1770,25 +2324,289 @@
     "name": "Sacca Fisola",
     "ring": [
      [
-      45.4305,
-      12.3095
-     ],
-     [
-      45.4305,
+      45.426172,
       12.316
      ],
      [
-      45.426,
-      12.316
+      45.426406,
+      12.315149
      ],
      [
-      45.426,
-      12.3095
+      45.42666,
+      12.313586
+     ],
+     [
+      45.426682,
+      12.313245
+     ],
+     [
+      45.426878,
+      12.312283
+     ],
+     [
+      45.426939,
+      12.312101
+     ],
+     [
+      45.427075,
+      12.312
+     ],
+     [
+      45.428387,
+      12.312695
+     ],
+     [
+      45.428773,
+      12.313127
+     ],
+     [
+      45.428903,
+      12.314162
+     ],
+     [
+      45.428936,
+      12.314155
+     ],
+     [
+      45.428949,
+      12.314255
+     ],
+     [
+      45.428989,
+      12.314292
+     ],
+     [
+      45.428971,
+      12.314417
+     ],
+     [
+      45.428932,
+      12.314431
+     ],
+     [
+      45.428947,
+      12.314535
+     ],
+     [
+      45.428985,
+      12.314523
+     ],
+     [
+      45.429012,
+      12.314731
+     ],
+     [
+      45.428993,
+      12.314996
+     ],
+     [
+      45.428968,
+      12.314989
+     ],
+     [
+      45.428896,
+      12.316
      ]
     ],
     "from": 1962,
     "to": 9999,
-    "c": "site",
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426,
+      12.316
+     ],
+     [
+      45.426,
+      12.314586
+     ],
+     [
+      45.42634,
+      12.314389
+     ],
+     [
+      45.426384,
+      12.314412
+     ],
+     [
+      45.426407,
+      12.314499
+     ],
+     [
+      45.426034,
+      12.316
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426,
+      12.31302
+     ],
+     [
+      45.426535,
+      12.312803
+     ],
+     [
+      45.426603,
+      12.312823
+     ],
+     [
+      45.426611,
+      12.312871
+     ],
+     [
+      45.426524,
+      12.313318
+     ],
+     [
+      45.426435,
+      12.314168
+     ],
+     [
+      45.426399,
+      12.314235
+     ],
+     [
+      45.426,
+      12.314421
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426,
+      12.311436
+     ],
+     [
+      45.42649,
+      12.311724
+     ],
+     [
+      45.426708,
+      12.311795
+     ],
+     [
+      45.426759,
+      12.311909
+     ],
+     [
+      45.426766,
+      12.312009
+     ],
+     [
+      45.426705,
+      12.312506
+     ],
+     [
+      45.426658,
+      12.312534
+     ],
+     [
+      45.426648,
+      12.312489
+     ],
+     [
+      45.426,
+      12.312812
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426,
+      12.3095
+     ],
+     [
+      45.427615,
+      12.3095
+     ],
+     [
+      45.428129,
+      12.311036
+     ],
+     [
+      45.428044,
+      12.311296
+     ],
+     [
+      45.427919,
+      12.311304
+     ],
+     [
+      45.427809,
+      12.31125
+     ],
+     [
+      45.426728,
+      12.310573
+     ],
+     [
+      45.426575,
+      12.310525
+     ],
+     [
+      45.426594,
+      12.310423
+     ],
+     [
+      45.426058,
+      12.310171
+     ],
+     [
+      45.426102,
+      12.309967
+     ],
+     [
+      45.426009,
+      12.309925
+     ],
+     [
+      45.426,
+      12.309966
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
     "src": [
      "fisola"
     ],
@@ -1902,6 +2720,27 @@
     ],
     "conf": "high",
     "note": "Ends to check against OSM."
+   },
+   {
+    "name": "Rialto wooden bridge",
+    "line": [
+     [
+      45.437897,
+      12.336135
+     ],
+     [
+      45.438148,
+      12.335697
+     ]
+    ],
+    "w": 8,
+    "y": 1255,
+    "d": 1588,
+    "src": [
+     "rialto"
+    ],
+    "conf": "medium",
+    "note": "Wooden bridge on the Rialto site; position approximate."
    }
   ],
   "floods": [
@@ -1964,22 +2803,82 @@
     "conf": "low",
     "note": "Tide 187 cm; visual depth."
    }
-  ]
+  ],
+  "growth": {
+   "curve": [
+    [
+     900,
+     0.14
+    ],
+    [
+     1000,
+     0.34
+    ],
+    [
+     1100,
+     0.56
+    ],
+    [
+     1200,
+     0.76
+    ],
+    [
+     1300,
+     0.9
+    ],
+    [
+     1400,
+     1.0
+    ]
+   ],
+   "seeds": [
+    [
+     45.4381,
+     12.3355
+    ],
+    [
+     45.4343,
+     12.339
+    ],
+    [
+     45.434,
+     12.359
+    ],
+    [
+     45.458,
+     12.353
+    ],
+    [
+     45.4318,
+     12.3525
+    ],
+    [
+     45.4414,
+     12.3222
+    ],
+    [
+     45.43185,
+     12.35385
+    ]
+   ]
+  }
  },
  "landmarks": [
   {
    "name": "St Mark's Basilica",
-   "kind": "church_dome",
+   "kind": "profile_stack",
    "at": [
     45.43455,
     12.33982
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "plan": "cross",
-    "size": 75,
-    "base_h": 22,
-    "dome_c": "lead"
+    "file": "cities/venezia/models/san_marco.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -1992,21 +2891,23 @@
     "marco"
    ],
    "conf": "high",
-   "note": "Stylised shape; size and orientation to check in the light render."
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
   },
   {
    "name": "St Mark's Campanile",
-   "kind": "bell_tower",
+   "kind": "profile_stack",
    "at": [
     45.43404,
     12.33904
    ],
    "footprint": "none",
    "params": {
-    "style": "baroque",
-    "h": 98,
-    "w": 12,
-    "c": "brick"
+    "file": "cities/venezia/models/campanile.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -2019,7 +2920,7 @@
     "camp"
    ],
    "conf": "medium",
-   "note": "Stylised shape; size and orientation to check in the light render.",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
    "demolished": [
     1902.53,
     1902.54
@@ -2027,17 +2928,19 @@
   },
   {
    "name": "St Mark's Campanile rebuilt",
-   "kind": "bell_tower",
+   "kind": "profile_stack",
    "at": [
     45.43404,
     12.33904
    ],
    "footprint": "none",
    "params": {
-    "style": "baroque",
-    "h": 98,
-    "w": 12,
-    "c": "brick"
+    "file": "cities/venezia/models/campanile.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -2050,22 +2953,24 @@
     "camp"
    ],
    "conf": "high",
-   "note": "Stylised shape; size and orientation to check in the light render.",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
    "label_name": "St Mark's Campanile"
   },
   {
    "name": "Doge's Palace",
-   "kind": "palace_courtyard",
+   "kind": "profile_stack",
    "at": [
     45.43406,
     12.34038
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "l": 100,
-    "w": 75,
-    "h": 28,
-    "c": "white"
+    "file": "cities/venezia/models/palazzo_ducale.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -2078,14 +2983,14 @@
     "palace"
    ],
    "conf": "medium",
-   "note": "Stylised shape; size and orientation to check in the light render."
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
   },
   {
    "name": "Arsenal Gate",
    "kind": "gate_towers",
    "at": [
     45.4347,
-    12.3499
+    12.349708
    ],
    "footprint": "none",
    "params": {
@@ -2162,17 +3067,19 @@
   },
   {
    "name": "Rialto Bridge",
-   "kind": "bridge_arches",
+   "kind": "profile_stack",
    "at": [
     45.438,
     12.33592
    ],
    "footprint": "none",
    "params": {
-    "w": 22,
-    "deck_z": 8,
-    "n": 1,
-    "rise": 6
+    "file": "cities/venezia/models/rialto.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -2185,7 +3092,7 @@
     "rialto"
    ],
    "conf": "high",
-   "note": "Stylised shape; size and orientation to check in the light render.",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py). water_ok: it is a bridge over the Grand Canal.",
    "line": [
     [
      45.4378,
@@ -2195,7 +3102,8 @@
      45.4382,
      12.33635
     ]
-   ]
+   ],
+   "water_ok": true
   },
   {
    "name": "Redentore",
@@ -2206,7 +3114,7 @@
    ],
    "footprint": "auto",
    "params": {
-    "size": 55,
+    "size": 44,
     "base_h": 20,
     "c": "white"
    },
@@ -2251,18 +3159,19 @@
   },
   {
    "name": "Santa Maria della Salute",
-   "kind": "church_dome",
+   "kind": "profile_stack",
    "at": [
     45.43059,
     12.33472
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "plan": "octagon",
-    "size": 60,
-    "base_h": 24,
-    "c": "white",
-    "dome_c": "lead"
+    "file": "cities/venezia/models/salute.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -2275,7 +3184,7 @@
     "salute"
    ],
    "conf": "high",
-   "note": "Stylised shape; size and orientation to check in the light render."
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
   },
   {
    "name": "La Fenice",
@@ -2520,7 +3429,80 @@
    }
   ],
   "rmin": 0.5,
-  "rmax": 8.0
+  "rmax": 8.0,
+  "orbit": {
+   "deg_s": 1.6,
+   "el": 38,
+   "alt": 1400,
+   "c_path": [
+    [
+     900,
+     480,
+     -160
+    ],
+    [
+     1100,
+     420,
+     -100
+    ],
+    [
+     1300,
+     250,
+     -60
+    ],
+    [
+     1500,
+     50,
+     0
+    ],
+    [
+     1800,
+     -50,
+     0
+    ],
+    [
+     1900,
+     -200,
+     -20
+    ],
+    [
+     2026,
+     -250,
+     80
+    ]
+   ],
+   "alt_path": [
+    [
+     900,
+     850
+    ],
+    [
+     1100,
+     1100
+    ],
+    [
+     1350,
+     1400
+    ],
+    [
+     1600,
+     1650
+    ],
+    [
+     1850,
+     1850
+    ],
+    [
+     2026,
+     2100
+    ]
+   ],
+   "spin": {
+    "until_t": 130,
+    "deg_s": 3.0,
+    "ramp": 20
+   }
+  }
  },
  "montaggio": {
   "open": [],
@@ -3522,7 +4504,6 @@
    "no_ai": "NO AI: every frame is rendered from open data",
    "items": [
     "Buildings, water, streets: © OpenStreetMap contributors (ODbL), via Overture Maps",
-    "Terrain: Copernicus GLO-30 DEM (ESA / European Commission)",
     "History: Wikipedia EN/IT and Port of Venice (full list in the description)",
     "Building ages are estimates by district: a reconstruction, not a survey"
    ]

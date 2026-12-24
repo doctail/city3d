@@ -12,6 +12,8 @@ Uso:  python -m kit.hist_kit build <slug|story.json> [DATA]
 """
 import collections, json, math, os, random, sys
 
+import numpy as np
+
 from shapely.geometry import LineString, Point, Polygon, box
 from shapely.prepared import prep
 from shapely import affinity
@@ -215,6 +217,21 @@ def zones_pass(ctx, blds, rnd):
             if died - born < 8: continue
             out.append({'r': _ring_out(q), 'h': _height(z['eh'], born, rnd), 'y': round(born, 2), 'd': round(died, 2),
                         'zone': z['name'], 'kit': 'zone'})
+    return out
+
+
+def growth_pass(ctx, hist, rnd):
+    """OPZIONALE (Venezia): history.growth = {"curve": [[anno, quota], ...], "seeds": [[lat, lon], ...]}: i predecessori di zona non nascono
+    tutti con la zona, ma seguono la curva (prima i piu' vicini ai nuclei). Senza la chiave non cambia nulla."""
+    G = ctx.H['growth']; S = [ctx.P.L(*p) for p in G['seeds']]; ys, qs = [c[0] for c in G['curve']], [c[1] for c in G['curve']]
+    def score(h):
+        x, y = h['r'][0]; return min(math.hypot(x - a, y - b) for a, b in S) / 600.0 + rnd.random() * 0.9
+    out = []; n = max(1, len(hist))
+    for i, (_, h) in enumerate(sorted(((score(h), h) for h in hist), key=lambda q: q[0])):
+        q = (i + 0.5) / n
+        born = ys[0] - rnd.uniform(1, 6) if q <= qs[0] else float(np.interp(q, qs, ys))
+        h['y'] = round(max(h['y'], born), 2)
+        if h['d'] - h['y'] >= 8: out.append(h)
     return out
 
 
@@ -567,6 +584,7 @@ def build(story, D=None, seed=11, quiet=False):
     good = [b for b in blds if len(b.get('r', [])) >= 3]
     tree = STRtree([_poly(b['r']) for b in good])
     hist = zones_pass(ctx, good, random.Random(seed))
+    if H.get('growth'): hist = growth_pass(ctx, hist, random.Random(seed + 7))
     gut, filled = gutting_pass(ctx, good, tree, random.Random(seed + 1))
     hist += gut + lost_pass(ctx)
     hist, ncl = clear_pass(ctx, D, hist, random.Random(seed + 4))
