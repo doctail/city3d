@@ -69,8 +69,13 @@ def hazeify(m):
     else: L(cd.outputs['View Distance'], e1.inputs[0])
     ex = N.new('ShaderNodeMath'); ex.operation = 'EXPONENT'; L(e1.outputs[0], ex.inputs[0])
     f = N.new('ShaderNodeMath'); f.operation = 'SUBTRACT'; f.inputs[0].default_value = 1.0; L(ex.outputs[0], f.inputs[1])
+    fs_ = f.outputs[0]
+    if CITY.get('haze_far'):   # opt-in (Firenze) [d0, d1]: fra d0 e d1 metri il suolo lontanissimo sfuma del tutto nel cielo (niente fascia tipo mare)
+        d0_, d1_ = CITY['haze_far']
+        mr_ = N.new('ShaderNodeMapRange'); mr_.interpolation_type = 'SMOOTHSTEP'; L(cd.outputs['View Distance'], mr_.inputs['Value']); mr_.inputs['From Min'].default_value = d0_; mr_.inputs['From Max'].default_value = d1_
+        mf_ = N.new('ShaderNodeMath'); mf_.operation = 'MAXIMUM'; L(f.outputs[0], mf_.inputs[0]); L(mr_.outputs[0], mf_.inputs[1]); fs_ = mf_.outputs[0]
     em = N.new('ShaderNodeEmission'); em.inputs['Color'].default_value = (*(srgb(ST.get('night_haze', '#0d1626')) if NIGHT else HAZE), 1); em.inputs['Strength'].default_value = 1.0
-    mx = N.new('ShaderNodeMixShader'); L(f.outputs[0], mx.inputs[0]); L(sh, mx.inputs[1]); L(em.outputs[0], mx.inputs[2]); L(mx.outputs[0], outn.inputs['Surface'])
+    mx = N.new('ShaderNodeMixShader'); L(fs_, mx.inputs[0]); L(sh, mx.inputs[1]); L(em.outputs[0], mx.inputs[2]); L(mx.outputs[0], outn.inputs['Surface'])
     return m
 def city_mat():
     m = bpy.data.materials.new('city'); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new; b = N['Principled BSDF']

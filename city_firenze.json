@@ -44,7 +44,7 @@
  "land_half_m": 40000,
  "grid_deg": 0,
  "marsh": false,
- "haze_k": 15000,
+ "haze_k": 30000,
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "Medium High Contrast",
@@ -84,9 +84,9 @@
  "dem_exag": 2.3,
  "style": {
   "haze": [
-   3.6,
-   4.2,
-   5.0
+   4.5,
+   4.95,
+   5.5
   ],
   "era_split": 1880,
   "pitched_until": 1700,
@@ -319,6 +319,10 @@
   ]
  ],
  "haze_start": 7000,
+ "haze_far": [
+  16000,
+  34000
+ ],
  "fields_style": "parcels",
  "parcel_scale": 0.006,
  "olive_share": 0.24,

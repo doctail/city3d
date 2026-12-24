@@ -8,6 +8,7 @@
 # Uso: python prep_firenze.py RAW_DIR DATA_DIR city_firenze.json
 import json, math, sys, os, random, glob, collections
 import numpy as np
+import shapely
 import shapefile, pyproj, rasterio
 from shapely.geometry import shape, Polygon, Point, box
 from shapely.ops import unary_union, substring, transform as stransform
@@ -155,7 +156,9 @@ for ft in json.load(open(f'{SRC}/osm_roads.geojson'))['features']:
         if seg.length < 1: continue
         q = seg.buffer(w / 2, cap_style=2, join_style=2).simplify(0.5)
         if q.geom_type != 'Polygon' or q.area < 4 or water_prep.intersects(q): continue   # i ponti vengono dalla story
-        roads.append({'r': rings(q), 'y': round(y, 1), 'rail': rail})
+        # tornanti e anelli (rampe del Poggi): il buffer ha un buco; il solo contorno esterno lo riempiva (lastre grigie sui colli)
+        for t in (shapely.constrained_delaunay_triangles(q).geoms if q.interiors else [q]):
+            if t.area > 1: roads.append({'r': rings(t), 'y': round(y, 1), 'rail': rail})
 json.dump(roads, open(f'{DATA}/roads.json', 'w'))
 print('[prep] strade', len(roads), flush=True)
 

@@ -686,9 +686,9 @@
    "urban_green": "#818c60",
    "hedge": "#45583c",
    "haze": [
-    3.6,
-    4.2,
-    5.0
+    4.5,
+    4.95,
+    5.5
    ],
    "sky_light": 0.66,
    "sun_energy": 3.2,
@@ -750,7 +750,11 @@
     "#7b734b"
    ],
    "haze_start": 7000,
-   "haze_k": 15000,
+   "haze_k": 30000,
+   "haze_far": [
+    16000,
+    34000
+   ],
    "sun_el": 32,
    "exposure": -3.35,
    "urban_buffer": 7.0,

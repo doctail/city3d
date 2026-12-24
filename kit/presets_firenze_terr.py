@@ -95,11 +95,11 @@ def piazzale(ctx):
     B = Builder(ctx)
     P = ctx.fp.simplify(1.0)
     lift = float(ctx.g('lift', 10.0))     # il piano sta sopra il DEM spianato: i muraglioni si vedono tutt'intorno
-    _prism(B, P, -1.0, 0.7, '#77736b', 0.1, 'terrace')                        # asfalto
+    _prism(B, P, -1.0, 0.7, '#a9a397', 0.1, 'terrace')                        # asfalto chiaro
     for q in _band(P.buffer(-0.5, join_style=2), P.buffer(-9.0, join_style=2)):
-        B.prism(q, 0.7, 0.85, '#b3a58c', f=0.15, g='terrace', simp=0)          # marciapiede
+        B.prism(q, 0.7, 0.85, '#d0c3a8', f=0.15, g='terrace', simp=0)          # marciapiede
     xd, yd = ctx.g('david')
-    _prism(B, Point(xd, yd).buffer(17, 4).intersection(P), 0.7, 0.9, '#b3a58c', 0.16, 'terrace')
+    _prism(B, Point(xd, yd).buffer(17, 4).intersection(P), 0.7, 0.9, '#d0c3a8', 0.16, 'terrace')
     _prism(B, Point(xd, yd).buffer(12, 4).intersection(P), 0.9, 1.3, '#55693a', 0.17, 'terrace')   # aiuola
     for q in _band(P.buffer(2.5, join_style=2), P.buffer(-0.5, join_style=2)):
         B.prism(q, -34, 1.0, '#c2ab84', f=0.2, g='terrace', simp=0)            # muraglione
@@ -172,10 +172,7 @@ def ponte(ctx):
         box(a, b, -hw, hw, z - 1.1, z, c, 0.55, 'deck', top='#b8ad97')     # marciapiedi
         box(a, b, -hw + 2.6, hw - 2.6, z, z + 0.15, '#56524c', 0.6, 'deck')   # carreggiata
         for sg in (-1, 1):
-            box(a, b, *sorted((sg * hw, sg * (hw + 0.8))), z - 1.6, z + 1.3, '#8f8573', 0.8, 'deck', top='#e8e0cc')   # parapetto
-    for k in range(int(L / 7) + 1):      # pilastrini del parapetto
-        s_ = -L / 2 + L * k / max(1, int(L / 7))
-        for sg in (-1, 1): box(s_ - 0.6, s_ + 0.6, *sorted((sg * (hw - 0.2), sg * (hw + 1.0))), deck_z(s_), deck_z(s_) + 2.3, '#e8e0cc', 0.85, 'deck')
+            box(a, b, *sorted((sg * hw, sg * (hw + 0.8))), z - 1.6, z + 1.5, '#8f8573', 0.8, 'deck', top='#e8e0cc')   # parapetto continuo
     if form in ('stone', 'flat', 'slab'):
         tot = float(sum(spans)); n = len(spans); clear_w = L - pw * (n - 1); s = -L / 2; rise_k = float(ctx.g('rise', 0.75))
         for i, sp in enumerate(spans):
