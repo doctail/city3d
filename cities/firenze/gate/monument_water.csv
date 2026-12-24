@@ -1,0 +1,847 @@
+landmark,year,fp_m2,water_m2,pct,status
+Roman theater,40.0,381,0,0.0,PASS
+Roman theater,50.0,381,0,0.0,PASS
+Roman theater,70.0,537,0,0.0,PASS
+Roman theater,71.77,1365,0,0.0,PASS
+Roman theater,72.21,1437,0,0.0,PASS
+Roman theater,74.41,1509,0,0.0,PASS
+Roman theater,76.62,1580,0,0.0,PASS
+Roman theater,78.82,2039,0,0.0,PASS
+Roman theater,81.03,2111,0,0.0,PASS
+Roman theater,83.23,2183,0,0.0,PASS
+Roman theater,85.44,2255,0,0.0,PASS
+Roman theater,85.88,2561,0,0.0,PASS
+Roman theater,92.94,2612,0,0.0,PASS
+Roman theater,96.47,3276,0,0.0,PASS
+Roman theater,100.0,3498,0,0.0,PASS
+Roman theater,150.0,3498,0,0.0,PASS
+Roman theater,200.0,3498,0,0.0,PASS
+Roman theater,250.0,3498,0,0.0,PASS
+Roman theater,300.0,3498,0,0.0,PASS
+Roman theater,350.0,3498,0,0.0,PASS
+Roman theater,400.0,3498,0,0.0,PASS
+Roman theater,449.99,3498,0,0.0,PASS
+Roman theater,450.0,3276,0,0.0,PASS
+Roman theater,458.81,3276,0,0.0,PASS
+Roman theater,467.64,2612,0,0.0,PASS
+Roman theater,485.28,2561,0,0.0,PASS
+Roman theater,486.39,2255,0,0.0,PASS
+Roman theater,491.9,2183,0,0.0,PASS
+Roman theater,497.42,2111,0,0.0,PASS
+Roman theater,500.0,2039,0,0.0,PASS
+Roman theater,502.93,2039,0,0.0,PASS
+Roman theater,508.45,1580,0,0.0,PASS
+Roman theater,513.96,1509,0,0.0,PASS
+Roman theater,519.48,1437,0,0.0,PASS
+Roman theater,520.58,1365,0,0.0,PASS
+Roman theater,524.99,537,0,0.0,PASS
+Roman theater,550.0,381,0,0.0,PASS
+Roman theater,599.99,381,0,0.0,PASS
+Roman amphitheater,100.0,2627,0,0.0,PASS
+Roman amphitheater,118.01,2767,0,0.0,PASS
+Roman amphitheater,119.04,2867,0,0.0,PASS
+Roman amphitheater,120.08,2967,0,0.0,PASS
+Roman amphitheater,121.11,3067,0,0.0,PASS
+Roman amphitheater,122.14,3167,0,0.0,PASS
+Roman amphitheater,123.17,3267,0,0.0,PASS
+Roman amphitheater,124.2,3367,0,0.0,PASS
+Roman amphitheater,125.23,3467,0,0.0,PASS
+Roman amphitheater,126.27,3567,0,0.0,PASS
+Roman amphitheater,127.02,5604,0,0.0,PASS
+Roman amphitheater,127.3,5670,0,0.0,PASS
+Roman amphitheater,128.33,5737,0,0.0,PASS
+Roman amphitheater,129.36,5803,0,0.0,PASS
+Roman amphitheater,130.39,5869,0,0.0,PASS
+Roman amphitheater,131.43,5935,0,0.0,PASS
+Roman amphitheater,132.46,6002,0,0.0,PASS
+Roman amphitheater,133.02,7101,0,0.0,PASS
+Roman amphitheater,133.49,7167,0,0.0,PASS
+Roman amphitheater,134.52,7233,0,0.0,PASS
+Roman amphitheater,135.55,7299,0,0.0,PASS
+Roman amphitheater,136.59,7366,0,0.0,PASS
+Roman amphitheater,137.62,7432,0,0.0,PASS
+Roman amphitheater,138.65,7498,0,0.0,PASS
+Roman amphitheater,139.02,7741,0,0.0,PASS
+Roman amphitheater,139.68,7807,0,0.0,PASS
+Roman amphitheater,140.71,7874,0,0.0,PASS
+Roman amphitheater,141.75,7940,0,0.0,PASS
+Roman amphitheater,142.78,8006,0,0.0,PASS
+Roman amphitheater,143.81,8072,0,0.0,PASS
+Roman amphitheater,144.84,8139,0,0.0,PASS
+Roman amphitheater,145.87,8205,0,0.0,PASS
+Roman amphitheater,146.9,8271,0,0.0,PASS
+Roman amphitheater,147.94,8337,0,0.0,PASS
+Roman amphitheater,148.03,8337,0,0.0,PASS
+Roman amphitheater,148.97,8404,0,0.0,PASS
+Roman amphitheater,150.0,8443,0,0.0,PASS
+Roman amphitheater,200.0,8443,0,0.0,PASS
+Roman amphitheater,250.0,8443,0,0.0,PASS
+Roman amphitheater,300.0,8443,0,0.0,PASS
+Roman amphitheater,350.0,8443,0,0.0,PASS
+Roman amphitheater,400.0,8443,0,0.0,PASS
+Roman amphitheater,450.0,8443,0,0.0,PASS
+Roman amphitheater,499.99,8443,0,0.0,PASS
+Roman amphitheater,500.0,8404,0,0.0,PASS
+Roman amphitheater,508.25,8404,0,0.0,PASS
+Roman amphitheater,515.75,8337,0,0.0,PASS
+Roman amphitheater,516.5,8337,0,0.0,PASS
+Roman amphitheater,524.75,8271,0,0.0,PASS
+Roman amphitheater,533.01,8205,0,0.0,PASS
+Roman amphitheater,541.27,8139,0,0.0,PASS
+Roman amphitheater,549.52,8072,0,0.0,PASS
+Roman amphitheater,550.0,8006,0,0.0,PASS
+Roman amphitheater,557.78,8006,0,0.0,PASS
+Roman amphitheater,566.03,7940,0,0.0,PASS
+Roman amphitheater,574.29,7874,0,0.0,PASS
+Roman amphitheater,582.54,7807,0,0.0,PASS
+Roman amphitheater,587.79,7741,0,0.0,PASS
+Roman amphitheater,590.8,7498,0,0.0,PASS
+Roman amphitheater,599.05,7432,0,0.0,PASS
+Roman amphitheater,600.0,7366,0,0.0,PASS
+Roman amphitheater,607.31,7366,0,0.0,PASS
+Roman amphitheater,615.56,7299,0,0.0,PASS
+Roman amphitheater,623.82,7233,0,0.0,PASS
+Roman amphitheater,632.07,7167,0,0.0,PASS
+Roman amphitheater,635.83,7101,0,0.0,PASS
+Roman amphitheater,640.33,6002,0,0.0,PASS
+Roman amphitheater,648.58,5935,0,0.0,PASS
+Roman amphitheater,650.0,5869,0,0.0,PASS
+Roman amphitheater,656.84,5869,0,0.0,PASS
+Roman amphitheater,665.09,5803,0,0.0,PASS
+Roman amphitheater,673.35,5737,0,0.0,PASS
+Roman amphitheater,681.6,5670,0,0.0,PASS
+Roman amphitheater,683.86,5604,0,0.0,PASS
+Roman amphitheater,689.86,3567,0,0.0,PASS
+Roman amphitheater,698.11,3467,0,0.0,PASS
+Roman amphitheater,700.0,3367,0,0.0,PASS
+Roman amphitheater,706.37,3367,0,0.0,PASS
+Roman amphitheater,714.62,3267,0,0.0,PASS
+Roman amphitheater,722.88,3167,0,0.0,PASS
+Roman amphitheater,731.13,3067,0,0.0,PASS
+Roman amphitheater,739.39,2967,0,0.0,PASS
+Roman amphitheater,747.64,2867,0,0.0,PASS
+Roman amphitheater,750.0,2767,0,0.0,PASS
+Roman amphitheater,755.9,2767,0,0.0,PASS
+Roman amphitheater,800.0,2627,0,0.0,PASS
+Roman amphitheater,850.0,2627,0,0.0,PASS
+Roman amphitheater,899.99,2627,0,0.0,PASS
+Baptistery of San Giovanni,1060.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1075.22,1100,0,0.0,PASS
+Baptistery of San Giovanni,1090.43,1100,0,0.0,PASS
+Baptistery of San Giovanni,1100.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1101.85,1100,0,0.0,PASS
+Baptistery of San Giovanni,1103.37,1100,0,0.0,PASS
+Baptistery of San Giovanni,1105.65,1100,0,0.0,PASS
+Baptistery of San Giovanni,1114.78,1100,0,0.0,PASS
+Baptistery of San Giovanni,1123.91,1100,0,0.0,PASS
+Baptistery of San Giovanni,1126.96,1100,0,0.0,PASS
+Baptistery of San Giovanni,1130.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1150.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1200.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1250.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1300.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1350.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1400.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1450.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1500.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1550.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1600.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1650.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1700.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1750.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1800.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1850.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1900.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,1950.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,2000.0,1100,0,0.0,PASS
+Baptistery of San Giovanni,2026.0,1100,0,0.0,PASS
+Basilica of Santa Croce,1294.0,4720,0,0.0,PASS
+Basilica of Santa Croce,1300.0,4720,0,0.0,PASS
+Basilica of Santa Croce,1304.4,5177,0,0.0,PASS
+Basilica of Santa Croce,1309.6,5429,0,0.0,PASS
+Basilica of Santa Croce,1312.2,5442,0,0.0,PASS
+Basilica of Santa Croce,1314.8,5442,0,0.0,PASS
+Basilica of Santa Croce,1316.1,5442,0,0.0,PASS
+Basilica of Santa Croce,1320.0,5442,0,0.0,PASS
+Basilica of Santa Croce,1321.3,5453,0,0.0,PASS
+Basilica of Santa Croce,1322.6,5453,0,0.0,PASS
+Basilica of Santa Croce,1325.2,5468,0,0.0,PASS
+Basilica of Santa Croce,1327.8,5468,0,0.0,PASS
+Basilica of Santa Croce,1329.1,5468,0,0.0,PASS
+Basilica of Santa Croce,1333.0,5468,0,0.0,PASS
+Basilica of Santa Croce,1335.6,5468,0,0.0,PASS
+Basilica of Santa Croce,1338.2,5484,0,0.0,PASS
+Basilica of Santa Croce,1340.8,5484,0,0.0,PASS
+Basilica of Santa Croce,1342.1,5484,0,0.0,PASS
+Basilica of Santa Croce,1346.0,5484,0,0.0,PASS
+Basilica of Santa Croce,1348.6,5484,0,0.0,PASS
+Basilica of Santa Croce,1350.0,5484,0,0.0,PASS
+Basilica of Santa Croce,1351.2,5500,0,0.0,PASS
+Basilica of Santa Croce,1353.8,5500,0,0.0,PASS
+Basilica of Santa Croce,1355.1,5500,0,0.0,PASS
+Basilica of Santa Croce,1359.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1361.6,5500,0,0.0,PASS
+Basilica of Santa Croce,1372.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1374.6,5500,0,0.0,PASS
+Basilica of Santa Croce,1377.2,5500,0,0.0,PASS
+Basilica of Santa Croce,1379.8,5500,0,0.0,PASS
+Basilica of Santa Croce,1385.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1400.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1450.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1500.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1550.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1600.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1650.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1700.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1750.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1800.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1850.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1900.0,5500,0,0.0,PASS
+Basilica of Santa Croce,1950.0,5500,0,0.0,PASS
+Basilica of Santa Croce,2000.0,5500,0,0.0,PASS
+Basilica of Santa Croce,2026.0,5500,0,0.0,PASS
+Santa Maria Novella,1279.0,3897,0,0.0,PASS
+Santa Maria Novella,1288.26,4308,0,0.0,PASS
+Santa Maria Novella,1292.89,4537,0,0.0,PASS
+Santa Maria Novella,1295.2,4549,0,0.0,PASS
+Santa Maria Novella,1297.51,4549,0,0.0,PASS
+Santa Maria Novella,1298.67,4549,0,0.0,PASS
+Santa Maria Novella,1300.0,4549,0,0.0,PASS
+Santa Maria Novella,1302.14,4549,0,0.0,PASS
+Santa Maria Novella,1303.3,4559,0,0.0,PASS
+Santa Maria Novella,1304.46,4559,0,0.0,PASS
+Santa Maria Novella,1306.77,4575,0,0.0,PASS
+Santa Maria Novella,1309.09,4575,0,0.0,PASS
+Santa Maria Novella,1310.24,4575,0,0.0,PASS
+Santa Maria Novella,1313.71,4575,0,0.0,PASS
+Santa Maria Novella,1316.03,4575,0,0.0,PASS
+Santa Maria Novella,1318.34,4591,0,0.0,PASS
+Santa Maria Novella,1320.66,4591,0,0.0,PASS
+Santa Maria Novella,1321.81,4591,0,0.0,PASS
+Santa Maria Novella,1325.29,4591,0,0.0,PASS
+Santa Maria Novella,1327.6,4591,0,0.0,PASS
+Santa Maria Novella,1329.91,4607,0,0.0,PASS
+Santa Maria Novella,1332.23,4607,0,0.0,PASS
+Santa Maria Novella,1333.39,4607,0,0.0,PASS
+Santa Maria Novella,1336.86,4607,0,0.0,PASS
+Santa Maria Novella,1339.17,4607,0,0.0,PASS
+Santa Maria Novella,1348.43,4607,0,0.0,PASS
+Santa Maria Novella,1350.0,4607,0,0.0,PASS
+Santa Maria Novella,1350.74,4607,0,0.0,PASS
+Santa Maria Novella,1353.06,4607,0,0.0,PASS
+Santa Maria Novella,1355.37,4607,0,0.0,PASS
+Santa Maria Novella,1360.0,4607,0,0.0,PASS
+Santa Maria Novella,1400.0,4607,0,0.0,PASS
+Santa Maria Novella,1450.0,4607,0,0.0,PASS
+Santa Maria Novella,1500.0,4607,0,0.0,PASS
+Santa Maria Novella,1550.0,4607,0,0.0,PASS
+Santa Maria Novella,1600.0,4607,0,0.0,PASS
+Santa Maria Novella,1650.0,4607,0,0.0,PASS
+Santa Maria Novella,1700.0,4607,0,0.0,PASS
+Santa Maria Novella,1750.0,4607,0,0.0,PASS
+Santa Maria Novella,1800.0,4607,0,0.0,PASS
+Santa Maria Novella,1850.0,4607,0,0.0,PASS
+Santa Maria Novella,1900.0,4607,0,0.0,PASS
+Santa Maria Novella,1950.0,4607,0,0.0,PASS
+Santa Maria Novella,2000.0,4607,0,0.0,PASS
+Santa Maria Novella,2026.0,4607,0,0.0,PASS
+Palazzo del Bargello,1255.0,2897,0,0.0,PASS
+Palazzo del Bargello,1255.59,2897,0,0.0,PASS
+Palazzo del Bargello,1256.06,2897,0,0.0,PASS
+Palazzo del Bargello,1256.53,2897,0,0.0,PASS
+Palazzo del Bargello,1256.77,3111,0,0.0,PASS
+Palazzo del Bargello,1257.0,3111,0,0.0,PASS
+Palazzo del Bargello,1257.65,3111,0,0.0,PASS
+Palazzo del Bargello,1257.94,3111,0,0.0,PASS
+Palazzo del Bargello,1258.53,3111,0,0.0,PASS
+Palazzo del Bargello,1258.94,3172,0,0.0,PASS
+Palazzo del Bargello,1259.12,3176,0,0.0,PASS
+Palazzo del Bargello,1259.82,3176,0,0.0,PASS
+Palazzo del Bargello,1260.0,3176,0,0.0,PASS
+Palazzo del Bargello,1300.0,3176,0,0.0,PASS
+Palazzo del Bargello,1350.0,3176,0,0.0,PASS
+Palazzo del Bargello,1400.0,3176,0,0.0,PASS
+Palazzo del Bargello,1450.0,3176,0,0.0,PASS
+Palazzo del Bargello,1500.0,3176,0,0.0,PASS
+Palazzo del Bargello,1550.0,3176,0,0.0,PASS
+Palazzo del Bargello,1600.0,3176,0,0.0,PASS
+Palazzo del Bargello,1650.0,3176,0,0.0,PASS
+Palazzo del Bargello,1700.0,3176,0,0.0,PASS
+Palazzo del Bargello,1750.0,3176,0,0.0,PASS
+Palazzo del Bargello,1800.0,3176,0,0.0,PASS
+Palazzo del Bargello,1850.0,3176,0,0.0,PASS
+Palazzo del Bargello,1900.0,3176,0,0.0,PASS
+Palazzo del Bargello,1950.0,3176,0,0.0,PASS
+Palazzo del Bargello,2000.0,3176,0,0.0,PASS
+Palazzo del Bargello,2026.0,3176,0,0.0,PASS
+Palazzo Vecchio,1299.0,3019,0,0.0,PASS
+Palazzo Vecchio,1300.0,3019,0,0.0,PASS
+Palazzo Vecchio,1301.5,3019,0,0.0,PASS
+Palazzo Vecchio,1302.33,3019,0,0.0,PASS
+Palazzo Vecchio,1303.5,3019,0,0.0,PASS
+Palazzo Vecchio,1304.0,3019,0,0.0,PASS
+Palazzo Vecchio,1304.33,3019,0,0.0,PASS
+Palazzo Vecchio,1305.5,3019,0,0.0,PASS
+Palazzo Vecchio,1306.33,3019,0,0.0,PASS
+Palazzo Vecchio,1307.5,3019,0,0.0,PASS
+Palazzo Vecchio,1308.33,3019,0,0.0,PASS
+Palazzo Vecchio,1309.0,3027,0,0.0,PASS
+Palazzo Vecchio,1310.67,3027,0,0.0,PASS
+Palazzo Vecchio,1311.33,3027,0,0.0,PASS
+Palazzo Vecchio,1312.0,3027,0,0.0,PASS
+Palazzo Vecchio,1312.33,3027,0,0.0,PASS
+Palazzo Vecchio,1312.67,3027,0,0.0,PASS
+Palazzo Vecchio,1314.0,3027,0,0.0,PASS
+Palazzo Vecchio,1350.0,3027,0,0.0,PASS
+Palazzo Vecchio,1400.0,3027,0,0.0,PASS
+Palazzo Vecchio,1450.0,3027,0,0.0,PASS
+Palazzo Vecchio,1500.0,3027,0,0.0,PASS
+Palazzo Vecchio,1550.0,3027,0,0.0,PASS
+Palazzo Vecchio,1600.0,3027,0,0.0,PASS
+Palazzo Vecchio,1650.0,3027,0,0.0,PASS
+Palazzo Vecchio,1700.0,3027,0,0.0,PASS
+Palazzo Vecchio,1750.0,3027,0,0.0,PASS
+Palazzo Vecchio,1800.0,3027,0,0.0,PASS
+Palazzo Vecchio,1850.0,3027,0,0.0,PASS
+Palazzo Vecchio,1900.0,3027,0,0.0,PASS
+Palazzo Vecchio,1950.0,3027,0,0.0,PASS
+Palazzo Vecchio,2000.0,3027,0,0.0,PASS
+Palazzo Vecchio,2026.0,3027,0,0.0,PASS
+Torre di Arnolfo,1299.0,234,0,0.0,PASS
+Torre di Arnolfo,1300.0,234,0,0.0,PASS
+Torre di Arnolfo,1302.58,234,0,0.0,PASS
+Torre di Arnolfo,1306.64,234,0,0.0,PASS
+Torre di Arnolfo,1310.69,234,0,0.0,PASS
+Torre di Arnolfo,1315.23,234,0,0.0,PASS
+Torre di Arnolfo,1315.7,234,0,0.0,PASS
+Torre di Arnolfo,1319.28,234,0,0.0,PASS
+Torre di Arnolfo,1320.0,234,0,0.0,PASS
+Torre di Arnolfo,1350.0,234,0,0.0,PASS
+Torre di Arnolfo,1400.0,234,0,0.0,PASS
+Torre di Arnolfo,1450.0,234,0,0.0,PASS
+Torre di Arnolfo,1500.0,234,0,0.0,PASS
+Torre di Arnolfo,1550.0,234,0,0.0,PASS
+Torre di Arnolfo,1600.0,234,0,0.0,PASS
+Torre di Arnolfo,1650.0,234,0,0.0,PASS
+Torre di Arnolfo,1700.0,234,0,0.0,PASS
+Torre di Arnolfo,1750.0,234,0,0.0,PASS
+Torre di Arnolfo,1800.0,234,0,0.0,PASS
+Torre di Arnolfo,1850.0,234,0,0.0,PASS
+Torre di Arnolfo,1900.0,234,0,0.0,PASS
+Torre di Arnolfo,1950.0,234,0,0.0,PASS
+Torre di Arnolfo,2000.0,234,0,0.0,PASS
+Torre di Arnolfo,2026.0,234,0,0.0,PASS
+Giotto's Campanile,1334.0,365,0,0.0,PASS
+Giotto's Campanile,1337.33,365,0,0.0,PASS
+Giotto's Campanile,1337.61,365,0,0.0,PASS
+Giotto's Campanile,1342.06,365,0,0.0,PASS
+Giotto's Campanile,1342.33,365,0,0.0,PASS
+Giotto's Campanile,1346.78,365,0,0.0,PASS
+Giotto's Campanile,1347.06,365,0,0.0,PASS
+Giotto's Campanile,1350.0,365,0,0.0,PASS
+Giotto's Campanile,1352.33,365,0,0.0,PASS
+Giotto's Campanile,1352.89,365,0,0.0,PASS
+Giotto's Campanile,1358.17,365,0,0.0,PASS
+Giotto's Campanile,1359.0,365,0,0.0,PASS
+Giotto's Campanile,1400.0,365,0,0.0,PASS
+Giotto's Campanile,1450.0,365,0,0.0,PASS
+Giotto's Campanile,1500.0,365,0,0.0,PASS
+Giotto's Campanile,1550.0,365,0,0.0,PASS
+Giotto's Campanile,1600.0,365,0,0.0,PASS
+Giotto's Campanile,1650.0,365,0,0.0,PASS
+Giotto's Campanile,1700.0,365,0,0.0,PASS
+Giotto's Campanile,1750.0,365,0,0.0,PASS
+Giotto's Campanile,1800.0,365,0,0.0,PASS
+Giotto's Campanile,1850.0,365,0,0.0,PASS
+Giotto's Campanile,1900.0,365,0,0.0,PASS
+Giotto's Campanile,1950.0,365,0,0.0,PASS
+Giotto's Campanile,2000.0,365,0,0.0,PASS
+Giotto's Campanile,2026.0,365,0,0.0,PASS
+Florence Cathedral,1296.0,8728,0,0.0,PASS
+Florence Cathedral,1300.0,8728,0,0.0,PASS
+Florence Cathedral,1304.84,9751,0,0.0,PASS
+Florence Cathedral,1309.26,10307,0,0.0,PASS
+Florence Cathedral,1311.47,10321,0,0.0,PASS
+Florence Cathedral,1313.68,10321,0,0.0,PASS
+Florence Cathedral,1314.79,10321,0,0.0,PASS
+Florence Cathedral,1318.11,10321,0,0.0,PASS
+Florence Cathedral,1319.21,10337,0,0.0,PASS
+Florence Cathedral,1320.32,10337,0,0.0,PASS
+Florence Cathedral,1322.53,10353,0,0.0,PASS
+Florence Cathedral,1324.74,10353,0,0.0,PASS
+Florence Cathedral,1325.84,10353,0,0.0,PASS
+Florence Cathedral,1329.16,10353,0,0.0,PASS
+Florence Cathedral,1331.37,10353,0,0.0,PASS
+Florence Cathedral,1333.58,10369,0,0.0,PASS
+Florence Cathedral,1335.79,10369,0,0.0,PASS
+Florence Cathedral,1336.89,10369,0,0.0,PASS
+Florence Cathedral,1340.21,10369,0,0.0,PASS
+Florence Cathedral,1342.42,10369,0,0.0,PASS
+Florence Cathedral,1344.63,10385,0,0.0,PASS
+Florence Cathedral,1346.84,10385,0,0.0,PASS
+Florence Cathedral,1347.95,10385,0,0.0,PASS
+Florence Cathedral,1350.0,10385,0,0.0,PASS
+Florence Cathedral,1351.26,10385,0,0.0,PASS
+Florence Cathedral,1353.47,10385,0,0.0,PASS
+Florence Cathedral,1362.32,10385,0,0.0,PASS
+Florence Cathedral,1364.53,10385,0,0.0,PASS
+Florence Cathedral,1366.74,10385,0,0.0,PASS
+Florence Cathedral,1368.95,10385,0,0.0,PASS
+Florence Cathedral,1373.37,10385,0,0.0,PASS
+Florence Cathedral,1377.79,10385,0,0.0,PASS
+Florence Cathedral,1380.0,10385,0,0.0,PASS
+Florence Cathedral,1400.0,10385,0,0.0,PASS
+Florence Cathedral,1450.0,10385,0,0.0,PASS
+Florence Cathedral,1500.0,10385,0,0.0,PASS
+Florence Cathedral,1550.0,10385,0,0.0,PASS
+Florence Cathedral,1600.0,10385,0,0.0,PASS
+Florence Cathedral,1650.0,10385,0,0.0,PASS
+Florence Cathedral,1700.0,10385,0,0.0,PASS
+Florence Cathedral,1750.0,10385,0,0.0,PASS
+Florence Cathedral,1800.0,10385,0,0.0,PASS
+Florence Cathedral,1850.0,10385,0,0.0,PASS
+Florence Cathedral,1900.0,10385,0,0.0,PASS
+Florence Cathedral,1950.0,10385,0,0.0,PASS
+Florence Cathedral,2000.0,10385,0,0.0,PASS
+Florence Cathedral,2026.0,10385,0,0.0,PASS
+Brunelleschi's Dome,1420.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1422.61,3621,0,0.0,PASS
+Brunelleschi's Dome,1423.48,3621,0,0.0,PASS
+Brunelleschi's Dome,1424.35,3621,0,0.0,PASS
+Brunelleschi's Dome,1425.22,3621,0,0.0,PASS
+Brunelleschi's Dome,1426.96,3621,0,0.0,PASS
+Brunelleschi's Dome,1427.3,3621,0,0.0,PASS
+Brunelleschi's Dome,1429.57,3621,0,0.0,PASS
+Brunelleschi's Dome,1429.91,3621,0,0.0,PASS
+Brunelleschi's Dome,1430.43,3621,0,0.0,PASS
+Brunelleschi's Dome,1432.52,3621,0,0.0,PASS
+Brunelleschi's Dome,1434.61,3621,0,0.0,PASS
+Brunelleschi's Dome,1435.3,3621,0,0.0,PASS
+Brunelleschi's Dome,1436.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1450.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1500.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1550.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1600.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1650.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1700.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1750.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1800.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1850.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1900.0,3621,0,0.0,PASS
+Brunelleschi's Dome,1950.0,3621,0,0.0,PASS
+Brunelleschi's Dome,2000.0,3621,0,0.0,PASS
+Brunelleschi's Dome,2026.0,3621,0,0.0,PASS
+Basilica of San Lorenzo,1421.0,3125,0,0.0,PASS
+Basilica of San Lorenzo,1424.56,3581,0,0.0,PASS
+Basilica of San Lorenzo,1426.33,3581,0,0.0,PASS
+Basilica of San Lorenzo,1427.22,3600,0,0.0,PASS
+Basilica of San Lorenzo,1428.11,3600,0,0.0,PASS
+Basilica of San Lorenzo,1428.56,3600,0,0.0,PASS
+Basilica of San Lorenzo,1429.89,3601,0,0.0,PASS
+Basilica of San Lorenzo,1430.78,3601,0,0.0,PASS
+Basilica of San Lorenzo,1431.67,3617,0,0.0,PASS
+Basilica of San Lorenzo,1432.56,3617,0,0.0,PASS
+Basilica of San Lorenzo,1433.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1434.33,3617,0,0.0,PASS
+Basilica of San Lorenzo,1435.22,3617,0,0.0,PASS
+Basilica of San Lorenzo,1447.67,3617,0,0.0,PASS
+Basilica of San Lorenzo,1449.44,3617,0,0.0,PASS
+Basilica of San Lorenzo,1450.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1450.33,3617,0,0.0,PASS
+Basilica of San Lorenzo,1452.11,3617,0,0.0,PASS
+Basilica of San Lorenzo,1455.67,3617,0,0.0,PASS
+Basilica of San Lorenzo,1459.67,3617,0,0.0,PASS
+Basilica of San Lorenzo,1461.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1500.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1550.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1600.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1650.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1700.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1750.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1800.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1850.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1900.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,1950.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,2000.0,3617,0,0.0,PASS
+Basilica of San Lorenzo,2026.0,3617,0,0.0,PASS
+Ospedale degli Innocenti,1419.0,3596,0,0.0,PASS
+Ospedale degli Innocenti,1423.33,3596,0,0.0,PASS
+Ospedale degli Innocenti,1424.78,3596,0,0.0,PASS
+Ospedale degli Innocenti,1426.8,3596,0,0.0,PASS
+Ospedale degli Innocenti,1427.67,3596,0,0.0,PASS
+Ospedale degli Innocenti,1428.24,3596,0,0.0,PASS
+Ospedale degli Innocenti,1430.27,3596,0,0.0,PASS
+Ospedale degli Innocenti,1431.71,3596,0,0.0,PASS
+Ospedale degli Innocenti,1433.73,3596,0,0.0,PASS
+Ospedale degli Innocenti,1435.18,3596,0,0.0,PASS
+Ospedale degli Innocenti,1436.33,3605,0,0.0,PASS
+Ospedale degli Innocenti,1439.22,3605,0,0.0,PASS
+Ospedale degli Innocenti,1440.38,3605,0,0.0,PASS
+Ospedale degli Innocenti,1441.53,3605,0,0.0,PASS
+Ospedale degli Innocenti,1442.11,3605,0,0.0,PASS
+Ospedale degli Innocenti,1442.69,3605,0,0.0,PASS
+Ospedale degli Innocenti,1445.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1450.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1500.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1550.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1600.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1650.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1700.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1750.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1800.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1850.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1900.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,1950.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,2000.0,3605,0,0.0,PASS
+Ospedale degli Innocenti,2026.0,3605,0,0.0,PASS
+Palazzo Medici Riccardi,1444.0,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1446.67,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1447.56,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1448.8,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1449.33,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1449.69,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1450.0,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1450.93,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1451.82,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1453.07,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1453.96,2597,0,0.0,PASS
+Palazzo Medici Riccardi,1454.67,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1456.44,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1457.16,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1457.87,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1458.22,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1458.58,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1460.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1500.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1550.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1600.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1650.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1700.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1750.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1800.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1850.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1900.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,1950.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,2000.0,2606,0,0.0,PASS
+Palazzo Medici Riccardi,2026.0,2606,0,0.0,PASS
+Palazzo Strozzi,1489.0,2718,0,0.0,PASS
+Palazzo Strozzi,1497.17,2718,0,0.0,PASS
+Palazzo Strozzi,1499.89,2718,0,0.0,PASS
+Palazzo Strozzi,1500.0,2718,0,0.0,PASS
+Palazzo Strozzi,1503.7,2718,0,0.0,PASS
+Palazzo Strozzi,1505.33,2718,0,0.0,PASS
+Palazzo Strozzi,1506.42,2718,0,0.0,PASS
+Palazzo Strozzi,1510.23,2718,0,0.0,PASS
+Palazzo Strozzi,1512.96,2718,0,0.0,PASS
+Palazzo Strozzi,1516.77,2718,0,0.0,PASS
+Palazzo Strozzi,1519.49,2718,0,0.0,PASS
+Palazzo Strozzi,1521.67,2726,0,0.0,PASS
+Palazzo Strozzi,1527.11,2726,0,0.0,PASS
+Palazzo Strozzi,1529.29,2726,0,0.0,PASS
+Palazzo Strozzi,1531.47,2726,0,0.0,PASS
+Palazzo Strozzi,1532.56,2726,0,0.0,PASS
+Palazzo Strozzi,1533.64,2726,0,0.0,PASS
+Palazzo Strozzi,1538.0,2726,0,0.0,PASS
+Palazzo Strozzi,1550.0,2726,0,0.0,PASS
+Palazzo Strozzi,1600.0,2726,0,0.0,PASS
+Palazzo Strozzi,1650.0,2726,0,0.0,PASS
+Palazzo Strozzi,1700.0,2726,0,0.0,PASS
+Palazzo Strozzi,1750.0,2726,0,0.0,PASS
+Palazzo Strozzi,1800.0,2726,0,0.0,PASS
+Palazzo Strozzi,1850.0,2726,0,0.0,PASS
+Palazzo Strozzi,1900.0,2726,0,0.0,PASS
+Palazzo Strozzi,1950.0,2726,0,0.0,PASS
+Palazzo Strozzi,2000.0,2726,0,0.0,PASS
+Palazzo Strozzi,2026.0,2726,0,0.0,PASS
+Palazzo Pitti,1458.0,13376,0,0.0,PASS
+Palazzo Pitti,1476.67,13376,0,0.0,PASS
+Palazzo Pitti,1482.89,13376,0,0.0,PASS
+Palazzo Pitti,1491.6,13376,0,0.0,PASS
+Palazzo Pitti,1495.33,13376,0,0.0,PASS
+Palazzo Pitti,1497.82,13376,0,0.0,PASS
+Palazzo Pitti,1500.0,13376,0,0.0,PASS
+Palazzo Pitti,1506.53,13376,0,0.0,PASS
+Palazzo Pitti,1512.76,13376,0,0.0,PASS
+Palazzo Pitti,1521.47,13376,0,0.0,PASS
+Palazzo Pitti,1527.69,13376,0,0.0,PASS
+Palazzo Pitti,1532.67,13386,0,0.0,PASS
+Palazzo Pitti,1545.11,13386,0,0.0,PASS
+Palazzo Pitti,1550.0,13386,0,0.0,PASS
+Palazzo Pitti,1550.09,13386,0,0.0,PASS
+Palazzo Pitti,1555.07,13386,0,0.0,PASS
+Palazzo Pitti,1557.56,13386,0,0.0,PASS
+Palazzo Pitti,1560.04,13386,0,0.0,PASS
+Palazzo Pitti,1570.0,13386,0,0.0,PASS
+Palazzo Pitti,1600.0,13386,0,0.0,PASS
+Palazzo Pitti,1650.0,13386,0,0.0,PASS
+Palazzo Pitti,1700.0,13386,0,0.0,PASS
+Palazzo Pitti,1750.0,13386,0,0.0,PASS
+Palazzo Pitti,1800.0,13386,0,0.0,PASS
+Palazzo Pitti,1850.0,13386,0,0.0,PASS
+Palazzo Pitti,1900.0,13386,0,0.0,PASS
+Palazzo Pitti,1950.0,13386,0,0.0,PASS
+Palazzo Pitti,2000.0,13386,0,0.0,PASS
+Palazzo Pitti,2026.0,13386,0,0.0,PASS
+Fortezza da Basso,1534.0,52733,0,0.0,PASS
+Fortezza da Basso,1534.35,52733,0,0.0,PASS
+Fortezza da Basso,1534.63,52733,0,0.0,PASS
+Fortezza da Basso,1534.92,52733,0,0.0,PASS
+Fortezza da Basso,1535.06,52947,0,0.0,PASS
+Fortezza da Basso,1535.2,52947,0,0.0,PASS
+Fortezza da Basso,1535.59,52947,0,0.0,PASS
+Fortezza da Basso,1535.77,52947,0,0.0,PASS
+Fortezza da Basso,1536.12,52947,0,0.0,PASS
+Fortezza da Basso,1536.37,53008,0,0.0,PASS
+Fortezza da Basso,1536.47,53012,0,0.0,PASS
+Fortezza da Basso,1536.89,53012,0,0.0,PASS
+Fortezza da Basso,1537.0,53012,0,0.0,PASS
+Fortezza da Basso,1550.0,53012,0,0.0,PASS
+Fortezza da Basso,1600.0,53012,0,0.0,PASS
+Fortezza da Basso,1650.0,53012,0,0.0,PASS
+Fortezza da Basso,1700.0,53012,0,0.0,PASS
+Fortezza da Basso,1750.0,53012,0,0.0,PASS
+Fortezza da Basso,1800.0,53012,0,0.0,PASS
+Fortezza da Basso,1850.0,53012,0,0.0,PASS
+Fortezza da Basso,1900.0,53012,0,0.0,PASS
+Fortezza da Basso,1950.0,53012,0,0.0,PASS
+Fortezza da Basso,2000.0,53012,0,0.0,PASS
+Fortezza da Basso,2026.0,53012,0,0.0,PASS
+Uffizi,1560.0,7286,0,0.0,PASS
+Uffizi,1563.5,7286,0,0.0,PASS
+Uffizi,1564.67,7286,0,0.0,PASS
+Uffizi,1566.3,7286,0,0.0,PASS
+Uffizi,1567.0,7286,0,0.0,PASS
+Uffizi,1567.47,7286,0,0.0,PASS
+Uffizi,1569.1,7286,0,0.0,PASS
+Uffizi,1570.27,7286,0,0.0,PASS
+Uffizi,1571.9,7286,0,0.0,PASS
+Uffizi,1573.07,7286,0,0.0,PASS
+Uffizi,1574.0,7296,0,0.0,PASS
+Uffizi,1576.33,7296,0,0.0,PASS
+Uffizi,1577.27,7296,0,0.0,PASS
+Uffizi,1578.2,7296,0,0.0,PASS
+Uffizi,1578.67,7296,0,0.0,PASS
+Uffizi,1579.13,7296,0,0.0,PASS
+Uffizi,1581.0,7296,0,0.0,PASS
+Uffizi,1600.0,7296,0,0.0,PASS
+Uffizi,1650.0,7296,0,0.0,PASS
+Uffizi,1700.0,7296,0,0.0,PASS
+Uffizi,1750.0,7296,0,0.0,PASS
+Uffizi,1800.0,7296,0,0.0,PASS
+Uffizi,1850.0,7296,0,0.0,PASS
+Uffizi,1900.0,7296,0,0.0,PASS
+Uffizi,1950.0,7296,0,0.0,PASS
+Uffizi,2000.0,7296,0,0.0,PASS
+Uffizi,2026.0,7296,0,0.0,PASS
+Forte di Belvedere,1590.0,12093,0,0.0,PASS
+Forte di Belvedere,1590.59,12093,0,0.0,PASS
+Forte di Belvedere,1591.06,12093,0,0.0,PASS
+Forte di Belvedere,1591.53,12093,0,0.0,PASS
+Forte di Belvedere,1591.77,12307,0,0.0,PASS
+Forte di Belvedere,1592.0,12307,0,0.0,PASS
+Forte di Belvedere,1592.65,12307,0,0.0,PASS
+Forte di Belvedere,1592.94,12307,0,0.0,PASS
+Forte di Belvedere,1593.53,12307,0,0.0,PASS
+Forte di Belvedere,1593.94,12368,0,0.0,PASS
+Forte di Belvedere,1594.12,12372,0,0.0,PASS
+Forte di Belvedere,1594.82,12372,0,0.0,PASS
+Forte di Belvedere,1595.0,12372,0,0.0,PASS
+Forte di Belvedere,1600.0,12372,0,0.0,PASS
+Forte di Belvedere,1650.0,12372,0,0.0,PASS
+Forte di Belvedere,1700.0,12372,0,0.0,PASS
+Forte di Belvedere,1750.0,12372,0,0.0,PASS
+Forte di Belvedere,1800.0,12372,0,0.0,PASS
+Forte di Belvedere,1850.0,12372,0,0.0,PASS
+Forte di Belvedere,1900.0,12372,0,0.0,PASS
+Forte di Belvedere,1950.0,12372,0,0.0,PASS
+Forte di Belvedere,2000.0,12372,0,0.0,PASS
+Forte di Belvedere,2026.0,12372,0,0.0,PASS
+Loggia del Mercato Nuovo,1547.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1547.87,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1548.74,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1548.96,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1549.17,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1549.39,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1549.61,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1550.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1550.04,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1550.26,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1550.91,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1600.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1650.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1700.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1750.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1800.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1850.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1900.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,1950.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,2000.0,822,0,0.0,PASS
+Loggia del Mercato Nuovo,2026.0,822,0,0.0,PASS
+Great Synagogue,1874.0,1694,0,0.0,PASS
+Great Synagogue,1875.3,1694,0,0.0,PASS
+Great Synagogue,1875.74,1694,0,0.0,PASS
+Great Synagogue,1876.17,1694,0,0.0,PASS
+Great Synagogue,1876.61,1694,0,0.0,PASS
+Great Synagogue,1877.48,1694,0,0.0,PASS
+Great Synagogue,1877.65,1694,0,0.0,PASS
+Great Synagogue,1878.78,1694,0,0.0,PASS
+Great Synagogue,1879.22,1694,0,0.0,PASS
+Great Synagogue,1880.26,1694,0,0.0,PASS
+Great Synagogue,1881.3,1694,0,0.0,PASS
+Great Synagogue,1881.65,1694,0,0.0,PASS
+Great Synagogue,1882.0,1694,0,0.0,PASS
+Great Synagogue,1900.0,1694,0,0.0,PASS
+Great Synagogue,1950.0,1694,0,0.0,PASS
+Great Synagogue,2000.0,1694,0,0.0,PASS
+Great Synagogue,2026.0,1694,0,0.0,PASS
+Piazzale Michelangelo,1869.0,78,0,0.0,PASS
+Piazzale Michelangelo,1869.38,78,0,0.0,PASS
+Piazzale Michelangelo,1869.5,78,0,0.0,PASS
+Piazzale Michelangelo,1900.0,78,0,0.0,PASS
+Piazzale Michelangelo,1950.0,78,0,0.0,PASS
+Piazzale Michelangelo,2000.0,78,0,0.0,PASS
+Piazzale Michelangelo,2026.0,78,0,0.0,PASS
+Santa Maria Novella station,1932.0,3252,0,0.0,PASS
+Santa Maria Novella station,1932.51,3252,0,0.0,PASS
+Santa Maria Novella station,1932.76,3252,0,0.0,PASS
+Santa Maria Novella station,1933.01,3287,0,0.0,PASS
+Santa Maria Novella station,1933.14,3298,0,0.0,PASS
+Santa Maria Novella station,1933.27,3298,0,0.0,PASS
+Santa Maria Novella station,1933.39,3817,0,0.0,PASS
+Santa Maria Novella station,1933.52,3817,0,0.0,PASS
+Santa Maria Novella station,1933.77,8951,0,0.0,PASS
+Santa Maria Novella station,1933.82,8951,0,0.0,PASS
+Santa Maria Novella station,1933.95,8951,0,0.0,PASS
+Santa Maria Novella station,1950.0,8951,0,0.0,PASS
+Santa Maria Novella station,2000.0,8951,0,0.0,PASS
+Santa Maria Novella station,2026.0,8951,0,0.0,PASS
+Artemio Franchi stadium,1930.8,8367,0,0.0,PASS
+Artemio Franchi stadium,1930.84,8367,0,0.0,PASS
+Artemio Franchi stadium,1931.11,8493,0,0.0,PASS
+Artemio Franchi stadium,1931.13,8597,0,0.0,PASS
+Artemio Franchi stadium,1931.16,8705,0,0.0,PASS
+Artemio Franchi stadium,1931.18,8821,0,0.0,PASS
+Artemio Franchi stadium,1931.21,9423,0,0.0,PASS
+Artemio Franchi stadium,1931.23,9906,0,0.0,PASS
+Artemio Franchi stadium,1931.26,10403,0,0.0,PASS
+Artemio Franchi stadium,1931.29,10916,0,0.0,PASS
+Artemio Franchi stadium,1931.31,11442,0,0.0,PASS
+Artemio Franchi stadium,1931.34,11980,0,0.0,PASS
+Artemio Franchi stadium,1931.36,12524,0,0.0,PASS
+Artemio Franchi stadium,1931.39,13068,0,0.0,PASS
+Artemio Franchi stadium,1931.41,13607,0,0.0,PASS
+Artemio Franchi stadium,1931.44,14134,0,0.0,PASS
+Artemio Franchi stadium,1931.46,14646,0,0.0,PASS
+Artemio Franchi stadium,1931.49,15142,0,0.0,PASS
+Artemio Franchi stadium,1931.52,15624,0,0.0,PASS
+Artemio Franchi stadium,1931.54,16096,0,0.0,PASS
+Artemio Franchi stadium,1931.57,16563,0,0.0,PASS
+Artemio Franchi stadium,1931.59,17030,0,0.0,PASS
+Artemio Franchi stadium,1931.62,17503,0,0.0,PASS
+Artemio Franchi stadium,1931.64,17986,0,0.0,PASS
+Artemio Franchi stadium,1931.67,18483,0,0.0,PASS
+Artemio Franchi stadium,1931.69,18996,0,0.0,PASS
+Artemio Franchi stadium,1931.72,19522,0,0.0,PASS
+Artemio Franchi stadium,1931.74,20060,0,0.0,PASS
+Artemio Franchi stadium,1931.77,20604,0,0.0,PASS
+Artemio Franchi stadium,1931.8,21148,0,0.0,PASS
+Artemio Franchi stadium,1931.82,21687,0,0.0,PASS
+Artemio Franchi stadium,1931.85,22214,0,0.0,PASS
+Artemio Franchi stadium,1931.87,22726,0,0.0,PASS
+Artemio Franchi stadium,1931.9,23197,0,0.0,PASS
+Artemio Franchi stadium,1931.92,23578,0,0.0,PASS
+Artemio Franchi stadium,1931.95,23946,0,0.0,PASS
+Artemio Franchi stadium,1931.97,24304,0,0.0,PASS
+Artemio Franchi stadium,1932.0,24527,0,0.0,PASS
+Artemio Franchi stadium,1950.0,24527,0,0.0,PASS
+Artemio Franchi stadium,2000.0,24527,0,0.0,PASS
+Artemio Franchi stadium,2026.0,24527,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1324.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1324.68,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1325.45,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1326.23,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1327.09,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1327.18,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1327.86,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1328.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1350.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1400.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1450.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1500.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1550.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1600.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1650.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1700.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1750.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1800.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1850.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1900.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,1950.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,2000.0,299,0,0.0,PASS
+Arnolfo's Tower of Porta San Niccolo,2026.0,299,0,0.0,PASS
+Porta Romana,1327.0,706,0,0.0,PASS
+Porta Romana,1327.17,706,0,0.0,PASS
+Porta Romana,1327.33,729,0,0.0,PASS
+Porta Romana,1327.44,729,0,0.0,PASS
+Porta Romana,1327.5,729,0,0.0,PASS
+Porta Romana,1327.56,772,0,0.0,PASS
+Porta Romana,1327.58,772,0,0.0,PASS
+Porta Romana,1327.61,773,0,0.0,PASS
+Porta Romana,1327.83,773,0,0.0,PASS
+Porta Romana,1327.87,776,0,0.0,PASS
+Porta Romana,1328.0,776,0,0.0,PASS
+Porta Romana,1350.0,776,0,0.0,PASS
+Porta Romana,1400.0,776,0,0.0,PASS
+Porta Romana,1450.0,776,0,0.0,PASS
+Porta Romana,1500.0,776,0,0.0,PASS
+Porta Romana,1550.0,776,0,0.0,PASS
+Porta Romana,1600.0,776,0,0.0,PASS
+Porta Romana,1650.0,776,0,0.0,PASS
+Porta Romana,1700.0,776,0,0.0,PASS
+Porta Romana,1750.0,776,0,0.0,PASS
+Porta Romana,1800.0,776,0,0.0,PASS
+Porta Romana,1850.0,776,0,0.0,PASS
+Porta Romana,1900.0,776,0,0.0,PASS
+Porta Romana,1950.0,776,0,0.0,PASS
+Porta Romana,2000.0,776,0,0.0,PASS
+Porta Romana,2026.0,776,0,0.0,PASS
+San Miniato al Monte,1013.0,1340,0,0.0,PASS
+San Miniato al Monte,1020.73,1505,0,0.0,PASS
+San Miniato al Monte,1024.6,1505,0,0.0,PASS
+San Miniato al Monte,1026.53,1523,0,0.0,PASS
+San Miniato al Monte,1028.47,1523,0,0.0,PASS
+San Miniato al Monte,1029.43,1523,0,0.0,PASS
+San Miniato al Monte,1032.33,1524,0,0.0,PASS
+San Miniato al Monte,1034.27,1524,0,0.0,PASS
+San Miniato al Monte,1036.2,1540,0,0.0,PASS
+San Miniato al Monte,1038.13,1540,0,0.0,PASS
+San Miniato al Monte,1039.1,1540,0,0.0,PASS
+San Miniato al Monte,1042.0,1540,0,0.0,PASS
+San Miniato al Monte,1043.93,1540,0,0.0,PASS
+San Miniato al Monte,1050.0,1540,0,0.0,PASS
+San Miniato al Monte,1071.0,1540,0,0.0,PASS
+San Miniato al Monte,1074.87,1540,0,0.0,PASS
+San Miniato al Monte,1076.8,1540,0,0.0,PASS
+San Miniato al Monte,1080.67,1551,0,0.0,PASS
+San Miniato al Monte,1088.4,1551,0,0.0,PASS
+San Miniato al Monte,1097.1,1557,0,0.0,PASS
+San Miniato al Monte,1100.0,1559,0,0.0,PASS
+San Miniato al Monte,1150.0,1559,0,0.0,PASS
+San Miniato al Monte,1200.0,1559,0,0.0,PASS
+San Miniato al Monte,1250.0,1559,0,0.0,PASS
+San Miniato al Monte,1300.0,1559,0,0.0,PASS
+San Miniato al Monte,1350.0,1559,0,0.0,PASS
+San Miniato al Monte,1400.0,1559,0,0.0,PASS
+San Miniato al Monte,1450.0,1559,0,0.0,PASS
+San Miniato al Monte,1500.0,1559,0,0.0,PASS
+San Miniato al Monte,1550.0,1559,0,0.0,PASS
+San Miniato al Monte,1600.0,1559,0,0.0,PASS
+San Miniato al Monte,1650.0,1559,0,0.0,PASS
+San Miniato al Monte,1700.0,1559,0,0.0,PASS
+San Miniato al Monte,1750.0,1559,0,0.0,PASS
+San Miniato al Monte,1800.0,1559,0,0.0,PASS
+San Miniato al Monte,1850.0,1559,0,0.0,PASS
+San Miniato al Monte,1900.0,1559,0,0.0,PASS
+San Miniato al Monte,1950.0,1559,0,0.0,PASS
+San Miniato al Monte,2000.0,1559,0,0.0,PASS
+San Miniato al Monte,2026.0,1559,0,0.0,PASS

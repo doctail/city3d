@@ -201,3 +201,9 @@ Generato da story.json. Fonti secondarie (Wikipedia EN/IT salvo dove indicato), 
 - bridges: Ponte Vespucci 1957 (medium): [S7](https://it.wikipedia.org/wiki/Ponti_di_Firenze)
 - bridges: Ponte San Niccolo 1837, distrutto 1944.6 (medium): [S7](https://it.wikipedia.org/wiki/Ponti_di_Firenze)
 - bridges: Ponte San Niccolo rebuilt 1949 (medium): [S7](https://it.wikipedia.org/wiki/Ponti_di_Firenze)
+
+## Aggiunte del 24/12/2026 (cartelli per riempire i secoli vuoti)
+- 250, leggenda di San Miniato (testa raccolta, Arno attraversato): S68 https://en.wikipedia.org/wiki/Minias (visto via ricerca web: la pagina non e' stata letta per intero; e' una leggenda e il cartello lo dice).
+- 781 e 786, Carlo Magno a Firenze: S2.
+- 854, contee di Fiesole e Firenze unite, sede del conte a Firenze: S2.
+

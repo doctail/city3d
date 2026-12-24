@@ -934,6 +934,10 @@
   "S67": {
    "url": "https://www502.regione.toscana.it/geoscopio/download/tematici/periodizzazione_sedimi_edilizi/periodizzazione_sedimi_edilizi.zip",
    "title": "Regione Toscana: Sedime edificato periodizzato (CC BY)"
+  },
+  "S68": {
+   "url": "https://en.wikipedia.org/wiki/Minias",
+   "title": "Wikipedia: Minias of Florence"
   }
  },
  "history": {
@@ -3122,7 +3126,89 @@
    }
   ],
   "rmin": 0.5,
-  "rmax": 8.0
+  "rmax": 8.0,
+  "orbit": {
+   "zoom_in": 1.5,
+   "zoom_out": 1.5,
+   "hold_min": 2.5,
+   "deg_s": 1.8,
+   "el": 36,
+   "dem": true,
+   "terrain_z": true,
+   "c_path": [
+    [
+     -59,
+     0,
+     0
+    ],
+    [
+     1200,
+     0,
+     0
+    ],
+    [
+     1340,
+     -30,
+     0
+    ],
+    [
+     1700,
+     -80,
+     200
+    ],
+    [
+     1900,
+     -150,
+     400
+    ],
+    [
+     1950,
+     -200,
+     450
+    ],
+    [
+     2026,
+     -600,
+     500
+    ]
+   ],
+   "alt_path": [
+    [
+     -59,
+     620
+    ],
+    [
+     1100,
+     820
+    ],
+    [
+     1300,
+     1100
+    ],
+    [
+     1700,
+     1400
+    ],
+    [
+     1900,
+     2000
+    ],
+    [
+     1950,
+     2400
+    ],
+    [
+     2026,
+     2900
+    ]
+   ],
+   "spin": {
+    "until_t": 240,
+    "deg_s": 4.2,
+    "ramp": 20
+   }
+  },
+  "gap_cap": 9.5
  },
  "montaggio": {
   "style": "mattia",
@@ -3202,6 +3288,22 @@
     "shot": "medium"
    },
    {
+    "y": 250,
+    "title": "The saint who carried his head",
+    "lines": [
+     "Legend says Minias, beheaded by the Romans, picked up his head,",
+     "crossed the Arno and walked up the hill."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S68"
+    ],
+    "conf": "low",
+    "kind": "legend",
+    "target": "area:[43.7690,11.2560,400]",
+    "shot": "medium"
+   },
+   {
     "y": 393,
     "title": "A church for a saint's visit",
     "lines": [
@@ -3231,6 +3333,37 @@
     "conf": "medium",
     "kind": "people",
     "target": "area:[43.7715,11.2548,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 786,
+    "title": "Charlemagne in town",
+    "lines": [
+     "He stops in Florence at least twice, in 781 and 786."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[43.7715,11.2548,500]",
+    "shot": "medium"
+   },
+   {
+    "y": 854,
+    "title": "Florence takes over Fiesole",
+    "lines": [
+     "The two counties are merged, and the count moves to Florence,",
+     "not to the old hill town above it."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "area:[43.7715,11.2548,500]",
     "shot": "medium"
    },
    {
@@ -3654,6 +3787,22 @@
     "shot": "medium"
    },
    {
+    "y": 1550,
+    "title": "The stone of shame",
+    "lines": [
+     "Insolvent debtors are paddled on a marble wheel in the market.",
+     "Bare-bottomed, in public."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S14"
+    ],
+    "conf": "low",
+    "kind": "saying",
+    "target": "Loggia del Mercato Nuovo",
+    "shot": "medium"
+   },
+   {
     "y": 1557,
     "title": "The bridge falls again",
     "lines": [
@@ -3763,22 +3912,6 @@
     "shot": "medium"
    },
    {
-    "y": 1550,
-    "title": "The stone of shame",
-    "lines": [
-     "Insolvent debtors are paddled on a marble wheel in the market.",
-     "Bare-bottomed, in public."
-    ],
-    "hold_s": 3.5,
-    "src": [
-     "S14"
-    ],
-    "conf": "low",
-    "kind": "saying",
-    "target": "Loggia del Mercato Nuovo",
-    "shot": "medium"
-   },
-   {
     "y": 1642,
     "title": "Galileo dies under house arrest",
     "lines": [
@@ -3855,6 +3988,22 @@
     "shot": "medium"
    },
    {
+    "y": 1850,
+    "title": "A steak with an English name",
+    "lines": [
+     "\"Bistecca\" comes from \"beef-steak\": 2 to 3 pounds, grilled, served rare.",
+     "One story credits English residents of the 1800s."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S13"
+    ],
+    "conf": "medium",
+    "kind": "food",
+    "target": "area:[43.7715,11.2548,300]",
+    "shot": "medium"
+   },
+   {
     "y": 1865,
     "title": "Capital of Italy",
     "lines": [
@@ -3916,22 +4065,6 @@
     "kind": "food",
     "target": "area:[43.7715,11.2550,1500]",
     "shot": "wide"
-   },
-   {
-    "y": 1850,
-    "title": "A steak with an English name",
-    "lines": [
-     "\"Bistecca\" comes from \"beef-steak\": 2 to 3 pounds, grilled, served rare.",
-     "One story credits English residents of the 1800s."
-    ],
-    "hold_s": 3.5,
-    "src": [
-     "S13"
-    ],
-    "conf": "medium",
-    "kind": "food",
-    "target": "area:[43.7715,11.2548,300]",
-    "shot": "medium"
    },
    {
     "y": 1919,
@@ -4064,5 +4197,19 @@
  "_notes": [
   "Wall rings, zones, bridge lines and fire/flood areas are drawn by hand [approximate].",
   "Placement years (source gives only a period): 130 amphitheater, 1550 stone of shame, 1650 Rificolona, 1850 steak."
- ]
+ ],
+ "qa": {
+  "accept": [
+   {
+    "check": "corridoi",
+    "where": [
+     43.77966,
+     11.24845,
+     520,
+     200
+    ],
+    "reason": "rail yard of Santa Maria Novella station and the avenue beside it: opened after 1848, open ground before (gardens)"
+   }
+  ]
+ }
 }

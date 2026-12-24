@@ -1,0 +1,778 @@
+{
+ "didascalie": [],
+ "soste": [
+  {
+   "t_in": 35.14,
+   "t_out": 40.64,
+   "title": "The Roman theater",
+   "sub": "AD 50"
+  },
+  {
+   "t_in": 168.62,
+   "t_out": 174.12,
+   "title": "The Baptistery of Saint John",
+   "sub": "1128"
+  },
+  {
+   "t_in": 273.92,
+   "t_out": 279.92,
+   "title": "Ponte Vecchio, rebuilt",
+   "sub": "1345"
+  },
+  {
+   "t_in": 286.75,
+   "t_out": 292.75,
+   "title": "Giotto's bell tower is finished",
+   "sub": "1359"
+  },
+  {
+   "t_in": 325.39,
+   "t_out": 331.39,
+   "title": "Brunelleschi's dome",
+   "sub": "1436"
+  },
+  {
+   "t_in": 349.45,
+   "t_out": 354.95,
+   "title": "A new facade for Santa Maria Novella",
+   "sub": "1470"
+  },
+  {
+   "t_in": 419.45,
+   "t_out": 425.45,
+   "title": "Palazzo Pitti grows",
+   "sub": "1570"
+  },
+  {
+   "t_in": 431.14,
+   "t_out": 437.14,
+   "title": "The Uffizi",
+   "sub": "1581"
+  },
+  {
+   "t_in": 544.67,
+   "t_out": 550.17,
+   "title": "The Great Synagogue",
+   "sub": "1882"
+  },
+  {
+   "t_in": 594.47,
+   "t_out": 600.47,
+   "title": "The Arno in the streets",
+   "sub": "1966"
+  }
+ ],
+ "subscribe_t": 90.0,
+ "cards": [
+  {
+   "t_in": 4.4,
+   "t_out": 8.4,
+   "date": "59 BC",
+   "title": "A river, a ford, a ring of hills",
+   "lines": [
+    "Rome plants a colony for veterans on the Arno.",
+    "59 BC is the traditional date; many scholars say a little later."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 14.53,
+   "t_out": 18.03,
+   "date": "30 BC",
+   "title": "The flowering town",
+   "lines": [
+    "Romans call it Florentia. A grid of streets fills 50 acres of plain.",
+    "Those streets are still on the map."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 27.53,
+   "t_out": 33.03,
+   "date": "AD 50",
+   "title": "A theater under the palace",
+   "lines": [
+    "Its remains still hide under Palazzo Vecchio."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 50.14,
+   "t_out": 53.64,
+   "date": "AD 123",
+   "title": "The first bridge",
+   "lines": [
+    "The road from Rome needs a way across the Arno.",
+    "The crossing is still here: Ponte Vecchio."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 63.14,
+   "t_out": 66.64,
+   "date": "AD 250",
+   "title": "The saint who carried his head",
+   "lines": [
+    "Legend says Minias, beheaded by the Romans, picked up his head,",
+    "crossed the Arno and walked up the hill."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 76.14,
+   "t_out": 81.64,
+   "date": "AD 393",
+   "title": "A church for a saint's visit",
+   "lines": [
+    "Saint Ambrose comes from Milan and consecrates San Lorenzo."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 91.14,
+   "t_out": 94.64,
+   "date": "AD 550",
+   "title": "A shrunken town",
+   "lines": [
+    "War between Byzantines and Goths. The city may fall to about 1,000 people."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 104.14,
+   "t_out": 107.64,
+   "date": "AD 786",
+   "title": "Charlemagne in town",
+   "lines": [
+    "He stops in Florence at least twice, in 781 and 786."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 117.14,
+   "t_out": 120.64,
+   "date": "AD 854",
+   "title": "Florence takes over Fiesole",
+   "lines": [
+    "The two counties are merged, and the count moves to Florence,",
+    "not to the old hill town above it."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 130.14,
+   "t_out": 135.64,
+   "date": "1013",
+   "title": "Green and white on the hill",
+   "lines": [
+    "Work begins on San Miniato al Monte."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 145.14,
+   "t_out": 148.64,
+   "date": "1078",
+   "title": "New walls for the Baptistery",
+   "lines": [
+    "A larger ring takes in the Baptistery and the old cathedral.",
+    "Dante will call it the ancient circle."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 152.65,
+   "t_out": 158.15,
+   "date": "1097",
+   "title": "Three flints from Jerusalem",
+   "lines": [
+    "Legend: Pazzino de' Pazzi was first over the walls and brought back three stones.",
+    "Florence still strikes its Easter fire from them."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 162.38,
+   "t_out": 165.88,
+   "date": "1117",
+   "title": "The Arno takes the bridge",
+   "lines": [
+    "A flood destroys it. It is rebuilt in stone."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 183.5,
+   "t_out": 187.0,
+   "date": "1175",
+   "title": "The city turns and doubles",
+   "lines": [
+    "New walls swallow the suburbs outside the gates."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 195.67,
+   "t_out": 201.17,
+   "date": "1216",
+   "title": "\"What is done is done\"",
+   "lines": [
+    "A broken engagement ends in murder on the old bridge.",
+    "\"Cosa fatta capo ha\": tradition says the feud of Guelfs and Ghibellines begins."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 208.35,
+   "t_out": 211.85,
+   "date": "1250",
+   "title": "Cut down the towers",
+   "lines": [
+    "The new popular government caps private towers at about 30 meters.",
+    "A skyline of family fortresses is lowered."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 212.27,
+   "t_out": 215.77,
+   "date": "1252",
+   "title": "A lily in gold",
+   "lines": [
+    "Florence strikes the florin: 3.5 grams of fine gold, a lily on one side.",
+    "Europe learns to trust it."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 221.48,
+   "t_out": 226.98,
+   "date": "1279",
+   "title": "The friars build big",
+   "lines": [
+    "Dominicans start Santa Maria Novella; Franciscans follow at Santa Croce."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 228.03,
+   "t_out": 232.03,
+   "date": "1284",
+   "title": "A wall for a giant city",
+   "lines": [
+    "8.5 kilometers, 12 great gates, 63 towers.",
+    "It marks the edge of the old city until 1865."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 234.57,
+   "t_out": 240.07,
+   "date": "1296",
+   "title": "A cathedral with no plan for its roof",
+   "lines": [
+    "Arnolfo di Cambio lays out Santa Maria del Fiore."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 240.7,
+   "t_out": 246.2,
+   "date": "1299",
+   "title": "A palace for the priors",
+   "lines": [
+    "Palazzo della Signoria rises, its tower about 94 meters."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 246.83,
+   "t_out": 252.33,
+   "date": "1302",
+   "title": "Dante is thrown out",
+   "lines": [
+    "Sentenced to exile, then to death. He never comes home."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 252.86,
+   "t_out": 256.36,
+   "date": "1304",
+   "title": "A priest with a torch",
+   "lines": [
+    "In the war between Whites and Blacks, Neri Abati sets fire to his enemies' houses."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 262.56,
+   "t_out": 266.06,
+   "date": "1333",
+   "title": "The first great flood",
+   "lines": [
+    "The Arno sweeps away the bridges. Only two piers of the old one remain."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 268.0,
+   "t_out": 273.5,
+   "date": "1343",
+   "title": "The duke who had to run",
+   "lines": [
+    "Florence hires a French duke, Walter of Brienne. He rules like a tyrant.",
+    "Within a year he is forced out and barely escapes."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 280.43,
+   "t_out": 284.43,
+   "date": "1348",
+   "title": "The Black Death",
+   "lines": [
+    "It arrives in March. Boccaccio writes of bodies in the streets.",
+    "The city that neared 100,000 empties."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 296.64,
+   "t_out": 302.14,
+   "date": "1378",
+   "title": "The wool workers take power",
+   "lines": [
+    "The Ciompi storm the palace and make a wool comber head of state.",
+    "Within weeks the radicals are crushed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 311.01,
+   "t_out": 316.51,
+   "date": "1420",
+   "title": "A dome with no scaffold from the ground",
+   "lines": [
+    "Brunelleschi wins the contest and raises the dome.",
+    "It takes 16 years."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 319.47,
+   "t_out": 324.97,
+   "date": "1434",
+   "title": "The Medici take over",
+   "lines": [
+    "Cosimo returns from exile. Bankers rule without a crown."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 335.07,
+   "t_out": 340.57,
+   "date": "1454",
+   "title": "America's name is born here",
+   "lines": [
+    "Amerigo Vespucci is born in Florence.",
+    "A continent will carry his first name."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 341.41,
+   "t_out": 346.91,
+   "date": "1458",
+   "title": "A banker's giant house",
+   "lines": [
+    "Luca Pitti starts his palace across the river.",
+    "The Medici end up owning it."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 356.51,
+   "t_out": 362.01,
+   "date": "1478",
+   "title": "Murder at High Mass",
+   "lines": [
+    "The Pazzi strike in the cathedral. Giuliano de' Medici dies; Lorenzo escapes."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 366.02,
+   "t_out": 371.52,
+   "date": "1497",
+   "title": "The bonfire of the vanities",
+   "lines": [
+    "Savonarola's followers burn mirrors, art and books.",
+    "A year later he burns in the same square."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 373.0,
+   "t_out": 378.5,
+   "date": "1504",
+   "title": "A giant in the square",
+   "lines": [
+    "Michelangelo's David is unveiled. In 1527 a riot breaks his arm in three."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 384.02,
+   "t_out": 387.52,
+   "date": "1530",
+   "title": "A football match under siege",
+   "lines": [
+    "Imperial guns outside, and Florence plays calcio in Piazza Santa Croce.",
+    "It is still played every June."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 388.34,
+   "t_out": 393.84,
+   "date": "1534",
+   "title": "A fortress pointed inward",
+   "lines": [
+    "The new duke builds the Fortezza da Basso to keep Florence in line."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 397.22,
+   "t_out": 402.72,
+   "date": "1550",
+   "title": "The stone of shame",
+   "lines": [
+    "Insolvent debtors are paddled on a marble wheel in the market.",
+    "Bare-bottomed, in public."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 404.2,
+   "t_out": 407.7,
+   "date": "1557",
+   "title": "The bridge falls again",
+   "lines": [
+    "A flood takes Santa Trinita. Ammannati gives it its famous flat arches."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 408.12,
+   "t_out": 411.62,
+   "date": "1559",
+   "title": "Wine through a tiny window",
+   "lines": [
+    "Cosimo lets landowners sell wine straight from their palaces.",
+    "The little windows are still there."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 412.89,
+   "t_out": 418.39,
+   "date": "1565",
+   "title": "Butchers out, goldsmiths in",
+   "lines": [
+    "A decree clears the butchers off Ponte Vecchio.",
+    "Above the shops runs a private Medici passage."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 425.53,
+   "t_out": 429.03,
+   "date": "1571",
+   "title": "The ghetto",
+   "lines": [
+    "Jews are forced into a walled quarter by the old market."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 437.18,
+   "t_out": 442.68,
+   "date": "1581",
+   "title": "Offices that became a museum",
+   "lines": [
+    "Vasari's Uffizi are complete: \"uffizi\" just means offices."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 446.7,
+   "t_out": 452.2,
+   "date": "1600",
+   "title": "The oldest opera we still have",
+   "lines": [
+    "Peri's Euridice premieres at Palazzo Pitti."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 459.38,
+   "t_out": 464.88,
+   "date": "1634",
+   "title": "The lucky boar",
+   "lines": [
+    "Tacca casts a bronze boar. Drop a coin from its mouth through the grate.",
+    "Rub its nose and you will return."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 466.57,
+   "t_out": 472.07,
+   "date": "1642",
+   "title": "Galileo dies under house arrest",
+   "lines": [
+    "On the hill of Arcetri. He now rests in Santa Croce."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 473.76,
+   "t_out": 477.26,
+   "date": "1650",
+   "title": "Lanterns on sticks",
+   "lines": [
+    "Country women come to town with paper lanterns, and city boys tease them.",
+    "The Rificolona is still held every September 7."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 486.76,
+   "t_out": 492.26,
+   "date": "1700",
+   "title": "The piano is invented",
+   "lines": [
+    "Cristofori builds it for the Medici court."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 500.08,
+   "t_out": 505.58,
+   "date": "1737",
+   "title": "The last Medici",
+   "lines": [
+    "The family dies out. The house of Lorraine takes Tuscany."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 515.08,
+   "t_out": 520.58,
+   "date": "1820",
+   "title": "A girl named after the city",
+   "lines": [
+    "Florence Nightingale is born near Porta Romana."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 526.91,
+   "t_out": 530.41,
+   "date": "1850",
+   "title": "A steak with an English name",
+   "lines": [
+    "\"Bistecca\" comes from \"beef-steak\": 2 to 3 pounds, grilled, served rare.",
+    "One story credits English residents of the 1800s."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 533.58,
+   "t_out": 537.58,
+   "date": "1865",
+   "title": "Capital of Italy",
+   "lines": [
+    "For six years Florence runs the new kingdom. Down come the north walls.",
+    "Boulevards take their place."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 540.75,
+   "t_out": 544.25,
+   "date": "1880",
+   "title": "A wooden boy",
+   "lines": [
+    "Carlo Lorenzini, born in Florence, starts Pinocchio as a serial."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 551.31,
+   "t_out": 555.31,
+   "date": "1888",
+   "title": "The old market is torn down",
+   "lines": [
+    "Churches, tower houses, guild halls and the ghetto disappear.",
+    "Today it is Piazza della Repubblica."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 555.95,
+   "t_out": 559.45,
+   "date": "1891",
+   "title": "The book every Italian kitchen knows",
+   "lines": [
+    "Artusi cannot find a publisher, so he pays to print it himself."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 565.36,
+   "t_out": 570.86,
+   "date": "1919",
+   "title": "One part gin",
+   "lines": [
+    "A count asks for a stronger Americano: the Negroni, or so the story goes."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 576.27,
+   "t_out": 580.27,
+   "date": "1944",
+   "title": "The night of the mines",
+   "lines": [
+    "Retreating German troops blow up every bridge but Ponte Vecchio.",
+    "They wreck the old houses at both ends instead."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 582.68,
+   "t_out": 588.18,
+   "date": "1956",
+   "title": "Champions",
+   "lines": [
+    "Fiorentina wins its first league title with five games to spare."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 590.47,
+   "t_out": 594.47,
+   "date": "1966",
+   "title": "November 4",
+   "lines": [
+    "The Arno pours in. Cars float, oil stains the walls, books turn to pulp."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 600.51,
+   "t_out": 606.01,
+   "date": "1966",
+   "title": "The mud angels",
+   "lines": [
+    "Young volunteers from around the world dig out books and paintings by hand."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 611.53,
+   "t_out": 617.03,
+   "date": "1993",
+   "title": "A bomb by the Uffizi",
+   "lines": [
+    "A Mafia car bomb kills five people and damages the gallery."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 623.79,
+   "t_out": 627.29,
+   "date": "2025",
+   "title": "Ask a Florentine",
+   "lines": [
+    "\"Arno non cresce se Sieve non mesce\": the Arno only rises when its tributary joins in."
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 11.73,
+   "t_out": 14.53,
+   "num": "I",
+   "title": "Rome on the Arno"
+  },
+  {
+   "t_in": 142.34,
+   "t_out": 145.14,
+   "num": "II",
+   "title": "The city of towers"
+  },
+  {
+   "t_in": 211.07,
+   "t_out": 212.27,
+   "num": "III",
+   "title": "The republic of the florin"
+  },
+  {
+   "t_in": 245.63,
+   "t_out": 246.83,
+   "num": "IV",
+   "title": "Dante's city"
+  },
+  {
+   "t_in": 316.67,
+   "t_out": 319.47,
+   "num": "V",
+   "title": "The Medici"
+  },
+  {
+   "t_in": 402.72,
+   "t_out": 404.2,
+   "num": "VI",
+   "title": "The grand dukes"
+  },
+  {
+   "t_in": 530.78,
+   "t_out": 533.58,
+   "num": "VII",
+   "title": "Capital and modern city"
+  },
+  {
+   "t_in": 573.47,
+   "t_out": 576.27,
+   "num": "VIII",
+   "title": "War, mud and today"
+  }
+ ],
+ "recap": {
+  "t_in": 627.5,
+  "t_out": 647.5,
+  "text": "2,085 years beside the Arno"
+ },
+ "cta": {
+  "t_in": 647.5,
+  "t_out": 652.0,
+  "text": "Which city should grow next? Tell me in the comments"
+ },
+ "sources_card": {
+  "t_in": 652.0,
+  "t_out": 660.0,
+  "items": [
+   "Streets, parks, recent buildings: © OpenStreetMap contributors (ODbL)",
+   "Building periods: Regione Toscana, Sedime edificato periodizzato (CC BY)",
+   "Terrain: Copernicus GLO-30 DEM (ESA / European Commission), exaggerated",
+   "History: Wikipedia EN/IT (sources in the description)",
+   "Ancient city, walls, floods: approximate reconstruction"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}

@@ -306,7 +306,7 @@ def end_plan_of(story, story_mode):
     return recap, cta, src
 
 
-def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=None, bands=None):
+def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=None, bands=None, gap_cap=None):
     """Pacing story: rewind fino a y_start, pausa 'lead', poi per ogni voce (cartello o sosta, per anno) corsa + sosta a 0,2 anni/s.
     Ritorna YEARS, SOSTA_T come Timeline.build. La velocita' di corsa e' ricavata dal tempo libero (tetto 25 anni/s, con avviso)."""
     YEARS, SOSTA_T = [], []
@@ -331,18 +331,29 @@ def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=N
         warn(f'pacing story: i cartelli ({hold_t:.0f} s) riempiono il tempo ({end_t - t0:.0f} s): alza regia.duration o togli cartelli')
         free = max(0.5, free)
     rate = total / free
+    runs = [max(0.0, y0 - c) for (y0, _, _), c in zip(items, [y_start] + [i[1] for i in items[:-1]])] + [max(0.0, 2026.0 - cur)]
+    muls = [mulf(y0) for y0, _, _ in items] + [1.0]
+    dts = [g / (rate * m) for g, m in zip(runs, muls)]
+    if gap_cap and sum(1 for g in runs if g > 1e-6) * float(gap_cap) > free:
+        # opt-in regia.gap_cap (s): nessuna corsa dura piu' di gap_cap (i secoli lunghi corrono piu' veloci), stesso tempo totale
+        lo, hi = 1e-3, 1e4
+        for _ in range(60):
+            r_ = (lo + hi) / 2; lo, hi = (r_, hi) if sum(min(g / r_, float(gap_cap)) for g in runs) > free else (lo, r_)
+        dts = [min(g / hi, float(gap_cap)) for g in runs]; rate = hi
+        rate_max = max(g / d for g, d in zip(runs, dts) if d > 0)
+        if rate_max > SPRINT_CAP * 1.001: warn(f'pacing story: gap_cap {gap_cap} s porta i secoli vuoti a {rate_max:.0f} anni/s')
     if rate > SPRINT_CAP * 1.001:
         warn(f'pacing story: la corsa tra i cartelli servirebbe {rate:.1f} anni/s (tetto {SPRINT_CAP:g}): alza regia.duration o accorcia hold_s')
     t = t0; cur = y_start
-    for y0, y1, s in items:
+    for (y0, y1, s), dt_ in zip(items, dts):
         if y0 - cur > 1e-6:
-            dt = (y0 - cur) / (rate * mulf(y0)); YEARS += [(t, cur), (t + dt, y0)]; t += dt
+            dt = dt_; YEARS += [(t, cur), (t + dt, y0)]; t += dt
         elif cur - y0 > 1e-6:
             YEARS += [(t, cur), (t + JUMP, y0)]; t += JUMP
         SOSTA_T.append((t, t + s['dur'], s))
         YEARS += [(t, y0), (t + s['dur'], y1)]; t += s['dur']; cur = y1
     if 2026.0 - cur > 1e-6:
-        dt = (2026.0 - cur) / rate; YEARS += [(t, cur), (t + dt, 2026.0)]; t += dt
+        dt = dts[-1]; YEARS += [(t, cur), (t + dt, 2026.0)]; t += dt
     YEARS.append((max(t, end_t), 2026.0))
     YEARS += tail
     YEARS = sorted({round(float(a), 3): (round(float(a), 3), round(float(b), 4)) for a, b in YEARS}.values())
@@ -764,7 +775,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         if drone:
             YEARS, SOSTA_T, tinfo = build_story_drone(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, D, focus, dcfg, fin, natural=auto, rmin=rmin)
         else:
-            YEARS, SOSTA_T = build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=R.get('early'), bands=R.get('rate_bands'))
+            YEARS, SOSTA_T = build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=R.get('early'), bands=R.get('rate_bands'), gap_cap=R.get('gap_cap'))
     else:
         TL = Timeline(D, rmin, rmax, warn)
         YEARS, SOSTA_T = TL.build(FIXED, SOSTE, tail)

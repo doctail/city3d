@@ -1,11 +1,16 @@
 # Firenze - dati edifici (misurati il 24/12/2026)
 - Fonte: Regione Toscana, "Sedime edificato periodizzato" (CC BY, citare in Sources).
   https://www502.regione.toscana.it/geoscopio/download/tematici/periodizzazione_sedimi_edilizi/periodizzazione_sedimi_edilizi.zip (122 MB, tutta la regione, EPSG:3003)
-- Metadati: geonetwork r_toscan:273153d2-1820-4135-806a-1d97e692bee8. Campi: cgt, ofc1954, ofc1978, ofc1988, ofc1996 (1/2/3 = presente), q_terra, q_gronda (altezza = gronda - terra), provincia.
+- Metadati: geonetwork r_toscan:273153d2-1820-4135-806a-1d97e692bee8. Campi: cgt, ofc1954, ofc1978, ofc1988, ofc1996 (solo 1 = presente; 2 = su un edificio demolito, 3 = suolo libero, 0 = no, 9 = fonte mancante), q_terra, q_gronda (altezza = gronda - terra), provincia.
 - Entro 6 km dal Duomo: 84.021 sedimi. Prima soglia in cui compaiono:
   catasto ~1830 25,3% | 1954 48,2% | 1978 21,9% | 1988 2,7% | 1996 0,9% | dopo/ignoto 1,0%
 - Limiti: prima del 1830 non c'e' dato per edificio (mura e zone storiche da story.json); dopo il 2002 (CTR) serve OSM; dentro le soglie l'anno va distribuito con le zone storiche.
 - Serve l'host www502.regione.toscana.it nella rete (aggiunto all'ambiente athens-properties).
+
+## Dati preparati (24/12/2026, prep_firenze.py, sostituisce le percentuali sopra: entro 9 km)
+- 106.696 sedimi (101.994 con altezza vera) + 2.094 edifici OSM nuovi; 20.134 predecessori, 1.013 nel 59 a.C. Edifici sull'acqua per anno: 0.
+- OSM preso in locale da overpass.kumi.systems (tools/overpass_osm.py): download.openstreetmap.fr e download.geofabrik.de chiudevano la connessione.
+- Manca lo sfondo lontano (far.npz): tools/fetch_far.py richiede joint-research-centre.ec.europa.eu (bloccato dalla rete).
 
 ## Modelli Sketchfab (controllati il 24/12/2026, anteprime guardate)
 | Monumento | uid | autore | licenza | uso |
