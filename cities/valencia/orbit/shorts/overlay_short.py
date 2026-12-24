@@ -15,7 +15,7 @@ SHORTS = {
         'phases': [(1.5, 10.0, 1262, 1300, 'On the site of the Great Mosque'), (10.0, 15.0, 1381, 1429, 'The Micalet bell tower rises'),
                    (15.0, 23.0, 1703, 1741, 'The baroque Iron Gate')]},
     2: {'title': ['VALENCIA MOVED', 'ITS RIVER'], 'sub': 'AND BUILT THIS IN THE OLD RIVERBED',
-        'phases': [(1.5, 5.5, 1969, 1969, 'The Turia now runs south of the city'), (5.5, 10.5, 1998, 1998, "L'Hemisfèric opens"),
+        'phases': [(1.5, 3.6, 1969, 1969, 'The Turia now runs south of the city'), (3.6, 10.5, 1998, 1998, "L'Hemisfèric opens"),
                    (10.5, 13.5, 2000, 2000, 'Museu de les Ciències, science museum'), (13.5, 17.0, 2002, 2002, "L'Oceanogràfic aquarium"),
                    (17.0, 20.5, 2005, 2005, 'Palau de les Arts opera house'), (20.5, 23.0, 2009, 2009, "L'Àgora")]},
 }

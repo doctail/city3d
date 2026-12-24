@@ -153,7 +153,7 @@ def fix_recap(sched, P, thr=THR, blend=3.0):
     az = math.atan2(last[1][0] - last[2][0], last[1][1] - last[2][1]); el = math.radians(52); mm = last[3] if len(last) > 3 else 35
     tg = [float(c[0]), float(c[1]), float(last[2][2])]
     at = lambda d: [tg[0] + d * math.cos(el) * math.sin(az), tg[1] + d * math.cos(el) * math.cos(az), tg[2] + d * math.sin(el)]
-    cand = [(d, coverage(P, y0, at(d), tg, mm)) for d in np.geomspace(8000.0, 180.0, 40)]
+    cand = [(d, coverage(P, y0, at(d), tg, mm)) for d in np.geomspace(float(sched.get('recap_max_d', 8000.0)), 180.0, 40)]
     d = next((d for d, v in cand if v >= thr * 1.5), max(cand, key=lambda x: x[1])[0])
     pos = [round(float(v), 1) for v in at(d)]; tg = [round(v, 1) for v in tg]
     out = [k for k in old if k[0] < r0 - blend]

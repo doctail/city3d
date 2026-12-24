@@ -1,0 +1,785 @@
+{
+ "didascalie": [],
+ "soste": [
+  {
+   "t_in": 81.14,
+   "t_out": 93.14,
+   "title": "St Mark's Basilica",
+   "sub": "1094"
+  },
+  {
+   "t_in": 119.46,
+   "t_out": 124.46,
+   "title": "The first Rialto crossing",
+   "sub": "1181"
+  },
+  {
+   "t_in": 180.21,
+   "t_out": 186.21,
+   "title": "The New Arsenal",
+   "sub": "1325"
+  },
+  {
+   "t_in": 242.73,
+   "t_out": 254.73,
+   "title": "The Doge's Palace",
+   "sub": "1340-1424"
+  },
+  {
+   "t_in": 278.3,
+   "t_out": 290.3,
+   "title": "The Frari",
+   "sub": "1492"
+  },
+  {
+   "t_in": 339.25,
+   "t_out": 351.25,
+   "title": "Rialto in stone",
+   "sub": "1591"
+  },
+  {
+   "t_in": 406.43,
+   "t_out": 418.43,
+   "title": "Santa Maria della Salute",
+   "sub": "1681"
+  },
+  {
+   "t_in": 460.38,
+   "t_out": 472.38,
+   "title": "La Fenice",
+   "sub": "1792"
+  },
+  {
+   "t_in": 489.16,
+   "t_out": 496.16,
+   "title": "The bridge to the mainland",
+   "sub": "1846"
+  },
+  {
+   "t_in": 540.41,
+   "t_out": 552.41,
+   "title": "The Campanile reborn",
+   "sub": "1912"
+  },
+  {
+   "t_in": 577.96,
+   "t_out": 583.96,
+   "title": "New islands",
+   "sub": "1960s"
+  }
+ ],
+ "subscribe_t": 93.5,
+ "cards": [
+  {
+   "t_in": 4.4,
+   "t_out": 8.9,
+   "date": "AD 900",
+   "title": "A city on the mud",
+   "lines": [
+    "Small islands in a shallow lagoon, about 1,100 years ago.",
+    "No city walls on land: the water is the wall."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 10.38,
+   "t_out": 14.88,
+   "date": "AD 910",
+   "title": "Wood under stone",
+   "lines": [
+    "Trunks of alder are driven into the mud.",
+    "On top go slabs of stone, then the houses."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 17.55,
+   "t_out": 22.05,
+   "date": "AD 928",
+   "title": "Born on a Friday?",
+   "lines": [
+    "Legend: founded at noon, 25 March 421.",
+    "Historians do not believe it."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 24.42,
+   "t_out": 28.92,
+   "date": "AD 944",
+   "title": "The stolen brides",
+   "lines": [
+    "Legend: pirates kidnap brides at a feast.",
+    "The Venetians chase them and bring them home."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 33.66,
+   "t_out": 38.16,
+   "date": "AD 976",
+   "title": "The palace burns",
+   "lines": [
+    "A revolt against the doge sets fire to the",
+    "palace and to Saint Mark's church."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 41.72,
+   "t_out": 46.22,
+   "date": "1000",
+   "title": "Marrying the sea",
+   "lines": [
+    "The doge throws a gold ring into the water:",
+    "\"We wed thee, O sea.\""
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 50.96,
+   "t_out": 55.46,
+   "date": "1032",
+   "title": "A stolen saint",
+   "lines": [
+    "Two merchants brought Saint Mark from Alexandria",
+    "in 828. The lion becomes the city's sign."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 60.05,
+   "t_out": 72.05,
+   "date": "1063",
+   "title": "Domes of the East",
+   "lines": [
+    "Saint Mark's is rebuilt, far bigger."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 74.87,
+   "t_out": 79.37,
+   "date": "1082",
+   "title": "Tax-free in Byzantium",
+   "lines": [
+    "The emperor opens his ports to Venetian",
+    "merchants. Money starts pouring in."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 93.22,
+   "t_out": 97.72,
+   "date": "1095",
+   "title": "First gondola on record",
+   "lines": [
+    "The word appears in a document in 1094."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 102.9,
+   "t_out": 107.4,
+   "date": "1130",
+   "title": "Six sestieri",
+   "lines": [
+    "San Marco, Castello, Cannaregio,",
+    "San Polo, Santa Croce, Dorsoduro."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 112.14,
+   "t_out": 116.64,
+   "date": "1162",
+   "title": "A party is born",
+   "lines": [
+    "Legend ties the first Carnival to a",
+    "military win in 1162."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 127.78,
+   "t_out": 139.78,
+   "date": "1204",
+   "title": "Horses from far away",
+   "lines": [
+    "Crusaders sack Constantinople. Four bronze",
+    "horses end up on Saint Mark's."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 143.33,
+   "t_out": 147.83,
+   "date": "1228",
+   "title": "The German warehouse",
+   "lines": [
+    "A house for German traders opens at Rialto."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 151.83,
+   "t_out": 156.33,
+   "date": "1255",
+   "title": "Rialto in wood",
+   "lines": [
+    "A wooden bridge with a section that lifts",
+    "for tall ships."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 161.67,
+   "t_out": 166.17,
+   "date": "1291",
+   "title": "Glass goes to Murano",
+   "lines": [
+    "Furnaces start fires. A law sends",
+    "the glassmakers to their own island."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 166.76,
+   "t_out": 171.26,
+   "date": "1295",
+   "title": "Marco Polo is back",
+   "lines": [
+    "Home in 1295 after 24 years away."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 173.48,
+   "t_out": 177.98,
+   "date": "1310",
+   "title": "The old woman and the mortar",
+   "lines": [
+    "A rebellion fails. Legend says an old woman",
+    "stopped it by dropping a stone mortar."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 188.28,
+   "t_out": 192.78,
+   "date": "1340",
+   "title": "Fist fights on the bridges",
+   "lines": [
+    "Two factions, Castellani and Nicolotti,",
+    "punch each other into the canals."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 193.97,
+   "t_out": 198.47,
+   "date": "1348",
+   "title": "The Black Death",
+   "lines": [
+    "Plague hits a crowded port."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 199.5,
+   "t_out": 211.5,
+   "date": "1355",
+   "title": "A doge beheaded",
+   "lines": [
+    "Marino Faliero plots to rule alone.",
+    "He loses his head."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 215.21,
+   "t_out": 219.71,
+   "date": "1380",
+   "title": "War at the door",
+   "lines": [
+    "Genoa takes Chioggia, at the edge of the",
+    "lagoon. Venice wins it back."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 222.08,
+   "t_out": 234.08,
+   "date": "1396",
+   "title": "Friars build big",
+   "lines": [
+    "The Frari bell tower is finished."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 238.08,
+   "t_out": 242.58,
+   "date": "1423",
+   "title": "Forty days",
+   "lines": [
+    "An island becomes a plague hospital.",
+    "\"Quarantine\" comes from Venetian \"forty\"."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 255.32,
+   "t_out": 259.82,
+   "date": "1429",
+   "title": "The golden house",
+   "lines": [
+    "Ca' d'Oro rises on the Grand Canal."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 262.04,
+   "t_out": 266.54,
+   "date": "1444",
+   "title": "Too many wedding guests",
+   "lines": [
+    "The wooden Rialto collapses under a crowd",
+    "watching a marriage procession."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 268.91,
+   "t_out": 273.41,
+   "date": "1460",
+   "title": "Dried fish arrives",
+   "lines": [
+    "A shipwrecked captain, Pietro Querini, brings",
+    "stockfish home from Norway. Hello, baccala."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 291.41,
+   "t_out": 295.91,
+   "date": "1501",
+   "title": "Books for your pocket",
+   "lines": [
+    "Aldus Manutius prints small books in italics."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 298.13,
+   "t_out": 302.63,
+   "date": "1516",
+   "title": "The first Ghetto",
+   "lines": [
+    "Jews are ordered to live on one small island.",
+    "The word \"ghetto\" spreads from here."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 303.23,
+   "t_out": 307.73,
+   "date": "1520",
+   "title": "16,000 workers",
+   "lines": [
+    "At its peak the Arsenal can turn out",
+    "nearly one ship a day."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 312.32,
+   "t_out": 316.82,
+   "date": "1551",
+   "title": "A contest for Rialto",
+   "lines": [
+    "Great architects, Palladio among them,",
+    "send designs for a stone bridge."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 319.78,
+   "t_out": 324.28,
+   "date": "1571",
+   "title": "Lepanto",
+   "lines": [
+    "Huge galleys from the Arsenal help win",
+    "the battle against the Ottomans."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 325.17,
+   "t_out": 337.17,
+   "date": "1577",
+   "title": "A vow against plague",
+   "lines": [
+    "The Senate builds the Redentore. Every July",
+    "a bridge of boats still crosses to it."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 352.43,
+   "t_out": 356.93,
+   "date": "1600",
+   "title": "Sweet and sour sardines",
+   "lines": [
+    "Sarde in saor: onions and vinegar keep",
+    "fish good on long voyages."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 358.26,
+   "t_out": 370.26,
+   "date": "1609",
+   "title": "Galileo's telescope",
+   "lines": [
+    "He shows it from the top of the Campanile."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 373.38,
+   "t_out": 385.38,
+   "date": "1630",
+   "title": "One in three dies",
+   "lines": [
+    "Plague returns. Survivors promise a church",
+    "to the Virgin: the Salute."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 386.41,
+   "t_out": 390.91,
+   "date": "1637",
+   "title": "Opera for anyone",
+   "lines": [
+    "The first public opera house sells tickets."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 394.32,
+   "t_out": 398.82,
+   "date": "1660",
+   "title": "Why are gondolas black?",
+   "lines": [
+    "A law against showing off.",
+    "Thousands of boats, one colour."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 401.49,
+   "t_out": 405.99,
+   "date": "1678",
+   "title": "First woman graduate",
+   "lines": [
+    "Venetian Elena Cornaro earns a degree,",
+    "one of the first women ever."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 421.69,
+   "t_out": 426.19,
+   "date": "1704",
+   "title": "The red priest",
+   "lines": [
+    "Vivaldi teaches violin to the orphan girls",
+    "of the Pieta."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 428.56,
+   "t_out": 433.06,
+   "date": "1720",
+   "title": "Coffee in the square",
+   "lines": [
+    "Caffe Florian opens. It is still there."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 436.62,
+   "t_out": 441.12,
+   "date": "1744",
+   "title": "Walls against the sea",
+   "lines": [
+    "Stone sea walls, the Murazzi, guard the",
+    "long sandbars until 1782."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 442.9,
+   "t_out": 454.9,
+   "date": "1756",
+   "title": "Casanova escapes",
+   "lines": [
+    "He breaks out of the lead-roofed cells of",
+    "the Doge's Palace and flees by gondola."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 472.9,
+   "t_out": 477.4,
+   "date": "1797",
+   "title": "The Republic ends",
+   "lines": [
+    "Napoleon arrives. The last doge gives up",
+    "after more than a thousand years of doges."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 483.03,
+   "t_out": 487.53,
+   "date": "1835",
+   "title": "A splash in the wine",
+   "lines": [
+    "Austrians add water to strong local wine:",
+    "\"spritzen\". The spritz is born."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 496.53,
+   "t_out": 501.03,
+   "date": "1849",
+   "title": "The city under siege",
+   "lines": [
+    "Manin's republic holds out, with cholera",
+    "inside, until August."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 503.55,
+   "t_out": 508.05,
+   "date": "1866",
+   "title": "Venice joins Italy",
+   "lines": [
+    "After a plebiscite the city enters the kingdom."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 510.12,
+   "t_out": 514.62,
+   "date": "1880",
+   "title": "A port for steamships",
+   "lines": [
+    "New land and docks rise at Santa Marta."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 516.84,
+   "t_out": 528.84,
+   "date": "1895",
+   "title": "Flour and art",
+   "lines": [
+    "The giant Stucky mill opens on Giudecca.",
+    "The first Biennale opens in the gardens."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 529.88,
+   "t_out": 534.38,
+   "date": "1902",
+   "title": "The tower falls",
+   "lines": [
+    "The Campanile collapses. Only the",
+    "caretaker's cat dies."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 535.12,
+   "t_out": 539.62,
+   "date": "1907",
+   "title": "A football club",
+   "lines": [
+    "Venezia is born. Its stadium on Sant'Elena",
+    "is reached by boat."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 553.0,
+   "t_out": 557.5,
+   "date": "1917",
+   "title": "Industry on the shore",
+   "lines": [
+    "A new port and factory zone at Marghera."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 559.87,
+   "t_out": 564.37,
+   "date": "1933",
+   "title": "Cars stop here",
+   "lines": [
+    "A road bridge arrives at Piazzale Roma."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 565.55,
+   "t_out": 570.05,
+   "date": "1941",
+   "title": "Cup winners",
+   "lines": [
+    "Venezia wins the Italian Cup, beating Roma."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 570.65,
+   "t_out": 575.15,
+   "date": "1945",
+   "title": "Liberation",
+   "lines": [
+    "The city rises on 27 April 1945."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 584.11,
+   "t_out": 588.61,
+   "date": "1966",
+   "title": "194 centimeters",
+   "lines": [
+    "The worst flood on record. The square",
+    "and ground floors go under."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 589.94,
+   "t_out": 594.44,
+   "date": "1975",
+   "title": "The long row",
+   "lines": [
+    "Vogalonga: hundreds row against wakes",
+    "from motor boats."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 595.04,
+   "t_out": 599.54,
+   "date": "1979",
+   "title": "Masks come back",
+   "lines": [
+    "Carnival returns after almost two centuries."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 602.06,
+   "t_out": 614.06,
+   "date": "1996",
+   "title": "The phoenix again",
+   "lines": [
+    "Arson destroys La Fenice.",
+    "It reopens in 2003."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 615.83,
+   "t_out": 620.33,
+   "date": "2008",
+   "title": "A fourth bridge",
+   "lines": [
+    "A new glass-and-steel bridge spans",
+    "the Grand Canal."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 622.11,
+   "t_out": 626.61,
+   "date": "2020",
+   "title": "The barriers rise",
+   "lines": [
+    "MOSE, mobile gates at the lagoon mouths,",
+    "holds back a high tide for the first time."
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 30.86,
+   "t_out": 33.66,
+   "num": "I",
+   "title": "Islands of the doges"
+  },
+  {
+   "t_in": 124.98,
+   "t_out": 127.78,
+   "num": "II",
+   "title": "Masters of trade"
+  },
+  {
+   "t_in": 192.77,
+   "t_out": 193.97,
+   "num": "III",
+   "title": "Plague and glory"
+  },
+  {
+   "t_in": 323.97,
+   "t_out": 325.17,
+   "num": "IV",
+   "title": "The city of pleasures"
+  },
+  {
+   "t_in": 470.1,
+   "t_out": 472.9,
+   "num": "V",
+   "title": "Without a doge"
+  },
+  {
+   "t_in": 550.2,
+   "t_out": 553.0,
+   "num": "VI",
+   "title": "Saving Venice"
+  }
+ ],
+ "recap": {
+  "t_in": 627.5,
+  "t_out": 647.5,
+  "text": "1,100 years on the water"
+ },
+ "cta": {
+  "t_in": 647.5,
+  "t_out": 652.0,
+  "text": "Which city should grow next? Tell me in the comments"
+ },
+ "sources_card": {
+  "t_in": 652.0,
+  "t_out": 660.0,
+  "items": [
+   "Buildings, water, streets: © OpenStreetMap contributors (ODbL), via Overture Maps",
+   "History: Wikipedia EN/IT and Port of Venice (full list in the description)",
+   "Building ages are estimates by district: a reconstruction, not a survey"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}

@@ -1,0 +1,4588 @@
+{
+ "version": 1,
+ "city": {
+  "slug": "venezia",
+  "name": "Venice",
+  "country": "Italy",
+  "lat0": 45.4371,
+  "lon0": 12.3326,
+  "radius_m": 9000,
+  "start_year": 900,
+  "end_year": 2026,
+  "title": "Venice: The City Built on Water and Wooden Poles | 1,100 Years in a 3D Timelapse",
+  "data_source": "custom",
+  "style_preset": "mediterranean",
+  "population": [
+   [
+    900,
+    30000,
+    "rough estimate"
+   ],
+   [
+    1100,
+    60000,
+    "rough estimate"
+   ],
+   [
+    1300,
+    110000,
+    "rough estimate"
+   ],
+   [
+    1350,
+    70000,
+    "rough estimate"
+   ],
+   [
+    1500,
+    100000,
+    "rough estimate"
+   ],
+   [
+    1563,
+    168000,
+    "historical estimate"
+   ],
+   [
+    1581,
+    124000,
+    "historical estimate"
+   ],
+   [
+    1625,
+    150000,
+    "historical estimate"
+   ],
+   [
+    1631,
+    100000,
+    "historical estimate"
+   ],
+   [
+    1706,
+    140256,
+    "historical estimate"
+   ],
+   [
+    1785,
+    139095,
+    "historical estimate"
+   ],
+   [
+    1897,
+    155899,
+    "historical estimate"
+   ],
+   [
+    1951,
+    174808,
+    "census"
+   ],
+   [
+    1961,
+    145402,
+    "census"
+   ],
+   [
+    1971,
+    108426,
+    "census"
+   ],
+   [
+    1981,
+    95222,
+    "census"
+   ],
+   [
+    2022,
+    50000,
+    "rough estimate"
+   ]
+  ],
+  "pop_src": [
+   "timeline",
+   "venice",
+   "pop51",
+   "pop22"
+  ],
+  "eras": [
+   [
+    900,
+    "Duchy in the lagoon",
+    "#c9a24a"
+   ],
+   [
+    1100,
+    "Merchant empire",
+    "#b5654a"
+   ],
+   [
+    1297,
+    "The Serenissima",
+    "#a03a3a"
+   ],
+   [
+    1797,
+    "French and Austrian rule",
+    "#7cb06a"
+   ],
+   [
+    1866,
+    "Italian city",
+    "#c98a4a"
+   ],
+   [
+    1946,
+    "Modern Venice",
+    "#c9c1b0"
+   ]
+  ],
+  "data_dir": "data_venezia",
+  "data_reliable_from": 1800,
+  "_start_year_reason": "900: ducal seat at Rialto since c. 810 (palace), bishopric at Olivolo 775-776, defensive wall and chain between Olivolo and Rialto 897 (hist). A settled city, not the empty lagoon of the 421 legend.",
+  "polities": [
+   {
+    "y": 900,
+    "name": "Duchy of Venice · nominally Byzantine",
+    "flag_colors": [
+     "#5b2a86",
+     "#d4af37"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1000,
+    "name": "Duchy of Venice · independent",
+    "flag_colors": [
+     "#a50f15",
+     "#d4af37"
+    ],
+    "src": [
+     "repub"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1297,
+    "name": "Republic of Venice · the Serenissima",
+    "flag_colors": [
+     "#a50f15",
+     "#d4af37"
+    ],
+    "src": [
+     "repub"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1797.37,
+    "name": "Provisional Municipality · French occupation",
+    "flag_colors": [
+     "#1f3f9e",
+     "#ffffff",
+     "#cf142b"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1798.05,
+    "name": "Austrian rule",
+    "flag_colors": [
+     "#111111",
+     "#f2d21b"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1806.0,
+    "name": "Napoleonic Kingdom of Italy",
+    "flag_colors": [
+     "#1f3f9e",
+     "#ffffff",
+     "#cf142b"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1814.3,
+    "name": "Austrian rule",
+    "flag_colors": [
+     "#111111",
+     "#f2d21b"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1815.44,
+    "name": "Kingdom of Lombardy-Venetia (Austria)",
+    "flag_colors": [
+     "#111111",
+     "#f2d21b"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1848.21,
+    "name": "Republic of San Marco · Daniele Manin",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1849.65,
+    "name": "Austrian rule",
+    "flag_colors": [
+     "#111111",
+     "#f2d21b"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1866.8,
+    "name": "Kingdom of Italy",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1922.83,
+    "name": "Kingdom of Italy · Fascist regime",
+    "flag_colors": [
+     "#111111",
+     "#009246"
+    ],
+    "src": [
+     "mussol"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1943.73,
+    "name": "Italian Social Republic · German occupation",
+    "flag_colors": [
+     "#111111",
+     "#a50f15"
+    ],
+    "src": [
+     "rsi"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1945.33,
+    "name": "Liberation · National Liberation Committee",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "liberazione"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1946.45,
+    "name": "Italian Republic",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "low"
+   }
+  ],
+  "water_clip": {
+   "frac": 0.6,
+   "land_close": 0.3
+  },
+  "city_overrides": {
+   "land_close": 0.3,
+   "urban_buffer": 2.5,
+   "urban_close": 2.5,
+   "park_trees": 0.02,
+   "block_trees": 0.0,
+   "field_colors": [
+    "#7d8a55",
+    "#8a9060",
+    "#76834f",
+    "#939468",
+    "#808a58"
+   ],
+   "marsh": false,
+   "no_blocks": true,
+   "flat_noshadow": true,
+   "window_uv": "tangent"
+  },
+  "style": {
+   "wall_old": [
+    "#dcbf98",
+    "#d6b38a",
+    "#e2c8a4",
+    "#d0aa80",
+    "#c98d6a",
+    "#d2ad5f",
+    "#bd8459",
+    "#c9785a"
+   ],
+   "emerge_ground": "#8f8266",
+   "emerge_mud": "#8a7d5e"
+  }
+ },
+ "sources": {
+  "hist": {
+   "url": "https://it.wikipedia.org/wiki/Storia_di_Venezia",
+   "title": "Wikipedia IT, Storia di Venezia",
+   "quote": "Aquileia, Concordia e Altino (452); Heraclia a Malamocco (742-743); sede vescovile di Olivolo (775-776); sede ducale a Rialto (809-827); cinta difensiva di Pietro Tribuno (897); ponte ferroviario 1842-1846; piano regolatore 1891 (Strada Nova); campanile 1902-1912; Porto Marghera 1917; ponte stradale 1933; alluvione 1966; plebiscito 21-22 ottobre 1866; 12 maggio 1797; 16 maggio 1797; 18 gennaio 1798; 26 dicembre 1805; 20 aprile 1814; 9 giugno 1815; 17 marzo 1848; 23 agosto 1849",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "palace": {
+   "url": "https://en.wikipedia.org/wiki/Doge%27s_Palace",
+   "title": "Wikipedia EN, Doge's Palace",
+   "quote": "810 seat of government moved; 1172-1178 Ziani works; 'construction started around 1340'; 1424 Piazzetta wing; fires of 1483, 1574, 1577",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "marco": {
+   "url": "https://en.wikipedia.org/wiki/St_Mark%27s_Basilica",
+   "title": "Wikipedia EN, St Mark's Basilica",
+   "quote": "severely damaged in 976; 'The consecration on 8 October 1094'; horses from Constantinople",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "camp": {
+   "url": "https://it.wikipedia.org/wiki/Campanile_di_San_Marco",
+   "title": "Wikipedia IT, Campanile di San Marco",
+   "quote": "fondazione 912/913; 1514 altezza finale; 21 agosto 1609 Galileo; crollo 14 luglio 1902; inaugurato il 25 aprile 1912; 98,6 m",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "arse": {
+   "url": "https://en.wikipedia.org/wiki/Venetian_Arsenal",
+   "title": "Wikipedia EN, Venetian Arsenal",
+   "quote": "Construction of the Arsenal began around 1104 (no evidence for such a precise date); 'employed some 16,000 people'; 'nearly one ship each day'"
+  },
+  "arseit": {
+   "url": "https://it.wikipedia.org/wiki/Arsenale_di_Venezia",
+   "title": "Wikipedia IT, Arsenale di Venezia",
+   "quote": "Arsenale Nuovo 1325-26; Porta di Terra 1457-1460; Novissimo 1473-1573",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "rialto": {
+   "url": "https://en.wikipedia.org/wiki/Rialto_Bridge",
+   "title": "Wikipedia EN, Rialto Bridge",
+   "quote": "'pontoon bridge built in 1181 by Nicolo Barattieri'; wooden bridge 1255; burnt 1310; collapsed 1444 and 1524; stone bridge 1588-1591",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "frari": {
+   "url": "https://en.wikipedia.org/wiki/Frari",
+   "title": "Wikipedia EN, Frari",
+   "quote": "campanile completed 1396; facade finished 1440; consecrated 27 May 1492",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "gp": {
+   "url": "https://en.wikipedia.org/wiki/Santi_Giovanni_e_Paolo,_Venice",
+   "title": "Wikipedia EN, Santi Giovanni e Paolo",
+   "quote": "current church begun 1333; 'consecrated in the 1430'",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "giorgio": {
+   "url": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore_(church),_Venice",
+   "title": "Wikipedia EN, San Giorgio Maggiore",
+   "quote": "982 island given to the Benedictines; 1566 Palladio's church begun; facade 1599-1610",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "salute": {
+   "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
+   "title": "Wikipedia EN, Santa Maria della Salute",
+   "quote": "'Built on a platform made of 1,000,000 wooden piles'; vow 22 October 1630; consecrated 1681; feast 21 November"
+  },
+  "redentore": {
+   "url": "https://en.wikipedia.org/wiki/Il_Redentore",
+   "title": "Wikipedia EN, Il Redentore",
+   "quote": "cornerstone 3 May 1577; consecrated 1592; bridge of boats from the Zattere to Giudecca",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "fenice": {
+   "url": "https://en.wikipedia.org/wiki/La_Fenice",
+   "title": "Wikipedia EN, La Fenice",
+   "quote": "opened 16 May 1792; fire 13 December 1836; reopened 1837; arson 29 January 1996; reopened 14 December 2003; Rigoletto, La traviata premieres",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "venice": {
+   "url": "https://en.wikipedia.org/wiki/Venice",
+   "title": "Wikipedia EN, Venice",
+   "quote": "1630 plague 'killed a third of Venice's 150,000 citizens'; alder piles; 25 March 421 tradition; 13 November 2019 tide 1.87 m"
+  },
+  "timeline": {
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Venice",
+   "title": "Wikipedia EN, Timeline of Venice",
+   "quote": "421 traditional founding; 697 first doge (tradition); 1348 plague; 1883 Lido annexed; 1897 population 155,899; 1706 140,256; 1785 139,095",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "repub": {
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+   "title": "Wikipedia EN, Republic of Venice",
+   "quote": "1000 Orseolo in Dalmatia; 1082 chrysobull; 1204 Constantinople; 1297 Serrata; 1310 Council of Ten; 1355 Faliero; War of Chioggia 1378-1381; 1489 Cyprus; 1571 Lepanto; 'surrendered unconditionally on 12 May' 1797",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "ghetto": {
+   "url": "https://en.wikipedia.org/wiki/Venetian_Ghetto",
+   "title": "Wikipedia EN, Venetian Ghetto",
+   "quote": "29 March 1516 decree: 'the houses in the court within the Geto'; separation ended 11 July 1797"
+  },
+  "murano": {
+   "url": "https://en.wikipedia.org/wiki/Murano_glass",
+   "title": "Wikipedia EN, Murano glass",
+   "quote": "law of 8 November 1291 moved glassmaking to the island of Murano; cristallo 1453"
+  },
+  "gondola": {
+   "url": "https://en.wikipedia.org/wiki/Gondola",
+   "title": "Wikipedia EN, Gondola",
+   "quote": "'first mentioned by name in 1094'; 'gondolas should be painted black'; 8,000-10,000 in the 17th-18th centuries; about 400 today"
+  },
+  "carnival": {
+   "url": "https://en.wikipedia.org/wiki/Carnival_of_Venice",
+   "title": "Wikipedia EN, Carnival of Venice",
+   "quote": "legend of 1162; masks 13th century; outlawed 1797; returned 1979",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "marie": {
+   "url": "https://it.wikipedia.org/wiki/Festa_delle_Marie",
+   "title": "Wikipedia IT, Festa delle Marie",
+   "quote": "durante la celebrazione del 944 (973 secondo altre fonti) Venezia subi un assalto di pirati"
+  },
+  "sea": {
+   "url": "https://en.wikipedia.org/wiki/Marriage_of_the_Sea_ceremony",
+   "title": "Wikipedia EN, Marriage of the Sea",
+   "quote": "'We espouse thee, O sea, as a sign of true and perpetual dominion'; c. 1000"
+  },
+  "tiepolo": {
+   "url": "https://en.wikipedia.org/wiki/Bajamonte_Tiepolo",
+   "title": "Wikipedia EN, Bajamonte Tiepolo",
+   "quote": "15 June 1310; tale of a stone mortar thrown from a window by an old woman",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "pugni": {
+   "url": "https://en.wikipedia.org/wiki/Ponte_dei_Pugni",
+   "title": "Wikipedia EN, Ponte dei Pugni",
+   "quote": "Nicolotti and Castellani rivalry from the 14th century; 1705 brawl ended the tradition",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "polo": {
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo",
+   "title": "Wikipedia EN, Marco Polo",
+   "quote": "born c. 1254; returned 'in 1295, after 24 years'"
+  },
+  "fondaco": {
+   "url": "https://en.wikipedia.org/wiki/Fondaco_dei_Tedeschi",
+   "title": "Wikipedia EN, Fondaco dei Tedeschi",
+   "quote": "first constructed in 1228; fire 1505; rebuilt 1505-1508; frescoes of 1508",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "gothic": {
+   "url": "https://en.wikipedia.org/wiki/Venetian_Gothic_architecture",
+   "title": "Wikipedia EN, Venetian Gothic architecture",
+   "quote": "Ca' d'Oro 1428-1430",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "lazz": {
+   "url": "https://en.wikipedia.org/wiki/Lazzaretto_Vecchio",
+   "title": "Wikipedia EN, Lazzaretto Vecchio",
+   "quote": "'At the time of its founding in October 1423'"
+  },
+  "quar": {
+   "url": "https://en.wikipedia.org/wiki/Quarantine",
+   "title": "Wikipedia EN, Quarantine",
+   "quote": "from Venetian quaranta giorni, 'forty days'"
+  },
+  "patent": {
+   "url": "https://en.wikipedia.org/wiki/Venetian_Patent_Statute",
+   "title": "Wikipedia EN, Venetian Patent Statute",
+   "quote": "'enacted by the Senate of Venice in 1474'"
+  },
+  "aldo": {
+   "url": "https://en.wikipedia.org/wiki/Aldine_Press",
+   "title": "Wikipedia EN, Aldine Press",
+   "quote": "1501 Virgil, 'the first book to be printed in italic type'"
+  },
+  "vivaldi": {
+   "url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+   "title": "Wikipedia EN, Antonio Vivaldi",
+   "quote": "'In September 1703, Vivaldi became maestro di violino at the Ospedale della Pieta'"
+  },
+  "cornaro": {
+   "url": "https://en.wikipedia.org/wiki/Elena_Cornaro_Piscopia",
+   "title": "Wikipedia EN, Elena Cornaro Piscopia",
+   "quote": "'The degree was conferred on 25 June 1678'"
+  },
+  "opera": {
+   "url": "https://en.wikipedia.org/wiki/Teatro_San_Cassiano",
+   "title": "Wikipedia EN, Teatro San Cassiano",
+   "quote": "'the world's first public opera house', 1637"
+  },
+  "florian": {
+   "url": "https://en.wikipedia.org/wiki/Caff%C3%A8_Florian",
+   "title": "Wikipedia EN, Caffe Florian",
+   "quote": "opened 29 December 1720"
+  },
+  "casanova": {
+   "url": "https://en.wikipedia.org/wiki/Giacomo_Casanova",
+   "title": "Wikipedia EN, Giacomo Casanova",
+   "quote": "arrested 26 July 1755, 'imprisoned under the Leads'; in Paris on 5 January 1757"
+  },
+  "baccala": {
+   "url": "https://en.wikipedia.org/wiki/Baccal%C3%A0_mantecato",
+   "title": "Wikipedia EN, Baccala mantecato",
+   "quote": "Pietro Querini, shipwrecked on Rost in the 15th century; dish from the 18th century",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "saor": {
+   "url": "https://en.wikipedia.org/wiki/Sarde_in_saor",
+   "title": "Wikipedia EN, Sarde in saor",
+   "quote": "a method of preservation used by Venetian fishermen"
+  },
+  "ciao": {
+   "url": "https://en.wikipedia.org/wiki/Ciao",
+   "title": "Wikipedia EN, Ciao",
+   "quote": "from Venetian 's-ciao vostro', '(I am) your slave'"
+  },
+  "spritz": {
+   "url": "https://en.wikipedia.org/wiki/Spritz_(cocktail)",
+   "title": "Wikipedia EN, Spritz",
+   "quote": "'Spritz was created during the period of the Habsburg domination in Veneto in the 1800s'"
+  },
+  "rioter": {
+   "url": "https://it.wikipedia.org/wiki/Rio_ter%C3%A0",
+   "title": "Wikipedia IT, Rio tera",
+   "quote": "1776 rio delle Carampane (parziale); 1810-12 rio Sant'Anna (via Garibaldi); 1840-44 rio dei Saloni; 1951 rio dei Sechi; 1968 rio de l'Isola"
+  },
+  "giardini": {
+   "url": "https://it.wikipedia.org/wiki/Giardini_della_Biennale",
+   "title": "Wikipedia IT, Giardini della Biennale",
+   "quote": "giardini 1808-1812, demolite chiese e conventi di San Domenico, San Nicolo di Castello, Cappuccine, Sant'Antonio; prima Biennale 1895",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "santaelena": {
+   "url": "https://it.wikipedia.org/wiki/Sant%27Elena_(Venezia)",
+   "title": "Wikipedia IT, Sant'Elena",
+   "quote": "area sorta intorno agli anni venti con la bonifica di una sacca",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "fc": {
+   "url": "https://en.wikipedia.org/wiki/Venezia_FC",
+   "title": "Wikipedia EN, Venezia FC",
+   "quote": "founded 14 December 1907; Coppa Italia 1940-41; Stadio Penzo opened 7 September 1913"
+  },
+  "station": {
+   "url": "https://en.wikipedia.org/wiki/Venezia_Santa_Lucia_railway_station",
+   "title": "Wikipedia EN, Venezia Santa Lucia station",
+   "quote": "construction from 1860; church and convent of Santa Lucia demolished 1861",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "port": {
+   "url": "https://www.port.venice.it/en/?p=16334",
+   "title": "Port of Venice Authority",
+   "quote": "In 1869 construction of the new Maritime Station in the Santa Marta area began and was completed in 1880"
+  },
+  "tronch": {
+   "url": "https://it.wikipedia.org/wiki/Tronchetto_(isola)",
+   "title": "Wikipedia IT, Tronchetto",
+   "quote": "Nel 1958 si inizio la costruzione dell'argine di contorno"
+  },
+  "fisola": {
+   "url": "https://it.wikipedia.org/wiki/Sacca_Fisola",
+   "title": "Wikipedia IT, Sacca Fisola",
+   "quote": "ricavata negli anni sessanta per interramento di una barena preesistente"
+  },
+  "stucky": {
+   "url": "https://en.wikipedia.org/wiki/Molino_Stucky",
+   "title": "Wikipedia EN, Molino Stucky",
+   "quote": "built between 1884 and 1895; closed 1955; reopened as a hotel 2007",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "accad": {
+   "url": "https://it.wikipedia.org/wiki/Ponte_dell%27Accademia",
+   "title": "Wikipedia IT, Ponte dell'Accademia",
+   "quote": "aperto al pubblico, a pedaggio, il 20 novembre 1854; ponte di legno 1933"
+  },
+  "liberta": {
+   "url": "https://it.wikipedia.org/wiki/Ponte_della_Libert%C3%A0",
+   "title": "Wikipedia IT, Ponte della Liberta",
+   "quote": "inaugurato 11 gennaio 1846; ponte stradale 25 aprile 1933; 3.850 m",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "costit": {
+   "url": "https://en.wikipedia.org/wiki/Ponte_della_Costituzione",
+   "title": "Wikipedia EN, Ponte della Costituzione",
+   "quote": "'opened to the public on the night of September 11, 2008'"
+  },
+  "film": {
+   "url": "https://en.wikipedia.org/wiki/Venice_Film_Festival",
+   "title": "Wikipedia EN, Venice Film Festival",
+   "quote": "'On the night of 6 August 1932, the festival opened'"
+  },
+  "marghera": {
+   "url": "https://en.wikipedia.org/wiki/Porto_Marghera",
+   "title": "Wikipedia EN, Porto Marghera",
+   "quote": "by 1917 the government decided to develop an industrial zone and port at Marghera"
+  },
+  "voga": {
+   "url": "https://it.wikipedia.org/wiki/Vogalonga",
+   "title": "Wikipedia IT, Vogalonga",
+   "quote": "prima edizione 8 maggio 1975; contro il degrado e il moto ondoso",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "flood": {
+   "url": "https://en.wikipedia.org/wiki/1966_Venice_flood",
+   "title": "Wikipedia EN, 1966 Venice flood",
+   "quote": "caused the canals to rise to a height of 194 cm (4 November 1966)"
+  },
+  "mose": {
+   "url": "https://en.wikipedia.org/wiki/MOSE",
+   "title": "Wikipedia EN, MOSE",
+   "quote": "'On 3 October 2020, the MOSE was activated for the first time'"
+  },
+  "acqua": {
+   "url": "https://it.wikipedia.org/wiki/Acqua_alta_a_Venezia",
+   "title": "Wikipedia IT, Acqua alta a Venezia",
+   "quote": "+187 cm il 12 novembre 2019",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "murazzi": {
+   "url": "https://www.italia.it/fr/venetie/venise/murazzi",
+   "title": "Italia.it, Murazzi",
+   "quote": "sea walls built 1744-1782",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "rsi": {
+   "url": "https://en.wikipedia.org/wiki/Italian_Social_Republic",
+   "title": "Wikipedia EN, Italian Social Republic",
+   "quote": "'held office from 23 September 1943 until 25 April 1945'"
+  },
+  "liberazione": {
+   "url": "https://associazionepiazzasanmarco.it/en/history/venice-is-liberated/153",
+   "title": "Associazione Piazza San Marco, Venice is liberated",
+   "quote": "Venice rose on the night of 27 April 1945; fighting on 28 April",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "mussol": {
+   "url": "https://en.wikipedia.org/wiki/March_on_Rome",
+   "title": "Wikipedia EN, March on Rome",
+   "quote": "October 1922; Mussolini appointed Prime Minister",
+   "note": "quote field is a summary of the page, not verbatim"
+  },
+  "pop51": {
+   "url": "https://www.weareherevenice.org/wp-content/uploads/2017/08/Report-Popolazione-di-Venezia-Ottobre-2019.pdf",
+   "title": "Report popolazione di Venezia (Comune data)",
+   "quote": "1951 174.808; 1961 145.402; 1971 108.426; 1981 95.222 (centro storico)"
+  },
+  "pop22": {
+   "url": "https://ansa.it/english/news/general_news/2022/08/11/venice-population-falls-below-50000-for-first-time_faccce8c-6ea9-4da9-9b9a-9722d6551576.html",
+   "title": "ANSA, Venice population falls below 50,000",
+   "quote": "historic centre below 50,000 residents (10 August 2022)",
+   "note": "quote field is a summary of the page, not verbatim"
+  }
+ },
+ "history": {
+  "zones": [
+   {
+    "name": "Rialto market island",
+    "ring": [
+     [
+      45.4405,
+      12.33
+     ],
+     [
+      45.44,
+      12.3362
+     ],
+     [
+      45.4368,
+      12.3358
+     ],
+     [
+      45.435,
+      12.332
+     ],
+     [
+      45.4375,
+      12.3285
+     ]
+    ],
+    "born": [
+     810,
+     890
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "low",
+    "note": "Ducal government moves to Rivoalto c. 810. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "San Marco",
+    "ring": [
+     [
+      45.4385,
+      12.3362
+     ],
+     [
+      45.4378,
+      12.342
+     ],
+     [
+      45.433,
+      12.3425
+     ],
+     [
+      45.431,
+      12.335
+     ],
+     [
+      45.4322,
+      12.3275
+     ],
+     [
+      45.435,
+      12.328
+     ],
+     [
+      45.4368,
+      12.3358
+     ]
+    ],
+    "born": [
+     810,
+     890
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "palace",
+     "marco"
+    ],
+    "conf": "low",
+    "note": "Ducal palace from 810, first St Mark church by 836. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Olivolo and Castello east",
+    "ring": [
+     [
+      45.4368,
+      12.3545
+     ],
+     [
+      45.4368,
+      12.366
+     ],
+     [
+      45.43,
+      12.3655
+     ],
+     [
+      45.4295,
+      12.354
+     ]
+    ],
+    "born": [
+     776,
+     900
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "low",
+    "note": "Bishopric of Olivolo 775-776. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Castello",
+    "ring": [
+     [
+      45.442,
+      12.3385
+     ],
+     [
+      45.441,
+      12.347
+     ],
+     [
+      45.437,
+      12.3545
+     ],
+     [
+      45.431,
+      12.354
+     ],
+     [
+      45.4325,
+      12.3425
+     ],
+     [
+      45.438,
+      12.342
+     ]
+    ],
+    "born": [
+     860,
+     1000
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "low",
+    "note": "Wall between Olivolo and Rialto, 897. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "San Polo",
+    "ring": [
+     [
+      45.44,
+      12.326
+     ],
+     [
+      45.4405,
+      12.33
+     ],
+     [
+      45.4375,
+      12.3285
+     ],
+     [
+      45.435,
+      12.332
+     ],
+     [
+      45.4335,
+      12.3275
+     ],
+     [
+      45.4355,
+      12.323
+     ],
+     [
+      45.4385,
+      12.3225
+     ]
+    ],
+    "born": [
+     870,
+     1150
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "frari"
+    ],
+    "conf": "low",
+    "note": "Infill of the west bank. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Santa Croce",
+    "ring": [
+     [
+      45.442,
+      12.3185
+     ],
+     [
+      45.4425,
+      12.33
+     ],
+     [
+      45.44,
+      12.33
+     ],
+     [
+      45.4385,
+      12.3225
+     ],
+     [
+      45.4355,
+      12.323
+     ],
+     [
+      45.4365,
+      12.318
+     ]
+    ],
+    "born": [
+     950,
+     1250
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "low",
+    "note": "Infill of the west bank. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Dorsoduro",
+    "ring": [
+     [
+      45.4368,
+      12.318
+     ],
+     [
+      45.4355,
+      12.323
+     ],
+     [
+      45.4335,
+      12.3275
+     ],
+     [
+      45.4305,
+      12.3375
+     ],
+     [
+      45.4285,
+      12.336
+     ],
+     [
+      45.429,
+      12.325
+     ],
+     [
+      45.431,
+      12.3175
+     ],
+     [
+      45.434,
+      12.315
+     ]
+    ],
+    "born": [
+     900,
+     1200
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "low",
+    "note": "Infill of the southern bank. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Cannaregio south",
+    "ring": [
+     [
+      45.444,
+      12.324
+     ],
+     [
+      45.446,
+      12.332
+     ],
+     [
+      45.4435,
+      12.3395
+     ],
+     [
+      45.4405,
+      12.3385
+     ],
+     [
+      45.44,
+      12.3362
+     ],
+     [
+      45.4405,
+      12.33
+     ],
+     [
+      45.4425,
+      12.324
+     ]
+    ],
+    "born": [
+     950,
+     1200
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "hist"
+    ],
+    "conf": "low",
+    "note": "Infill north of the Grand Canal. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Cannaregio north",
+    "ring": [
+     [
+      45.447,
+      12.32
+     ],
+     [
+      45.449,
+      12.33
+     ],
+     [
+      45.447,
+      12.337
+     ],
+     [
+      45.4435,
+      12.3395
+     ],
+     [
+      45.446,
+      12.332
+     ],
+     [
+      45.444,
+      12.324
+     ],
+     [
+      45.4455,
+      12.3195
+     ]
+    ],
+    "born": [
+     1100,
+     1450
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "ghetto"
+    ],
+    "conf": "low",
+    "note": "Outer islands of Cannaregio, ghetto area included. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Arsenal quarter",
+    "ring": [
+     [
+      45.4395,
+      12.347
+     ],
+     [
+      45.439,
+      12.359
+     ],
+     [
+      45.4368,
+      12.3545
+     ],
+     [
+      45.437,
+      12.347
+     ]
+    ],
+    "born": [
+     1104,
+     1400
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "arse",
+     "arseit"
+    ],
+    "conf": "low",
+    "note": "Arsenal from c. 1104, Arsenale Nuovo 1325. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Giudecca",
+    "ring": [
+     [
+      45.4285,
+      12.317
+     ],
+     [
+      45.4272,
+      12.33
+     ],
+     [
+      45.4255,
+      12.3395
+     ],
+     [
+      45.4225,
+      12.339
+     ],
+     [
+      45.424,
+      12.327
+     ],
+     [
+      45.425,
+      12.3165
+     ]
+    ],
+    "born": [
+     1100,
+     1600
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "redentore"
+    ],
+    "conf": "low",
+    "note": "Gardens and convents first. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "San Giorgio Maggiore",
+    "ring": [
+     [
+      45.4302,
+      12.341
+     ],
+     [
+      45.43,
+      12.347
+     ],
+     [
+      45.4272,
+      12.347
+     ],
+     [
+      45.4272,
+      12.341
+     ]
+    ],
+    "born": [
+     982,
+     1100
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "giorgio"
+    ],
+    "conf": "low",
+    "note": "Benedictine monastery from 982. Ring drawn by hand [approximate]; dates are a reconstruction."
+   },
+   {
+    "name": "Murano",
+    "ring": [
+     [
+      45.462,
+      12.345
+     ],
+     [
+      45.4625,
+      12.36
+     ],
+     [
+      45.4535,
+      12.36
+     ],
+     [
+      45.453,
+      12.346
+     ]
+    ],
+    "born": [
+     950,
+     1300
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      900,
+      4,
+      8
+     ],
+     [
+      1200,
+      7,
+      11
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "murano"
+    ],
+    "conf": "low",
+    "note": "Glass furnaces concentrated here after 1291. Ring drawn by hand [approximate]; dates are a reconstruction."
+   }
+  ],
+  "walls": [],
+  "gutting": [
+   {
+    "name": "Strada Nova",
+    "ring": [
+     [
+      45.4428,
+      12.329
+     ],
+     [
+      45.4432,
+      12.3292
+     ],
+     [
+      45.4408,
+      12.3365
+     ],
+     [
+      45.4404,
+      12.3363
+     ]
+    ],
+    "from": 900,
+    "until": 1891,
+    "src": [
+     "hist"
+    ],
+    "conf": "low",
+    "note": "Source links it to the 1891 city plan; other accounts say 1871-72 [unverified]. Ring approximate."
+   },
+   {
+    "name": "Via Garibaldi (filled canal)",
+    "ring": [
+     [
+      45.4327,
+      12.3502
+     ],
+     [
+      45.4329,
+      12.3503
+     ],
+     [
+      45.431,
+      12.3575
+     ],
+     [
+      45.4308,
+      12.3574
+     ]
+    ],
+    "from": 900,
+    "until": 1812,
+    "src": [
+     "rioter",
+     "giardini"
+    ],
+    "conf": "medium",
+    "note": "Rio Sant'Anna filled 1810-12."
+   }
+  ],
+  "lost": [
+   {
+    "name": "Church and convent of Santa Lucia",
+    "ring": [
+     [
+      45.4409,
+      12.3202
+     ],
+     [
+      45.4409,
+      12.321200000000001
+     ],
+     [
+      45.441500000000005,
+      12.321200000000001
+     ],
+     [
+      45.441500000000005,
+      12.3202
+     ]
+    ],
+    "from": 1200,
+    "to": 1861,
+    "h": 14,
+    "src": [
+     "station"
+    ],
+    "conf": "low",
+    "note": "Position and size approximate."
+   },
+   {
+    "name": "Convents cleared for the public gardens",
+    "ring": [
+     [
+      45.4297,
+      12.3551
+     ],
+     [
+      45.4297,
+      12.3569
+     ],
+     [
+      45.4307,
+      12.3569
+     ],
+     [
+      45.4307,
+      12.3551
+     ]
+    ],
+    "from": 1300,
+    "to": 1808,
+    "h": 12,
+    "src": [
+     "giardini"
+    ],
+    "conf": "low",
+    "note": "Position and size approximate."
+   }
+  ],
+  "fires": [
+   {
+    "name": "Revolt of 976",
+    "ring": [
+     [
+      45.4338,
+      12.3395
+     ],
+     [
+      45.4338,
+      12.3405
+     ],
+     [
+      45.434599999999996,
+      12.3405
+     ],
+     [
+      45.434599999999996,
+      12.3395
+     ]
+    ],
+    "y": 976.6,
+    "y1": 976.66,
+    "destroy": false,
+    "flames": 25,
+    "smoke": 5,
+    "src": [
+     "marco"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Fondaco dei Tedeschi fire",
+    "ring": [
+     [
+      45.4379,
+      12.3362
+     ],
+     [
+      45.4379,
+      12.337200000000001
+     ],
+     [
+      45.4387,
+      12.337200000000001
+     ],
+     [
+      45.4387,
+      12.3362
+     ]
+    ],
+    "y": 1505.05,
+    "y1": 1505.11,
+    "destroy": false,
+    "flames": 25,
+    "smoke": 5,
+    "src": [
+     "fondaco"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Great Council Hall fire",
+    "ring": [
+     [
+      45.4336,
+      12.3399
+     ],
+     [
+      45.4336,
+      12.340900000000001
+     ],
+     [
+      45.4344,
+      12.340900000000001
+     ],
+     [
+      45.4344,
+      12.3399
+     ]
+    ],
+    "y": 1577.97,
+    "y1": 1578.03,
+    "destroy": false,
+    "flames": 25,
+    "smoke": 5,
+    "src": [
+     "palace"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "La Fenice fire 1836",
+    "ring": [
+     [
+      45.4332,
+      12.333
+     ],
+     [
+      45.4332,
+      12.334000000000001
+     ],
+     [
+      45.434,
+      12.334000000000001
+     ],
+     [
+      45.434,
+      12.333
+     ]
+    ],
+    "y": 1836.95,
+    "y1": 1837.01,
+    "destroy": false,
+    "flames": 25,
+    "smoke": 5,
+    "src": [
+     "fenice"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "La Fenice arson 1996",
+    "ring": [
+     [
+      45.4332,
+      12.333
+     ],
+     [
+      45.4332,
+      12.334000000000001
+     ],
+     [
+      45.434,
+      12.334000000000001
+     ],
+     [
+      45.434,
+      12.333
+     ]
+    ],
+    "y": 1996.08,
+    "y1": 1996.1399999999999,
+    "destroy": false,
+    "flames": 25,
+    "smoke": 5,
+    "src": [
+     "fenice"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "water": [
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.436954,
+      12.309457
+     ],
+     [
+      45.433227,
+      12.306284
+     ],
+     [
+      45.433348,
+      12.306
+     ],
+     [
+      45.4368,
+      12.306
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.437141,
+      12.313681
+     ],
+     [
+      45.431883,
+      12.309179
+     ],
+     [
+      45.432361,
+      12.308023
+     ],
+     [
+      45.43707,
+      12.312071
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.437198,
+      12.314954
+     ],
+     [
+      45.437078,
+      12.315019
+     ],
+     [
+      45.434,
+      12.3155
+     ],
+     [
+      45.43282,
+      12.315837
+     ],
+     [
+      45.432661,
+      12.31535
+     ],
+     [
+      45.432341,
+      12.315481
+     ],
+     [
+      45.431262,
+      12.315573
+     ],
+     [
+      45.431113,
+      12.311903
+     ],
+     [
+      45.430897,
+      12.311926
+     ],
+     [
+      45.43089,
+      12.311747
+     ],
+     [
+      45.431733,
+      12.309801
+     ],
+     [
+      45.432609,
+      12.3106
+     ],
+     [
+      45.43286,
+      12.310808
+     ],
+     [
+      45.432878,
+      12.310767
+     ],
+     [
+      45.433455,
+      12.311259
+     ],
+     [
+      45.434359,
+      12.312086
+     ],
+     [
+      45.434407,
+      12.312026
+     ],
+     [
+      45.434849,
+      12.312386
+     ],
+     [
+      45.435236,
+      12.312793
+     ],
+     [
+      45.43528,
+      12.312718
+     ],
+     [
+      45.435694,
+      12.313074
+     ],
+     [
+      45.437029,
+      12.31438
+     ],
+     [
+      45.437174,
+      12.314409
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.432134,
+      12.316033
+     ],
+     [
+      45.432059,
+      12.315706
+     ],
+     [
+      45.432591,
+      12.315473
+     ],
+     [
+      45.432635,
+      12.315496
+     ],
+     [
+      45.432746,
+      12.315858
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Stazione Marittima port",
+    "ring": [
+     [
+      45.431231,
+      12.316291
+     ],
+     [
+      45.431261,
+      12.315727
+     ],
+     [
+      45.431876,
+      12.31565
+     ],
+     [
+      45.432036,
+      12.316061
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "note": "Built 1869-1880. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sant'Elena reclaimed land",
+    "ring": [
+     [
+      45.429483,
+      12.35931
+     ],
+     [
+      45.429207,
+      12.359322
+     ],
+     [
+      45.428017,
+      12.359
+     ],
+     [
+      45.4295,
+      12.359
+     ]
+    ],
+    "from": 1925,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "santaelena"
+    ],
+    "conf": "low",
+    "note": "1920s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sant'Elena reclaimed land",
+    "ring": [
+     [
+      45.42929,
+      12.362779
+     ],
+     [
+      45.428697,
+      12.36286
+     ],
+     [
+      45.424739,
+      12.363722
+     ],
+     [
+      45.424687,
+      12.363673
+     ],
+     [
+      45.42482,
+      12.362823
+     ],
+     [
+      45.425128,
+      12.361607
+     ],
+     [
+      45.425867,
+      12.360064
+     ],
+     [
+      45.426645,
+      12.359
+     ],
+     [
+      45.427243,
+      12.359
+     ],
+     [
+      45.429185,
+      12.359504
+     ],
+     [
+      45.429471,
+      12.35953
+     ]
+    ],
+    "from": 1925,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "santaelena"
+    ],
+    "conf": "low",
+    "note": "1920s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sant'Elena reclaimed land",
+    "ring": [
+     [
+      45.42909,
+      12.366377
+     ],
+     [
+      45.427318,
+      12.368
+     ],
+     [
+      45.427246,
+      12.368
+     ],
+     [
+      45.428102,
+      12.367237
+     ],
+     [
+      45.428219,
+      12.367082
+     ],
+     [
+      45.427836,
+      12.366077
+     ],
+     [
+      45.427904,
+      12.36604
+     ],
+     [
+      45.427864,
+      12.365883
+     ],
+     [
+      45.427835,
+      12.365865
+     ],
+     [
+      45.427754,
+      12.365937
+     ],
+     [
+      45.427704,
+      12.365741
+     ],
+     [
+      45.42766,
+      12.365762
+     ],
+     [
+      45.427706,
+      12.365948
+     ],
+     [
+      45.426926,
+      12.366212
+     ],
+     [
+      45.426661,
+      12.366354
+     ],
+     [
+      45.426651,
+      12.366295
+     ],
+     [
+      45.425403,
+      12.36671
+     ],
+     [
+      45.425263,
+      12.366587
+     ],
+     [
+      45.42517,
+      12.366348
+     ],
+     [
+      45.425264,
+      12.366277
+     ],
+     [
+      45.425084,
+      12.365734
+     ],
+     [
+      45.42518,
+      12.365713
+     ],
+     [
+      45.425174,
+      12.365654
+     ],
+     [
+      45.425036,
+      12.365686
+     ],
+     [
+      45.424949,
+      12.365421
+     ],
+     [
+      45.42506,
+      12.365366
+     ],
+     [
+      45.425055,
+      12.365316
+     ],
+     [
+      45.424966,
+      12.36534
+     ],
+     [
+      45.424794,
+      12.364827
+     ],
+     [
+      45.42466,
+      12.364202
+     ],
+     [
+      45.424664,
+      12.364066
+     ],
+     [
+      45.424746,
+      12.36391
+     ],
+     [
+      45.424883,
+      12.363859
+     ],
+     [
+      45.42883,
+      12.363065
+     ],
+     [
+      45.428846,
+      12.363265
+     ],
+     [
+      45.428772,
+      12.363267
+     ],
+     [
+      45.428744,
+      12.364571
+     ],
+     [
+      45.428667,
+      12.364566
+     ],
+     [
+      45.428664,
+      12.36464
+     ],
+     [
+      45.428742,
+      12.364645
+     ],
+     [
+      45.428735,
+      12.365605
+     ],
+     [
+      45.428757,
+      12.365684
+     ],
+     [
+      45.429032,
+      12.365995
+     ],
+     [
+      45.429103,
+      12.366148
+     ]
+    ],
+    "from": 1925,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "santaelena"
+    ],
+    "conf": "low",
+    "note": "1920s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Tronchetto island",
+    "ring": [
+     [
+      45.441557,
+      12.31
+     ],
+     [
+      45.441517,
+      12.309504
+     ],
+     [
+      45.441424,
+      12.309522
+     ],
+     [
+      45.44138,
+      12.309019
+     ],
+     [
+      45.441609,
+      12.308994
+     ],
+     [
+      45.441836,
+      12.308485
+     ],
+     [
+      45.441787,
+      12.307385
+     ],
+     [
+      45.441751,
+      12.307318
+     ],
+     [
+      45.4395,
+      12.305395
+     ],
+     [
+      45.4395,
+      12.302264
+     ],
+     [
+      45.442452,
+      12.304745
+     ],
+     [
+      45.443746,
+      12.305771
+     ],
+     [
+      45.44377,
+      12.305826
+     ],
+     [
+      45.443915,
+      12.307834
+     ],
+     [
+      45.443485,
+      12.30886
+     ],
+     [
+      45.443528,
+      12.308898
+     ],
+     [
+      45.443448,
+      12.309085
+     ],
+     [
+      45.443422,
+      12.309065
+     ],
+     [
+      45.443402,
+      12.309115
+     ],
+     [
+      45.443382,
+      12.309099
+     ],
+     [
+      45.443002,
+      12.31
+     ]
+    ],
+    "from": 1960,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "tronch"
+    ],
+    "conf": "medium",
+    "note": "Embankment 1958, filled in the 1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Tronchetto island",
+    "ring": [
+     [
+      45.4395,
+      12.31
+     ],
+     [
+      45.4395,
+      12.308161
+     ],
+     [
+      45.440879,
+      12.30934
+     ],
+     [
+      45.440933,
+      12.31
+     ]
+    ],
+    "from": 1960,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "tronch"
+    ],
+    "conf": "medium",
+    "note": "Embankment 1958, filled in the 1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426172,
+      12.316
+     ],
+     [
+      45.426406,
+      12.315149
+     ],
+     [
+      45.42666,
+      12.313586
+     ],
+     [
+      45.426682,
+      12.313245
+     ],
+     [
+      45.426878,
+      12.312283
+     ],
+     [
+      45.426939,
+      12.312101
+     ],
+     [
+      45.427075,
+      12.312
+     ],
+     [
+      45.428387,
+      12.312695
+     ],
+     [
+      45.428773,
+      12.313127
+     ],
+     [
+      45.428903,
+      12.314162
+     ],
+     [
+      45.428936,
+      12.314155
+     ],
+     [
+      45.428949,
+      12.314255
+     ],
+     [
+      45.428989,
+      12.314292
+     ],
+     [
+      45.428971,
+      12.314417
+     ],
+     [
+      45.428932,
+      12.314431
+     ],
+     [
+      45.428947,
+      12.314535
+     ],
+     [
+      45.428985,
+      12.314523
+     ],
+     [
+      45.429012,
+      12.314731
+     ],
+     [
+      45.428993,
+      12.314996
+     ],
+     [
+      45.428968,
+      12.314989
+     ],
+     [
+      45.428896,
+      12.316
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426,
+      12.316
+     ],
+     [
+      45.426,
+      12.314586
+     ],
+     [
+      45.42634,
+      12.314389
+     ],
+     [
+      45.426384,
+      12.314412
+     ],
+     [
+      45.426407,
+      12.314499
+     ],
+     [
+      45.426034,
+      12.316
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426,
+      12.31302
+     ],
+     [
+      45.426535,
+      12.312803
+     ],
+     [
+      45.426603,
+      12.312823
+     ],
+     [
+      45.426611,
+      12.312871
+     ],
+     [
+      45.426524,
+      12.313318
+     ],
+     [
+      45.426435,
+      12.314168
+     ],
+     [
+      45.426399,
+      12.314235
+     ],
+     [
+      45.426,
+      12.314421
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426,
+      12.311436
+     ],
+     [
+      45.42649,
+      12.311724
+     ],
+     [
+      45.426708,
+      12.311795
+     ],
+     [
+      45.426759,
+      12.311909
+     ],
+     [
+      45.426766,
+      12.312009
+     ],
+     [
+      45.426705,
+      12.312506
+     ],
+     [
+      45.426658,
+      12.312534
+     ],
+     [
+      45.426648,
+      12.312489
+     ],
+     [
+      45.426,
+      12.312812
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   },
+   {
+    "name": "Sacca Fisola",
+    "ring": [
+     [
+      45.426,
+      12.3095
+     ],
+     [
+      45.427615,
+      12.3095
+     ],
+     [
+      45.428129,
+      12.311036
+     ],
+     [
+      45.428044,
+      12.311296
+     ],
+     [
+      45.427919,
+      12.311304
+     ],
+     [
+      45.427809,
+      12.31125
+     ],
+     [
+      45.426728,
+      12.310573
+     ],
+     [
+      45.426575,
+      12.310525
+     ],
+     [
+      45.426594,
+      12.310423
+     ],
+     [
+      45.426058,
+      12.310171
+     ],
+     [
+      45.426102,
+      12.309967
+     ],
+     [
+      45.426009,
+      12.309925
+     ],
+     [
+      45.426,
+      12.309966
+     ]
+    ],
+    "from": 1962,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "fisola"
+    ],
+    "conf": "low",
+    "note": "1960s. Ring hand drawn [approximate]; check against the modern coastline."
+   }
+  ],
+  "bridges": [
+   {
+    "name": "Railway bridge 1846",
+    "line": [
+     [
+      45.47,
+      12.279
+     ],
+     [
+      45.4418,
+      12.3165
+     ]
+    ],
+    "w": 14,
+    "y": 1845.9,
+    "d": null,
+    "snap_land": true,
+    "src": [
+     "liberta",
+     "hist"
+    ],
+    "conf": "medium",
+    "note": "Straight line, approximate."
+   },
+   {
+    "name": "Road bridge 1933",
+    "line": [
+     [
+      45.4697,
+      12.2787
+     ],
+     [
+      45.4398,
+      12.3178
+     ]
+    ],
+    "w": 22,
+    "y": 1933.31,
+    "d": null,
+    "snap_land": true,
+    "src": [
+     "liberta"
+    ],
+    "conf": "medium",
+    "note": "Straight line, approximate."
+   },
+   {
+    "name": "Accademia iron bridge",
+    "line": [
+     [
+      45.4321,
+      12.329
+     ],
+     [
+      45.4313,
+      12.329
+     ]
+    ],
+    "w": 6,
+    "y": 1854.9,
+    "d": 1933.1,
+    "src": [
+     "accad"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Accademia wooden bridge",
+    "line": [
+     [
+      45.4321,
+      12.329
+     ],
+     [
+      45.4313,
+      12.329
+     ]
+    ],
+    "w": 8,
+    "y": 1933.1,
+    "d": null,
+    "src": [
+     "accad"
+    ],
+    "conf": "high"
+   },
+   {
+    "name": "Constitution Bridge",
+    "line": [
+     [
+      45.4395,
+      12.319
+     ],
+     [
+      45.4405,
+      12.3194
+     ]
+    ],
+    "w": 10,
+    "y": 2008.7,
+    "d": null,
+    "src": [
+     "costit"
+    ],
+    "conf": "high",
+    "note": "Ends to check against OSM."
+   },
+   {
+    "name": "Rialto wooden bridge",
+    "line": [
+     [
+      45.437897,
+      12.336135
+     ],
+     [
+      45.438148,
+      12.335697
+     ]
+    ],
+    "w": 8,
+    "y": 1255,
+    "d": 1588,
+    "src": [
+     "rialto"
+    ],
+    "conf": "medium",
+    "note": "Wooden bridge on the Rialto site; position approximate."
+   }
+  ],
+  "floods": [
+   {
+    "name": "Flood of 1966",
+    "ring": [
+     [
+      45.449,
+      12.315
+     ],
+     [
+      45.449,
+      12.366
+     ],
+     [
+      45.423,
+      12.366
+     ],
+     [
+      45.423,
+      12.315
+     ]
+    ],
+    "y": 1966.84,
+    "y1": 1966.87,
+    "depth": 0.6,
+    "src": [
+     "flood"
+    ],
+    "conf": "low",
+    "note": "Tide 194 cm; depth over the DEM is a visual choice."
+   },
+   {
+    "name": "Flood of 2019",
+    "ring": [
+     [
+      45.449,
+      12.315
+     ],
+     [
+      45.449,
+      12.366
+     ],
+     [
+      45.423,
+      12.366
+     ],
+     [
+      45.423,
+      12.315
+     ]
+    ],
+    "y": 2019.86,
+    "y1": 2019.89,
+    "depth": 0.5,
+    "src": [
+     "acqua",
+     "venice"
+    ],
+    "conf": "low",
+    "note": "Tide 187 cm; visual depth."
+   }
+  ],
+  "growth": {
+   "curve": [
+    [
+     900,
+     0.14
+    ],
+    [
+     1000,
+     0.3
+    ],
+    [
+     1100,
+     0.54
+    ],
+    [
+     1200,
+     0.76
+    ],
+    [
+     1300,
+     0.9
+    ],
+    [
+     1400,
+     1.0
+    ]
+   ],
+   "seeds": [
+    [
+     45.4381,
+     12.3355
+    ],
+    [
+     45.4343,
+     12.339
+    ],
+    [
+     45.434,
+     12.359
+    ],
+    [
+     45.458,
+     12.353
+    ],
+    [
+     45.4318,
+     12.3525
+    ],
+    [
+     45.4414,
+     12.3222
+    ],
+    [
+     45.43185,
+     12.35385
+    ]
+   ]
+  },
+  "emerge": {
+   "boxes": [
+    [
+     45.42,
+     12.3,
+     45.45,
+     12.372
+    ],
+    [
+     45.4505,
+     12.338,
+     45.468,
+     12.366
+    ]
+   ],
+   "step": 25,
+   "open_year": 1500,
+   "mud": 0.28,
+   "solid": [
+    [
+     [
+      45.435,
+      12.3362
+     ],
+     [
+      45.4352,
+      12.3408
+     ],
+     [
+      45.4332,
+      12.3418
+     ],
+     [
+      45.4329,
+      12.3385
+     ],
+     [
+      45.4332,
+      12.3362
+     ]
+    ]
+   ]
+  }
+ },
+ "landmarks": [
+  {
+   "name": "St Mark's Basilica",
+   "kind": "profile_stack",
+   "at": [
+    45.43455,
+    12.33982
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/san_marco.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1063,
+     "y1": 1094
+    }
+   ],
+   "label": true,
+   "src": [
+    "marco"
+   ],
+   "conf": "high",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
+  },
+  {
+   "name": "St Mark's Campanile",
+   "kind": "profile_stack",
+   "at": [
+    45.43404,
+    12.33904
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/campanile.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 912,
+     "y1": 913
+    }
+   ],
+   "label": true,
+   "src": [
+    "camp"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
+   "demolished": [
+    1902.53,
+    1902.54
+   ]
+  },
+  {
+   "name": "St Mark's Campanile rebuilt",
+   "kind": "profile_stack",
+   "at": [
+    45.43404,
+    12.33904
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/campanile.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1903.3,
+     "y1": 1912.3
+    }
+   ],
+   "label": true,
+   "src": [
+    "camp"
+   ],
+   "conf": "high",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
+   "label_name": "St Mark's Campanile"
+  },
+  {
+   "name": "Doge's Palace",
+   "kind": "profile_stack",
+   "at": [
+    45.43406,
+    12.34038
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/palazzo_ducale.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1340,
+     "y1": 1424
+    }
+   ],
+   "label": true,
+   "src": [
+    "palace"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
+  },
+  {
+   "name": "Arsenal Gate",
+   "kind": "gate_towers",
+   "at": [
+    45.4347,
+    12.349708
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 30,
+    "tower_plan": "square",
+    "gap": 22,
+    "depth": 10
+   },
+   "phases": [
+    {
+     "y": 1457,
+     "y1": 1460
+    }
+   ],
+   "label": true,
+   "src": [
+    "arseit"
+   ],
+   "conf": "medium",
+   "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "Frari Basilica",
+   "kind": "church",
+   "at": [
+    45.43686,
+    12.32636
+   ],
+   "footprint": "auto",
+   "params": {
+    "l": 100,
+    "w": 45,
+    "nave_h": 28,
+    "tower_h": 70
+   },
+   "phases": [
+    {
+     "y": 1340,
+     "y1": 1440
+    }
+   ],
+   "label": true,
+   "src": [
+    "frari"
+   ],
+   "conf": "medium",
+   "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "Santi Giovanni e Paolo",
+   "kind": "church",
+   "at": [
+    45.43927,
+    12.34222
+   ],
+   "footprint": "auto",
+   "params": {
+    "l": 100,
+    "w": 45,
+    "nave_h": 32
+   },
+   "phases": [
+    {
+     "y": 1333,
+     "y1": 1430
+    }
+   ],
+   "label": true,
+   "src": [
+    "gp"
+   ],
+   "conf": "medium",
+   "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "Rialto Bridge",
+   "kind": "profile_stack",
+   "at": [
+    45.438,
+    12.33592
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/rialto.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1588,
+     "y1": 1591
+    }
+   ],
+   "label": true,
+   "src": [
+    "rialto"
+   ],
+   "conf": "high",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py). water_ok: it is a bridge over the Grand Canal.",
+   "line": [
+    [
+     45.4378,
+     12.3355
+    ],
+    [
+     45.4382,
+     12.33635
+    ]
+   ],
+   "water_ok": true
+  },
+  {
+   "name": "Redentore",
+   "kind": "church_dome",
+   "at": [
+    45.4254,
+    12.3322
+   ],
+   "footprint": "auto",
+   "params": {
+    "size": 44,
+    "base_h": 20,
+    "c": "white"
+   },
+   "phases": [
+    {
+     "y": 1577.3,
+     "y1": 1592
+    }
+   ],
+   "label": true,
+   "src": [
+    "redentore"
+   ],
+   "conf": "high",
+   "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "San Giorgio Maggiore",
+   "kind": "church_dome",
+   "at": [
+    45.42939,
+    12.34332
+   ],
+   "footprint": "auto",
+   "params": {
+    "size": 60,
+    "base_h": 20,
+    "c": "white"
+   },
+   "phases": [
+    {
+     "y": 1566,
+     "y1": 1610
+    }
+   ],
+   "label": true,
+   "src": [
+    "giorgio"
+   ],
+   "conf": "high",
+   "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "Santa Maria della Salute",
+   "kind": "profile_stack",
+   "at": [
+    45.43059,
+    12.33472
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/salute.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1631,
+     "y1": 1681
+    }
+   ],
+   "label": true,
+   "src": [
+    "salute"
+   ],
+   "conf": "high",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
+  },
+  {
+   "name": "La Fenice",
+   "kind": "generic_footprint",
+   "at": [
+    45.43353,
+    12.33346
+   ],
+   "footprint": "auto",
+   "params": {
+    "h": 25,
+    "roof": "hip",
+    "c": "cream"
+   },
+   "phases": [
+    {
+     "y": 1790,
+     "y1": 1792
+    }
+   ],
+   "label": true,
+   "src": [
+    "fenice"
+   ],
+   "conf": "high",
+   "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "Molino Stucky",
+   "kind": "generic_footprint",
+   "at": [
+    45.42775,
+    12.31952
+   ],
+   "footprint": "auto",
+   "params": {
+    "h": 32,
+    "roof": "gable",
+    "c": "brick"
+   },
+   "phases": [
+    {
+     "y": 1884,
+     "y1": 1895
+    }
+   ],
+   "label": true,
+   "src": [
+    "stucky"
+   ],
+   "conf": "high",
+   "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "Santa Lucia Station",
+   "kind": "station",
+   "at": [
+    45.44137,
+    12.32046
+   ],
+   "footprint": "auto",
+   "params": {
+    "l": 110,
+    "w": 60,
+    "h": 14,
+    "shed": false,
+    "accent_c": "white"
+   },
+   "phases": [
+    {
+     "y": 1860.3,
+     "y1": 1861.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "station"
+   ],
+   "conf": "medium",
+   "note": "Stylised shape; size and orientation to check in the light render."
+  }
+ ],
+ "regia": {
+  "preset": "story_first",
+  "music": "waking_monument",
+  "duration": 660,
+  "soste": [
+   {
+    "y0": 1094,
+    "y1": 1094.5,
+    "dur": 6,
+    "caption": "St Mark's Basilica (1094)",
+    "target": "St Mark's Basilica",
+    "shot": "close",
+    "fx": "bell",
+    "src": [
+     "marco"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1181,
+    "y1": 1181.6,
+    "dur": 5,
+    "caption": "The first Rialto crossing (1181)",
+    "target": "area:[45.4380,12.3359,220]",
+    "shot": "medium",
+    "fx": "water",
+    "src": [
+     "rialto"
+    ],
+    "conf": "medium",
+    "weight": 6
+   },
+   {
+    "y0": 1325,
+    "y1": 1326,
+    "dur": 6,
+    "caption": "The New Arsenal (1325)",
+    "target": "area:[45.4355,12.3525,350]",
+    "shot": "wide",
+    "fx": "hammer",
+    "src": [
+     "arseit"
+    ],
+    "conf": "medium",
+    "weight": 6
+   },
+   {
+    "y0": 1424,
+    "y1": 1425,
+    "dur": 6,
+    "caption": "The Doge's Palace (1340-1424)",
+    "target": "Doge's Palace",
+    "shot": "close",
+    "fx": "crowd",
+    "src": [
+     "palace"
+    ],
+    "conf": "high",
+    "weight": "max",
+    "orbit_az": 225
+   },
+   {
+    "y0": 1493,
+    "y1": 1493.5,
+    "dur": 5,
+    "caption": "The Frari (1492)",
+    "target": "Frari Basilica",
+    "shot": "medium",
+    "fx": "bell",
+    "src": [
+     "frari"
+    ],
+    "conf": "medium",
+    "weight": 6
+   },
+   {
+    "y0": 1591,
+    "y1": 1592,
+    "dur": 7,
+    "caption": "Rialto in stone (1591)",
+    "target": "Rialto Bridge",
+    "shot": "close",
+    "fx": "hammer",
+    "src": [
+     "rialto"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1681,
+    "y1": 1682,
+    "dur": 7,
+    "caption": "Santa Maria della Salute (1681)",
+    "target": "Santa Maria della Salute",
+    "shot": "medium",
+    "fx": "bell",
+    "src": [
+     "salute"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1793,
+    "y1": 1793.5,
+    "dur": 5,
+    "caption": "La Fenice (1792)",
+    "target": "La Fenice",
+    "shot": "close",
+    "fx": "crowd",
+    "src": [
+     "fenice"
+    ],
+    "conf": "high",
+    "weight": 6
+   },
+   {
+    "y0": 1846,
+    "y1": 1846.5,
+    "dur": 7,
+    "caption": "The bridge to the mainland (1846)",
+    "target": "area:[45.4480,12.3060,900]",
+    "shot": "wide",
+    "fx": "water",
+    "src": [
+     "liberta"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1912.3,
+    "y1": 1913,
+    "dur": 6,
+    "caption": "The Campanile reborn (1912)",
+    "target": "St Mark's Campanile rebuilt",
+    "shot": "medium",
+    "fx": "bell",
+    "src": [
+     "camp"
+    ],
+    "conf": "high",
+    "weight": 6
+   },
+   {
+    "y0": 1964,
+    "y1": 1965,
+    "dur": 6,
+    "caption": "New islands (1960s)",
+    "target": "area:[45.4432,12.3055,500]",
+    "shot": "wide",
+    "fx": "water",
+    "src": [
+     "tronch",
+     "fisola"
+    ],
+    "conf": "medium",
+    "weight": 6
+   }
+  ],
+  "rmin": 0.5,
+  "rmax": 8.0,
+  "orbit": {
+   "deg_s": 1.6,
+   "el": 38,
+   "alt": 1400,
+   "c_path": [
+    [
+     900,
+     150,
+     -100
+    ],
+    [
+     1100,
+     420,
+     -100
+    ],
+    [
+     1300,
+     250,
+     -60
+    ],
+    [
+     1500,
+     50,
+     0
+    ],
+    [
+     1800,
+     -50,
+     0
+    ],
+    [
+     1900,
+     -200,
+     -20
+    ],
+    [
+     2026,
+     -250,
+     80
+    ]
+   ],
+   "alt_path": [
+    [
+     900,
+     850
+    ],
+    [
+     1100,
+     1100
+    ],
+    [
+     1350,
+     1400
+    ],
+    [
+     1600,
+     1650
+    ],
+    [
+     1850,
+     1850
+    ],
+    [
+     2026,
+     2100
+    ]
+   ],
+   "spin": {
+    "until_t": 130,
+    "deg_s": 3.0,
+    "ramp": 20
+   },
+   "d_keys": [
+    [
+     0,
+     1.75
+    ],
+    [
+     10,
+     1.75
+    ],
+    [
+     45,
+     1.0
+    ]
+   ],
+   "recap_max_d": 4800
+  }
+ },
+ "montaggio": {
+  "open": [],
+  "title": [
+   "VENICE",
+   "900 TO NOW"
+  ],
+  "end": [
+   "VENICE · 1,100 YEARS",
+   "WHICH CITY NEXT?"
+  ],
+  "events": [],
+  "style": "mattia",
+  "channel": "Timelapse Cities",
+  "cards": [
+   {
+    "y": 900,
+    "title": "A city on the mud",
+    "lines": [
+     "Small islands in a shallow lagoon, about 1,100 years ago.",
+     "No city walls on land: the water is the wall."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "hist",
+     "venice"
+    ],
+    "conf": "low",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 910,
+    "title": "Wood under stone",
+    "lines": [
+     "Trunks of alder are driven into the mud.",
+     "On top go slabs of stone, then the houses."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "venice"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "area:[45.438,12.3345,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 928,
+    "title": "Born on a Friday?",
+    "lines": [
+     "Legend: founded at noon, 25 March 421.",
+     "Historians do not believe it."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "venice",
+     "timeline"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "target": "area:[45.438,12.3345,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 944,
+    "title": "The stolen brides",
+    "lines": [
+     "Legend: pirates kidnap brides at a feast.",
+     "The Venetians chase them and bring them home."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "marie"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "target": "area:[45.4345,12.3605,350]",
+    "shot": "medium"
+   },
+   {
+    "y": 976,
+    "title": "The palace burns",
+    "lines": [
+     "A revolt against the doge sets fire to the",
+     "palace and to Saint Mark's church."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "marco",
+     "palace"
+    ],
+    "conf": "medium",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1000,
+    "title": "Marrying the sea",
+    "lines": [
+     "The doge throws a gold ring into the water:",
+     "\"We wed thee, O sea.\""
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "sea"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "area:[45.43,12.365,600]",
+    "shot": "medium"
+   },
+   {
+    "y": 1032,
+    "title": "A stolen saint",
+    "lines": [
+     "Two merchants brought Saint Mark from Alexandria",
+     "in 828. The lion becomes the city's sign."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "marco",
+     "timeline"
+    ],
+    "conf": "low",
+    "kind": "legend",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1063,
+    "title": "Domes of the East",
+    "lines": [
+     "Saint Mark's is rebuilt, far bigger."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "marco"
+    ],
+    "conf": "medium",
+    "target": "St Mark's Basilica",
+    "shot": "close"
+   },
+   {
+    "y": 1082,
+    "title": "Tax-free in Byzantium",
+    "lines": [
+     "The emperor opens his ports to Venetian",
+     "merchants. Money starts pouring in."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "repub"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1095,
+    "title": "First gondola on record",
+    "lines": [
+     "The word appears in a document in 1094."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "gondola"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "area:[45.435,12.33,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1130,
+    "title": "Six sestieri",
+    "lines": [
+     "San Marco, Castello, Cannaregio,",
+     "San Polo, Santa Croce, Dorsoduro."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "venice"
+    ],
+    "conf": "low",
+    "kind": "tradition",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1162,
+    "title": "A party is born",
+    "lines": [
+     "Legend ties the first Carnival to a",
+     "military win in 1162."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "carnival"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1204,
+    "title": "Horses from far away",
+    "lines": [
+     "Crusaders sack Constantinople. Four bronze",
+     "horses end up on Saint Mark's."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "marco",
+     "repub"
+    ],
+    "conf": "medium",
+    "target": "St Mark's Basilica",
+    "shot": "medium"
+   },
+   {
+    "y": 1228,
+    "title": "The German warehouse",
+    "lines": [
+     "A house for German traders opens at Rialto."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "fondaco"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.438,12.3345,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1255,
+    "title": "Rialto in wood",
+    "lines": [
+     "A wooden bridge with a section that lifts",
+     "for tall ships."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "rialto"
+    ],
+    "conf": "medium",
+    "target": "area:[45.438,12.3345,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1291,
+    "title": "Glass goes to Murano",
+    "lines": [
+     "Furnaces start fires. A law sends",
+     "the glassmakers to their own island."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "murano"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.458,12.353,500]",
+    "shot": "medium"
+   },
+   {
+    "y": 1295,
+    "title": "Marco Polo is back",
+    "lines": [
+     "Home in 1295 after 24 years away."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "polo"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.438,12.3345,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1310,
+    "title": "The old woman and the mortar",
+    "lines": [
+     "A rebellion fails. Legend says an old woman",
+     "stopped it by dropping a stone mortar."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "tiepolo"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1340,
+    "title": "Fist fights on the bridges",
+    "lines": [
+     "Two factions, Castellani and Nicolotti,",
+     "punch each other into the canals."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "pugni"
+    ],
+    "conf": "low",
+    "kind": "sport",
+    "target": "area:[45.4332,12.3258,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1348,
+    "title": "The Black Death",
+    "lines": [
+     "Plague hits a crowded port."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "timeline",
+     "venice"
+    ],
+    "conf": "medium",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1355,
+    "title": "A doge beheaded",
+    "lines": [
+     "Marino Faliero plots to rule alone.",
+     "He loses his head."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "repub"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Doge's Palace",
+    "shot": "medium"
+   },
+   {
+    "y": 1380,
+    "title": "War at the door",
+    "lines": [
+     "Genoa takes Chioggia, at the edge of the",
+     "lagoon. Venice wins it back."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "repub"
+    ],
+    "conf": "low",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1396,
+    "title": "Friars build big",
+    "lines": [
+     "The Frari bell tower is finished."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "frari"
+    ],
+    "conf": "medium",
+    "target": "Frari Basilica",
+    "shot": "medium"
+   },
+   {
+    "y": 1423,
+    "title": "Forty days",
+    "lines": [
+     "An island becomes a plague hospital.",
+     "\"Quarantine\" comes from Venetian \"forty\"."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "lazz",
+     "quar"
+    ],
+    "conf": "medium",
+    "kind": "saying",
+    "target": "area:[45.4127,12.3585,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1429,
+    "title": "The golden house",
+    "lines": [
+     "Ca' d'Oro rises on the Grand Canal."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "gothic"
+    ],
+    "conf": "medium",
+    "target": "area:[45.4407,12.3339,200]",
+    "shot": "medium"
+   },
+   {
+    "y": 1444,
+    "title": "Too many wedding guests",
+    "lines": [
+     "The wooden Rialto collapses under a crowd",
+     "watching a marriage procession."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "rialto"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.438,12.3345,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1460,
+    "title": "Dried fish arrives",
+    "lines": [
+     "A shipwrecked captain, Pietro Querini, brings",
+     "stockfish home from Norway. Hello, baccala."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "baccala"
+    ],
+    "conf": "low",
+    "kind": "food",
+    "target": "area:[45.438,12.3345,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1501,
+    "title": "Books for your pocket",
+    "lines": [
+     "Aldus Manutius prints small books in italics."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "aldo"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1516,
+    "title": "The first Ghetto",
+    "lines": [
+     "Jews are ordered to live on one small island.",
+     "The word \"ghetto\" spreads from here."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "ghetto"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.4453,12.3266,200]",
+    "shot": "medium"
+   },
+   {
+    "y": 1520,
+    "title": "16,000 workers",
+    "lines": [
+     "At its peak the Arsenal can turn out",
+     "nearly one ship a day."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "arse"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.4355,12.352,350]",
+    "shot": "medium"
+   },
+   {
+    "y": 1551,
+    "title": "A contest for Rialto",
+    "lines": [
+     "Great architects, Palladio among them,",
+     "send designs for a stone bridge."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "rialto"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.438,12.3345,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1571,
+    "title": "Lepanto",
+    "lines": [
+     "Huge galleys from the Arsenal help win",
+     "the battle against the Ottomans."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "repub",
+     "arseit"
+    ],
+    "conf": "medium",
+    "target": "area:[45.4355,12.352,350]",
+    "shot": "medium"
+   },
+   {
+    "y": 1577,
+    "title": "A vow against plague",
+    "lines": [
+     "The Senate builds the Redentore. Every July",
+     "a bridge of boats still crosses to it."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "redentore"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Redentore",
+    "shot": "medium"
+   },
+   {
+    "y": 1600,
+    "title": "Sweet and sour sardines",
+    "lines": [
+     "Sarde in saor: onions and vinegar keep",
+     "fish good on long voyages."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "saor"
+    ],
+    "conf": "low",
+    "kind": "food",
+    "target": "area:[45.433,12.36,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1609,
+    "title": "Galileo's telescope",
+    "lines": [
+     "He shows it from the top of the Campanile."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "camp"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "St Mark's Campanile",
+    "shot": "medium"
+   },
+   {
+    "y": 1630,
+    "title": "One in three dies",
+    "lines": [
+     "Plague returns. Survivors promise a church",
+     "to the Virgin: the Salute."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "salute",
+     "venice"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Santa Maria della Salute",
+    "shot": "medium"
+   },
+   {
+    "y": 1637,
+    "title": "Opera for anyone",
+    "lines": [
+     "The first public opera house sells tickets."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "opera"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1660,
+    "title": "Why are gondolas black?",
+    "lines": [
+     "A law against showing off.",
+     "Thousands of boats, one colour."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "gondola"
+    ],
+    "conf": "low",
+    "kind": "tradition",
+    "target": "area:[45.4345,12.3305,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1678,
+    "title": "First woman graduate",
+    "lines": [
+     "Venetian Elena Cornaro earns a degree,",
+     "one of the first women ever."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "cornaro"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1704,
+    "title": "The red priest",
+    "lines": [
+     "Vivaldi teaches violin to the orphan girls",
+     "of the Pieta."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "vivaldi"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.4341,12.3452,200]",
+    "shot": "medium"
+   },
+   {
+    "y": 1720,
+    "title": "Coffee in the square",
+    "lines": [
+     "Caffe Florian opens. It is still there."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "florian"
+    ],
+    "conf": "medium",
+    "kind": "food",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1744,
+    "title": "Walls against the sea",
+    "lines": [
+     "Stone sea walls, the Murazzi, guard the",
+     "long sandbars until 1782."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "murazzi"
+    ],
+    "conf": "low",
+    "target": "area:[45.392,12.34,1500]",
+    "shot": "medium"
+   },
+   {
+    "y": 1756,
+    "title": "Casanova escapes",
+    "lines": [
+     "He breaks out of the lead-roofed cells of",
+     "the Doge's Palace and flees by gondola."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "casanova"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Doge's Palace",
+    "shot": "medium"
+   },
+   {
+    "y": 1797,
+    "title": "The Republic ends",
+    "lines": [
+     "Napoleon arrives. The last doge gives up",
+     "after more than a thousand years of doges."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "hist",
+     "repub"
+    ],
+    "conf": "medium",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1835,
+    "title": "A splash in the wine",
+    "lines": [
+     "Austrians add water to strong local wine:",
+     "\"spritzen\". The spritz is born."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "spritz"
+    ],
+    "conf": "low",
+    "kind": "food",
+    "target": "area:[45.4385,12.334,200]",
+    "shot": "medium"
+   },
+   {
+    "y": 1849,
+    "title": "The city under siege",
+    "lines": [
+     "Manin's republic holds out, with cholera",
+     "inside, until August."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "hist"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1866,
+    "title": "Venice joins Italy",
+    "lines": [
+     "After a plebiscite the city enters the kingdom."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "hist"
+    ],
+    "conf": "medium",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1880,
+    "title": "A port for steamships",
+    "lines": [
+     "New land and docks rise at Santa Marta."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "port"
+    ],
+    "conf": "medium",
+    "target": "area:[45.434,12.311,400]",
+    "shot": "medium"
+   },
+   {
+    "y": 1895,
+    "title": "Flour and art",
+    "lines": [
+     "The giant Stucky mill opens on Giudecca.",
+     "The first Biennale opens in the gardens."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "stucky",
+     "giardini"
+    ],
+    "conf": "medium",
+    "target": "Molino Stucky",
+    "shot": "medium"
+   },
+   {
+    "y": 1902,
+    "title": "The tower falls",
+    "lines": [
+     "The Campanile collapses. Only the",
+     "caretaker's cat dies."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "camp"
+    ],
+    "conf": "medium",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1907,
+    "title": "A football club",
+    "lines": [
+     "Venezia is born. Its stadium on Sant'Elena",
+     "is reached by boat."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "fc"
+    ],
+    "conf": "medium",
+    "kind": "sport",
+    "target": "area:[45.4279,12.3636,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1917,
+    "title": "Industry on the shore",
+    "lines": [
+     "A new port and factory zone at Marghera."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "marghera"
+    ],
+    "conf": "medium",
+    "target": "area:[45.456,12.285,1200]",
+    "shot": "medium"
+   },
+   {
+    "y": 1933,
+    "title": "Cars stop here",
+    "lines": [
+     "A road bridge arrives at Piazzale Roma."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "liberta"
+    ],
+    "conf": "medium",
+    "target": "area:[45.4385,12.318,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1941,
+    "title": "Cup winners",
+    "lines": [
+     "Venezia wins the Italian Cup, beating Roma."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "fc"
+    ],
+    "conf": "medium",
+    "kind": "sport",
+    "target": "area:[45.4279,12.3636,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1945,
+    "title": "Liberation",
+    "lines": [
+     "The city rises on 27 April 1945."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "liberazione"
+    ],
+    "conf": "medium",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1966,
+    "title": "194 centimeters",
+    "lines": [
+     "The worst flood on record. The square",
+     "and ground floors go under."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "flood"
+    ],
+    "conf": "medium",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1975,
+    "title": "The long row",
+    "lines": [
+     "Vogalonga: hundreds row against wakes",
+     "from motor boats."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "voga"
+    ],
+    "conf": "medium",
+    "kind": "sport",
+    "target": "area:[45.4358,12.3360,1100]",
+    "shot": "wide"
+   },
+   {
+    "y": 1979,
+    "title": "Masks come back",
+    "lines": [
+     "Carnival returns after almost two centuries."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "carnival",
+     "hist"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "area:[45.434,12.3395,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1996,
+    "title": "The phoenix again",
+    "lines": [
+     "Arson destroys La Fenice.",
+     "It reopens in 2003."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "fenice"
+    ],
+    "conf": "medium",
+    "target": "La Fenice",
+    "shot": "close"
+   },
+   {
+    "y": 2008,
+    "title": "A fourth bridge",
+    "lines": [
+     "A new glass-and-steel bridge spans",
+     "the Grand Canal."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "costit"
+    ],
+    "conf": "medium",
+    "target": "area:[45.4398,12.3192,200]",
+    "shot": "medium"
+   },
+   {
+    "y": 2020,
+    "title": "The barriers rise",
+    "lines": [
+     "MOSE, mobile gates at the lagoon mouths,",
+     "holds back a high tide for the first time."
+    ],
+    "hold_s": 4.5,
+    "src": [
+     "mose"
+    ],
+    "conf": "medium",
+    "target": "area:[45.428,12.39,1500]",
+    "shot": "medium"
+   }
+  ],
+  "chapters": [
+   {
+    "y": 976,
+    "title": "Islands of the doges"
+   },
+   {
+    "y": 1181,
+    "title": "Masters of trade"
+   },
+   {
+    "y": 1348,
+    "title": "Plague and glory"
+   },
+   {
+    "y": 1577,
+    "title": "The city of pleasures"
+   },
+   {
+    "y": 1797,
+    "title": "Without a doge"
+   },
+   {
+    "y": 1917,
+    "title": "Saving Venice"
+   }
+  ],
+  "label_years": true,
+  "recap": {
+   "seconds": 20,
+   "text": "1,100 years on the water"
+  },
+  "cta": "Which city should grow next? Tell me in the comments",
+  "sources_card": {
+   "seconds": 8,
+   "max": 14,
+   "no_ai": "NO AI: every frame is rendered from open data",
+   "items": [
+    "Buildings, water, streets: © OpenStreetMap contributors (ODbL), via Overture Maps",
+    "History: Wikipedia EN/IT and Port of Venice (full list in the description)",
+    "Building ages are estimates by district: a reconstruction, not a survey"
+   ]
+  }
+ }
+}
