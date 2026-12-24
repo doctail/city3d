@@ -546,6 +546,62 @@ def landphases(ctx, objs=()):
     return out
 
 
+def emerge_pass(ctx, D, objs):
+    """OPZIONALE (Venezia): history.emerge = {"boxes": [[lat0, lon0, lat1, lon1]], "step": anni, "open_year": anno, "mud": quota}.
+    Dentro i riquadri la terra e' acqua finche' non ci nasce un edificio (alone ~14 m); prima affiorano chiazze di barena (quota mud);
+    cio' che non si costruisce mai diventa terra (orti) a open_year. Senza la chiave nulla cambia."""
+    import shapely
+    E = ctx.H['emerge']; step = float(E.get('step', 25)); oy = float(E.get('open_year', 1500)); rnd = random.Random(1717)
+    with open(os.path.join(D, 'land.json')) as f:
+        land = [Polygon(r['ext'], r.get('holes', [])).buffer(0) for r in json.load(f)]
+    bx = unary_union([Polygon(ctx.P.ring([[a, b], [a, d], [c, d], [c, b]])) for a, b, c, d in E['boxes']])
+    area = unary_union([p for p in land if bx.intersects(p)]).intersection(bx)
+    wr = [_poly(ctx.P.ring(w['ring'])) for w in ctx.H.get('water', []) or []]
+    if wr: area = area.difference(unary_union(wr))
+    for r_ in E.get('solid', []): area = area.difference(_poly(ctx.P.ring(r_)))   # piazze e moli storici: terra da sempre
+    area = shapely.make_valid(area.simplify(0.5))
+    by = collections.defaultdict(list)
+    for o in objs:
+        if o.get('y', 1e9) >= 9000 or len(o.get('r', [])) < 3: continue
+        q = _poly(o['r'])
+        if area.intersects(q): by[math.floor(o['y'] / step) * step - 1].append(q.buffer(14, quad_segs=2))
+    tiles = []
+
+    def add(g, a, b, c):
+        if a >= b: return
+        for p_ in _polys(g):
+            if p_.area < (150 if c == 'campo' else 4): continue
+            for t in shapely.constrained_delaunay_triangles(p_.simplify(0.4)).geoms:
+                if t.area > 1: tiles.append([[[round(x, 1), round(y, 1)] for x, y in list(t.exterior.coords)[:-1]], a, b, c])
+
+    def blob(x, y, R):   # barena: lingua di fango dal bordo irregolare
+        an = R.uniform(0, math.pi); r0 = R.uniform(35, 80); k = R.uniform(1.4, 2.4); pts = []
+        for i in range(14):
+            t = i * math.tau / 14; r = r0 * R.uniform(0.55, 1.35); u, v = r * k * math.cos(t), r / k * 1.3 * math.sin(t)
+            pts.append((x + u * math.cos(an) - v * math.sin(an), y + u * math.sin(an) + v * math.cos(an)))
+        return Polygon(pts).buffer(0)
+
+    def mud(g, until):   # chiazze di barena dove si costruira' piu' tardi
+        if g.is_empty: return
+        x0, y0, x1, y1 = g.bounds; C = 190.0; bs = []; yy = math.floor(y0 / C) * C
+        while yy < y1:
+            xx = math.floor(x0 / C) * C
+            while xx < x1:
+                R = random.Random(int(xx) * 92821 ^ int(yy) * 68917)
+                if R.random() < float(E.get('mud', 0.3)): bs.append(blob(xx + R.uniform(20, 170), yy + R.uniform(20, 170), R))
+                xx += C
+            yy += C
+        if bs: add(g.intersection(unary_union(bs)), -9999, until, 'mud')
+    cum = Polygon()
+    for u in sorted(by):
+        g = unary_union(by[u]).buffer(12, quad_segs=2).buffer(-12, quad_segs=2)
+        new = g.difference(cum).intersection(area); cum = unary_union([cum, g])
+        add(new, u, 99999, 'campo'); add(new, oy, u, 'field'); mud(new, min(u, oy))
+    rest = area.difference(cum)
+    add(rest, oy, 99999, 'field'); mud(rest, oy)
+    return {'open_year': oy, 'area': [{'ext': _ring_out(p_, 1), 'holes': [[[round(x, 1), round(y, 1)] for x, y in list(h.coords)[:-1]] for h in p_.interiors]} for p_ in _polys(area)], 'tiles': tiles}
+
+
 def water_clip_pass(ctx, D, hist, cfg):
     """Opt-in (story city.water_clip = {"frac": 0.5, "land_close": 15}): predecessors (hist) whose footprint is < frac on land, or whose
     centroid is outside the land polygon, are never shown: y=99998, d=99999 (the entry stays in the list so every other building keeps its index
@@ -602,6 +658,9 @@ def build(story, D=None, seed=11, quiet=False):
         ph = landphases(ctx, good + hist)
         if os.path.exists(os.path.join(D, 'landphases.json')): _backup(D, 'landphases')
         json.dump(ph, open(os.path.join(D, 'landphases.json'), 'w'))
+    if H.get('emerge'):
+        em = emerge_pass(ctx, D, good + hist)
+        with open(os.path.join(D, 'emerge.json'), 'w') as f_: json.dump(em, f_)
     if H.get('fires'):
         fj = []
         for f in H['fires']:

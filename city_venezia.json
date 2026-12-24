@@ -155,10 +155,10 @@
    "#d6b38a",
    "#e2c8a4",
    "#d0aa80",
-   "#ece6d8",
-   "#f1ece2",
+   "#c98d6a",
    "#d2ad5f",
-   "#bd8459"
+   "#bd8459",
+   "#c9785a"
   ],
   "roof_old": [
    "#c47a52",
@@ -191,7 +191,9 @@
    "#d6c8aa",
    "#cfc1a3"
   ],
-  "urban_dark": "#e3d7bf"
+  "urban_dark": "#e3d7bf",
+  "emerge_ground": "#8f8266",
+  "emerge_mud": "#8a7d5e"
  },
  "cover": {
   "cam": [
@@ -216,5 +218,8 @@
    15840,
    22
   ]
- ]
+ ],
+ "no_blocks": true,
+ "flat_noshadow": true,
+ "window_uv": "tangent"
 }
