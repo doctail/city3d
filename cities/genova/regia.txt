@@ -118,4 +118,4 @@ Soste: 77, 485 s (77% del giorno)
 AVVISI:
   - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
   - city_lock: camera riportata sulla citta' per 124 s
-  - hero: 10 inquadrature dedicate ai monumenti isolati
+  - hero: 13 inquadrature dedicate ai monumenti isolati
