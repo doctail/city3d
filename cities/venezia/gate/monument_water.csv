@@ -784,57 +784,102 @@ Santi Giovanni e Paolo,1990.01,5517,0,0.0,PASS
 Santi Giovanni e Paolo,2000.0,5517,0,0.0,PASS
 Santi Giovanni e Paolo,2000.01,5517,0,0.0,PASS
 Santi Giovanni e Paolo,2026.0,5517,0,0.0,PASS
-Redentore,1577.3,2417,0,0.0,PASS
-Redentore,1579.7,2417,0,0.0,PASS
-Redentore,1580.5,2417,0,0.0,PASS
-Redentore,1581.3,2417,0,0.0,PASS
-Redentore,1582.09,2417,0,0.0,PASS
-Redentore,1583.69,2417,0,0.0,PASS
-Redentore,1584.01,2417,0,0.0,PASS
-Redentore,1586.09,2417,0,0.0,PASS
-Redentore,1586.41,2417,0,0.0,PASS
-Redentore,1586.89,2417,0,0.0,PASS
-Redentore,1588.8,2417,0,0.0,PASS
-Redentore,1590.72,2417,0,0.0,PASS
-Redentore,1591.36,2417,0,0.0,PASS
-Redentore,1592.0,2417,0,0.0,PASS
-Redentore,1600.0,2417,0,0.0,PASS
-Redentore,1650.0,2417,0,0.0,PASS
-Redentore,1700.0,2417,0,0.0,PASS
-Redentore,1750.0,2417,0,0.0,PASS
-Redentore,1800.0,2417,0,0.0,PASS
-Redentore,1850.0,2417,0,0.0,PASS
-Redentore,1880.0,2417,0,0.0,PASS
-Redentore,1880.01,2417,0,0.0,PASS
-Redentore,1890.0,2417,0,0.0,PASS
-Redentore,1890.01,2417,0,0.0,PASS
-Redentore,1900.0,2417,0,0.0,PASS
-Redentore,1900.01,2417,0,0.0,PASS
-Redentore,1910.0,2417,0,0.0,PASS
-Redentore,1910.01,2417,0,0.0,PASS
-Redentore,1920.0,2417,0,0.0,PASS
-Redentore,1920.01,2417,0,0.0,PASS
-Redentore,1925.0,2417,0,0.0,PASS
-Redentore,1925.01,2417,0,0.0,PASS
-Redentore,1930.0,2417,0,0.0,PASS
-Redentore,1930.01,2417,0,0.0,PASS
-Redentore,1940.0,2417,0,0.0,PASS
-Redentore,1940.01,2417,0,0.0,PASS
-Redentore,1950.0,2417,0,0.0,PASS
-Redentore,1950.01,2417,0,0.0,PASS
-Redentore,1960.0,2417,0,0.0,PASS
-Redentore,1960.01,2417,0,0.0,PASS
-Redentore,1962.0,2417,0,0.0,PASS
-Redentore,1962.01,2417,0,0.0,PASS
-Redentore,1970.0,2417,0,0.0,PASS
-Redentore,1970.01,2417,0,0.0,PASS
-Redentore,1980.0,2417,0,0.0,PASS
-Redentore,1980.01,2417,0,0.0,PASS
-Redentore,1990.0,2417,0,0.0,PASS
-Redentore,1990.01,2417,0,0.0,PASS
-Redentore,2000.0,2417,0,0.0,PASS
-Redentore,2000.01,2417,0,0.0,PASS
-Redentore,2026.0,2417,0,0.0,PASS
+Redentore,1577.64,476,0,0.0,PASS
+Redentore,1578.15,872,0,0.0,PASS
+Redentore,1579.01,1126,0,0.0,PASS
+Redentore,1579.1,1126,0,0.0,PASS
+Redentore,1579.65,1126,0,0.0,PASS
+Redentore,1580.38,1126,0,0.0,PASS
+Redentore,1580.55,1126,0,0.0,PASS
+Redentore,1581.15,1126,0,0.0,PASS
+Redentore,1581.74,1126,0,0.0,PASS
+Redentore,1582.0,1126,0,0.0,PASS
+Redentore,1582.64,1126,0,0.0,PASS
+Redentore,1584.82,1157,0,0.0,PASS
+Redentore,1585.16,1166,0,0.0,PASS
+Redentore,1585.51,1182,0,0.0,PASS
+Redentore,1585.85,1191,0,0.0,PASS
+Redentore,1586.19,1206,0,0.0,PASS
+Redentore,1586.36,1208,0,0.0,PASS
+Redentore,1586.53,1209,0,0.0,PASS
+Redentore,1586.7,1458,0,0.0,PASS
+Redentore,1586.84,1458,0,0.0,PASS
+Redentore,1586.87,1732,0,0.0,PASS
+Redentore,1586.97,1732,0,0.0,PASS
+Redentore,1587.11,1732,0,0.0,PASS
+Redentore,1587.21,1732,0,0.0,PASS
+Redentore,1587.25,1732,0,0.0,PASS
+Redentore,1587.32,1732,0,0.0,PASS
+Redentore,1587.42,1732,0,0.0,PASS
+Redentore,1587.52,1732,0,0.0,PASS
+Redentore,1587.62,1732,0,0.0,PASS
+Redentore,1587.73,1732,0,0.0,PASS
+Redentore,1588.58,1732,0,0.0,PASS
+Redentore,1589.09,1732,0,0.0,PASS
+Redentore,1589.44,1732,0,0.0,PASS
+Redentore,1589.95,1732,0,0.0,PASS
+Redentore,1590.29,1732,0,0.0,PASS
+Redentore,1591.14,1732,0,0.0,PASS
+Redentore,1591.32,1732,0,0.0,PASS
+Redentore,1591.66,1732,0,0.0,PASS
+Redentore,1592.0,1732,0,0.0,PASS
+Redentore,1600.0,1732,0,0.0,PASS
+Redentore,1650.0,1732,0,0.0,PASS
+Redentore,1700.0,1732,0,0.0,PASS
+Redentore,1750.0,1732,0,0.0,PASS
+Redentore,1800.0,1732,0,0.0,PASS
+Redentore,1850.0,1732,0,0.0,PASS
+Redentore,1880.0,1732,0,0.0,PASS
+Redentore,1880.01,1732,0,0.0,PASS
+Redentore,1890.0,1732,0,0.0,PASS
+Redentore,1890.01,1732,0,0.0,PASS
+Redentore,1900.0,1732,0,0.0,PASS
+Redentore,1900.01,1732,0,0.0,PASS
+Redentore,1910.0,1732,0,0.0,PASS
+Redentore,1910.01,1732,0,0.0,PASS
+Redentore,1920.0,1732,0,0.0,PASS
+Redentore,1920.01,1732,0,0.0,PASS
+Redentore,1925.0,1732,0,0.0,PASS
+Redentore,1925.01,1732,0,0.0,PASS
+Redentore,1930.0,1732,0,0.0,PASS
+Redentore,1930.01,1732,0,0.0,PASS
+Redentore,1940.0,1732,0,0.0,PASS
+Redentore,1940.01,1732,0,0.0,PASS
+Redentore,1950.0,1732,0,0.0,PASS
+Redentore,1950.01,1732,0,0.0,PASS
+Redentore,1960.0,1732,0,0.0,PASS
+Redentore,1960.01,1732,0,0.0,PASS
+Redentore,1962.0,1732,0,0.0,PASS
+Redentore,1962.01,1732,0,0.0,PASS
+Redentore,1970.0,1732,0,0.0,PASS
+Redentore,1970.01,1732,0,0.0,PASS
+Redentore,1980.0,1732,0,0.0,PASS
+Redentore,1980.01,1732,0,0.0,PASS
+Redentore,1990.0,1732,0,0.0,PASS
+Redentore,1990.01,1732,0,0.0,PASS
+Redentore,2000.0,1732,0,0.0,PASS
+Redentore,2000.01,1732,0,0.0,PASS
+Redentore,2026.0,1732,0,0.0,PASS
+Redentore scaffold,1577.94,410,0,0.0,PASS
+Redentore scaffold,1578.58,914,0,0.0,PASS
+Redentore scaffold,1581.13,914,0,0.0,PASS
+Redentore scaffold,1581.77,914,0,0.0,PASS
+Redentore scaffold,1584.33,914,0,0.0,PASS
+Redentore scaffold,1584.97,914,0,0.0,PASS
+Redentore scaffold,1587.53,914,0,0.0,PASS
+Redentore scaffold,1588.16,914,0,0.0,PASS
+Redentore scaffold,1590.02,914,0,0.0,PASS
+Redentore scaffold,1590.02,914,0,0.0,PASS
+Redentore scaffold,1590.04,914,0,0.0,PASS
+Redentore scaffold,1590.04,914,0,0.0,PASS
+Redentore scaffold,1590.06,914,0,0.0,PASS
+Redentore scaffold,1590.06,914,0,0.0,PASS
+Redentore scaffold,1590.08,914,0,0.0,PASS
+Redentore scaffold,1590.09,914,0,0.0,PASS
+Redentore scaffold,1591.68,33,0,0.0,PASS
+Redentore scaffold,1591.72,33,0,0.0,PASS
+Redentore scaffold,1592.0,131,0,0.0,PASS
+Redentore scaffold,1592.04,131,0,0.0,PASS
 San Giorgio Maggiore,1566.0,4247,0,0.0,PASS
 San Giorgio Maggiore,1573.17,4247,0,0.0,PASS
 San Giorgio Maggiore,1575.57,4247,0,0.0,PASS
@@ -1096,3 +1141,113 @@ Santa Lucia Station,1990.01,2449,0,0.0,PASS
 Santa Lucia Station,2000.0,2449,0,0.0,PASS
 Santa Lucia Station,2000.01,2449,0,0.0,PASS
 Santa Lucia Station,2026.0,2449,0,0.0,PASS
+St Mark's Campanile rubble,1902.57,30,0,0.0,PASS
+St Mark's Campanile rubble,1902.57,73,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,100,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,152,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,165,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,170,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,262,0,0.0,PASS
+St Mark's Campanile rubble,1902.59,1199,0,0.0,PASS
+St Mark's Campanile rubble,1902.59,1291,0,0.0,PASS
+St Mark's Campanile rubble,1902.59,1349,0,0.0,PASS
+St Mark's Campanile rubble,1902.59,1384,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1390,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1393,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1420,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1434,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1459,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1512,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1529,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1550,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1570,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1584,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1597,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1606,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1625,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1625,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1660,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1675,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1675,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1684,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1686,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1686,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1686,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1686,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1704,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1707,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1721,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1729,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1730,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1730,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1735,0,0.0,PASS
+St Mark's Campanile rubble,1902.65,1745,0,0.0,PASS
+St Mark's Campanile rubble,1902.65,1745,0,0.0,PASS
+St Mark's Campanile rubble,1902.65,1745,0,0.0,PASS
+St Mark's Campanile rubble,1902.65,1745,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.67,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.67,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.67,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.68,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.68,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.68,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.68,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.7,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.72,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.72,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.73,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.73,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.74,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.74,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.74,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.74,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.75,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.75,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.77,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.77,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.77,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.77,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.79,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.79,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.79,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.79,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.8,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.8,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.8,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.81,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.81,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.81,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.82,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.82,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.85,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.85,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.86,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.88,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.89,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.89,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.9,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS

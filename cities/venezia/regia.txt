@@ -11,104 +11,104 @@ ANCORE (video -> anno):
 
 SOSTE (video -> anni):
   0:04.4-0:08.9  900.0->900.0  A city on the mud  [forza 0.0]
-  0:09.8-0:14.3  910.0->910.0  Wood under stone  [forza 0.0]
-  0:15.8-0:20.3  928.0->928.0  Born on a Friday?  [forza 0.0]
-  0:21.6-0:26.1  944.0->944.0  The stolen brides  [forza 0.0]
-  0:28.9-0:33.4  976.0->976.0  The palace burns  [forza 0.0]
-  0:35.4-0:39.9  1000.0->1000.0  Marrying the sea  [forza 0.0]
-  0:42.6-0:47.1  1032.0->1032.0  A stolen saint  [forza 0.0]
-  0:49.8-1:01.8  1063.0->1063.0  Domes of the East  [forza 0.0]
-  1:03.4-1:07.9  1082.0->1082.0  Tax-free in Byzantium  [forza 0.0]
-  1:08.9-1:20.9  1094.0->1094.5  St Mark's Basilica (1094)  [forza 5.0, bell]
-  1:20.9-1:25.4  1095.0->1095.0  The gondola has a name  [forza 0.0]
-  1:28.4-1:32.9  1130.0->1130.0  Six sestieri  [forza 0.0]
-  1:35.6-1:40.1  1162.0->1162.0  A party is born  [forza 0.0]
-  1:41.8-1:49.8  1181.0->1181.6  The first Rialto crossing (1181)  [forza 4.5, water]
-  1:51.7-2:03.7  1204.0->1204.0  Horses from far away  [forza 0.0]
-  2:05.7-2:10.2  1228.0->1228.0  The German warehouse  [forza 0.0]
-  2:12.5-2:20.5  1255.0->1255.0  Rialto in wood  [forza 0.0]
-  2:23.6-2:31.6  1291.0->1291.0  Glass goes to Murano  [forza 0.0]
-  2:31.9-2:36.4  1295.0->1295.0  Marco Polo is back  [forza 0.0]
-  2:37.7-2:45.7  1310.0->1310.0  The old woman and the mortar  [forza 0.0]
-  2:47.0-2:54.0  1325.0->1326.0  The New Arsenal (1325)  [forza 4.2, hammer]
-  2:55.2-2:59.7  1340.0->1340.0  Fist fights on the bridges  [forza 0.0]
-  3:00.3-3:04.8  1348.0->1348.0  The Black Death  [forza 0.0]
-  3:05.4-3:17.4  1355.0->1355.0  A doge beheaded  [forza 0.0]
-  3:19.6-3:24.1  1380.0->1380.0  War at the door  [forza 0.0]
-  3:25.4-3:37.4  1396.0->1396.0  Friars build big  [forza 0.0]
-  3:39.7-3:44.2  1423.0->1423.0  Forty days  [forza 0.0]
-  3:44.3-3:56.3  1424.0->1425.0  Doge's Palace: the new wing (1424)  [forza 6.0, crowd]
-  3:56.6-4:04.6  1429.0->1429.0  The golden house  [forza 0.0]
-  4:05.9-4:13.9  1444.0->1444.0  Too many wedding guests  [forza 0.0]
-  4:15.3-4:19.8  1460.0->1460.0  Dried fish arrives  [forza 0.0]
-  4:22.6-4:34.6  1493.0->1493.5  The Frari (1492)  [forza 5.0, bell]
-  4:35.2-4:39.7  1501.0->1501.0  Books for your pocket  [forza 0.0]
-  4:41.0-4:49.0  1516.0->1516.0  The first Ghetto  [forza 0.0]
-  4:49.3-4:57.3  1520.0->1520.0  16,000 workers  [forza 0.0]
-  4:60.0-5:08.0  1551.0->1551.0  A contest for Rialto  [forza 0.0]
-  5:09.7-5:17.7  1571.0->1571.0  Lepanto  [forza 0.0]
-  5:18.2-5:30.2  1577.0->1577.0  A vow against plague  [forza 0.0]
-  5:31.4-5:43.4  1591.0->1592.0  Rialto in stone (1591)  [forza 4.2, hammer]
-  5:44.1-5:48.6  1600.0->1600.0  Sweet and sour sardines  [forza 0.0]
-  5:49.3-6:01.3  1609.0->1609.0  Galileo's telescope  [forza 0.0]
-  6:03.1-6:15.1  1630.0->1630.0  One in three dies  [forza 0.0]
-  6:15.7-6:20.2  1637.0->1637.0  Opera for anyone  [forza 0.0]
-  6:22.2-6:30.2  1660.0->1660.0  Why are gondolas black?  [forza 0.0]
-  6:31.7-6:36.2  1678.0->1678.0  First woman graduate  [forza 0.0]
-  6:36.5-6:48.5  1681.0->1682.0  Santa Maria della Salute (1681)  [forza 5.2, bell]
-  6:50.3-6:58.3  1704.0->1704.0  The red priest  [forza 0.0]
-  6:59.7-7:07.7  1720.0->1720.0  Coffee in the square  [forza 0.0]
-  7:09.7-7:14.2  1744.0->1744.0  Walls against the sea  [forza 0.0]
-  7:15.3-7:27.3  1756.0->1756.0  Casanova escapes  [forza 0.0]
-  7:30.4-7:42.4  1793.0->1793.5  La Fenice (1792)  [forza 6.0, crowd]
-  7:42.7-7:47.2  1797.0->1797.0  The Republic ends  [forza 0.0]
-  7:50.4-7:54.9  1835.0->1835.0  A splash in the wine  [forza 0.0]
-  7:55.9-8:02.9  1846.0->1846.5  The bridge to the mainland (1846)  [forza 4.2, water]
-  8:03.1-8:07.6  1849.0->1849.0  The city under siege  [forza 0.0]
-  8:09.0-8:17.0  1866.0->1866.0  Venice joins Italy  [forza 0.0]
-  8:18.2-8:26.2  1880.0->1880.0  A port for steamships  [forza 0.0]
-  8:27.5-8:39.5  1895.0->1895.0  Flour and art  [forza 0.0]
-  8:40.1-8:44.6  1902.0->1902.0  The tower falls  [forza 0.0]
-  8:45.0-8:49.5  1907.0->1907.0  A football club  [forza 0.0]
-  8:50.0-9:02.0  1912.3->1913.0  The Campanile reborn (1912)  [forza 5.0, bell]
-  9:02.3-9:06.8  1917.0->1917.0  Industry on the shore  [forza 0.0]
-  9:08.2-9:16.2  1933.0->1933.0  Cars stop here  [forza 0.0]
-  9:16.9-9:24.9  1941.0->1941.0  Cup winners  [forza 0.0]
-  9:25.2-9:29.7  1945.0->1945.0  Liberation  [forza 0.0]
-  9:31.3-9:37.3  1964.0->1965.0  New islands (1960s)  [forza 4.0, water]
-  9:37.4-9:45.4  1966.0->1966.0  194 centimeters  [forza 0.0]
-  9:46.2-9:50.7  1975.0->1975.0  The long row  [forza 0.0]
-  9:51.0-9:59.0  1979.0->1979.0  Masks come back  [forza 0.0]
-  10:00.4-10:12.4  1996.0->1996.0  The phoenix again  [forza 0.0]
-  10:13.5-10:21.5  2008.0->2008.0  A fourth bridge  [forza 0.0]
-  10:22.5-10:27.0  2020.0->2020.0  The barriers rise  [forza 0.0]
+  0:09.6-0:14.1  910.0->910.0  Wood under stone  [forza 0.0]
+  0:15.4-0:19.9  928.0->928.0  Born on a Friday?  [forza 0.0]
+  0:21.1-0:25.6  944.0->944.0  The stolen brides  [forza 0.0]
+  0:27.9-0:32.4  976.0->976.0  The palace burns  [forza 0.0]
+  0:34.1-0:38.6  1000.0->1000.0  Marrying the sea  [forza 0.0]
+  0:40.9-0:45.4  1032.0->1032.0  A stolen saint  [forza 0.0]
+  0:47.7-0:59.7  1063.0->1063.0  Domes of the East  [forza 0.0]
+  1:01.0-1:05.5  1082.0->1082.0  Tax-free in Byzantium  [forza 0.0]
+  1:06.4-1:18.4  1094.0->1094.5  St Mark's Basilica (1094)  [forza 5.0, bell]
+  1:18.4-1:22.9  1095.0->1095.0  The gondola has a name  [forza 0.0]
+  1:25.4-1:29.9  1130.0->1130.0  Six sestieri  [forza 0.0]
+  1:32.3-1:36.8  1162.0->1162.0  A party is born  [forza 0.0]
+  1:38.1-1:46.1  1181.0->1181.6  The first Rialto crossing (1181)  [forza 4.5, water]
+  1:47.7-1:59.7  1204.0->1204.0  Horses from far away  [forza 0.0]
+  2:01.5-2:06.0  1228.0->1228.0  The German warehouse  [forza 0.0]
+  2:07.9-2:15.9  1255.0->1255.0  Rialto in wood  [forza 0.0]
+  2:18.5-2:26.5  1291.0->1291.0  Glass goes to Murano  [forza 0.0]
+  2:26.8-2:31.3  1295.0->1295.0  Marco Polo is back  [forza 0.0]
+  2:32.4-2:40.4  1310.0->1310.0  The old woman and the mortar  [forza 0.0]
+  2:41.5-2:48.5  1325.0->1326.0  The New Arsenal (1325)  [forza 4.2, hammer]
+  2:49.5-2:54.0  1340.0->1340.0  Fist fights on the bridges  [forza 0.0]
+  2:54.6-2:59.1  1348.0->1348.0  The Black Death  [forza 0.0]
+  2:59.6-3:11.6  1355.0->1355.0  A doge beheaded  [forza 0.0]
+  3:13.4-3:17.9  1380.0->1380.0  War at the door  [forza 0.0]
+  3:19.0-3:31.0  1396.0->1396.0  Friars build big  [forza 0.0]
+  3:33.0-3:37.5  1423.0->1423.0  Forty days  [forza 0.0]
+  3:37.5-3:49.5  1424.0->1425.0  Doge's Palace: the new wing (1424)  [forza 6.0, crowd]
+  3:49.8-3:57.8  1429.0->1429.0  The golden house  [forza 0.0]
+  3:58.9-4:06.9  1444.0->1444.0  Too many wedding guests  [forza 0.0]
+  4:08.1-4:12.6  1460.0->1460.0  Dried fish arrives  [forza 0.0]
+  4:14.9-4:26.9  1493.0->1493.5  The Frari (1492)  [forza 5.0, bell]
+  4:27.5-4:32.0  1501.0->1501.0  Books for your pocket  [forza 0.0]
+  4:33.1-4:41.1  1516.0->1516.0  The first Ghetto  [forza 0.0]
+  4:41.4-4:49.4  1520.0->1520.0  16,000 workers  [forza 0.0]
+  4:51.6-4:59.6  1551.0->1551.0  A contest for Rialto  [forza 0.0]
+  5:01.0-5:09.0  1571.0->1571.0  Lepanto  [forza 0.0]
+  5:09.5-5:21.5  1577.0->1577.0  A vow against plague  [forza 0.0]
+  5:22.5-5:34.5  1591.0->1592.0  Rialto in stone (1591)  [forza 4.2, hammer]
+  5:35.0-5:39.5  1600.0->1600.0  Sweet and sour sardines  [forza 0.0]
+  5:40.2-5:52.2  1609.0->1609.0  Galileo's telescope  [forza 0.0]
+  5:53.7-6:05.7  1630.0->1630.0  One in three dies  [forza 0.0]
+  6:06.2-6:10.7  1637.0->1637.0  Opera for anyone  [forza 0.0]
+  6:12.4-6:20.4  1660.0->1660.0  Why are gondolas black?  [forza 0.0]
+  6:21.7-6:26.2  1678.0->1678.0  First woman graduate  [forza 0.0]
+  6:26.4-6:38.4  1681.0->1682.0  Santa Maria della Salute (1681)  [forza 5.2, bell]
+  6:40.0-6:48.0  1704.0->1704.0  The red priest  [forza 0.0]
+  6:49.1-6:57.1  1720.0->1720.0  Coffee in the square  [forza 0.0]
+  6:58.9-7:03.4  1744.0->1744.0  Walls against the sea  [forza 0.0]
+  7:04.2-7:16.2  1756.0->1756.0  Casanova escapes  [forza 0.0]
+  7:18.9-7:30.9  1793.0->1793.5  La Fenice (1792)  [forza 6.0, crowd]
+  7:31.1-7:39.1  1797.0->1797.0  The Republic ends  [forza 0.0]
+  7:41.9-7:49.9  1835.0->1835.0  A splash in the wine  [forza 0.0]
+  7:50.7-7:57.7  1846.0->1846.5  The bridge to the mainland (1846)  [forza 4.2, water]
+  7:57.9-8:02.4  1849.0->1849.0  The city under siege  [forza 0.0]
+  8:03.6-8:11.6  1866.0->1866.0  Venice joins Italy  [forza 0.0]
+  8:12.6-8:20.6  1880.0->1880.0  A port for steamships  [forza 0.0]
+  8:21.7-8:33.7  1895.0->1895.0  Flour and art  [forza 0.0]
+  8:34.2-8:46.2  1902.0->1902.0  The tower falls  [forza 0.0]
+  8:46.5-8:51.0  1907.0->1907.0  A football club  [forza 0.0]
+  8:51.4-9:03.4  1912.3->1913.0  The Campanile reborn (1912)  [forza 5.0, bell]
+  9:03.7-9:08.2  1917.0->1917.0  Industry on the shore  [forza 0.0]
+  9:09.4-9:17.4  1933.0->1933.0  Cars stop here  [forza 0.0]
+  9:17.9-9:25.9  1941.0->1941.0  Cup winners  [forza 0.0]
+  9:26.2-9:30.7  1945.0->1945.0  Liberation  [forza 0.0]
+  9:32.1-9:38.1  1964.0->1965.0  New islands (1960s)  [forza 4.0, water]
+  9:38.2-9:46.2  1966.0->1966.0  194 centimeters  [forza 0.0]
+  9:46.8-9:51.3  1975.0->1975.0  The long row  [forza 0.0]
+  9:51.6-9:59.6  1979.0->1979.0  Masks come back  [forza 0.0]
+  10:00.8-10:12.8  1996.0->1996.0  The phoenix again  [forza 0.0]
+  10:13.7-10:21.7  2008.0->2008.0  A fourth bridge  [forza 0.0]
+  10:22.6-10:27.1  2020.0->2020.0  The barriers rise  [forza 0.0]
 
 ANNO OGNI 30 s:
   0:00    900.0  (0.00 anni/s)
   0:30    976.0  (0.00 anni/s)
-  1:00   1063.0  (0.00 anni/s)
-  1:30   1130.0  (0.00 anni/s)
-  2:00   1204.0  (0.00 anni/s)
-  2:30   1291.0  (0.00 anni/s)
-  3:00   1344.0  (11.75 anni/s)
+  1:00   1067.8  (13.83 anni/s)
+  1:30   1130.7  (8.32 anni/s)
+  2:00   1207.6  (13.86 anni/s)
+  2:30   1295.0  (0.00 anni/s)
+  3:00   1355.0  (0.00 anni/s)
   3:30   1396.0  (0.00 anni/s)
-  4:00   1429.0  (0.00 anni/s)
-  4:30   1493.1  (0.00 anni/s)
-  5:00   1551.0  (5.50 anni/s)
-  5:30   1577.0  (1.25 anni/s)
-  6:00   1609.0  (0.00 anni/s)
-  6:30   1660.0  (1.79 anni/s)
-  7:00   1720.0  (0.00 anni/s)
-  7:30   1788.2  (11.75 anni/s)
-  8:00   1846.3  (0.07 anni/s)
+  4:00   1444.0  (0.00 anni/s)
+  4:30   1501.0  (0.00 anni/s)
+  5:00   1556.7  (13.87 anni/s)
+  5:30   1591.3  (0.00 anni/s)
+  6:00   1630.0  (0.00 anni/s)
+  6:30   1681.3  (0.00 anni/s)
+  7:00   1744.0  (0.00 anni/s)
+  7:30   1793.4  (0.12 anni/s)
+  8:00   1849.0  (0.00 anni/s)
   8:30   1895.0  (0.00 anni/s)
-  9:00   1912.7  (0.18 anni/s)
-  9:30   1948.6  (11.72 anni/s)
-  10:00   1990.7  (11.76 anni/s)
+  9:00   1912.5  (0.00 anni/s)
+  9:30   1945.0  (0.00 anni/s)
+  10:00   1984.4  (13.87 anni/s)
   10:30    948.7  (36.95 anni/s)
 
-Velocita fuori dalle soste: mediana 11.75 anni/s, max 11.8 anni/s
-Soste: 72, 528 s (84% del giorno)
+Velocita fuori dalle soste: mediana 13.86 anni/s, max 13.9 anni/s
+Soste: 72, 542 s (87% del giorno)
 
 AVVISI:
   - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze

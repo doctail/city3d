@@ -1023,13 +1023,14 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             def azz(t, u_, _daz=_daz): return azo(t) + _daz * u_
             wps = [w for w in wps if not (t0 - 0.5 <= w[0] <= t1 + 0.5)]
             ZT.append([round(t0, 2), round(t1, 2), tg['name']])
+            _arc = float(_o.get('orbit_arc', 0.0))   # opt-in per scheda: volo piu' alto a meta' (dk * (1 + arc*sin)), per non attraversare il vuoto
             for k in range(0, 7):   # zoom-in esponenziale: d = d_o * (d/d_o)^u, bersaglio e inclinazione con smoothstep
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = dof(t0 + ZIN) * (d / dof(t0 + ZIN)) ** u
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = dof(t0 + ZIN) * (d / dof(t0 + ZIN)) ** u * (1.0 + _arc * math.sin(math.pi * u))
                 wps.append((tt, Tk, dk, _el_ok(Tk, dk, el_o + (el - el_o) * ue, azz(tt, ue)), azz(tt, ue), 35))
             for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, _el_ok(T3, d, el, azz(tt, 1.0)), azz(tt, 1.0), 35))
             wps.append((t1 - ZOUT, T3, d, _el_ok(T3, d, el, azz(t1 - ZOUT, 1.0)), azz(t1 - ZOUT, 1.0), 35))
             for k in range(1, 7):
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (dof(t1) / d) ** u
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (dof(t1) / d) ** u * (1.0 + _arc * math.sin(math.pi * u))
                 wps.append((tt, Tk, dk, _el_ok(Tk, dk, el + (el_o - el) * ue, azz(tt, 1.0 - ue)), azz(tt, 1.0 - ue), 35))
         cam = continuous_cam(wps, DUR)
     elif cont:

@@ -2,68 +2,68 @@
  "didascalie": [],
  "soste": [
   {
-   "t_in": 68.91,
-   "t_out": 80.91,
+   "t_in": 66.39,
+   "t_out": 78.39,
    "title": "St Mark's Basilica",
    "sub": "1094"
   },
   {
-   "t_in": 101.77,
-   "t_out": 109.77,
+   "t_in": 98.13,
+   "t_out": 106.13,
    "title": "The first Rialto crossing",
    "sub": "1181"
   },
   {
-   "t_in": 166.97,
-   "t_out": 173.97,
+   "t_in": 161.47,
+   "t_out": 168.47,
    "title": "The New Arsenal",
    "sub": "1325"
   },
   {
-   "t_in": 224.31,
-   "t_out": 236.31,
+   "t_in": 217.54,
+   "t_out": 229.54,
    "title": "Doge's Palace: the new wing",
    "sub": "1424"
   },
   {
-   "t_in": 262.59,
-   "t_out": 274.59,
+   "t_in": 254.94,
+   "t_out": 266.94,
    "title": "The Frari",
    "sub": "1492"
   },
   {
-   "t_in": 331.39,
-   "t_out": 343.39,
+   "t_in": 322.47,
+   "t_out": 334.47,
    "title": "Rialto in stone",
    "sub": "1591"
   },
   {
-   "t_in": 396.46,
-   "t_out": 408.46,
+   "t_in": 386.39,
+   "t_out": 398.39,
    "title": "Santa Maria della Salute",
    "sub": "1681"
   },
   {
-   "t_in": 450.4,
-   "t_out": 462.4,
+   "t_in": 438.89,
+   "t_out": 450.89,
    "title": "La Fenice",
    "sub": "1792"
   },
   {
-   "t_in": 475.87,
-   "t_out": 482.87,
+   "t_in": 470.68,
+   "t_out": 477.68,
    "title": "The bridge to the mainland",
    "sub": "1846"
   },
   {
-   "t_in": 529.97,
-   "t_out": 541.97,
+   "t_in": 531.42,
+   "t_out": 543.42,
    "title": "The Campanile reborn",
    "sub": "1912"
   },
   {
-   "t_in": 571.31,
-   "t_out": 577.31,
+   "t_in": 572.1,
+   "t_out": 578.1,
    "title": "New islands",
    "sub": "1960s"
   }
@@ -82,8 +82,8 @@
    "sober": false
   },
   {
-   "t_in": 9.75,
-   "t_out": 14.25,
+   "t_in": 9.62,
+   "t_out": 14.12,
    "date": "AD 910",
    "title": "Wood under stone",
    "lines": [
@@ -93,8 +93,8 @@
    "sober": false
   },
   {
-   "t_in": 15.78,
-   "t_out": 20.28,
+   "t_in": 15.42,
+   "t_out": 19.92,
    "date": "AD 928",
    "title": "Born on a Friday?",
    "lines": [
@@ -104,8 +104,8 @@
    "sober": false
   },
   {
-   "t_in": 21.64,
-   "t_out": 26.14,
+   "t_in": 21.07,
+   "t_out": 25.57,
    "date": "AD 944",
    "title": "The stolen brides",
    "lines": [
@@ -115,8 +115,8 @@
    "sober": false
   },
   {
-   "t_in": 28.87,
-   "t_out": 33.37,
+   "t_in": 27.88,
+   "t_out": 32.38,
    "date": "AD 976",
    "title": "The palace burns",
    "lines": [
@@ -126,8 +126,8 @@
    "sober": false
   },
   {
-   "t_in": 35.41,
-   "t_out": 39.91,
+   "t_in": 34.11,
+   "t_out": 38.61,
    "date": "1000",
    "title": "Marrying the sea",
    "lines": [
@@ -137,8 +137,8 @@
    "sober": false
   },
   {
-   "t_in": 42.63,
-   "t_out": 47.13,
+   "t_in": 40.92,
+   "t_out": 45.42,
    "date": "1032",
    "title": "A stolen saint",
    "lines": [
@@ -148,8 +148,8 @@
    "sober": false
   },
   {
-   "t_in": 49.77,
-   "t_out": 61.77,
+   "t_in": 47.65,
+   "t_out": 59.65,
    "date": "1063",
    "title": "Domes of the East",
    "lines": [
@@ -158,8 +158,8 @@
    "sober": false
   },
   {
-   "t_in": 63.39,
-   "t_out": 67.89,
+   "t_in": 61.02,
+   "t_out": 65.52,
    "date": "1082",
    "title": "Tax-free in Byzantium",
    "lines": [
@@ -169,8 +169,8 @@
    "sober": false
   },
   {
-   "t_in": 80.95,
-   "t_out": 85.45,
+   "t_in": 78.43,
+   "t_out": 82.93,
    "date": "1095",
    "title": "The gondola has a name",
    "lines": [
@@ -179,8 +179,8 @@
    "sober": false
   },
   {
-   "t_in": 88.43,
-   "t_out": 92.93,
+   "t_in": 85.45,
+   "t_out": 89.95,
    "date": "1130",
    "title": "Six sestieri",
    "lines": [
@@ -190,8 +190,8 @@
    "sober": false
   },
   {
-   "t_in": 95.65,
-   "t_out": 100.15,
+   "t_in": 92.26,
+   "t_out": 96.76,
    "date": "1162",
    "title": "A party is born",
    "lines": [
@@ -201,8 +201,8 @@
    "sober": false
   },
   {
-   "t_in": 111.67,
-   "t_out": 123.67,
+   "t_in": 107.74,
+   "t_out": 119.74,
    "date": "1204",
    "title": "Horses from far away",
    "lines": [
@@ -212,8 +212,8 @@
    "sober": false
   },
   {
-   "t_in": 125.71,
-   "t_out": 130.21,
+   "t_in": 121.47,
+   "t_out": 125.97,
    "date": "1228",
    "title": "The German warehouse",
    "lines": [
@@ -222,8 +222,8 @@
    "sober": false
   },
   {
-   "t_in": 132.51,
-   "t_out": 140.51,
+   "t_in": 127.92,
+   "t_out": 135.92,
    "date": "1255",
    "title": "Rialto in wood",
    "lines": [
@@ -233,8 +233,8 @@
    "sober": false
   },
   {
-   "t_in": 143.57,
-   "t_out": 151.57,
+   "t_in": 138.52,
+   "t_out": 146.52,
    "date": "1291",
    "title": "Glass goes to Murano",
    "lines": [
@@ -244,8 +244,8 @@
    "sober": false
   },
   {
-   "t_in": 151.92,
-   "t_out": 156.42,
+   "t_in": 146.81,
+   "t_out": 151.31,
    "date": "1295",
    "title": "Marco Polo is back",
    "lines": [
@@ -254,8 +254,8 @@
    "sober": false
   },
   {
-   "t_in": 157.69,
-   "t_out": 165.69,
+   "t_in": 152.39,
+   "t_out": 160.39,
    "date": "1310",
    "title": "The old woman and the mortar",
    "lines": [
@@ -265,8 +265,8 @@
    "sober": false
   },
   {
-   "t_in": 175.16,
-   "t_out": 179.66,
+   "t_in": 169.48,
+   "t_out": 173.98,
    "date": "1340",
    "title": "Fist fights on the bridges",
    "lines": [
@@ -276,8 +276,8 @@
    "sober": false
   },
   {
-   "t_in": 180.34,
-   "t_out": 184.84,
+   "t_in": 174.55,
+   "t_out": 179.05,
    "date": "1348",
    "title": "The Black Death",
    "lines": [
@@ -286,8 +286,8 @@
    "sober": false
   },
   {
-   "t_in": 185.44,
-   "t_out": 197.44,
+   "t_in": 179.56,
+   "t_out": 191.56,
    "date": "1355",
    "title": "A doge beheaded",
    "lines": [
@@ -297,8 +297,8 @@
    "sober": false
   },
   {
-   "t_in": 199.56,
-   "t_out": 204.06,
+   "t_in": 193.36,
+   "t_out": 197.86,
    "date": "1380",
    "title": "War at the door",
    "lines": [
@@ -308,8 +308,8 @@
    "sober": false
   },
   {
-   "t_in": 205.42,
-   "t_out": 217.42,
+   "t_in": 199.02,
+   "t_out": 211.02,
    "date": "1396",
    "title": "Friars build big",
    "lines": [
@@ -318,8 +318,8 @@
    "sober": false
   },
   {
-   "t_in": 219.72,
-   "t_out": 224.22,
+   "t_in": 212.96,
+   "t_out": 217.46,
    "date": "1423",
    "title": "Forty days",
    "lines": [
@@ -329,8 +329,8 @@
    "sober": false
   },
   {
-   "t_in": 236.65,
-   "t_out": 244.65,
+   "t_in": 229.82,
+   "t_out": 237.82,
    "date": "1429",
    "title": "The golden house",
    "lines": [
@@ -339,8 +339,8 @@
    "sober": false
   },
   {
-   "t_in": 245.92,
-   "t_out": 253.92,
+   "t_in": 238.91,
+   "t_out": 246.91,
    "date": "1444",
    "title": "Too many wedding guests",
    "lines": [
@@ -350,8 +350,8 @@
    "sober": false
   },
   {
-   "t_in": 255.28,
-   "t_out": 259.78,
+   "t_in": 248.06,
+   "t_out": 252.56,
    "date": "1460",
    "title": "Dried fish arrives",
    "lines": [
@@ -361,8 +361,8 @@
    "sober": false
   },
   {
-   "t_in": 275.23,
-   "t_out": 279.73,
+   "t_in": 267.48,
+   "t_out": 271.98,
    "date": "1501",
    "title": "Books for your pocket",
    "lines": [
@@ -371,8 +371,8 @@
    "sober": false
   },
   {
-   "t_in": 281.01,
-   "t_out": 289.01,
+   "t_in": 273.06,
+   "t_out": 281.06,
    "date": "1516",
    "title": "The first Ghetto",
    "lines": [
@@ -382,8 +382,8 @@
    "sober": false
   },
   {
-   "t_in": 289.35,
-   "t_out": 297.35,
+   "t_in": 281.35,
+   "t_out": 289.35,
    "date": "1520",
    "title": "16,000 workers",
    "lines": [
@@ -393,8 +393,8 @@
    "sober": false
   },
   {
-   "t_in": 299.98,
-   "t_out": 307.98,
+   "t_in": 291.59,
+   "t_out": 299.59,
    "date": "1551",
    "title": "A contest for Rialto",
    "lines": [
@@ -404,8 +404,8 @@
    "sober": false
   },
   {
-   "t_in": 309.69,
-   "t_out": 317.69,
+   "t_in": 301.03,
+   "t_out": 309.03,
    "date": "1571",
    "title": "Lepanto",
    "lines": [
@@ -415,8 +415,8 @@
    "sober": false
   },
   {
-   "t_in": 318.2,
-   "t_out": 330.2,
+   "t_in": 309.46,
+   "t_out": 321.46,
    "date": "1577",
    "title": "A vow against plague",
    "lines": [
@@ -426,8 +426,8 @@
    "sober": false
   },
   {
-   "t_in": 344.07,
-   "t_out": 348.57,
+   "t_in": 335.05,
+   "t_out": 339.55,
    "date": "1600",
    "title": "Sweet and sour sardines",
    "lines": [
@@ -437,8 +437,8 @@
    "sober": false
   },
   {
-   "t_in": 349.33,
-   "t_out": 361.33,
+   "t_in": 340.2,
+   "t_out": 352.2,
    "date": "1609",
    "title": "Galileo's telescope",
    "lines": [
@@ -447,8 +447,8 @@
    "sober": false
   },
   {
-   "t_in": 363.12,
-   "t_out": 375.12,
+   "t_in": 353.71,
+   "t_out": 365.71,
    "date": "1630",
    "title": "One in three dies",
    "lines": [
@@ -458,8 +458,8 @@
    "sober": false
   },
   {
-   "t_in": 375.72,
-   "t_out": 380.22,
+   "t_in": 366.22,
+   "t_out": 370.72,
    "date": "1637",
    "title": "Opera for anyone",
    "lines": [
@@ -468,8 +468,8 @@
    "sober": false
   },
   {
-   "t_in": 382.17,
-   "t_out": 390.17,
+   "t_in": 372.37,
+   "t_out": 380.37,
    "date": "1660",
    "title": "Why are gondolas black?",
    "lines": [
@@ -479,8 +479,8 @@
    "sober": false
   },
   {
-   "t_in": 391.71,
-   "t_out": 396.21,
+   "t_in": 381.67,
+   "t_out": 386.17,
    "date": "1678",
    "title": "First woman graduate",
    "lines": [
@@ -490,8 +490,8 @@
    "sober": false
   },
   {
-   "t_in": 410.33,
-   "t_out": 418.33,
+   "t_in": 399.97,
+   "t_out": 407.97,
    "date": "1704",
    "title": "The red priest",
    "lines": [
@@ -501,8 +501,8 @@
    "sober": false
   },
   {
-   "t_in": 419.69,
-   "t_out": 427.69,
+   "t_in": 409.13,
+   "t_out": 417.13,
    "date": "1720",
    "title": "Coffee in the square",
    "lines": [
@@ -511,8 +511,8 @@
    "sober": false
   },
   {
-   "t_in": 429.74,
-   "t_out": 434.24,
+   "t_in": 418.86,
+   "t_out": 423.36,
    "date": "1744",
    "title": "Walls against the sea",
    "lines": [
@@ -522,8 +522,8 @@
    "sober": false
   },
   {
-   "t_in": 435.26,
-   "t_out": 447.26,
+   "t_in": 424.22,
+   "t_out": 436.22,
    "date": "1756",
    "title": "Casanova escapes",
    "lines": [
@@ -533,8 +533,8 @@
    "sober": false
   },
   {
-   "t_in": 462.7,
-   "t_out": 467.2,
+   "t_in": 451.14,
+   "t_out": 459.14,
    "date": "1797",
    "title": "The Republic ends",
    "lines": [
@@ -544,8 +544,8 @@
    "sober": false
   },
   {
-   "t_in": 470.44,
-   "t_out": 474.94,
+   "t_in": 461.89,
+   "t_out": 469.89,
    "date": "1835",
    "title": "A splash in the wine",
    "lines": [
@@ -555,8 +555,8 @@
    "sober": false
   },
   {
-   "t_in": 483.08,
-   "t_out": 487.58,
+   "t_in": 477.86,
+   "t_out": 482.36,
    "date": "1849",
    "title": "The city under siege",
    "lines": [
@@ -566,8 +566,8 @@
    "sober": false
   },
   {
-   "t_in": 489.03,
-   "t_out": 497.03,
+   "t_in": 483.58,
+   "t_out": 491.58,
    "date": "1866",
    "title": "Venice joins Italy",
    "lines": [
@@ -576,8 +576,8 @@
    "sober": false
   },
   {
-   "t_in": 498.22,
-   "t_out": 506.22,
+   "t_in": 492.59,
+   "t_out": 500.59,
    "date": "1880",
    "title": "A port for steamships",
    "lines": [
@@ -586,8 +586,8 @@
    "sober": false
   },
   {
-   "t_in": 507.5,
-   "t_out": 519.5,
+   "t_in": 501.68,
+   "t_out": 513.68,
    "date": "1895",
    "title": "Flour and art",
    "lines": [
@@ -597,8 +597,8 @@
    "sober": false
   },
   {
-   "t_in": 520.09,
-   "t_out": 524.59,
+   "t_in": 514.18,
+   "t_out": 526.18,
    "date": "1902",
    "title": "The tower falls",
    "lines": [
@@ -608,8 +608,8 @@
    "sober": false
   },
   {
-   "t_in": 525.02,
-   "t_out": 529.52,
+   "t_in": 526.54,
+   "t_out": 531.04,
    "date": "1907",
    "title": "A football club",
    "lines": [
@@ -619,8 +619,8 @@
    "sober": false
   },
   {
-   "t_in": 542.31,
-   "t_out": 546.81,
+   "t_in": 543.71,
+   "t_out": 548.21,
    "date": "1917",
    "title": "Industry on the shore",
    "lines": [
@@ -629,8 +629,8 @@
    "sober": false
   },
   {
-   "t_in": 548.17,
-   "t_out": 556.17,
+   "t_in": 549.37,
+   "t_out": 557.37,
    "date": "1933",
    "title": "Cars stop here",
    "lines": [
@@ -639,8 +639,8 @@
    "sober": false
   },
   {
-   "t_in": 556.85,
-   "t_out": 564.85,
+   "t_in": 557.94,
+   "t_out": 565.94,
    "date": "1941",
    "title": "Cup winners",
    "lines": [
@@ -649,8 +649,8 @@
    "sober": false
   },
   {
-   "t_in": 565.19,
-   "t_out": 569.69,
+   "t_in": 566.23,
+   "t_out": 570.73,
    "date": "1945",
    "title": "Liberation",
    "lines": [
@@ -659,8 +659,8 @@
    "sober": false
   },
   {
-   "t_in": 577.39,
-   "t_out": 585.39,
+   "t_in": 578.17,
+   "t_out": 586.17,
    "date": "1966",
    "title": "194 centimeters",
    "lines": [
@@ -670,8 +670,8 @@
    "sober": false
   },
   {
-   "t_in": 586.16,
-   "t_out": 590.66,
+   "t_in": 586.82,
+   "t_out": 591.32,
    "date": "1975",
    "title": "The long row",
    "lines": [
@@ -681,8 +681,8 @@
    "sober": false
   },
   {
-   "t_in": 591.0,
-   "t_out": 599.0,
+   "t_in": 591.61,
+   "t_out": 599.61,
    "date": "1979",
    "title": "Masks come back",
    "lines": [
@@ -691,8 +691,8 @@
    "sober": false
   },
   {
-   "t_in": 600.45,
-   "t_out": 612.45,
+   "t_in": 600.84,
+   "t_out": 612.84,
    "date": "1996",
    "title": "The phoenix again",
    "lines": [
@@ -702,8 +702,8 @@
    "sober": false
   },
   {
-   "t_in": 613.47,
-   "t_out": 621.47,
+   "t_in": 613.7,
+   "t_out": 621.7,
    "date": "2008",
    "title": "A fourth bridge",
    "lines": [
@@ -713,8 +713,8 @@
    "sober": false
   },
   {
-   "t_in": 622.49,
-   "t_out": 626.99,
+   "t_in": 622.57,
+   "t_out": 627.07,
    "date": "2020",
    "title": "The barriers rise",
    "lines": [
@@ -726,38 +726,38 @@
  ],
  "chapters": [
   {
-   "t_in": 26.14,
-   "t_out": 28.87,
+   "t_in": 25.57,
+   "t_out": 27.88,
    "num": "I",
    "title": "Islands of the doges"
   },
   {
-   "t_in": 108.87,
-   "t_out": 111.67,
+   "t_in": 104.94,
+   "t_out": 107.74,
    "num": "II",
    "title": "Masters of trade"
   },
   {
-   "t_in": 179.14,
-   "t_out": 180.34,
+   "t_in": 173.35,
+   "t_out": 174.55,
    "num": "III",
    "title": "Plague and glory"
   },
   {
-   "t_in": 317.0,
-   "t_out": 318.2,
+   "t_in": 308.26,
+   "t_out": 309.46,
    "num": "IV",
    "title": "The city of pleasures"
   },
   {
-   "t_in": 459.9,
-   "t_out": 462.7,
+   "t_in": 448.34,
+   "t_out": 451.14,
    "num": "V",
    "title": "Without a doge"
   },
   {
-   "t_in": 539.51,
-   "t_out": 542.31,
+   "t_in": 540.91,
+   "t_out": 543.71,
    "num": "VI",
    "title": "Saving Venice"
   }

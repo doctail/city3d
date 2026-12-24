@@ -151,7 +151,8 @@
     "src": [
      "hist"
     ],
-    "conf": "low"
+    "conf": "low",
+    "flag": "none"
    },
    {
     "y": 1000,
@@ -163,27 +164,27 @@
     "src": [
      "repub"
     ],
-    "conf": "low"
+    "conf": "low",
+    "flag": "none"
    },
    {
     "y": 1297,
     "name": "Republic of Venice · the Serenissima",
     "flag_colors": [
-     "#a50f15",
-     "#d4af37"
+     "#a50f15"
     ],
     "src": [
      "repub"
     ],
-    "conf": "high"
+    "conf": "high",
+    "flag": "smark"
    },
    {
     "y": 1797.37,
     "name": "Provisional Municipality · French occupation",
     "flag_colors": [
      "#1f3f9e",
-     "#ffffff",
-     "#cf142b"
+     "#f2d21b"
     ],
     "src": [
      "hist"
@@ -206,14 +207,15 @@
     "y": 1806.0,
     "name": "Napoleonic Kingdom of Italy",
     "flag_colors": [
-     "#1f3f9e",
+     "#ce2b37",
      "#ffffff",
-     "#cf142b"
+     "#009246"
     ],
     "src": [
      "hist"
     ],
-    "conf": "high"
+    "conf": "high",
+    "flag": "napo"
    },
    {
     "y": 1814.3,
@@ -250,7 +252,8 @@
     "src": [
      "hist"
     ],
-    "conf": "high"
+    "conf": "high",
+    "flag": "v3lion"
    },
    {
     "y": 1849.65,
@@ -275,31 +278,36 @@
     "src": [
      "hist"
     ],
-    "conf": "high"
+    "conf": "high",
+    "flag": "v3savoy"
    },
    {
     "y": 1922.83,
     "name": "Kingdom of Italy · Fascist regime",
     "flag_colors": [
-     "#111111",
-     "#009246"
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
     ],
     "src": [
      "mussol"
     ],
-    "conf": "low"
+    "conf": "low",
+    "flag": "v3savoy"
    },
    {
     "y": 1943.73,
     "name": "Italian Social Republic · German occupation",
     "flag_colors": [
-     "#111111",
-     "#a50f15"
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
     ],
     "src": [
      "rsi"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "v3"
    },
    {
     "y": 1945.33,
@@ -312,7 +320,8 @@
     "src": [
      "liberazione"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "v3"
    },
    {
     "y": 1946.45,
@@ -325,7 +334,8 @@
     "src": [
      "hist"
     ],
-    "conf": "low"
+    "conf": "low",
+    "flag": "v3"
    }
   ],
   "water_clip": {
@@ -3501,20 +3511,18 @@
   },
   {
    "name": "Redentore",
-   "kind": "church_dome",
+   "kind": "profile_stack",
    "at": [
     45.4254,
     12.3322
    ],
-   "footprint": "auto",
    "params": {
-    "size": 44,
-    "base_h": 20,
-    "c": "#dedacc",
-    "roof_c": "#8f5c4c",
-    "dome_c": "#8a949c",
-    "accent_c": "#d0ccc0",
-    "top_c": "#c2bcae"
+    "file": "cities/venezia/models/redentore.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -3527,7 +3535,38 @@
     "redentore"
    ],
    "conf": "high",
-   "note": "Stylised shape; size and orientation to check in the light render."
+   "note": "Custom stylised shape with construction stages (make_models.py)."
+  },
+  {
+   "name": "Redentore scaffold",
+   "kind": "profile_stack",
+   "at": [
+    45.4254,
+    12.3322
+   ],
+   "params": {
+    "file": "cities/venezia/models/redentore_scaffold.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1577.3,
+     "y1": 1592
+    }
+   ],
+   "label": false,
+   "demolished": [
+    1590.0,
+    1590.1
+   ],
+   "src": [
+    "redentore"
+   ],
+   "conf": "low"
   },
   {
    "name": "San Giorgio Maggiore",
@@ -3723,6 +3762,37 @@
    ],
    "conf": "medium",
    "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "St Mark's Campanile rubble",
+   "kind": "profile_stack",
+   "at": [
+    45.43404,
+    12.33904
+   ],
+   "params": {
+    "file": "cities/venezia/models/campanile_rubble.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1902.54,
+     "y1": 1902.9
+    }
+   ],
+   "label": false,
+   "demolished": [
+    1903.3,
+    1903.31
+   ],
+   "src": [
+    "camp"
+   ],
+   "conf": "medium"
   }
  ],
  "regia": {
@@ -3864,14 +3934,17 @@
     "y1": 1846.5,
     "dur": 7,
     "caption": "The bridge to the mainland (1846)",
-    "target": "area:[45.4480,12.3060,900]",
+    "target": "area:[45.4425,12.3165,500]",
     "shot": "wide",
     "fx": "water",
     "src": [
      "liberta"
     ],
     "conf": "high",
-    "weight": "max"
+    "weight": "max",
+    "orbit_d": 1500,
+    "orbit_el": 36,
+    "orbit_az": 130
    },
    {
     "y0": 1912.3,
@@ -3990,6 +4063,18 @@
     ],
     [
      45,
+     1.0
+    ],
+    [
+     168,
+     1.0
+    ],
+    [
+     176,
+     0.68
+    ],
+    [
+     184,
      1.0
     ]
    ],
@@ -4274,7 +4359,8 @@
     "target": "area:[45.458,12.353,500]",
     "shot": "medium",
     "orbit_d": 1300,
-    "orbit_el": 44
+    "orbit_el": 44,
+    "orbit_arc": 1.1
    },
    {
     "y": 1295,
@@ -4748,14 +4834,17 @@
      "Napoleon arrives. The last doge gives up",
      "after more than a thousand years of doges."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "hist",
      "repub"
     ],
     "conf": "medium",
     "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 520,
+    "orbit_el": 40,
+    "orbit_az": 200
    },
    {
     "y": 1835,
@@ -4764,14 +4853,17 @@
      "Austrians add water to strong local wine:",
      "\"spritzen\". The spritz is born."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "spritz"
     ],
     "conf": "low",
     "kind": "food",
     "target": "area:[45.4385,12.334,200]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 420,
+    "orbit_el": 38,
+    "orbit_az": 150
    },
    {
     "y": 1849,
@@ -4850,13 +4942,18 @@
      "The Campanile collapses. Only the",
      "caretaker's cat dies."
     ],
-    "hold_s": 4.5,
+    "hold_s": 9.0,
     "src": [
      "camp"
     ],
     "conf": "medium",
-    "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "target": "St Mark's Campanile",
+    "shot": "medium",
+    "orbit_d": 330,
+    "orbit_el": 32,
+    "orbit_az": 262,
+    "lm_y0": 1902.15,
+    "lm_y1": 1903.15
    },
    {
     "y": 1907,
