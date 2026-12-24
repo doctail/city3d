@@ -1,4 +1,4 @@
-# Palermo: PRE-GO (24/12/2026). Il GO NON e' dato: non accendere il pod senza il GO scritto della chat.
+# Palermo: GO DATO dal proprietario (24/12/2026). Tutti i fotogrammi (niente render rado).
 
 Commit di render `d7bd235`. Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campioni. Pod A40, un processo.
 
@@ -13,12 +13,13 @@ Commit di render `d7bd235`. Video 660 s = 15.840 fotogrammi, 1920x1080, 8 campio
 - Base A40: Marsiglia 0,8 s/fotogramma x rapporto CPU 0,67 = ~0,54 s -> 2,4 h di render; con setup, video e copertine ~3,1 h, ~1,6 EUR a 0,5 EUR/h. [Guessing sul rapporto GPU]
 - Peggiore misurato su altre citta': 2,46 s -> ~11 h, ~5,5 EUR. Se la media dopo 200 fotogrammi supera 2 s: fermare e scrivere in chat.
 
-## Blocco unico (terminale del pod; SOLO dopo il GO)
+## Blocco unico (terminale del pod)
 ```
 cd /workspace 2>/dev/null || { mkdir -p /workspace && cd /workspace; }
 cat > /workspace/go_palermo.sh <<'GO'
 set -e
 cd /workspace
+unset SPARSE NOFILL STOP_AVG
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
 python3 -c "import ctypes,sys;r=ctypes.CDLL('libcuda.so.1').cuInit(0);print('cuInit =',r);sys.exit(r!=0)"
 [ -d city3d ] || git clone -q https://github.com/doctail/city3d
