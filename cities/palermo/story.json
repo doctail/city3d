@@ -441,6 +441,98 @@
    "url": "https://it.wikipedia.org/wiki/Peste_di_Palermo_del_1624-25",
    "title": "Wikipedia IT, plague of 1624"
   },
+  "W-70": {
+   "url": "https://en.wikipedia.org/wiki/In_Verrem",
+   "title": "In_Verrem"
+  },
+  "W100": {
+   "url": "https://en.wikipedia.org/wiki/In_Verrem",
+   "title": "In_Verrem"
+  },
+  "W900": {
+   "url": "https://www.smarteducationunescosicilia.it/?p=48303",
+   "title": "?p=48303"
+  },
+  "W937": {
+   "url": "https://en.wikipedia.org/wiki/Kalsa",
+   "title": "Kalsa"
+  },
+  "W973": {
+   "url": "https://www.smarteducationunescosicilia.it/?p=48303",
+   "title": "?p=48303"
+  },
+  "W1000": {
+   "url": "https://en.wikipedia.org/wiki/Cassata",
+   "title": "Cassata"
+  },
+  "W1154": {
+   "url": "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi",
+   "title": "Muhammad_al-Idrisi"
+  },
+  "W1174": {
+   "url": "https://en.wikipedia.org/wiki/Monreale_Cathedral",
+   "title": "Monreale_Cathedral"
+  },
+  "W1230": {
+   "url": "https://en.wikipedia.org/wiki/Sicilian_School",
+   "title": "Sicilian_School"
+  },
+  "W1450": {
+   "url": "https://en.wikipedia.org/wiki/Pani_c%C3%A2_meusa",
+   "title": "Pani_c%C3%A2_meusa"
+  },
+  "W1492": {
+   "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Jews_from_Sicily",
+   "title": "Expulsion_of_the_Jews_from_Sicily"
+  },
+  "W1535": {
+   "url": "https://en.wikipedia.org/wiki/Porta_Nuova_(Palermo)",
+   "title": "Porta_Nuova_(Palermo)"
+  },
+  "W1575": {
+   "url": "https://arthistory.dartmouth.edu/sites/art_history.prod/files/art_history/wysiwyg/kassler-taub_urban_waterscape.pdf",
+   "title": "kassler-taub_urban_waterscape.pdf"
+  },
+  "W1700": {
+   "url": "https://en.wikipedia.org/wiki/Genius_of_Palermo",
+   "title": "Genius_of_Palermo"
+  },
+  "W1787": {
+   "url": "https://en.wikipedia.org/wiki/Mount_Pellegrino",
+   "title": "Mount_Pellegrino"
+  },
+  "W1801": {
+   "url": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+   "title": "Ceres_(dwarf_planet)"
+  },
+  "W1828": {
+   "url": "https://en.wikipedia.org/wiki/Opera_dei_Pupi",
+   "title": "Opera_dei_Pupi"
+  },
+  "W1874": {
+   "url": "https://en.wikipedia.org/wiki/Teatro_Politeama,_Palermo",
+   "title": "Teatro_Politeama,_Palermo"
+  },
+  "W1906": {
+   "url": "https://en.wikipedia.org/wiki/Targa_Florio",
+   "title": "Targa_Florio"
+  },
+  "W1912": {
+   "url": "https://en.wikipedia.org/wiki/Mondello",
+   "title": "Mondello"
+  },
+  "W1937": {
+   "url": "https://en.wikipedia.org/wiki/Technetium",
+   "title": "Technetium"
+  },
+  "W1992": {
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Falcone",
+   "title": "Giovanni_Falcone"
+  },
+  "W2001": {
+   "url": "https://en.wikipedia.org/wiki/Opera_dei_Pupi",
+   "title": "Opera_dei_Pupi"
+  },
   "S12": {
    "url": "general reference, to verify",
    "title": "To verify before publishing"
@@ -2578,9 +2670,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W-70"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11330,13.35700,260]",
     "shot": "medium",
     "kind": "people"
@@ -2617,13 +2709,13 @@
     "y": 100,
     "title": "Grain for Rome",
     "lines": [
-     "Ships load Sicilian wheat in the deep harbor."
+     "Sicily is one of the great grain provinces that feed Rome."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W100"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11950,13.36800,300]",
     "shot": "medium",
     "kind": "food"
@@ -2718,14 +2810,14 @@
     "y": 900,
     "title": "Street markets are born",
     "lines": [
-     "Ballaro, Capo, Vucciria: the souk habit of Palermo.",
+     "Ballaro: some food markets still sit where Arab writers saw them.",
      "Still loud today."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W900"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11250,13.36000,200]",
     "shot": "medium",
     "kind": "food"
@@ -2739,9 +2831,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W937"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11420,13.36900,300]",
     "shot": "medium",
     "kind": "people"
@@ -2750,13 +2842,13 @@
     "y": 973,
     "title": "A city of mosques",
     "lines": [
-     "A traveller from Baghdad, Ibn Hawqal, counts hundreds of them."
+     "The traveller Ibn Hawqal writes of hundreds of them."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W973"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "people"
@@ -2769,9 +2861,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1000"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "food"
@@ -2811,13 +2903,13 @@
     "y": 1154,
     "title": "The world, drawn in Palermo",
     "lines": [
-     "The geographer al-Idrisi finishes a world atlas for King Roger."
+     "The geographer al-Idrisi maps the known world for King Roger."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1154"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Norman Palace",
     "shot": "medium",
     "kind": "people"
@@ -2826,13 +2918,13 @@
     "y": 1174,
     "title": "Monreale on the hill",
     "lines": [
-     "William II starts a cathedral covered in gold mosaics."
+     "William II builds a cathedral covered in gold mosaics."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1174"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11100,13.35330,200]",
     "shot": "medium",
     "kind": "legend"
@@ -2846,9 +2938,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1230"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Norman Palace",
     "shot": "medium",
     "kind": "tradition"
@@ -2892,9 +2984,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1450"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11700,13.36600,200]",
     "shot": "medium",
     "kind": "food"
@@ -2907,9 +2999,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1492"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11250,13.36300,200]",
     "shot": "medium",
     "kind": "people"
@@ -2923,9 +3015,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1535"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Porta Nuova",
     "shot": "medium",
     "kind": "people",
@@ -2949,13 +3041,13 @@
     "y": 1575,
     "title": "A new pier",
     "lines": [
-     "The harbor moves north: a long mole is built into open sea."
+     "The harbor moves north: a new mole goes out into open sea."
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1575"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.12800,13.37200,400]",
     "shot": "medium"
    },
@@ -3056,9 +3148,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1700"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11700,13.36550,200]",
     "shot": "medium",
     "kind": "legend"
@@ -3071,9 +3163,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1787"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11950,13.36800,300]",
     "shot": "medium",
     "kind": "people"
@@ -3086,9 +3178,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1801"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Norman Palace",
     "shot": "medium",
     "kind": "people"
@@ -3101,9 +3193,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1828"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "tradition"
@@ -3146,9 +3238,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1874"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "Politeama",
     "shot": "medium"
    },
@@ -3204,9 +3296,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1906"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.13500,13.35500,600]",
     "shot": "medium",
     "kind": "sport"
@@ -3233,9 +3325,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1912"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.20000,13.32500,600]",
     "shot": "medium",
     "kind": "tradition"
@@ -3262,9 +3354,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1937"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "people"
@@ -3349,9 +3441,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W1992"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.14500,13.34800,500]",
     "shot": "medium",
     "kind": "people"
@@ -3364,9 +3456,9 @@
     ],
     "hold_s": 5,
     "src": [
-     "S12"
+     "W2001"
     ],
-    "conf": "low",
+    "conf": "medium",
     "target": "area:[38.11560,13.36150,300]",
     "shot": "medium",
     "kind": "tradition"

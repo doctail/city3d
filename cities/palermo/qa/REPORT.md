@@ -1,6 +1,6 @@
 # QA palermo
 
-Generato da `python -m kit.qa` il 2026-12-24 11:18. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-24 12:06. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -13,7 +13,7 @@ Generato da `python -m kit.qa` il 2026-12-24 11:18. Esito complessivo: **WARN**
 ## a) Story e fonti
 
 - **PASS** chiavi city
-- **PASS** 12 fonti
+- **PASS** 35 fonti
 - **PASS** date con fonte
 - **WARN** date fuori dall'intervallo del video
   - history.water[0] Inner harbor filled in 1591: 9999; history.water[1] Modern piers 1: 9999; history.water[2] Modern piers 2: 9999; history.water[3] Modern piers 3: 9999; history.water[4] Modern piers 4: 9999; history.water[5] Modern piers 5: 9999
@@ -27,7 +27,7 @@ Generato da `python -m kit.qa` il 2026-12-24 11:18. Esito complessivo: **WARN**
 - **PASS** roads.json
   - 15763 voci
 - **PASS** hist.json
-  - 9323 voci
+  - 9267 voci
 - **PASS** land.json
   - 19 voci
 - **PASS** landmarks.json
@@ -35,7 +35,7 @@ Generato da `python -m kit.qa` il 2026-12-24 11:18. Esito complessivo: **WARN**
 - **PASS** dem.npz
 - **PASS** anni edifici (85201)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di -734 (compaiono all'inizio): 0, d<=y: 0, ring<3: 0
-- **PASS** hist (9323 predecessori)
+- **PASS** hist (9267 predecessori)
   - senza y/d 0, d<y 0, nati dopo 2026: 0
 - **PASS** anni strade (15763 nastri)
   - senza anno 0, dopo 2026: 0; visibili all'inizio 59, nel 1800 3832
@@ -49,7 +49,7 @@ Generato da `python -m kit.qa` il 2026-12-24 11:18. Esito complessivo: **WARN**
 - **PASS** Paleapolis nel 1800
   - 680 edifici vivi (32/ha, copertura 47%) contro 340 (16/ha, copertura 45%) nel 2026: rapporto 2.00
 - **PASS** Neapolis nel 1500
-  - 1461 edifici vivi (50/ha, copertura 57%) contro 755 (26/ha, copertura 61%) nel 2026: rapporto 1.94
+  - 1386 edifici vivi (48/ha, copertura 54%) contro 755 (26/ha, copertura 61%) nel 2026: rapporto 1.84
 - **PASS** Neapolis nel 1800
   - 1091 edifici vivi (37/ha, copertura 59%) contro 755 (26/ha, copertura 61%) nel 2026: rapporto 1.45
 - **PASS** Kalsa nel 1500
@@ -57,7 +57,7 @@ Generato da `python -m kit.qa` il 2026-12-24 11:18. Esito complessivo: **WARN**
 - **PASS** Kalsa nel 1800
   - 963 edifici vivi (34/ha, copertura 50%) contro 564 (20/ha, copertura 51%) nel 2026: rapporto 1.71
 - **PASS** Arab suburbs 1 nel 1500
-  - 8561 edifici vivi (42/ha, copertura 49%) contro 4176 (20/ha, copertura 54%) nel 2026: rapporto 2.05
+  - 8321 edifici vivi (41/ha, copertura 48%) contro 4176 (20/ha, copertura 54%) nel 2026: rapporto 1.99
 - **PASS** Arab suburbs 1 nel 1800
   - 7174 edifici vivi (35/ha, copertura 51%) contro 4176 (20/ha, copertura 54%) nel 2026: rapporto 1.72
 - **PASS** Monreale nel 1500
@@ -89,7 +89,7 @@ Generato da `python -m kit.qa` il 2026-12-24 11:18. Esito complessivo: **WARN**
 ## e) Costo e schedule
 
 - **PASS** costo dei cambi (2 s)
-  - oggetti citta' 875, cambi in tutto il video 29839, max in un fotogramma 400 (~5 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
+  - oggetti citta' 905, cambi in tutto il video 30911, max in un fotogramma 400 (~5 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
 - **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 14.4 s (288-302 s)
 - **PASS** ritmo: anni/s per minuto
