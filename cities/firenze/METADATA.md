@@ -31,6 +31,7 @@ SOURCES AND LICENSES
 - Building periods: Regione Toscana, "Sedime edificato periodizzato" (CC BY).
 - 3D models (credit only if used in the render), CC BY on Sketchfab: Ponte Vecchio by Res1n, Baptistery by blaynejackson, Synagogue by sressler.
 - Terrain: Copernicus GLO-30 DEM (ESA / European Commission).
+- Land cover (tree areas): ESA WorldCover 10 m 2021 v200 (CC BY 4.0).
 - History: Wikipedia EN/IT and the pages listed in the source file.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
 

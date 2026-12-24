@@ -580,7 +580,7 @@
   ],
   "osm_pbf": "https://download.openstreetmap.fr/extracts/europe/italy/toscana-latest.osm.pbf",
   "dem_base": 45.0,
-  "dem_exag": 2.0,
+  "dem_exag": 2.3,
   "land_half_m": 40000,
   "min_area_m2": 12,
   "style": {
@@ -676,8 +676,8 @@
    ],
    "water": "#565c40",
    "water2": "#6b6d48",
-   "water_rough": 0.08,
-   "water_spec": 0.3,
+   "water_rough": 0.28,
+   "water_spec": 0.12,
    "wave_strength": 0.25,
    "tree": "#46553d",
    "forest_base": "#69775c",
@@ -690,23 +690,34 @@
     1.6,
     2.05
    ],
-   "sky_light": 0.5,
-   "sun_energy": 3.8
+   "sky_light": 0.72,
+   "sun_energy": 3.5,
+   "street": "#b0a489",
+   "olive_tree": "#4f5c39",
+   "olive_soil": "#949660"
   },
   "city_overrides": {
    "field_colors": [
-    "#77806a",
-    "#868b70",
-    "#94937a",
-    "#6f7a68",
-    "#9a957b"
+    "#66754a",
+    "#757f50",
+    "#8a8660",
+    "#5a6a43",
+    "#958c62"
    ],
-   "haze_start": 3200,
-   "haze_k": 17000,
+   "haze_start": 5000,
+   "haze_k": 30000,
    "sun_el": 32,
-   "exposure": -2.6,
+   "exposure": -3.05,
    "urban_buffer": 7.0,
-   "urban_close": 22.0
+   "urban_close": 22.0,
+   "fields_style": "parcels",
+   "parcel_scale": 0.006,
+   "olive_share": 0.24,
+   "road_lift": 0.9,
+   "olive_r0": 0.24,
+   "olive_r1": 0.34,
+   "dem_edge_len": 30.0,
+   "road_jitter": true
   }
  },
  "sources": {
@@ -981,6 +992,22 @@
   "S68": {
    "url": "https://en.wikipedia.org/wiki/Minias",
    "title": "Wikipedia: Minias of Florence"
+  },
+  "S69": {
+   "url": "https://it.wikipedia.org/wiki/Parco_delle_Cascine",
+   "title": "Wikipedia IT: Parco delle Cascine"
+  },
+  "S70": {
+   "url": "https://it.wikipedia.org/wiki/Ponte_all'Indiano",
+   "title": "Wikipedia IT: Ponte all Indiano"
+  },
+  "S71": {
+   "url": "https://structurae.net/en/structures/giovanni-da-verrazzano-bridge",
+   "title": "Structurae: Giovanni da Verrazzano Bridge"
+  },
+  "S72": {
+   "url": "https://it.wikipedia.org/wiki/Ponte_alle_Grazie",
+   "title": "Wikipedia IT: Ponte alle Grazie"
   }
  },
  "history": {
@@ -1753,11 +1780,6 @@
       43.7665,
       11.2715,
       35
-     ],
-     [
-      43.782,
-      11.247,
-      120
      ]
     ]
    },
@@ -1890,8 +1912,8 @@
     "y": 1944.59,
     "y1": 1944.62,
     "destroy": true,
-    "flames": 25,
-    "smoke": 6,
+    "flames": 14,
+    "smoke": 0,
     "src": [
      "S21",
      "S22"
@@ -1923,8 +1945,8 @@
     "y": 1944.59,
     "y1": 1944.62,
     "destroy": true,
-    "flames": 25,
-    "smoke": 6,
+    "flames": 14,
+    "smoke": 0,
     "src": [
      "S21",
      "S22"
@@ -2033,228 +2055,7 @@
    }
   ],
   "water": [],
-  "bridges": [
-   {
-    "name": "Ponte alle Grazie",
-    "line": [
-     [
-      43.7669,
-      11.258
-     ],
-     [
-      43.7657,
-      11.2586
-     ]
-    ],
-    "w": 12,
-    "y": 1237,
-    "d": 1944.6,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte alle Grazie rebuilt",
-    "line": [
-     [
-      43.7669,
-      11.258
-     ],
-     [
-      43.7657,
-      11.2586
-     ]
-    ],
-    "w": 12,
-    "y": 1957,
-    "d": null,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte Santa Trinita",
-    "line": [
-     [
-      43.7697,
-      11.2497
-     ],
-     [
-      43.7683,
-      11.2488
-     ]
-    ],
-    "w": 12,
-    "y": 1252,
-    "d": 1944.6,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte Santa Trinita rebuilt",
-    "line": [
-     [
-      43.7697,
-      11.2497
-     ],
-     [
-      43.7683,
-      11.2488
-     ]
-    ],
-    "w": 12,
-    "y": 1958,
-    "d": null,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte alla Carraia",
-    "line": [
-     [
-      43.771,
-      11.248
-     ],
-     [
-      43.7697,
-      11.2464
-     ]
-    ],
-    "w": 12,
-    "y": 1218,
-    "d": 1944.6,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte alla Carraia rebuilt",
-    "line": [
-     [
-      43.771,
-      11.248
-     ],
-     [
-      43.7697,
-      11.2464
-     ]
-    ],
-    "w": 12,
-    "y": 1951,
-    "d": null,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte alla Vittoria",
-    "line": [
-     [
-      43.7738,
-      11.2378
-     ],
-     [
-      43.7722,
-      11.237
-     ]
-    ],
-    "w": 12,
-    "y": 1836,
-    "d": 1944.6,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte alla Vittoria rebuilt",
-    "line": [
-     [
-      43.7738,
-      11.2378
-     ],
-     [
-      43.7722,
-      11.237
-     ]
-    ],
-    "w": 12,
-    "y": 1946,
-    "d": null,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte Vespucci",
-    "line": [
-     [
-      43.7727,
-      11.2432
-     ],
-     [
-      43.7712,
-      11.2426
-     ]
-    ],
-    "w": 12,
-    "y": 1957,
-    "d": null,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte San Niccolo",
-    "line": [
-     [
-      43.7646,
-      11.265
-     ],
-     [
-      43.766,
-      11.266
-     ]
-    ],
-    "w": 12,
-    "y": 1837,
-    "d": 1944.6,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   },
-   {
-    "name": "Ponte San Niccolo rebuilt",
-    "line": [
-     [
-      43.7646,
-      11.265
-     ],
-     [
-      43.766,
-      11.266
-     ]
-    ],
-    "w": 12,
-    "y": 1949,
-    "d": null,
-    "src": [
-     "S7"
-    ],
-    "conf": "medium"
-   }
-  ]
+  "bridges": []
  },
  "landmarks": [
   {
@@ -2824,18 +2625,237 @@
   },
   {
    "name": "Fortezza da Basso",
-   "kind": "castle",
+   "kind": "firenze_fortezza",
    "at": [
     43.78196,
     11.2483
    ],
-   "footprint": "none",
+   "footprint": [
+    [
+     43.782101,
+     11.245972
+    ],
+    [
+     43.781664,
+     11.246364
+    ],
+    [
+     43.781727,
+     11.246546
+    ],
+    [
+     43.781701,
+     11.246562
+    ],
+    [
+     43.780541,
+     11.247241
+    ],
+    [
+     43.780504,
+     11.247263
+    ],
+    [
+     43.780474,
+     11.247174
+    ],
+    [
+     43.780446,
+     11.247086
+    ],
+    [
+     43.780238,
+     11.247165
+    ],
+    [
+     43.780205,
+     11.247177
+    ],
+    [
+     43.779904,
+     11.247295
+    ],
+    [
+     43.780268,
+     11.247984
+    ],
+    [
+     43.780443,
+     11.247918
+    ],
+    [
+     43.780737,
+     11.248818
+    ],
+    [
+     43.780775,
+     11.248943
+    ],
+    [
+     43.780687,
+     11.249021
+    ],
+    [
+     43.780676,
+     11.249032
+    ],
+    [
+     43.780669,
+     11.249051
+    ],
+    [
+     43.780669,
+     11.249076
+    ],
+    [
+     43.780721,
+     11.249328
+    ],
+    [
+     43.780736,
+     11.249386
+    ],
+    [
+     43.78081,
+     11.249621
+    ],
+    [
+     43.78082,
+     11.24964
+    ],
+    [
+     43.780835,
+     11.249654
+    ],
+    [
+     43.780853,
+     11.249657
+    ],
+    [
+     43.780871,
+     11.249654
+    ],
+    [
+     43.780968,
+     11.249631
+    ],
+    [
+     43.780988,
+     11.249721
+    ],
+    [
+     43.780991,
+     11.249738
+    ],
+    [
+     43.781169,
+     11.250535
+    ],
+    [
+     43.781214,
+     11.250722
+    ],
+    [
+     43.781029,
+     11.250801
+    ],
+    [
+     43.781092,
+     11.251663
+    ],
+    [
+     43.781627,
+     11.251358
+    ],
+    [
+     43.78158,
+     11.251154
+    ],
+    [
+     43.782839,
+     11.250621
+    ],
+    [
+     43.782871,
+     11.250837
+    ],
+    [
+     43.783371,
+     11.250688
+    ],
+    [
+     43.783304,
+     11.249992
+    ],
+    [
+     43.783136,
+     11.249993
+    ],
+    [
+     43.783142,
+     11.248659
+    ],
+    [
+     43.783181,
+     11.248659
+    ],
+    [
+     43.7833,
+     11.248658
+    ],
+    [
+     43.783396,
+     11.247988
+    ],
+    [
+     43.782997,
+     11.247573
+    ],
+    [
+     43.782881,
+     11.247724
+    ],
+    [
+     43.782567,
+     11.247224
+    ],
+    [
+     43.782255,
+     11.246729
+    ],
+    [
+     43.782366,
+     11.246589
+    ]
+   ],
    "params": {
-    "h": 14,
-    "w": 200,
-    "l": 250,
-    "c": "brick",
-    "roof_c": "#a87460"
+    "h": 12,
+    "mastio": [
+     [
+      -415,
+      1036
+     ],
+     [
+      -406,
+      1025
+     ],
+     [
+      -379,
+      1032
+     ],
+     [
+      -359,
+      1041
+     ],
+     [
+      -366,
+      1066
+     ],
+     [
+      -421,
+      1054
+     ]
+    ]
    },
    "phases": [
     {
@@ -2848,7 +2868,7 @@
     "S25"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap (way 24735341); wall heights estimated [not verified]."
   },
   {
    "name": "Uffizi",
@@ -2879,17 +2899,197 @@
   },
   {
    "name": "Forte di Belvedere",
-   "kind": "castle",
+   "kind": "firenze_fortezza",
    "at": [
     43.76345,
     11.25352
    ],
-   "footprint": "none",
+   "footprint": [
+    [
+     43.763774,
+     11.252812
+    ],
+    [
+     43.763335,
+     11.253113
+    ],
+    [
+     43.763334,
+     11.253181
+    ],
+    [
+     43.763431,
+     11.253178
+    ],
+    [
+     43.763435,
+     11.253258
+    ],
+    [
+     43.76293,
+     11.253329
+    ],
+    [
+     43.762889,
+     11.253339
+    ],
+    [
+     43.762881,
+     11.253248
+    ],
+    [
+     43.762923,
+     11.253244
+    ],
+    [
+     43.762978,
+     11.253218
+    ],
+    [
+     43.762974,
+     11.253164
+    ],
+    [
+     43.762328,
+     11.252987
+    ],
+    [
+     43.762319,
+     11.253002
+    ],
+    [
+     43.762373,
+     11.253423
+    ],
+    [
+     43.762393,
+     11.253458
+    ],
+    [
+     43.762388,
+     11.253517
+    ],
+    [
+     43.762363,
+     11.253535
+    ],
+    [
+     43.762194,
+     11.253972
+    ],
+    [
+     43.762569,
+     11.254113
+    ],
+    [
+     43.762607,
+     11.2541
+    ],
+    [
+     43.762634,
+     11.254139
+    ],
+    [
+     43.76263,
+     11.25419
+    ],
+    [
+     43.762737,
+     11.254679
+    ],
+    [
+     43.762863,
+     11.254574
+    ],
+    [
+     43.763141,
+     11.254342
+    ],
+    [
+     43.763153,
+     11.254305
+    ],
+    [
+     43.763148,
+     11.254257
+    ],
+    [
+     43.763088,
+     11.254236
+    ],
+    [
+     43.76309,
+     11.254254
+    ],
+    [
+     43.763019,
+     11.254273
+    ],
+    [
+     43.763011,
+     11.254171
+    ],
+    [
+     43.763135,
+     11.254151
+    ],
+    [
+     43.763404,
+     11.254099
+    ],
+    [
+     43.76354,
+     11.254077
+    ],
+    [
+     43.763538,
+     11.254153
+    ],
+    [
+     43.763504,
+     11.25416
+    ],
+    [
+     43.763456,
+     11.254191
+    ],
+    [
+     43.763459,
+     11.254251
+    ],
+    [
+     43.76347,
+     11.254262
+    ],
+    [
+     43.763967,
+     11.25444
+    ],
+    [
+     43.763843,
+     11.253959
+    ],
+    [
+     43.763758,
+     11.253975
+    ],
+    [
+     43.763721,
+     11.253631
+    ],
+    [
+     43.763685,
+     11.253301
+    ],
+    [
+     43.763767,
+     11.253282
+    ]
+   ],
    "params": {
-    "h": 12,
-    "w": 90,
-    "l": 120,
-    "roof_c": "#a87460"
+    "h": 9,
+    "casino": true,
+    "casino_ang": -12
    },
    "phases": [
     {
@@ -2902,7 +3102,7 @@
     "S47"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap (way 24879633); heights estimated [not verified]."
   },
   {
    "name": "Loggia del Mercato Nuovo",
@@ -2916,7 +3116,13 @@
     "l": 28,
     "w": 20,
     "h": 12,
-    "roof_c": "#a87460"
+    "roof_c": "#a87460",
+    "dome_c": "#a87460",
+    "glass_c": "#a87460",
+    "domes": false,
+    "dome_k": 0.04,
+    "n_vaults": 1,
+    "c": "#d8c9a6"
    },
    "phases": [
     {
@@ -2940,9 +3146,14 @@
    ],
    "footprint": "none",
    "params": {
-    "size": 36,
-    "base_h": 22,
-    "dome_c": "#5e9a86"
+    "size": 40,
+    "base_h": 28,
+    "dome_c": "#5e9a86",
+    "c": "#dcc3a8",
+    "roof_c": "#a87460",
+    "drum_h": 10,
+    "dome_hz": 15,
+    "drum_r": 10
    },
    "phases": [
     {
@@ -2959,20 +3170,115 @@
   },
   {
    "name": "Piazzale Michelangelo",
-   "kind": "park_structure",
+   "kind": "firenze_piazzale",
    "at": [
     43.76278,
     11.26506
    ],
-   "footprint": "none",
+   "footprint": [
+    [
+     43.7627,
+     11.263927
+    ],
+    [
+     43.762567,
+     11.264105
+    ],
+    [
+     43.762646,
+     11.264311
+    ],
+    [
+     43.762696,
+     11.264523
+    ],
+    [
+     43.762713,
+     11.264772
+    ],
+    [
+     43.762691,
+     11.264982
+    ],
+    [
+     43.762682,
+     11.265017
+    ],
+    [
+     43.762627,
+     11.265252
+    ],
+    [
+     43.762537,
+     11.265482
+    ],
+    [
+     43.762454,
+     11.265635
+    ],
+    [
+     43.762338,
+     11.265784
+    ],
+    [
+     43.762391,
+     11.265951
+    ],
+    [
+     43.762595,
+     11.265975
+    ],
+    [
+     43.762965,
+     11.266018
+    ],
+    [
+     43.763098,
+     11.265118
+    ],
+    [
+     43.763243,
+     11.264172
+    ],
+    [
+     43.762943,
+     11.264036
+    ]
+   ],
    "params": {
-    "kind": "statue",
-    "h": 14
+    "david": [
+     868,
+     -945
+    ],
+    "ang": -12,
+    "loggia": [
+     859,
+     -1050,
+     0
+    ],
+    "loggia_z": -4
    },
    "phases": [
     {
      "y": 1869,
-     "y1": 1869.5
+     "y1": 1870,
+     "groups": [
+      "terrace"
+     ]
+    },
+    {
+     "y": 1873,
+     "y1": 1873.5,
+     "groups": [
+      "david"
+     ]
+    },
+    {
+     "y": 1873,
+     "y1": 1876,
+     "groups": [
+      "loggia"
+     ]
     }
    ],
    "label": true,
@@ -2980,7 +3286,7 @@
     "S17"
    ],
    "conf": "medium",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Terrace plan from OpenStreetMap (way 233265215); 1869 Poggi, David copy 1873 (S17). Loggia years estimated."
   },
   {
    "name": "Santa Maria Novella station",
@@ -2997,7 +3303,9 @@
     "accent_c": "#a89478",
     "c": "#bba98a",
     "shed": false,
-    "roof_c": "#8d8880"
+    "roof_c": "#8d8880",
+    "dome_c": "#8d8880",
+    "tower_top": "flat"
    },
    "phases": [
     {
@@ -3119,6 +3427,671 @@
    ],
    "conf": "medium",
    "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+  },
+  {
+   "name": "Ponte alle Grazie",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.766795,
+     11.259001
+    ],
+    [
+     43.765592,
+     11.258454
+    ]
+   ],
+   "params": {
+    "form": "stone",
+    "spans": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "pier_w": 4,
+    "col": "#b9a27c",
+    "w": 11,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1237,
+     "y1": 1240
+    }
+   ],
+   "label": true,
+   "src": [
+    "S72"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte alle Grazie (1957)",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.766795,
+     11.259001
+    ],
+    [
+     43.765592,
+     11.258454
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "pier_w": 3.2,
+    "col": "#cfc6b2",
+    "w": 15.6,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1955,
+     "y1": 1957
+    }
+   ],
+   "label": false,
+   "src": [
+    "S72"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte Santa Trinita",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.769437,
+     11.250604
+    ],
+    [
+     43.768632,
+     11.250057
+    ]
+   ],
+   "params": {
+    "form": "stone",
+    "spans": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "pier_w": 4.5,
+    "col": "#b9a27c",
+    "w": 11,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1252,
+     "y1": 1255
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1567
+  },
+  {
+   "name": "Ponte Santa Trinita (1570)",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.769437,
+     11.250604
+    ],
+    [
+     43.768632,
+     11.250057
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     29,
+     32,
+     29
+    ],
+    "pier_w": 8,
+    "col": "#cdb78e",
+    "statues": [
+     [
+      -0.95,
+      -0.8
+     ],
+     [
+      -0.95,
+      0.8
+     ],
+     [
+      0.95,
+      -0.8
+     ],
+     [
+      0.95,
+      0.8
+     ]
+    ],
+    "w": 11.9,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1567,
+     "y1": 1570
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte Santa Trinita (1958)",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.769437,
+     11.250604
+    ],
+    [
+     43.768632,
+     11.250057
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     29,
+     32,
+     29
+    ],
+    "pier_w": 8,
+    "col": "#cdb78e",
+    "statues": [
+     [
+      -0.95,
+      -0.8
+     ],
+     [
+      -0.95,
+      0.8
+     ],
+     [
+      0.95,
+      -0.8
+     ],
+     [
+      0.95,
+      0.8
+     ]
+    ],
+    "w": 11.9,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1956,
+     "y1": 1958
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte alla Carraia",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.770767,
+     11.247718
+    ],
+    [
+     43.769717,
+     11.246922
+    ]
+   ],
+   "params": {
+    "form": "stone",
+    "spans": [
+     18,
+     22,
+     26,
+     22,
+     18
+    ],
+    "pier_w": 5,
+    "col": "#b39c78",
+    "w": 11,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1220,
+     "y1": 1222
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte alla Carraia (1951)",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.770767,
+     11.247718
+    ],
+    [
+     43.769717,
+     11.246922
+    ]
+   ],
+   "params": {
+    "form": "stone",
+    "spans": [
+     18,
+     22,
+     26,
+     22,
+     18
+    ],
+    "pier_w": 4.5,
+    "hump": 2.6,
+    "col": "#c6b18c",
+    "rise": 0.8,
+    "w": 14.8,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1948,
+     "y1": 1951
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte alla Vittoria",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.774322,
+     11.234233
+    ],
+    [
+     43.77539,
+     11.234843
+    ]
+   ],
+   "params": {
+    "form": "suspension",
+    "col": "#c4ae86",
+    "w": 9
+   },
+   "phases": [
+    {
+     "y": 1836,
+     "y1": 1837
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1932
+  },
+  {
+   "name": "Ponte alla Vittoria (1932)",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.774322,
+     11.234233
+    ],
+    [
+     43.77539,
+     11.234843
+    ]
+   ],
+   "params": {
+    "form": "stone",
+    "spans": [
+     1,
+     1,
+     1
+    ],
+    "pier_w": 6,
+    "col": "#d3cbb8",
+    "w": 18,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1931,
+     "y1": 1932
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte alla Vittoria (1946)",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.774322,
+     11.234233
+    ],
+    [
+     43.77539,
+     11.234843
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     1,
+     1,
+     1
+    ],
+    "pier_w": 5,
+    "col": "#d8d2c2",
+    "w": 20.9,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1945,
+     "y1": 1946
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte San Niccolo",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.765321,
+     11.271155
+    ],
+    [
+     43.764226,
+     11.270919
+    ]
+   ],
+   "params": {
+    "form": "suspension",
+    "col": "#c4ae86",
+    "w": 9
+   },
+   "phases": [
+    {
+     "y": 1836,
+     "y1": 1837
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte San Niccolo (1949)",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.765321,
+     11.271155
+    ],
+    [
+     43.764226,
+     11.270919
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     1
+    ],
+    "col": "#cfc8b6",
+    "w": 20.5,
+    "flat_rise": 8.0,
+    "zd": 10.5
+   },
+   "phases": [
+    {
+     "y": 1948,
+     "y1": 1949
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte Amerigo Vespucci",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.771328,
+     11.242381
+    ],
+    [
+     43.772549,
+     11.243513
+    ]
+   ],
+   "params": {
+    "form": "slab",
+    "spans": [
+     1,
+     1,
+     1
+    ],
+    "pier_w": 3,
+    "col": "#c9c6bd",
+    "w": 22.2,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1955,
+     "y1": 1957
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "high",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte Giovanni da Verrazzano",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.765628,
+     11.281829
+    ],
+    [
+     43.764217,
+     11.281705
+    ]
+   ],
+   "params": {
+    "form": "slab",
+    "spans": [
+     20,
+     113,
+     20
+    ],
+    "pier_w": 5,
+    "col": "#bdbab2",
+    "w": 25.4,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1968,
+     "y1": 1970
+    }
+   ],
+   "label": true,
+   "src": [
+    "S71"
+   ],
+   "conf": "low",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte all'Indiano",
+   "kind": "firenze_ponte",
+   "line": [
+    [
+     43.789086,
+     11.195619
+    ],
+    [
+     43.792858,
+     11.19843
+    ]
+   ],
+   "params": {
+    "form": "stayed",
+    "col": "#9a9ca0",
+    "zd": 10,
+    "w": 14
+   },
+   "phases": [
+    {
+     "y": 1972,
+     "y1": 1978
+    }
+   ],
+   "label": true,
+   "src": [
+    "S70"
+   ],
+   "conf": "high",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Pescaia di San Niccolo",
+   "kind": "firenze_pescaia",
+   "line": [
+    [
+     43.765827,
+     11.268083
+    ],
+    [
+     43.765185,
+     11.266279
+    ]
+   ],
+   "params": {
+    "down": 1
+   },
+   "phases": [
+    {
+     "y": 1300,
+     "y1": 1301
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "low",
+   "note": "Position from OpenStreetMap; medieval weir, year estimated [not verified]."
+  },
+  {
+   "name": "Pescaia di Santa Rosa",
+   "kind": "firenze_pescaia",
+   "line": [
+    [
+     43.772214,
+     11.244048
+    ],
+    [
+     43.770405,
+     11.245243
+    ]
+   ],
+   "params": {
+    "down": -1
+   },
+   "phases": [
+    {
+     "y": 1300,
+     "y1": 1301
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "low",
+   "note": "Position from OpenStreetMap; medieval weir, year estimated [not verified]."
   }
  ],
  "regia": {
@@ -3194,7 +4167,8 @@
      "S5"
     ],
     "conf": "medium",
-    "weight": "max"
+    "weight": "max",
+    "orbit_az": 128
    },
    {
     "y0": 1470,
@@ -3208,7 +4182,8 @@
      "S24"
     ],
     "conf": "medium",
-    "weight": 5
+    "weight": 5,
+    "orbit_az": 198
    },
    {
     "y0": 1570,

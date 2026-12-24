@@ -159,20 +159,6 @@ for ft in json.load(open(f'{SRC}/osm_roads.geojson'))['features']:
 json.dump(roads, open(f'{DATA}/roads.json', 'w'))
 print('[prep] strade', len(roads), flush=True)
 
-# ---------- rilievo: Copernicus GLO-30 (DSM: apertura morfologica per togliere gli edifici), quota sopra dem_base ----------
-C = 30.0; X0 = Y0 = -(R + 3000); n = int(2 * (R + 3000) / C) + 1
-gx, gy = np.meshgrid(X0 + np.arange(n) * C, Y0 + np.arange(n) * C)
-lon = LON0 + gx / KX; lat = LAT0 + gy / KY
-Z = np.zeros(gx.shape)
-for tif in glob.glob(f'{SRC}/dem/*.tif'):
-    with rasterio.open(tif) as ds:
-        cc, rr = ~ds.transform * (lon, lat); cc = np.floor(cc).astype(int); rr = np.floor(rr).astype(int)
-        ok = (rr >= 0) & (rr < ds.height) & (cc >= 0) & (cc < ds.width)
-        A = ds.read(1); Z[ok] = A[rr[ok], cc[ok]]
-assert Z.max() > 100, 'DEM vuoto'
-Z = ndimage.gaussian_filter(ndimage.grey_opening(Z, size=3), 1.0)
-D = CFG.get('dem_exag', 2.0) * np.maximum(Z - CFG.get('dem_base', 45.0), 0)
-D[contains_xy(W, gx, gy)] = 0
-D = ndimage.gaussian_filter(D, 0.8)
-np.savez_compressed(f'{DATA}/dem.npz', D=D.astype(np.float32), x0=X0, y0=Y0, cell=C)
-print('[prep] rilievo max %.0f m (esagerato)' % D.max(), flush=True)
+# ---------- territorio: rilievo, boschi, Cascine, viali (dopo le strade) ----------
+import subprocess
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'prep_firenze_terr.py'), SRC, DATA, sys.argv[3]], check=True)

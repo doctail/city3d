@@ -279,8 +279,16 @@ def vecchio(ctx):
     wing = F.poly([(18, -27), (18, 24), (50, 22), (74, 18), (60, -18), (44, -44), (26, -36)])
     B.prism(wing, 0, 29, SIDE, f=0.4, g='wing', simp=0)
     B.hip(wing, 29, 6.0, TILE, f=0.9, g='wing')
-    for s in (26, 34, 42):
-        for z in (8, 17): _arch(B, F, s, 23.3, 90, z, z + 5, 2.4, 0.7, 'wing')
+    pts = [(18, -27), (26, -36), (44, -44), (60, -18), (74, 18), (50, 22), (18, 24)]   # bordo esterno dell'ala
+    cs, ct = 40.0, -6.0
+    for (a0, b0), (a1, b1) in zip(pts, pts[1:]):   # finestre su tre piani lungo tutti i lati (era un blocco liscio)
+        L = math.hypot(a1 - a0, b1 - b0); nx, ny = (b1 - b0) / L, -(a1 - a0) / L
+        if ((a0 + a1) / 2 - cs) * nx + ((b0 + b1) / 2 - ct) * ny < 0: nx, ny = -nx, -ny
+        face = math.degrees(math.atan2(ny, nx)); n = max(1, int(L / 7))
+        for k in range(n):
+            u = (k + 0.5) / n; x, y = a0 + (a1 - a0) * u, b0 + (b1 - b0) * u
+            for z, hh in ((4, 4), (12, 5), (21, 4)): _arch(B, F, x, y, face, z, z + hh, 2.4, 0.42, 'wing', out=0.6)
+    _bands(B, wing, (10, 19, 28), 0.43, 'wing', c=BROWN2, out=0.5, h=0.8)
     return B
 
 

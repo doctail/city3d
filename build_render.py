@@ -268,6 +268,28 @@ def marsh_mat():
     L(r_.outputs[0], b.inputs['Base Color'])
     return hazeify(m)
 
+WOODS_F = f'{DATA}/woods.npz'; _WOOD_IMG = []
+def woods_tint(N, L, tc, col_):
+    """Opt-in DATA/woods.npz (Firenze): suolo verde scuro puntinato di chiome dove c'e' copertura arborea vera; pendii piu' scuri."""
+    import numpy as _wn
+    if not _WOOD_IMG:
+        z_ = _wn.load(WOODS_F); m_ = z_['mask'].astype(_wn.float32) / 255.0; bx_ = z_['box']
+        im_ = bpy.data.images.new('woodmask', m_.shape[1], m_.shape[0], float_buffer=True); im_.colorspace_settings.name = 'Non-Color'
+        px_ = _wn.ones((m_.shape[0], m_.shape[1], 4), _wn.float32); px_[..., 0] = m_; px_[..., 1] = m_; px_[..., 2] = m_
+        im_.pixels.foreach_set(px_.ravel()); im_.pack(); _WOOD_IMG.append((im_, [float(v_) for v_ in bx_]))
+    im_, (x0_, y0_, x1_, y1_) = _WOOD_IMG[0]
+    mp_ = N.new('ShaderNodeVectorMath'); mp_.operation = 'SUBTRACT'; L(tc.outputs['Object'], mp_.inputs[0]); mp_.inputs[1].default_value = (x0_, y0_, 0)
+    dv_ = N.new('ShaderNodeVectorMath'); dv_.operation = 'DIVIDE'; L(mp_.outputs[0], dv_.inputs[0]); dv_.inputs[1].default_value = (x1_ - x0_, y1_ - y0_, 1)
+    tx_ = N.new('ShaderNodeTexImage'); tx_.image = im_; tx_.extension = 'CLIP'; L(dv_.outputs[0], tx_.inputs['Vector'])
+    vo_ = N.new('ShaderNodeTexVoronoi'); vo_.inputs['Scale'].default_value = 0.07; L(tc.outputs['Object'], vo_.inputs['Vector'])
+    dt_ = N.new('ShaderNodeMix'); dt_.data_type = 'RGBA'; L(vo_.outputs['Distance'], dt_.inputs['Factor'])
+    dt_.inputs[6].default_value = (*srgb(ST.get('wood_dark', '#42523a')), 1); dt_.inputs[7].default_value = (*srgb(ST.get('wood_light', '#6d7a4e')), 1)
+    mx_ = N.new('ShaderNodeMix'); mx_.data_type = 'RGBA'; L(tx_.outputs['Color'], mx_.inputs['Factor']); L(col_, mx_.inputs[6]); L(dt_.outputs[2], mx_.inputs[7])
+    ge_ = N.new('ShaderNodeNewGeometry'); sz_ = N.new('ShaderNodeSeparateXYZ'); L(ge_.outputs['True Normal'], sz_.inputs[0])
+    sr_ = N.new('ShaderNodeMapRange'); L(sz_.outputs['Z'], sr_.inputs['Value'])
+    sr_.inputs['From Min'].default_value = 0.88; sr_.inputs['From Max'].default_value = 1.0; sr_.inputs['To Min'].default_value = float(ST.get('slope_dark', 0.6)); sr_.inputs['To Max'].default_value = 1.0
+    ml_ = N.new('ShaderNodeMix'); ml_.data_type = 'RGBA'; ml_.blend_type = 'MULTIPLY'; ml_.inputs['Factor'].default_value = 1.0; L(mx_.outputs[2], ml_.inputs[6]); L(sr_.outputs[0], ml_.inputs[7])
+    return ml_.outputs[2]
 def land_mat(mode='fields'):
     m = bpy.data.materials.new('land_' + mode); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new; b = N['Principled BSDF']
     b.inputs['Roughness'].default_value = 0.95
@@ -362,6 +384,7 @@ def land_mat(mode='fields'):
         fout_ = _gx.outputs[2]
     # sfondo vero DOPO far_flat: far_flat appiattiva verso un tono medio proprio i colori lontani (boschi, banlieue) che servono
     if mode == 'fields' and FAR_IMG is not None: fout_ = far_land(N, L, tc, fout_, um.outputs[2], yv, b)
+    if mode == 'fields' and os.path.exists(WOODS_F): fout_ = woods_tint(N, L, tc, fout_)   # Firenze: boschi/oliveti e pendii
     L(fout_ if mode == 'fields' else um.outputs[2], b.inputs['Base Color'])
     return hazeify(m)
 LAND_YEAR = []
@@ -628,7 +651,7 @@ def chunked(name, items, z, m, kind, binw=3.0):
     objs = []
     # opt-in SCHED['road_jitter'] (Short Valencia, 23 dic): i nastri delle strade si sovrappongono alla stessa quota e Cycles li rende
     # a spicchi neri; una quota leggermente diversa per nastro (max 8 cm, binari sopra, sotto le lastre a 0,19 m) li toglie. Senza il flag nulla cambia.
-    jit_ = bool((SCHED or {}).get('road_jitter')) and name.split('_')[0] in ('streets', 'rails')
+    jit_ = bool((SCHED or {}).get('road_jitter') or CITY.get('road_jitter')) and name.split('_')[0] in ('streets', 'rails')
     n_ = 0
     for k_, rings in sorted(groups.items()):
         bm_ = bmesh.new()
@@ -1148,6 +1171,39 @@ if parks:
     for o_ in PO: o_.modifiers.new('trees', 'NODES').node_group = tg_
     log('parchi', len(parks))
 TREES = tg_ if parks else None
+# opt-in (Firenze): DATA/green.json [{"r", "y"}] parchi storici con anno (Cascine) e DATA/woods.npz alberi veri (x, y, s, yr)
+if os.path.exists(f'{DATA}/green.json'):
+    chunked('green', [([tuple(v_) for v_ in g_['r']], g_['y']) for g_ in json.load(open(f'{DATA}/green.json'))], 0.07, mat('lawn', srgb(ST.get('grass', '#5d7a3a')), 1.0), 'appear', binw=10.0)
+if os.path.exists(f'{DATA}/woods.npz'):
+    import numpy as _wt
+    _z = _wt.load(f'{DATA}/woods.npz'); _tm = bpy.data.meshes.new('wtree')
+    _tm.from_pydata([(1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1.3), (0, 0, -1)], [], [(0, 2, 4), (2, 1, 4), (1, 3, 4), (3, 0, 4), (2, 0, 5), (1, 2, 5), (3, 1, 5), (0, 3, 5)])
+    _wm = [mat('wtree%d' % i_, srgb(c_), 0.95) for i_, c_ in enumerate(ST.get('wood_tones', ['#3d5232', '#4b5e38', '#66744c']))]
+    _protos = []
+    for i_, m_ in enumerate(_wm):
+        me_ = _tm.copy(); me_.materials.append(m_); o_ = bpy.data.objects.new('wtree_proto%d' % i_, me_); sc.collection.objects.link(o_); o_.hide_render = True; o_.hide_viewport = True; _protos.append(o_)
+    def _wgroup(proto):
+        g_ = bpy.data.node_groups.new('wtrees', 'GeometryNodeTree')
+        g_.interface.new_socket('Geometry', in_out='INPUT', socket_type='NodeSocketGeometry'); g_.interface.new_socket('Geometry', in_out='OUTPUT', socket_type='NodeSocketGeometry')
+        N_ = g_.nodes; i__ = N_.new('NodeGroupInput'); o__ = N_.new('NodeGroupOutput')
+        at_ = N_.new('GeometryNodeInputNamedAttribute'); at_.data_type = 'FLOAT'; at_.inputs['Name'].default_value = 'ts'
+        oi_ = N_.new('GeometryNodeObjectInfo'); oi_.inputs['Object'].default_value = proto
+        ip_ = N_.new('GeometryNodeInstanceOnPoints'); g_.links.new(i__.outputs[0], ip_.inputs['Points']); g_.links.new(oi_.outputs['Geometry'], ip_.inputs['Instance'])
+        g_.links.new(at_.outputs['Attribute'], ip_.inputs['Scale']); g_.links.new(ip_.outputs[0], o__.inputs[0]); return g_
+    _grp = [_wgroup(p_) for p_ in _protos]
+    _x, _y, _s, _yr = _z['x'].astype(float), _z['y'].astype(float), _z['s'].astype(float), _z['yr'].astype(float)
+    _tone = _wt.random.default_rng(5).choice(3, len(_x), p=[0.45, 0.35, 0.2])
+    _zz = _s * 0.8 + (dem_at(_x, _y) if dem_at else 0.0)
+    for yr_ in _wt.unique(_yr):
+        for t_ in range(3):
+            k_ = (_yr == yr_) & (_tone == t_)
+            if not k_.any(): continue
+            me_ = bpy.data.meshes.new('water_free_woods_%d_%d' % (int(yr_), t_)); me_.from_pydata(_wt.c_[_x[k_], _y[k_], _zz[k_]].tolist(), [], [])
+            at_ = me_.attributes.new('ts', 'FLOAT', 'POINT'); at_.data.foreach_set('value', _s[k_].astype(_wt.float32))
+            o_ = bpy.data.objects.new('water_woods_%d_%d' % (int(yr_), t_), me_); sc.collection.objects.link(o_)   # nome 'water*': il blocco rilievo non lo solleva di nuovo
+            o_.modifiers.new('t', 'NODES').node_group = _grp[t_]
+            if yr_ > 0: VIS.append((o_, 'appear', float(yr_)))
+    log('alberi veri (boschi, Cascine):', len(_x))
 if TREES and FOREST:
     t3 = TREES.copy(); d3 = [n for n in t3.nodes if n.bl_idname == 'GeometryNodeDistributePointsOnFaces'][0]; d3.inputs['Density'].default_value = float(opt('--forest', 1, '0.0015'))
     # radure e campi: selezione con rumore (circa meta' boschi, meta' campi)
@@ -1505,6 +1561,7 @@ if dem_at:
         if not n_: continue
         co_ = _np.empty(n_ * 3); me_.vertices.foreach_get('co', co_); co_ = co_.reshape(-1, 3)
         co_[:, 2] += dem_at(co_[:, 0] + o_.location.x, co_[:, 1] + o_.location.y)
+        if o_.name.startswith(('streets', 'rails')): co_[:, 2] += float(CITY.get('road_lift', 0.0))   # opt-in (Firenze): sui colli il terreno bucava le strade a chiazze
         me_.vertices.foreach_set('co', co_.ravel()); me_.update(); _nv += n_
     if LM and LM.get('labels'):
         _lb = [dict(l_, z=round(l_['z'] + float(dem_at(l_['x'], l_['y'])), 1)) for l_ in LM['labels']]
@@ -1905,6 +1962,9 @@ def _prune_dead(frames, rm_veg=False, rm_parks=False, only_ab=False):
     log('PRUNE: oggetti', n0, '->', len(sc.objects), 'vertici tolti', nv0, '| alberi veg vivi', sum(len(o.data.vertices) for o in sc.objects if o.name.startswith('veg_')), '| blocchi citta vivi', len(CHUNKS), 'vertici citta vivi', sum(len(c['obj'].data.vertices) for c in CHUNKS))
 _ABL = {int(k): v for k, v in (x.split('@')[::-1] for x in os.environ.get('ABL', '').split(',') if x)}   # ablazione: ABL=veg@4,dead@6 -> prima del 4o fotogramma tolgo la vegetazione istanziata, ecc.
 if os.environ.get('PRUNE'): _prune_dead(_FRAMES if not os.environ.get('WIN') else list(range(_FRAMES[0], min(F1, _FRAMES[0] + int(os.environ['WIN'])) + 1)))
+_VIEWS = json.load(open(os.environ['VIEWS'])) if os.environ.get('VIEWS') else None   # solo prove: [[nome, anno, px,py,pz, tx,ty,tz, mm], ...] (una sola costruzione scena)
+if _VIEWS:
+    co.animation_data_clear(); tg.animation_data_clear(); _FRAMES = list(range(1, len(_VIEWS) + 1))
 for _fi, f in enumerate(_FRAMES):
     if _fi in _ABL:
         _w = _ABL[_fi]; _prune_dead(list(range(_FRAMES[_fi], min(F1, _FRAMES[_fi] + int(os.environ.get('WIN', '600'))) + 1)), rm_veg=(_w == 'veg'), rm_parks=(_w == 'parks'), only_ab=(_w in ('veg','parks')))
@@ -1912,6 +1972,8 @@ for _fi, f in enumerate(_FRAMES):
     if any(os.path.exists(q_) and os.path.getsize(q_) > 0 for q_ in (os.path.join(OUT, f'{f:0{NW}d}.jpg'), os.path.join(OUT, f'{f:0{NW}d}.png'))): continue
     t_ = time.time(); sc.frame_set(f); fv = _fv(f); y_ = YF[fv]
     _l = lens_at(f)
+    if _VIEWS:
+        _v = _VIEWS[_fi]; path = os.path.join(OUT, f'{_v[0]}.{EXT}'); y_ = YF[fv] = float(_v[1]); co.location = _v[2:5]; tg.location = _v[5:8]; _l = float(_v[8]); DF[fv] = float(CITY.get('dur_min', 0.4))
     if abs(cam.lens - _l) > 1e-3: cam.lens = _l
     for ch in CHUNKS:
         g_ = growth(ch, fv); setvis(ch['obj'], g_ < 0.002)

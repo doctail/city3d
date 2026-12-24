@@ -207,3 +207,8 @@ Generato da story.json. Fonti secondarie (Wikipedia EN/IT salvo dove indicato), 
 - 781 e 786, Carlo Magno a Firenze: S2.
 - 854, contee di Fiesole e Firenze unite, sede del conte a Firenze: S2.
 
+
+## Terreno (24/12/2026)
+- Piante di Fortezza da Basso, Piazzale Michelangelo, Forte di Belvedere, Cascine, ponti e pescaie: OpenStreetMap (ODbL), via Nominatim/Overpass.
+- Aree boscate: ESA WorldCover 10 m 2021 v200 (CC BY 4.0). Rilievo: Copernicus GLO-30, esagerato x2,3.
+- Quote di ponti, muraglioni e mura: stime [non verificate]. Verrazzano 1968-1970: stima, fonti discordanti.

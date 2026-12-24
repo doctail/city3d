@@ -1724,6 +1724,7 @@ def castle(ctx):
 
 
 import kit.presets_firenze   # noqa: E402,F401  (preset 'firenze_*', opt-in)
+import kit.presets_firenze_terr   # noqa: E402,F401
 
 # ================================================================== anni, impronte, assemblaggio
 def _phases(lm):
@@ -1903,7 +1904,12 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
     clear = []
     cl = lm.get('clear', None)
     if cl is None: cl = kind not in ('wall_segment', 'walls', 'bridge_arches', 'bridge') and _demol(lm) is None and not prm.get('no_clear')
-    if cl:
+    own = getattr(B, 'clear_geoms', None)   # opt-in (Firenze): il preset dichiara le aree da liberare (anelli, ponti)
+    if cl and own is not None:
+        for g in own:
+            r = ring(g, 0.3)
+            if r: clear.append({'r': r, 'y': round(y_first, 2)} if start is not None and y_first > start else r)
+    elif cl:
         if fp is not None: g = fp.buffer(1.0)
         else:
             shp = [s for s in (part_shape(p) for p in parts) if s is not None and not s.is_empty]
@@ -1965,6 +1971,9 @@ def build(slug_or_path, data=None, montage=True, quiet=False):
     os.makedirs(D, exist_ok=True)
     out = build_all(story, D)
     nwall = merge_walls(out, D)
+    forts = [Polygon([geo.Proj.of(story).L(*q) for q in l['footprint']]).buffer(4) for l in story.get('landmarks') or [] if l.get('kind') == 'firenze_fortezza']
+    if forts:   # opt-in (Firenze): le mura storiche si fermano al bordo delle fortezze, non le attraversano
+        out['parts'] = [p for p in out['parts'] if p.get('name') in {l.get('name') for l in story['landmarks']} or (q := part_shape(p)) is None or not any(f.intersects(q.centroid) for f in forts)]
     lp = os.path.join(D, 'landmarks.json')
     if os.path.exists(lp):   # una volta sola: copia del landmarks.json non scritto dal kit
         try: old = json.load(open(lp))

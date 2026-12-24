@@ -44,11 +44,11 @@
  "land_half_m": 40000,
  "grid_deg": 0,
  "marsh": false,
- "haze_k": 17000,
+ "haze_k": 30000,
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "None",
- "exposure": -2.6,
+ "exposure": -3.05,
  "sun_el": 32,
  "sun_rot": 230,
  "park_trees": 0.02,
@@ -73,15 +73,15 @@
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
  "field_colors": [
-  "#77806a",
-  "#868b70",
-  "#94937a",
-  "#6f7a68",
-  "#9a957b"
+  "#66754a",
+  "#757f50",
+  "#8a8660",
+  "#5a6a43",
+  "#958c62"
  ],
  "osm_pbf": "https://download.openstreetmap.fr/extracts/europe/italy/toscana-latest.osm.pbf",
  "dem_base": 45.0,
- "dem_exag": 2.0,
+ "dem_exag": 2.3,
  "style": {
   "haze": [
    1.25,
@@ -118,7 +118,7 @@
   "park_ground": "#7c8560",
   "reclaim": "#c9b993",
   "urban_phase": "#b8ad98",
-  "street": "#c9b78f",
+  "street": "#b0a489",
   "rail": "#8a8378",
   "bridge_deck": "#b9b2a4",
   "bridge_side": "#a39d92",
@@ -127,11 +127,11 @@
   "flood_water": "#946d3c",
   "water": "#565c40",
   "water2": "#6b6d48",
-  "water_rough": 0.08,
+  "water_rough": 0.28,
   "wave_scale": 0.025,
   "wave_strength": 0.25,
-  "sky_light": 0.5,
-  "sun_energy": 3.8,
+  "sky_light": 0.72,
+  "sun_energy": 3.5,
   "sky_in_reflections": true,
   "sunset_el": 4.0,
   "sunset_sun": 9.0,
@@ -245,7 +245,9 @@
    "#e6e0cf",
    "#d9c393"
   ],
-  "water_spec": 0.3
+  "water_spec": 0.12,
+  "olive_tree": "#4f5c39",
+  "olive_soil": "#949660"
  },
  "cover": {
   "cam": [
@@ -271,5 +273,13 @@
    22
   ]
  ],
- "haze_start": 3200
+ "haze_start": 5000,
+ "fields_style": "parcels",
+ "parcel_scale": 0.006,
+ "olive_share": 0.24,
+ "road_lift": 0.9,
+ "olive_r0": 0.24,
+ "olive_r1": 0.34,
+ "dem_edge_len": 30.0,
+ "road_jitter": true
 }
