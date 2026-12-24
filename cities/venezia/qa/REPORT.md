@@ -1,6 +1,6 @@
 # QA venezia
 
-Generato da `python -m kit.qa` il 2026-12-24 07:59. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-24 08:21. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -27,33 +27,33 @@ Generato da `python -m kit.qa` il 2026-12-24 07:59. Esito complessivo: **WARN**
 - **PASS** roads.json
   - 15496 voci
 - **PASS** hist.json
-  - 23347 voci
+  - 23384 voci
 - **PASS** land.json
   - 1152 voci
 - **PASS** landmarks.json
-  - 2048 voci
+  - 3035 voci
 - **PASS** dem.npz
 - **PASS** anni edifici (38347)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di 900 (compaiono all'inizio): 34, d<=y: 0, ring<3: 0
-- **PASS** hist (23347 predecessori)
+- **PASS** hist (23384 predecessori)
   - senza y/d 0, d<y 0, nati dopo 2026: 0
 - **PASS** anni strade (15496 nastri)
-  - senza anno 0, dopo 2026: 0; visibili all'inizio 1153, nel 1800 8377
+  - senza anno 0, dopo 2026: 0; visibili all'inizio 1149, nel 1800 8377
 
 ## c) Densita' storica
 
 - **WARN** Rialto market island nel 900
-  - 412 edifici vivi (16/ha, copertura 16%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 1.12
+  - 413 edifici vivi (16/ha, copertura 16%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 1.12
 - **PASS** Rialto market island nel 1500
-  - 995 edifici vivi (39/ha, copertura 55%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 2.70
+  - 996 edifici vivi (39/ha, copertura 55%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 2.70
 - **PASS** Rialto market island nel 1800
   - 573 edifici vivi (23/ha, copertura 58%) contro 369 (15/ha, copertura 60%) nel 2026: rapporto 1.55
 - **WARN** San Marco nel 900
-  - 953 edifici vivi (15/ha, copertura 17%) contro 1545 (24/ha, copertura 64%) nel 2026: rapporto 0.62
+  - 986 edifici vivi (15/ha, copertura 17%) contro 2191 (34/ha, copertura 64%) nel 2026: rapporto 0.45
 - **PASS** San Marco nel 1500
-  - 3169 edifici vivi (50/ha, copertura 60%) contro 1545 (24/ha, copertura 64%) nel 2026: rapporto 2.05
+  - 3759 edifici vivi (59/ha, copertura 60%) contro 2191 (34/ha, copertura 64%) nel 2026: rapporto 1.72
 - **PASS** San Marco nel 1800
-  - 2213 edifici vivi (35/ha, copertura 62%) contro 1545 (24/ha, copertura 64%) nel 2026: rapporto 1.43
+  - 2868 edifici vivi (45/ha, copertura 63%) contro 2191 (34/ha, copertura 64%) nel 2026: rapporto 1.31
 - **WARN** Olivolo and Castello east nel 900
   - 581 edifici vivi (8/ha, copertura 10%) contro 219 (3/ha, copertura 22%) nel 2026: rapporto 2.65
 - **PASS** Olivolo and Castello east nel 1500
@@ -73,7 +73,7 @@ Generato da `python -m kit.qa` il 2026-12-24 07:59. Esito complessivo: **WARN**
 - **PASS** Santa Croce nel 1800
   - 866 edifici vivi (20/ha, copertura 41%) contro 614 (14/ha, copertura 43%) nel 2026: rapporto 1.41
 - **PASS** Dorsoduro nel 1500
-  - 2348 edifici vivi (28/ha, copertura 41%) contro 579 (7/ha, copertura 44%) nel 2026: rapporto 4.06
+  - 2346 edifici vivi (28/ha, copertura 41%) contro 579 (7/ha, copertura 44%) nel 2026: rapporto 4.05
 - **PASS** Dorsoduro nel 1800
   - 1037 edifici vivi (13/ha, copertura 43%) contro 579 (7/ha, copertura 44%) nel 2026: rapporto 1.79
 - **PASS** Cannaregio south nel 1500
@@ -91,7 +91,7 @@ Generato da `python -m kit.qa` il 2026-12-24 07:59. Esito complessivo: **WARN**
 - **PASS** Giudecca nel 1800
   - 584 edifici vivi (9/ha, copertura 27%) contro 386 (6/ha, copertura 26%) nel 2026: rapporto 1.51
 - **PASS** San Giorgio Maggiore nel 1500
-  - 88 edifici vivi (6/ha, copertura 16%) contro 39 (3/ha, copertura 22%) nel 2026: rapporto 2.26
+  - 89 edifici vivi (6/ha, copertura 16%) contro 39 (3/ha, copertura 22%) nel 2026: rapporto 2.28
 - **PASS** San Giorgio Maggiore nel 1800
   - 65 edifici vivi (4/ha, copertura 22%) contro 39 (3/ha, copertura 22%) nel 2026: rapporto 1.67
 - **PASS** Murano nel 1500
@@ -119,7 +119,7 @@ Generato da `python -m kit.qa` il 2026-12-24 07:59. Esito complessivo: **WARN**
 ## e) Costo e schedule
 
 - **PASS** costo dei cambi (3 s)
-  - oggetti citta' 4050, cambi in tutto il video 196222, max in un fotogramma 343 (~4 s), costo dei soli cambi ~0.65 h (budget 1.0 h)
+  - oggetti citta' 4061, cambi in tutto il video 196491, max in un fotogramma 348 (~4 s), costo dei soli cambi ~0.65 h (budget 1.0 h)
 - **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 17.5 s (443-460 s); 6 oltre 15 s: 128-143, 200-215, 222-238, 358-373, 406-422, 443-460
 - **PASS** ritmo: anni/s per minuto

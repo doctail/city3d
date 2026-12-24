@@ -2962,7 +2962,7 @@
    ],
    "footprint": "none",
    "params": {
-    "file": "cities/venezia/models/campanile.json",
+    "file": "cities/venezia/models/campanile_old.json",
     "facade": "stone",
     "cornice": false,
     "windows": false,
@@ -3015,6 +3015,68 @@
    "conf": "high",
    "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
    "label_name": "St Mark's Campanile"
+  },
+  {
+   "name": "St Mark's Gothic crown",
+   "kind": "profile_stack",
+   "at": [
+    45.43455,
+    12.33982
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/san_marco_gothic.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1231,
+     "y1": 1420
+    }
+   ],
+   "label": false,
+   "src": [
+    "marco"
+   ],
+   "conf": "high",
+   "note": "Later additions: raised domes, horses, Gothic crowning."
+  },
+  {
+   "name": "St Mark's Campanile top",
+   "kind": "profile_stack",
+   "at": [
+    45.43404,
+    12.33904
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/campanile_top.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1511,
+     "y1": 1514
+    }
+   ],
+   "label": false,
+   "src": [
+    "camp"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
+   "demolished": [
+    1902.53,
+    1902.54
+   ]
   },
   {
    "name": "Doge's Palace",
@@ -3344,7 +3406,9 @@
      "marco"
     ],
     "conf": "high",
-    "weight": "max"
+    "weight": "max",
+    "orbit_az": 262,
+    "orbit_el": 30
    },
    {
     "y0": 1181,
