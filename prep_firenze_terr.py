@@ -24,7 +24,7 @@ W = unary_union([g.buffer(0) for p, g in env if g.geom_type in ('Polygon', 'Mult
                  and (p.get('natural') == 'water' or p.get('waterway') == 'riverbank' or p.get('landuse') in ('basin', 'reservoir')) and g.area > 400])
 
 # ---------- rilievo: in piana apertura larga (il DSM tiene gli isolati e faceva gobbe in centro), sui colli stretta ----------
-C = 30.0; X0 = Y0 = -(R + 3000); n = int(2 * (R + 3000) / C) + 1
+C = 30.0; X0 = Y0 = -(R + 9000); n = int(2 * (R + 9000) / C) + 1
 gx, gy = np.meshgrid(X0 + np.arange(n) * C, Y0 + np.arange(n) * C)
 lon = LON0 + gx / KX; lat = LAT0 + gy / KY
 Z = np.zeros(gx.shape)
@@ -43,6 +43,7 @@ H = np.maximum(Zg - CFG.get('dem_base', 45.0), 0)
 D = np.where(H < 250, EX * H, EX * 250 + 1.3 * (H - 250))     # colli vicini a tutto volume, montagne lontane meno esagerate
 D[contains_xy(W, gx, gy)] = 0
 D = ndimage.gaussian_filter(D, 0.7)
+ed = np.clip((R + 9000 - np.maximum(np.abs(gx), np.abs(gy))) / 6000.0, 0, 1); D *= ed * ed * (3 - 2 * ed)     # il rilievo sfuma al bordo: niente scalino ("promontorio")
 def level(x, y): return float(D[int(round((y - Y0) / C)), int(round((x - X0) / C))])
 for lm in story['landmarks']:      # spianate: la terrazza del Piazzale e i forti stanno in piano
     if lm['kind'] not in ('firenze_piazzale', 'firenze_fortezza'): continue
@@ -58,20 +59,18 @@ print('[terr] rilievo max %.0f m (x%.1f)' % (D.max(), EX), flush=True)
 # ---------- Cascine: poligono OSM, prati dal 1563 (tenuta di Cosimo I), viali ----------
 casc = [g for p, g in env if p.get('name') == 'Parco delle Cascine'][0].buffer(0)
 CY = 1563.0
-green = [{'r': rings(q.simplify(2)), 'y': CY} for q in polys(casc.difference(W)) if q.area > 2000]
-json.dump(green, open(f'{DATA}/green.json', 'w'))
 pk = json.load(open(f'{DATA}/parks.json'))
 pk = [r for r in pk if not casc.buffer(5).contains(Polygon(r).representative_point())]
 json.dump(pk, open(f'{DATA}/parks.json', 'w'))
 
 # ---------- viali: Cascine (1563), viale dei Colli e rampe del Poggi (1869) ----------
 POGGI = ('Viale Michelangiolo', 'Viale Michelangelo', 'Viale Galileo', 'Viale Niccolò Machiavelli', 'Viale Giuseppe Poggi', 'Rampe Giuseppe Poggi')
-new, drop, bands = [], [], {}
+new, drop, bands, viale = [], [], {}, []
 def add(g, y, width):
     if g.geom_type != 'LineString' or g.length < 2: return
     bands.setdefault(y, []).append(g.buffer(width / 2, cap_style=2, join_style=2))
 for p, g in feats('osm_roads.geojson'):
-    if p.get('name') in POGGI and not p.get('bridge'): add(g.simplify(1.0), 1869.0, 9.0 if 'Viale' in p['name'] else 5.0); drop.append(g)
+    if p.get('name') in POGGI and not p.get('bridge'): add(g.simplify(1.0), 1869.0, 9.0 if 'Viale' in p['name'] else 4.0); drop.append(g); viale += [g] if 'Viale' in p['name'] and -2000 < g.centroid.x < 2000 and g.centroid.y < 0 else []
     elif p.get('highway') and g.intersects(casc) and g.intersection(casc).length > 0.6 * g.length:
         add(g.simplify(1.5), CY, 8.0 if str(p.get('name', '')).startswith('Viale') else 4.0); drop.append(g)
 gone = unary_union([g.buffer(3) for g in drop])
@@ -87,7 +86,7 @@ for f_ in ('roads', 'roads_orig'):     # hist_kit riparte da roads_orig
     if not os.path.exists(f'{DATA}/{f_}.json'): continue
     rd = [r for r in json.load(open(f'{DATA}/{f_}.json')) if not r.get('terr') and not gone.contains(Polygon(r['r']).representative_point())]
     json.dump(rd + new, open(f'{DATA}/{f_}.json', 'w'))
-print('[terr] Cascine: poligoni', len(green), '| viali', len(new), flush=True)
+print('[terr] viali', len(new), flush=True)
 
 # ---------- boschi e oliveti veri (WorldCover classe 10 = copertura arborea), punti albero con anno ----------
 wc = glob.glob(f'{SRC}/**/wc_N42E009.tif', recursive=True)
@@ -105,6 +104,27 @@ def sample(x, y):
         A = ds.read(1, window=win); T = ds.window_transform(win)
     cc, rr = ~T * (lo, la)
     return A[np.clip(rr.astype(int), 0, A.shape[0] - 1), np.clip(cc.astype(int), 0, A.shape[1] - 1)]
+# Cascine: tutto bosco tranne i prati (WorldCover non alberato, chiazze grandi)
+bx0, by0, bx1, by1 = casc.bounds; PC = 10.0
+px_, py_ = np.meshgrid(np.arange(bx0, bx1, PC), np.arange(by0, by1, PC))
+op = (sample(px_, py_) != 10) & contains_xy(casc.buffer(-12), px_, py_) & ~contains_xy(W.buffer(12), px_, py_)
+op = ndimage.binary_closing(ndimage.binary_opening(op, iterations=2), iterations=2)
+lab, nl = ndimage.label(op)
+lawns = [box(px_[lab == i] .min(), py_[lab == i].min(), px_[lab == i].max(), py_[lab == i].max()) for i in []]
+for i in range(1, nl + 1):
+    k_ = lab == i
+    if k_.sum() * PC * PC < 8000: continue
+    cells = unary_union([box(x_ - PC / 2, y_ - PC / 2, x_ + PC / 2, y_ + PC / 2) for x_, y_ in zip(px_[k_], py_[k_])])
+    lawns.append(cells.buffer(12, join_style=1).buffer(-12, join_style=1).simplify(4))
+L_ = unary_union(lawns).intersection(casc) if lawns else Polygon()
+green = []
+for y_, g_, kind in ((CY, casc.difference(W).difference(L_), 'wood'), (CY, L_.difference(W), 'lawn')):
+    for q in polys(g_.simplify(1.5)):
+        if q.area < 600: continue
+        for t_ in (shapely.constrained_delaunay_triangles(q).geoms if q.interiors or q.area > 3000 else [q]):
+            if t_.area > 1: green.append({'r': rings(t_), 'y': y_, 'k': kind})
+json.dump(green, open(f'{DATA}/green.json', 'w'))
+print('[terr] Cascine: prati', len(lawns), '%.0f ha su %.0f' % (L_.area / 1e4, casc.area / 1e4))
 # maschera per la tinta del suolo (20 m)
 MC = 20.0; MR = R + 1000; mn = int(2 * MR / MC)
 mx, my = np.meshgrid(-MR + (np.arange(mn) + 0.5) * MC, -MR + (np.arange(mn) + 0.5) * MC)
@@ -115,24 +135,39 @@ for b in json.load(open(f'{DATA}/buildings.json')):
     xs = [p[0] for p in b['r']]; ys = [p[1] for p in b['r']]
     i0, i1 = int((min(xs) - 5 + MR) // 8), int((max(xs) + 5 + MR) // 8); j0, j1 = int((min(ys) - 5 + MR) // 8), int((max(ys) + 5 + MR) // 8)
     if i1 >= 0 and j1 >= 0: occ[max(j0, 0):j1 + 1, max(i0, 0):i1 + 1] = True
-def scatter(step, keep, seed):
+def scatter(step, keep, seed, wc_only=True):
     g = np.random.default_rng(seed)
     x, y = np.meshgrid(np.arange(-R, R, step), np.arange(-R, R, step))
     x = (x + g.uniform(-0.45, 0.45, x.shape) * step).ravel(); y = (y + g.uniform(-0.45, 0.45, y.shape) * step).ravel()
     ok = keep(x, y); x, y = x[ok], y[ok]
-    ok = sample(x, y) == 10; x, y = x[ok], y[ok]
+    if wc_only: ok = sample(x, y) == 10; x, y = x[ok], y[ok]
     ok = ~contains_xy(W.buffer(4), x, y) & ~occ[((y + MR) // 8).astype(int), ((x + MR) // 8).astype(int)]
     return x[ok], y[ok]
-road_near = unary_union([Polygon(r['r']) for r in new]).buffer(4)
+road_near = unary_union([Polygon(r['r']) for r in new]).buffer(3)
 # colli e campagna: un albero ogni ~26 m (7 km dal Duomo), piu' rado fino a 9 km
 x1, y1 = scatter(26.0, lambda x, y: (np.hypot(x, y) < 6500) & ~contains_xy(casc.buffer(10), x, y) & ~contains_xy(road_near, x, y), 3)
 x2, y2 = scatter(44.0, lambda x, y: (np.hypot(x, y) >= 6500) & (np.hypot(x, y) < R), 4)
 # Cascine: fitte, dal 1563
-x3, y3 = scatter(13.0, lambda x, y: contains_xy(casc.buffer(-4), x, y) & ~contains_xy(road_near, x, y), 5)
-x = np.r_[x1, x2, x3]; y = np.r_[y1, y2, y3]
-yr = np.r_[np.full(len(x1) + len(x2), -100.0), np.full(len(x3), CY)]
+x3, y3 = scatter(8.5, lambda x, y: contains_xy(casc.buffer(-4), x, y) & ~contains_xy(road_near, x, y) & ~contains_xy(L_, x, y), 5, False)
+# viale dei Colli: due filari continui di alberi da Porta Romana a piazza Ferrucci (1869)
+VL = unary_union([g.buffer(5.5) for g in viale])
+rows_ = []
+for g in viale:
+    cs = np.array(g.coords)[:, :2]; seg = np.diff(cs, axis=0); ln = np.hypot(seg[:, 0], seg[:, 1]); cum = np.r_[0, np.cumsum(ln)]
+    for s_ in np.arange(4.0, cum[-1], 9.0):
+        i = min(int(np.searchsorted(cum, s_, 'right')) - 1, len(seg) - 1); t = (s_ - cum[i]) / max(ln[i], 1e-6)
+        ux, uy = seg[i] / max(ln[i], 1e-6); px, py = cs[i] + seg[i] * t
+        rows_ += [(px - uy * 7.0, py + ux * 7.0), (px + uy * 7.0, py - ux * 7.0)]
+x4, y4 = np.array(rows_).T
+ok = ~contains_xy(VL, x4, y4) & ~contains_xy(W.buffer(3), x4, y4) & ~occ[((y4 + MR) // 8).astype(int), ((x4 + MR) // 8).astype(int)]
+for lm in story['landmarks']:
+    if lm['kind'] == 'firenze_piazzale': ok &= ~contains_xy(loc(Polygon([(lo, la) for la, lo in lm['footprint']])).buffer(8), x4, y4)
+x4, y4 = x4[ok], y4[ok]
+x = np.r_[x1, x2, x3, x4]; y = np.r_[y1, y2, y3, y4]
+yr = np.r_[np.full(len(x1) + len(x2), -100.0), np.full(len(x3), CY), np.full(len(x4), 1869.0)]
+print('[terr] filari viale dei Colli:', len(x4))
 g = np.random.default_rng(9)
-s = np.r_[g.uniform(4.0, 7.0, len(x1)), g.uniform(6.5, 11.0, len(x2)), g.uniform(4.5, 7.5, len(x3))]
+s = np.r_[g.uniform(4.0, 7.0, len(x1)), g.uniform(6.5, 11.0, len(x2)), g.uniform(4.5, 6.5, len(x3)), g.uniform(4.0, 5.0, len(x4))]
 np.savez_compressed(f'{DATA}/woods.npz', x=x.astype(np.float32), y=y.astype(np.float32), s=s.astype(np.float32), yr=yr.astype(np.float32),
                     mask=(mask * 255).astype(np.uint8), box=np.array([-MR, -MR, MR, MR], np.float32))
 print('[terr] alberi: colli %d, lontani %d, Cascine %d' % (len(x1), len(x2), len(x3)), flush=True)

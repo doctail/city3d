@@ -44,11 +44,11 @@
  "land_half_m": 40000,
  "grid_deg": 0,
  "marsh": false,
- "haze_k": 30000,
+ "haze_k": 15000,
  "water_z": -1.5,
  "view_transform": "Standard",
- "look": "None",
- "exposure": -3.05,
+ "look": "Medium High Contrast",
+ "exposure": -3.35,
  "sun_el": 32,
  "sun_rot": 230,
  "park_trees": 0.02,
@@ -73,20 +73,20 @@
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
  "field_colors": [
-  "#66754a",
-  "#757f50",
-  "#8a8660",
-  "#5a6a43",
-  "#958c62"
+  "#4f6238",
+  "#5c6b3f",
+  "#726f4c",
+  "#455731",
+  "#7b734b"
  ],
  "osm_pbf": "https://download.openstreetmap.fr/extracts/europe/italy/toscana-latest.osm.pbf",
  "dem_base": 45.0,
  "dem_exag": 2.3,
  "style": {
   "haze": [
-   1.25,
-   1.6,
-   2.05
+   3.6,
+   4.2,
+   5.0
   ],
   "era_split": 1880,
   "pitched_until": 1700,
@@ -100,38 +100,38 @@
   "glass_min_area": 400,
   "window": "#2a3a4a",
   "wall_anc": [
-   "#dcc99a",
-   "#e3d6b0",
-   "#e8e2cc",
-   "#d3bd8c",
-   "#dfd0a4",
-   "#c9b290",
-   "#e6e0cf",
-   "#d9c393"
+   "#cbb98a",
+   "#d2c497",
+   "#d7d0ba",
+   "#c2ab7d",
+   "#cebf93",
+   "#b89f7a",
+   "#d5cfbc",
+   "#c8b283"
   ],
   "urban_green": "#818c60",
   "hedge": "#45583c",
   "blocks": "#8f8778",
-  "grass": "#7d8760",
+  "grass": "#76805a",
   "tree": "#46553d",
   "forest_base": "#69775c",
   "park_ground": "#7c8560",
   "reclaim": "#c9b993",
   "urban_phase": "#b8ad98",
-  "street": "#b0a489",
+  "street": "#9d9380",
   "rail": "#8a8378",
   "bridge_deck": "#b9b2a4",
   "bridge_side": "#a39d92",
   "smoke": "#3a3532",
   "smoke_alpha": 0.85,
   "flood_water": "#946d3c",
-  "water": "#565c40",
-  "water2": "#6b6d48",
-  "water_rough": 0.28,
+  "water": "#31504e",
+  "water2": "#3f625e",
+  "water_rough": 0.24,
   "wave_scale": 0.025,
   "wave_strength": 0.25,
-  "sky_light": 0.72,
-  "sun_energy": 3.5,
+  "sky_light": 0.66,
+  "sun_energy": 3.2,
   "sky_in_reflections": true,
   "sunset_el": 4.0,
   "sunset_sun": 9.0,
@@ -157,14 +157,14 @@
   "bulb_size": 1.6,
   "no_windows_before": 1300,
   "wall_old": [
-   "#dcc99a",
-   "#e3d6b0",
-   "#e8e2cc",
-   "#d3bd8c",
-   "#dfd0a4",
-   "#c9b290",
-   "#e6e0cf",
-   "#d9c393"
+   "#cbb98a",
+   "#d2c497",
+   "#d7d0ba",
+   "#c2ab7d",
+   "#cebf93",
+   "#b89f7a",
+   "#d5cfbc",
+   "#c8b283"
   ],
   "roof_old": [
    "#b39282",
@@ -177,14 +177,14 @@
    "#aa8a78"
   ],
   "wall_new": [
-   "#dcc99a",
-   "#e3d6b0",
-   "#e8e2cc",
-   "#d3bd8c",
-   "#dfd0a4",
-   "#c9b290",
-   "#e6e0cf",
-   "#d9c393"
+   "#cbb98a",
+   "#d2c497",
+   "#d7d0ba",
+   "#c2ab7d",
+   "#cebf93",
+   "#b89f7a",
+   "#d5cfbc",
+   "#c8b283"
   ],
   "roof_new": [
    "#b39282",
@@ -245,9 +245,54 @@
    "#e6e0cf",
    "#d9c393"
   ],
-  "water_spec": 0.12,
+  "water_spec": 0.2,
   "olive_tree": "#4f5c39",
-  "olive_soil": "#949660"
+  "olive_soil": "#949660",
+  "park_wood": "#2f4527",
+  "casc_tones": [
+   "#22391f",
+   "#2b4626",
+   "#355230"
+  ],
+  "road_terr": "#94896f",
+  "sky_ramp": [
+   [
+    4.6,
+    5.0,
+    5.5
+   ],
+   [
+    0.9,
+    2.2,
+    5.2
+   ],
+   [
+    5.4,
+    5.9,
+    6.4
+   ],
+   [
+    3.4,
+    4.6,
+    6.6
+   ],
+   [
+    1.9,
+    3.6,
+    6.2
+   ]
+  ],
+  "cloud_col": [
+   7.0,
+   7.0,
+   7.2
+  ],
+  "sky_glow_col": [
+   1.6,
+   1.3,
+   1.0
+  ],
+  "park_lawn": "#66804a"
  },
  "cover": {
   "cam": [
@@ -273,7 +318,7 @@
    22
   ]
  ],
- "haze_start": 5000,
+ "haze_start": 7000,
  "fields_style": "parcels",
  "parcel_scale": 0.006,
  "olive_share": 0.24,

@@ -859,7 +859,9 @@ if os.path.exists(f'{DATA}/roads.json'):
         chunked('streets', [(r_['r'], r_['y']) for r_ in _rd if not r_.get('rail') and r_['y'] >= _ou]
                 + [(r_['r'], _ou + 60 * random.Random(int(r_['r'][0][0] // 400) * 7919 + int(r_['r'][0][1] // 400)).random()) for r_ in _old], 0.12, _sm, 'appear')   # per quartiere di 400 m
     else:
-        chunked('streets', [(r_['r'], r_['y']) for r_ in _rd if not r_.get('rail')], 0.10, _sm, 'appear')
+        chunked('streets', [(r_['r'], r_['y']) for r_ in _rd if not r_.get('rail') and not (r_.get('terr') and ST.get('road_terr'))], 0.10, _sm, 'appear')
+        if ST.get('road_terr') and any(r_.get('terr') for r_ in _rd):   # opt-in: viali aggiunti (parco, rampe) in ghiaia/asfalto scuro
+            chunked('streets_terr', [(r_['r'], r_['y']) for r_ in _rd if r_.get('terr')], 0.11, mat('street_terr', srgb(ST['road_terr']), 0.97), 'appear')
     chunked('rails', [(r_['r'], r_['y']) for r_ in _rd if r_.get('rail')], 0.10, mat('rail', srgb(ST.get('rail', '#8a8378')), 0.9), 'appear')
     log('strade', len(_rd))
 # ponti (DATA/bridges.json [{"r", "y"}]): impalcato rialzato sull'acqua, fianchi scuri
@@ -1173,7 +1175,10 @@ if parks:
 TREES = tg_ if parks else None
 # opt-in (Firenze): DATA/green.json [{"r", "y"}] parchi storici con anno (Cascine) e DATA/woods.npz alberi veri (x, y, s, yr)
 if os.path.exists(f'{DATA}/green.json'):
-    chunked('green', [([tuple(v_) for v_ in g_['r']], g_['y']) for g_ in json.load(open(f'{DATA}/green.json'))], 0.07, mat('lawn', srgb(ST.get('grass', '#5d7a3a')), 1.0), 'appear', binw=10.0)
+    _gj = json.load(open(f'{DATA}/green.json'))
+    for k_, col_ in (('lawn', ST.get('park_lawn', '#6f8a45')), ('wood', ST.get('park_wood', '#33492a'))):
+        _it = [([tuple(v_) for v_ in g_['r']], g_['y']) for g_ in _gj if g_.get('k', 'lawn') == k_]
+        if _it: chunked('green_' + k_, _it, 0.07, mat(k_ + '_park', srgb(col_), 1.0), 'appear', binw=10.0)
 if os.path.exists(f'{DATA}/woods.npz'):
     import numpy as _wt
     _z = _wt.load(f'{DATA}/woods.npz'); _tm = bpy.data.meshes.new('wtree')
@@ -1194,6 +1199,10 @@ if os.path.exists(f'{DATA}/woods.npz'):
     _x, _y, _s, _yr = _z['x'].astype(float), _z['y'].astype(float), _z['s'].astype(float), _z['yr'].astype(float)
     _tone = _wt.random.default_rng(5).choice(3, len(_x), p=[0.45, 0.35, 0.2])
     _zz = _s * 0.8 + (dem_at(_x, _y) if dem_at else 0.0)
+    if ST.get('casc_tones'):   # parco storico (yr > 0): chiome piu' scure dei boschi di collina
+        for i_, c_ in enumerate(ST['casc_tones']):
+            m_ = mat('ctree%d' % i_, srgb(c_), 0.95); me_ = _tm.copy(); me_.materials.clear(); me_.materials.append(m_)
+            o_ = bpy.data.objects.new('wtree_cproto%d' % i_, me_); sc.collection.objects.link(o_); o_.hide_render = True; o_.hide_viewport = True; _grp.append(_wgroup(o_))
     for yr_ in _wt.unique(_yr):
         for t_ in range(3):
             k_ = (_yr == yr_) & (_tone == t_)
@@ -1201,7 +1210,7 @@ if os.path.exists(f'{DATA}/woods.npz'):
             me_ = bpy.data.meshes.new('water_free_woods_%d_%d' % (int(yr_), t_)); me_.from_pydata(_wt.c_[_x[k_], _y[k_], _zz[k_]].tolist(), [], [])
             at_ = me_.attributes.new('ts', 'FLOAT', 'POINT'); at_.data.foreach_set('value', _s[k_].astype(_wt.float32))
             o_ = bpy.data.objects.new('water_woods_%d_%d' % (int(yr_), t_), me_); sc.collection.objects.link(o_)   # nome 'water*': il blocco rilievo non lo solleva di nuovo
-            o_.modifiers.new('t', 'NODES').node_group = _grp[t_]
+            o_.modifiers.new('t', 'NODES').node_group = _grp[t_ + (3 if yr_ > 0 and len(_grp) > 3 else 0)]
             if yr_ > 0: VIS.append((o_, 'appear', float(yr_)))
     log('alberi veri (boschi, Cascine):', len(_x))
 if TREES and FOREST:

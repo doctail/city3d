@@ -95,7 +95,12 @@ def piazzale(ctx):
     B = Builder(ctx)
     P = ctx.fp.simplify(1.0)
     lift = float(ctx.g('lift', 10.0))     # il piano sta sopra il DEM spianato: i muraglioni si vedono tutt'intorno
-    _prism(B, P, -1.0, 0.7, '#cfc6b4', 0.1, 'terrace')
+    _prism(B, P, -1.0, 0.7, '#77736b', 0.1, 'terrace')                        # asfalto
+    for q in _band(P.buffer(-0.5, join_style=2), P.buffer(-9.0, join_style=2)):
+        B.prism(q, 0.7, 0.85, '#b3a58c', f=0.15, g='terrace', simp=0)          # marciapiede
+    xd, yd = ctx.g('david')
+    _prism(B, Point(xd, yd).buffer(17, 4).intersection(P), 0.7, 0.9, '#b3a58c', 0.16, 'terrace')
+    _prism(B, Point(xd, yd).buffer(12, 4).intersection(P), 0.9, 1.3, '#55693a', 0.17, 'terrace')   # aiuola
     for q in _band(P.buffer(2.5, join_style=2), P.buffer(-0.5, join_style=2)):
         B.prism(q, -34, 1.0, '#c2ab84', f=0.2, g='terrace', simp=0)            # muraglione
         B.prism(q, 1.0, 1.5, PALE, f=0.4, g='terrace', simp=0)
@@ -103,9 +108,9 @@ def piazzale(ctx):
     n = int(ext.length / 3.2)
     for k in range(n):
         p = ext.interpolate((k + 0.5) / n, normalized=True)
-        B.cyl(p.x, p.y, 0.55, 1.5, 2.8, PALE, f=0.5, g='terrace', seg=5)
+        B.cyl(p.x, p.y, 0.6, 1.5, 3.6, PALE, f=0.5, g='terrace', seg=5)
     for q in _band(P.buffer(1.8, join_style=2), P.buffer(0.2, join_style=2)):
-        B.prism(q, 2.8, 3.4, PALE, f=0.55, g='terrace', simp=0)                # corrimano
+        B.prism(q, 3.6, 4.4, '#ded4bf', f=0.55, g='terrace', simp=0)                # corrimano
     for q in _band(P.buffer(3.2, join_style=2), P.buffer(2.4, join_style=2)):
         for z in (-9.0, -20.0): B.prism(q, z, z + 1.0, PALE, f=0.3, g='terrace', simp=0)
     # monumento: basamento a gradoni, quattro allegorie, David (scala 1,6 per leggerlo dall'alto)
@@ -128,7 +133,8 @@ def piazzale(ctx):
     lg = ctx.g('loggia')   # [x, y, ang]: loggia neoclassica a monte
     if lg:
         L = Frame(lg[0], lg[1], lg[2]); z = float(ctx.g('loggia_z', 8.0))
-        B.prism(L.rect(-22, 22, -8, 8), -14, z, '#c2ab84', f=0.3, g='loggia', simp=0)
+        for i_ in range(5):     # scalinata a gradoni verso la terrazza (niente zoccolo pieno)
+            B.prism(L.rect(-22 + i_, 22 - i_, -9 + i_ * 0.5, 14 - i_ * 1.8), z - 10 + i_ * 2, z - 8 + i_ * 2, '#bfb39a' if i_ % 2 else '#a99d86', f=0.3, g='loggia', simp=0)
         B.prism(L.rect(-18, 18, -7, 1), z, z + 10, '#efe3c4', f=0.6, g='loggia', simp=0)
         for k in range(10):
             px, py = L.at(-17 + k * 34 / 9.0, 4.5)
@@ -163,9 +169,13 @@ def ponte(ctx):
     for k in range(ns):   # impalcato, parapetti e carreggiata a conci (seguono la gobba)
         a, b = -L / 2 - 3 + (L + 6) * k / ns, -L / 2 - 3 + (L + 6) * (k + 1) / ns
         z = deck_z((a + b) / 2)
-        box(a, b, -hw, hw, z - 1.1, z, c, 0.55, 'deck', top=ROAD)
+        box(a, b, -hw, hw, z - 1.1, z, c, 0.55, 'deck', top='#b8ad97')     # marciapiedi
+        box(a, b, -hw + 2.6, hw - 2.6, z, z + 0.15, '#56524c', 0.6, 'deck')   # carreggiata
         for sg in (-1, 1):
-            box(a, b, *sorted((sg * hw, sg * (hw + 0.7))), z - 1.5, z + 1.5, PALE if form != 'stayed' else '#8d8f92', 0.8, 'deck')
+            box(a, b, *sorted((sg * hw, sg * (hw + 0.8))), z - 1.6, z + 1.3, '#8f8573', 0.8, 'deck', top='#e8e0cc')   # parapetto
+    for k in range(int(L / 7) + 1):      # pilastrini del parapetto
+        s_ = -L / 2 + L * k / max(1, int(L / 7))
+        for sg in (-1, 1): box(s_ - 0.6, s_ + 0.6, *sorted((sg * (hw - 0.2), sg * (hw + 1.0))), deck_z(s_), deck_z(s_) + 2.3, '#e8e0cc', 0.85, 'deck')
     if form in ('stone', 'flat', 'slab'):
         tot = float(sum(spans)); n = len(spans); clear_w = L - pw * (n - 1); s = -L / 2; rise_k = float(ctx.g('rise', 0.75))
         for i, sp in enumerate(spans):
@@ -180,18 +190,21 @@ def ponte(ctx):
                 u = 2 * ((p + q) / 2 - a) / w - 1
                 e = 2.2 if form == 'flat' else 2.0   # arco ribassato
                 zz = spring + (crown - spring) * max(0.0, 1 - abs(u) ** e) ** 0.5
-                box(p, q, -hw, hw, zz, deck_z((p + q) / 2) - 1.0, c, 0.3, 'arches')
+                box(p, q, -hw, hw, zz, deck_z((p + q) / 2) - 1.0, c, 0.3, 'arches', top='#6e604a')
                 if form != 'slab':   # ghiera chiara dell'arco, sporge dalle due facce
-                    for sg in (-1, 1): box(p, q, *sorted((sg * hw, sg * (hw + 0.45))), zz, zz + 0.9, PALE, 0.45, 'arches')
+                    for sg in (-1, 1): box(p, q, *sorted((sg * hw, sg * (hw + 0.6))), zz, zz + 1.3, '#eadfc6', 0.45, 'arches')
             s = b
             if i < n - 1:
                 zp = deck_z(s + pw / 2) - 1.0
                 box(s, s + pw, -hw, hw, -5, zp, c, 0.05, 'piers')
                 for sg in (-1, 1):   # rostri a monte e a valle
-                    out = hw + (pw * 1.5 if form != 'slab' else pw * 0.5)
-                    B.prism(F.poly([(s - 0.3, sg * hw), (s + pw / 2, sg * out), (s + pw + 0.3, sg * hw)]), -5, 0.3 + (zp - 0.3) * 0.55, c, f=0.1, g='piers', simp=0)
+                    out = hw + pw * (1.9 if form != 'slab' else 1.3); top_ = 0.3 + (zp - 0.3) * 0.6
+                    B.prism(F.poly([(s - 0.8, sg * hw), (s + pw / 2, sg * out), (s + pw + 0.8, sg * hw)]), -5, top_, c, f=0.1, g='piers', simp=0)
+                    B.prism(F.poly([(s - 1.0, sg * hw), (s + pw / 2, sg * (out + 0.5)), (s + pw + 1.0, sg * hw)]), top_, top_ + 0.9, '#eadfc6', f=0.12, g='piers', simp=0)
+                    B.prism(F.poly([(s, sg * hw), (s + pw / 2, sg * (hw + pw * 0.9)), (s + pw, sg * hw)]), top_ + 0.9, zp, c, f=0.15, g='piers', simp=0)
                 s += pw
-        for sg in (-1, 1): box(sg * L / 2 - 4, sg * L / 2 + 4, -hw - 1.2, hw + 1.2, -5, zd - 1.0, c, 0.05, 'piers')
+        for sg in (-1, 1):     # spalle
+            box(sg * L / 2 - 6, sg * L / 2 + 6, -hw - 3.0, hw + 3.0, -5, zd - 2.0, c, 0.05, 'piers', top='#eadfc6')
     if form == 'suspension':
         for sg in (-1, 1):
             s = sg * L * 0.30
@@ -215,13 +228,13 @@ def ponte(ctx):
             s = sg * L * 0.22
             box(s - 4, s + 4, -hw - 2, hw + 2, -5, zd - 1.0, '#9a9ca0', 0.05, 'piers')
             for t in (-hw - 1.0, hw + 1.0):
-                B.beam(F.p3(s, t, -1), F.p3(s + sg * 9, t * 0.25, zm), 3.0, 3.0, '#d8d5cc', f=0.3, g='piers')
+                B.beam(F.p3(s, t, -1), F.p3(s + sg * 9, t * 0.15, zm), 5.0, 5.0, '#8d939b', f=0.3, g='piers')
             top = (s + sg * 9, 0.0, zm)
             for k in range(1, 6):
                 for d in (-1, 1):
                     se = s + d * k * L * 0.043
                     if abs(se) <= L / 2 + 2:
-                        for t in (-hw, hw): B.beam(F.p3(*top), F.p3(se, t, zd), 0.45, 0.45, '#eeeae0', f=0.7, g='deck')
+                        for t in (-hw, hw): B.beam(F.p3(*top), F.p3(se, t, zd), 1.0, 1.0, '#f2f0ea', f=0.7, g='deck')
         for k in range(1, 8):
             s = -L / 2 + L * k / 8
             box(s - 1.5, s + 1.5, -hw * 0.6, hw * 0.6, -5, zd - 1.0, '#9a9ca0', 0.1, 'piers')
@@ -246,4 +259,35 @@ def pescaia(ctx):
         B.prism(F.rect(-L / 2, L / 2, *sorted((down * 3.5, down * 9.0))), -4, -0.6, '#e9ecea', f=0.6, g='weir', simp=0)
         B.prism(F.rect(-L / 2, L / 2, *sorted((down * 9.0, down * 14.0))), -4, -1.2, '#b9c3b4', f=0.7, g='weir', simp=0)
     B.clear_geoms = []
+    return B
+
+
+@preset('firenze_porta')
+def porta(ctx):
+    """Porta San Niccolo' (torre di Arnolfo, non scapitozzata): fornice sui due lati, tre ordini di finestre ad arco,
+    ballatoio su mensole e merli. u = verso del passaggio. Misure stimate [non verificate]."""
+    from kit.presets_firenze import _arch
+    B = Builder(ctx); F = ctx.F
+    w, d, h = float(ctx.g('w', 13.0)), float(ctx.g('d', 11.0)), float(ctx.g('h', 42.0))
+    c = ctx.g('c', '#b9996e')
+    body = F.rect(-d / 2, d / 2, -w / 2, w / 2)
+    B.prism(body.buffer(0.8, join_style=2), -6, 3.0, '#9c8566', f=0.0, g='found', simp=0)
+    B.prism(body, 3.0, h, c, f=0.2, g='body', simp=0)
+    for face in (0, 180):
+        s = d / 2 * (1 if face == 0 else -1)
+        _arch(B, F, s, 0, face, 0.0, 14.0, 6.5, 0.4, 'body', c=DARK, out=0.6)      # fornice
+        for z in (17.0, 25.0, 33.0):
+            for t in (-3.4, 3.4) if z < 33 else (-3.6, 0.0, 3.6):
+                _arch(B, F, s, t, face, z, z + 5.5, 2.4, 0.5, 'body', c=DARK, out=0.5)
+    for face, t in ((90, w / 2), (-90, -w / 2)):
+        for z in (19.0, 29.0): _arch(B, F, 0, t, face, z, z + 4.5, 2.0, 0.55, 'body', c=DARK, out=0.5)
+    for z in (15.5, 23.5, 31.5): B.prism(body.buffer(0.4, join_style=2), z, z + 0.7, '#d8c29a', f=0.6, g='body', simp=0)
+    top = body.buffer(1.3, join_style=2)
+    B.prism(top, h, h + 2.6, '#a98c64', f=0.8, g='roof', simp=0)
+    for k in range(5):     # merli sui quattro lati
+        u = -d / 2 - 1.3 + 0.9 + (d + 2.6 - 1.8) * k / 4; v = -w / 2 - 1.3 + 0.9 + (w + 2.6 - 1.8) * k / 4
+        for s in (-d / 2 - 0.5, d / 2 + 0.5): B.prism(F.rect(s - 0.7, s + 0.7, v - 0.8, v + 0.8), h + 2.6, h + 5.0, c, f=0.9, g='roof', simp=0)
+        for t in (-w / 2 - 0.5, w / 2 + 0.5): B.prism(F.rect(u - 0.8, u + 0.8, t - 0.7, t + 0.7), h + 2.6, h + 5.0, c, f=0.9, g='roof', simp=0)
+    B.hip(body.buffer(-1.0, join_style=2), h + 2.6, 4.0, '#a87460', f=0.95, g='roof')
+    B.clear_geoms = [top.buffer(3.0)]
     return B

@@ -212,3 +212,5 @@ Generato da story.json. Fonti secondarie (Wikipedia EN/IT salvo dove indicato), 
 - Piante di Fortezza da Basso, Piazzale Michelangelo, Forte di Belvedere, Cascine, ponti e pescaie: OpenStreetMap (ODbL), via Nominatim/Overpass.
 - Aree boscate: ESA WorldCover 10 m 2021 v200 (CC BY 4.0). Rilievo: Copernicus GLO-30, esagerato x2,3.
 - Quote di ponti, muraglioni e mura: stime [non verificate]. Verrazzano 1968-1970: stima, fonti discordanti.
+- Seconda passata (24/12): Porta San Niccolo' modellata (torre del 1324, misure stimate); mura d'Oltrarno ricalcate su Via di Belvedere (OpenStreetMap); viale dei Colli alberato (1869).
+- Confronto dei ponti: schemi ricavati dalle fonti, non da foto (thumb.wikimedia.org non raggiungibile).
