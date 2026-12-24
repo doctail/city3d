@@ -54,7 +54,7 @@ def make(n, folder, music):
     if not os.path.exists(base): sys.exit('ERRORE: manca ' + base)
     cmd = ['ffmpeg', '-loglevel', 'error', '-y', '-i', base, '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (W, H), '-r', str(FPS), '-i', '-',
            '-i', music, '-filter_complex',
-           '[0:v]scale=%d:%d[b];[b][1:v]overlay=format=auto,format=yuv420p[v];[2:a]atrim=0:%g,loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=in:d=1,'
+           '[0:v]scale=%d:%d,eq=saturation=0.80:contrast=1.03,colorbalance=rm=-0.05:bm=0.05:rh=-0.07:gh=-0.01:bh=0.07[b];[b][1:v]overlay=format=auto,format=yuv420p[v];[2:a]atrim=0:%g,loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=in:d=1,'
            'afade=t=out:st=%g:d=3,aresample=48000[a]' % (W, H, DUR, DUR - 3),
            '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-t', str(DUR), out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
