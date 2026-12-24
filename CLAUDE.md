@@ -1,5 +1,9 @@
 # Istruzioni permanenti
 
+## RENDER: TUTTI i fotogrammi sul pod (ordine del proprietario, 24/12/2026, dopo Valencia)
+- **Vietato il render rado** (piano SPARSE/passo 4, ricostruzione con `tools/render_sparse.py fill` o minterpolate): il video glitcha. Il pod renderizza TUTTI i fotogrammi (Long e Short); sul PC del proprietario si fa solo il montaggio con righe `cmd`.
+- Vale per ogni GO nuovo, anche se uno script vecchio usa ancora `SPARSE`: toglierlo prima del GO. Stimare il costo su tutti i fotogrammi.
+
 ## Canale attivo: Timelapse Cities (ordine del proprietario, 11/12/2026)
 - **Timelapse Cities ha sostituito Year Built e Ledger of Cities.** Parti da `HANDOFF_TIMELAPSE_CITIES_2026-12-15.md` (formula camera alta, costi misurati, lezioni, file). Le sezioni qui sotto che nominano Ledger/Dave/Year Built sono storiche.
 - **Regia nuova (22/12/2026): leggi `kit/REGIA_STORY_FIRST.md`.** Nessun GO se `python -m kit.view_gate <schedule> <data>` non e' OK. Il canale e' solo Timelapse Cities: "Year Built" non esiste piu', mai in video o testi.
