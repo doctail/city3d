@@ -5,12 +5,12 @@ P = Proj.of(load_story('venezia')); OUT = 'cities/venezia/models'; ANG = math.ra
 STONE = 0.0
 class M:
     def __init__(s, x, y):
-        s.x, s.y = x, y; s.u = (math.cos(ANG), math.sin(ANG)); s.v = (-s.u[1], s.u[0]); s.sl = []; s.pr = []; s.H = 1.0
+        s.x, s.y = x, y; s.u = (math.cos(ANG), math.sin(ANG)); s.v = (-s.u[1], s.u[0]); s.sl = []; s.pr = []; s.loc = []; s.H = 1.0
     def at(s, a, b): return (round(s.x + s.u[0] * a + s.v[0] * b, 2), round(s.y + s.u[1] * a + s.v[1] * b, 2))
     def box(s, a0, a1, b0, b1, z0, z1, c, top=None, g=None):
         s.H = max(s.H, z1); q = dict(z0=z0, z1=z1, r=[list(s.at(a, b)) for a, b in ((a0, b0), (a1, b0), (a1, b1), (a0, b1))], c=c, top=top or c, a=STONE)
         if g: q['g'] = g
-        s.sl.append(q)
+        s.loc.append((a0, a1, b0, b1)); s.sl.append(q)
     def prim(s, m, args, f, g):
         s.pr.append(dict(m=m, a=args, k=dict(f=round(f, 3), g=g)))
     def dome(s, a, b, r, z, hz, c, f): x, y = s.at(a, b); s.prim('dome', [x, y, r, z, hz, c], f, 'dome'); s.H = max(s.H, z + hz)
@@ -146,17 +146,17 @@ def _M(x, y, deg):
     m = M(x, y); a = math.radians(deg); m.u = (math.cos(a), math.sin(a)); m.v = (-m.u[1], m.u[0]); return m
 
 def fenice():                                         # La Fenice: u verso il campo (facciata neoclassica), sala, torre scenica
-    m = _M(67.1, -395.1, 20.7); W, BK, RF, DK, GD, W2 = '#ccc8bc', '#ab907f', '#8f5c4c', '#2e2420', '#b39a63', '#bab4a5'
+    m = _M(71.8, -393.3, 20.7); W, BK, RF, DK, GD, W2 = '#d6d2c7', '#c2bcae', '#848f97', '#2e2420', '#b39a63', '#bab4a5'
     def gable(a0, a1, hw, z, h, c, n=6):
         for i in range(n): m.box(a0, a1, -hw * (1 - i / n), hw * (1 - i / n), z + h * i / n, z + h * (i + 1) / n, c)
     m.box(-20, 28, -17, 17, 0, 17, BK); gable(-20, 28, 17.6, 17, 7, RF)                        # sala
     m.box(-37, -20, -16, 16, 0, 28, BK); gable(-37.4, -19.6, 16.6, 28, 7, RF)                  # torre scenica
-    m.box(28, 34, -15, 15, 0, 20, W)                                                           # avancorpo di facciata
-    for b in (-7.5, -2.5, 2.5, 7.5): m.cyl(37.5, b, 0.85, 0.8, 9.5, W, 0.4, 'body')
+    m.box(28, 34, -16, 16, 0, 23, W)                                                           # avancorpo di facciata
+    for b in (-7.5, -2.5, 2.5, 7.5): m.cyl(37.5, b, 1.15, 0.8, 9.5, W, 0.4, 'body')
     m.box(34, 39, -9.5, 9.5, 0, 0.8, W2); m.box(34, 39, -9.5, 9.5, 9.5, 11, W)                 # gradino e trabeazione
-    for b in (-9, 0, 9): m.box(34, 34.4, b - 2, b + 2, 0.8 if b == 0 else 2.0, 7.5, DK); m.box(34, 34.4, b - 1.8, b + 1.8, 12.5, 17.5, DK)
-    gable(32.5, 34.6, 15.6, 20, 6, W, 8)                                                       # frontone
-    m.box(34.0, 34.8, -1.6, 1.6, 18.2, 19.8, GD)                                               # la fenice dorata
+    for b in (-9, 0, 9): m.box(34, 34.4, b - 2, b + 2, 0.8 if b == 0 else 2.0, 7.5, DK); m.box(34, 34.4, b - 1.8, b + 1.8, 13.0, 19.5, DK)
+    gable(32.5, 34.6, 17.0, 23, 8, W, 8)                                                       # frontone
+    m.box(34.0, 35.0, -3.0, 3.0, 20.0, 22.6, GD); m.box(34.0, 35.0, -1.2, 1.2, 22.6, 25.0, GD)                                               # la fenice dorata
     m.save('fenice')
 
 def stucky():                                         # Molino Stucky: fronte neogotico sul canale (v = nord), torre con cuspide, ali a timpani
@@ -181,7 +181,7 @@ def stucky():                                         # Molino Stucky: fronte ne
     m.box(-50, 52, 0, 0.6, 14.5, 15.6, W)
     m.save('molino_stucky')
 
-def ducale():
+def ducale(save=True):
     m = M(*P.L(45.43397, 12.340307)); W, W2, PK, PK2, DK, RF = '#d6d2c7', '#c2bcae', '#c6aaa0', '#976e64', '#3a2c27', '#9aa0a5'
     A, B = 35, 41                                                      # semilati est-ovest (u) e nord-sud (v)
     D = 14                                                             # profondita' delle ali (cortile al centro)
@@ -233,9 +233,35 @@ def ducale():
         while k <= L - 0.6:
             x, y = on(side, k, 0.0)
             m.cyl(x, y, 0.55, 25.4, 26.8, W, 0.93, 'merlons'); m.cone(x, y, 0.75, 0.08, 26.8, 29.2, W, 0.95, 'merlons'); k += 2.4
-    m.save('palazzo_ducale')
+    if save: m.save('palazzo_ducale')
+    return m
 
-san_marco(); san_marco_gothic(); campanile(); campanile_old(); campanile_top(); ducale()
+def palazzo_fasi():   # ali gotiche per data (sud 1340, piazzetta 1424, rio 1483) e il palazzo bizantino di Ziani che sostituiscono
+    A, B, D = 35, 41, 14
+    zone = {'s': (-99, 99, -99, -B + D), 'w': (-99, -A + D, -B + D, 99), 'e': (-A + D, 99, -B + D, 99)}
+    full = ducale(save=False); ux, uy = full.u; vx, vy = full.v
+    for k, (a0, a1, b0, b1) in zone.items():
+        m = M(full.x, full.y)
+        for q, (s0, s1, t0, t1) in zip(full.sl, full.loc):
+            c0, c1, d0, d1 = max(s0, a0), min(s1, a1), max(t0, b0), min(t1, b1)
+            if c1 - c0 > 0.05 and d1 - d0 > 0.05: m.box(c0, c1, d0, d1, q['z0'], q['z1'], q['c'], q['top'])
+        for q in full.pr:
+            dx, dy = q['a'][0] - full.x, q['a'][1] - full.y; a, b = dx * ux + dy * uy, dx * vx + dy * vy
+            if a0 <= a < a1 and b0 <= b < b1: m.pr.append(q); m.H = max(m.H, 29.2)
+        m.save('palazzo_' + k)
+    walls = {'s': (-A, A, -B, -B + D), 'w': (-A, -A + D, -B + D, B), 'e': (A - D, A, -B + D, B)}
+    for k, w in walls.items():
+        m = M(full.x, full.y); boxes = [w] + ([(-A + D, A - D, B - D, B)] if k == 'e' else [])
+        for a0, a1, b0, b1 in boxes:
+            m.box(a0, a1, b0, b1, 0, 11, '#ab907f')
+            for i in range(5): m.box(a0 + i * 0.9, a1 - i * 0.9, b0 + i * 0.9, b1 - i * 0.9, 11 + i * 0.8, 11.8 + i * 0.8, '#8f5c4c')
+        if k in 'sw':
+            for i in range(-7, 8):
+                if k == 's': m.box(i * 4.6 - 1.2, i * 4.6 + 1.2, -B - 0.2, -B, 0, 4.5, '#3a2c27')
+                else: m.box(-A - 0.2, -A, i * 3.6 + 6 - 1.0, i * 3.6 + 6 + 1.0, 0, 4.5, '#3a2c27')
+        m.save('ziani_' + k)
+
+san_marco(); san_marco_gothic(); campanile(); campanile_old(); campanile_top(); ducale(); palazzo_fasi()
 
 def rialto():
     m = M(259.0, 102.0); ang = math.radians(141); m.u = (math.cos(ang), math.sin(ang)); m.v = (-m.u[1], m.u[0])
