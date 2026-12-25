@@ -3318,7 +3318,9 @@
     "kind": "tradition",
     "orbit_az": 345,
     "orbit_el": 46,
-    "orbit_d": 190
+    "orbit_d": 190,
+    "lm_y0": 1450.05,
+    "lm_y1": 1450.05
    },
    {
     "y": 1548,
@@ -3352,7 +3354,9 @@
     "kind": "tradition",
     "orbit_az": 345,
     "orbit_el": 46,
-    "orbit_d": 190
+    "orbit_d": 190,
+    "lm_y0": 1450.05,
+    "lm_y1": 1450.05
    },
    {
     "y": 1581,
@@ -3650,7 +3654,9 @@
     ],
     "conf": "medium",
     "target": "Grand Theatre",
-    "shot": "close"
+    "shot": "close",
+    "lm_y0": 1779.95,
+    "lm_y1": 1779.95
    },
    {
     "y": 1878,
@@ -3713,7 +3719,9 @@
     "conf": "medium",
     "target": "Stade Chaban-Delmas",
     "shot": "medium",
-    "kind": "sport"
+    "kind": "sport",
+    "lm_y0": 1938.0,
+    "lm_y1": 1938.0
    },
    {
     "y": 1940,
@@ -3746,7 +3754,9 @@
     "conf": "high",
     "target": "Stade Chaban-Delmas",
     "shot": "medium",
-    "kind": "sport"
+    "kind": "sport",
+    "lm_y0": 1938.0,
+    "lm_y1": 1938.0
    },
    {
     "y": 1970,
@@ -3777,7 +3787,9 @@
     "conf": "medium",
     "target": "Stade Chaban-Delmas",
     "shot": "medium",
-    "kind": "sport"
+    "kind": "sport",
+    "lm_y0": 1938.0,
+    "lm_y1": 1938.0
    },
    {
     "y": 2003,
@@ -3871,7 +3883,9 @@
     "conf": "high",
     "target": "Stade Chaban-Delmas",
     "shot": "medium",
-    "kind": "sport"
+    "kind": "sport",
+    "lm_y0": 1938.0,
+    "lm_y1": 1938.0
    }
   ],
   "chapters": [
@@ -3906,7 +3920,7 @@
   ],
   "label_years": false,
   "recap": {
-   "seconds": 8,
+   "seconds": 20,
    "text": "2,000 years on the crescent"
   },
   "cta": "Which city should grow next? Tell me in the comments",
