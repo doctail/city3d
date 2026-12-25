@@ -73,11 +73,11 @@
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
  "field_colors": [
-  "#66753f",
-  "#7f8450",
-  "#918c5e",
-  "#5a6c38",
-  "#9a936c"
+  "#5e6a4b",
+  "#636d4f",
+  "#686f53",
+  "#5b6749",
+  "#6b7057"
  ],
  "style": {
   "haze": [
@@ -103,16 +103,16 @@
    "#c6b696",
    "#d1c2a2"
   ],
-  "urban_green": "#7fb04e",
-  "hedge": "#2f6a25",
-  "blocks": "#8f8778",
-  "grass": "#6f9a3c",
-  "tree": "#3c5f26",
-  "forest_base": "#5d9c3f",
-  "park_ground": "#5f8a3e",
+  "urban_green": "#657250",
+  "hedge": "#414e36",
+  "blocks": "#8b8477",
+  "grass": "#69754f",
+  "tree": "#3b5130",
+  "forest_base": "#566944",
+  "park_ground": "#5d6c47",
   "reclaim": "#c9b993",
-  "urban_phase": "#b8ad98",
-  "street": "#c9b78f",
+  "urban_phase": "#a59c8b",
+  "street": "#b2a998",
   "rail": "#8a8378",
   "bridge_deck": "#b9b2a4",
   "bridge_side": "#a39d92",
@@ -181,14 +181,14 @@
    "#9b948a"
   ],
   "urban": [
-   "#d9cbae",
-   "#d2c4a6",
-   "#ddd1b6",
-   "#cdbf9f",
-   "#d6c8aa",
-   "#cfc1a3"
+   "#a89e8e",
+   "#a39989",
+   "#aba191",
+   "#9f9585",
+   "#a69c8d",
+   "#9c9383"
   ],
-  "urban_dark": "#e3d7bf",
+  "urban_dark": "#cbc4b7",
   "sun_color": [
    1.0,
    0.96,
@@ -267,5 +267,26 @@
  ],
  "fields_style": "parcels",
  "olive_share": 0.0,
- "parcel_scale": 0.006
+ "parcel_scale": 0.006,
+ "tree_clear": [
+  [
+   -1468,
+   -951,
+   108
+  ]
+ ],
+ "far_flat": [
+  900,
+  3500,
+  0.7
+ ],
+ "bld_clear": [
+  [
+   -1468,
+   -951,
+   103,
+   83,
+   1933
+  ]
+ ]
 }

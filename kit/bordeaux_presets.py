@@ -702,3 +702,74 @@ def bdx_chaban(ctx):
     quad(-lift, lift, -hw * 0.7, hw * 0.7, up, up + 0.3, DECK, 0.82, 'span')
     for te in (-1, 1): quad(-lift, lift, te * hw - 0.4, te * hw + 0.4, up, up + 1.6, '#eef0f2', 0.85, 'span')
     return B
+
+
+@preset('bdx_lescure')
+def bdx_lescure(ctx):
+    """Parc Lescure (1933-1938), oggi Stade Chaban-Delmas: prato 105x68, pista da velodromo (tolta nel 1986), tribune in cemento
+    a gradoni, volte sottili senza pilastri sui due lati lunghi. Forma stilizzata (fonte: fr.wikipedia, Stade Chaban-Delmas).
+    u = asse lungo del campo."""
+    B, F = Builder(ctx), ctx.F
+    C1, C2, CW = '#cdc9bf', '#b4b0a6', '#c3bfb4'
+    B.prism(F.ell(0, 0, 100, 80, 64), 0, 0.5, '#bdb8ab', A_STONE, 0.0, 'found', simp=0)
+    B.prism(F.ell(0, 0, 72, 50, 64), 0.5, 0.6, '#8d9670', A_STONE, 0.02, 'found', simp=0)      # prato attorno al campo
+    for i in range(10):   # campo 105 x 68 a strisce di taglio
+        _box(B, F, -52.5 + 10.5 * i, -42 + 10.5 * i, -34, 34, 0.6, 0.8, '#557a3c' if i % 2 else '#628746', 0.05, 'pitch')
+    W = '#e4e4da'
+    for t in (-33.5, 33.5): _box(B, F, -52.5, 52.5, t - 0.35, t + 0.35, 0.8, 0.86, W, 0.08, 'pitch')
+    for x in (-52.15, 0, 52.15): _box(B, F, x - 0.35, x + 0.35, -34, 34, 0.8, 0.86, W, 0.08, 'pitch')
+    B.sectors(F, 9.5, 9.5, 8.8, 8.8, 0.8, 0.86, W, A_STONE, 0.08, 'pitch', 24)
+    for sg in (-1, 1):
+        for x0, x1, hw in ((36.0, 52.5, 20.0),):
+            for t in (-hw, hw): _box(B, F, min(sg * x0, sg * x1), max(sg * x0, sg * x1), t - 0.3, t + 0.3, 0.8, 0.86, W, 0.08, 'pitch')
+            _box(B, F, sg * x0 - 0.3, sg * x0 + 0.3, -hw, hw, 0.8, 0.86, W, 0.08, 'pitch')
+        for t in (-3.7, 3.7): _box(B, F, sg * 52.8 - 0.2, sg * 52.8 + 0.2, t - 0.2, t + 0.2, 0.8, 3.3, W, 0.1, 'pitch')
+        _box(B, F, sg * 52.8 - 0.2, sg * 52.8 + 0.2, -3.7, 3.7, 3.1, 3.4, W, 0.12, 'pitch')
+    # pista: tre fasce inclinate (piu' alta all'esterno), terracotta spenta
+    for k, (a, c) in enumerate(((72.0, '#a89488'), (74.7, '#b19d90'), (77.3, '#a89488'))):
+        B.sectors(F, a + 2.7, a - 19.3, a, a - 22.0, 0.5, 1.0 + 0.7 * k, c, A_STONE, 0.15, 'track', 64)
+    # tribune a gradoni: 8 file; alle testate piu' basse (5 file)
+    side = lambda tm: abs(math.sin(tm)) > 0.55
+    for k in range(8):
+        a, b = 80.0 + 2.5 * k, 58.0 + 2.75 * k
+        B.sectors(F, a + 2.5, b + 2.75, a, b, 0.5, 3.0 + 2.0 * k, C1 if k % 2 == 0 else C2, A_STONE, 0.2 + 0.04 * k, 'stands', 64,
+                  keep=None if k < 5 else side)
+    # muro perimetrale liscio con lesene, nessuna finestra
+    B.sectors(F, 101.5, 81.5, 100.0, 80.0, 0.5, 18.0, CW, A_STONE, 0.6, 'wall', 64, keep=side)
+    B.sectors(F, 101.5, 81.5, 100.0, 80.0, 0.5, 12.0, CW, A_STONE, 0.6, 'wall', 64, keep=lambda tm: not side(tm))
+    for i in range(48):
+        a = 2 * math.pi * (i + 0.5) / 48
+        x_, y_ = F.at(102.0 * math.cos(a), 82.0 * math.sin(a))
+        B.cyl(x_, y_, 0.9, 0.5, 19.0 if side(a) else 13.0, C1, A_STONE, 0.65, 'wall', 6)
+    # volte sottili a sbalzo, senza pilastri, sui due lati lunghi
+    for i in range(12):
+        s0 = -66.0 + 11.0 * i; m = s0 + 5.5
+        tout = 80.0 * math.sqrt(1 - (m / 101.5) ** 2) + 1.5
+        for sg in (-1, 1):
+            t0, t1 = sorted((sg * (tout - 21.0), sg * tout))
+            B.gable(F, s0 + 0.2, s0 + 10.8, t0, t1, 21.0, 2.8, '#bab7ae', '#c3c0b7', 0.85, 'roof', along='v')
+    # gradinate aggiunte sull'ex velodromo (dopo il 1986)
+    for k in range(6):
+        a, b = 62.0 + 3.0 * k, 40.0 + 3.0 * k
+        B.sectors(F, a + 3.0, b + 3.0, a, b, 0.5, 1.2 + 0.55 * k, C2 if k % 2 == 0 else C1, A_STONE, 0.3, 'ends', 64)
+    return B
+
+
+@preset('bdx_docks')
+def bdx_docks(ctx):
+    """Bacini a flot: banchine in pietra sulla riva vera (params.quays = segmenti dal poligono OSM, metri), ponte girevole del
+    Pertuis (1912) e porte delle chiuse sul fiume. Fonte date: fr.wikipedia, Bassins a flot de Bordeaux."""
+    B = Builder(ctx)
+    from shapely.geometry import Polygon
+    for r in ctx.g('apron', []):   # piazzali delle banchine (48 m dalla riva vera)
+        B.prism(Polygon(r), 0.0, 0.45, '#9f988a', A_STONE, 0.1, 'apron', simp=0)
+    for (ax, ay), (bx, by) in ctx.g('quays', []):
+        B.beam([ax, ay, 0.9], [bx, by, 0.9], 5.0, 1.8, '#b9b2a3', A_STONE, 0.3, 'quays')
+    for (ax, ay), (bx, by) in ctx.g('gates', []):   # porte di chiusa: due battenti a V
+        mx, my = (ax + bx) / 2, (ay + by) / 2; dx, dy = bx - ax, by - ay; n = math.hypot(dx, dy) or 1.0
+        px, py = mx - dy / n * 3.5, my + dx / n * 3.5
+        for p0 in ((ax, ay), (bx, by)): B.beam([p0[0], p0[1], 1.6], [px, py, 1.6], 1.6, 3.0, '#4d463c', A_STONE, 0.6, 'gates')
+    for (ax, ay), (bx, by) in ctx.g('bridge', []):
+        B.beam([ax, ay, 2.6], [bx, by, 2.6], 9.0, 1.0, '#6b6f72', A_STONE, 0.8, 'bridge')
+        B.cyl((ax + bx) / 2, (ay + by) / 2, 4.0, 0.0, 2.2, '#b9b2a3', A_STONE, 0.7, 'bridge', 12)
+    return B

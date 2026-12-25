@@ -423,6 +423,12 @@ if LM:   # monumenti modellati: gli edifici (veri e storici) dentro le loro impr
         for b_ in blds:
             if _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))): b_['d'] = min(b_.get('d', 99999), c_['y'])
         blds = [b_ for b_ in blds if b_.get('d', 99999) > b_['y']]
+    for x_, y_, a_, b_, yr_ in CITY.get('bld_clear', []):   # opt-in (Bordeaux, stadio): via dall'anno yr gli edifici che TOCCANO l'ellisse (x, y, a, b); il clear normale guarda solo il baricentro
+        from shapely import affinity as _af
+        el_ = _prep(_af.scale(Point(x_, y_).buffer(1.0, 64), a_, b_, origin=(x_, y_)))
+        for b__ in blds:
+            if el_.intersects(Polygon(b__['r'])): b__['d'] = min(b__.get('d', 99999), yr_)
+        blds = [b__ for b__ in blds if b__.get('d', 99999) > b__['y']]
     log('monumenti:', len(LM['parts']), 'parti; tolti', _n0 - len(blds), 'edifici nelle impronte')
 if '--crop' in a:   # prove locali con poca memoria: solo gli edifici dentro un rettangolo (metri)
     cx0, cy0, cx1, cy1 = map(float, opt('--crop', 4)); blds = [b_ for b_ in blds if cx0 < b_['r'][0][0] < cx1 and cy0 < b_['r'][0][1] < cy1]
@@ -1188,7 +1194,14 @@ if parks:
     rv = TN.new('FunctionNodeRandomValue'); rv.data_type = 'FLOAT'
     fl = [x for x in rv.inputs if x.type == 'VALUE' and x.name in ('Min', 'Max')]; fl[0].default_value = CITY.get('tree_scale', [3.5, 6.5])[0]; fl[1].default_value = CITY.get('tree_scale', [3.5, 6.5])[1]
     rvo = [x for x in rv.outputs if x.type == 'VALUE'][0]
-    ip = TN.new('GeometryNodeInstanceOnPoints'); TL(dp.outputs['Points'], ip.inputs['Points']); TL(oi.outputs['Geometry'], ip.inputs['Instance']); TL(rvo, ip.inputs['Scale'])
+    pts_ = dp.outputs['Points']
+    for x_, y_, r_ in CITY.get('tree_clear', []):   # opt-in (Bordeaux, stadio): niente alberi entro r m da (x, y); assente = invariato
+        ps_ = TN.new('GeometryNodeInputPosition'); ds_ = TN.new('ShaderNodeVectorMath'); ds_.operation = 'DISTANCE'
+        mz_ = TN.new('ShaderNodeVectorMath'); mz_.operation = 'MULTIPLY'; mz_.inputs[1].default_value = (1, 1, 0); TL(ps_.outputs[0], mz_.inputs[0])
+        TL(mz_.outputs[0], ds_.inputs[0]); ds_.inputs[1].default_value = (x_, y_, 0)
+        lt_ = TN.new('ShaderNodeMath'); lt_.operation = 'LESS_THAN'; lt_.inputs[1].default_value = r_; TL(ds_.outputs['Value'], lt_.inputs[0])
+        dg_ = TN.new('GeometryNodeDeleteGeometry'); TL(pts_, dg_.inputs['Geometry']); TL(lt_.outputs[0], dg_.inputs['Selection']); pts_ = dg_.outputs['Geometry']
+    ip = TN.new('GeometryNodeInstanceOnPoints'); TL(pts_, ip.inputs['Points']); TL(oi.outputs['Geometry'], ip.inputs['Instance']); TL(rvo, ip.inputs['Scale'])
     tr_ = TN.new('GeometryNodeTranslateInstances'); tr_.inputs['Translation'].default_value = (0, 0, CITY.get('tree_lift', 4)); TL(ip.outputs[0], tr_.inputs['Instances'])
     jg = TN.new('GeometryNodeJoinGeometry'); TL(tr_.outputs[0], jg.inputs[0]); TL(i_.outputs[0], jg.inputs[0])
     rz_ = TN.new('GeometryNodeRealizeInstances'); TL(jg.outputs[0], rz_.inputs[0]); TL(rz_.outputs[0], o_.inputs[0])
