@@ -2,62 +2,62 @@
  "didascalie": [],
  "soste": [
   {
-   "t_in": 34.2,
-   "t_out": 39.7,
+   "t_in": 34.18,
+   "t_out": 39.68,
    "title": "The Roman theater",
    "sub": "AD 50"
   },
   {
-   "t_in": 172.44,
-   "t_out": 177.94,
+   "t_in": 174.39,
+   "t_out": 179.89,
    "title": "The Baptistery of Saint John",
    "sub": "1128"
   },
   {
-   "t_in": 272.6,
-   "t_out": 278.6,
+   "t_in": 276.43,
+   "t_out": 282.43,
    "title": "Ponte Vecchio, rebuilt",
    "sub": "1345"
   },
   {
-   "t_in": 285.11,
-   "t_out": 291.11,
+   "t_in": 288.93,
+   "t_out": 294.93,
    "title": "Giotto's bell tower is finished",
    "sub": "1359"
   },
   {
-   "t_in": 321.92,
-   "t_out": 327.92,
+   "t_in": 325.7,
+   "t_out": 331.7,
    "title": "Brunelleschi's dome",
    "sub": "1436"
   },
   {
-   "t_in": 345.17,
-   "t_out": 350.67,
+   "t_in": 348.93,
+   "t_out": 354.43,
    "title": "A new facade for Santa Maria Novella",
    "sub": "1470"
   },
   {
-   "t_in": 416.79,
-   "t_out": 422.79,
+   "t_in": 416.99,
+   "t_out": 422.99,
    "title": "Palazzo Pitti grows",
    "sub": "1570"
   },
   {
-   "t_in": 430.23,
-   "t_out": 436.23,
+   "t_in": 430.44,
+   "t_out": 436.44,
    "title": "The Uffizi",
    "sub": "1581"
   },
   {
-   "t_in": 541.6,
-   "t_out": 547.1,
+   "t_in": 541.68,
+   "t_out": 547.18,
    "title": "The Great Synagogue",
    "sub": "1882"
   },
   {
-   "t_in": 588.38,
-   "t_out": 594.38,
+   "t_in": 588.41,
+   "t_out": 594.41,
    "title": "The Arno in the streets",
    "sub": "1966"
   }
@@ -76,8 +76,8 @@
    "sober": false
   },
   {
-   "t_in": 13.83,
-   "t_out": 17.33,
+   "t_in": 13.82,
+   "t_out": 17.32,
    "date": "30 BC",
    "title": "The flowering town",
    "lines": [
@@ -87,8 +87,8 @@
    "sober": false
   },
   {
-   "t_in": 26.83,
-   "t_out": 32.33,
+   "t_in": 26.82,
+   "t_out": 32.32,
    "date": "AD 50",
    "title": "A theater under the palace",
    "lines": [
@@ -97,8 +97,8 @@
    "sober": false
   },
   {
-   "t_in": 49.2,
-   "t_out": 54.7,
+   "t_in": 49.18,
+   "t_out": 54.68,
    "date": "AD 123",
    "title": "The first bridge",
    "lines": [
@@ -108,8 +108,8 @@
    "sober": false
   },
   {
-   "t_in": 64.2,
-   "t_out": 69.7,
+   "t_in": 64.18,
+   "t_out": 69.68,
    "date": "AD 250",
    "title": "The saint who carried his head",
    "lines": [
@@ -119,8 +119,8 @@
    "sober": false
   },
   {
-   "t_in": 79.2,
-   "t_out": 84.7,
+   "t_in": 79.18,
+   "t_out": 84.68,
    "date": "AD 393",
    "title": "A church for a saint's visit",
    "lines": [
@@ -129,8 +129,8 @@
    "sober": false
   },
   {
-   "t_in": 94.2,
-   "t_out": 97.7,
+   "t_in": 94.18,
+   "t_out": 97.68,
    "date": "AD 550",
    "title": "A shrunken town",
    "lines": [
@@ -139,8 +139,8 @@
    "sober": false
   },
   {
-   "t_in": 107.2,
-   "t_out": 110.7,
+   "t_in": 107.18,
+   "t_out": 110.68,
    "date": "AD 786",
    "title": "Charlemagne in town",
    "lines": [
@@ -149,8 +149,8 @@
    "sober": false
   },
   {
-   "t_in": 120.2,
-   "t_out": 123.7,
+   "t_in": 120.18,
+   "t_out": 125.68,
    "date": "AD 854",
    "title": "Florence takes over Fiesole",
    "lines": [
@@ -160,8 +160,8 @@
    "sober": false
   },
   {
-   "t_in": 133.2,
-   "t_out": 138.7,
+   "t_in": 135.18,
+   "t_out": 140.68,
    "date": "1013",
    "title": "Green and white on the hill",
    "lines": [
@@ -170,8 +170,8 @@
    "sober": false
   },
   {
-   "t_in": 148.2,
-   "t_out": 151.7,
+   "t_in": 150.18,
+   "t_out": 153.68,
    "date": "1078",
    "title": "New walls for the Baptistery",
    "lines": [
@@ -181,8 +181,8 @@
    "sober": false
   },
   {
-   "t_in": 155.26,
-   "t_out": 160.76,
+   "t_in": 157.23,
+   "t_out": 162.73,
    "date": "1097",
    "title": "Three flints from Jerusalem",
    "lines": [
@@ -192,8 +192,8 @@
    "sober": false
   },
   {
-   "t_in": 164.51,
-   "t_out": 170.01,
+   "t_in": 166.46,
+   "t_out": 171.96,
    "date": "1117",
    "title": "The Arno takes the bridge",
    "lines": [
@@ -202,8 +202,8 @@
    "sober": false
   },
   {
-   "t_in": 186.26,
-   "t_out": 189.76,
+   "t_in": 188.18,
+   "t_out": 191.68,
    "date": "1175",
    "title": "The city turns and doubles",
    "lines": [
@@ -212,8 +212,8 @@
    "sober": false
   },
   {
-   "t_in": 197.44,
-   "t_out": 202.94,
+   "t_in": 199.34,
+   "t_out": 204.84,
    "date": "1216",
    "title": "\"What is done is done\"",
    "lines": [
@@ -223,8 +223,8 @@
    "sober": false
   },
   {
-   "t_in": 209.3,
-   "t_out": 212.8,
+   "t_in": 211.19,
+   "t_out": 216.69,
    "date": "1250",
    "title": "Cut down the towers",
    "lines": [
@@ -234,8 +234,8 @@
    "sober": false
   },
   {
-   "t_in": 213.18,
-   "t_out": 216.68,
+   "t_in": 217.06,
+   "t_out": 220.56,
    "date": "1252",
    "title": "A lily in gold",
    "lines": [
@@ -245,8 +245,8 @@
    "sober": false
   },
   {
-   "t_in": 221.74,
-   "t_out": 227.24,
+   "t_in": 225.6,
+   "t_out": 231.1,
    "date": "1279",
    "title": "The friars build big",
    "lines": [
@@ -255,8 +255,8 @@
    "sober": false
   },
   {
-   "t_in": 228.17,
-   "t_out": 232.17,
+   "t_in": 232.04,
+   "t_out": 236.04,
    "date": "1284",
    "title": "A wall for a giant city",
    "lines": [
@@ -266,8 +266,8 @@
    "sober": false
   },
   {
-   "t_in": 234.42,
-   "t_out": 239.92,
+   "t_in": 238.28,
+   "t_out": 243.78,
    "date": "1296",
    "title": "A cathedral with no plan for its roof",
    "lines": [
@@ -276,8 +276,8 @@
    "sober": false
   },
   {
-   "t_in": 240.48,
-   "t_out": 245.98,
+   "t_in": 244.34,
+   "t_out": 249.84,
    "date": "1299",
    "title": "A palace for the priors",
    "lines": [
@@ -286,8 +286,8 @@
    "sober": false
   },
   {
-   "t_in": 246.54,
-   "t_out": 252.04,
+   "t_in": 250.4,
+   "t_out": 255.9,
    "date": "1302",
    "title": "Dante is thrown out",
    "lines": [
@@ -296,8 +296,8 @@
    "sober": false
   },
   {
-   "t_in": 252.51,
-   "t_out": 256.01,
+   "t_in": 256.36,
+   "t_out": 259.86,
    "date": "1304",
    "title": "A priest with a torch",
    "lines": [
@@ -306,8 +306,8 @@
    "sober": false
   },
   {
-   "t_in": 261.51,
-   "t_out": 265.01,
+   "t_in": 265.35,
+   "t_out": 268.85,
    "date": "1333",
    "title": "The first great flood",
    "lines": [
@@ -316,8 +316,8 @@
    "sober": false
   },
   {
-   "t_in": 266.72,
-   "t_out": 272.22,
+   "t_in": 270.55,
+   "t_out": 276.05,
    "date": "1343",
    "title": "The duke who had to run",
    "lines": [
@@ -327,8 +327,8 @@
    "sober": false
   },
   {
-   "t_in": 279.05,
-   "t_out": 283.05,
+   "t_in": 282.88,
+   "t_out": 286.88,
    "date": "1348",
    "title": "The Black Death",
    "lines": [
@@ -338,8 +338,8 @@
    "sober": false
   },
   {
-   "t_in": 294.55,
-   "t_out": 300.05,
+   "t_in": 298.37,
+   "t_out": 303.87,
    "date": "1378",
    "title": "The wool workers take power",
    "lines": [
@@ -349,8 +349,8 @@
    "sober": false
   },
   {
-   "t_in": 307.92,
-   "t_out": 313.42,
+   "t_in": 311.71,
+   "t_out": 317.21,
    "date": "1420",
    "title": "A dome with no scaffold from the ground",
    "lines": [
@@ -360,8 +360,8 @@
    "sober": false
   },
   {
-   "t_in": 316.04,
-   "t_out": 321.54,
+   "t_in": 319.82,
+   "t_out": 325.32,
    "date": "1434",
    "title": "The Medici take over",
    "lines": [
@@ -370,19 +370,19 @@
    "sober": false
   },
   {
-   "t_in": 331.17,
-   "t_out": 336.67,
+   "t_in": 334.94,
+   "t_out": 340.44,
    "date": "1454",
    "title": "America's name is born here",
    "lines": [
-    "Amerigo Vespucci is born in Florence.",
+    "Amerigo Vespucci is born near Ognissanti, his family's church.",
     "A continent will carry his first name."
    ],
    "sober": false
   },
   {
-   "t_in": 337.42,
-   "t_out": 342.92,
+   "t_in": 341.19,
+   "t_out": 346.69,
    "date": "1458",
    "title": "A banker's giant house",
    "lines": [
@@ -392,8 +392,8 @@
    "sober": false
   },
   {
-   "t_in": 352.06,
-   "t_out": 357.56,
+   "t_in": 355.81,
+   "t_out": 361.31,
    "date": "1478",
    "title": "Murder at High Mass",
    "lines": [
@@ -402,8 +402,8 @@
    "sober": false
   },
   {
-   "t_in": 361.12,
-   "t_out": 366.62,
+   "t_in": 364.86,
+   "t_out": 370.36,
    "date": "1497",
    "title": "The bonfire of the vanities",
    "lines": [
@@ -413,8 +413,8 @@
    "sober": false
   },
   {
-   "t_in": 367.93,
-   "t_out": 373.43,
+   "t_in": 371.67,
+   "t_out": 377.17,
    "date": "1504",
    "title": "A giant in the square",
    "lines": [
@@ -423,8 +423,8 @@
    "sober": false
   },
   {
-   "t_in": 378.31,
-   "t_out": 383.81,
+   "t_in": 382.04,
+   "t_out": 387.54,
    "date": "1530",
    "title": "A football match under siege",
    "lines": [
@@ -434,8 +434,8 @@
    "sober": false
   },
   {
-   "t_in": 384.54,
-   "t_out": 390.04,
+   "t_in": 388.27,
+   "t_out": 393.77,
    "date": "1534",
    "title": "A fortress pointed inward",
    "lines": [
@@ -444,8 +444,8 @@
    "sober": false
   },
   {
-   "t_in": 393.04,
-   "t_out": 398.54,
+   "t_in": 396.76,
+   "t_out": 402.26,
    "date": "1550",
    "title": "The stone of shame",
    "lines": [
@@ -455,8 +455,8 @@
    "sober": false
   },
   {
-   "t_in": 399.85,
-   "t_out": 405.35,
+   "t_in": 403.57,
+   "t_out": 409.07,
    "date": "1557",
    "title": "The bridge falls again",
    "lines": [
@@ -465,19 +465,8 @@
    "sober": false
   },
   {
-   "t_in": 405.73,
-   "t_out": 409.23,
-   "date": "1559",
-   "title": "Wine through a tiny window",
-   "lines": [
-    "Cosimo lets landowners sell wine straight from their palaces.",
-    "The little windows are still there."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 410.35,
-   "t_out": 415.85,
+   "t_in": 410.56,
+   "t_out": 416.06,
    "date": "1565",
    "title": "Butchers out, goldsmiths in",
    "lines": [
@@ -487,8 +476,8 @@
    "sober": false
   },
   {
-   "t_in": 422.86,
-   "t_out": 428.36,
+   "t_in": 423.07,
+   "t_out": 428.57,
    "date": "1571",
    "title": "The ghetto",
    "lines": [
@@ -497,8 +486,8 @@
    "sober": false
   },
   {
-   "t_in": 436.27,
-   "t_out": 441.77,
+   "t_in": 436.48,
+   "t_out": 441.98,
    "date": "1581",
    "title": "Offices that became a museum",
    "lines": [
@@ -507,8 +496,8 @@
    "sober": false
   },
   {
-   "t_in": 445.33,
-   "t_out": 450.83,
+   "t_in": 445.52,
+   "t_out": 451.02,
    "date": "1600",
    "title": "The oldest opera we still have",
    "lines": [
@@ -517,8 +506,8 @@
    "sober": false
   },
   {
-   "t_in": 457.2,
-   "t_out": 462.7,
+   "t_in": 457.37,
+   "t_out": 462.87,
    "date": "1634",
    "title": "The lucky boar",
    "lines": [
@@ -528,8 +517,8 @@
    "sober": false
   },
   {
-   "t_in": 464.2,
-   "t_out": 469.7,
+   "t_in": 464.37,
+   "t_out": 469.87,
    "date": "1642",
    "title": "Galileo dies under house arrest",
    "lines": [
@@ -538,8 +527,8 @@
    "sober": false
   },
   {
-   "t_in": 471.2,
-   "t_out": 476.7,
+   "t_in": 471.36,
+   "t_out": 476.86,
    "date": "1650",
    "title": "Lanterns on sticks",
    "lines": [
@@ -549,8 +538,8 @@
    "sober": false
   },
   {
-   "t_in": 486.06,
-   "t_out": 491.56,
+   "t_in": 486.2,
+   "t_out": 491.7,
    "date": "1700",
    "title": "The piano is invented",
    "lines": [
@@ -559,8 +548,8 @@
    "sober": false
   },
   {
-   "t_in": 498.49,
-   "t_out": 503.99,
+   "t_in": 498.61,
+   "t_out": 504.11,
    "date": "1737",
    "title": "The last Medici",
    "lines": [
@@ -569,8 +558,8 @@
    "sober": false
   },
   {
-   "t_in": 513.49,
-   "t_out": 518.99,
+   "t_in": 513.61,
+   "t_out": 519.11,
    "date": "1820",
    "title": "A girl named after the city",
    "lines": [
@@ -579,8 +568,8 @@
    "sober": false
   },
   {
-   "t_in": 524.61,
-   "t_out": 528.11,
+   "t_in": 524.71,
+   "t_out": 528.21,
    "date": "1850",
    "title": "A steak with an English name",
    "lines": [
@@ -590,8 +579,8 @@
    "sober": false
   },
   {
-   "t_in": 530.92,
-   "t_out": 534.92,
+   "t_in": 531.01,
+   "t_out": 535.01,
    "date": "1865",
    "title": "Capital of Italy",
    "lines": [
@@ -601,8 +590,8 @@
    "sober": false
   },
   {
-   "t_in": 537.73,
-   "t_out": 541.23,
+   "t_in": 537.81,
+   "t_out": 541.31,
    "date": "1880",
    "title": "A wooden boy",
    "lines": [
@@ -611,8 +600,8 @@
    "sober": false
   },
   {
-   "t_in": 548.11,
-   "t_out": 553.61,
+   "t_in": 548.19,
+   "t_out": 553.69,
    "date": "1888",
    "title": "The old market is torn down",
    "lines": [
@@ -622,8 +611,8 @@
    "sober": false
   },
   {
-   "t_in": 554.18,
-   "t_out": 557.68,
+   "t_in": 554.25,
+   "t_out": 557.75,
    "date": "1891",
    "title": "The book every Italian kitchen knows",
    "lines": [
@@ -632,8 +621,8 @@
    "sober": false
   },
   {
-   "t_in": 562.92,
-   "t_out": 568.42,
+   "t_in": 562.98,
+   "t_out": 568.48,
    "date": "1919",
    "title": "One part gin",
    "lines": [
@@ -642,8 +631,8 @@
    "sober": false
   },
   {
-   "t_in": 573.21,
-   "t_out": 578.71,
+   "t_in": 573.26,
+   "t_out": 578.76,
    "date": "1944",
    "title": "The night of the mines",
    "lines": [
@@ -653,8 +642,8 @@
    "sober": false
   },
   {
-   "t_in": 580.85,
-   "t_out": 586.35,
+   "t_in": 580.89,
+   "t_out": 586.39,
    "date": "1956",
    "title": "Champions",
    "lines": [
@@ -663,8 +652,8 @@
    "sober": false
   },
   {
-   "t_in": 594.42,
-   "t_out": 599.92,
+   "t_in": 594.45,
+   "t_out": 599.95,
    "date": "1966",
    "title": "November 4",
    "lines": [
@@ -673,8 +662,8 @@
    "sober": false
   },
   {
-   "t_in": 599.93,
-   "t_out": 605.43,
+   "t_in": 599.96,
+   "t_out": 605.46,
    "date": "1966",
    "title": "The mud angels",
    "lines": [
@@ -683,8 +672,8 @@
    "sober": false
   },
   {
-   "t_in": 610.32,
-   "t_out": 615.82,
+   "t_in": 610.34,
+   "t_out": 615.84,
    "date": "1993",
    "title": "A bomb by the Uffizi",
    "lines": [
@@ -706,50 +695,50 @@
  ],
  "chapters": [
   {
-   "t_in": 11.03,
-   "t_out": 13.83,
+   "t_in": 11.02,
+   "t_out": 13.82,
    "num": "I",
    "title": "Rome on the Arno"
   },
   {
-   "t_in": 145.4,
-   "t_out": 148.2,
+   "t_in": 147.38,
+   "t_out": 150.18,
    "num": "II",
    "title": "The city of towers"
   },
   {
-   "t_in": 211.98,
-   "t_out": 213.18,
+   "t_in": 215.86,
+   "t_out": 217.06,
    "num": "III",
    "title": "The republic of the florin"
   },
   {
-   "t_in": 245.34,
-   "t_out": 246.54,
+   "t_in": 249.2,
+   "t_out": 250.4,
    "num": "IV",
    "title": "Dante's city"
   },
   {
-   "t_in": 313.42,
-   "t_out": 316.04,
+   "t_in": 317.21,
+   "t_out": 319.82,
    "num": "V",
    "title": "The Medici"
   },
   {
-   "t_in": 398.54,
-   "t_out": 399.85,
+   "t_in": 402.26,
+   "t_out": 403.57,
    "num": "VI",
    "title": "The grand dukes"
   },
   {
-   "t_in": 528.12,
-   "t_out": 530.92,
+   "t_in": 528.21,
+   "t_out": 531.01,
    "num": "VII",
    "title": "Capital and modern city"
   },
   {
-   "t_in": 570.41,
-   "t_out": 573.21,
+   "t_in": 570.46,
+   "t_out": 573.26,
    "num": "VIII",
    "title": "War, mud and today"
   }

@@ -677,7 +677,6 @@
    "water": "#31504e",
    "water2": "#3f625e",
    "water_rough": 0.24,
-   "water_spec": 0.2,
    "wave_strength": 0.25,
    "tree": "#46553d",
    "forest_base": "#69775c",
@@ -740,7 +739,10 @@
     1.0
    ],
    "park_lawn": "#66804a",
-   "water_glint": 0.5
+   "water_glint": 0.6,
+   "glint_free": true,
+   "sky_in_reflections": true,
+   "water_ior": 1.08
   },
   "city_overrides": {
    "field_colors": [
@@ -758,6 +760,14 @@
    ],
    "sun_el": 32,
    "exposure": -3.35,
+   "grade": {
+    "gain": [
+     0.793,
+     0.951,
+     1.516
+    ],
+    "gamma": 1.046
+   },
    "exposure_years": [
     [
      1200,
@@ -3191,28 +3201,22 @@
   },
   {
    "name": "Loggia del Mercato Nuovo",
-   "kind": "hall_market",
+   "kind": "firenze_loggia",
    "at": [
     43.76999,
     11.25429
    ],
    "footprint": "none",
    "params": {
-    "l": 28,
-    "w": 20,
-    "h": 12,
-    "roof_c": "#a87460",
-    "dome_c": "#a87460",
-    "glass_c": "#a87460",
-    "domes": false,
-    "dome_k": 0.04,
-    "n_vaults": 1,
-    "c": "#d8c9a6"
+    "ang": -12,
+    "l": 34,
+    "w": 25,
+    "h": 12
    },
    "phases": [
     {
      "y": 1547,
-     "y1": 1551
+     "y1": 1549.8
     }
    ],
    "label": true,
@@ -4254,6 +4258,209 @@
     1418,
     1421
    ]
+  },
+  {
+   "name": "David",
+   "kind": "firenze_david",
+   "at": [
+    43.76948,
+    11.25565
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -12,
+    "k": 3.0
+   },
+   "phases": [
+    {
+     "y": 1503.9,
+     "y1": 1504
+    }
+   ],
+   "label": false,
+   "src": [
+    "S19"
+   ],
+   "conf": "medium",
+   "note": "Copy stands where the original did; drawn about 3x for legibility."
+  },
+  {
+   "name": "Fiesole",
+   "kind": "borgo_collina",
+   "at": [
+    43.8068,
+    11.2933
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -15
+   },
+   "phases": [
+    {
+     "y": 0,
+     "y1": 200
+    }
+   ],
+   "label": true,
+   "src": [
+    "S2"
+   ],
+   "conf": "medium",
+   "note": "Stylized hill town: houses, theatre area, cathedral and bell tower [layout not verified]."
+  },
+  {
+   "name": "Tower houses",
+   "kind": "case_torri",
+   "at": [
+    43.7709,
+    11.2546
+   ],
+   "footprint": "none",
+   "params": {
+    "n": 24,
+    "r": 190,
+    "z0": 0,
+    "z1": 30
+   },
+   "phases": [
+    {
+     "y": 1150,
+     "y1": 1200
+    }
+   ],
+   "label": false,
+   "src": [
+    "S60",
+    "S2"
+   ],
+   "conf": "medium",
+   "note": "Generic tower houses, positions invented.",
+   "demolished": [
+    1330,
+    1380
+   ],
+   "clear": false
+  },
+  {
+   "name": "Tower tops",
+   "kind": "case_torri",
+   "at": [
+    43.7709,
+    11.2546
+   ],
+   "footprint": "none",
+   "params": {
+    "n": 24,
+    "r": 190,
+    "z0": 30,
+    "z1": 65
+   },
+   "phases": [
+    {
+     "y": 1170,
+     "y1": 1210
+    }
+   ],
+   "label": false,
+   "src": [
+    "S60",
+    "S2"
+   ],
+   "conf": "medium",
+   "note": "Parts above about 30 m, taken down in 1250.",
+   "demolished": [
+    1250.1,
+    1250.6
+   ]
+  },
+  {
+   "name": "Ognissanti",
+   "kind": "church",
+   "at": [
+    43.77263,
+    11.2458
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 80,
+    "l": 55,
+    "w": 22,
+    "facade_towers": 1,
+    "tower_h": 36
+   },
+   "phases": [
+    {
+     "y": 1251,
+     "y1": 1256
+    }
+   ],
+   "label": true,
+   "src": [
+    "S55"
+   ],
+   "conf": "medium",
+   "note": "Vespucci family church; shape stylized."
+  },
+  {
+   "name": "Ghetto",
+   "kind": "ghetto_recinto",
+   "at": [
+    43.77252,
+    11.2534
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -12,
+    "l": 105,
+    "w": 80
+   },
+   "phases": [
+    {
+     "y": 1569.5,
+     "y1": 1570.8
+    }
+   ],
+   "label": false,
+   "src": [
+    "S56"
+   ],
+   "conf": "medium",
+   "note": "Walled quarter by the old market; outline and houses stylized.",
+   "demolished": [
+    1886,
+    1888
+   ],
+   "clear": true
+  },
+  {
+   "name": "Rificolona lanterns",
+   "kind": "lanterne",
+   "at": [
+    43.77645,
+    11.26085
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -35,
+    "l": 80,
+    "w": 55
+   },
+   "phases": [
+    {
+     "y": 1645,
+     "y1": 1648
+    }
+   ],
+   "label": false,
+   "src": [
+    "S41"
+   ],
+   "conf": "medium",
+   "note": "Paper lanterns in Piazza Santissima Annunziata, exaggerated scale.",
+   "demolished": [
+    1690,
+    1692
+   ]
   }
  ],
  "regia": {
@@ -4496,7 +4703,8 @@
     "A theater under the palace",
     "The Roman theater (AD 50)",
     "Green and white on the hill",
-    "Ask a Florentine"
+    "Ask a Florentine",
+    "Florence takes over Fiesole"
    ],
    "card_built": true
   },
@@ -4656,14 +4864,17 @@
      "The two counties are merged, and the count moves to Florence,",
      "not to the old hill town above it."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S2"
     ],
     "conf": "medium",
     "kind": "tradition",
-    "target": "area:[43.7715,11.2548,500]",
-    "shot": "medium"
+    "target": "Fiesole",
+    "shot": "medium",
+    "orbit_d": 700,
+    "orbit_el": 24,
+    "orbit_az": 40
    },
    {
     "y": 1013,
@@ -4769,15 +4980,20 @@
      "The new popular government caps private towers at about 30 meters.",
      "A skyline of family fortresses is lowered."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S60",
      "S2"
     ],
     "conf": "medium",
     "kind": "people",
-    "target": "area:[43.7715,11.2548,500]",
-    "shot": "medium"
+    "target": "Tower tops",
+    "shot": "medium",
+    "orbit_d": 620,
+    "orbit_el": 22,
+    "orbit_az": 150,
+    "lm_y0": 1249.9,
+    "lm_y1": 1250.8
    },
    {
     "y": 1252,
@@ -4994,7 +5210,7 @@
     "y": 1454,
     "title": "America's name is born here",
     "lines": [
-     "Amerigo Vespucci is born in Florence.",
+     "Amerigo Vespucci is born near Ognissanti, his family's church.",
      "A continent will carry his first name."
     ],
     "hold_s": 5.5,
@@ -5003,9 +5219,11 @@
     ],
     "conf": "medium",
     "kind": "people",
-    "target": "area:[43.7722,11.2466,120]",
+    "target": "Ognissanti",
     "shot": "medium",
-    "orbit_d": 500
+    "orbit_d": 280,
+    "orbit_el": 26,
+    "orbit_az": 170
    },
    {
     "y": 1458,
@@ -5062,14 +5280,17 @@
     "lines": [
      "Michelangelo's David is unveiled. In 1527 a riot breaks his arm in three."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S19"
     ],
     "conf": "medium",
     "kind": "people",
-    "target": "Palazzo Vecchio",
-    "shot": "medium"
+    "target": "David",
+    "shot": "medium",
+    "orbit_d": 120,
+    "orbit_el": 20,
+    "orbit_az": 270
    },
    {
     "y": 1530.1,
@@ -5113,7 +5334,7 @@
      "Insolvent debtors are paddled on a marble wheel in the market.",
      "Bare-bottomed, in public."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S14"
     ],
@@ -5121,10 +5342,9 @@
     "kind": "saying",
     "target": "Loggia del Mercato Nuovo",
     "shot": "medium",
-    "lm_y0": 1551.0,
-    "lm_y1": 1551.1,
-    "orbit_d": 230,
-    "orbit_el": 62
+    "orbit_d": 150,
+    "orbit_el": 34,
+    "orbit_az": 170
    },
    {
     "y": 1557,
@@ -5142,22 +5362,6 @@
     "shot": "medium",
     "chapter": "The grand dukes",
     "orbit_d": 550
-   },
-   {
-    "y": 1559,
-    "title": "Wine through a tiny window",
-    "lines": [
-     "Cosimo lets landowners sell wine straight from their palaces.",
-     "The little windows are still there."
-    ],
-    "hold_s": 3.5,
-    "src": [
-     "S15"
-    ],
-    "conf": "medium",
-    "kind": "food",
-    "target": "area:[43.7715,11.2548,300]",
-    "shot": "medium"
    },
    {
     "y": 1565,
@@ -5187,9 +5391,11 @@
     ],
     "conf": "medium",
     "kind": "people",
-    "target": "area:[43.7715,11.2548,300]",
+    "target": "Ghetto",
     "shot": "medium",
-    "orbit_d": 550
+    "orbit_d": 260,
+    "orbit_el": 42,
+    "orbit_az": 170
    },
    {
     "y": 1581,
@@ -5228,7 +5434,7 @@
      "Tacca casts a bronze boar. Drop a coin from its mouth through the grate.",
      "Rub its nose and you will return."
     ],
-    "hold_s": 3.5,
+    "hold_s": 5.5,
     "src": [
      "S49"
     ],
@@ -5236,10 +5442,9 @@
     "kind": "tradition",
     "target": "Loggia del Mercato Nuovo",
     "shot": "medium",
-    "lm_y0": 1551.0,
-    "lm_y1": 1551.1,
-    "orbit_d": 230,
-    "orbit_el": 62
+    "orbit_d": 150,
+    "orbit_el": 34,
+    "orbit_az": 170
    },
    {
     "y": 1642,
@@ -5270,9 +5475,11 @@
     ],
     "conf": "medium",
     "kind": "tradition",
-    "target": "area:[43.7762,11.2608,150]",
+    "target": "Rificolona lanterns",
     "shot": "medium",
-    "orbit_d": 500
+    "orbit_d": 230,
+    "orbit_el": 30,
+    "orbit_az": 200
    },
    {
     "y": 1700,

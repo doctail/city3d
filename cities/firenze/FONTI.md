@@ -218,3 +218,8 @@ Generato da story.json. Fonti secondarie (Wikipedia EN/IT salvo dove indicato), 
 ## Scheda finale "Ask a Florentine" (24/12/2026)
 - Tolto "Arno non cresce se Sieve non mesce" (il proprietario, fiorentino, non lo conosce).
 - Ora: "Siamo alle porte co' sassi". S80: Accademia della Crusca, Vocabolario del fiorentino contemporaneo, voce "porta" https://www.vocabolariofiorentino.it/lemma/porta/2579 ; concordi Firenze Today https://www.firenzetoday.it/cronaca/significato-detto-porte-sassi.html e Feel Florence (Comune) https://www.feelflorence.it/en/experiences-itineraries/alle-porte-co-sassi-time-tight . Visti solo via ricerca web: le pagine non sono raggiungibili da qui. L'origine (sassi contro le porte chiuse) e' tradizione, e la scheda dice "old story".
+
+## Soggetti aggiunti per le schede (25/12/2026), forme stilizzate
+David (copia dov'era l'originale, scala circa 3x), Fiesole (case, cattedrale, cinta: pianta non verificata), case-torri (posizioni inventate, cime abbattute nel 1250),
+Ognissanti (chiesa di famiglia dei Vespucci), ghetto (recinto e case stilizzati), lanterne della Rificolona (scala esagerata), loggia aperta con ruota e Porcellino.
+Tolta la scheda sulle finestrelle del vino: non si possono mostrare alla scala della citta'.

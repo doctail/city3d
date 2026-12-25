@@ -1347,6 +1347,8 @@ if ST.get('water_glint'):   # city.look.water_glint: rugosita' minima (base e co
     if ST.get('water_coat'): _pb.inputs['Coat Roughness'].default_value = max(float(ST['water_glint']), _pb.inputs['Coat Roughness'].default_value)
 if 'water_spec' in ST:   # city.style.water_spec: riflesso speculare dell'acqua (0.5 = Blender); basso = niente striscia bianca di sole sul fiume; senza chiave nulla cambia
     nt.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = float(ST['water_spec'])
+if 'water_ior' in ST:   # opt-in (Firenze): IOR basso = niente chiazza bianca del cielo sul fiume anche di taglio
+    nt.nodes['Principled BSDF'].inputs['IOR'].default_value = float(ST['water_ior'])
 if ST.get('water2'):   # due toni d'acqua a chiazze grandi (correnti, fondali): l'acqua non e' piu' una tinta piatta
     _wn = nt.nodes.new('ShaderNodeTexNoise'); _wn.inputs['Scale'].default_value = 0.0012; _wn.inputs['Detail'].default_value = 3; nt.links.new(tc.outputs['Object'], _wn.inputs['Vector'])
     _wr = nt.nodes.new('ShaderNodeValToRGB'); nt.links.new(_wn.outputs['Fac'], _wr.inputs[0])
@@ -1886,10 +1888,15 @@ sc.render.resolution_x = RW; sc.render.resolution_y = RH
 sc.view_settings.view_transform = CITY.get('view_transform', 'AgX'); sc.view_settings.look = CITY.get('look', 'AgX - Punchy'); sc.view_settings.exposure = float(CITY.get('exposure', -0.4))
 sc.view_settings.exposure += float(ST.get('exp_' + LIGHT, 0.0))   # compensazione per passata di luce
 # saturazione: si aggiunge al montaggio (ffmpeg eq=saturation), non qui
+if CITY.get('grade'):   # opt-in (Firenze) {"gain":[r,g,b] lineari,"gamma":g}: bilanciamento nella colour management della resa; overlay invariato
+    sc.view_settings.use_curve_mapping = True; _cm = sc.view_settings.curve_mapping
+    _cm.white_level = tuple(1.0 / float(g_) for g_ in CITY['grade']['gain']); _cm.update()
+    sc.view_settings.gamma = float(CITY['grade'].get('gamma', 1.0))
 EXT = opt('--ext', 1, 'jpg')   # jpg 95: ~0,7 MB a 1080p (png ~3-8 MB: 7839 fotogrammi riempiono il disco)
 _is = sc.render.image_settings; _is.file_format = 'JPEG' if EXT == 'jpg' else 'PNG'; _is.color_mode = 'RGB'
 if EXT == 'jpg': _is.quality = 95
 else: _is.compression = 15
+if EXT == 'exr': _is.file_format = 'OPEN_EXR'; _is.color_depth = '16'   # solo prove di colore (lineare, prima della view transform)
 sc.render.filepath = os.path.join(OUT, '')
 sc.render.use_persistent_data = True
 # BVH dinamico: Cycles non 'cuoce' le trasformazioni nelle mesh, quindi spostare/scalare un oggetto grande non ricostruisce la sua geometria

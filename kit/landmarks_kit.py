@@ -1725,6 +1725,7 @@ def castle(ctx):
 
 import kit.presets_firenze   # noqa: E402,F401  (preset 'firenze_*', opt-in)
 import kit.presets_firenze_terr   # noqa: E402,F401
+import kit.presets_firenze_extra  # noqa: E402,F401
 
 # ================================================================== anni, impronte, assemblaggio
 def _phases(lm):

@@ -245,7 +245,6 @@
    "#e6e0cf",
    "#d9c393"
   ],
-  "water_spec": 0.2,
   "olive_tree": "#4f5c39",
   "olive_soil": "#949660",
   "park_wood": "#2f4527",
@@ -293,7 +292,9 @@
    1.0
   ],
   "park_lawn": "#66804a",
-  "water_glint": 0.5
+  "water_glint": 0.6,
+  "glint_free": true,
+  "water_ior": 1.08
  },
  "cover": {
   "cam": [
@@ -324,6 +325,14 @@
   16000,
   34000
  ],
+ "grade": {
+  "gain": [
+   0.793,
+   0.951,
+   1.516
+  ],
+  "gamma": 1.046
+ },
  "exposure_years": [
   [
    1200,
