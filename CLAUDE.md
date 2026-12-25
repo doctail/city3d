@@ -35,3 +35,8 @@
 - **Il lancio deve fallire in modo visibile**: lo script stampa `lanciato` solo se `pgrep` trova il processo, altrimenti `ERRORE: non partito` ed esce.
 - **Il ciclo di avanzamento si ferma da solo** se il processo `run.sh` non esiste piu' o se dopo 15 min `full.log` non ha righe `[build]`; stampa `FERMO: ...` invece di contare zero.
 - Dopo il lancio la chat chiede subito l'output di `pgrep` e `tail full.log`, non aspetta.
+
+## Short "monumento che si costruisce" (ordine del proprietario, 25/12/2026)
+- Quando il proprietario chiede lo Short "monumento che si costruisce" di un monumento, **segui senza chiedere altro** `tools/monument_short/README.md` del repo `doctail/city3d`, ramo `main` (se il repo non e' nella sessione, aggiungilo).
+- Stile approvato: 8 s, verticale, in loop. Prima `--test` e guarda il foglio; poi il video completo.
+- Questo formato si renderizza in locale (niente pod, niente crediti): e' l'eccezione alla regola "tutti i fotogrammi sul pod". Restano validi "tutti i fotogrammi" e consegna da `athens-properties/consegne/<citta>/`.
