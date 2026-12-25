@@ -1,6 +1,6 @@
 # Firenze (Timelapse Cities): GO POD (Long + 3 Short, un solo lancio). PRONTO, non lanciato: serve il GO scritto della chat.
 
-**Commit di render: `5c515d9`** (branch `claude/practical-turing-iuw3sv`, MAI `main`, nessun `git pull`). Long: 660 s, 15.840 fotogrammi 1920x1080, 24 fps, 8 campioni, `par_render.sh` con 3 processi. Short: Duomo, Palazzo Vecchio, Ponte Vecchio, 192 fotogrammi l'uno (tutti, 1080x1920 nativi, 8 campioni), dentro la stessa scena del Long (`tools/monument_short/firenze_pod.sh`, una sola costruzione), MP4 finiti. Il Long non cambia: rispetto a `49bd124` `build_render.py` ha solo il blocco opzionale `lm_ground`, che `schedule_firenze.json` non usa.
+**Commit di render: `6379dcf`** (branch `claude/practical-turing-iuw3sv`, MAI `main`, nessun `git pull`). Long: 660 s, 15.840 fotogrammi 1920x1080, 24 fps, 8 campioni, `par_render.sh` con 3 processi. Short: Duomo, Palazzo Vecchio, Ponte Vecchio, 192 fotogrammi l'uno (tutti, 1080x1920 nativi, 8 campioni), dentro la stessa scena del Long (`tools/monument_short/firenze_pod.sh`, una sola costruzione), MP4 finiti. Cambia anche il Long rispetto a `49bd124` (correzioni 25/12): ponti antichi lastricati in pietra invece che asfaltati (49-573 s), Santa Reparata sotto la nuova cattedrale (94-298 s), piazza del Duomo in terra fino al 1420 (238-312 s), esedre dal 1439 (312-335 s), piu' il recap 627-645 s. Il blocco `lm_ground` di `build_render.py` vale solo per gli Short.
 
 ## Verificato in locale (25/12, clone pulito)
 - Dati da `data_firenze_src` + `hist_firenze.py`: OK (`data_firenze.sh` serve solo a scaricare i dati grezzi, sul pod non si usa; non rilanciato).
@@ -10,10 +10,12 @@
 - `par_render.sh`: corretti 2 errori bloccanti (usciva dopo `uso: OPTIX`; nomi a 4/5 cifre che rompevano ffmpeg). Provati preparazione fino al render (qui senza GPU) e unione/video con 15.840 fotogrammi finti.
 
 ## Short: verificato e no
-- Fotogrammi veri della scena del Long guardati uno per uno (4 momenti per Short piu' i momenti di costruzione), CPU locale, 720x1280. Foglio: `short_fogli2.jpg`.
+- Fotogrammi veri della scena del Long guardati uno per uno (4 momenti per Short piu' i momenti di costruzione), CPU locale, 720x1280. Foglio: `short_fogli3.jpg`.
 - Crescita: senza `lm_ground` il tetto di Palazzo Vecchio e parti di Duomo e Uffizi restavano sospesi; ora crescono dal suolo e dopo il loro appoggio. Controllato a campione, non su tutti i 576 fotogrammi.
 - David e' piu' grande del vero (modello del Long); Nettuno e Perseo non ci sono.
 - Da clone pulito: `firenze_pod.sh --test` rc 0; scritte, mp4 e tar provati con fotogrammi finti.
+- Resta: 1296-1380 il cantiere del Duomo e' uno spiazzo in terra con i muri che salgono; Santa Reparata (ricostruzione ipotetica) quasi nascosta dentro.
+- Gate acqua monumenti e `view_gate` rifatti dopo le correzioni: PASS / OK; il resto di `kit gate` non rifatto.
 - NON verificato: video in movimento, tempo per fotogramma su GPU, OPTIX sul pod, job intero sul pod.
 
 ## Costo (NON misurato sul pod con Firenze)
@@ -32,7 +34,7 @@ Lo script si ferma con `STOP` se la GPU non e' una A40 con cuInit = 0, stampa `l
 ```
 cd /workspace/city3d; pgrep -af job_firenze; grep -aE "VERSIONE|fotogrammi|uso:|RENDER|STOP|MANCANO|ERRORE|rror" full.log | cut -c1-200; grep -ahE "GPU OPTIX|modello vero|ERRORE|Traceback" out/par_day_*.log | cut -c1-150; nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader
 ```
-Attesi: `VERSIONE: 5c515d9`, `fotogrammi 15840, ... %05d`, `uso: OPTIX`, `3 tratti, 3 alla volta, dispositivo OPTIX`, per ogni processo `modello vero` (david_marmo, david_bronzo, porcellino).
+Attesi: `VERSIONE: 6379dcf`, `fotogrammi 15840, ... %05d`, `uso: OPTIX`, `3 tratti, 3 alla volta, dispositivo OPTIX`, per ogni processo `modello vero` (david_marmo, david_bronzo, porcellino).
 Se un tratto muore per memoria: `pkill -f job_firenze; pkill -f build_render`, poi `sed -i 's/PAR:-3/PAR:-2/' /workspace/job_firenze.sh` e rilanciare la riga `nohup` (con PAR diverso i tratti cambiano: prima `rm -rf /workspace/city3d/out/par_*`).
 
 ## Avanzamento (si ferma da solo)
