@@ -3399,6 +3399,21 @@
     "kind": "people"
    },
    {
+    "y": 1126,
+    "title": "The road to Santiago",
+    "lines": [
+     "Pilgrims stop here on the long walk to Spain."
+    ],
+    "hold_s": 5,
+    "src": [
+     "MET"
+    ],
+    "conf": "medium",
+    "target": "area:[43.6084,1.442,250]",
+    "shot": "medium",
+    "kind": "tradition"
+   },
+   {
     "y": 1180,
     "title": "Shares in a watermill",
     "lines": [
@@ -3501,6 +3516,21 @@
     "target": "area:[43.6044,1.4443,250]",
     "shot": "medium",
     "kind": "tradition"
+   },
+   {
+    "y": 1337,
+    "title": "The palm tree",
+    "lines": [
+     "One column opens into a fan of 22 ribs.",
+     "Look up inside the Jacobins."
+    ],
+    "hold_s": 5,
+    "src": [
+     "JAC"
+    ],
+    "conf": "medium",
+    "target": "area:[43.60375,1.44035,180]",
+    "shot": "medium"
    },
    {
     "y": 1369,

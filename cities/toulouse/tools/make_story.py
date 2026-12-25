@@ -113,6 +113,8 @@ c(804, 'The count turns monk', 'William of Gellone leaves power and founds an ab
 c(924, 'Counts of Toulouse', 'Their lands will stretch from here toward the Rhone.', '', 'WH', CAPI, conf='low')
 c(979, 'Taillefer', 'Count William III begins one of the longest reigns in the city.', '', 'WH', CAPI, 'people', conf='low')
 c(1030, 'A wedding that pays', "Marriage to Emma of Provence enlarges the count's lands.", '', 'WH', CAPI, 'people', conf='low')
+c(1126, 'The road to Santiago', 'Pilgrims stop here on the long walk to Spain.', '', 'MET', SER, 'tradition')
+c(1337, 'The palm tree', 'One column opens into a fan of 22 ribs.', 'Look up inside the Jacobins.', 'JAC', area(43.60375, 1.44035, 180))
 C.sort(key=lambda r: r[0])
 cards = []
 for y, t, a, b, kind, s, tg, ch, conf in C:

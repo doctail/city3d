@@ -1,6 +1,6 @@
 # QA toulouse
 
-Generato da `python -m kit.qa` il 2026-12-25 10:32. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-25 11:05. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -8,8 +8,7 @@ Generato da `python -m kit.qa` il 2026-12-25 10:32. Esito complessivo: **WARN**
 | b) DATA | PASS |
 | c) Densita' storica | PASS |
 | d) Corridoi vuoti | WARN |
-| e) Costo e schedule | WARN |
-| f) Fotogrammi locali | PASS |
+| e) Costo e schedule | PASS |
 
 ## a) Story e fonti
 
@@ -79,25 +78,18 @@ Generato da `python -m kit.qa` il 2026-12-25 10:32. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (6 s)
-  - oggetti citta' 808, cambi in tutto il video 30722, max in un fotogramma 271 (~3 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
-- **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
-  - vuoto massimo 17.1 s (273-290 s); 2 oltre 15 s: 273-290, 339-354
+- **PASS** costo dei cambi (7 s)
+  - oggetti citta' 808, cambi in tutto il video 30606, max in un fotogramma 271 (~3 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
+- **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
+  - vuoto massimo 13.4 s (241-255 s)
 - **PASS** ritmo: anni/s per minuto
-  - 0:00  3.00 | 1:00  5.01 | 2:00  5.12 | 3:00  4.20 | 4:00  2.65 | 5:00  3.12 | 6:00  3.09 | 7:00  3.32 | 8:00  1.92 | 9:00  1.55 | 10:00  0.95
+  - 0:00  3.00 | 1:00  5.10 | 2:00  5.10 | 3:00  4.74 | 4:00  2.09 | 5:00  2.95 | 6:00  3.22 | 7:00  3.32 | 8:00  1.92 | 9:00  1.55 | 10:00  0.95
 - **PASS** 9 soste ben formate
 - **PASS** soste ordinate e non sovrapposte
 - **PASS** didascalie "Titolo (data)"
 - **PASS** soste e cartelli sugli anni della story (0,01)
 - **PASS** evento forte entro 45 s
-  - primo a 24.5 s
-
-## f) Fotogrammi locali
-
-- **PASS** render locale: 8 fotogrammi in 1071 s
-  - cities/toulouse/qa/render.log
-- **PASS** foglio contatti
-  - cities/toulouse/qa/contact.jpg: guardalo prima del pod (strade come nastri chiari, centro pieno)
+  - primo a 24.2 s
 
 ## Immagini
 
@@ -106,4 +98,3 @@ Generato da `python -m kit.qa` il 2026-12-25 10:32. Esito complessivo: **WARN**
 ![corridoi_1800.png](corridoi_1800.png)
 ![corridoi_1900.png](corridoi_1900.png)
 ![corridoi_1950.png](corridoi_1950.png)
-![contact.jpg](contact.jpg)
