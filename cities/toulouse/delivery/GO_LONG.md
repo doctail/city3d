@@ -1,7 +1,7 @@
 # Toulouse LONG (Timelapse Cities): GO NON ANCORA DATO
 
 Non lanciare finche' il proprietario non approva i fotogrammi 1080p e la chat non scrive GO.
-Commit di render FISSO: `ca37d12` (branch claude/eager-wozniak-uz3fpg). 660 s, 15.840 fotogrammi, tutti sul pod.
+Commit di render FISSO: `27469f5` (branch claude/eager-wozniak-uz3fpg). 660 s, 15.840 fotogrammi, tutti sul pod.
 Costo [stima da Valencia, non misurato su Tolosa]: 15.840 x 2,2-2,5 s su A40 = 9,7-11 h, circa 5-7 EUR. Sopra 3,5 s/fotogramma a regime: scrivere in chat.
 
 ## 1. Lancio (A40)
