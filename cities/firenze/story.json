@@ -2251,6 +2251,7 @@
   {
    "name": "Ponte Vecchio",
    "kind": "firenze_pontevecchio",
+   "water_ok": true,
    "at": [
     43.768017,
     11.253142
@@ -4146,6 +4147,7 @@
   {
    "name": "Ponte alle Grazie",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.766795,
@@ -4191,6 +4193,7 @@
   {
    "name": "Ponte alle Grazie (1957)",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.766795,
@@ -4231,6 +4234,7 @@
   {
    "name": "Ponte Santa Trinita",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.769437,
@@ -4272,6 +4276,7 @@
   {
    "name": "Ponte Santa Trinita (1570)",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.769437,
@@ -4329,6 +4334,7 @@
   {
    "name": "Ponte Santa Trinita (1958)",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.769437,
@@ -4385,6 +4391,7 @@
   {
    "name": "Ponte alla Carraia",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.770767,
@@ -4426,6 +4433,7 @@
   {
    "name": "Ponte alla Carraia (1951)",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.770767,
@@ -4468,6 +4476,7 @@
   {
    "name": "Ponte alla Vittoria",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.774322,
@@ -4500,6 +4509,7 @@
   {
    "name": "Ponte alla Vittoria (1932)",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.774322,
@@ -4539,6 +4549,7 @@
   {
    "name": "Ponte alla Vittoria (1946)",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.774322,
@@ -4577,6 +4588,7 @@
   {
    "name": "Ponte San Niccolo",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.765321,
@@ -4609,6 +4621,7 @@
   {
    "name": "Ponte San Niccolo (1949)",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.765321,
@@ -4645,6 +4658,7 @@
   {
    "name": "Ponte Amerigo Vespucci",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.771328,
@@ -4683,6 +4697,7 @@
   {
    "name": "Ponte Giovanni da Verrazzano",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.765628,
@@ -4721,6 +4736,7 @@
   {
    "name": "Ponte all'Indiano",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.789086,
@@ -4754,6 +4770,7 @@
   {
    "name": "Pescaia di San Niccolo",
    "kind": "firenze_pescaia",
+   "water_ok": true,
    "line": [
     [
      43.765827,
@@ -4783,6 +4800,7 @@
   {
    "name": "Pescaia di Santa Rosa",
    "kind": "firenze_pescaia",
+   "water_ok": true,
    "line": [
     [
      43.772214,
@@ -4812,6 +4830,7 @@
   {
    "name": "Medieval bridge on the Arno",
    "kind": "firenze_ponte",
+   "water_ok": true,
    "line": [
     [
      43.76856,
