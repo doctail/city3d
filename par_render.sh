@@ -51,6 +51,7 @@ OUTD=out/full; [ "$TEST" = 1 ] && OUTD=out/full_test
 mkdir -p $OUTD out/night
 for d in out/par_day_*; do find $d -maxdepth 1 \( -name '*.jpg' -o -name '*.png' \) -size +0 -exec mv -f {} $OUTD/ \; ; done
 for d in out/par_night_*; do [ -d "$d" ] && find $d -maxdepth 1 \( -name '*.jpg' -o -name '*.png' \) -size +0 -exec mv -f {} out/night/ \; ; done
+[ "$PAT" = "%05d" ] && for f in $OUTD/????.jpg; do [ -e "$f" ] && mv "$f" "$OUTD/0${f##*/}"; done   # il 1o tratto (fine <= 9999) scrive nomi a 4 cifre: uniformare prima di ffmpeg
 # years.json: ogni processo scrive solo il suo tratto -> unione (stesso formato {frame: anno})
 $PY - "$OUTD" <<'PYEOF'
 import json, glob, sys
