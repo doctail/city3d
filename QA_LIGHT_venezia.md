@@ -1,26 +1,28 @@
 # QA LIGHT venezia: un verdetto per foglio (OK oppure difetto con minutaggio)
 
-ESITO v2 (24/12/2026): GIALLO. 0 s non guardati (22 fogli). LIGHT a fermi immagine (1 ogni 1,25 s), senza audio: il movimento fluido non e valutato.
+- 0:00-0:27 `out/qa_light_venezia/sheet_00.jpg` => OK
+- 0:30-0:57 `out/qa_light_venezia/sheet_01.jpg` => OK (976: fuoco piccolo)
+- 1:00-1:27 `out/qa_light_venezia/sheet_02.jpg` => OK
+- 1:30-1:57 `out/qa_light_venezia/sheet_03.jpg` => OK
+- 2:00-2:27 `out/qa_light_venezia/sheet_04.jpg` => OK (2:20-2:27 Murano sempre in quadro col cartello; volo alto, laguna tra le due sponde)
+- 2:30-2:57 `out/qa_light_venezia/sheet_05.jpg` => OK (2:50-3:00 vista larga, movimento lieve con cartelli nuovi)
+- 3:00-3:27 `out/qa_light_venezia/sheet_06.jpg` => OK
+- 3:30-3:57 `out/qa_light_venezia/sheet_07.jpg` => OK
+- 4:00-4:27 `out/qa_light_venezia/sheet_08.jpg` => OK
+- 4:30-4:57 `out/qa_light_venezia/sheet_09.jpg` => OK
+- 5:00-5:27 `out/qa_light_venezia/sheet_10.jpg` => OK (Redentore: muri, impalcature, facciata, cupola 5:19)
+- 5:30-5:57 `out/qa_light_venezia/sheet_11.jpg` => OK
+- 6:00-6:27 `out/qa_light_venezia/sheet_12.jpg` => OK (6:20-6:27 vista larga)
+- 6:30-6:57 `out/qa_light_venezia/sheet_13.jpg` => OK
+- 7:00-7:27 `out/qa_light_venezia/sheet_14.jpg` => OK
+- 7:30-7:57 `out/qa_light_venezia/sheet_15.jpg` => OK (7:52-7:57 zoom sul ponte ferroviario)
+- 8:00-8:27 `out/qa_light_venezia/sheet_16.jpg` => OK
+- 8:30-8:57 `out/qa_light_venezia/sheet_17.jpg` => OK (8:40-8:42 crollo e macerie del Campanile)
+- 9:00-9:27 `out/qa_light_venezia/sheet_18.jpg` => OK
+- 9:30-9:57 `out/qa_light_venezia/sheet_19.jpg` => OK (1966: piazza allagata)
+- 10:00-10:27 `out/qa_light_venezia/sheet_20.jpg` => OK
+- 10:30-10:57 `out/qa_light_venezia/sheet_21.jpg` => OK
 
-- 0:00-0:27 `out/qa_light_venezia/sheet_00.jpg` => OK: titolo e cartelli interi, isole che emergono, camera in movimento.
-- 0:30-0:57 `out/qa_light_venezia/sheet_01.jpg` => OK con riserva: 0:55-0:57 basilica ancora in costruzione, piazza quasi vuota.
-- 1:00-1:27 `out/qa_light_venezia/sheet_02.jpg` => OK: basilica riconoscibile 1:15-1:20; cartelli 1094/1095 coerenti; riverbero sparito.
-- 1:30-1:57 `out/qa_light_venezia/sheet_03.jpg` => OK: ponte di Rialto 1181 visibile, vedute in movimento.
-- 2:00-2:27 `out/qa_light_venezia/sheet_04.jpg` => OK: basilica e Rialto in legno riconoscibili.
-- 2:30-2:57 `out/qa_light_venezia/sheet_05.jpg` => DIFETTO 2:55-2:57 cartello New Arsenal su vista larga, Arsenale non messo in evidenza.
-- 3:00-3:27 `out/qa_light_venezia/sheet_06.jpg` => OK con riserva: 3:15 Palazzo Ducale gia completo nel 1355 (finito 1424).
-- 3:30-3:57 `out/qa_light_venezia/sheet_07.jpg` => OK: Frari con campanile e Palazzo Ducale riconoscibili.
-- 4:00-4:27 `out/qa_light_venezia/sheet_08.jpg` => DIFETTO 4:05-4:22 vista larga quasi uguale per 17 s; riverbero sparito.
-- 4:30-4:57 `out/qa_light_venezia/sheet_09.jpg` => OK: Frari, Ghetto e porta dell Arsenale.
-- 5:00-5:27 `out/qa_light_venezia/sheet_10.jpg` => DIFETTO 5:00-5:12 vista larga quasi ferma; Redentore 5:17-5:22 riconoscibile.
-- 5:30-5:57 `out/qa_light_venezia/sheet_11.jpg` => OK: Rialto in pietra e campanile riconoscibili.
-- 6:00-6:27 `out/qa_light_venezia/sheet_12.jpg` => DIFETTO 6:15-6:27 vista larga quasi ferma; Salute 6:05-6:10 riconoscibile.
-- 6:30-6:57 `out/qa_light_venezia/sheet_13.jpg` => OK: Salute riconoscibile, etichetta intera.
-- 7:00-7:27 `out/qa_light_venezia/sheet_14.jpg` => OK: Palazzo Ducale riconoscibile; La Fenice piccola nel campo largo 7:27.
-- 7:30-7:57 `out/qa_light_venezia/sheet_15.jpg` => OK con riserva: Fenice riconoscibile solo dalla facciata a timpano (1-5% sul canale); 7:40-7:57 viste simili.
-- 8:00-8:27 `out/qa_light_venezia/sheet_16.jpg` => OK con riserva: 8:00-8:05 viste simili; 1866 ora Regno d Italia; riverbero sparito.
-- 8:30-8:57 `out/qa_light_venezia/sheet_17.jpg` => OK: Molino Stucky e Campanile che risale riconoscibili.
-- 9:00-9:27 `out/qa_light_venezia/sheet_18.jpg` => OK con riserva: 9:00-9:05 e 9:25-9:27 viste larghe simili.
-- 9:30-9:57 `out/qa_light_venezia/sheet_19.jpg` => OK con riserva: 9:30-9:35 vista quasi ferma; alluvione 1966 senza acqua alta visibile.
-- 10:00-10:27 `out/qa_light_venezia/sheet_20.jpg` => OK con riserva: Fenice modesta come sopra; ponte 2008 sottile.
-- 10:30-10:57 `out/qa_light_venezia/sheet_21.jpg` => OK: riassunto, domanda e fonti leggibili (fonti in piccolo).
+ESITO v4: GATE VERDE, 0 s non guardati (22 fogli, un fotogramma ogni 2,5 s; non video fluido, senza audio).
+Bandiere (opt-in city.polities[].flag): Ducato nessuna (non documentata); Serenissima leone oro su rosso; 1797 blu/giallo; Austria nero/giallo; Regno napoleonico; San Marco 1848 tricolore col leone; Regno d'Italia tricolore con scudo Savoia; RSI e Repubblica tricolore (fonte: en.wikipedia Flag of Venice, Flag of Italy).
+Nota: cancellare montaggio/years_venezia.json a ogni modifica della schedule (non si rigenera).

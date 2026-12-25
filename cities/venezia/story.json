@@ -151,7 +151,8 @@
     "src": [
      "hist"
     ],
-    "conf": "low"
+    "conf": "low",
+    "flag": "none"
    },
    {
     "y": 1000,
@@ -163,27 +164,27 @@
     "src": [
      "repub"
     ],
-    "conf": "low"
+    "conf": "low",
+    "flag": "none"
    },
    {
     "y": 1297,
     "name": "Republic of Venice · the Serenissima",
     "flag_colors": [
-     "#a50f15",
-     "#d4af37"
+     "#a50f15"
     ],
     "src": [
      "repub"
     ],
-    "conf": "high"
+    "conf": "high",
+    "flag": "smark"
    },
    {
     "y": 1797.37,
     "name": "Provisional Municipality · French occupation",
     "flag_colors": [
      "#1f3f9e",
-     "#ffffff",
-     "#cf142b"
+     "#f2d21b"
     ],
     "src": [
      "hist"
@@ -206,14 +207,15 @@
     "y": 1806.0,
     "name": "Napoleonic Kingdom of Italy",
     "flag_colors": [
-     "#1f3f9e",
+     "#ce2b37",
      "#ffffff",
-     "#cf142b"
+     "#009246"
     ],
     "src": [
      "hist"
     ],
-    "conf": "high"
+    "conf": "high",
+    "flag": "napo"
    },
    {
     "y": 1814.3,
@@ -250,7 +252,8 @@
     "src": [
      "hist"
     ],
-    "conf": "high"
+    "conf": "high",
+    "flag": "v3lion"
    },
    {
     "y": 1849.65,
@@ -275,31 +278,36 @@
     "src": [
      "hist"
     ],
-    "conf": "high"
+    "conf": "high",
+    "flag": "v3savoy"
    },
    {
     "y": 1922.83,
     "name": "Kingdom of Italy · Fascist regime",
     "flag_colors": [
-     "#111111",
-     "#009246"
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
     ],
     "src": [
      "mussol"
     ],
-    "conf": "low"
+    "conf": "low",
+    "flag": "v3savoy"
    },
    {
     "y": 1943.73,
     "name": "Italian Social Republic · German occupation",
     "flag_colors": [
-     "#111111",
-     "#a50f15"
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
     ],
     "src": [
      "rsi"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "v3"
    },
    {
     "y": 1945.33,
@@ -312,7 +320,8 @@
     "src": [
      "liberazione"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "v3"
    },
    {
     "y": 1946.45,
@@ -325,7 +334,8 @@
     "src": [
      "hist"
     ],
-    "conf": "low"
+    "conf": "low",
+    "flag": "v3"
    }
   ],
   "water_clip": {
@@ -427,7 +437,30 @@
    "sky_light": 0.5,
    "zoom_exposure": -0.45,
    "zoom_street": "#565b61",
-   "glint_free": true
+   "glint_free": true,
+   "flood_water": "#033c49",
+   "flood_rough": 0.02
+  },
+  "fire_soft": [
+   "Revolt of 976",
+   "La Fenice arson 1996",
+   "La Fenice fire 1836",
+   "Fondaco dei Tedeschi fire",
+   "Great Council Hall fire"
+  ],
+  "fire_scale": {
+   "Revolt of 976": 0.45,
+   "La Fenice arson 1996": 0.45,
+   "La Fenice fire 1836": 0.45,
+   "Fondaco dei Tedeschi fire": 0.45,
+   "Great Council Hall fire": 0.45
+  },
+  "fire_spots": {
+   "Revolt of 976": 18,
+   "La Fenice arson 1996": 18,
+   "La Fenice fire 1836": 18,
+   "Fondaco dei Tedeschi fire": 18,
+   "Great Council Hall fire": 18
   }
  },
  "sources": {
@@ -1644,8 +1677,8 @@
       12.3395
      ]
     ],
-    "y": 976.6,
-    "y1": 976.66,
+    "y": 975.999,
+    "y1": 976.05,
     "destroy": false,
     "flames": 25,
     "smoke": 5,
@@ -1764,8 +1797,8 @@
       12.333
      ]
     ],
-    "y": 1996.08,
-    "y1": 1996.1399999999999,
+    "y": 1995.999,
+    "y1": 1996.05,
     "destroy": false,
     "flames": 25,
     "smoke": 5,
@@ -2867,8 +2900,8 @@
       12.315
      ]
     ],
-    "y": 1966.84,
-    "y1": 1966.87,
+    "y": 1965.999,
+    "y1": 1966.05,
     "depth": 0.6,
     "src": [
      "flood"
@@ -3173,7 +3206,7 @@
    ],
    "footprint": "none",
    "params": {
-    "file": "cities/venezia/models/palazzo_ducale.json",
+    "file": "cities/venezia/models/palazzo_s.json",
     "facade": "stone",
     "cornice": false,
     "windows": false,
@@ -3183,7 +3216,7 @@
    "phases": [
     {
      "y": 1340,
-     "y1": 1424
+     "y1": 1365
     }
    ],
    "label": true,
@@ -3192,6 +3225,154 @@
    ],
    "conf": "medium",
    "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
+  },
+  {
+   "name": "Doge's Palace west wing",
+   "kind": "profile_stack",
+   "at": [
+    45.43406,
+    12.34038
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/palazzo_w.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1424,
+     "y1": 1438
+    }
+   ],
+   "label": false,
+   "src": [
+    "palace"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
+  },
+  {
+   "name": "Doge's Palace canal wing",
+   "kind": "profile_stack",
+   "at": [
+    45.43406,
+    12.34038
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/palazzo_e.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1483,
+     "y1": 1510
+    }
+   ],
+   "label": false,
+   "src": [
+    "palace"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py)."
+  },
+  {
+   "name": "Ziani palace south",
+   "kind": "profile_stack",
+   "at": [
+    45.43406,
+    12.34038
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/ziani_s.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 900,
+     "y1": 901
+    }
+   ],
+   "label": false,
+   "src": [
+    "palace"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
+   "demolished": 1340
+  },
+  {
+   "name": "Ziani palace west",
+   "kind": "profile_stack",
+   "at": [
+    45.43406,
+    12.34038
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/ziani_w.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 900,
+     "y1": 901
+    }
+   ],
+   "label": false,
+   "src": [
+    "palace"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
+   "demolished": 1424
+  },
+  {
+   "name": "Ziani palace canal",
+   "kind": "profile_stack",
+   "at": [
+    45.43406,
+    12.34038
+   ],
+   "footprint": "none",
+   "params": {
+    "file": "cities/venezia/models/ziani_e.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 900,
+     "y1": 901
+    }
+   ],
+   "label": false,
+   "src": [
+    "palace"
+   ],
+   "conf": "medium",
+   "note": "Custom stylised shape (cities/venezia/tools/make_models.py).",
+   "demolished": 1483
   },
   {
    "name": "Arsenal Gate",
@@ -3330,20 +3511,18 @@
   },
   {
    "name": "Redentore",
-   "kind": "church_dome",
+   "kind": "profile_stack",
    "at": [
     45.4254,
     12.3322
    ],
-   "footprint": "auto",
    "params": {
-    "size": 44,
-    "base_h": 20,
-    "c": "#dedacc",
-    "roof_c": "#8f5c4c",
-    "dome_c": "#8a949c",
-    "accent_c": "#d0ccc0",
-    "top_c": "#c2bcae"
+    "file": "cities/venezia/models/redentore.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
    },
    "phases": [
     {
@@ -3356,7 +3535,38 @@
     "redentore"
    ],
    "conf": "high",
-   "note": "Stylised shape; size and orientation to check in the light render."
+   "note": "Custom stylised shape with construction stages (make_models.py)."
+  },
+  {
+   "name": "Redentore scaffold",
+   "kind": "profile_stack",
+   "at": [
+    45.4254,
+    12.3322
+   ],
+   "params": {
+    "file": "cities/venezia/models/redentore_scaffold.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1577.3,
+     "y1": 1592
+    }
+   ],
+   "label": false,
+   "demolished": [
+    1590.0,
+    1590.1
+   ],
+   "src": [
+    "redentore"
+   ],
+   "conf": "low"
   },
   {
    "name": "San Giorgio Maggiore",
@@ -3424,7 +3634,24 @@
     45.43353,
     12.33346
    ],
-   "footprint": "auto",
+   "footprint": [
+    [
+     45.433257,
+     12.333138
+    ],
+    [
+     45.433541,
+     12.334204
+    ],
+    [
+     45.433863,
+     12.334032
+    ],
+    [
+     45.433578,
+     12.332966
+    ]
+   ],
    "params": {
     "file": "cities/venezia/models/fenice.json",
     "facade": "stone",
@@ -3535,6 +3762,37 @@
    ],
    "conf": "medium",
    "note": "Stylised shape; size and orientation to check in the light render."
+  },
+  {
+   "name": "St Mark's Campanile rubble",
+   "kind": "profile_stack",
+   "at": [
+    45.43404,
+    12.33904
+   ],
+   "params": {
+    "file": "cities/venezia/models/campanile_rubble.json",
+    "facade": "stone",
+    "cornice": false,
+    "windows": false,
+    "crown_z": 500,
+    "steel_z": 500
+   },
+   "phases": [
+    {
+     "y": 1902.54,
+     "y1": 1902.9
+    }
+   ],
+   "label": false,
+   "demolished": [
+    1903.3,
+    1903.31
+   ],
+   "src": [
+    "camp"
+   ],
+   "conf": "medium"
   }
  ],
  "regia": {
@@ -3578,22 +3836,24 @@
    {
     "y0": 1325,
     "y1": 1326,
-    "dur": 6,
+    "dur": 7,
     "caption": "The New Arsenal (1325)",
     "target": "area:[45.4355,12.3525,350]",
-    "shot": "wide",
+    "shot": "medium",
     "fx": "hammer",
     "src": [
      "arseit"
     ],
     "conf": "medium",
-    "weight": 6
+    "weight": 6,
+    "orbit_d": 750,
+    "orbit_el": 42
    },
    {
     "y0": 1424,
     "y1": 1425,
     "dur": 6,
-    "caption": "The Doge's Palace (1340-1424)",
+    "caption": "Doge's Palace: the new wing (1424)",
     "target": "Doge's Palace",
     "shot": "close",
     "fx": "crowd",
@@ -3602,7 +3862,9 @@
     ],
     "conf": "high",
     "weight": "max",
-    "orbit_az": 225
+    "orbit_az": 225,
+    "lm_y0": 1424.0,
+    "lm_y1": 1431.0
    },
    {
     "y0": 1493,
@@ -3630,7 +3892,9 @@
      "rialto"
     ],
     "conf": "high",
-    "weight": "max"
+    "weight": "max",
+    "lm_y0": 1591.0,
+    "lm_y1": 1591.05
    },
    {
     "y0": 1681,
@@ -3670,14 +3934,17 @@
     "y1": 1846.5,
     "dur": 7,
     "caption": "The bridge to the mainland (1846)",
-    "target": "area:[45.4480,12.3060,900]",
+    "target": "area:[45.4425,12.3165,500]",
     "shot": "wide",
     "fx": "water",
     "src": [
      "liberta"
     ],
     "conf": "high",
-    "weight": "max"
+    "weight": "max",
+    "orbit_d": 1500,
+    "orbit_el": 36,
+    "orbit_az": 130
    },
    {
     "y0": 1912.3,
@@ -3691,7 +3958,9 @@
      "camp"
     ],
     "conf": "high",
-    "weight": 6
+    "weight": 6,
+    "lm_y0": 1912.3,
+    "lm_y1": 1912.35
    },
    {
     "y0": 1964,
@@ -3794,6 +4063,18 @@
     ],
     [
      45,
+     1.0
+    ],
+    [
+     168,
+     1.0
+    ],
+    [
+     176,
+     0.68
+    ],
+    [
+     184,
      1.0
     ]
    ],
@@ -3944,8 +4225,8 @@
     "orbit_az": 262,
     "orbit_d": 300,
     "orbit_el": 38,
-    "lm_y0": 1063.0,
-    "lm_y1": 1094.05
+    "lm_y0": 1070.0,
+    "lm_y1": 1088.0
    },
    {
     "y": 1082,
@@ -4077,8 +4358,9 @@
     "kind": "people",
     "target": "area:[45.458,12.353,500]",
     "shot": "medium",
-    "orbit_d": 800,
-    "orbit_el": 40
+    "orbit_d": 1300,
+    "orbit_el": 44,
+    "orbit_arc": 1.1
    },
    {
     "y": 1295,
@@ -4162,9 +4444,7 @@
     "shot": "medium",
     "orbit_az": 225,
     "orbit_d": 330,
-    "orbit_el": 34,
-    "lm_y0": 1420.0,
-    "lm_y1": 1424.05
+    "orbit_el": 34
    },
    {
     "y": 1380,
@@ -4223,13 +4503,15 @@
     "lines": [
      "Ca' d'Oro rises on the Grand Canal."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "gothic"
     ],
     "conf": "medium",
     "target": "area:[45.4407,12.3339,200]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 420,
+    "orbit_el": 38
    },
    {
     "y": 1444,
@@ -4238,14 +4520,17 @@
      "The wooden Rialto collapses under a crowd",
      "watching a marriage procession."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "rialto"
     ],
     "conf": "medium",
     "kind": "people",
     "target": "area:[45.438,12.3345,300]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 380,
+    "orbit_el": 38,
+    "orbit_az": 200
    },
    {
     "y": 1460,
@@ -4321,14 +4606,17 @@
      "Great architects, Palladio among them,",
      "send designs for a stone bridge."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "rialto"
     ],
     "conf": "medium",
     "kind": "people",
     "target": "area:[45.438,12.3345,300]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 400,
+    "orbit_el": 36,
+    "orbit_az": 20
    },
    {
     "y": 1571,
@@ -4337,14 +4625,16 @@
      "Huge galleys from the Arsenal help win",
      "the battle against the Ottomans."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "repub",
      "arseit"
     ],
     "conf": "medium",
     "target": "area:[45.4355,12.352,350]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 750,
+    "orbit_el": 40
    },
    {
     "y": 1577,
@@ -4364,8 +4654,8 @@
     "orbit_az": 0,
     "orbit_d": 280,
     "orbit_el": 32,
-    "lm_y0": 1586.0,
-    "lm_y1": 1592.05
+    "lm_y0": 1577.3,
+    "lm_y1": 1590.5
    },
    {
     "y": 1600,
@@ -4417,8 +4707,8 @@
     "orbit_az": 8,
     "orbit_d": 320,
     "orbit_el": 30,
-    "lm_y0": 1665.0,
-    "lm_y1": 1687.0
+    "lm_y0": 1631.0,
+    "lm_y1": 1650.0
    },
    {
     "y": 1637,
@@ -4442,14 +4732,16 @@
      "A law against showing off.",
      "Thousands of boats, one colour."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "gondola"
     ],
     "conf": "low",
     "kind": "tradition",
     "target": "area:[45.4345,12.3305,300]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 450,
+    "orbit_el": 38
    },
    {
     "y": 1678,
@@ -4542,14 +4834,17 @@
      "Napoleon arrives. The last doge gives up",
      "after more than a thousand years of doges."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "hist",
      "repub"
     ],
     "conf": "medium",
     "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 520,
+    "orbit_el": 40,
+    "orbit_az": 200
    },
    {
     "y": 1835,
@@ -4558,14 +4853,17 @@
      "Austrians add water to strong local wine:",
      "\"spritzen\". The spritz is born."
     ],
-    "hold_s": 4.5,
+    "hold_s": 8.0,
     "src": [
      "spritz"
     ],
     "conf": "low",
     "kind": "food",
     "target": "area:[45.4385,12.334,200]",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_d": 420,
+    "orbit_el": 38,
+    "orbit_az": 150
    },
    {
     "y": 1849,
@@ -4644,13 +4942,18 @@
      "The Campanile collapses. Only the",
      "caretaker's cat dies."
     ],
-    "hold_s": 4.5,
+    "hold_s": 9.0,
     "src": [
      "camp"
     ],
     "conf": "medium",
-    "target": "area:[45.434,12.3395,250]",
-    "shot": "medium"
+    "target": "St Mark's Campanile",
+    "shot": "medium",
+    "orbit_d": 330,
+    "orbit_el": 32,
+    "orbit_az": 262,
+    "lm_y0": 1902.15,
+    "lm_y1": 1903.15
    },
    {
     "y": 1907,

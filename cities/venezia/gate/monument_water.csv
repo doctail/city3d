@@ -360,77 +360,256 @@ St Mark's Campanile top,1902.52,342,0,0.0,PASS
 St Mark's Campanile top,1902.52,342,0,0.0,PASS
 St Mark's Campanile top,1902.52,342,0,0.0,PASS
 St Mark's Campanile top,1902.52,342,0,0.0,PASS
-Doge's Palace,1360.8,1647,0,0.0,PASS
-Doge's Palace,1364.37,1647,0,0.0,PASS
-Doge's Palace,1365.71,1685,0,0.0,PASS
-Doge's Palace,1370.0,2242,7,0.3,PASS
-Doge's Palace,1377.79,2242,7,0.3,PASS
-Doge's Palace,1378.57,2242,7,0.3,PASS
-Doge's Palace,1379.28,4819,7,0.1,PASS
-Doge's Palace,1380.47,4819,7,0.1,PASS
-Doge's Palace,1382.86,4822,7,0.1,PASS
-Doge's Palace,1384.35,4822,7,0.1,PASS
-Doge's Palace,1386.14,4822,7,0.1,PASS
-Doge's Palace,1387.63,4837,7,0.1,PASS
-Doge's Palace,1390.91,4837,7,0.1,PASS
-Doge's Palace,1392.7,4837,7,0.1,PASS
-Doge's Palace,1397.47,4837,7,0.1,PASS
-Doge's Palace,1399.26,4837,7,0.1,PASS
-Doge's Palace,1400.0,4837,7,0.1,PASS
-Doge's Palace,1403.13,4837,7,0.1,PASS
-Doge's Palace,1404.03,4837,7,0.1,PASS
-Doge's Palace,1405.52,4837,7,0.1,PASS
-Doge's Palace,1405.81,4837,7,0.1,PASS
-Doge's Palace,1407.01,4837,7,0.1,PASS
-Doge's Palace,1410.58,4837,7,0.1,PASS
-Doge's Palace,1412.37,4837,7,0.1,PASS
-Doge's Palace,1416.25,4837,7,0.1,PASS
-Doge's Palace,1417.44,4837,7,0.1,PASS
-Doge's Palace,1419.23,4837,7,0.1,PASS
-Doge's Palace,1419.71,4837,7,0.1,PASS
-Doge's Palace,1419.83,4837,7,0.1,PASS
-Doge's Palace,1421.43,4839,7,0.1,PASS
-Doge's Palace,1424.0,4839,7,0.1,PASS
-Doge's Palace,1450.0,4839,7,0.1,PASS
-Doge's Palace,1500.0,4839,7,0.1,PASS
-Doge's Palace,1550.0,4839,7,0.1,PASS
-Doge's Palace,1600.0,4839,7,0.1,PASS
-Doge's Palace,1650.0,4839,7,0.1,PASS
-Doge's Palace,1700.0,4839,7,0.1,PASS
-Doge's Palace,1750.0,4839,7,0.1,PASS
-Doge's Palace,1800.0,4839,7,0.1,PASS
-Doge's Palace,1850.0,4839,7,0.1,PASS
-Doge's Palace,1880.0,4839,7,0.1,PASS
-Doge's Palace,1880.01,4839,7,0.1,PASS
-Doge's Palace,1890.0,4839,7,0.1,PASS
-Doge's Palace,1890.01,4839,7,0.1,PASS
-Doge's Palace,1900.0,4839,7,0.1,PASS
-Doge's Palace,1900.01,4839,7,0.1,PASS
-Doge's Palace,1910.0,4839,7,0.1,PASS
-Doge's Palace,1910.01,4839,7,0.1,PASS
-Doge's Palace,1920.0,4839,7,0.1,PASS
-Doge's Palace,1920.01,4839,7,0.1,PASS
-Doge's Palace,1925.0,4839,7,0.1,PASS
-Doge's Palace,1925.01,4839,7,0.1,PASS
-Doge's Palace,1930.0,4839,7,0.1,PASS
-Doge's Palace,1930.01,4839,7,0.1,PASS
-Doge's Palace,1940.0,4839,7,0.1,PASS
-Doge's Palace,1940.01,4839,7,0.1,PASS
-Doge's Palace,1950.0,4839,7,0.1,PASS
-Doge's Palace,1950.01,4839,7,0.1,PASS
-Doge's Palace,1960.0,4839,7,0.1,PASS
-Doge's Palace,1960.01,4839,7,0.1,PASS
-Doge's Palace,1962.0,4839,7,0.1,PASS
-Doge's Palace,1962.01,4839,7,0.1,PASS
-Doge's Palace,1970.0,4839,7,0.1,PASS
-Doge's Palace,1970.01,4839,7,0.1,PASS
-Doge's Palace,1980.0,4839,7,0.1,PASS
-Doge's Palace,1980.01,4839,7,0.1,PASS
-Doge's Palace,1990.0,4839,7,0.1,PASS
-Doge's Palace,1990.01,4839,7,0.1,PASS
-Doge's Palace,2000.0,4839,7,0.1,PASS
-Doge's Palace,2000.01,4839,7,0.1,PASS
-Doge's Palace,2026.0,4839,7,0.1,PASS
+Doge's Palace,1346.19,545,0,0.0,PASS
+Doge's Palace,1347.25,545,0,0.0,PASS
+Doge's Palace,1347.65,558,0,0.0,PASS
+Doge's Palace,1348.93,736,6,0.9,PASS
+Doge's Palace,1350.0,736,6,0.9,PASS
+Doge's Palace,1351.25,736,6,0.9,PASS
+Doge's Palace,1351.48,736,6,0.9,PASS
+Doge's Palace,1351.69,1453,6,0.4,PASS
+Doge's Palace,1352.05,1453,6,0.4,PASS
+Doge's Palace,1352.76,1454,6,0.4,PASS
+Doge's Palace,1353.2,1454,6,0.4,PASS
+Doge's Palace,1353.73,1454,6,0.4,PASS
+Doge's Palace,1354.17,1458,6,0.4,PASS
+Doge's Palace,1355.15,1458,6,0.4,PASS
+Doge's Palace,1355.68,1458,6,0.4,PASS
+Doge's Palace,1357.1,1458,6,0.4,PASS
+Doge's Palace,1357.63,1458,6,0.4,PASS
+Doge's Palace,1358.79,1458,6,0.4,PASS
+Doge's Palace,1359.06,1458,6,0.4,PASS
+Doge's Palace,1359.5,1458,6,0.4,PASS
+Doge's Palace,1359.59,1458,6,0.4,PASS
+Doge's Palace,1359.94,1458,6,0.4,PASS
+Doge's Palace,1361.01,1458,6,0.4,PASS
+Doge's Palace,1361.54,1458,6,0.4,PASS
+Doge's Palace,1362.69,1458,6,0.4,PASS
+Doge's Palace,1363.05,1459,6,0.4,PASS
+Doge's Palace,1363.58,1459,6,0.4,PASS
+Doge's Palace,1363.72,1459,6,0.4,PASS
+Doge's Palace,1363.76,1459,6,0.4,PASS
+Doge's Palace,1364.23,1460,6,0.4,PASS
+Doge's Palace,1365.0,1460,6,0.4,PASS
+Doge's Palace,1400.0,1460,6,0.4,PASS
+Doge's Palace,1450.0,1460,6,0.4,PASS
+Doge's Palace,1500.0,1460,6,0.4,PASS
+Doge's Palace,1550.0,1460,6,0.4,PASS
+Doge's Palace,1600.0,1460,6,0.4,PASS
+Doge's Palace,1650.0,1460,6,0.4,PASS
+Doge's Palace,1700.0,1460,6,0.4,PASS
+Doge's Palace,1750.0,1460,6,0.4,PASS
+Doge's Palace,1800.0,1460,6,0.4,PASS
+Doge's Palace,1850.0,1460,6,0.4,PASS
+Doge's Palace,1880.0,1460,6,0.4,PASS
+Doge's Palace,1880.01,1460,6,0.4,PASS
+Doge's Palace,1890.0,1460,6,0.4,PASS
+Doge's Palace,1890.01,1460,6,0.4,PASS
+Doge's Palace,1900.0,1460,6,0.4,PASS
+Doge's Palace,1900.01,1460,6,0.4,PASS
+Doge's Palace,1910.0,1460,6,0.4,PASS
+Doge's Palace,1910.01,1460,6,0.4,PASS
+Doge's Palace,1920.0,1460,6,0.4,PASS
+Doge's Palace,1920.01,1460,6,0.4,PASS
+Doge's Palace,1925.0,1460,6,0.4,PASS
+Doge's Palace,1925.01,1460,6,0.4,PASS
+Doge's Palace,1930.0,1460,6,0.4,PASS
+Doge's Palace,1930.01,1460,6,0.4,PASS
+Doge's Palace,1940.0,1460,6,0.4,PASS
+Doge's Palace,1940.01,1460,6,0.4,PASS
+Doge's Palace,1950.0,1460,6,0.4,PASS
+Doge's Palace,1950.01,1460,6,0.4,PASS
+Doge's Palace,1960.0,1460,6,0.4,PASS
+Doge's Palace,1960.01,1460,6,0.4,PASS
+Doge's Palace,1962.0,1460,6,0.4,PASS
+Doge's Palace,1962.01,1460,6,0.4,PASS
+Doge's Palace,1970.0,1460,6,0.4,PASS
+Doge's Palace,1970.01,1460,6,0.4,PASS
+Doge's Palace,1980.0,1460,6,0.4,PASS
+Doge's Palace,1980.01,1460,6,0.4,PASS
+Doge's Palace,1990.0,1460,6,0.4,PASS
+Doge's Palace,1990.01,1460,6,0.4,PASS
+Doge's Palace,2000.0,1460,6,0.4,PASS
+Doge's Palace,2000.01,1460,6,0.4,PASS
+Doge's Palace,2026.0,1460,6,0.4,PASS
+Doge's Palace west wing,1427.47,463,0,0.0,PASS
+Doge's Palace west wing,1428.06,463,0,0.0,PASS
+Doge's Palace west wing,1428.29,473,0,0.0,PASS
+Doge's Palace west wing,1429.0,626,0,0.0,PASS
+Doge's Palace west wing,1430.3,626,0,0.0,PASS
+Doge's Palace west wing,1430.43,626,0,0.0,PASS
+Doge's Palace west wing,1430.55,1391,0,0.0,PASS
+Doge's Palace west wing,1430.74,1391,0,0.0,PASS
+Doge's Palace west wing,1431.14,1392,0,0.0,PASS
+Doge's Palace west wing,1431.39,1392,0,0.0,PASS
+Doge's Palace west wing,1431.69,1392,0,0.0,PASS
+Doge's Palace west wing,1431.94,1396,0,0.0,PASS
+Doge's Palace west wing,1432.48,1396,0,0.0,PASS
+Doge's Palace west wing,1432.78,1396,0,0.0,PASS
+Doge's Palace west wing,1433.58,1396,0,0.0,PASS
+Doge's Palace west wing,1433.88,1396,0,0.0,PASS
+Doge's Palace west wing,1434.52,1396,0,0.0,PASS
+Doge's Palace west wing,1434.67,1396,0,0.0,PASS
+Doge's Palace west wing,1434.92,1396,0,0.0,PASS
+Doge's Palace west wing,1434.97,1396,0,0.0,PASS
+Doge's Palace west wing,1435.17,1396,0,0.0,PASS
+Doge's Palace west wing,1435.76,1396,0,0.0,PASS
+Doge's Palace west wing,1436.06,1396,0,0.0,PASS
+Doge's Palace west wing,1436.71,1396,0,0.0,PASS
+Doge's Palace west wing,1436.91,1397,0,0.0,PASS
+Doge's Palace west wing,1437.2,1397,0,0.0,PASS
+Doge's Palace west wing,1437.29,1397,0,0.0,PASS
+Doge's Palace west wing,1437.3,1397,0,0.0,PASS
+Doge's Palace west wing,1437.57,1398,0,0.0,PASS
+Doge's Palace west wing,1438.0,1398,0,0.0,PASS
+Doge's Palace west wing,1450.0,1398,0,0.0,PASS
+Doge's Palace west wing,1500.0,1398,0,0.0,PASS
+Doge's Palace west wing,1550.0,1398,0,0.0,PASS
+Doge's Palace west wing,1600.0,1398,0,0.0,PASS
+Doge's Palace west wing,1650.0,1398,0,0.0,PASS
+Doge's Palace west wing,1700.0,1398,0,0.0,PASS
+Doge's Palace west wing,1750.0,1398,0,0.0,PASS
+Doge's Palace west wing,1800.0,1398,0,0.0,PASS
+Doge's Palace west wing,1850.0,1398,0,0.0,PASS
+Doge's Palace west wing,1880.0,1398,0,0.0,PASS
+Doge's Palace west wing,1880.01,1398,0,0.0,PASS
+Doge's Palace west wing,1890.0,1398,0,0.0,PASS
+Doge's Palace west wing,1890.01,1398,0,0.0,PASS
+Doge's Palace west wing,1900.0,1398,0,0.0,PASS
+Doge's Palace west wing,1900.01,1398,0,0.0,PASS
+Doge's Palace west wing,1910.0,1398,0,0.0,PASS
+Doge's Palace west wing,1910.01,1398,0,0.0,PASS
+Doge's Palace west wing,1920.0,1398,0,0.0,PASS
+Doge's Palace west wing,1920.01,1398,0,0.0,PASS
+Doge's Palace west wing,1925.0,1398,0,0.0,PASS
+Doge's Palace west wing,1925.01,1398,0,0.0,PASS
+Doge's Palace west wing,1930.0,1398,0,0.0,PASS
+Doge's Palace west wing,1930.01,1398,0,0.0,PASS
+Doge's Palace west wing,1940.0,1398,0,0.0,PASS
+Doge's Palace west wing,1940.01,1398,0,0.0,PASS
+Doge's Palace west wing,1950.0,1398,0,0.0,PASS
+Doge's Palace west wing,1950.01,1398,0,0.0,PASS
+Doge's Palace west wing,1960.0,1398,0,0.0,PASS
+Doge's Palace west wing,1960.01,1398,0,0.0,PASS
+Doge's Palace west wing,1962.0,1398,0,0.0,PASS
+Doge's Palace west wing,1962.01,1398,0,0.0,PASS
+Doge's Palace west wing,1970.0,1398,0,0.0,PASS
+Doge's Palace west wing,1970.01,1398,0,0.0,PASS
+Doge's Palace west wing,1980.0,1398,0,0.0,PASS
+Doge's Palace west wing,1980.01,1398,0,0.0,PASS
+Doge's Palace west wing,1990.0,1398,0,0.0,PASS
+Doge's Palace west wing,1990.01,1398,0,0.0,PASS
+Doge's Palace west wing,2000.0,1398,0,0.0,PASS
+Doge's Palace west wing,2000.01,1398,0,0.0,PASS
+Doge's Palace west wing,2026.0,1398,0,0.0,PASS
+Doge's Palace canal wing,1489.68,694,0,0.0,PASS
+Doge's Palace canal wing,1490.83,695,0,0.0,PASS
+Doge's Palace canal wing,1491.27,709,0,0.0,PASS
+Doge's Palace canal wing,1492.64,949,1,0.1,PASS
+Doge's Palace canal wing,1495.15,949,1,0.1,PASS
+Doge's Palace canal wing,1495.4,949,1,0.1,PASS
+Doge's Palace canal wing,1495.63,2196,1,0.0,PASS
+Doge's Palace canal wing,1496.01,2196,1,0.0,PASS
+Doge's Palace canal wing,1496.78,2197,1,0.0,PASS
+Doge's Palace canal wing,1498.31,2204,1,0.0,PASS
+Doge's Palace canal wing,1500.0,2204,1,0.0,PASS
+Doge's Palace canal wing,1507.51,2204,1,0.0,PASS
+Doge's Palace canal wing,1507.89,2204,1,0.0,PASS
+Doge's Palace canal wing,1508.47,2204,1,0.0,PASS
+Doge's Palace canal wing,1508.62,2204,1,0.0,PASS
+Doge's Palace canal wing,1508.66,2204,1,0.0,PASS
+Doge's Palace canal wing,1509.17,2205,1,0.0,PASS
+Doge's Palace canal wing,1510.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1550.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1600.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1650.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1700.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1750.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1800.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1850.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1880.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1880.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1890.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1890.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1900.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1900.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1910.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1910.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1920.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1920.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1925.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1925.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1930.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1930.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1940.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1940.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1950.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1950.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1960.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1960.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1962.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1962.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1970.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1970.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1980.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1980.01,2205,1,0.0,PASS
+Doge's Palace canal wing,1990.0,2205,1,0.0,PASS
+Doge's Palace canal wing,1990.01,2205,1,0.0,PASS
+Doge's Palace canal wing,2000.0,2205,1,0.0,PASS
+Doge's Palace canal wing,2000.01,2205,1,0.0,PASS
+Doge's Palace canal wing,2026.0,2205,1,0.0,PASS
+Ziani palace south,900.31,287,0,0.0,PASS
+Ziani palace south,900.74,1339,0,0.0,PASS
+Ziani palace south,900.79,1339,0,0.0,PASS
+Ziani palace south,900.84,1339,0,0.0,PASS
+Ziani palace south,900.9,1339,0,0.0,PASS
+Ziani palace south,900.95,1339,0,0.0,PASS
+Ziani palace south,901.0,1339,0,0.0,PASS
+Ziani palace south,950.0,1339,0,0.0,PASS
+Ziani palace south,1000.0,1339,0,0.0,PASS
+Ziani palace south,1050.0,1339,0,0.0,PASS
+Ziani palace south,1100.0,1339,0,0.0,PASS
+Ziani palace south,1150.0,1339,0,0.0,PASS
+Ziani palace south,1200.0,1339,0,0.0,PASS
+Ziani palace south,1250.0,1339,0,0.0,PASS
+Ziani palace south,1300.0,1339,0,0.0,PASS
+Ziani palace south,1339.99,1339,0,0.0,PASS
+Ziani palace west,900.31,231,0,0.0,PASS
+Ziani palace west,900.74,1302,0,0.0,PASS
+Ziani palace west,900.79,1302,0,0.0,PASS
+Ziani palace west,900.84,1302,0,0.0,PASS
+Ziani palace west,900.9,1302,0,0.0,PASS
+Ziani palace west,900.95,1302,0,0.0,PASS
+Ziani palace west,901.0,1302,0,0.0,PASS
+Ziani palace west,950.0,1302,0,0.0,PASS
+Ziani palace west,1000.0,1302,0,0.0,PASS
+Ziani palace west,1050.0,1302,0,0.0,PASS
+Ziani palace west,1100.0,1302,0,0.0,PASS
+Ziani palace west,1150.0,1302,0,0.0,PASS
+Ziani palace west,1200.0,1302,0,0.0,PASS
+Ziani palace west,1250.0,1302,0,0.0,PASS
+Ziani palace west,1300.0,1302,0,0.0,PASS
+Ziani palace west,1350.0,1302,0,0.0,PASS
+Ziani palace west,1400.0,1302,0,0.0,PASS
+Ziani palace west,1423.99,1302,0,0.0,PASS
+Ziani palace canal,900.74,2048,0,0.0,PASS
+Ziani palace canal,900.79,2048,0,0.0,PASS
+Ziani palace canal,900.84,2048,0,0.0,PASS
+Ziani palace canal,900.9,2048,0,0.0,PASS
+Ziani palace canal,900.95,2048,0,0.0,PASS
+Ziani palace canal,901.0,2048,0,0.0,PASS
+Ziani palace canal,950.0,2048,0,0.0,PASS
+Ziani palace canal,1000.0,2048,0,0.0,PASS
+Ziani palace canal,1050.0,2048,0,0.0,PASS
+Ziani palace canal,1100.0,2048,0,0.0,PASS
+Ziani palace canal,1150.0,2048,0,0.0,PASS
+Ziani palace canal,1200.0,2048,0,0.0,PASS
+Ziani palace canal,1250.0,2048,0,0.0,PASS
+Ziani palace canal,1300.0,2048,0,0.0,PASS
+Ziani palace canal,1350.0,2048,0,0.0,PASS
+Ziani palace canal,1400.0,2048,0,0.0,PASS
+Ziani palace canal,1450.0,2048,0,0.0,PASS
+Ziani palace canal,1482.99,2048,0,0.0,PASS
 Arsenal Gate,1457.0,753,4,0.5,PASS
 Arsenal Gate,1457.5,753,4,0.5,PASS
 Arsenal Gate,1458.0,918,4,0.4,PASS
@@ -605,57 +784,102 @@ Santi Giovanni e Paolo,1990.01,5517,0,0.0,PASS
 Santi Giovanni e Paolo,2000.0,5517,0,0.0,PASS
 Santi Giovanni e Paolo,2000.01,5517,0,0.0,PASS
 Santi Giovanni e Paolo,2026.0,5517,0,0.0,PASS
-Redentore,1577.3,2417,0,0.0,PASS
-Redentore,1579.7,2417,0,0.0,PASS
-Redentore,1580.5,2417,0,0.0,PASS
-Redentore,1581.3,2417,0,0.0,PASS
-Redentore,1582.09,2417,0,0.0,PASS
-Redentore,1583.69,2417,0,0.0,PASS
-Redentore,1584.01,2417,0,0.0,PASS
-Redentore,1586.09,2417,0,0.0,PASS
-Redentore,1586.41,2417,0,0.0,PASS
-Redentore,1586.89,2417,0,0.0,PASS
-Redentore,1588.8,2417,0,0.0,PASS
-Redentore,1590.72,2417,0,0.0,PASS
-Redentore,1591.36,2417,0,0.0,PASS
-Redentore,1592.0,2417,0,0.0,PASS
-Redentore,1600.0,2417,0,0.0,PASS
-Redentore,1650.0,2417,0,0.0,PASS
-Redentore,1700.0,2417,0,0.0,PASS
-Redentore,1750.0,2417,0,0.0,PASS
-Redentore,1800.0,2417,0,0.0,PASS
-Redentore,1850.0,2417,0,0.0,PASS
-Redentore,1880.0,2417,0,0.0,PASS
-Redentore,1880.01,2417,0,0.0,PASS
-Redentore,1890.0,2417,0,0.0,PASS
-Redentore,1890.01,2417,0,0.0,PASS
-Redentore,1900.0,2417,0,0.0,PASS
-Redentore,1900.01,2417,0,0.0,PASS
-Redentore,1910.0,2417,0,0.0,PASS
-Redentore,1910.01,2417,0,0.0,PASS
-Redentore,1920.0,2417,0,0.0,PASS
-Redentore,1920.01,2417,0,0.0,PASS
-Redentore,1925.0,2417,0,0.0,PASS
-Redentore,1925.01,2417,0,0.0,PASS
-Redentore,1930.0,2417,0,0.0,PASS
-Redentore,1930.01,2417,0,0.0,PASS
-Redentore,1940.0,2417,0,0.0,PASS
-Redentore,1940.01,2417,0,0.0,PASS
-Redentore,1950.0,2417,0,0.0,PASS
-Redentore,1950.01,2417,0,0.0,PASS
-Redentore,1960.0,2417,0,0.0,PASS
-Redentore,1960.01,2417,0,0.0,PASS
-Redentore,1962.0,2417,0,0.0,PASS
-Redentore,1962.01,2417,0,0.0,PASS
-Redentore,1970.0,2417,0,0.0,PASS
-Redentore,1970.01,2417,0,0.0,PASS
-Redentore,1980.0,2417,0,0.0,PASS
-Redentore,1980.01,2417,0,0.0,PASS
-Redentore,1990.0,2417,0,0.0,PASS
-Redentore,1990.01,2417,0,0.0,PASS
-Redentore,2000.0,2417,0,0.0,PASS
-Redentore,2000.01,2417,0,0.0,PASS
-Redentore,2026.0,2417,0,0.0,PASS
+Redentore,1577.64,476,0,0.0,PASS
+Redentore,1578.15,872,0,0.0,PASS
+Redentore,1579.01,1126,0,0.0,PASS
+Redentore,1579.1,1126,0,0.0,PASS
+Redentore,1579.65,1126,0,0.0,PASS
+Redentore,1580.38,1126,0,0.0,PASS
+Redentore,1580.55,1126,0,0.0,PASS
+Redentore,1581.15,1126,0,0.0,PASS
+Redentore,1581.74,1126,0,0.0,PASS
+Redentore,1582.0,1126,0,0.0,PASS
+Redentore,1582.64,1126,0,0.0,PASS
+Redentore,1584.82,1157,0,0.0,PASS
+Redentore,1585.16,1166,0,0.0,PASS
+Redentore,1585.51,1182,0,0.0,PASS
+Redentore,1585.85,1191,0,0.0,PASS
+Redentore,1586.19,1206,0,0.0,PASS
+Redentore,1586.36,1208,0,0.0,PASS
+Redentore,1586.53,1209,0,0.0,PASS
+Redentore,1586.7,1458,0,0.0,PASS
+Redentore,1586.84,1458,0,0.0,PASS
+Redentore,1586.87,1732,0,0.0,PASS
+Redentore,1586.97,1732,0,0.0,PASS
+Redentore,1587.11,1732,0,0.0,PASS
+Redentore,1587.21,1732,0,0.0,PASS
+Redentore,1587.25,1732,0,0.0,PASS
+Redentore,1587.32,1732,0,0.0,PASS
+Redentore,1587.42,1732,0,0.0,PASS
+Redentore,1587.52,1732,0,0.0,PASS
+Redentore,1587.62,1732,0,0.0,PASS
+Redentore,1587.73,1732,0,0.0,PASS
+Redentore,1588.58,1732,0,0.0,PASS
+Redentore,1589.09,1732,0,0.0,PASS
+Redentore,1589.44,1732,0,0.0,PASS
+Redentore,1589.95,1732,0,0.0,PASS
+Redentore,1590.29,1732,0,0.0,PASS
+Redentore,1591.14,1732,0,0.0,PASS
+Redentore,1591.32,1732,0,0.0,PASS
+Redentore,1591.66,1732,0,0.0,PASS
+Redentore,1592.0,1732,0,0.0,PASS
+Redentore,1600.0,1732,0,0.0,PASS
+Redentore,1650.0,1732,0,0.0,PASS
+Redentore,1700.0,1732,0,0.0,PASS
+Redentore,1750.0,1732,0,0.0,PASS
+Redentore,1800.0,1732,0,0.0,PASS
+Redentore,1850.0,1732,0,0.0,PASS
+Redentore,1880.0,1732,0,0.0,PASS
+Redentore,1880.01,1732,0,0.0,PASS
+Redentore,1890.0,1732,0,0.0,PASS
+Redentore,1890.01,1732,0,0.0,PASS
+Redentore,1900.0,1732,0,0.0,PASS
+Redentore,1900.01,1732,0,0.0,PASS
+Redentore,1910.0,1732,0,0.0,PASS
+Redentore,1910.01,1732,0,0.0,PASS
+Redentore,1920.0,1732,0,0.0,PASS
+Redentore,1920.01,1732,0,0.0,PASS
+Redentore,1925.0,1732,0,0.0,PASS
+Redentore,1925.01,1732,0,0.0,PASS
+Redentore,1930.0,1732,0,0.0,PASS
+Redentore,1930.01,1732,0,0.0,PASS
+Redentore,1940.0,1732,0,0.0,PASS
+Redentore,1940.01,1732,0,0.0,PASS
+Redentore,1950.0,1732,0,0.0,PASS
+Redentore,1950.01,1732,0,0.0,PASS
+Redentore,1960.0,1732,0,0.0,PASS
+Redentore,1960.01,1732,0,0.0,PASS
+Redentore,1962.0,1732,0,0.0,PASS
+Redentore,1962.01,1732,0,0.0,PASS
+Redentore,1970.0,1732,0,0.0,PASS
+Redentore,1970.01,1732,0,0.0,PASS
+Redentore,1980.0,1732,0,0.0,PASS
+Redentore,1980.01,1732,0,0.0,PASS
+Redentore,1990.0,1732,0,0.0,PASS
+Redentore,1990.01,1732,0,0.0,PASS
+Redentore,2000.0,1732,0,0.0,PASS
+Redentore,2000.01,1732,0,0.0,PASS
+Redentore,2026.0,1732,0,0.0,PASS
+Redentore scaffold,1577.94,410,0,0.0,PASS
+Redentore scaffold,1578.58,914,0,0.0,PASS
+Redentore scaffold,1581.13,914,0,0.0,PASS
+Redentore scaffold,1581.77,914,0,0.0,PASS
+Redentore scaffold,1584.33,914,0,0.0,PASS
+Redentore scaffold,1584.97,914,0,0.0,PASS
+Redentore scaffold,1587.53,914,0,0.0,PASS
+Redentore scaffold,1588.16,914,0,0.0,PASS
+Redentore scaffold,1590.02,914,0,0.0,PASS
+Redentore scaffold,1590.02,914,0,0.0,PASS
+Redentore scaffold,1590.04,914,0,0.0,PASS
+Redentore scaffold,1590.04,914,0,0.0,PASS
+Redentore scaffold,1590.06,914,0,0.0,PASS
+Redentore scaffold,1590.06,914,0,0.0,PASS
+Redentore scaffold,1590.08,914,0,0.0,PASS
+Redentore scaffold,1590.09,914,0,0.0,PASS
+Redentore scaffold,1591.68,33,0,0.0,PASS
+Redentore scaffold,1591.72,33,0,0.0,PASS
+Redentore scaffold,1592.0,131,0,0.0,PASS
+Redentore scaffold,1592.04,131,0,0.0,PASS
 San Giorgio Maggiore,1566.0,4247,0,0.0,PASS
 San Giorgio Maggiore,1573.17,4247,0,0.0,PASS
 San Giorgio Maggiore,1575.57,4247,0,0.0,PASS
@@ -769,63 +993,61 @@ La Fenice,1790.46,215,0,0.0,PASS
 La Fenice,1790.66,215,0,0.0,PASS
 La Fenice,1790.82,215,0,0.0,PASS
 La Fenice,1790.99,2188,0,0.0,PASS
-La Fenice,1791.02,2188,0,0.0,PASS
 La Fenice,1791.06,2250,0,0.0,PASS
 La Fenice,1791.12,2250,0,0.0,PASS
-La Fenice,1791.15,2250,0,0.0,PASS
-La Fenice,1791.16,2351,0,0.0,PASS
-La Fenice,1791.19,2351,0,0.0,PASS
-La Fenice,1791.2,2363,0,0.0,PASS
-La Fenice,1791.24,2363,0,0.0,PASS
-La Fenice,1791.25,2363,0,0.0,PASS
-La Fenice,1791.29,2363,0,0.0,PASS
-La Fenice,1791.32,2363,0,0.0,PASS
+La Fenice,1791.13,2250,0,0.0,PASS
+La Fenice,1791.19,2250,0,0.0,PASS
+La Fenice,1791.25,2250,0,0.0,PASS
+La Fenice,1791.31,2250,0,0.0,PASS
+La Fenice,1791.32,2250,0,0.0,PASS
 La Fenice,1791.33,2363,0,0.0,PASS
-La Fenice,1791.37,2363,0,0.0,PASS
-La Fenice,1791.38,2363,0,0.0,PASS
-La Fenice,1791.41,2363,0,0.0,PASS
-La Fenice,1791.45,2363,0,0.0,PASS
-La Fenice,1791.5,2363,0,0.0,PASS
-La Fenice,1791.61,2973,58,1.9,WARN
-La Fenice,1791.67,3009,76,2.5,WARN
-La Fenice,1791.74,3009,77,2.5,WARN
-La Fenice,1791.8,3009,77,2.5,WARN
-La Fenice,1791.87,3009,77,2.5,WARN
-La Fenice,1791.93,3009,77,2.5,WARN
-La Fenice,1792.0,3009,77,2.5,WARN
-La Fenice,1800.0,3009,77,2.5,WARN
-La Fenice,1850.0,3009,77,2.5,WARN
-La Fenice,1880.0,3009,77,2.5,WARN
-La Fenice,1880.01,3009,77,2.5,WARN
-La Fenice,1890.0,3009,77,2.5,WARN
-La Fenice,1890.01,3009,77,2.5,WARN
-La Fenice,1900.0,3009,77,2.5,WARN
-La Fenice,1900.01,3009,77,2.5,WARN
-La Fenice,1910.0,3009,77,2.5,WARN
-La Fenice,1910.01,3009,77,2.5,WARN
-La Fenice,1920.0,3009,77,2.5,WARN
-La Fenice,1920.01,3009,77,2.5,WARN
-La Fenice,1925.0,3009,77,2.5,WARN
-La Fenice,1925.01,3009,77,2.5,WARN
-La Fenice,1930.0,3009,77,2.5,WARN
-La Fenice,1930.01,3009,77,2.5,WARN
-La Fenice,1940.0,3009,77,2.5,WARN
-La Fenice,1940.01,3009,77,2.5,WARN
-La Fenice,1950.0,3009,77,2.5,WARN
-La Fenice,1950.01,3009,77,2.5,WARN
-La Fenice,1960.0,3009,77,2.5,WARN
-La Fenice,1960.01,3009,77,2.5,WARN
-La Fenice,1962.0,3009,77,2.5,WARN
-La Fenice,1962.01,3009,77,2.5,WARN
-La Fenice,1970.0,3009,77,2.5,WARN
-La Fenice,1970.01,3009,77,2.5,WARN
-La Fenice,1980.0,3009,77,2.5,WARN
-La Fenice,1980.01,3009,77,2.5,WARN
-La Fenice,1990.0,3009,77,2.5,WARN
-La Fenice,1990.01,3009,77,2.5,WARN
-La Fenice,2000.0,3009,77,2.5,WARN
-La Fenice,2000.01,3009,77,2.5,WARN
-La Fenice,2026.0,3009,77,2.5,WARN
+La Fenice,1791.38,2381,0,0.0,PASS
+La Fenice,1791.44,2381,0,0.0,PASS
+La Fenice,1791.5,2381,0,0.0,PASS
+La Fenice,1791.55,2381,0,0.0,PASS
+La Fenice,1791.61,2991,0,0.0,PASS
+La Fenice,1791.66,2991,0,0.0,PASS
+La Fenice,1791.67,3026,0,0.0,PASS
+La Fenice,1791.72,3026,0,0.0,PASS
+La Fenice,1791.74,3027,0,0.0,PASS
+La Fenice,1791.78,3027,0,0.0,PASS
+La Fenice,1791.8,3027,0,0.0,PASS
+La Fenice,1791.87,3027,0,0.0,PASS
+La Fenice,1791.93,3027,0,0.0,PASS
+La Fenice,1792.0,3027,0,0.0,PASS
+La Fenice,1800.0,3027,0,0.0,PASS
+La Fenice,1850.0,3027,0,0.0,PASS
+La Fenice,1880.0,3027,0,0.0,PASS
+La Fenice,1880.01,3027,0,0.0,PASS
+La Fenice,1890.0,3027,0,0.0,PASS
+La Fenice,1890.01,3027,0,0.0,PASS
+La Fenice,1900.0,3027,0,0.0,PASS
+La Fenice,1900.01,3027,0,0.0,PASS
+La Fenice,1910.0,3027,0,0.0,PASS
+La Fenice,1910.01,3027,0,0.0,PASS
+La Fenice,1920.0,3027,0,0.0,PASS
+La Fenice,1920.01,3027,0,0.0,PASS
+La Fenice,1925.0,3027,0,0.0,PASS
+La Fenice,1925.01,3027,0,0.0,PASS
+La Fenice,1930.0,3027,0,0.0,PASS
+La Fenice,1930.01,3027,0,0.0,PASS
+La Fenice,1940.0,3027,0,0.0,PASS
+La Fenice,1940.01,3027,0,0.0,PASS
+La Fenice,1950.0,3027,0,0.0,PASS
+La Fenice,1950.01,3027,0,0.0,PASS
+La Fenice,1960.0,3027,0,0.0,PASS
+La Fenice,1960.01,3027,0,0.0,PASS
+La Fenice,1962.0,3027,0,0.0,PASS
+La Fenice,1962.01,3027,0,0.0,PASS
+La Fenice,1970.0,3027,0,0.0,PASS
+La Fenice,1970.01,3027,0,0.0,PASS
+La Fenice,1980.0,3027,0,0.0,PASS
+La Fenice,1980.01,3027,0,0.0,PASS
+La Fenice,1990.0,3027,0,0.0,PASS
+La Fenice,1990.01,3027,0,0.0,PASS
+La Fenice,2000.0,3027,0,0.0,PASS
+La Fenice,2000.01,3027,0,0.0,PASS
+La Fenice,2026.0,3027,0,0.0,PASS
 Molino Stucky,1885.52,409,0,0.0,PASS
 Molino Stucky,1886.68,409,0,0.0,PASS
 Molino Stucky,1887.84,527,0,0.0,PASS
@@ -919,3 +1141,113 @@ Santa Lucia Station,1990.01,2449,0,0.0,PASS
 Santa Lucia Station,2000.0,2449,0,0.0,PASS
 Santa Lucia Station,2000.01,2449,0,0.0,PASS
 Santa Lucia Station,2026.0,2449,0,0.0,PASS
+St Mark's Campanile rubble,1902.57,30,0,0.0,PASS
+St Mark's Campanile rubble,1902.57,73,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,100,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,152,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,165,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,170,0,0.0,PASS
+St Mark's Campanile rubble,1902.58,262,0,0.0,PASS
+St Mark's Campanile rubble,1902.59,1199,0,0.0,PASS
+St Mark's Campanile rubble,1902.59,1291,0,0.0,PASS
+St Mark's Campanile rubble,1902.59,1349,0,0.0,PASS
+St Mark's Campanile rubble,1902.59,1384,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1390,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1393,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1420,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1434,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1459,0,0.0,PASS
+St Mark's Campanile rubble,1902.6,1512,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1529,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1550,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1570,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1584,0,0.0,PASS
+St Mark's Campanile rubble,1902.61,1597,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1606,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1625,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1625,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1660,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1675,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1675,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1684,0,0.0,PASS
+St Mark's Campanile rubble,1902.62,1686,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1686,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1686,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1686,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1704,0,0.0,PASS
+St Mark's Campanile rubble,1902.63,1707,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1721,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1729,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1730,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1730,0,0.0,PASS
+St Mark's Campanile rubble,1902.64,1735,0,0.0,PASS
+St Mark's Campanile rubble,1902.65,1745,0,0.0,PASS
+St Mark's Campanile rubble,1902.65,1745,0,0.0,PASS
+St Mark's Campanile rubble,1902.65,1745,0,0.0,PASS
+St Mark's Campanile rubble,1902.65,1745,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.66,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.67,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.67,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.67,1748,0,0.0,PASS
+St Mark's Campanile rubble,1902.68,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.68,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.68,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.68,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1757,0,0.0,PASS
+St Mark's Campanile rubble,1902.69,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.7,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.71,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.72,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.72,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.73,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.73,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.74,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.74,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.74,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.74,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.75,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.75,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.77,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.77,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.77,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.77,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.79,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.79,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.79,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.79,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.8,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.8,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.8,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.81,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.81,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.81,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.82,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.82,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.85,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.85,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.86,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.88,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.89,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.89,1758,0,0.0,PASS
+St Mark's Campanile rubble,1902.9,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.29,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
+St Mark's Campanile rubble,1903.3,1758,0,0.0,PASS
