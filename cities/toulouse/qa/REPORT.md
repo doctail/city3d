@@ -1,6 +1,6 @@
 # QA toulouse
 
-Generato da `python -m kit.qa` il 2026-12-25 08:30. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-25 08:54. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -75,7 +75,7 @@ Generato da `python -m kit.qa` il 2026-12-25 08:30. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (7 s)
+- **PASS** costo dei cambi (9 s)
   - oggetti citta' 699, cambi in tutto il video 25337, max in un fotogramma 274 (~3 s), costo dei soli cambi ~0.08 h (budget 1.0 h)
 - **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 18.1 s (354-372 s); 3 oltre 15 s: 268-285, 309-324, 354-372
@@ -90,7 +90,7 @@ Generato da `python -m kit.qa` il 2026-12-25 08:30. Esito complessivo: **WARN**
 
 ## f) Fotogrammi locali
 
-- **PASS** render locale: 8 fotogrammi in 1277 s
+- **PASS** render locale: 8 fotogrammi in 1304 s
   - cities/toulouse/qa/render.log
 - **PASS** foglio contatti
   - cities/toulouse/qa/contact.jpg: guardalo prima del pod (strade come nastri chiari, centro pieno)
