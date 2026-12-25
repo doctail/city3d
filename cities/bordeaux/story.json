@@ -2494,7 +2494,10 @@
      "theatre"
     ],
     "conf": "high",
-    "weight": 6
+    "weight": 6,
+    "orbit_az": 265,
+    "orbit_el": 28,
+    "orbit_d": 300
    },
    {
     "y0": 1823,
@@ -2550,7 +2553,9 @@
      "chaban"
     ],
     "conf": "high",
-    "weight": 6
+    "weight": 6,
+    "orbit_d": 650,
+    "orbit_el": 36
    }
   ],
   "rmin": 0.5,
@@ -2639,7 +2644,35 @@
     "until_t": 130,
     "deg_s": 3.0,
     "ramp": 20
-   }
+   },
+   "hero": [
+    {
+     "target": "Submarine base",
+     "titles": [
+      "The submarine base (1943)"
+     ],
+     "cam": [
+      1050,
+      3000,
+      430
+     ],
+     "look": [
+      1600,
+      3590
+     ],
+     "city": [
+      0,
+      0
+     ],
+     "sweep": 30,
+     "blend": 3.0,
+     "lift": 0,
+     "pivot": [
+      1600,
+      3590
+     ]
+    }
+   ]
   },
   "early": {
    "until_year": 1100,
