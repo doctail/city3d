@@ -1673,19 +1673,14 @@
  "landmarks": [
   {
    "name": "Palais Gallien",
-   "kind": "amphitheatre",
+   "kind": "bdx_gallien",
    "at": [
     44.8477,
     -0.583
    ],
    "footprint": "none",
    "params": {
-    "style": "roman",
-    "a_out": 66,
-    "b_out": 56,
-    "h": 25,
-    "arena_k": 0.52,
-    "c": "limestone"
+    "ang": 135
    },
    "phases": [
     {
@@ -1699,7 +1694,7 @@
     "burd"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified].",
+   "note": "Stylised from published dimensions; details approximate.",
    "demolished": [
     1793,
     1794
@@ -1707,19 +1702,14 @@
   },
   {
    "name": "Palais Gallien gate",
-   "kind": "gate_towers",
+   "kind": "bdx_gallien_gate",
    "at": [
-    44.8478,
-    -0.5832
+    44.848107,
+    -0.58357
    ],
    "footprint": "none",
    "params": {
-    "h": 16,
-    "tower_r": 4,
-    "gap": 6,
-    "depth": 5,
-    "arch_w": 5,
-    "arch_h": 9
+    "ang": 135
    },
    "phases": [
     {
@@ -1732,22 +1722,18 @@
     "gallien"
    ],
    "conf": "low",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Cathedral of Saint-Andre",
-   "kind": "cathedral",
+   "kind": "bdx_saint_andre",
    "at": [
-    44.8378,
-    -0.5776
+    44.837673,
+    -0.577794
    ],
    "footprint": "none",
    "params": {
-    "l": 124,
-    "w": 44,
-    "nave_h": 29,
-    "tower_h": 81,
-    "ang": 0
+    "ang": 11
    },
    "phases": [
     {
@@ -1761,19 +1747,17 @@
     "timeline"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Basilica of Saint-Seurin",
-   "kind": "church",
+   "kind": "bdx_saint_seurin",
    "at": [
-    44.84258,
-    -0.58527
+    44.843282,
+    -0.585623
    ],
    "footprint": "none",
    "params": {
-    "l": 75,
-    "w": 35,
     "ang": 0
    },
    "phases": [
@@ -1787,25 +1771,30 @@
     "seurin"
    ],
    "conf": "low",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Abbey of Sainte-Croix",
-   "kind": "church",
+   "kind": "bdx_sainte_croix",
    "at": [
-    44.8312,
-    -0.5615
+    44.831051,
+    -0.560996
    ],
    "footprint": "none",
    "params": {
-    "l": 70,
-    "w": 32,
-    "ang": 0
+    "ang": -5
    },
    "phases": [
     {
      "y": 1050,
      "y1": 1120
+    },
+    {
+     "y": 1861,
+     "y1": 1865,
+     "groups": [
+      "north_tower"
+     ]
     }
    ],
    "label": true,
@@ -1813,20 +1802,18 @@
     "walls"
    ],
    "conf": "low",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Basilica of Saint-Michel",
-   "kind": "church",
+   "kind": "bdx_saint_michel",
    "at": [
-    44.8344,
-    -0.565
+    44.83438,
+    -0.56505
    ],
    "footprint": "none",
    "params": {
-    "l": 73,
-    "w": 38,
-    "ang": 0
+    "ang": -8
    },
    "phases": [
     {
@@ -1839,26 +1826,31 @@
     "michel"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Spire of Saint-Michel",
-   "kind": "bell_tower",
+   "kind": "bdx_fleche",
    "at": [
-    44.83455,
-    -0.5657
+    44.834371,
+    -0.565936
    ],
    "footprint": "none",
    "params": {
-    "style": "gothic",
-    "h": 114,
-    "w": 17,
-    "octagonal": true
+    "ang": -8
    },
    "phases": [
     {
      "y": 1472,
      "y1": 1491.9
+    },
+    {
+     "y": 1486,
+     "y1": 1491.9,
+     "groups": [
+      "spire"
+     ],
+     "d": 1768.7
     }
    ],
    "label": true,
@@ -1866,25 +1858,19 @@
     "michel"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified].",
-   "demolished": [
-    1768.7,
-    1768.75
-   ]
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Spire of Saint-Michel rebuilt",
-   "kind": "bell_tower",
+   "kind": "bdx_fleche",
    "at": [
-    44.83455,
-    -0.5657
+    44.834371,
+    -0.565936
    ],
    "footprint": "none",
    "params": {
-    "style": "gothic",
-    "h": 114,
-    "w": 17,
-    "octagonal": true
+    "ang": -8,
+    "spire_only": true
    },
    "phases": [
     {
@@ -1897,21 +1883,19 @@
     "michel"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified].",
+   "note": "Stylised from published dimensions; details approximate.",
    "label_name": "Spire of Saint-Michel"
   },
   {
    "name": "Tour Pey-Berland",
-   "kind": "bell_tower",
+   "kind": "bdx_pey_berland",
    "at": [
-    44.83775,
-    -0.5764
+    44.837601,
+    -0.576616
    ],
    "footprint": "none",
    "params": {
-    "style": "gothic",
-    "h": 66,
-    "w": 14
+    "ang": 11
    },
    "phases": [
     {
@@ -1924,24 +1908,18 @@
     "pey"
    ],
    "conf": "medium",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Grosse Cloche",
-   "kind": "gate_towers",
+   "kind": "bdx_grosse_cloche",
    "at": [
     44.83545,
     -0.57155
    ],
    "footprint": "none",
    "params": {
-    "h": 40,
-    "tower_r": 6,
-    "gap": 8,
-    "depth": 8,
-    "arch_w": 5,
-    "arch_h": 8,
-    "tower_plan": "round"
+    "ang": 8
    },
    "phases": [
     {
@@ -1954,24 +1932,18 @@
     "cloche"
    ],
    "conf": "low",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Porte Cailhau",
-   "kind": "gate_towers",
+   "kind": "bdx_porte_cailhau",
    "at": [
-    44.83867,
-    -0.56856
+    44.83875,
+    -0.568495
    ],
    "footprint": "none",
    "params": {
-    "h": 35,
-    "tower_r": 5,
-    "gap": 7,
-    "depth": 10,
-    "arch_w": 5,
-    "arch_h": 8,
-    "tower_plan": "round"
+    "ang": 108
    },
    "phases": [
     {
@@ -1984,7 +1956,7 @@
     "cailhau"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Chateau Trompette (first castle)",
@@ -1998,12 +1970,14 @@
     "l": 110,
     "w": 90,
     "h": 16,
-    "cones": true
+    "cones": true,
+    "c": "#cfc7b3",
+    "roof_c": "slate"
    },
    "phases": [
     {
      "y": 1453,
-     "y1": 1455
+     "y1": 1454
     }
    ],
    "label": true,
@@ -2020,18 +1994,14 @@
   },
   {
    "name": "Chateau Trompette citadel",
-   "kind": "genova_fort",
+   "kind": "bdx_citadel",
    "at": [
     44.8453,
     -0.5715
    ],
    "footprint": "none",
    "params": {
-    "shape": "star",
-    "l": 340,
-    "w": 340,
-    "h": 14,
-    "keep_h": 26
+    "r": 170
    },
    "phases": [
     {
@@ -2109,25 +2079,33 @@
   },
   {
    "name": "Place de la Bourse",
-   "kind": "palace_courtyard",
+   "kind": "bdx_bourse",
    "at": [
-    44.8414,
-    -0.5701
+    44.841283,
+    -0.57018
    ],
    "footprint": "none",
    "params": {
-    "l": 120,
-    "w": 60,
-    "h": 20,
-    "wing_w": 16,
-    "ang": 80,
-    "c": "limestone",
-    "fountain": false
+    "ang": 108
    },
    "phases": [
     {
      "y": 1730,
      "y1": 1754.9
+    },
+    {
+     "y": 1869,
+     "y1": 1869.5,
+     "groups": [
+      "fountain"
+     ]
+    },
+    {
+     "y": 2006,
+     "y1": 2006.5,
+     "groups": [
+      "mirror"
+     ]
     }
    ],
    "label": true,
@@ -2135,7 +2113,7 @@
     "bourse"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Palais Rohan (City Hall)",
@@ -2167,17 +2145,14 @@
   },
   {
    "name": "Grand Theatre",
-   "kind": "genova_opera",
+   "kind": "bdx_grand_theatre",
    "at": [
-    44.84255,
-    -0.57415
+    44.842577,
+    -0.573664
    ],
    "footprint": "none",
    "params": {
-    "l": 88,
-    "w": 47,
-    "h": 22,
-    "ang": 0
+    "ang": 8
    },
    "phases": [
     {
@@ -2190,20 +2165,18 @@
     "theatre"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Column of the Girondins",
-   "kind": "park_structure",
+   "kind": "bdx_girondins",
    "at": [
     44.8451,
     -0.5745
    ],
    "footprint": "none",
    "params": {
-    "kind": "obelisk",
-    "h": 54,
-    "r": 9
+    "ang": 12
    },
    "phases": [
     {
@@ -2216,7 +2189,7 @@
     "quinc"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Gare Saint-Jean",
@@ -2303,16 +2276,14 @@
   },
   {
    "name": "Cite du Vin",
-   "kind": "modern_shell",
+   "kind": "bdx_cite_vin",
    "at": [
-    44.8625,
-    -0.5503
+    44.862352,
+    -0.550025
    ],
    "footprint": "none",
    "params": {
-    "shape": "helmet",
-    "h": 36,
-    "c": "#d8c27a"
+    "ang": -36
    },
    "phases": [
     {
@@ -2325,7 +2296,39 @@
     "bdxen"
    ],
    "conf": "medium",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
+  },
+  {
+   "name": "Pont de pierre",
+   "kind": "bdx_pont_pierre",
+   "line": [
+    [
+     44.838452,
+     -0.566992
+    ],
+    [
+     44.840036,
+     -0.560656
+    ]
+   ],
+   "params": {
+    "n": 17,
+    "w": 19,
+    "deck_z": 7
+   },
+   "footprint": "none",
+   "phases": [
+    {
+     "y": 1812,
+     "y1": 1822.3
+    }
+   ],
+   "label": true,
+   "src": [
+    "gare"
+   ],
+   "conf": "high",
+   "note": "Stylised from published dimensions; details approximate."
   }
  ],
  "regia": {

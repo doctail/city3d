@@ -1956,11 +1956,11 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
     ctx = Ctx(name, F, prm, fp, line, bh, style)
     y_first = min(q['y'] for q in _phases(lm))
     win = prm.get('windows')
-    if win is None: win = not (kind in STONE_KINDS or (kind in STONE_BEFORE and y_first < STONE_BEFORE[kind]))
+    if win is None: win = not (kind in STONE_KINDS or kind.startswith('bdx_') or (kind in STONE_BEFORE and y_first < STONE_BEFORE[kind]))
     ctx.windows = bool(win)
     B = PRESETS[kind](ctx)
     parts = assign_years(B.parts, lm)
-    if kind.startswith('genova_'):
+    if kind.startswith(('genova_', 'bdx_')):
         for p in parts: p['gz'] = [_r2(F.cx), _r2(F.cy)]   # base rigida unica sul rilievo
     for p in parts: p['name'] = name
     parts = [dict(sorted(p.items())) for p in parts]
@@ -2064,5 +2064,8 @@ def main(argv=None):
     print(__doc__); return 2
 
 
-if __name__ == '__main__':
-    sys.exit(main())
+from . import bordeaux_presets  # noqa: E402,F401  (preset 'bdx_*')
+
+if __name__ == '__main__':   # con -m questo modulo e' '__main__': si usa quello importato, che ha anche i preset bdx_*
+    from kit.landmarks_kit import main as _main
+    sys.exit(_main())
