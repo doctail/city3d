@@ -2464,6 +2464,7 @@
     "aisle_h": 14,
     "crossing": "none",
     "facade_towers": 0,
+    "facade_proud": 0.8,
     "ang": 8,
     "c": "#d5a797",
     "roof_c": "#c19481"
@@ -2498,8 +2499,8 @@
    },
    "phases": [
     {
-     "y": 1100,
-     "y1": 1180
+     "y": 1090,
+     "y1": 1120
     }
    ],
    "label": true,
@@ -2521,6 +2522,7 @@
     "w": 22,
     "nave_h": 30,
     "facade_towers": 0,
+    "facade_proud": 0.8,
     "ang": 0,
     "c": "#ca9a8a",
     "roof_c": "#c19481"
@@ -2578,6 +2580,7 @@
     "w": 40,
     "nave_h": 28,
     "tower_h": 45,
+    "facade_proud": 0.8,
     "ang": 5,
     "c": "#d5a797",
     "roof_c": "#c19481"

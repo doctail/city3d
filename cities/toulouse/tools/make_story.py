@@ -126,11 +126,11 @@ def lm(name, kind, at, y0, y1, s, fp='none', **p):
     return {'name': name, 'kind': kind, 'at': at, 'footprint': fp, 'params': p, 'phases': [{'y': y0, 'y1': y1}], 'label': True, 'src': [s], 'conf': 'medium'}
 BR = '#d5a797'; BR2 = '#ca9a8a'   # mattone rosato spento (mai arancio)
 landmarks = [
- lm('Saint-Sernin', 'cathedral', [43.60838, 1.44197], 1080, 1120, 'SER', l=115, w=64, nave_h=22, aisle_h=14, crossing='none', facade_towers=0, ang=8, c=BR),
- lm('Saint-Sernin tower', 'bell_tower', [43.60840, 1.44225], 1100, 1180, 'SER', plan='octagon', style='gothic', w=13, h=65, c=BR),
- lm('Jacobins', 'church', [43.60375, 1.44035], 1230, 1335, 'JAC', l=80, w=22, nave_h=30, facade_towers=0, ang=0, c=BR2),
+ lm('Saint-Sernin', 'cathedral', [43.60838, 1.44197], 1080, 1120, 'SER', l=115, w=64, nave_h=22, aisle_h=14, crossing='none', facade_towers=0, facade_proud=0.8, ang=8, c=BR),
+ lm('Saint-Sernin tower', 'bell_tower', [43.60840, 1.44225], 1090, 1120, 'SER', plan='octagon', style='gothic', w=13, h=65, c=BR),
+ lm('Jacobins', 'church', [43.60375, 1.44035], 1230, 1335, 'JAC', l=80, w=22, nave_h=30, facade_towers=0, facade_proud=0.8, ang=0, c=BR2),
  lm('Jacobins tower', 'bell_tower', [43.60391, 1.44055], 1294, 1299, 'JAC', plan='octagon', style='gothic', w=9, h=45, c=BR2),
- lm('Cathedral', 'cathedral', [43.60000, 1.45070], 1272, 1310, 'TL', l=100, w=40, nave_h=28, tower_h=45, ang=5, c=BR),
+ lm('Cathedral', 'cathedral', [43.60000, 1.45070], 1272, 1310, 'TL', l=100, w=40, nave_h=28, tower_h=45, facade_proud=0.8, ang=5, c=BR),
  lm('Hotel d\'Assezat', 'palace_courtyard', [43.60038, 1.44188], 1555, 1562, 'TL', l=40, w=35, h=18, ang=10, c=BR),
  lm('Capitole', 'palace_courtyard', [43.60440, 1.44440], 1750, 1760, 'CAP', l=125, w=70, h=20, ang=277, c=BR, windows=True, portal_c='#e6ddd0', corner_towers=False),
  lm('La Grave dome', 'church_dome', [43.60080, 1.43160], 1758, 1845, 'TL', size=34, c=BR, dome_c='#5f8f7c'),
