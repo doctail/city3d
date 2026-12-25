@@ -79,10 +79,31 @@ def bdx_saint_andre(ctx):
     W0, E = -62.0, 46.0                      # facciata ovest, fine del rettangolo del coro
     xc, th = 8.0, 9.0                        # centro e semilarghezza del transetto
     TT = 22.0                                # semilunghezza del transetto
+    # chiesa romanica consacrata nel 1096 (forma stilizzata): bassa, archi a tutto sesto, coppi, niente guglie
+    R0, RA = 'rom', 'rom_east'
+    _box(B, F, W0 + 2, xc - 6, -9.0, 9.0, 0, 14, ST2, 0.2, R0); _gab(B, F, W0 + 2, xc - 6, -9.5, 9.5, 14, 6.0, 0.5, roof=TILE, c=ST2, g=R0)
+    s = W0 + 7.0
+    while s < xc - 10:
+        for sg in (-1, 1):
+            _box(B, F, s - 0.8, s + 0.8, sg * 9.0 - 1.0, sg * 9.0 + 1.0, 0, 11, ST, 0.3, R0)
+            _arch(B, F, s + 4.0, sg * 9.05, 'v', 2.0, 6, 9.5, 0.32, R0, pointed=False)
+        s += 8.0
+    for t, w in ((0, 4.0), (-5.2, 1.8), (5.2, 1.8)): _arch(B, F, W0 + 1.95, t, 'u', w, 0.2, 5.0, 0.4, R0, pointed=False)
+    _box(B, F, xc - 6, xc + 6, -16, 16, 0, 15, ST2, 0.25, RA); _gab(B, F, xc - 6, xc + 6, -16, 16, 15, 5.5, 0.55, roof=TILE, c=ST2, along='v', g=RA)
+    _box(B, F, xc + 6, 34, -8.5, 8.5, 0, 13, ST2, 0.1, RA); _gab(B, F, xc + 6, 34, -9.0, 9.0, 13, 5.0, 0.45, roof=TILE, c=ST2, g=RA)
+    B.prism(F.ell(34, 0, 8.5, 8.5, 10, -math.pi / 2, math.pi / 2), 0, 11, ST2, A_STONE, 0.12, RA, simp=0)
+    x_, y_ = F.at(34, 0); B.cone(x_, y_, 8.9, 0.3, 11, 16, TILE, A_STONE, 0.48, RA, seg=16)
+    for t in (-12, 12):
+        B.prism(F.ell(xc + 6, t, 4, 4, 8, -math.pi / 2, math.pi / 2), 0, 8, ST, A_STONE, 0.14, RA, simp=0, top=TILE)
+    _box(B, F, xc - 5, xc + 5, -5, 5, 15, 26, ST, 0.7, RA)   # torre di crociera tozza
+    for d in (-1, 1):
+        for o in (-1.8, 1.8):
+            _arch(B, F, xc + d * 5.05, o, 'u', 1.8, 21, 23.5, 0.75, RA, pointed=False); _arch(B, F, xc + o, d * 5.05, 'v', 1.8, 21, 23.5, 0.75, RA, pointed=False)
+    B.hip(F.rect(xc - 5.6, xc + 5.6, -5.6, 5.6), 26, 6.0, TILE, 0.9, RA)
     _box(B, F, W0 - 0.8, E, -11.5, 11.5, 0, 1.2, ST2, 0.0, 'found')
     # navata alta e stretta, contrafforti, finestre
     _box(B, F, W0, xc - th, -9.5, 9.5, 0, 25, ST, 0.2, 'nave')
-    _gab(B, F, W0 + 0.6, xc - th, -10.0, 10.0, 25, 9.5, 0.5)
+    _gab(B, F, W0 + 0.6, xc - th, -10.0, 10.0, 25, 9.5, 0.5, g='nave')
     s = W0 + 1.0
     while s < xc - th - 3:
         for sg in (-1, 1):
@@ -106,7 +127,7 @@ def bdx_saint_andre(ctx):
         a = -math.pi / 2 + math.pi * (i + 0.5) / 6
         ps, pt = E + 19.5 * math.cos(a), 19.5 * math.sin(a)
         _cyl(B, F, ps, pt, 1.2, 0, 22, ST, 0.14, 'apse', 8); _pin(B, F, ps, pt, 1.5, 22, 30, 0.16, 'apse')
-        B.beam(F.p3(ps, pt, 20.5), F.p3(E + 11 * math.cos(a), 11 * math.sin(a), 27), 0.9, 1.1, ST3, A_STONE, 0.18, 'apse')
+        B.beam(F.p3(ps, pt, 20.5), F.p3(E + 11 * math.cos(a), 11 * math.sin(a), 27), 0.9, 1.1, ST3, A_STONE, 0.18, 'flyer')
     B.prism(F.ell(E, 0, 15, 15, 12, -math.pi / 2, math.pi / 2), 0, 13, ST, A_STONE, 0.1, 'apse', top=TILE, simp=0)
     B.prism(F.ell(E, 0, 11, 11, 10, -math.pi / 2, math.pi / 2), 13, 30, ST, A_STONE, 0.12, 'apse', simp=0)
     for i in range(10):   # tetto dell'abside in ardesia, a ventaglio
@@ -114,16 +135,16 @@ def bdx_saint_andre(ctx):
         am = (a0 + a1) / 2
         _arch(B, F, E + 11 * math.cos(am), 11 * math.sin(am), 'u' if abs(math.cos(am)) > 0.7 else 'v', 1.8, 18, 25, 0.2, 'apse')
     ax, ay = F.at(E, 0)
-    B.cone(ax, ay, 11.3, 0.3, 30, 40, SLATE, A_STONE, 0.22, 'roof', seg=20)
-    _box(B, F, xc + th, E, -11, 11, 0, 30, ST, 0.24, 'nave'); _gab(B, F, xc + th, E, -11.3, 11.3, 30, 10, 0.3)
+    B.cone(ax, ay, 11.3, 0.3, 30, 40, SLATE, A_STONE, 0.22, 'apse', seg=20)
+    _box(B, F, xc + th, E, -11, 11, 0, 30, ST, 0.24, 'choir'); _gab(B, F, xc + th, E, -11.3, 11.3, 30, 10, 0.3, g='choir')
     for sg in (-1, 1):
-        _box(B, F, xc + th, E, sg * 11 - 6 * (sg < 0), sg * 11 + 6 * (sg > 0), 0, 13, ST, 0.15, 'nave', top=TILE)
+        _box(B, F, xc + th, E, sg * 11 - 6 * (sg < 0), sg * 11 + 6 * (sg > 0), 0, 13, ST, 0.15, 'choir', top=TILE)
         for k in range(4):
             s = xc + th + 3 + k * 8.5
-            _flyer(B, F, s, sg * 11, sg * 18.5, 26, 21, 0.26)
-            _arch(B, F, s + 3.5, sg * 11.05, 'v', 3.0, 16, 25, 0.28, 'nave')
+            _flyer(B, F, s, sg * 11, sg * 18.5, 26, 21, 0.26, g='flyer')
+            _arch(B, F, s + 3.5, sg * 11.05, 'v', 3.0, 16, 25, 0.28, 'choir')
     # transetto
-    _box(B, F, xc - th, xc + th, -TT, TT, 0, 30, ST, 0.34, 'transept'); _gab(B, F, xc - th, xc + th, -TT, TT, 30, 10, 0.42, along='v')
+    _box(B, F, xc - th, xc + th, -TT, TT, 0, 30, ST, 0.34, 'transept'); _gab(B, F, xc - th, xc + th, -TT, TT, 30, 10, 0.42, along='v', g='transept')
     for sg in (-1, 1):
         te = sg * (TT + 0.1)
         _arch(B, F, xc, te, 'v', 5.0, 0.2, 7, 0.45, 'transept')
@@ -140,7 +161,7 @@ def bdx_saint_andre(ctx):
             for d in (-1, 1):
                 _arch(B, F, s + d * 3.05, t, 'u', 2.4, 31.5, top - 4.5, 0.63, 'towers'); _arch(B, F, s, t + d * 3.05, 'v', 2.4, 31.5, top - 4.5, 0.63, 'towers')
             _box(B, F, s - 3.5, s + 3.5, t - 3.5, t + 3.5, top, top + 0.8, ST3, 0.66, 'towers')
-            if sg > 0: _spire(B, F, s, t, 3.6, top + 0.8, 81.0, 0.8)
+            if sg > 0: _spire(B, F, s, t, 3.6, top + 0.8, 81.0, 0.8, g='spire')
             else: _cone(B, F, s, t, 4.0, 0.3, top + 0.8, top + 7, SLATE, 0.7, 'towers', 8)
     _cone(B, F, xc, 0, 1.6, 0.1, 39, 52, LEAD, 0.75, 'crossing')
     return B

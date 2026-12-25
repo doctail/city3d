@@ -1983,7 +1983,7 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
         tp = max(parts, key=part_top) if parts else None
         if tp is not None and kind in ('cathedral', 'church', 'church_dome', 'central_church', 'bell_tower', 'campanile'):
             s = part_shape(tp); lx, ly = (s.centroid.x, s.centroid.y) if s is not None else (lx, ly)
-        label = {'name': lm.get('label_name', name), 'x': round(lx, 1), 'y': round(ly, 1), 'z': round(top, 1), 'from': round(min(ys), 2) if ys else None}
+        label = {'name': lm.get('label_name', name), 'x': round(lx, 1), 'y': round(ly, 1), 'z': round(float(lm.get('label_z', top)), 1), 'from': round(min(ys), 2) if ys else None}
         if ds and len(ds) == len(parts): label['to'] = round(max(ds), 2)
         if lm.get('icon'): label['icon'] = lm['icon']
     return parts, clear, label

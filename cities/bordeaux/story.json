@@ -1787,7 +1787,65 @@
    "phases": [
     {
      "y": 1080,
-     "y1": 1095.9
+     "y1": 1095.9,
+     "groups": [
+      "found"
+     ]
+    },
+    {
+     "y": 1080,
+     "y1": 1095.9,
+     "groups": [
+      "rom"
+     ],
+     "d": 1200
+    },
+    {
+     "y": 1080,
+     "y1": 1095.9,
+     "groups": [
+      "rom_east"
+     ],
+     "d": 1279
+    },
+    {
+     "y": 1201,
+     "y1": 1250,
+     "groups": [
+      "nave",
+      "facade"
+     ]
+    },
+    {
+     "y": 1280,
+     "y1": 1350,
+     "groups": [
+      "apse",
+      "choir"
+     ]
+    },
+    {
+     "y": 1300,
+     "y1": 1350,
+     "groups": [
+      "transept",
+      "crossing"
+     ]
+    },
+    {
+     "y": 1325,
+     "y1": 1350,
+     "groups": [
+      "towers",
+      "spire"
+     ]
+    },
+    {
+     "y": 1500,
+     "y1": 1550,
+     "groups": [
+      "flyer"
+     ]
     }
    ],
    "label": true,
@@ -1796,7 +1854,8 @@
     "timeline"
    ],
    "conf": "high",
-   "note": "Stylised from published dimensions; details approximate."
+   "note": "Stylised; Romanesque church of 1096 (form not documented), Gothic nave 13th c., choir and transept c.1280-1350, north spires c.1325-1350 (en.wikipedia, fr.wikipedia).",
+   "label_z": 40
   },
   {
    "name": "Basilica of Saint-Seurin",
@@ -2855,7 +2914,10 @@
     "conf": "medium",
     "target": "Palais Gallien",
     "shot": "medium",
-    "kind": "legend"
+    "kind": "legend",
+    "orbit_az": 20,
+    "orbit_d": 560,
+    "orbit_el": 42
    },
    {
     "y": 210,
@@ -3045,7 +3107,10 @@
     "conf": "high",
     "target": "Cathedral of Saint-Andre",
     "shot": "close",
-    "kind": "people"
+    "kind": "people",
+    "orbit_az": 110,
+    "orbit_d": 520,
+    "orbit_el": 40
    },
    {
     "y": 1154,
@@ -3841,7 +3906,7 @@
   ],
   "label_years": false,
   "recap": {
-   "seconds": 20,
+   "seconds": 8,
    "text": "2,000 years on the crescent"
   },
   "cta": "Which city should grow next? Tell me in the comments",
