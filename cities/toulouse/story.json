@@ -2639,6 +2639,7 @@
     "h": 18,
     "ang": 277,
     "c": "#d5a797",
+    "clear_fine": true,
     "roof_c": "#c19481"
    },
    "phases": [

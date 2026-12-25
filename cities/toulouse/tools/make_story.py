@@ -134,7 +134,7 @@ landmarks = [
  lm('Jacobins tower', 'bell_tower', [43.60391, 1.44055], 1294, 1299, 'JAC', plan='octagon', style='gothic', w=9, h=45, c=BR2),
  lm('Cathedral', 'cathedral', [43.60000, 1.45070], 1272, 1310, 'TL', l=100, w=40, nave_h=28, tower_h=45, facade_proud=0.8, ang=5, c=BR),
  lm('Hotel d\'Assezat', 'palace_courtyard', [43.60038, 1.44188], 1555, 1562, 'TL', l=40, w=35, h=18, ang=10, c=BR),
- lm('Capitole', 'toulouse_capitole', [43.60450, 1.44455], 1750, 1760, 'CAP', l=128, w=70, h=18, ang=277, c=BR),
+ lm('Capitole', 'toulouse_capitole', [43.60450, 1.44455], 1750, 1760, 'CAP', l=128, w=70, h=18, ang=277, c=BR, clear_fine=True),
  lm('La Grave dome', 'church_dome', [43.60081, 1.43298], 1758, 1845, 'TL', size=34, c=BR, dome_c='#5f8f7c'),
  lm('Matabiau station', 'station', [43.61140, 1.45360], 1903, 1905, 'GAR', l=110, w=50, h=16, ang=80),
 ]

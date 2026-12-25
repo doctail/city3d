@@ -421,7 +421,7 @@ if LM:   # monumenti modellati: gli edifici (veri e storici) dentro le loro impr
     for c_ in [c_ for c_ in LM['clear'] if isinstance(c_, dict)]:
         _cp = _prep(Polygon(c_['r']).buffer(0))
         for b_ in blds:
-            if _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))): b_['d'] = min(b_.get('d', 99999), c_['y'])
+            if _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))): b_['d'] = min(b_.get('d', 99999), c_['y']); b_['dfine'] = b_.get('dfine') or c_.get('fine', 0)
         blds = [b_ for b_ in blds if b_.get('d', 99999) > b_['y']]
     log('monumenti:', len(LM['parts']), 'parti; tolti', _n0 - len(blds), 'edifici nelle impronte')
 if '--crop' in a:   # prove locali con poca memoria: solo gli edifici dentro un rettangolo (metri)
