@@ -1,0 +1,336 @@
+{
+ "name": "toulouse",
+ "_doc": "Toulouse (France). Generato da kit/city_json.py da cities/toulouse/story.json (preset 'mediterranean'). Non modificare a mano: cambia la story e rigenera.",
+ "_generated_by": "kit/city_json.py",
+ "lat0": 43.6045,
+ "lon0": 1.444,
+ "radius_m": 9000.0,
+ "hist": "hist_toulouse",
+ "story": "cities/toulouse/story.json",
+ "core_box": [
+  -9000.0,
+  -9000.0,
+  9000.0,
+  9000.0
+ ],
+ "forest_box": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "parks": [],
+ "roads": [],
+ "outer": {
+  "centers": [
+   [
+    43.6045,
+    1.444
+   ]
+  ],
+  "curve": [
+   [
+    0,
+    9999
+   ],
+   [
+    1,
+    9999
+   ]
+  ],
+  "max": 9999
+ },
+ "min_area_m2": 12,
+ "land_half_m": 40000,
+ "grid_deg": 0,
+ "marsh": false,
+ "haze_k": 42000,
+ "water_z": -1.5,
+ "view_transform": "Standard",
+ "look": "None",
+ "exposure": -2.45,
+ "sun_el": 38,
+ "sun_rot": 230,
+ "park_trees": 0.02,
+ "block_trees": 0.0008,
+ "tree_scale": [
+  2.4,
+  4.2
+ ],
+ "tree_lift": 2.5,
+ "land_from_buildings": true,
+ "land_close": 15,
+ "blocks_by_building": true,
+ "urban_ground": "footprints",
+ "urban_buffer": 2.0,
+ "urban_close": 2.0,
+ "dur_min": 0.003,
+ "merge_parts": true,
+ "dem_band": 30.0,
+ "bin": 10,
+ "dbin": 50,
+ "rewind_hold": 4,
+ "ms_per_cambio": 12.0,
+ "budget_cambi_h": 1.0,
+ "field_colors": [
+  "#77814a",
+  "#8a8f55",
+  "#9b955f",
+  "#6d7a43",
+  "#a59c6a"
+ ],
+ "dem_exag": 1.6,
+ "style": {
+  "haze": [
+   0.62,
+   0.72,
+   0.84
+  ],
+  "era_split": 1945,
+  "pitched_until": 1700,
+  "pitched_max_area": 400,
+  "glass": [
+   "#7fb2d0",
+   "#6ea6c8",
+   "#8ec0da"
+  ],
+  "glass_h": 60,
+  "glass_min_area": 400,
+  "window": "#2a3a4a",
+  "wall_anc": [
+   "#b8705c",
+   "#c07d68",
+   "#aa6654",
+   "#c68a73",
+   "#b47462"
+  ],
+  "urban_green": "#7fb04e",
+  "hedge": "#2f6a25",
+  "blocks": "#8f8778",
+  "grass": "#62743f",
+  "tree": "#3a5230",
+  "forest_base": "#5d9c3f",
+  "park_ground": "#5f8a3e",
+  "reclaim": "#c9b993",
+  "urban_phase": "#b8ad98",
+  "street": "#c8bfb2",
+  "rail": "#8a8378",
+  "bridge_deck": "#b9b2a4",
+  "bridge_side": "#a39d92",
+  "smoke": "#3a3532",
+  "smoke_alpha": 0.85,
+  "flood_water": "#7a7058",
+  "water": "#3d6e78",
+  "water2": "#578a93",
+  "water_rough": 0.02,
+  "wave_scale": 0.025,
+  "wave_strength": 0.55,
+  "sky_light": 0.35,
+  "sun_energy": 5.0,
+  "sky_in_reflections": true,
+  "sunset_el": 4.0,
+  "sunset_sun": 9.0,
+  "exp_sunset": 0.35,
+  "twilight_sun": 0.12,
+  "twilight_sky": 0.05,
+  "twilight_sky_col": "#1f2f5a",
+  "exp_twilight": 0.0,
+  "night_bld_off": 0.82,
+  "night_floor_off": 0.45,
+  "night_win_off": 0.22,
+  "night_win": 4.5,
+  "night_street": 0.9,
+  "night_sky": 0.01,
+  "moon": 0.05,
+  "night_ground": [
+   0.6,
+   6.0,
+   0.25
+  ],
+  "night_lamp": "#ffa955",
+  "bulb": 14.0,
+  "bulb_size": 1.6,
+  "no_windows_before": 1300,
+  "wall_old": [
+   "#b8705c",
+   "#c07d68",
+   "#aa6654",
+   "#c68a73",
+   "#b47462",
+   "#cf9c86",
+   "#d9c2b2",
+   "#bd806c",
+   "#a96b5a",
+   "#e0d2c6"
+  ],
+  "roof_old": [
+   "#a85d46",
+   "#b56a50",
+   "#974f3c",
+   "#bd775c",
+   "#9f604d",
+   "#ab654c",
+   "#8c5445",
+   "#c2866c"
+  ],
+  "wall_new": [
+   "#b8705c",
+   "#c07d68",
+   "#aa6654",
+   "#c68a73",
+   "#b47462",
+   "#cf9c86",
+   "#d9c2b2",
+   "#bd806c",
+   "#a96b5a",
+   "#e0d2c6"
+  ],
+  "roof_new": [
+   "#a85d46",
+   "#b56a50",
+   "#974f3c",
+   "#bd775c",
+   "#9f604d",
+   "#ab654c",
+   "#8c5445",
+   "#c2866c"
+  ],
+  "urban": [
+   "#cdbfae",
+   "#c3b4a3",
+   "#d3c6b5",
+   "#bfae9e",
+   "#c9b9a8",
+   "#b8a899"
+  ],
+  "urban_dark": "#d2c6b8",
+  "sun_color": [
+   1.0,
+   0.96,
+   0.92
+  ],
+  "sky_tint": [
+   0.93,
+   0.97,
+   1.06
+  ],
+  "sky_ramp": [
+   [
+    0.55,
+    0.68,
+    0.84
+   ],
+   [
+    0.07,
+    0.22,
+    0.62
+   ],
+   [
+    0.7,
+    0.8,
+    0.92
+   ],
+   [
+    0.36,
+    0.56,
+    0.86
+   ],
+   [
+    0.17,
+    0.4,
+    0.8
+   ]
+  ],
+  "sky_gain": 2.4,
+  "flood_rough": 0.12,
+  "low": [
+   "#b8705c",
+   "#c07d68",
+   "#aa6654",
+   "#c68a73",
+   "#b47462",
+   "#cf9c86",
+   "#d9c2b2",
+   "#bd806c",
+   "#a96b5a",
+   "#e0d2c6"
+  ],
+  "mid": [
+   "#b8705c",
+   "#c07d68",
+   "#aa6654",
+   "#c68a73",
+   "#b47462",
+   "#cf9c86",
+   "#d9c2b2",
+   "#bd806c",
+   "#a96b5a",
+   "#e0d2c6"
+  ],
+  "old_roof": [
+   "#a85d46",
+   "#b56a50",
+   "#974f3c",
+   "#bd775c",
+   "#9f604d",
+   "#ab654c",
+   "#8c5445",
+   "#c2866c"
+  ],
+  "roof": [
+   "#a85d46",
+   "#b56a50",
+   "#974f3c",
+   "#bd775c",
+   "#9f604d",
+   "#ab654c",
+   "#8c5445",
+   "#c2866c"
+  ],
+  "roof_mix": {
+   "flat_old": 0.1,
+   "flat_new": 0.6,
+   "flat": [
+    "#cfc8bb",
+    "#c2bbad",
+    "#d9d2c4",
+    "#b7aea2",
+    "#c4b3a6",
+    "#a9998c"
+   ],
+   "shade": 0.1,
+   "patio": 0.1,
+   "patio_col": [
+    "#8d8474",
+    "#5f6e3f"
+   ]
+  },
+  "water_coat": 0.5,
+  "water_glint": 0.12
+ },
+ "cover": {
+  "cam": [
+   -619,
+   -2343,
+   1034,
+   -290,
+   -182,
+   0
+  ],
+  "lens": 35,
+  "years": [
+   -10,
+   2026
+  ],
+  "night_years": []
+ },
+ "shorts": [
+  [
+   "A",
+   1,
+   15840,
+   22
+  ]
+ ],
+ "haze_start": 3500
+}

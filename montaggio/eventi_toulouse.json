@@ -1,0 +1,832 @@
+{
+ "didascalie": [],
+ "soste": [
+  {
+   "t_in": 23.94,
+   "t_out": 29.94,
+   "title": "Roman Tolosa",
+   "sub": "1st century"
+  },
+  {
+   "t_in": 268.03,
+   "t_out": 280.03,
+   "title": "Saint-Sernin",
+   "sub": "1096"
+  },
+  {
+   "t_in": 339.4,
+   "t_out": 351.4,
+   "title": "The Jacobins",
+   "sub": "14th century"
+  },
+  {
+   "t_in": 383.86,
+   "t_out": 389.86,
+   "title": "The great fire",
+   "sub": "1463"
+  },
+  {
+   "t_in": 445.81,
+   "t_out": 451.81,
+   "title": "The Pont-Neuf",
+   "sub": "1632"
+  },
+  {
+   "t_in": 479.33,
+   "t_out": 491.33,
+   "title": "The Capitole",
+   "sub": "1750"
+  },
+  {
+   "t_in": 535.73,
+   "t_out": 541.73,
+   "title": "The flood",
+   "sub": "1875"
+  },
+  {
+   "t_in": 544.19,
+   "t_out": 556.19,
+   "title": "Matabiau station",
+   "sub": "1905"
+  },
+  {
+   "t_in": 601.36,
+   "t_out": 607.36,
+   "title": "Where Concorde flew",
+   "sub": "1969"
+  }
+ ],
+ "subscribe_t": 90.0,
+ "cards": [
+  {
+   "t_in": 4.4,
+   "t_out": 9.4,
+   "date": "10 BC",
+   "title": "A city on the plain",
+   "lines": [
+    "The Volcae Tectosages held a hill 9 km to the south.",
+    "Roman Tolosa grows down here, on the Garonne."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 10.39,
+   "t_out": 15.39,
+   "date": "AD 2",
+   "title": "The cursed gold",
+   "lines": [
+    "\"He has the gold of Toulouse\": a Roman saying",
+    "for treasure that brings ruin."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 17.7,
+   "t_out": 22.7,
+   "date": "AD 30",
+   "title": "Three kilometres of wall",
+   "lines": [
+    "A Roman brick rampart rings the city, more for prestige than war."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 31.13,
+   "t_out": 36.13,
+   "date": "AD 60",
+   "title": "Queen Pedauque's aqueduct",
+   "lines": [
+    "Legend gave the arches in Saint-Cyprien to a queen.",
+    "They carried Roman water."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 38.19,
+   "t_out": 43.19,
+   "date": "AD 85",
+   "title": "Palladia Tolosa",
+   "lines": [
+    "Emperor Domitian puts the city under Pallas Athena."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 45.25,
+   "t_out": 50.25,
+   "date": "AD 110",
+   "title": "Games at Purpan",
+   "lines": [
+    "An amphitheatre and baths stand west of the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 55.21,
+   "t_out": 60.21,
+   "date": "AD 170",
+   "title": "A city of brick",
+   "lines": [
+    "Good stone is far away, river clay is everywhere.",
+    "Toulouse learns to build in brick."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 66.81,
+   "t_out": 71.81,
+   "date": "AD 250",
+   "title": "The bishop and the bull",
+   "lines": [
+    "Saturninus, tied to a bull, is dragged through the streets.",
+    "Rue du Taur remembers him."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 78.0,
+   "t_out": 83.0,
+   "date": "AD 325",
+   "title": "A poet's school days",
+   "lines": [
+    "The Latin poet Ausonius studies here",
+    "with his uncle, a teacher of rhetoric."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 85.89,
+   "t_out": 90.89,
+   "date": "AD 360",
+   "title": "A tomb that draws crowds",
+   "lines": [
+    "The first bishop rests where Saint-Sernin now stands."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 94.6,
+   "t_out": 99.6,
+   "date": "AD 405",
+   "title": "The bishop who held the gates",
+   "lines": [
+    "Exuperius is remembered for defending the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 100.68,
+   "t_out": 105.68,
+   "date": "AD 418",
+   "title": "Capital of the Visigoths",
+   "lines": [
+    "For nearly a century, a kingdom is ruled from here."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 108.32,
+   "t_out": 113.32,
+   "date": "AD 450",
+   "title": "The golden church",
+   "lines": [
+    "Gold mosaics give the Daurade, \"the golden\", its name."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 115.46,
+   "t_out": 120.46,
+   "date": "AD 476",
+   "title": "King Euric",
+   "lines": [
+    "The Visigoth kingdom declares itself fully independent."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 122.44,
+   "t_out": 127.44,
+   "date": "AD 500",
+   "title": "Laws for a kingdom",
+   "lines": [
+    "Alaric II has Roman law gathered in one book: his Breviary."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 128.02,
+   "t_out": 133.02,
+   "date": "AD 507",
+   "title": "Clovis wins at Vouille",
+   "lines": [
+    "The Visigoths lose Toulouse and move on to Spain."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 139.46,
+   "t_out": 144.46,
+   "date": "AD 585",
+   "title": "A bishop says no",
+   "lines": [
+    "Bishop Magnulf refuses to back a pretender to the throne",
+    "and is thrown out of his own city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 148.17,
+   "t_out": 153.17,
+   "date": "AD 630",
+   "title": "A capital again",
+   "lines": [
+    "Charibert, a king's brother, rules Aquitaine from here."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 160.69,
+   "t_out": 165.69,
+   "date": "AD 721",
+   "title": "The siege is broken",
+   "lines": [
+    "Duke Eudes of Aquitaine routs the army of al-Samh."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 170.39,
+   "t_out": 175.39,
+   "date": "AD 778",
+   "title": "A kingdom of Aquitaine",
+   "lines": [
+    "Charlemagne creates it. Toulouse gets its counts."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 177.54,
+   "t_out": 182.54,
+   "date": "AD 804",
+   "title": "The count turns monk",
+   "lines": [
+    "William of Gellone leaves power and founds an abbey.",
+    "Epic songs make him a hero."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 185.84,
+   "t_out": 190.84,
+   "date": "AD 844",
+   "title": "A king at the walls",
+   "lines": [
+    "Charles the Bald besieges Toulouse."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 191.17,
+   "t_out": 196.17,
+   "date": "AD 848",
+   "title": "Vikings up the river",
+   "lines": [
+    "Norman raiders come up the Garonne and take the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 196.5,
+   "t_out": 201.5,
+   "date": "AD 852",
+   "title": "The house of Toulouse",
+   "lines": [
+    "Count Raymond I founds a line that will rule for centuries."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 207.44,
+   "t_out": 212.44,
+   "date": "AD 924",
+   "title": "Counts of Toulouse",
+   "lines": [
+    "Their lands will stretch from here toward the Rhone."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 216.98,
+   "t_out": 221.98,
+   "date": "AD 979",
+   "title": "Taillefer",
+   "lines": [
+    "Count William III begins one of the longest reigns in the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 226.19,
+   "t_out": 231.19,
+   "date": "1030",
+   "title": "A wedding that pays",
+   "lines": [
+    "Marriage to Emma of Provence enlarges the count's lands."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 235.32,
+   "t_out": 247.32,
+   "date": "1080",
+   "title": "Saint-Sernin begins",
+   "lines": [
+    "A vast brick church for pilgrims on the road to Santiago."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 248.64,
+   "t_out": 260.64,
+   "date": "1096",
+   "title": "A pope at the altar",
+   "lines": [
+    "Urban II consecrates the new church."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 261.38,
+   "t_out": 266.38,
+   "date": "1105",
+   "title": "A count who went east",
+   "lines": [
+    "Raymond IV leaves on crusade and never comes home."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 284.52,
+   "t_out": 289.52,
+   "date": "1180",
+   "title": "Shares in a watermill",
+   "lines": [
+    "The Bazacle mills are run by partners who own shares."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 290.26,
+   "t_out": 295.26,
+   "date": "1189",
+   "title": "The Capitouls",
+   "lines": [
+    "The count recognizes a city council. It rules until 1789."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 297.66,
+   "t_out": 302.66,
+   "date": "1218",
+   "title": "A stone thrown by women",
+   "lines": [
+    "Simon de Montfort besieges Toulouse. A catapult worked by",
+    "women kills him, says the chronicle."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 303.56,
+   "t_out": 308.56,
+   "date": "1229",
+   "title": "Peace and a university",
+   "lines": [
+    "The treaty of 1229 also founds the university."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 308.65,
+   "t_out": 320.65,
+   "date": "1230",
+   "title": "The Jacobins",
+   "lines": [
+    "The Dominicans' mother church rises in brick."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 324.03,
+   "t_out": 329.03,
+   "date": "1271",
+   "title": "Now part of France",
+   "lines": [
+    "The last heirs die and the county passes to the crown."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 333.32,
+   "t_out": 338.32,
+   "date": "1323",
+   "title": "Seven poets",
+   "lines": [
+    "Seven troubadours launch a poetry contest.",
+    "The Floral Games still exist."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 354.07,
+   "t_out": 366.07,
+   "date": "1369",
+   "title": "A saint comes to rest",
+   "lines": [
+    "The relics of Thomas Aquinas arrive at the Jacobins."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 372.18,
+   "t_out": 377.18,
+   "date": "1443",
+   "title": "A Parliament of its own",
+   "lines": [
+    "The first royal high court outside Paris is confirmed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 378.83,
+   "t_out": 383.83,
+   "date": "1463",
+   "title": "The great fire",
+   "lines": [
+    "A blaze starts in a bakery. Two thirds of the city burn."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 392.83,
+   "t_out": 397.83,
+   "date": "1500",
+   "title": "The woman who never was?",
+   "lines": [
+    "Clemence Isaure, patron of the poets.",
+    "Historians doubt she existed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 401.46,
+   "t_out": 406.46,
+   "date": "1544",
+   "title": "A bridge begins",
+   "lines": [
+    "The Pont-Neuf will take 88 years to finish."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 407.46,
+   "t_out": 419.46,
+   "date": "1556",
+   "title": "Blue gold",
+   "lines": [
+    "Woad, a blue dye plant, pays for palaces",
+    "like that of the merchant Pierre Assezat."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 419.95,
+   "t_out": 424.95,
+   "date": "1562",
+   "title": "War in the streets",
+   "lines": [
+    "Catholics and Protestants fight inside the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 429.65,
+   "t_out": 434.65,
+   "date": "1619",
+   "title": "Burned for his ideas",
+   "lines": [
+    "The philosopher Vanini is executed for impiety."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 435.48,
+   "t_out": 440.48,
+   "date": "1629",
+   "title": "The plague",
+   "lines": [
+    "Plague returns again and again. Tens of thousands die."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 440.73,
+   "t_out": 445.73,
+   "date": "1632",
+   "title": "A duke beheaded",
+   "lines": [
+    "Montmorency, who rose against Richelieu, dies at the Capitole."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 455.72,
+   "t_out": 460.72,
+   "date": "1681",
+   "title": "The Canal of Two Seas",
+   "lines": [
+    "Riquet's canal links Toulouse to the Mediterranean."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 466.42,
+   "t_out": 478.42,
+   "date": "1750",
+   "title": "A new face for the Capitole",
+   "lines": [
+    "The long pink and white facade goes up."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 491.36,
+   "t_out": 496.36,
+   "date": "1762",
+   "title": "The Calas affair",
+   "lines": [
+    "A Protestant is executed on false grounds.",
+    "Voltaire fights to clear his name."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 497.51,
+   "t_out": 502.51,
+   "date": "1776",
+   "title": "Canal de Brienne",
+   "lines": [
+    "A short canal feeds the waterways from the Garonne."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 504.5,
+   "t_out": 509.5,
+   "date": "1800",
+   "title": "About 50,000 people",
+   "lines": [
+    "A city of brick after the Revolution."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 510.65,
+   "t_out": 515.65,
+   "date": "1814",
+   "title": "The last battle",
+   "lines": [
+    "Wellington and Soult clash on 10 April,",
+    "days after Napoleon gave up."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 518.62,
+   "t_out": 523.62,
+   "date": "1850",
+   "title": "The violet",
+   "lines": [
+    "Story goes: a soldier brought it home from Parma.",
+    "Now the city's flower."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 524.12,
+   "t_out": 529.12,
+   "date": "1856",
+   "title": "The railway arrives",
+   "lines": [
+    "Trains link Toulouse to Bordeaux and the sea."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 530.69,
+   "t_out": 535.69,
+   "date": "1875",
+   "title": "The Garonne rises",
+   "lines": [
+    "Saint-Cyprien is swept away: 209 dead,",
+    "1,140 houses destroyed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 556.23,
+   "t_out": 561.23,
+   "date": "1907",
+   "title": "Red and black",
+   "lines": [
+    "Stade Toulousain is born. It will become rugby royalty."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 562.05,
+   "t_out": 567.05,
+   "date": "1917",
+   "title": "Planes at Montaudran",
+   "lines": [
+    "Latecoere builds aircraft on the edge of town."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 567.88,
+   "t_out": 572.88,
+   "date": "1927",
+   "title": "Mail across the desert",
+   "lines": [
+    "Aeropostale pilots, Saint-Exupery among them,",
+    "fly from here toward Africa."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 573.87,
+   "t_out": 578.87,
+   "date": "1939",
+   "title": "Exiles from Spain",
+   "lines": [
+    "Republican refugees arrive. Many stay for good."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 579.28,
+   "t_out": 584.28,
+   "date": "1944",
+   "title": "Bombs on the factories",
+   "lines": [
+    "Allied raids in April and May hit the aircraft works."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 585.19,
+   "t_out": 590.19,
+   "date": "1955",
+   "title": "The Caravelle",
+   "lines": [
+    "The first jet built for short routes takes off here."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 590.68,
+   "t_out": 595.68,
+   "date": "1961",
+   "title": "Le Mirail",
+   "lines": [
+    "A whole new district is planned for a booming city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 596.34,
+   "t_out": 601.34,
+   "date": "1969",
+   "title": "Concorde",
+   "lines": [
+    "The supersonic airliner makes its first flight from Toulouse."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 607.54,
+   "t_out": 612.54,
+   "date": "1972",
+   "title": "Airbus",
+   "lines": [
+    "The A300 takes shape at Blagnac.",
+    "Europe's answer to American giants."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 614.28,
+   "t_out": 619.28,
+   "date": "1993",
+   "title": "The metro opens",
+   "lines": [
+    "Driverless trains run under the pink city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 619.94,
+   "t_out": 624.94,
+   "date": "2001",
+   "title": "AZF",
+   "lines": [
+    "A fertilizer plant explodes on 21 September:",
+    "around 30 dead, thousands injured."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 626.67,
+   "t_out": 631.67,
+   "date": "2022",
+   "title": "Cassoulet defenders",
+   "lines": [
+    "Toulouse gets its own cassoulet brotherhood,",
+    "to rival Carcassonne and Castelnaudary."
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 1.6,
+   "t_out": 4.4,
+   "num": "I",
+   "title": "Roman Tolosa"
+  },
+  {
+   "t_in": 99.48,
+   "t_out": 100.68,
+   "num": "II",
+   "title": "Visigoths and Counts"
+  },
+  {
+   "t_in": 289.06,
+   "t_out": 290.26,
+   "num": "III",
+   "title": "Crusade and Capitouls"
+  },
+  {
+   "t_in": 377.18,
+   "t_out": 378.83,
+   "num": "IV",
+   "title": "Woad and brick"
+  },
+  {
+   "t_in": 452.92,
+   "t_out": 455.72,
+   "num": "V",
+   "title": "Canals and Revolution"
+  },
+  {
+   "t_in": 522.92,
+   "t_out": 524.12,
+   "num": "VI",
+   "title": "Rails, flood, wings"
+  },
+  {
+   "t_in": 583.99,
+   "t_out": 585.19,
+   "num": "VII",
+   "title": "Aerospace city"
+  }
+ ],
+ "recap": {
+  "t_in": 632.0,
+  "t_out": 652.0,
+  "text": "2,036 years from one spot"
+ },
+ "sources_card": {
+  "t_in": 652.0,
+  "t_out": 660.0,
+  "items": [
+   "Histoire de Toulouse",
+   "Larousse, Toulouse",
+   "Toulouse Metropole, history",
+   "Gold of Tolosa",
+   "Remparts de Toulouse",
+   "Toulouse et la brique",
+   "Notre-Dame du Taur",
+   "Basilica of Saint-Sernin",
+   "Herodote, 25 June 1218",
+   "Timeline of Toulouse",
+   "Church of the Jacobins",
+   "Clemence Isaure",
+   "Capitole de Toulouse",
+   "Affaire Calas"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}
