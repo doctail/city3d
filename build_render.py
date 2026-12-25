@@ -1725,11 +1725,13 @@ for i_, pv_ in enumerate(CITY.get('pavings') or []):
 # opt-in (Short di Firenze) SCHED['lm_ground']: nei gruppi elencati una parte non nasce prima di cio' che ha sotto (stessa pianta,
 # entro 30 anni): nei dati il tetto di Palazzo Vecchio (1299) precedeva i muri (1308-1314) e restava sospeso.
 for _gr in ((SCHED or {}).get('lm_ground') or []):
-    _ps = sorted([p_ for p_ in PARTS if p_['nm'] in _gr and len(p_['obj'].data.vertices)], key=lambda p_: p_['z0'])
+    # quota vera della base: coni, travi e cupole hanno l'origine al suolo (z0) e la quota dentro la geometria
+    _base = lambda p_: p_['z0'] + min(v_.co.z for v_ in p_['obj'].data.vertices)
+    _ps = sorted([p_ for p_ in PARTS if p_['nm'] in _gr and len(p_['obj'].data.vertices)], key=_base)
     _bb = []; _n = 0
     for p_ in _ps:
         _vs = p_['obj'].data.vertices; _xs = [v_.co.x for v_ in _vs]; _ys = [v_.co.y for v_ in _vs]
-        _b = (min(_xs), min(_ys), max(_xs), max(_ys), p_['z0'])
+        _b = (min(_xs), min(_ys), max(_xs), max(_ys), _base(p_))
         _y = max([q_[5] for q_ in _bb if q_[4] < _b[4] - 1.0 and q_[0] < _b[2] - 0.3 and q_[2] > _b[0] + 0.3 and q_[1] < _b[3] - 0.3 and q_[3] > _b[1] + 0.3 and p_['b0'] < q_[5] <= p_['b0'] + 30], default=None)
         if _y is not None: p_['b0'] = p_['b1'] = _y; _n += 1
         _bb.append(_b + (p_['b0'],))
@@ -1759,9 +1761,9 @@ if CITY.get('merge_parts') and PARTS:
 # gruppo e non dalla propria base (una parte alta, a meta' crescita, resta appoggiata a quella sotto: niente blocchi sospesi).
 # A crescita finita la geometria e' identica; senza la chiave (Long) non cambia nulla.
 for _gr in ((SCHED or {}).get('lm_ground') or []):
-    _ps = [p_ for p_ in PARTS if p_['nm'] in _gr]
+    _ps = [p_ for p_ in PARTS if p_['nm'] in _gr and len(p_['obj'].data.vertices)]
     if not _ps: continue
-    _g0 = min(p_['z0'] for p_ in _ps)
+    _g0 = min(p_['z0'] + min(v_.co.z for v_ in p_['obj'].data.vertices) for p_ in _ps)
     for p_ in _ps:
         p_['obj'].data.transform(__import__('mathutils').Matrix.Translation((0, 0, p_['z0'] - _g0))); p_['z0'] = _g0; p_['obj'].location.z = _g0
     log('lm_ground', _gr[0], len(_ps), 'oggetti dal suolo a %.1f m' % _g0)

@@ -136,15 +136,15 @@ def duomo(ctx):
             _arch(B, F, ms, mt, nrm, 6, 22, 3.0, f, 'tribune')
             x, y = F.at(*p1); B.cyl(x, y, 1.3, 0, 31, WHITE, f=f, g='tribune', seg=6)
             B.cone(x, y, 1.5, 0.1, 31, 35, WHITE, f=f + 0.05, g='tribune', seg=4)
-    # tribune morte (le piccole esedre agli angoli del tamburo)
+    # tribune morte (le piccole esedre agli angoli del tamburo, 1439-1445)
     for ang in (45, 135, 225, 315):
         a = math.radians(ang); x, y = F.at(27 * math.cos(a), 27 * math.sin(a))
-        B.cyl(x, y, 8.5, 30, 41, WHITE, f=0.75, g='drum', seg=14)
-        B.cyl(x, y, 9.2, 40.2, 41.4, GREEN, f=0.76, g='drum', seg=14)
-        B.dome(x, y, 8.6, 41.4, 6.0, TILE, f=0.78, g='drum')
+        B.cyl(x, y, 8.5, 30, 41, WHITE, f=0.2, g='exedrae', seg=14)
+        B.cyl(x, y, 9.2, 40.2, 41.4, GREEN, f=0.5, g='exedrae', seg=14)
+        B.dome(x, y, 8.6, 41.4, 6.0, TILE, f=0.8, g='exedrae')
     # tamburo ottagonale con oculi (finito ~1418), quota d'imposta della cupola 55 m
     for i, (z0, z1) in enumerate(((31, 40), (40, 47), (47, 53))):
-        B.prism(_octa(F, 0, 0, 27.0), z0, z1, WHITE, f=0.8 + 0.05 * i, g='drum', simp=0)
+        B.prism(_octa(F, 0, 0, 27.0), z0, z1, WHITE, f=0.8 + 0.05 * i, g='drum', top=DARK if i == 2 else None, simp=0)   # senza cupola il tamburo e' aperto
     _bands(B, _octa(F, 0, 0, 27.0), (40, 52.6), 0.93, 'drum', out=0.8, h=1.4)
     _bands(B, _octa(F, 0, 0, 27.0), (43, 50.5), 0.9, 'drum', out=0.15, h=0.6)
     B.prism(_octa(F, 0, 0, 27.9), 54, 55.2, WHITE, f=0.98, g='drum', simp=0)

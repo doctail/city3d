@@ -158,14 +158,15 @@ def ponte(ctx):
     def deck_z(s): return zd + hump * max(0.0, 1.0 - (2 * s / L) ** 2)
     def box(s0, s1, t0, t1, z0, z1, col_, f, grp, top=None):
         B.prism(F.rect(s0, s1, t0, t1), z0, z1, col_, f=f, g=grp, top=top, simp=0)
+    road = ctx.g('road')   # ponti antichi: un solo lastricato in pietra, niente marciapiedi ne' carreggiata d'asfalto
     ns = max(8, int(L / 6))
     for k in range(ns):   # impalcato, parapetti e carreggiata a conci (seguono la gobba)
         a, b = -L / 2 - 3 + (L + 6) * k / ns, -L / 2 - 3 + (L + 6) * (k + 1) / ns
         z = deck_z((a + b) / 2)
-        box(a, b, -hw, hw, z - 1.1, z, c, 0.55, 'deck', top='#b8ad97')     # marciapiedi
-        box(a, b, -hw + 2.6, hw - 2.6, z, z + 0.15, '#56524c', 0.6, 'deck')   # carreggiata
+        box(a, b, -hw, hw, z - 1.1, z, c, 0.55, 'deck', top=road or '#b8ad97')     # marciapiedi (o lastricato antico)
+        if not road: box(a, b, -hw + 2.6, hw - 2.6, z, z + 0.15, '#56524c', 0.6, 'deck')   # carreggiata
         for sg in (-1, 1):
-            box(a, b, *sorted((sg * hw, sg * (hw + 0.8))), z - 1.6, z + 1.5, '#8f8573', 0.8, 'deck', top='#e8e0cc')   # parapetto continuo
+            box(a, b, *sorted((sg * hw, sg * (hw + 0.8))), z - 1.6, z + (1.0 if road else 1.5), c if road else '#8f8573', 0.8, 'deck', top=road or '#e8e0cc')   # parapetto continuo
     if form in ('stone', 'flat', 'slab'):
         tot = float(sum(spans)); n = len(spans); clear_w = L - pw * (n - 1); s = -L / 2; rise_k = float(ctx.g('rise', 0.75))
         for i, sp in enumerate(spans):

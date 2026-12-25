@@ -14,17 +14,18 @@ TEST_U = [0.0, 2.2, 4.2, 6.0]
 # c = centro inquadrato (metri, z gia' col rilievo), az = da che parte sta la camera (gradi da nord), el, d; years = (secondo, anno)
 # Il primo e l'ultimo tratto sono il monumento finito: il video torna indietro, lo ricostruisce e chiude dove era partito.
 SHORTS = [
-    dict(slug='florence_cathedral', name='FLORENCE CATHEDRAL', sub='DUOMO, BELL TOWER, BAPTISTERY', c=(165, 193, 52), az=233, el=30, d=410,
+    dict(slug='florence_cathedral', name='FLORENCE CATHEDRAL', sub='DUOMO, BELL TOWER, BAPTISTERY', c=(170, 192, 55), az=245, el=31, d=305, sway=3,
          years=[(0, 1890), (0.6, 1890), (1.3, 1295), (1.5, 1295), (2.9, 1359), (3.7, 1419), (5.0, 1440), (5.4, 1472), (5.7, 1868), (6.6, 1890), (8, 1890)]),
     dict(slug='palazzo_vecchio', name='PALAZZO VECCHIO', sub='LOGGIA DEI LANZI, DAVID, UFFIZI', c=(150, -268, 40), az=308, el=35, d=340,
          years=[(0, 1600), (0.6, 1600), (1.3, 1295), (1.5, 1297), (3.1, 1323), (3.5, 1374), (4.3, 1384), (4.7, 1501), (5.2, 1506), (5.5, 1558), (6.7, 1583), (7.0, 1600), (8, 1600)]),
     dict(slug='ponte_vecchio', name='PONTE VECCHIO', sub='AND THE VASARI CORRIDOR', c=(-72, -374, 14), az=278, el=27, d=245,
-         years=[(0, 1600), (0.6, 1600), (1.3, 1325), (2.0, 1332), (2.3, 1338), (4.4, 1348), (4.8, 1358), (5.1, 1362), (5.5, 1561), (6.5, 1568), (6.8, 1600), (8, 1600)]),
+         years=[(0, 1600), (0.6, 1600), (1.3, 1325), (2.0, 1333.5), (2.7, 1335.2), (3.3, 1339), (4.4, 1348), (4.8, 1358), (5.1, 1362), (5.5, 1561), (6.5, 1568), (6.8, 1600), (8, 1600)]),
 ]
 
 
 # i soggetti crescono dal suolo (build_render 'lm_ground'): niente parti sospese durante la costruzione
-GROUND = [['Florence Cathedral', "Brunelleschi's Dome", "Giotto's Campanile"], ['Palazzo Vecchio', 'Torre di Arnolfo'],
+# la cupola ha il suo gruppo: nasce dal tamburo (non dalla strada), cosi' si vede salire
+GROUND = [['Florence Cathedral'], ["Brunelleschi's Dome"], ["Giotto's Campanile"], ['Palazzo Vecchio', 'Torre di Arnolfo'],
           ['Loggia dei Lanzi'], ['Uffizi'], ['Ponte Vecchio'], ['Vasari Corridor']]
 
 
@@ -41,7 +42,7 @@ def frame(i, k): return int(round(t0(i) * FPS)) + 1 + k   # k = 0..191
 
 def cam(s, u):   # oscillazione lenta e periodica: il fotogramma 192 torna al fotogramma 1 (loop)
     w = 2 * math.pi * u / 8.0
-    az, el, d = math.radians(s['az'] + 5 * math.sin(w)), math.radians(s['el']), s['d'] * (1 - 0.03 * (1 - math.cos(w)))
+    az, el, d = math.radians(s['az'] + s.get('sway', 5) * math.sin(w)), math.radians(s['el']), s['d'] * (1 - 0.03 * (1 - math.cos(w)))
     c = s['c']
     return [round(c[0] + d * math.cos(el) * math.sin(az), 2), round(c[1] + d * math.cos(el) * math.cos(az), 2), round(c[2] + d * math.sin(el), 2)], list(c)
 
@@ -54,7 +55,10 @@ def sched(out, test):
         for k in range(N):
             p, c = cam(s, k / FPS)
             keys.append([(frame(i, k) - 1) / FPS, p, c, 35.0])
-        only += [frame(i, int(round(u * FPS))) for u in TEST_U] if test else [frame(i, k) for k in range(N)]
+        us = TEST_U
+        if test and os.environ.get('SHORT_U'):   # prove: momenti in piu' per Short, "0,2.2,4.2,6|...|..." (il foglio resta su TEST_U)
+            us = sorted(set(TEST_U) | {float(v) for v in os.environ['SHORT_U'].split('|')[i].split(',')})
+        only += [frame(i, int(round(u * FPS))) for u in us] if test else [frame(i, k) for k in range(N)]
     total = t0(len(SHORTS) - 1) + STEP
     os.makedirs(out, exist_ok=True)
     json.dump({'duration': total, 'lens': 35, 'years': years, 'cam': keys, 'lm_ground': GROUND}, open(os.path.join(out, 'sched.json'), 'w'))

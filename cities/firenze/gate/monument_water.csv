@@ -159,49 +159,6 @@ Baptistery of San Giovanni,1900.0,1495,0,0.0,PASS
 Baptistery of San Giovanni,1950.0,1495,0,0.0,PASS
 Baptistery of San Giovanni,2000.0,1495,0,0.0,PASS
 Baptistery of San Giovanni,2026.0,1495,0,0.0,PASS
-Ponte Vecchio,1339.0,1411,896,63.5,FAIL
-Ponte Vecchio,1339.27,1454,912,62.7,FAIL
-Ponte Vecchio,1339.55,1483,940,63.4,FAIL
-Ponte Vecchio,1339.82,1490,948,63.6,FAIL
-Ponte Vecchio,1340.09,1540,997,64.7,FAIL
-Ponte Vecchio,1340.36,1566,1024,65.4,FAIL
-Ponte Vecchio,1340.5,2163,1621,74.9,FAIL
-Ponte Vecchio,1340.64,2164,1621,74.9,FAIL
-Ponte Vecchio,1340.91,2164,1621,74.9,FAIL
-Ponte Vecchio,1341.18,2164,1621,74.9,FAIL
-Ponte Vecchio,1341.45,2164,1621,74.9,FAIL
-Ponte Vecchio,1341.73,2220,1677,75.5,FAIL
-Ponte Vecchio,1342.0,2784,2241,80.5,FAIL
-Ponte Vecchio,1342.27,2877,2324,80.8,FAIL
-Ponte Vecchio,1342.55,2886,2333,80.8,FAIL
-Ponte Vecchio,1342.82,2896,2343,80.9,FAIL
-Ponte Vecchio,1343.09,2899,2345,80.9,FAIL
-Ponte Vecchio,1343.36,2904,2349,80.9,FAIL
-Ponte Vecchio,1343.64,2904,2349,80.9,FAIL
-Ponte Vecchio,1343.91,2936,2374,80.9,FAIL
-Ponte Vecchio,1344.18,2937,2375,80.9,FAIL
-Ponte Vecchio,1344.45,2937,2375,80.9,FAIL
-Ponte Vecchio,1344.73,2941,2379,80.9,FAIL
-Ponte Vecchio,1345.0,3042,2472,81.3,FAIL
-Ponte Vecchio,1350.0,3042,2472,81.3,FAIL
-Ponte Vecchio,1400.0,3042,2472,81.3,FAIL
-Ponte Vecchio,1450.0,3042,2472,81.3,FAIL
-Ponte Vecchio,1500.0,3042,2472,81.3,FAIL
-Ponte Vecchio,1550.0,3042,2472,81.3,FAIL
-Ponte Vecchio,1565.0,3042,2472,81.3,FAIL
-Ponte Vecchio,1565.32,3117,2476,79.4,FAIL
-Ponte Vecchio,1565.48,3123,2481,79.4,FAIL
-Ponte Vecchio,1565.6,3141,2484,79.1,FAIL
-Ponte Vecchio,1600.0,3141,2484,79.1,FAIL
-Ponte Vecchio,1650.0,3141,2484,79.1,FAIL
-Ponte Vecchio,1700.0,3141,2484,79.1,FAIL
-Ponte Vecchio,1750.0,3141,2484,79.1,FAIL
-Ponte Vecchio,1800.0,3141,2484,79.1,FAIL
-Ponte Vecchio,1850.0,3141,2484,79.1,FAIL
-Ponte Vecchio,1900.0,3141,2484,79.1,FAIL
-Ponte Vecchio,1950.0,3141,2484,79.1,FAIL
-Ponte Vecchio,2000.0,3141,2484,79.1,FAIL
-Ponte Vecchio,2026.0,3141,2484,79.1,FAIL
 Basilica of Santa Croce,1294.0,2119,0,0.0,PASS
 Basilica of Santa Croce,1297.64,2464,0,0.0,PASS
 Basilica of Santa Croce,1300.0,2530,0,0.0,PASS
@@ -522,27 +479,27 @@ Florence Cathedral,1353.12,3393,0,0.0,PASS
 Florence Cathedral,1353.33,3393,0,0.0,PASS
 Florence Cathedral,1366.67,3403,0,0.0,PASS
 Florence Cathedral,1376.64,4079,0,0.0,PASS
-Florence Cathedral,1380.0,7281,0,0.0,PASS
-Florence Cathedral,1381.65,7355,0,0.0,PASS
-Florence Cathedral,1383.28,7376,0,0.0,PASS
-Florence Cathedral,1384.96,7376,0,0.0,PASS
-Florence Cathedral,1388.26,7376,0,0.0,PASS
-Florence Cathedral,1393.1,8159,0,0.0,PASS
-Florence Cathedral,1396.38,8172,0,0.0,PASS
-Florence Cathedral,1396.52,8172,0,0.0,PASS
-Florence Cathedral,1398.35,8172,0,0.0,PASS
-Florence Cathedral,1400.0,8172,0,0.0,PASS
-Florence Cathedral,1402.93,8983,0,0.0,PASS
-Florence Cathedral,1404.78,8983,0,0.0,PASS
-Florence Cathedral,1406.21,9010,0,0.0,PASS
-Florence Cathedral,1408.09,9011,0,0.0,PASS
-Florence Cathedral,1408.17,9011,0,0.0,PASS
-Florence Cathedral,1409.74,9011,0,0.0,PASS
-Florence Cathedral,1412.76,9701,0,0.0,PASS
-Florence Cathedral,1413.04,9701,0,0.0,PASS
-Florence Cathedral,1416.03,9729,0,0.0,PASS
-Florence Cathedral,1416.35,9729,0,0.0,PASS
-Florence Cathedral,1418.0,9729,0,0.0,PASS
+Florence Cathedral,1380.0,6777,0,0.0,PASS
+Florence Cathedral,1383.28,6820,0,0.0,PASS
+Florence Cathedral,1390.56,6820,0,0.0,PASS
+Florence Cathedral,1393.1,7732,0,0.0,PASS
+Florence Cathedral,1396.38,7765,0,0.0,PASS
+Florence Cathedral,1398.35,7765,0,0.0,PASS
+Florence Cathedral,1400.0,7765,0,0.0,PASS
+Florence Cathedral,1401.11,7765,0,0.0,PASS
+Florence Cathedral,1402.93,8706,0,0.0,PASS
+Florence Cathedral,1405.33,8708,0,0.0,PASS
+Florence Cathedral,1406.21,8756,0,0.0,PASS
+Florence Cathedral,1407.44,8756,0,0.0,PASS
+Florence Cathedral,1408.17,8756,0,0.0,PASS
+Florence Cathedral,1411.67,8756,0,0.0,PASS
+Florence Cathedral,1412.76,9576,0,0.0,PASS
+Florence Cathedral,1415.89,9576,0,0.0,PASS
+Florence Cathedral,1416.03,9619,0,0.0,PASS
+Florence Cathedral,1418.0,9619,0,0.0,PASS
+Florence Cathedral,1439.0,9703,0,0.0,PASS
+Florence Cathedral,1442.0,9729,0,0.0,PASS
+Florence Cathedral,1445.0,9729,0,0.0,PASS
 Florence Cathedral,1450.0,9729,0,0.0,PASS
 Florence Cathedral,1500.0,9729,0,0.0,PASS
 Florence Cathedral,1550.0,9729,0,0.0,PASS
@@ -1358,275 +1315,6 @@ San Miniato al Monte,1900.0,2114,0,0.0,PASS
 San Miniato al Monte,1950.0,2114,0,0.0,PASS
 San Miniato al Monte,2000.0,2114,0,0.0,PASS
 San Miniato al Monte,2026.0,2114,0,0.0,PASS
-Ponte alle Grazie,1237.19,1597,1092,68.4,FAIL
-Ponte alle Grazie,1237.38,2357,1852,78.6,FAIL
-Ponte alle Grazie,1237.45,2450,1945,79.4,FAIL
-Ponte alle Grazie,1237.56,2450,1945,79.4,FAIL
-Ponte alle Grazie,1238.12,3264,2759,84.5,FAIL
-Ponte alle Grazie,1238.69,3331,2826,84.8,FAIL
-Ponte alle Grazie,1239.06,3331,2826,84.8,FAIL
-Ponte alle Grazie,1239.25,3331,2826,84.8,FAIL
-Ponte alle Grazie,1240.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1250.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1300.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1350.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1400.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1450.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1500.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1550.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1600.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1650.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1700.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1750.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1800.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1850.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1900.0,3354,2849,84.9,FAIL
-Ponte alle Grazie,1944.59,3354,2849,84.9,FAIL
-Ponte alle Grazie (1957),1955.12,1363,747,54.8,FAIL
-Ponte alle Grazie (1957),1955.25,1652,1036,62.7,FAIL
-Ponte alle Grazie (1957),1955.3,1694,1078,63.6,FAIL
-Ponte alle Grazie (1957),1955.38,1694,1078,63.6,FAIL
-Ponte alle Grazie (1957),1955.75,3518,2902,82.5,FAIL
-Ponte alle Grazie (1957),1956.12,3630,3014,83.0,FAIL
-Ponte alle Grazie (1957),1956.38,3630,3014,83.0,FAIL
-Ponte alle Grazie (1957),1956.5,3630,3014,83.0,FAIL
-Ponte alle Grazie (1957),1957.0,3668,3052,83.2,FAIL
-Ponte alle Grazie (1957),2000.0,3668,3052,83.2,FAIL
-Ponte alle Grazie (1957),2026.0,3668,3052,83.2,FAIL
-Ponte Santa Trinita,1252.19,1161,696,59.9,FAIL
-Ponte Santa Trinita,1252.38,1602,1137,71.0,FAIL
-Ponte Santa Trinita,1252.45,1652,1186,71.8,FAIL
-Ponte Santa Trinita,1252.56,1652,1186,71.8,FAIL
-Ponte Santa Trinita,1253.12,2347,1882,80.2,FAIL
-Ponte Santa Trinita,1253.69,2403,1938,80.6,FAIL
-Ponte Santa Trinita,1254.06,2403,1938,80.6,FAIL
-Ponte Santa Trinita,1254.25,2403,1938,80.6,FAIL
-Ponte Santa Trinita,1255.0,2422,1957,80.8,FAIL
-Ponte Santa Trinita,1300.0,2422,1957,80.8,FAIL
-Ponte Santa Trinita,1350.0,2422,1957,80.8,FAIL
-Ponte Santa Trinita,1400.0,2422,1957,80.8,FAIL
-Ponte Santa Trinita,1450.0,2422,1957,80.8,FAIL
-Ponte Santa Trinita,1500.0,2422,1957,80.8,FAIL
-Ponte Santa Trinita,1550.0,2422,1957,80.8,FAIL
-Ponte Santa Trinita,1566.99,2422,1957,80.8,FAIL
-Ponte Santa Trinita (1570),1567.16,1069,583,54.6,FAIL
-Ponte Santa Trinita (1570),1567.32,1559,1073,68.9,FAIL
-Ponte Santa Trinita (1570),1567.38,1592,1107,69.5,FAIL
-Ponte Santa Trinita (1570),1567.47,1592,1107,69.5,FAIL
-Ponte Santa Trinita (1570),1567.95,2512,2027,80.7,FAIL
-Ponte Santa Trinita (1570),1568.42,2581,2096,81.2,FAIL
-Ponte Santa Trinita (1570),1568.74,2581,2096,81.2,FAIL
-Ponte Santa Trinita (1570),1568.89,2581,2096,81.2,FAIL
-Ponte Santa Trinita (1570),1569.53,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1569.68,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1570.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1600.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1650.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1700.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1750.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1800.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1850.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1900.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1570),1944.59,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1958),1956.11,1069,583,54.6,FAIL
-Ponte Santa Trinita (1958),1956.21,1559,1073,68.9,FAIL
-Ponte Santa Trinita (1958),1956.25,1592,1107,69.5,FAIL
-Ponte Santa Trinita (1958),1956.32,1592,1107,69.5,FAIL
-Ponte Santa Trinita (1958),1956.63,2512,2027,80.7,FAIL
-Ponte Santa Trinita (1958),1956.95,2581,2096,81.2,FAIL
-Ponte Santa Trinita (1958),1957.16,2581,2096,81.2,FAIL
-Ponte Santa Trinita (1958),1957.26,2581,2096,81.2,FAIL
-Ponte Santa Trinita (1958),1957.68,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1958),1957.79,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1958),1958.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1958),2000.0,2605,2119,81.4,FAIL
-Ponte Santa Trinita (1958),2026.0,2605,2119,81.4,FAIL
-Ponte alla Carraia,1220.12,1191,668,56.1,FAIL
-Ponte alla Carraia,1220.25,1698,1176,69.2,FAIL
-Ponte alla Carraia,1220.3,1750,1227,70.1,FAIL
-Ponte alla Carraia,1220.38,1750,1227,70.1,FAIL
-Ponte alla Carraia,1220.75,2914,2391,82.1,FAIL
-Ponte alla Carraia,1221.12,3008,2485,82.6,FAIL
-Ponte alla Carraia,1221.38,3008,2485,82.6,FAIL
-Ponte alla Carraia,1221.5,3008,2485,82.6,FAIL
-Ponte alla Carraia,1222.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1250.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1300.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1350.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1400.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1450.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1500.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1550.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1600.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1650.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1700.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1750.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1800.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1850.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1900.0,3040,2517,82.8,FAIL
-Ponte alla Carraia,1944.59,3040,2517,82.8,FAIL
-Ponte alla Carraia (1951),1948.19,1412,795,56.3,FAIL
-Ponte alla Carraia (1951),1948.38,1853,1236,66.7,FAIL
-Ponte alla Carraia (1951),1948.45,1903,1285,67.6,FAIL
-Ponte alla Carraia (1951),1948.56,1903,1285,67.6,FAIL
-Ponte alla Carraia (1951),1949.12,3411,2793,81.9,FAIL
-Ponte alla Carraia (1951),1949.69,3507,2889,82.4,FAIL
-Ponte alla Carraia (1951),1950.0,3507,2889,82.4,FAIL
-Ponte alla Carraia (1951),1950.06,3507,2889,82.4,FAIL
-Ponte alla Carraia (1951),1950.25,3507,2889,82.4,FAIL
-Ponte alla Carraia (1951),1951.0,3539,2921,82.5,FAIL
-Ponte alla Carraia (1951),2000.0,3539,2921,82.5,FAIL
-Ponte alla Carraia (1951),2026.0,3539,2921,82.5,FAIL
-Ponte alla Vittoria,1836.06,644,281,43.7,FAIL
-Ponte alla Vittoria,1836.38,644,281,43.7,FAIL
-Ponte alla Vittoria,1836.5,644,281,43.7,FAIL
-Ponte alla Vittoria,1836.69,1916,1270,66.3,FAIL
-Ponte alla Vittoria,1836.75,1916,1270,66.3,FAIL
-Ponte alla Vittoria,1836.88,1995,1331,66.7,FAIL
-Ponte alla Vittoria,1837.0,2075,1393,67.1,FAIL
-Ponte alla Vittoria,1850.0,2075,1393,67.1,FAIL
-Ponte alla Vittoria,1900.0,2075,1393,67.1,FAIL
-Ponte alla Vittoria,1931.99,2075,1393,67.1,FAIL
-Ponte alla Vittoria (1932),1931.06,1322,433,32.8,FAIL
-Ponte alla Vittoria (1932),1931.12,1647,758,46.0,FAIL
-Ponte alla Vittoria (1932),1931.15,1675,786,46.9,FAIL
-Ponte alla Vittoria (1932),1931.19,1675,786,46.9,FAIL
-Ponte alla Vittoria (1932),1931.38,3674,2393,65.1,FAIL
-Ponte alla Vittoria (1932),1931.56,3782,2480,65.6,FAIL
-Ponte alla Vittoria (1932),1931.69,3782,2480,65.6,FAIL
-Ponte alla Vittoria (1932),1931.75,3782,2480,65.6,FAIL
-Ponte alla Vittoria (1932),1932.0,3819,2510,65.7,FAIL
-Ponte alla Vittoria (1932),1944.59,3819,2510,65.7,FAIL
-Ponte alla Vittoria (1946),1945.06,1423,441,31.0,FAIL
-Ponte alla Vittoria (1946),1945.12,1677,695,41.4,FAIL
-Ponte alla Vittoria (1946),1945.15,1703,721,42.3,FAIL
-Ponte alla Vittoria (1946),1945.19,1703,721,42.3,FAIL
-Ponte alla Vittoria (1946),1945.38,4017,2592,64.5,FAIL
-Ponte alla Vittoria (1946),1945.56,4128,2682,65.0,FAIL
-Ponte alla Vittoria (1946),1945.69,4128,2682,65.0,FAIL
-Ponte alla Vittoria (1946),1945.75,4128,2682,65.0,FAIL
-Ponte alla Vittoria (1946),1946.0,4165,2712,65.1,FAIL
-Ponte alla Vittoria (1946),1950.0,4165,2712,65.1,FAIL
-Ponte alla Vittoria (1946),2000.0,4165,2712,65.1,FAIL
-Ponte alla Vittoria (1946),2026.0,4165,2712,65.1,FAIL
-Ponte San Niccolo,1836.06,644,270,41.9,FAIL
-Ponte San Niccolo,1836.38,644,270,41.9,FAIL
-Ponte San Niccolo,1836.5,644,270,41.9,FAIL
-Ponte San Niccolo,1836.69,1847,1209,65.5,FAIL
-Ponte San Niccolo,1836.75,1847,1209,65.5,FAIL
-Ponte San Niccolo,1836.88,1922,1267,66.0,FAIL
-Ponte San Niccolo,1837.0,1997,1326,66.4,FAIL
-Ponte San Niccolo,1850.0,1997,1326,66.4,FAIL
-Ponte San Niccolo,1900.0,1997,1326,66.4,FAIL
-Ponte San Niccolo,1944.59,1997,1326,66.4,FAIL
-Ponte San Niccolo (1949),1948.06,969,0,0.0,PASS
-Ponte San Niccolo (1949),1948.38,3578,2195,61.3,FAIL
-Ponte San Niccolo (1949),1948.56,3707,2303,62.1,FAIL
-Ponte San Niccolo (1949),1948.69,3707,2303,62.1,FAIL
-Ponte San Niccolo (1949),1948.75,3707,2303,62.1,FAIL
-Ponte San Niccolo (1949),1949.0,3749,2339,62.4,FAIL
-Ponte San Niccolo (1949),1950.0,3749,2339,62.4,FAIL
-Ponte San Niccolo (1949),2000.0,3749,2339,62.4,FAIL
-Ponte San Niccolo (1949),2026.0,3749,2339,62.4,FAIL
-Ponte Amerigo Vespucci,1955.12,1383,428,30.9,FAIL
-Ponte Amerigo Vespucci,1955.25,1475,519,35.2,FAIL
-Ponte Amerigo Vespucci,1955.3,1494,538,36.0,FAIL
-Ponte Amerigo Vespucci,1955.38,1494,538,36.0,FAIL
-Ponte Amerigo Vespucci,1955.75,4952,3467,70.0,FAIL
-Ponte Amerigo Vespucci,1956.38,4953,3468,70.0,FAIL
-Ponte Amerigo Vespucci,1956.5,4953,3468,70.0,FAIL
-Ponte Amerigo Vespucci,1957.0,5165,3648,70.6,FAIL
-Ponte Amerigo Vespucci,2000.0,5165,3648,70.6,FAIL
-Ponte Amerigo Vespucci,2026.0,5165,3648,70.6,FAIL
-Ponte Giovanni da Verrazzano,1968.12,1648,75,4.6,WARN
-Ponte Giovanni da Verrazzano,1968.25,1818,107,5.9,FAIL
-Ponte Giovanni da Verrazzano,1968.3,1841,112,6.1,FAIL
-Ponte Giovanni da Verrazzano,1968.38,1841,112,6.1,FAIL
-Ponte Giovanni da Verrazzano,1968.75,5416,2801,51.7,FAIL
-Ponte Giovanni da Verrazzano,1969.38,5416,2802,51.7,FAIL
-Ponte Giovanni da Verrazzano,1969.5,5416,2802,51.7,FAIL
-Ponte Giovanni da Verrazzano,1970.0,5611,2948,52.5,FAIL
-Ponte Giovanni da Verrazzano,2000.0,5611,2948,52.5,FAIL
-Ponte Giovanni da Verrazzano,2026.0,5611,2948,52.5,FAIL
-Ponte all'Indiano,1972.38,521,260,50.0,FAIL
-Ponte all'Indiano,1972.75,1105,344,31.1,FAIL
-Ponte all'Indiano,1974.25,1254,418,33.4,FAIL
-Ponte all'Indiano,1976.12,8812,1485,16.9,FAIL
-Ponte all'Indiano,1976.5,8812,1485,16.9,FAIL
-Ponte all'Indiano,1977.25,8876,1493,16.8,FAIL
-Ponte all'Indiano,1978.0,9549,1596,16.7,FAIL
-Ponte all'Indiano,2000.0,9549,1596,16.7,FAIL
-Ponte all'Indiano,2026.0,9549,1596,16.7,FAIL
-Pescaia di San Niccolo,1300.43,1816,1767,97.3,FAIL
-Pescaia di San Niccolo,1300.86,2726,2649,97.2,FAIL
-Pescaia di San Niccolo,1301.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1350.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1400.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1450.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1500.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1550.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1600.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1650.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1700.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1750.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1800.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1850.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1900.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,1950.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,2000.0,3553,3441,96.9,FAIL
-Pescaia di San Niccolo,2026.0,3553,3441,96.9,FAIL
-Pescaia di Santa Rosa,1300.43,2481,2456,99.0,FAIL
-Pescaia di Santa Rosa,1300.86,3724,3679,98.8,FAIL
-Pescaia di Santa Rosa,1301.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1350.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1400.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1450.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1500.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1550.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1600.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1650.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1700.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1750.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1800.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1850.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1900.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,1950.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,2000.0,4854,4763,98.1,FAIL
-Pescaia di Santa Rosa,2026.0,4854,4763,98.1,FAIL
-Medieval bridge on the Arno,90.62,1029,322,31.3,FAIL
-Medieval bridge on the Arno,91.25,1471,658,44.7,FAIL
-Medieval bridge on the Arno,91.5,1520,697,45.8,FAIL
-Medieval bridge on the Arno,91.88,1520,697,45.8,FAIL
-Medieval bridge on the Arno,93.75,2543,1434,56.4,FAIL
-Medieval bridge on the Arno,95.62,2638,1503,57.0,FAIL
-Medieval bridge on the Arno,96.88,2638,1503,57.0,FAIL
-Medieval bridge on the Arno,97.5,2638,1503,57.0,FAIL
-Medieval bridge on the Arno,100.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,150.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,200.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,250.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,300.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,350.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,400.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,450.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,500.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,550.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,600.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,650.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,700.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,750.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,800.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,850.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,900.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,950.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,1000.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,1050.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,1100.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,1150.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,1200.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,1250.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,1300.0,2671,1527,57.2,FAIL
-Medieval bridge on the Arno,1333.99,2671,1527,57.2,FAIL
 Early basilica of San Lorenzo,385.0,1049,0,0.0,PASS
 Early basilica of San Lorenzo,385.97,1163,0,0.0,PASS
 Early basilica of San Lorenzo,386.45,1163,0,0.0,PASS
@@ -1676,6 +1364,55 @@ Early basilica of San Lorenzo,1420.35,1172,0,0.0,PASS
 Early basilica of San Lorenzo,1420.44,1163,0,0.0,PASS
 Early basilica of San Lorenzo,1420.63,1163,0,0.0,PASS
 Early basilica of San Lorenzo,1420.99,1049,0,0.0,PASS
+Santa Reparata,500.0,1166,0,0.0,PASS
+Santa Reparata,500.61,1268,0,0.0,PASS
+Santa Reparata,500.91,1268,0,0.0,PASS
+Santa Reparata,501.06,1278,0,0.0,PASS
+Santa Reparata,501.21,1278,0,0.0,PASS
+Santa Reparata,501.29,1278,0,0.0,PASS
+Santa Reparata,501.51,1278,0,0.0,PASS
+Santa Reparata,501.67,1278,0,0.0,PASS
+Santa Reparata,501.82,1294,0,0.0,PASS
+Santa Reparata,501.97,1294,0,0.0,PASS
+Santa Reparata,502.05,1294,0,0.0,PASS
+Santa Reparata,502.27,1294,0,0.0,PASS
+Santa Reparata,502.42,1294,0,0.0,PASS
+Santa Reparata,504.55,1294,0,0.0,PASS
+Santa Reparata,504.85,1294,0,0.0,PASS
+Santa Reparata,505.0,1294,0,0.0,PASS
+Santa Reparata,550.0,1294,0,0.0,PASS
+Santa Reparata,600.0,1294,0,0.0,PASS
+Santa Reparata,650.0,1294,0,0.0,PASS
+Santa Reparata,700.0,1294,0,0.0,PASS
+Santa Reparata,750.0,1294,0,0.0,PASS
+Santa Reparata,800.0,1294,0,0.0,PASS
+Santa Reparata,850.0,1294,0,0.0,PASS
+Santa Reparata,900.0,1294,0,0.0,PASS
+Santa Reparata,950.0,1294,0,0.0,PASS
+Santa Reparata,1000.0,1294,0,0.0,PASS
+Santa Reparata,1050.0,1294,0,0.0,PASS
+Santa Reparata,1100.0,1294,0,0.0,PASS
+Santa Reparata,1150.0,1294,0,0.0,PASS
+Santa Reparata,1200.0,1294,0,0.0,PASS
+Santa Reparata,1250.0,1294,0,0.0,PASS
+Santa Reparata,1300.0,1294,0,0.0,PASS
+Santa Reparata,1350.0,1294,0,0.0,PASS
+Santa Reparata,1354.99,1294,0,0.0,PASS
+Santa Reparata,1355.6,1294,0,0.0,PASS
+Santa Reparata,1356.81,1294,0,0.0,PASS
+Santa Reparata,1365.29,1294,0,0.0,PASS
+Santa Reparata,1365.9,1294,0,0.0,PASS
+Santa Reparata,1366.81,1294,0,0.0,PASS
+Santa Reparata,1367.11,1294,0,0.0,PASS
+Santa Reparata,1367.72,1294,0,0.0,PASS
+Santa Reparata,1368.32,1278,0,0.0,PASS
+Santa Reparata,1368.93,1278,0,0.0,PASS
+Santa Reparata,1369.84,1278,0,0.0,PASS
+Santa Reparata,1370.14,1278,0,0.0,PASS
+Santa Reparata,1370.75,1278,0,0.0,PASS
+Santa Reparata,1371.35,1268,0,0.0,PASS
+Santa Reparata,1372.57,1268,0,0.0,PASS
+Santa Reparata,1374.99,1166,0,0.0,PASS
 Porcellino,1633.7,606,0,0.0,PASS
 Porcellino,1633.9,606,0,0.0,PASS
 Porcellino,1650.0,606,0,0.0,PASS
