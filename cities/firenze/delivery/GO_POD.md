@@ -1,6 +1,6 @@
-# Firenze (Timelapse Cities): GO POD. PRONTO, non lanciato: serve il GO scritto della chat.
+# Firenze (Timelapse Cities): GO POD (Long + 3 Short, un solo lancio). PRONTO, non lanciato: serve il GO scritto della chat.
 
-**Commit di render: `49bd124`** (branch `claude/practical-turing-iuw3sv`, MAI `main`, nessun `git pull`). Video 660 s, 15.840 fotogrammi 1920x1080, 24 fps, 8 campioni, niente notte, `par_render.sh` con 3 processi.
+**Commit di render: `7981530`** (branch `claude/practical-turing-iuw3sv`, MAI `main`, nessun `git pull`). Long: 660 s, 15.840 fotogrammi 1920x1080, 24 fps, 8 campioni, `par_render.sh` con 3 processi. Short: Duomo, Palazzo Vecchio, Ponte Vecchio, 192 fotogrammi l'uno (tutti, 720x1280 portati a 1080x1920, 12 campioni), MP4 finiti. I file di render del Long sono identici a `49bd124` (diff vuoto fuori da `tools/monument_short` e `delivery`).
 
 ## Verificato in locale (25/12, clone pulito)
 - Dati da `data_firenze_src` + `hist_firenze.py`: OK (`data_firenze.sh` serve solo a scaricare i dati grezzi, sul pod non si usa; non rilanciato).
@@ -9,64 +9,49 @@
 - WARN aperti: zona romana -59 meno densa del 2026; aree vuote/viali 1800-1950; 15,0 s senza novita' a 49-64 s.
 - `par_render.sh`: corretti 2 errori bloccanti (usciva dopo `uso: OPTIX`; nomi a 4/5 cifre che rompevano ffmpeg). Provati preparazione fino al render (qui senza GPU) e unione/video con 15.840 fotogrammi finti.
 
+## Short: verificato e no
+- `--test` guardati (inizio, meta', fine) in locale su CPU; prova di `--test` da clone pulito del commit: OK.
+- Colore: resa del Long (`grade`, "colore C"), luce di giorno fino alla fine (lo stile Valencia finiva di notte: a Firenze diventava scuro).
+- Palazzo Vecchio: David a 0,4 della misura del Long (li' e' circa 4 volte il vero). Duomo: Battistero gia' in piedi.
+- NON verificato: video completi in movimento, tempo per fotogramma su GPU, `bpy` 5.1.2 con OPTIX su questo pod, script del job intero sul pod.
+
 ## Costo (NON misurato sul pod con Firenze)
-- Base: Lione Long sul pod 1,04 s/fotogramma effettivo (PAR=3, 1080p); Parigi 2,2 (1 processo). Ipotesi Firenze 1,0-2,2 s: **4,5-10 h, circa 2,3-5 EUR** a 0,5 EUR/h (prezzo A40 preso dal repo: leggere quello vero all'accensione).
+- Base: Lione Long sul pod 1,04 s/fotogramma effettivo (PAR=3, 1080p); Parigi 2,2 (1 processo). Ipotesi Firenze 1,0-2,2 s: Long 4,5-10 h.
+- Short: 576 fotogrammi; base: circa 18 s/fotogramma su CPU locale (4 core, 720x1280, 12 campioni); su A40 ipotesi 2-8 s: 0,5-1,5 h con installazione.
+- **Totale 5-11,5 h, circa 2,5-5,8 EUR** a 0,5 EUR/h (prezzo A40 preso dal repo: leggere quello vero all'accensione).
 - CPU locale (4 core, 8 campioni): 20,8 s (anno -51), 31,1 s (1436), 25,3 s (2026); le 48 s CPU precedenti sono un'altra macchina, non confrontabili, e non si convertono in tempo GPU.
 - Costruzione scena locale ~5 min; RAM di picco 5,1 GB per processo (~15 GB con 3). VRAM non misurata.
-- Soglia: dopo i primi 20 minuti di fotogrammi, se l'ETA supera 10 h, scrivere in chat.
+- Soglia: dopo i primi 20 minuti di fotogrammi, se l'ETA del Long supera 10 h, scrivere in chat.
 
-## Incolla nel terminale del pod (A40, RAM >= 30 GB, disco >= 50 GB liberi), tutto insieme
+## Incolla nel terminale del pod (A40, RAM >= 30 GB, disco >= 50 GB liberi), una riga
 ```
-cat > /workspace/go_firenze.sh <<'EOS'
-cd /workspace
-echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
-CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
-nvidia-smi --query-gpu=name --format=csv,noheader | grep -q A40 && [ "$CU" = "0" ] || { echo "STOP: serve A40 con cuInit = 0. Termina il pod e cambia host."; exit 2; }
-free -g | awk '/Mem:/{print "RAM GB", $2}'; df -h /workspace | tail -1
-pgrep -f job_firenze.sh >/dev/null && { echo "STOP: render gia' in corso"; exit 1; }
-[ -d city3d ] || git clone -q https://github.com/doctail/city3d || { echo "ERRORE: clone fallito"; exit 3; }
-cd city3d && git fetch -q origin && git checkout -q 49bd124 || { echo "ERRORE: commit 49bd124 non disponibile"; exit 3; }
-git log -1 --oneline
-cat > /workspace/job_firenze.sh <<'EOJ'
-cd /workspace/city3d
-echo "VERSIONE: $(git log -1 --oneline)"
-CITY=firenze PAR=${PAR:-3} bash par_render.sh && CITY=firenze bash run.sh cover && echo "=== TUTTO FINITO"
-EOJ
-nohup bash -c 'bash /workspace/job_firenze.sh 2>&1 | cat > /workspace/city3d/full.log' >/dev/null 2>&1 &
-sleep 5
-pgrep -f job_firenze.sh >/dev/null && echo "lanciato" || { echo "ERRORE: non partito"; tail -20 full.log; exit 1; }
-EOS
-bash /workspace/go_firenze.sh
+mkdir -p /workspace && cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city3d; } && git -C city3d fetch -q origin && git -C city3d show ca037f0:cities/firenze/delivery/go_firenze.sh > go_firenze.sh && bash go_firenze.sh
 ```
+Lo script si ferma con `STOP` se la GPU non e' una A40 con cuInit = 0, stampa `lanciato` solo se il processo esiste, altrimenti `ERRORE: non partito`. Ordine del job: Long, copertine, 3 Short (se il Long fallisce gli Short partono lo stesso). Uno Short che renderizza su CPU viene fermato.
 
 ## Banner (dopo 5-15 min): incollare l'uscita in chat
 ```
 cd /workspace/city3d; pgrep -af job_firenze; grep -aE "VERSIONE|fotogrammi|uso:|RENDER|STOP|MANCANO|ERRORE|rror" full.log | cut -c1-200; grep -ahE "GPU OPTIX|modello vero|ERRORE|Traceback" out/par_day_*.log | cut -c1-150; nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader
 ```
-Attesi: `VERSIONE: 49bd124`, `fotogrammi 15840, ... %05d`, `uso: OPTIX`, `3 tratti, 3 alla volta, dispositivo OPTIX`, per ogni processo `modello vero` (david_marmo, david_bronzo, porcellino).
+Attesi: `VERSIONE: 7981530`, `fotogrammi 15840, ... %05d`, `uso: OPTIX`, `3 tratti, 3 alla volta, dispositivo OPTIX`, per ogni processo `modello vero` (david_marmo, david_bronzo, porcellino).
 Se un tratto muore per memoria: `pkill -f job_firenze; pkill -f build_render`, poi `sed -i 's/PAR:-3/PAR:-2/' /workspace/job_firenze.sh` e rilanciare la riga `nohup` (con PAR diverso i tratti cambiano: prima `rm -rf /workspace/city3d/out/par_*`).
 
 ## Avanzamento (si ferma da solo)
 ```
-cd /workspace/city3d; T0=$(date +%s); while :; do
- grep -aq "TUTTO FINITO" full.log && { echo FINITO; break; }
- pgrep -f job_firenze.sh >/dev/null || { echo "FERMO: processo non attivo"; tail -15 full.log; break; }
- E=$(( $(date +%s)-T0 )); B=$(cat out/par_day_*.log 2>/dev/null | grep -ac '\[build\]')
- D=$(find out/par_day_* out/full -name '*.jpg' 2>/dev/null | wc -l); R=$(find out/par_day_* out/full -name '*.jpg' -mmin -5 2>/dev/null | wc -l)
- [ $E -gt 900 ] && [ $B -eq 0 ] && [ $D -lt 15840 ] && { echo "FERMO: dopo 15 min nessuna riga [build]"; break; }
- [ $E -gt 2400 ] && [ $R -eq 0 ] && [ $D -lt 15840 ] && { echo "FERMO: nessun fotogramma nuovo da 5 min"; break; }
- echo "$(date +%H:%M) $D/15840 ultimi5min $R ETA_min $(( R>0 ? (15840-D)*5/R : -1 ))"; sleep 60; done
+bash /workspace/avanza.sh
 ```
-`-1` = scena in costruzione (normale all'inizio). Se la ripresa serve: rilanciare `bash /workspace/go_firenze.sh` (salta i fotogrammi gia' fatti). Se tutti i fotogrammi sono gia' in `out/full` e fallisce solo il video: NON rilanciare (rifarebbe tutto), `ffmpeg -framerate 24 -i out/full/%05d.jpg -c:v libx264 -crf 18 -pix_fmt yuv420p out/firenze_full.mp4; cp out/full/years.json out/`.
+Mostra `LONG n/15840`, poi `SHORT n/576` (riga `MONUMENTO ... | OPTIX` per ogni Short in `full.log`). `-1` = scena in costruzione. Ripresa: rilanciare `bash /workspace/go_firenze.sh` (se `out/firenze_full.mp4` e' intero salta il Long; gli Short saltano i fotogrammi gia' fatti). Se tutti i fotogrammi del Long sono in `out/full` e fallisce solo il video: PRIMA di rilanciare fare `ffmpeg -framerate 24 -i out/full/%05d.jpg -c:v libx264 -crf 18 -pix_fmt yuv420p out/firenze_full.mp4; cp out/full/years.json out/` (altrimenti rifa' tutto).
 
 ## Copertine
 Le fa il job dopo il video (`run.sh cover`, camera `cover` di `city_firenze.json`): `out/firenze_cover_-59.jpg`, `out/firenze_cover_2026.jpg`. Inquadratura non ancora vista: controllarle.
 
 ## Si spegne il pod SOLO quando
-1. `full.log` finisce con `=== TUTTO FINITO` (se fallisce solo la copertina, il video va bene lo stesso).
-2. `cd /workspace/city3d/out && ls -l firenze_full.mp4 years.json firenze_cover_*.jpg && ffprobe -v error -show_entries format=duration -of csv=p=0 firenze_full.mp4` (660 s).
-3. File scaricati con dimensioni uguali a `ls -l`.
+1. `full.log` finisce con `=== TUTTO FINITO` (se fallisce solo la copertina, va bene lo stesso).
+2. `cd /workspace/city3d/out && ls -l firenze_full.mp4 years.json firenze_cover_*.jpg firenze_short_mon.tar firenze_short_mon/*.mp4 && ffprobe -v error -show_entries format=duration -of csv=p=0 firenze_full.mp4` (660 s; 3 Short: `florence_cathedral_short.mp4`, `palazzo_vecchio_short.mp4`, `ponte_vecchio_short.mp4`, 8 s).
+3. Scaricati `firenze_full.mp4`, `years.json`, le copertine e `firenze_short_mon.tar`, con dimensioni uguali a `ls -l`.
 4. Terminate (non Stop).
+
+Short: nessun montaggio; consegna da `athens-properties/consegne/firenze/`, testi in `SHORT_METADATA.md` (nessun link al Long).
 
 ## Dopo il render (chat/agente, in locale)
 ```
