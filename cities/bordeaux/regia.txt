@@ -1,0 +1,122 @@
+Bordeaux: regia automatica (kit/regia_kit.py)
+
+Durata 11:00.0  fotogrammi 15840  inquadrature 3  stacco medio ogni 220.0 s
+Musica: waking_monument  b_start 260.0  notte None
+
+ANCORE (video -> anno):
+   0:00.0     20.00  
+   0:00.5     20.00  
+   0:01.0     20.00  
+  10:27.5   2026.00  
+
+SOSTE (video -> anni):
+  0:04.4-0:09.9  20.0->20.0  A port on a crescent  [forza 0.0]
+  0:10.0-0:15.5  30.0->30.0  A Gallic people's town  [forza 0.0]
+  0:15.6-0:21.1  40.0->40.0  An ambush remembered  [forza 0.0]
+  0:21.3-0:26.8  71.0->71.0  Vines on the gravel  [forza 0.0]
+  0:27.0-0:32.5  90.0->90.0  Capital of Aquitaine  [forza 0.0]
+  0:32.7-0:44.7  116.0->116.5  The Palais Gallien (2nd century)  [forza 6.2, crowd]
+  0:45.0-0:57.0  150.0->150.0  A secret called Galiene  [forza 0.0]
+  0:57.5-1:03.0  210.0->210.0  The Pillars of Tutelle  [forza 0.0]
+  1:03.5-1:09.0  271.0->271.0  An emperor from nowhere  [forza 0.0]
+  1:09.2-1:16.2  290.0->290.5  Walls after the raids (c. 290)  [forza 4.2, hammer]
+  1:16.5-1:22.0  330.0->330.0  The poet of Burdigala  [forza 0.0]
+  1:22.4-1:27.9  380.0->380.0  A tutor for an emperor  [forza 0.0]
+  1:28.2-1:33.7  413.0->413.0  The Visigoths walk in  [forza 0.0]
+  1:34.2-1:39.7  470.0->470.0  Saints outside the walls  [forza 0.0]
+  1:40.0-1:45.5  507.0->507.0  The Franks arrive  [forza 0.0]
+  1:47.4-1:52.9  732.0->732.0  Raid from Spain  [forza 0.0]
+  1:53.2-2:05.2  778.0->778.0  Roland's horn  [forza 0.0]
+  2:05.8-2:11.3  848.0->848.0  Vikings on the river  [forza 0.0]
+  2:12.9-2:18.4  1040.0->1040.0  Dukes of Aquitaine  [forza 0.0]
+  2:18.9-2:30.9  1096.0->1096.5  The cathedral is consecrated (1096)  [forza 5.0, bell]
+  2:32.3-2:44.3  1137.0->1137.0  A royal wedding  [forza 0.0]
+  2:44.8-2:50.3  1154.0->1154.0  Now an English city  [forza 0.0]
+  2:52.1-2:57.6  1205.0->1205.0  Wine for the king  [forza 0.0]
+  2:58.3-3:03.8  1227.0->1227.0  A wider wall  [forza 0.0]
+  3:04.6-3:10.1  1250.0->1250.0  The Jurade  [forza 0.0]
+  3:12.0-3:17.5  1308.0->1308.0  A sea of claret  [forza 0.0]
+  3:18.1-3:23.6  1327.0->1327.0  The third wall  [forza 0.0]
+  3:24.9-3:30.4  1365.0->1365.0  The Black Prince's court  [forza 0.0]
+  3:31.3-3:36.8  1390.0->1390.0  A hospital for the poor  [forza 0.0]
+  3:38.9-3:44.4  1453.0->1453.0  French again  [forza 0.0]
+  3:44.5-3:56.5  1456.0->1456.5  Two fortresses watch the city (1456)  [forza 4.0, hammer]
+  3:56.7-4:02.2  1462.0->1462.0  A parliament  [forza 0.0]
+  4:02.6-4:08.1  1475.0->1475.0  Lilies rule the moon  [forza 0.0]
+  4:08.5-4:20.5  1486.0->1486.0  A bell tower apart  [forza 0.0]
+  4:20.8-4:32.8  1497.0->1497.5  Porte Cailhau (1496)  [forza 6.0, crowd]
+  4:33.9-4:45.9  1530.0->1530.0  The great bell  [forza 0.0]
+  4:46.5-4:52.0  1548.0->1548.0  The salt tax revolt  [forza 0.0]
+  4:52.5-5:04.5  1561.0->1561.0  The bell comes home  [forza 0.0]
+  5:05.1-5:10.6  1581.0->1581.0  Mayor Montaigne  [forza 0.0]
+  5:10.8-5:16.3  1585.0->1585.0  The plague  [forza 0.0]
+  5:17.4-5:22.9  1619.0->1619.0  Drying the marshes  [forza 0.0]
+  5:24.0-5:29.5  1653.0->1653.0  The Fronde ends  [forza 0.0]
+  5:30.2-5:35.7  1672.0->1672.0  Ships to Africa  [forza 0.0]
+  5:35.8-5:47.8  1676.0->1676.5  A citadel for Louis XIV (1675)  [forza 4.0, hammer]
+  5:47.8-5:53.3  1677.0->1677.0  The columns fall  [forza 0.0]
+  5:54.1-5:59.6  1700.0->1700.0  The Chartrons  [forza 0.0]
+  6:00.3-6:05.8  1721.0->1721.0  Judge and winegrower  [forza 0.0]
+  6:06.6-6:12.1  1745.0->1745.0  Monsieur de Tourny  [forza 0.0]
+  6:12.5-6:24.5  1755.0->1755.5  Place de la Bourse (1755)  [forza 5.2, bell]
+  6:24.5-6:30.0  1756.0->1756.0  Theatre in flames  [forza 0.0]
+  6:30.4-6:35.9  1768.0->1768.0  The spire falls  [forza 0.0]
+  6:36.0-6:48.0  1771.0->1771.0  A palace for a bishop  [forza 0.0]
+  6:48.3-7:00.3  1780.0->1780.5  The Grand Theatre opens (1780)  [forza 6.0, crowd]
+  7:00.7-7:06.2  1793.0->1793.0  Commune-Franklin  [forza 0.0]
+  7:06.7-7:12.2  1808.0->1808.0  Napoleon gets stuck  [forza 0.0]
+  7:12.7-7:19.7  1823.0->1823.5  The first bridge (1822)  [forza 4.2, water]
+  7:19.7-7:25.2  1823.0->1823.0  Why 17 arches?  [forza 0.0]
+  7:25.4-7:30.9  1828.0->1828.0  Goya's last years  [forza 0.0]
+  7:31.6-7:37.1  1850.0->1850.0  The echoppe  [forza 0.0]
+  7:37.3-7:42.8  1855.0->1855.0  The 1855 ranking  [forza 0.0]
+  7:43.4-7:55.4  1871.0->1871.0  Parliament in a theatre  [forza 0.0]
+  7:55.6-8:01.1  1878.0->1878.0  A louse attacks the vines  [forza 0.0]
+  8:01.9-8:13.9  1902.0->1902.5  The Girondins column (1902)  [forza 5.0, bell]
+  8:14.3-8:19.8  1914.0->1914.0  Capital once more  [forza 0.0]
+  8:20.5-8:26.0  1937.0->1937.0  The canele  [forza 0.0]
+  8:26.1-8:38.1  1938.0->1938.0  The Battle of Bordeaux  [forza 0.0]
+  8:38.1-8:43.6  1940.0->1940.0  Visas for life  [forza 0.0]
+  8:43.7-8:55.7  1943.0->1943.5  The submarine base (1943)  [forza 4.0, hammer]
+  8:56.0-9:08.0  1950.0->1950.0  First football title  [forza 0.0]
+  9:08.6-9:14.1  1970.0->1970.0  Meriadeck goes modern  [forza 0.0]
+  9:14.6-9:26.6  1985.0->1985.0  A record crowd  [forza 0.0]
+  9:27.2-9:32.7  2003.0->2003.0  Trams without wires  [forza 0.0]
+  9:32.8-9:44.8  2006.0->2006.0  The water mirror  [forza 0.0]
+  9:44.9-9:50.4  2007.0->2007.0  World heritage  [forza 0.0]
+  9:50.6-9:57.6  2014.0->2014.5  A bridge that lifts (2013)  [forza 4.2, water]
+  9:57.7-10:09.7  2016.0->2016.0  The City of Wine  [forza 0.0]
+  10:09.7-10:15.2  2018.0->2018.0  Chocolatine!  [forza 0.0]
+  10:15.5-10:27.5  2025.0->2025.0  Champions of Europe  [forza 0.0]
+
+ANNO OGNI 30 s:
+  0:00     20.0  (0.00 anni/s)
+  0:30     90.0  (0.00 anni/s)
+  1:00    210.0  (0.00 anni/s)
+  1:30    413.0  (0.00 anni/s)
+  2:00    778.0  (0.00 anni/s)
+  2:30   1096.4  (0.12 anni/s)
+  3:00   1227.0  (0.00 anni/s)
+  3:30   1365.0  (0.00 anni/s)
+  4:00   1462.0  (0.00 anni/s)
+  4:30   1497.1  (0.10 anni/s)
+  5:00   1561.0  (0.00 anni/s)
+  5:30   1666.5  (26.01 anni/s)
+  6:00   1711.7  (29.64 anni/s)
+  6:30   1757.0  (16.74 anni/s)
+  7:00   1780.5  (0.13 anni/s)
+  7:30   1828.0  (0.00 anni/s)
+  8:00   1878.0  (0.00 anni/s)
+  8:30   1938.0  (0.00 anni/s)
+  9:00   1950.0  (0.00 anni/s)
+  9:30   2003.0  (0.00 anni/s)
+  10:00   2016.0  (0.00 anni/s)
+  10:30    106.7  (65.83 anni/s)
+
+Velocita fuori dalle soste: mediana 29.80 anni/s, max 119.3 anni/s
+Soste: 78, 583 s (93% del giorno)
+
+AVVISI:
+  - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
+  - pacing story: la corsa tra i cartelli servirebbe 29.8 anni/s (tetto 25): alza regia.duration o accorcia hold_s
+  - city_lock: camera riportata sulla citta' per 24 s
