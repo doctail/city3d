@@ -169,7 +169,8 @@ bridges = [bridge('Pont Neuf', 1632, 'TL', 18, 'Pont-Neuf', 'high'), bridge('Pon
            bridge('Pont Saint-Pierre', 1852, 'OSM', 9, 'Pont Saint-Pierre'), bridge('Pont des Catalans', 1908, 'OSM', 14, 'Pont des Catalans')]
 hist = {
  'zones': [
-  {'name': 'Roman city', 'ring': ROM, 'born': [-10, 150], 'seed': [43.5985, 1.4440], 'era_height': [[0, 4, 7], [800, 6, 10], [1400, 8, 14]], 'src': ['REM'], 'conf': 'low'},
+  {'name': 'First Tolosa', 'ring': [[43.6000 + (a - 43.6000) * 0.55, 1.4440 + (b - 1.4440) * 0.55] for a, b in ROM], 'born': [-10, -10], 'seed': None, 'era_height': [[0, 4, 7], [800, 6, 10], [1400, 8, 14]], 'src': ['REM'], 'conf': 'low'},
+  {'name': 'Roman city', 'ring': ROM, 'born': [10, 150], 'seed': [43.6000, 1.4440], 'era_height': [[0, 4, 7], [800, 6, 10], [1400, 8, 14]], 'src': ['REM'], 'conf': 'low'},
   {'name': 'Bourg Saint-Sernin', 'ring': BOURG, 'born': [400, 1200], 'seed': [43.6050, 1.4420], 'era_height': [[400, 4, 8], [1200, 7, 12]], 'src': ['REM'], 'conf': 'low'},
   {'name': 'Saint-Cyprien', 'ring': CYP, 'born': [1100, 1400], 'seed': [43.5992, 1.4370], 'era_height': [5, 10], 'src': ['MET'], 'conf': 'low'}],
  'walls': [

@@ -117,5 +117,3 @@ Soste: 77, 460 s (73% del giorno)
 
 AVVISI:
   - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
-  - city_lock: camera riportata sulla citta' per 20 s
-  - citta' assente 0:08.0-0:11.0: GO vietato (kit/view_gate.py)
