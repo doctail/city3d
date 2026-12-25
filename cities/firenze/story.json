@@ -585,44 +585,44 @@
   "min_area_m2": 12,
   "style": {
    "roof_old": [
-    "#b39282",
-    "#a8877a",
-    "#bb9a86",
-    "#ae8c7c",
-    "#c0a08c",
-    "#9f8074",
-    "#b6907e",
-    "#aa8a78"
+    "#b38263",
+    "#a8775a",
+    "#bb8b6a",
+    "#ae7e60",
+    "#c09272",
+    "#9f7056",
+    "#b68566",
+    "#aa7b5e"
    ],
    "roof_new": [
-    "#b39282",
-    "#a8877a",
-    "#bb9a86",
-    "#ae8c7c",
-    "#c0a08c",
-    "#9f8074",
-    "#b6907e",
-    "#aa8a78"
+    "#b38263",
+    "#a8775a",
+    "#bb8b6a",
+    "#ae7e60",
+    "#c09272",
+    "#9f7056",
+    "#b68566",
+    "#aa7b5e"
    ],
    "old_roof": [
-    "#b39282",
-    "#a8877a",
-    "#bb9a86",
-    "#ae8c7c",
-    "#c0a08c",
-    "#9f8074",
-    "#b6907e",
-    "#aa8a78"
+    "#b38263",
+    "#a8775a",
+    "#bb8b6a",
+    "#ae7e60",
+    "#c09272",
+    "#9f7056",
+    "#b68566",
+    "#aa7b5e"
    ],
    "roof": [
-    "#b39282",
-    "#a8877a",
-    "#bb9a86",
-    "#ae8c7c",
-    "#c0a08c",
-    "#9f8074",
-    "#b6907e",
-    "#aa8a78"
+    "#b38263",
+    "#a8775a",
+    "#bb8b6a",
+    "#ae7e60",
+    "#c09272",
+    "#9f7056",
+    "#b68566",
+    "#aa7b5e"
    ],
    "wall_old": [
     "#cbb98a",
@@ -2315,6 +2315,13 @@
      "groups": [
       "facade"
      ]
+    },
+    {
+     "y": 1863,
+     "y1": 1865,
+     "groups": [
+      "dante"
+     ]
     }
    ],
    "label": true,
@@ -2365,6 +2372,13 @@
      "y1": 1470,
      "groups": [
       "facade"
+     ]
+    },
+    {
+     "y": 1606,
+     "y1": 1608,
+     "groups": [
+      "obelisks"
      ]
     }
    ],
@@ -2692,23 +2706,29 @@
   },
   {
    "name": "Palazzo Pitti",
-   "kind": "palace_courtyard",
+   "kind": "firenze_pitti",
    "at": [
     43.7652,
     11.2501
    ],
    "footprint": "none",
    "params": {
-    "h": 30,
-    "w": 60,
-    "l": 200,
-    "c": "stone",
-    "roof_c": "#a87460"
+    "ang": 40
    },
    "phases": [
     {
      "y": 1458,
-     "y1": 1570
+     "y1": 1570,
+     "groups": [
+      "body"
+     ]
+    },
+    {
+     "y": 1764,
+     "y1": 1840,
+     "groups": [
+      "rondo"
+     ]
     }
    ],
    "label": true,
@@ -3228,21 +3248,14 @@
   },
   {
    "name": "Great Synagogue",
-   "kind": "church_dome",
+   "kind": "firenze_sinagoga",
    "at": [
     43.77278,
     11.26639
    ],
    "footprint": "none",
    "params": {
-    "size": 40,
-    "base_h": 28,
-    "dome_c": "#5e9a86",
-    "c": "#dcc3a8",
-    "roof_c": "#a87460",
-    "drum_h": 10,
-    "dome_hz": 15,
-    "drum_r": 10
+    "ang": 0
    },
    "phases": [
     {
@@ -3411,17 +3424,14 @@
   },
   {
    "name": "Artemio Franchi stadium",
-   "kind": "stadium",
+   "kind": "firenze_franchi",
    "at": [
     43.78083,
     11.28222
    ],
    "footprint": "none",
    "params": {
-    "a_out": 100,
-    "b_out": 75,
-    "h": 20,
-    "roof": false
+    "ang": 90
    },
    "phases": [
     {
@@ -4260,6 +4270,18 @@
    ]
   },
   {
+   "name": "Porcellino",
+   "kind": "firenze_porcellino",
+   "at": [43.769730, 11.254328],
+   "footprint": "none",
+   "params": {"ang": -12},
+   "phases": [{"y": 1633.5, "y1": 1633.9}],
+   "label": false,
+   "src": ["S49"],
+   "conf": "medium",
+   "note": "South side of the loggia; drawn about 8x and moved into the open square for legibility."
+  },
+  {
    "name": "David",
    "kind": "firenze_david",
    "at": [
@@ -4375,23 +4397,37 @@
   },
   {
    "name": "Ognissanti",
-   "kind": "church",
+   "kind": "firenze_ognissanti",
    "at": [
     43.77263,
     11.2458
    ],
    "footprint": "none",
    "params": {
-    "ang": 80,
-    "l": 55,
-    "w": 22,
-    "facade_towers": 1,
-    "tower_h": 36
+    "ang": 80
    },
    "phases": [
     {
      "y": 1251,
-     "y1": 1256
+     "y1": 1256,
+     "groups": [
+      "body"
+     ]
+    },
+    {
+     "y": 1254,
+     "y1": 1256,
+     "groups": [
+      "facade_old"
+     ],
+     "d": 1637
+    },
+    {
+     "y": 1635,
+     "y1": 1637,
+     "groups": [
+      "facade"
+     ]
     }
    ],
    "label": true,

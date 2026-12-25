@@ -23,3 +23,8 @@
 
 ## Monumenti (24/12/2026)
 - Costruiti nel kit (`kit/presets_firenze.py`, kind `firenze_*`), piante dalle impronte OSM; nessun modello Sketchfab usato. Dopo ogni modifica: `python -m kit.landmarks_kit build firenze data_firenze`.
+
+## Monumenti rifatti (25/12/2026)
+- Scansioni CC BY in models/real (David marmo e bronzo, Porcellino), vedi FONTI.md. `real_models.json` con `hide: false` aggiunge la mesh sul basamento.
+- Kit: firenze_pitti, firenze_sinagoga, firenze_ognissanti, firenze_franchi (pianta a D, Torre di Maratona), piazza e stella di Santa Croce, obelischi di SMN. Misure e anni di dettaglio stimati [non verificati].
+- I modelli Sketchfab di Ponte Vecchio, Battistero e Sinagoga elencati sopra NON sono usati nel render.

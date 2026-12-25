@@ -113,7 +113,7 @@ def piazzale(ctx):
         B.prism(q, 3.6, 4.4, '#ded4bf', f=0.55, g='terrace', simp=0)                # corrimano
     for q in _band(P.buffer(3.2, join_style=2), P.buffer(2.4, join_style=2)):
         for z in (-9.0, -20.0): B.prism(q, z, z + 1.0, PALE, f=0.3, g='terrace', simp=0)
-    # monumento: basamento a gradoni, quattro allegorie, David (scala 1,6 per leggerlo dall'alto)
+    # monumento: basamento a gradoni e quattro allegorie; il David di bronzo e' la scansione in cities/firenze/models/real
     x, y = ctx.g('david')
     F = Frame(x, y, float(ctx.g('ang', 0.0)))
     for r, z0, z1 in ((8.0, 0.7, 2.0), (6.0, 2.0, 3.6)):
@@ -122,13 +122,6 @@ def piazzale(ctx):
     B.prism(F.rect(-3.1, 3.1, -3.1, 3.1), 11.0, 12.0, PALE, f=0.75, g='david', simp=0)
     for dx, dy in ((4.4, 0), (-4.4, 0), (0, 4.4), (0, -4.4)):
         px, py = F.at(dx, dy); B.dome(px, py, 1.7, 3.6, 2.6, BRONZE, f=0.8, g='david')
-    for s in (-0.8, 0.8):
-        B.beam(F.p3(0, s * 0.7, 12.0), F.p3(0, s * 0.45, 16.6), 0.9, 0.9, BRONZE, f=0.85, g='david')
-    B.cyl(x, y, 1.15, 16.4, 19.8, BRONZE, f=0.9, g='david', seg=8)
-    B.beam(F.p3(0, -1.2, 19.4), F.p3(0, -1.7, 16.2), 0.65, 0.65, BRONZE, f=0.92, g='david')
-    B.beam(F.p3(0, 1.2, 19.2), F.p3(0.9, 1.5, 20.6), 0.65, 0.65, BRONZE, f=0.92, g='david')
-    B.dome(x, y, 0.95, 20.1, 1.7, BRONZE, f=0.95, g='david')
-    B.cyl(x, y, 0.95, 19.7, 20.2, BRONZE, f=0.93, g='david', seg=8)
     clear = [P.buffer(6.0)]
     lg = ctx.g('loggia')   # [x, y, ang]: loggia neoclassica a monte
     if lg:

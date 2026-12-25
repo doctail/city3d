@@ -223,3 +223,10 @@ Generato da story.json. Fonti secondarie (Wikipedia EN/IT salvo dove indicato), 
 David (copia dov'era l'originale, scala circa 3x), Fiesole (case, cattedrale, cinta: pianta non verificata), case-torri (posizioni inventate, cime abbattute nel 1250),
 Ognissanti (chiesa di famiglia dei Vespucci), ghetto (recinto e case stilizzati), lanterne della Rificolona (scala esagerata), loggia aperta con ruota e Porcellino.
 Tolta la scheda sulle finestrelle del vino: non si possono mostrare alla scala della citta'.
+
+## Scansioni 3D usate nel render (25/12/2026), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "David by Michelangelo", jerryfisher, https://sketchfab.com/3d-models/8f4827cf36964a17b90bad11f48298ac (scansione della copia in bronzo di Sioux Falls, da calchi dell'originale). Usata per il David di marmo e quello di bronzo.
+- "Porcellino", coelhoelectrico, https://sketchfab.com/3d-models/b4259c20e986432db9cd5b0848acfa1a (scansione della statua di Firenze).
+- Modifiche: decimate a ~14.000 facce, ricolorate, ingrandite (David 16-21 m, Porcellino 13,5 m); tolto il piano di legno sotto il cinghiale.
+- Le mesh leggere sono su git in cities/firenze/models/real/ (il clone pulito non scarica nulla); si rigenerano con tools/firenze_real_models.py.
+- Spostati per leggerli dall'alto: ruota di marmo (vera: al centro della loggia, sotto il tetto) e Porcellino, nella piazzetta davanti.

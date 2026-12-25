@@ -1,0 +1,26 @@
+[
+ {
+  "file": "david_marmo.npz",
+  "replace": [
+   "David"
+  ],
+  "year": 1503.95,
+  "hide": false
+ },
+ {
+  "file": "david_bronzo.npz",
+  "replace": [
+   "Piazzale Michelangelo"
+  ],
+  "year": 1873.4,
+  "hide": false
+ },
+ {
+  "file": "porcellino.npz",
+  "replace": [
+   "Porcellino"
+  ],
+  "year": 1633.8,
+  "hide": false
+ }
+]

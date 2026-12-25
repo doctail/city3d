@@ -1672,7 +1672,8 @@ def _real_models():
         RM.append({'nm': r_.get('nm') or rep[0]['nm'], 'b0': float(r_['y0']), 'd0': None, 'span': float(r_['span']), 'nb': nb, 'bands': bands, 'show': r_.get('spire', {}).get('show', [[-1e9, 1e9]]), 'zb': zb})
 if LM and (SCHED or {}).get('real_models'): _real_models()
 # mesh leggere precotte per citta' (cities/<nome>/models/real/real_models.json, es. tools/valencia_real_models.py): da 'year'
-# (anno proprio del monumento) sostituiscono le parti parametriche 'replace'; prima restano quelle, con le loro fasi
+# (anno proprio del monumento) sostituiscono le parti parametriche 'replace'; prima restano quelle, con le loro fasi.
+# 'hide': false = la mesh si aggiunge (statua sopra il basamento) e le parti restano
 RMS = []
 def _swap_models():
     import numpy as _n
@@ -1683,7 +1684,10 @@ def _swap_models():
         if not old_: continue
         z_ = _n.load(os.path.join(d_, r_['file'])); v_, f_, c_ = z_['v'].astype(float), z_['f'], z_['c'] / 255.0
         zb_ = min(p_['z0'] for p_ in old_)
-        if os.path.exists(f'{DATA}/dem.npz'): v_[:, 2] += float(dem_at(v_[:, 0].mean(), v_[:, 1].mean()))   # stesso rilievo delle parti
+        if not r_.get('hide', True):   # statua sul basamento: stessa quota di terreno delle parti (gz), oggetto a z = 0
+            gz_ = old_[0].get('gz') or (float(v_[:, 0].mean()), float(v_[:, 1].mean())); zb_ = 0.0
+            if os.path.exists(f'{DATA}/dem.npz'): v_[:, 2] += float(dem_at(*gz_))
+        elif os.path.exists(f'{DATA}/dem.npz'): v_[:, 2] += float(dem_at(v_[:, 0].mean(), v_[:, 1].mean()))   # stesso rilievo delle parti
         bm_ = bmesh.new(); col_ = bm_.loops.layers.color.new('col')
         vs_ = [bm_.verts.new(p_) for p_ in v_.tolist()]
         lin_ = _n.where(c_ > 0.04045, ((c_ + 0.055) / 1.055) ** 2.4, c_ / 12.92).tolist()
@@ -1694,7 +1698,7 @@ def _swap_models():
         bm_.normal_update()
         o_ = obj('rm_' + r_['file'].split('.')[0], bm_, CM); o_.data.color_attributes.active_color_name = 'col'
         o_.location.z = -5000.0; ZBASE[o_.name] = zb_
-        RMS.append({'obj': o_, 'nm': r_['replace'], 'year': float(r_['year'])})
+        RMS.append({'obj': o_, 'nm': r_['replace'], 'year': float(r_['year']), 'hide': r_.get('hide', True)})
         log('modello vero', o_.name, len(f_), 'facce dal', r_['year'])
 if LM: _swap_models()
 if CITY.get('merge_parts') and PARTS:
@@ -2005,7 +2009,7 @@ for _fi, f in enumerate(_FRAMES):
     for rm_ in RMS:
         on_ = all((_lm_year(n_, fv) if _LMY else YF[fv]) >= rm_['year'] for n_ in rm_['nm'])
         setvis(rm_['obj'], not on_)
-        if on_: sw_.update(rm_['nm'])
+        if on_ and rm_['hide']: sw_.update(rm_['nm'])
     for pt in PARTS:
         g_ = growth(pt, fv); o_ = pt['obj']; hid = g_ < 0.002 or pt['nm'] in sw_
         if VISSET.get(o_.name) != hid: o_.location.z = -5000.0 if hid else pt['z0']; VISSET[o_.name] = hid

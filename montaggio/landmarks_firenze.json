@@ -98,7 +98,7 @@
 "Palazzo Pitti": [
 -321.5,
 -685.3,
-36.6,
+42.7,
 1458
 ],
 "Fortezza da Basso": [
@@ -128,13 +128,13 @@
 "Great Synagogue": [
 987.9,
 152.5,
-69.3,
+60.0,
 1874
 ],
 "Piazzale Michelangelo": [
 881.0,
 -952.9,
-31.8,
+27.5,
 1869
 ],
 "Santa Maria Novella station": [
@@ -146,7 +146,7 @@
 "Artemio Franchi stadium": [
 2260.4,
 1042.4,
-26.0,
+80.0,
 1930
 ],
 "Arnolfo's Tower of Porta San Niccolo": [
@@ -222,9 +222,9 @@
 0
 ],
 "Ognissanti": [
--661.4,
-110.8,
-42.0,
+-667.2,
+136.0,
+50.0,
 1251
 ]
 }

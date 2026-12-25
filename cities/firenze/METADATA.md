@@ -29,7 +29,7 @@ CHAPTERS
 SOURCES AND LICENSES
 - Buildings, streets, parks: © OpenStreetMap contributors (ODbL).
 - Building periods: Regione Toscana, "Sedime edificato periodizzato" (CC BY).
-- 3D models (credit only if used in the render), CC BY on Sketchfab: Ponte Vecchio by Res1n, Baptistery by blaynejackson, Synagogue by sressler.
+- 3D scans, CC BY 4.0, via Sketchfab (decimated, recoloured, enlarged): "David by Michelangelo" by jerryfisher (https://sketchfab.com/3d-models/8f4827cf36964a17b90bad11f48298ac); "Porcellino" by coelhoelectrico (https://sketchfab.com/3d-models/b4259c20e986432db9cd5b0848acfa1a). License: https://creativecommons.org/licenses/by/4.0/
 - Terrain: Copernicus GLO-30 DEM (ESA / European Commission).
 - Land cover (tree areas): ESA WorldCover 10 m 2021 v200 (CC BY 4.0).
 - History: Wikipedia EN/IT and the pages listed in the source file.

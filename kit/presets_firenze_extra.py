@@ -5,7 +5,7 @@ import math, random
 from shapely.geometry import Point, Polygon
 from kit.landmarks_kit import Builder, preset, Frame
 
-MARBLE, MARBLE2, BRONZE = '#f4f1e8', '#d9d3c4', '#3f5c4d'
+MARBLE2 = '#d9d3c4'
 PALE, STONE, ROOF, TOWER, TOWER2 = '#e4dccb', '#c9b794', '#a87460', '#b59572', '#a47f60'
 
 
@@ -15,33 +15,29 @@ def _frame(ctx, dflt=0.0):
 
 @preset('firenze_david')
 def david(ctx):
-    """David di Michelangelo (copia davanti a Palazzo Vecchio): contrapposto, braccio sinistro alla spalla, ceppo dietro la gamba destra."""
-    B = Builder(ctx); F = _frame(ctx); k = float(ctx.g('k', 3.0)); x, y = F.cx, F.cy
-    def p(u, v, z): return F.p3(u * k, v * k, z * k)
-    def bm(a, b, w, f, c=MARBLE, g='statue'): B.beam(p(*a), p(*b), w * k, w * k, c, f=f, g=g)
-    for r, z0, z1 in ((1.9, 0.0, 0.35), (1.25, 0.35, 2.3), (1.45, 2.3, 2.65)):
-        B.prism(F.rect(-r * k, r * k, -r * k, r * k), z0 * k, z1 * k, MARBLE2, f=0.1, g='base', simp=0)
-    z = 2.65
-    bm((0.05, -0.55, z), (0.0, -0.32, z + 2.3), 0.46, 0.2)      # gamba destra (portante)
-    bm((0.3, 0.75, z), (0.05, 0.32, z + 2.3), 0.46, 0.2)        # gamba sinistra, scartata
-    bm((-0.35, -0.6, z), (-0.2, -0.55, z + 1.3), 0.4, 0.25)     # ceppo
-    bm((0.0, -0.05, z + 2.2), (0.0, 0.08, z + 3.0), 0.8, 0.4)   # bacino
-    bm((0.0, 0.08, z + 2.9), (0.0, -0.02, z + 4.1), 0.9, 0.5)   # torace
-    bm((0.0, -0.62, z + 3.95), (0.0, 0.62, z + 4.05), 0.36, 0.6)   # spalle
-    bm((0.0, -0.75, z + 3.95), (0.08, -0.92, z + 2.9), 0.28, 0.7)  # braccio destro lungo il fianco
-    bm((0.08, -0.92, z + 2.9), (0.15, -0.85, z + 2.0), 0.24, 0.7)
-    bm((0.0, 0.75, z + 3.95), (0.35, 1.2, z + 3.25), 0.28, 0.75)   # braccio sinistro piegato: la mano torna alla spalla
-    bm((0.35, 1.2, z + 3.25), (0.3, 0.62, z + 4.25), 0.24, 0.8)
-    B.cyl(x, y, 0.2 * k, (z + 4.1) * k, (z + 4.45) * k, MARBLE, f=0.85, g='statue', seg=8)
-    B.cyl(x, y, 0.42 * k, (z + 4.45) * k, (z + 4.95) * k, MARBLE, f=0.9, g='statue', seg=10)
-    B.dome(x, y, 0.48 * k, (z + 4.95) * k, 0.45 * k, MARBLE2, f=1.0, g='statue')
+    """David di Michelangelo (copia davanti a Palazzo Vecchio): qui solo il basamento; la figura e' la scansione in
+    cities/firenze/models/real (tools/firenze_real_models.py), posata sopra da build_render."""
+    B = Builder(ctx); F = _frame(ctx); x, y = F.cx, F.cy
+    for r, z0, z1, f in ((8.0, 0.0, 1.0, 0.0), (5.6, 1.0, 5.4, 0.1), (6.4, 5.4, 6.0, 0.2)):   # f piccoli: basamento pronto prima del cartello
+        B.prism(F.rect(-r, r, -r, r), z0, z1, MARBLE2, f=f, g='base', simp=0)
+    B.prism(F.rect(-0.5, 0.5, -0.5, 0.5), 5.9, 6.0, MARBLE2, f=1.0, g='base', simp=0)
     B.clear_geoms = [Point(x, y).buffer(float(ctx.g('clear_r', 10.0))), F.rect(-75, 9, -35, 35)]   # piazza aperta a ovest
+    return B
+
+
+@preset('firenze_porcellino')
+def porcellino(ctx):
+    """Basamento del Porcellino; il cinghiale e' la scansione della statua vera (cities/firenze/models/real)."""
+    B = Builder(ctx); F = _frame(ctx)
+    B.prism(F.rect(-11.6, 11.6, -9.2, 9.2), 0.0, 1.4, '#b9ab92', f=0.3, g='base', simp=0)
+    B.prism(F.rect(-10.2, 10.2, -7.8, 7.8), 1.4, 3.0, PALE, f=0.6, g='base', simp=0)
+    B.clear_geoms = []   # la piazzetta la libera la loggia
     return B
 
 
 @preset('firenze_loggia')
 def loggia(ctx):
-    """Loggia aperta: colonne e archi, tetto a padiglione; al centro la ruota di marmo, sul lato sud il Porcellino (scala esagerata)."""
+    """Loggia aperta: colonne e archi, tetto a padiglione; davanti la ruota di marmo (scala esagerata)."""
     B = Builder(ctx); F = _frame(ctx); l = float(ctx.g('l', 34.0)); w = float(ctx.g('w', 25.0)); h = float(ctx.g('h', 12.0))
     B.prism(F.rect(-l / 2 - 2, l / 2 + 2, -w / 2 - 2, w / 2 + 2), 0, 0.6, '#cfc6b2', f=0.0, g='found', simp=0)
     nx, ny = 5, 4
@@ -53,14 +49,16 @@ def loggia(ctx):
         B.prism(F.rect(-l / 2 - 1.2, l / 2 + 1.2, s * w / 2 - 1.1, s * w / 2 + 1.1), h - 1.5, h + 0.8, STONE, f=0.55, g='body', simp=0)
         B.prism(F.rect(s * l / 2 - 1.1, s * l / 2 + 1.1, -w / 2 + 1.1, w / 2 - 1.1), h - 1.5, h + 0.8, STONE, f=0.55, g='body', simp=0)
     B.hip(F.rect(-l / 2 - 2.2, l / 2 + 2.2, -w / 2 - 2.2, w / 2 + 2.2), h + 0.8, 4.5, ROOF, f=0.95, g='roof')
-    x, y = F.cx, F.cy
-    B.cyl(x, y, 3.4, 0.6, 0.95, '#f2efe6', f=0.4, g='body', seg=20); B.cyl(x, y, 1.7, 0.95, 1.1, '#3f5c4d', f=0.45, g='body', seg=20)
-    # Porcellino: cinghiale seduto in bronzo sul basamento, lato sud
-    bx, by = F.at(0.0, -w / 2 - 5.0); G = Frame(bx, by, float(ctx.g('ang', 0.0)))
-    B.prism(G.rect(-2.6, 2.6, -1.6, 1.6), 0.0, 1.6, PALE, f=0.5, g='body', simp=0)
-    B.beam(G.p3(-1.4, 0, 2.4), G.p3(0.8, 0, 4.0), 2.2, 2.2, BRONZE, f=0.6, g='body')
-    B.beam(G.p3(0.8, 0, 4.2), G.p3(2.5, 0, 4.4), 1.3, 1.3, BRONZE, f=0.7, g='body')
-    for s in (-0.7, 0.7): B.beam(G.p3(0.9, s, 1.6), G.p3(0.9, s, 3.4), 0.6, 0.6, BRONZE, f=0.65, g='body')
+    # la "pietra dello scandalo": ruota di marmo bianco e verde a sei raggi. Vera: al centro, sotto il tetto; qui nella
+    # piazzetta davanti (e ingrandita) perche' dall'alto il tetto la nascondeva
+    x, y = F.at(-14.0, -w / 2 - 17.0); G = Frame(x, y, float(ctx.g('ang', 0.0)))
+    B.cyl(x, y, 10.0, 0.0, 0.5, '#b7a98f', f=0.2, g='body', seg=32)
+    B.cyl(x, y, 9.0, 0.5, 1.1, '#2f5745', f=0.3, g='body', seg=32)
+    B.cyl(x, y, 7.3, 1.1, 1.3, '#d8d3c4', f=0.4, g='body', seg=32)
+    for k in range(6):
+        a = math.pi * k / 3 + math.pi / 6
+        B.beam(G.p3(0, 0, 1.45), G.p3(8.0 * math.cos(a), 8.0 * math.sin(a), 1.45), 1.2, 0.5, '#2f5745', f=0.6, g='body')
+    B.cyl(x, y, 2.3, 1.1, 1.9, '#2f5745', f=0.7, g='body', seg=20)
     B.clear_geoms = [F.rect(-l / 2 - 16, l / 2 + 16, -w / 2 - 48, w / 2 + 14)]   # piazzetta del mercato
     return B
 

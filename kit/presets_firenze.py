@@ -444,6 +444,17 @@ def santacroce(ctx):
     x, y = F.at(fs - 0.3, 0)
     B.cone(x, y, 1.2, 0.1, nh + 10, nh + 15, WHITE, f=0.95, g='facade', seg=4)
     _campanile_small(B, F, 103.0, 20.0, 8.0, 62.0, '#c9b592', 16.0, '#8f7a62')
+    for k in range(10):   # piazza Santa Croce: pietra, non prato. A strisce: il rilievo (esagerato) sale di ~6 m verso ovest
+        _box(B, F, -3.0 - 11.5 * (k + 1), -3.0 - 11.5 * k, -25.0, 25.0, -1.0, 1.4 + 0.65 * k, '#b7ab97', 0.0, 'nave')
+    for k in range(2):   # stella di David (facciata di Niccolo' Matas): due triangoli
+        pts = [(5.6 * math.cos(math.radians(90 + 120 * i + 180 * k)), 5.6 * math.sin(math.radians(90 + 120 * i + 180 * k))) for i in range(3)]
+        for i in range(3):
+            (t0, z0), (t1, z1) = pts[i], pts[(i + 1) % 3]
+            B.beam(F.p3(-3.4, t0, nh + 3.0 + z0 * 0.7), F.p3(-3.4, t1, nh + 3.0 + z1 * 0.7), 0.8, 0.8, '#2d4a86', f=0.9, g='facade')
+    _box(B, F, -16.0, -8.0, 24.0, 32.0, 0, 6.0, '#d8d3c4', 0.3, 'dante')   # monumento a Dante (1865), sul lato nord
+    x, y = F.at(-12.0, 28.0)
+    B.cone(x, y, 2.6, 1.3, 6.0, 14.0, '#f4f1ea', f=0.6, g='dante', seg=8)
+    B.dome(x, y, 1.3, 14.0, 2.4, '#f4f1ea', f=0.9, g='dante')
     return B
 
 
@@ -472,8 +483,13 @@ def smn(ctx):
     for t in (-15.0, -9.0, -4.5, 4.5, 9.0, 15.0): _box(B, F, fs - 0.4, fs + 0.4, t - 0.55, t + 0.55, 0, ah - 1, GREEN, 0.5, 'facade')
     for z, h in ((ah - 0.8, ha + 1.2), (ah + 3.4, ha + 1.2), (nh + 0.8, hn + 0.9)): _box(B, F, fs - 0.6, fs + 0.6, -h, h, z, z + 1.2, GREEN, 0.65, 'facade')
     for t in (-hn, -2.8, 2.8, hn): _box(B, F, fs - 0.3, fs + 0.4, t - 0.6, t + 0.6, ah + 4.6, nh + 0.8, GREEN, 0.68, 'facade')
-    _disc(B, F, fs - 0.1, 0, 180, 24.6, 3.2, GREEN, 0.7, 'facade', out=0.5)
-    _disc(B, F, fs - 0.1, 0, 180, 24.6, 2.0, DARK, 0.72, 'facade', out=0.8)
+    _disc(B, F, fs - 0.1, 0, 180, 24.6, 4.0, GREEN, 0.7, 'facade', out=0.5, n=11)
+    _disc(B, F, fs - 0.1, 0, 180, 24.6, 2.8, WHITE, 0.71, 'facade', out=0.7, n=9)
+    _disc(B, F, fs - 0.1, 0, 180, 24.6, 1.9, DARK, 0.72, 'facade', out=0.9, n=9)
+    for s_ in (-26.0, -74.0):   # i due obelischi della piazza (Corsa dei Cocchi, 1608), ingranditi
+        _box(B, F, s_ - 3.0, s_ + 3.0, -3.0, 3.0, 0, 2.0, '#b9b2a4', 0.3, 'obelisks')
+        x, y = F.at(s_, 0); B.cone(x, y, 2.6, 0.9, 2.0, 19.0, '#f1ece0', f=0.6, g='obelisks', seg=4)
+        B.cone(x, y, 1.0, 0.05, 19.0, 22.0, GOLD, f=0.9, g='obelisks', seg=4)
     for t in (-12.0, 12.0): _disc(B, F, fs - 0.1, t, 180, ah + 6.5, 1.8, GREEN, 0.75, 'facade', out=0.5)
     _campanile_small(B, F, 80.0, 24.0, 8.0, 54.0, '#b7936f', 15.0, '#8a6a54')
     return B
@@ -512,4 +528,113 @@ def sanlorenzo(ctx):
                    1.0, 0.8, RIB, f=0.62 + 0.1 * i, g='chapel')
     B.prism(_octa(F, 97, 0, 3.4), 52.5, 57, WHITE, f=0.92, g='chapel', simp=0)
     _frustum(B, F, 97, 0, 3.8, 0.3, 57, 60, WHITE, 0.98, 'chapel')
+    return B
+
+
+# ------------------------------------------------------------------ Palazzo Pitti, sinagoga, Ognissanti, stadio Franchi
+STONE, CORNICE = '#c29d6c', '#e0cba0'
+
+
+@preset('firenze_pitti')
+def pitti(ctx):
+    """u = lungo la facciata (sud-ovest -> nord-est), +v = fronte (nord-ovest). Bugnato di pietraforte, tre piani di archi,
+    due rondo' bassi che abbracciano la piazza, ali del cortile verso Boboli. Misure stimate [non verificate]."""
+    B, F = Builder(ctx), ctx.F
+    L, h = 196.0, 36.0
+    _box(B, F, -L / 2, L / 2, 8.0, 34.0, 0, h, STONE, 0.2, 'body', top='#8f6c48')
+    for z, t in ((12.0, 1.2), (23.5, 1.2), (h - 0.3, 2.0)):
+        _box(B, F, -L / 2 - 0.6, L / 2 + 0.6, 7.4, 35.2, z, z + t, CORNICE, 0.3 + z * 0.01, 'body')
+    for z in (3.0, 6.0, 9.0, 17.0, 29.0): _box(B, F, -L / 2 - 0.1, L / 2 + 0.1, 33.8, 34.2, z, z + 0.35, '#8a6942', 0.4, 'body')
+    for i in range(21):
+        u = -L / 2 + L * (i + 0.5) / 21
+        for z0, z1 in ((1.0, 10.0), (14.0, 22.0), (25.0, 33.5)):
+            _arch(B, F, u, 34.0, 90, z0, z1, 5.2, 0.5 + z0 * 0.01, 'body', c=CORNICE, out=0.4)
+            _arch(B, F, u, 34.0, 90, z0, z1 - 1.0, 3.6, 0.55 + z0 * 0.01, 'body', c=DARK, out=0.7)
+    B.hip(F.rect(-L / 2, L / 2, 8.0, 34.0), h + 1.7, 5.0, TILE, f=0.9, g='body')
+    for sg in (-1, 1):   # ali del cortile (verso Boboli) e rondo' sulla piazza
+        a, b = sorted((sg * 34.0, sg * 56.0))
+        _box(B, F, a, b, -42.0, 8.0, 0, 26.0, STONE, 0.3, 'body'); B.hip(F.rect(a, b, -42.0, 8.0), 26.0, 4.0, TILE, f=0.9, g='body')
+        a, b = sorted((sg * 80.0, sg * 98.0))
+        _box(B, F, a, b, 34.0, 76.0, 0, 15.0, STONE, 0.3, 'rondo'); B.hip(F.rect(a, b, 34.0, 76.0), 15.0, 3.5, TILE, f=0.9, g='rondo')
+        for k in range(4):
+            v = 40.0 + k * 10.0
+            _arch(B, F, sg * 80.0, v, 180 if sg > 0 else 0, 1.0, 10.0, 4.5, 0.6, 'rondo', c=DARK, out=0.5)
+    _box(B, F, -78.0, 78.0, 35.0, 80.0, 0, 0.4, '#bcae95', 0.0, 'body')   # piazza Pitti
+    B.clear_geoms = [F.rect(-101.0, 101.0, -46.0, 84.0)]
+    return B
+
+
+@preset('firenze_sinagoga')
+def sinagoga(ctx):
+    """u = est, facciata a ovest. Fasce di travertino chiaro e pietra rosa, cupola di rame verde e due torrette con cupolini."""
+    B, F = Builder(ctx), ctx.F
+    CREAM, ROSE, COPPER = '#e8dcc4', '#d3a68e', '#5e9a86'
+    def striped(u0, u1, v0, v1, h, f, g):
+        n = int(h / 2.6)
+        for i in range(n): _box(B, F, u0, u1, v0, v1, h * i / n, h * (i + 1) / n, CREAM if i % 2 == 0 else ROSE, f + 0.4 * i / n, g)
+    striped(-20.0, 22.0, -15.0, 15.0, 22.0, 0.05, 'body')
+    B.gable(F, -20.0, 22.0, -15.5, 15.5, 22.0, 4.0, CREAM, '#a87460', f=0.6, g='body')
+    striped(-7.0, 13.0, -10.0, 10.0, 30.0, 0.3, 'body')
+    x, y = F.at(3.0, 0)
+    B.cyl(x, y, 10.5, 30.0, 37.0, CREAM, f=0.6, g='body', seg=16)
+    B.cyl(x, y, 11.2, 36.0, 37.4, ROSE, f=0.65, g='body', seg=16)
+    B.dome(x, y, 11.0, 37.4, 16.0, COPPER, f=0.8, g='roof')
+    B.cyl(x, y, 1.8, 52.5, 57.0, CREAM, f=0.9, g='roof', seg=8); B.dome(x, y, 2.0, 57.0, 3.0, COPPER, f=0.95, g='roof')
+    for sg in (-1, 1):
+        striped(-22.0, -13.0, *sorted((sg * 9.0, sg * 18.0)), 34.0, 0.2, 'body')
+        x, y = F.at(-17.5, sg * 13.5)
+        B.cyl(x, y, 4.0, 34.0, 39.0, CREAM, f=0.7, g='body', seg=8); B.dome(x, y, 4.6, 39.0, 7.0, COPPER, f=0.9, g='roof')
+        for z0, z1 in ((14.0, 21.0), (25.0, 31.0)): _arch(B, F, -22.0, sg * 13.5, 180, z0, z1, 4.0, 0.7, 'body', c=DARK, out=0.5)
+    for t in (-5.6, 0.0, 5.6): _arch(B, F, -20.0, t, 180, 0.1, 10.0, 4.4, 0.6, 'body', c=DARK, out=0.6)
+    _disc(B, F, -20.0, 0, 180, 17.0, 3.4, DARK, 0.7, 'body', out=0.6, n=9)
+    return B
+
+
+@preset('firenze_ognissanti')
+def ognissanti(ctx):
+    """u = nord (verso l'abside), facciata a sud su piazza Ognissanti: facciata barocca chiara (1637) con lunetta invetriata."""
+    B, F = Builder(ctx), ctx.F
+    _box(B, F, -27.0, 24.0, -11.0, 11.0, 0, 18.0, '#cdb48d', 0.1, 'body')
+    B.gable(F, -27.0, 24.0, -11.6, 11.6, 18.0, 5.0, '#cdb48d', TILE, f=0.6, g='body')
+    _box(B, F, 20.0, 32.0, -8.0, 8.0, 0, 15.0, '#cdb48d', 0.2, 'body'); B.hip(F.rect(20.0, 32.0, -8.0, 8.0), 15.0, 4.0, TILE, f=0.7, g='body')
+    for g, c in (('facade_old', ROUGH), ('facade', '#e9e1cf')):
+        _box(B, F, -29.0, -27.0, -13.0, 13.0, 0, 19.0, c, 0.2, g)
+        _box(B, F, -29.0, -27.0, -9.0, 9.0, 19.0, 25.0, c, 0.4, g)
+        B.wedge(F.rect(-29.0, -27.0, -10.0, 0), 25.0, 25.0, 30.0, F.v, c, c, f=0.6, g=g)
+        B.wedge(F.rect(-29.0, -27.0, 0, 10.0), 25.0, 25.0, 30.0, (-F.v[0], -F.v[1]), c, c, f=0.6, g=g)
+    for t in (-12.0, -7.0, 7.0, 12.0): _box(B, F, -29.7, -29.0, t - 0.7, t + 0.7, 0, 18.0, '#a99676', 0.5, 'facade')
+    for z, w in ((10.5, 13.6), (18.6, 13.6), (24.8, 9.6)): _box(B, F, -29.9, -28.8, -w, w, z, z + 0.9, '#a99676', 0.6, 'facade')
+    _arch(B, F, -29.0, 0, 180, 0.1, 9.0, 5.0, 0.3, 'facade', out=0.6)
+    _disc(B, F, -29.0, 0, 180, 12.2, 3.0, '#3f6ea5', 0.7, 'facade', out=0.6, n=9)   # lunetta robbiana
+    _disc(B, F, -29.0, 0, 180, 12.2, 1.9, '#f4f1ea', 0.75, 'facade', out=0.9, n=7)
+    _arch(B, F, -29.0, 0, 180, 19.8, 24.4, 3.6, 0.8, 'facade', out=0.6)
+    _campanile_small(B, F, 12.0, 15.0, 7.0, 40.0, '#b7805c', 10.0, TILE2)
+    return B
+
+
+@preset('firenze_franchi')
+def franchi(ctx):
+    """Stadio di Nervi: pianta a D (tribuna coperta dritta a ovest), cemento senza finestre, Torre di Maratona a est.
+    u = nord, +v = ovest. Misure stimate [non verificate]."""
+    B, F = Builder(ctx), ctx.F
+    CONC, VIOLA = '#cbc7bb', '#8d7ba6'
+    def pt(a, b, vmax, th): return (a * math.cos(th), min(b * math.sin(th), vmax))
+    _box(B, F, -62.0, 62.0, -36.0, 36.0, 0, 0.5, '#5f9a48', 0.0, 'body')
+    for u0, u1, v0, v1 in ((-52, 52, -31, -30.2), (-52, 52, 30.2, 31), (-52, -51.2, -31, 31), (51.2, 52, -31, 31), (-0.4, 0.4, -31, 31)):
+        _box(B, F, u0, u1, v0, v1, 0.5, 0.65, '#f2f2ec', 0.02, 'body')
+    n = 48
+    for i in range(n):
+        t0, t1 = 2 * math.pi * i / n, 2 * math.pi * (i + 1) / n; tm = (t0 + t1) / 2
+        o0, o1 = pt(112, 80, 56, t0), pt(112, 80, 56, t1); i0, i1 = pt(70, 45, 38, t0), pt(70, 45, 38, t1)
+        q = F.poly([o0, o1, i1, i0])
+        ax = F.dirv(math.cos(tm) / 112, math.sin(tm) / 80) if 80 * math.sin(tm) < 56 else F.dirv(0.0, 1.0)
+        B.wedge(q, 0, 2.0, 16.0, ax, CONC, VIOLA if i % 4 else CONC, 0.05, 0.2 + 0.4 * i / n, 'body')
+        k = 1.035
+        B.prism(F.poly([o0, o1, (o1[0] * k, o1[1] * k), (o0[0] * k, o0[1] * k)]), 0, 19.0, CONC, f=0.2 + 0.5 * i / n, g='body', simp=0)
+    _box(B, F, -78.0, 78.0, 40.0, 60.0, 26.0, 27.5, '#efece2', 0.85, 'body')   # pensilina della tribuna
+    for u in range(-72, 73, 24): _box(B, F, u - 1.0, u + 1.0, 55.0, 58.0, 0, 26.0, CONC, 0.6, 'body')
+    _box(B, F, -4.0, 4.0, -92.0, -86.0, 0, 68.0, '#f1eee4', 0.3, 'tower')   # Torre di Maratona
+    _box(B, F, -1.4, 1.4, -93.2, -92.0, 4.0, 62.0, '#54606a', 0.6, 'tower')
+    _box(B, F, -6.0, 6.0, -94.0, -84.0, 56.0, 58.0, CONC, 0.8, 'tower')
+    x, y = F.at(0, -89.0); B.cyl(x, y, 0.6, 68.0, 80.0, '#8a8f96', f=0.95, g='tower', seg=5)
     return B
