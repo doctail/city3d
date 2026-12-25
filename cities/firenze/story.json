@@ -1088,6 +1088,18 @@
   "S80": {
    "url": "https://www.vocabolariofiorentino.it/lemma/porta/2579",
    "title": "Accademia della Crusca, Vocabolario del fiorentino contemporaneo, voce 'porta' (essere alle porte co' sassi)"
+  },
+  "S81": {
+   "url": "https://en.wikipedia.org/wiki/Loggia_dei_Lanzi",
+   "title": "Wikipedia: Loggia dei Lanzi"
+  },
+  "S82": {
+   "url": "https://it.wikipedia.org/wiki/Corridoio_Vasariano",
+   "title": "Wikipedia IT: Corridoio Vasariano"
+  },
+  "S83": {
+   "url": "https://it.wikipedia.org/wiki/Basilica_di_Santo_Spirito",
+   "title": "Wikipedia IT: Santo Spirito"
   }
  },
  "history": {
@@ -2392,17 +2404,14 @@
   },
   {
    "name": "Palazzo del Bargello",
-   "kind": "castle",
+   "kind": "firenze_bargello",
    "at": [
-    43.77037,
-    11.25835
+    43.7703958,
+    11.258255
    ],
    "footprint": "none",
    "params": {
-    "h": 20,
-    "w": 44,
-    "l": 52,
-    "roof_c": "#a87460"
+    "ang": -3
    },
    "phases": [
     {
@@ -2416,7 +2425,41 @@
     "S57"
    ],
    "conf": "medium",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Orsanmichele",
+   "kind": "firenze_orsanmichele",
+   "at": [
+    43.7707125,
+    11.2550144
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -1.5
+   },
+   "phases": [
+    {
+     "y": 1337,
+     "y1": 1350,
+     "groups": [
+      "body"
+     ]
+    },
+    {
+     "y": 1380,
+     "y1": 1404,
+     "groups": [
+      "upper"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S59"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
   },
   {
    "name": "Palazzo Vecchio",
@@ -2454,6 +2497,30 @@
    ],
    "conf": "medium",
    "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Loggia dei Lanzi",
+   "kind": "firenze_lanzi",
+   "at": [
+    43.7692017,
+    11.2555555
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -22.6
+   },
+   "phases": [
+    {
+     "y": 1376,
+     "y1": 1382
+    }
+   ],
+   "label": true,
+   "src": [
+    "S81"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
   },
   {
    "name": "Torre di Arnolfo",
@@ -2625,18 +2692,39 @@
    "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
   },
   {
-   "name": "Ospedale degli Innocenti",
-   "kind": "palace_courtyard",
+   "name": "Santo Spirito",
+   "kind": "firenze_santospirito",
    "at": [
-    43.77639,
-    11.26111
+    43.7670215,
+    11.2480354
    ],
    "footprint": "none",
    "params": {
-    "h": 14,
-    "w": 50,
-    "l": 60,
-    "roof_c": "#a87460"
+    "ang": 63
+   },
+   "phases": [
+    {
+     "y": 1444,
+     "y1": 1487
+    }
+   ],
+   "label": true,
+   "src": [
+    "S83"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Ospedale degli Innocenti",
+   "kind": "firenze_innocenti",
+   "at": [
+    43.776267,
+    11.2608861
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 51.5
    },
    "phases": [
     {
@@ -2649,21 +2737,25 @@
     "S57"
    ],
    "conf": "medium",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
   },
   {
    "name": "Palazzo Medici Riccardi",
-   "kind": "palace_courtyard",
+   "kind": "firenze_palazzo",
    "at": [
-    43.77528,
-    11.25599
+    43.7752629,
+    11.2556177
    ],
    "footprint": "none",
    "params": {
-    "h": 24,
-    "w": 38,
-    "l": 55,
-    "roof_c": "#a87460"
+    "ang": 64.4,
+    "l": 72,
+    "w": 50,
+    "h": 25,
+    "court": [
+     18,
+     16
+    ]
    },
    "phases": [
     {
@@ -2676,21 +2768,25 @@
     "S57"
    ],
    "conf": "medium",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
   },
   {
    "name": "Palazzo Strozzi",
-   "kind": "palace_courtyard",
+   "kind": "firenze_palazzo",
    "at": [
-    43.77139,
-    11.25194
+    43.7712733,
+    11.2517737
    ],
    "footprint": "none",
    "params": {
-    "h": 28,
-    "w": 40,
-    "l": 55,
-    "roof_c": "#a87460"
+    "ang": 0,
+    "l": 56,
+    "w": 42,
+    "h": 32,
+    "court": [
+     16,
+     11
+    ]
    },
    "phases": [
     {
@@ -2703,7 +2799,7 @@
     "S46"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
   },
   {
    "name": "Palazzo Pitti",
@@ -2988,17 +3084,14 @@
   },
   {
    "name": "Uffizi",
-   "kind": "palace_courtyard",
+   "kind": "firenze_uffizi",
    "at": [
-    43.7683,
-    11.2553
+    43.7678719,
+    11.255288
    ],
    "footprint": "none",
    "params": {
-    "h": 22,
-    "w": 45,
-    "l": 140,
-    "roof_c": "#a87460"
+    "ang": 71.6
    },
    "phases": [
     {
@@ -3011,7 +3104,124 @@
     "S32"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Vasari Corridor",
+   "kind": "firenze_vasariano",
+   "line": [
+    [
+     43.769057,
+     11.2562273
+    ],
+    [
+     43.7688941,
+     11.2561277
+    ],
+    [
+     43.7679533,
+     11.2549459
+    ],
+    [
+     43.7680166,
+     11.2546225
+    ],
+    [
+     43.7681614,
+     11.2542493
+    ],
+    [
+     43.7682971,
+     11.2538512
+    ],
+    [
+     43.7684237,
+     11.2535153
+    ],
+    [
+     43.7675552,
+     11.2529182
+    ],
+    [
+     43.7673743,
+     11.252856
+    ],
+    [
+     43.7671301,
+     11.2527067
+    ],
+    [
+     43.7670215,
+     11.2525823
+    ],
+    [
+     43.7669039,
+     11.2523584
+    ],
+    [
+     43.766723,
+     11.2520723
+    ],
+    [
+     43.7665058,
+     11.2517986
+    ],
+    [
+     43.766334,
+     11.2520225
+    ],
+    [
+     43.7662164,
+     11.2518483
+    ],
+    [
+     43.7660535,
+     11.2514129
+    ],
+    [
+     43.7658454,
+     11.2510397
+    ]
+   ],
+   "params": {
+    "z": [
+     11,
+     11,
+     13,
+     13,
+     13,
+     14.5,
+     18,
+     12,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "skip": [
+     1,
+     6
+    ]
+   },
+   "phases": [
+    {
+     "y": 1565,
+     "y1": 1565.6
+    }
+   ],
+   "label": true,
+   "src": [
+    "S82",
+    "S32"
+   ],
+   "conf": "medium",
+   "note": "Route from the OpenStreetMap outline; heights estimated [not verified]."
   },
   {
    "name": "Forte di Belvedere",
@@ -3393,23 +3603,434 @@
   },
   {
    "name": "Santa Maria Novella station",
-   "kind": "station",
+   "kind": "firenze_stazione",
    "at": [
     43.77611,
     11.24806
    ],
-   "footprint": "none",
-   "params": {
-    "l": 150,
-    "w": 60,
-    "h": 14,
-    "accent_c": "#a89478",
-    "c": "#bba98a",
-    "shed": false,
-    "roof_c": "#8d8880",
-    "dome_c": "#8d8880",
-    "tower_top": "flat"
-   },
+   "footprint": [
+    [
+     43.7758971,
+     11.2473512
+    ],
+    [
+     43.7759025,
+     11.2473485
+    ],
+    [
+     43.7760241,
+     11.2472905
+    ],
+    [
+     43.7761934,
+     11.2472042
+    ],
+    [
+     43.7762321,
+     11.2471842
+    ],
+    [
+     43.7762573,
+     11.2471718
+    ],
+    [
+     43.7763173,
+     11.2471424
+    ],
+    [
+     43.7762863,
+     11.2470301
+    ],
+    [
+     43.7762765,
+     11.2469855
+    ],
+    [
+     43.7762701,
+     11.2469579
+    ],
+    [
+     43.7762675,
+     11.2469309
+    ],
+    [
+     43.7762672,
+     11.2469058
+    ],
+    [
+     43.7762707,
+     11.2468811
+    ],
+    [
+     43.7762763,
+     11.2468608
+    ],
+    [
+     43.7762842,
+     11.2468398
+    ],
+    [
+     43.7763032,
+     11.2468005
+    ],
+    [
+     43.7764567,
+     11.246605
+    ],
+    [
+     43.7764754,
+     11.2465887
+    ],
+    [
+     43.7764987,
+     11.2465687
+    ],
+    [
+     43.7765261,
+     11.2465476
+    ],
+    [
+     43.7765836,
+     11.24652
+    ],
+    [
+     43.7765763,
+     11.2464913
+    ],
+    [
+     43.7766406,
+     11.2464574
+    ],
+    [
+     43.7769453,
+     11.2463137
+    ],
+    [
+     43.7775024,
+     11.2460345
+    ],
+    [
+     43.7775423,
+     11.2461997
+    ],
+    [
+     43.7769919,
+     11.24647
+    ],
+    [
+     43.7766832,
+     11.2466216
+    ],
+    [
+     43.7765506,
+     11.2466867
+    ],
+    [
+     43.7765637,
+     11.246738
+    ],
+    [
+     43.7765704,
+     11.2467644
+    ],
+    [
+     43.7765755,
+     11.2467845
+    ],
+    [
+     43.7765859,
+     11.2468251
+    ],
+    [
+     43.7765961,
+     11.2468652
+    ],
+    [
+     43.7766129,
+     11.246931
+    ],
+    [
+     43.7766285,
+     11.2469956
+    ],
+    [
+     43.7766309,
+     11.2470056
+    ],
+    [
+     43.777553,
+     11.2465542
+    ],
+    [
+     43.7775909,
+     11.2466982
+    ],
+    [
+     43.7766454,
+     11.2471663
+    ],
+    [
+     43.7764835,
+     11.2472465
+    ],
+    [
+     43.7764886,
+     11.2472657
+    ],
+    [
+     43.7765026,
+     11.2473179
+    ],
+    [
+     43.7765207,
+     11.2473874
+    ],
+    [
+     43.7765326,
+     11.2474329
+    ],
+    [
+     43.7765486,
+     11.247494
+    ],
+    [
+     43.776568,
+     11.2475682
+    ],
+    [
+     43.7765816,
+     11.2476203
+    ],
+    [
+     43.776598,
+     11.2476826
+    ],
+    [
+     43.7766043,
+     11.2477065
+    ],
+    [
+     43.7766114,
+     11.2477337
+    ],
+    [
+     43.776623,
+     11.2477782
+    ],
+    [
+     43.7766292,
+     11.2478019
+    ],
+    [
+     43.7766422,
+     11.2478516
+    ],
+    [
+     43.7766594,
+     11.2479171
+    ],
+    [
+     43.7766648,
+     11.247938
+    ],
+    [
+     43.7766724,
+     11.247967
+    ],
+    [
+     43.7766843,
+     11.2480122
+    ],
+    [
+     43.7766909,
+     11.2480373
+    ],
+    [
+     43.7767035,
+     11.2480856
+    ],
+    [
+     43.7767208,
+     11.2481517
+    ],
+    [
+     43.7767381,
+     11.248218
+    ],
+    [
+     43.7767509,
+     11.2482669
+    ],
+    [
+     43.7767674,
+     11.2483297
+    ],
+    [
+     43.7767853,
+     11.2483976
+    ],
+    [
+     43.7767948,
+     11.2484343
+    ],
+    [
+     43.7768025,
+     11.2484638
+    ],
+    [
+     43.7775125,
+     11.2481134
+    ],
+    [
+     43.7775883,
+     11.2480756
+    ],
+    [
+     43.7776339,
+     11.2482509
+    ],
+    [
+     43.777558,
+     11.2482887
+    ],
+    [
+     43.7772762,
+     11.2484311
+    ],
+    [
+     43.7771809,
+     11.2484762
+    ],
+    [
+     43.7770122,
+     11.2485628
+    ],
+    [
+     43.7769262,
+     11.2486026
+    ],
+    [
+     43.7768215,
+     11.2486511
+    ],
+    [
+     43.7767419,
+     11.2486927
+    ],
+    [
+     43.776751,
+     11.2487291
+    ],
+    [
+     43.7767999,
+     11.2489242
+    ],
+    [
+     43.7767096,
+     11.2489701
+    ],
+    [
+     43.7763782,
+     11.2491365
+    ],
+    [
+     43.7763681,
+     11.2491007
+    ],
+    [
+     43.7763247,
+     11.2489473
+    ],
+    [
+     43.7762869,
+     11.2488134
+    ],
+    [
+     43.7762674,
+     11.2487418
+    ],
+    [
+     43.776141,
+     11.2482779
+    ],
+    [
+     43.7761313,
+     11.2482502
+    ],
+    [
+     43.7761217,
+     11.2482225
+    ],
+    [
+     43.7761044,
+     11.2482314
+    ],
+    [
+     43.7760806,
+     11.2482427
+    ],
+    [
+     43.7760658,
+     11.2482499
+    ],
+    [
+     43.7760567,
+     11.2482544
+    ],
+    [
+     43.7760024,
+     11.2482812
+    ],
+    [
+     43.775971,
+     11.2482966
+    ],
+    [
+     43.7759565,
+     11.2483038
+    ],
+    [
+     43.7758527,
+     11.2478992
+    ],
+    [
+     43.7758658,
+     11.2478928
+    ],
+    [
+     43.7758996,
+     11.2478761
+    ],
+    [
+     43.7759487,
+     11.2478519
+    ],
+    [
+     43.7759777,
+     11.2478376
+    ],
+    [
+     43.7759698,
+     11.2478058
+    ],
+    [
+     43.7759568,
+     11.2477565
+    ],
+    [
+     43.775877,
+     11.247447
+    ],
+    [
+     43.7759177,
+     11.2474238
+    ],
+    [
+     43.7758971,
+     11.2473512
+    ]
+   ],
+   "params": {},
    "phases": [
     {
      "y": 1932,
@@ -3421,7 +4042,7 @@
     "S29"
    ],
    "conf": "high",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
   },
   {
    "name": "Artemio Franchi stadium",
@@ -3476,17 +4097,14 @@
   },
   {
    "name": "Porta Romana",
-   "kind": "gate_towers",
+   "kind": "firenze_portaromana",
    "at": [
-    43.76068,
-    11.24189
+    43.7607251,
+    11.2418962
    ],
    "footprint": "none",
    "params": {
-    "h": 22,
-    "tower_r": 5,
-    "gap": 9,
-    "roof_c": "#a87460"
+    "ang": 232
    },
    "phases": [
     {
@@ -3499,21 +4117,18 @@
     "S3"
    ],
    "conf": "low",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
   },
   {
    "name": "San Miniato al Monte",
-   "kind": "church",
+   "kind": "firenze_sanminiato",
    "at": [
-    43.75976,
-    11.26473
+    43.7596034,
+    11.2648732
    ],
    "footprint": "none",
    "params": {
-    "l": 50,
-    "w": 24,
-    "ang": 0,
-    "roof_c": "#a87460"
+    "ang": -42
    },
    "phases": [
     {
@@ -3526,7 +4141,7 @@
     "S2"
    ],
    "conf": "medium",
-   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
   },
   {
    "name": "Ponte alle Grazie",
@@ -4273,12 +4888,24 @@
   {
    "name": "Porcellino",
    "kind": "firenze_porcellino",
-   "at": [43.769730, 11.254328],
+   "at": [
+    43.76973,
+    11.254328
+   ],
    "footprint": "none",
-   "params": {"ang": -12},
-   "phases": [{"y": 1633.5, "y1": 1633.9}],
+   "params": {
+    "ang": -12
+   },
+   "phases": [
+    {
+     "y": 1633.5,
+     "y1": 1633.9
+    }
+   ],
    "label": false,
-   "src": ["S49"],
+   "src": [
+    "S49"
+   ],
    "conf": "medium",
    "note": "South side of the loggia; drawn about 8x and moved into the open square for legibility."
   },
@@ -4619,7 +5246,10 @@
      "S32"
     ],
     "conf": "medium",
-    "weight": 8
+    "weight": 8,
+    "orbit_az": 238,
+    "orbit_el": 40,
+    "orbit_d": 330
    },
    {
     "y0": 1882,
@@ -4927,7 +5557,7 @@
     "target": "San Miniato al Monte",
     "shot": "medium",
     "lm_y0": 1062.0,
-    "orbit_d": 750,
+    "orbit_d": 950,
     "orbit_az": 135,
     "orbit_el": 24,
     "lm_y1": 1101.0
@@ -5447,7 +6077,10 @@
     ],
     "conf": "medium",
     "target": "Uffizi",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_az": 240,
+    "orbit_el": 38,
+    "orbit_d": 380
    },
    {
     "y": 1600,
@@ -5735,7 +6368,10 @@
     "conf": "medium",
     "kind": "people",
     "target": "Uffizi",
-    "shot": "medium"
+    "shot": "medium",
+    "orbit_az": 240,
+    "orbit_el": 38,
+    "orbit_d": 380
    },
    {
     "y": 2025,

@@ -1,19 +1,19 @@
 # QA firenze
 
-Generato da `python -m kit.qa` il 2026-12-25 09:44. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-25 10:37. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
 | a) Story e fonti | PASS |
 | b) DATA | PASS |
-| c) Densita' storica | PASS |
+| c) Densita' storica | WARN |
 | d) Corridoi vuoti | WARN |
 | e) Costo e schedule | WARN |
 
 ## a) Story e fonti
 
 - **PASS** chiavi city
-- **PASS** 73 fonti
+- **PASS** 76 fonti
 - **PASS** date con fonte
 
 ## b) DATA
@@ -29,7 +29,7 @@ Generato da `python -m kit.qa` il 2026-12-25 09:44. Esito complessivo: **WARN**
 - **PASS** land.json
   - 13 voci
 - **PASS** landmarks.json
-  - 11533 voci
+  - 19306 voci
 - **PASS** dem.npz
 - **PASS** anni edifici (108790)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di -59 (compaiono all'inizio): 0, d<=y: 0, ring<3: 0
@@ -40,36 +40,36 @@ Generato da `python -m kit.qa` il 2026-12-25 09:44. Esito complessivo: **WARN**
 
 ## c) Densita' storica
 
-- **PASS** Roman Florentia inside the walls nel -59
-  - 1028 edifici vivi (56/ha, copertura 62%) contro 1181 (64/ha, copertura 92%) nel 2026: rapporto 0.87
+- **WARN** Roman Florentia inside the walls nel -59
+  - 1028 edifici vivi (56/ha, copertura 62%) contro 2078 (113/ha, copertura 96%) nel 2026: rapporto 0.49
 - **PASS** Roman Florentia inside the walls nel 1500
-  - 1596 edifici vivi (87/ha, copertura 100%) contro 1181 (64/ha, copertura 92%) nel 2026: rapporto 1.35
+  - 2211 edifici vivi (120/ha, copertura 104%) contro 2078 (113/ha, copertura 96%) nel 2026: rapporto 1.06
 - **PASS** Roman Florentia inside the walls nel 1800
-  - 1379 edifici vivi (75/ha, copertura 100%) contro 1181 (64/ha, copertura 92%) nel 2026: rapporto 1.17
+  - 2276 edifici vivi (124/ha, copertura 105%) contro 2078 (113/ha, copertura 96%) nel 2026: rapporto 1.10
 - **PASS** Roman suburbs nel 1500
-  - 4522 edifici vivi (93/ha, copertura 86%) contro 3713 (76/ha, copertura 88%) nel 2026: rapporto 1.22
+  - 6210 edifici vivi (127/ha, copertura 88%) contro 7849 (161/ha, copertura 93%) nel 2026: rapporto 0.79
 - **PASS** Roman suburbs nel 1800
-  - 3952 edifici vivi (81/ha, copertura 91%) contro 3713 (76/ha, copertura 88%) nel 2026: rapporto 1.06
+  - 8086 edifici vivi (166/ha, copertura 96%) contro 7849 (161/ha, copertura 93%) nel 2026: rapporto 1.03
 - **PASS** Early medieval town (Carolingian and 1078 walls) nel 1500
-  - 3078 edifici vivi (115/ha, copertura 101%) contro 2520 (94/ha, copertura 100%) nel 2026: rapporto 1.22
+  - 3984 edifici vivi (149/ha, copertura 104%) contro 4891 (183/ha, copertura 108%) nel 2026: rapporto 0.81
 - **PASS** Early medieval town (Carolingian and 1078 walls) nel 1800
-  - 2728 edifici vivi (102/ha, copertura 106%) contro 2520 (94/ha, copertura 100%) nel 2026: rapporto 1.08
+  - 5099 edifici vivi (190/ha, copertura 114%) contro 4891 (183/ha, copertura 108%) nel 2026: rapporto 1.04
 - **PASS** Communal city of 1172-1175 nel 1500
-  - 6329 edifici vivi (77/ha, copertura 79%) contro 5168 (63/ha, copertura 81%) nel 2026: rapporto 1.22
+  - 8284 edifici vivi (101/ha, copertura 80%) contro 9698 (119/ha, copertura 84%) nel 2026: rapporto 0.85
 - **PASS** Communal city of 1172-1175 nel 1800
-  - 5454 edifici vivi (67/ha, copertura 83%) contro 5168 (63/ha, copertura 81%) nel 2026: rapporto 1.06
+  - 9983 edifici vivi (122/ha, copertura 86%) contro 9698 (119/ha, copertura 84%) nel 2026: rapporto 1.03
 - **PASS** Oltrarno suburbs nel 1500
-  - 1571 edifici vivi (44/ha, copertura 50%) contro 2160 (61/ha, copertura 60%) nel 2026: rapporto 0.73
+  - 1806 edifici vivi (51/ha, copertura 52%) contro 2688 (76/ha, copertura 62%) nel 2026: rapporto 0.67
 - **PASS** Oltrarno suburbs nel 1800
-  - 2177 edifici vivi (62/ha, copertura 59%) contro 2160 (61/ha, copertura 60%) nel 2026: rapporto 1.01
+  - 2705 edifici vivi (77/ha, copertura 62%) contro 2688 (76/ha, copertura 62%) nel 2026: rapporto 1.01
 - **PASS** Arnolfo ring, right bank nel 1500
-  - 15794 edifici vivi (51/ha, copertura 54%) contro 11294 (36/ha, copertura 57%) nel 2026: rapporto 1.40
+  - 19051 edifici vivi (61/ha, copertura 55%) contro 16022 (52/ha, copertura 60%) nel 2026: rapporto 1.19
 - **PASS** Arnolfo ring, right bank nel 1800
-  - 13998 edifici vivi (45/ha, copertura 56%) contro 11294 (36/ha, copertura 57%) nel 2026: rapporto 1.24
+  - 18645 edifici vivi (60/ha, copertura 57%) contro 16022 (52/ha, copertura 60%) nel 2026: rapporto 1.16
 - **PASS** Arnolfo ring, Oltrarno nel 1500
-  - 3508 edifici vivi (40/ha, copertura 37%) contro 3925 (45/ha, copertura 42%) nel 2026: rapporto 0.89
+  - 3765 edifici vivi (43/ha, copertura 38%) contro 4475 (51/ha, copertura 43%) nel 2026: rapporto 0.84
 - **PASS** Arnolfo ring, Oltrarno nel 1800
-  - 4080 edifici vivi (47/ha, copertura 41%) contro 3925 (45/ha, copertura 42%) nel 2026: rapporto 1.04
+  - 4630 edifici vivi (53/ha, copertura 42%) contro 4475 (51/ha, copertura 43%) nel 2026: rapporto 1.03
 
 ## d) Corridoi vuoti
 
@@ -90,7 +90,7 @@ Generato da `python -m kit.qa` il 2026-12-25 09:44. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (3 s)
+- **PASS** costo dei cambi (5 s)
   - oggetti citta' 2365, cambi in tutto il video 70512, max in un fotogramma 1643 (~20 s), costo dei soli cambi ~0.24 h (budget 1.0 h)
 - **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 15.0 s (49-64 s); 1 oltre 15 s: 49-64

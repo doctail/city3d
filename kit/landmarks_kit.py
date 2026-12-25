@@ -1897,7 +1897,7 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
     B = PRESETS[kind](ctx)
     parts = assign_years(B.parts, lm)
     if kind.startswith(('genova_', 'firenze_')):
-        for p in parts: p['gz'] = [_r2(F.cx), _r2(F.cy)]   # base rigida unica sul rilievo
+        for p in parts: p.setdefault('gz', [_r2(F.cx), _r2(F.cy)])   # base rigida unica sul rilievo (i preset lunghi la danno a conci)
     for p in parts: p['name'] = name
     parts = [dict(sorted(p.items())) for p in parts]
     top = max(part_top(p) for p in parts) if parts else 0.0

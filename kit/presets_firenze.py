@@ -669,3 +669,6 @@ def franchi(ctx):
     _box(B, F, -6.0, 6.0, -94.0, -84.0, 56.0, 58.0, CONC, 0.8, 'tower')
     x, y = F.at(0, -89.0); B.cyl(x, y, 0.6, 68.0, 80.0, '#8a8f96', f=0.95, g='tower', seg=5)
     return B
+
+
+import kit.presets_firenze_palazzi   # noqa: E402,F401  (Uffizi, corridoio, loggia, palazzi)

@@ -66,7 +66,7 @@ Gruppi = nomi utilizzabili in `phases[].groups`. Misure in metri.
 | `generic_footprint` (`footprint`, `building`) | estrusione dell'impronta (catasto o l×w) | `h` (default: altezza del catasto), `roof` flat\|parapet\|gable\|hip\|dome, `roof_h`, `c` plaster, `a` 1 | found, body, roof |
 | `castle` | recinto merlato, torri tonde d'angolo, mastio | `l` 60, `w` 50, `h` 11, `keep_h`, `keep_top`, `cones` | found, walls, towers, keep, merlons |
 
-Firenze (opt-in, `kit/presets_firenze.py`): `firenze_duomo`, `firenze_cupola`, `firenze_campanile`, `firenze_battistero`, `firenze_vecchio`, `firenze_arnolfo`, `firenze_pontevecchio`, `firenze_santacroce`, `firenze_smn`, `firenze_sanlorenzo`.
+Firenze (opt-in, `kit/presets_firenze.py`): `firenze_duomo`, `firenze_cupola`, `firenze_campanile`, `firenze_battistero`, `firenze_vecchio`, `firenze_arnolfo`, `firenze_pontevecchio`, `firenze_santacroce`, `firenze_smn`, `firenze_sanlorenzo`; palazzi (`kit/presets_firenze_palazzi.py`): `firenze_uffizi`, `firenze_vasariano`, `firenze_lanzi`, `firenze_bargello`, `firenze_palazzo`, `firenze_innocenti`, `firenze_sanminiato`, `firenze_santospirito`, `firenze_orsanmichele`, `firenze_portaromana`, `firenze_stazione`.
 
 ## Note di modellazione
 - Le parti sono primitive di `build_render.py` (`_lmesh`): `prism` non ha buchi (anelli e cortili sono fatti a settori/ali),
