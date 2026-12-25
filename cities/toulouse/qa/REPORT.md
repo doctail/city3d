@@ -1,6 +1,6 @@
 # QA toulouse
 
-Generato da `python -m kit.qa` il 2026-12-25 11:26. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-25 11:46. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -26,15 +26,15 @@ Generato da `python -m kit.qa` il 2026-12-25 11:26. Esito complessivo: **WARN**
 - **PASS** roads.json
   - 275125 voci
 - **PASS** hist.json
-  - 7060 voci
+  - 7080 voci
 - **PASS** land.json
   - 130 voci
 - **PASS** landmarks.json
-  - 500 voci
+  - 665 voci
 - **PASS** dem.npz
 - **PASS** anni edifici (174342)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di -10 (compaiono all'inizio): 0, d<=y: 0, ring<3: 0
-- **PASS** hist (7060 predecessori)
+- **PASS** hist (7080 predecessori)
   - senza y/d 0, d<y 0, nati dopo 2026: 0
 - **PASS** anni strade (275125 nastri)
   - senza anno 0, dopo 2026: 0; visibili all'inizio 827, nel 1800 5119
@@ -48,17 +48,17 @@ Generato da `python -m kit.qa` il 2026-12-25 11:26. Esito complessivo: **WARN**
 - **PASS** First Tolosa nel 1800
   - 1257 edifici vivi (50/ha, copertura 64%) contro 707 (28/ha, copertura 68%) nel 2026: rapporto 1.78
 - **PASS** Roman city nel 1500
-  - 4358 edifici vivi (53/ha, copertura 59%) contro 2009 (24/ha, copertura 66%) nel 2026: rapporto 2.17
+  - 4373 edifici vivi (53/ha, copertura 60%) contro 2160 (26/ha, copertura 65%) nel 2026: rapporto 2.02
 - **PASS** Roman city nel 1800
-  - 3966 edifici vivi (48/ha, copertura 62%) contro 2009 (24/ha, copertura 66%) nel 2026: rapporto 1.97
+  - 4135 edifici vivi (50/ha, copertura 62%) contro 2160 (26/ha, copertura 65%) nel 2026: rapporto 1.91
 - **PASS** Bourg Saint-Sernin nel 1500
   - 1411 edifici vivi (45/ha, copertura 55%) contro 728 (23/ha, copertura 57%) nel 2026: rapporto 1.94
 - **PASS** Bourg Saint-Sernin nel 1800
   - 1386 edifici vivi (44/ha, copertura 55%) contro 728 (23/ha, copertura 57%) nel 2026: rapporto 1.90
 - **PASS** Saint-Cyprien nel 1500
-  - 1192 edifici vivi (38/ha, copertura 39%) contro 632 (20/ha, copertura 43%) nel 2026: rapporto 1.89
+  - 1192 edifici vivi (38/ha, copertura 39%) contro 633 (20/ha, copertura 43%) nel 2026: rapporto 1.88
 - **PASS** Saint-Cyprien nel 1800
-  - 1183 edifici vivi (37/ha, copertura 39%) contro 632 (20/ha, copertura 43%) nel 2026: rapporto 1.87
+  - 1184 edifici vivi (37/ha, copertura 39%) contro 633 (20/ha, copertura 43%) nel 2026: rapporto 1.87
 
 ## d) Corridoi vuoti
 
@@ -79,7 +79,7 @@ Generato da `python -m kit.qa` il 2026-12-25 11:26. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (7 s)
+- **PASS** costo dei cambi (6 s)
   - oggetti citta' 808, cambi in tutto il video 30606, max in un fotogramma 271 (~3 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
 - **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 13.4 s (241-255 s)
@@ -94,7 +94,7 @@ Generato da `python -m kit.qa` il 2026-12-25 11:26. Esito complessivo: **WARN**
 
 ## f) Fotogrammi locali
 
-- **PASS** render locale: 8 fotogrammi in 1178 s
+- **PASS** render locale: 8 fotogrammi in 1124 s
   - cities/toulouse/qa/render.log
 - **PASS** foglio contatti
   - cities/toulouse/qa/contact.jpg: guardalo prima del pod (strade come nastri chiari, centro pieno)
