@@ -1017,6 +1017,40 @@ def bridge_arches(ctx):
     return B
 
 
+@preset('toulouse_capitole')
+def toulouse_capitole(ctx):
+    """Capitole di Tolosa: quattro ali a corte; fronte (-v) con tre avancorpi, otto colonne di marmo, frontone, finestre incorniciate."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(128.0, 70.0); h = float(ctx.g('h', 18.0)); ww = 15.0
+    c, rc, st = ctx.g('c', 'brick'), col(ctx.roof()), ctx.g('stone_c', '#e6ddd0')
+    fv = -W / 2
+    for i, q in enumerate([F.rect(-L / 2, L / 2, fv, fv + ww), F.rect(-L / 2, L / 2, W / 2 - ww, W / 2),
+                           F.rect(-L / 2, -L / 2 + ww, fv + ww, W / 2 - ww), F.rect(L / 2 - ww, L / 2, fv + ww, W / 2 - ww)]):
+        B.prism(q, 0, h, c, A_STONE, 0.1 + 0.1 * i, 'body', simp=0)
+        B.prism(q.buffer(0.5, join_style=2), h, h + 1.0, st, A_STONE, 0.15 + 0.1 * i, 'body', simp=0)
+        B.hip(q.buffer(0.3, join_style=2), h + 1.0, 4.0, rc, 0.6 + 0.05 * i)
+    B.prism(F.rect(-L / 2, L / 2, fv - 0.4, fv), 0, 5.5, st, A_STONE, 0.3, 'body', simp=0)   # basamento chiaro
+    def bay(u, v, z0, z1):   # finestra: cornice chiara + vetro scuro
+        B.prism(F.rect(u - 1.5, u + 1.5, v - 0.35, v), z0 - 0.4, z1 + 0.6, st, A_STONE, 0.45, 'body', simp=0)
+        B.prism(F.rect(u - 0.95, u + 0.95, v - 0.55, v), z0, z1, 'dark', A_STONE, 0.5, 'body', simp=0)
+    for j in range(25):
+        u = -L / 2 + L * (j + 0.5) / 25
+        if abs(u) < 19 or abs(abs(u) - (L / 2 - 9)) < 9: continue
+        bay(u, fv, 7.0, 11.0); bay(u, fv, 13.0, 15.8); bay(u, fv - 0.4, 0.6, 3.8)
+    for uc, half, ncol in ((0.0, 17.0, 8), (-(L / 2 - 9), 8.0, 4), (L / 2 - 9, 8.0, 4)):
+        B.prism(F.rect(uc - half, uc + half, fv - 1.6, fv), 0, h, c, A_STONE, 0.55, 'portal', simp=0)
+        B.prism(F.rect(uc - half - 0.3, uc + half + 0.3, fv - 3.2, fv), 0, 6.0, st, A_STONE, 0.56, 'portal', simp=0)
+        for k in range(ncol):
+            u = uc - half + 1.2 + (2 * half - 2.4) * k / (ncol - 1)
+            x, y = F.at(u, fv - 2.5); B.cyl(x, y, 0.75, 6.0, h - 0.5, '#d9b8ae', A_STONE, 0.65, 'portal', seg=10)
+        for k in range(ncol - 1):
+            u = uc - half + 1.2 + (2 * half - 2.4) * (k + 0.5) / (ncol - 1)
+            bay(u, fv - 1.6, 7.0, 11.5); bay(u, fv - 1.6, 13.0, 15.8); bay(u, fv - 3.2, 0.6, 4.2)
+        B.prism(F.rect(uc - half - 0.6, uc + half + 0.6, fv - 3.3, fv), h - 0.5, h + 1.8, st, A_STONE, 0.75, 'portal', simp=0)
+        B.gable(F, uc - half, uc + half, fv - 3.2, fv + 1.0, h + 1.8, 4.5 if uc == 0 else 3.0, st, rc, 0.85, 'roof', along='u')
+    return B
+
+
 @preset('palace_courtyard', 'palace')
 def palace_courtyard(ctx):
     """Palazzo a corte: quattro ali (wing_w) attorno a un cortile, tetti a padiglione, portale centrale sul lato -v,
