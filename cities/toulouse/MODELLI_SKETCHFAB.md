@@ -1,7 +1,7 @@
 # Tolosa, Sketchfab (25/12/2026, API). Guardati solo Saint-Sernin (modello) e Caravelle in anteprima; nessuno scaricato.
 
 ## Monumenti: NIENTE di utile
-- Nessun modello di Saint-Sernin, Capitole, Jacobins, Saint-Etienne, Pont-Neuf, Assezat, La Grave. => procedurali (kit/landmarks_kit.py) o dal 3D ufficiale della Metropole.
+- Nessun modello di Saint-Sernin, Capitole, Jacobins, Saint-Etienne, Pont-Neuf, Assezat, La Grave. => procedurali (kit/landmarks_kit.py) altezze da IGN.
 - "Eglise de Saint-Sernin" fdfba6ce9ddd4d2cad86ec4213d47e30 e' una CHIESETTA di campagna, non la basilica: non usare.
 - archeomatique: reperti e hotel (Hotel de Bagis 6cf6def0bb9f4cce9cd011d09afd2e1f, CC BY): inutili a quota 1.400 m.
 

@@ -14,7 +14,7 @@
 ## Dati
 - BDNB dep31 (millesime 2026-02-b, zip 631 MB, raggiungibile). Misura 13/11: anno su 73,1% del comune, 88,0% del centro (per gruppo di edifici).
 - Citta' antica, mura, crescita: `history` a mano. Acqua: Garonna, Canal du Midi, Canal de Brienne, Canal lateral.
-- Modello 3D ufficiale: "Modelisation Agglo 3D" (texturee / non texturee) su data.gouv / data.toulouse-metropole.fr: NON ancora letto (host non abilitato), anno e licenza da verificare.
+- Modello 3D ufficiale: NON trovato (25/12). Le "Modelisation Agglo 3D" su data.gouv sono di BORDEAUX; il catalogo data.toulouse-metropole.fr non ha mostrato maquette 3D (ricerche "3D", maquette, modelisation, bati, lidar). Per le altezze: IGN BD TOPO / LiDAR HD (data.geopf.fr gia abilitato), da provare.
 
 ## Concorrenza (Nodum, 22/12)
 Solo Timeline Cities (55 views, 20/12). Nessuna nuova chiamata.
