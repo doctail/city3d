@@ -748,6 +748,8 @@
     "height": 9,
     "width": 3,
     "towers_every_m": 70,
+    "color": "#c4a08f",
+    "tower_color": "#b59080",
     "src": [
      "REM"
     ],
@@ -809,6 +811,8 @@
     "height": 10,
     "width": 3.5,
     "towers_every_m": 80,
+    "color": "#c4a08f",
+    "tower_color": "#b59080",
     "src": [
      "REM"
     ],
@@ -2458,8 +2462,8 @@
     "w": 64,
     "nave_h": 22,
     "aisle_h": 14,
-    "crossing": "spire",
-    "tower_h": 65,
+    "crossing": "none",
+    "facade_towers": 0,
     "ang": 8,
     "c": "#d5a797",
     "roof_c": "#c19481"
@@ -2468,6 +2472,34 @@
     {
      "y": 1080,
      "y1": 1120
+    }
+   ],
+   "label": true,
+   "src": [
+    "SER"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Saint-Sernin tower",
+   "kind": "bell_tower",
+   "at": [
+    43.6084,
+    1.44225
+   ],
+   "footprint": "none",
+   "params": {
+    "plan": "octagon",
+    "style": "gothic",
+    "w": 13,
+    "h": 65,
+    "c": "#d5a797",
+    "roof_c": "#c19481"
+   },
+   "phases": [
+    {
+     "y": 1100,
+     "y1": 1180
     }
    ],
    "label": true,
@@ -2488,7 +2520,7 @@
     "l": 80,
     "w": 22,
     "nave_h": 30,
-    "tower_h": 45,
+    "facade_towers": 0,
     "ang": 0,
     "c": "#ca9a8a",
     "roof_c": "#c19481"
@@ -2497,6 +2529,34 @@
     {
      "y": 1230,
      "y1": 1335
+    }
+   ],
+   "label": true,
+   "src": [
+    "JAC"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Jacobins tower",
+   "kind": "bell_tower",
+   "at": [
+    43.60391,
+    1.44055
+   ],
+   "footprint": "none",
+   "params": {
+    "plan": "octagon",
+    "style": "gothic",
+    "w": 9,
+    "h": 45,
+    "c": "#ca9a8a",
+    "roof_c": "#c19481"
+   },
+   "phases": [
+    {
+     "y": 1294,
+     "y1": 1299
     }
    ],
    "label": true,
@@ -2576,6 +2636,9 @@
     "h": 20,
     "ang": 277,
     "c": "#d5a797",
+    "windows": true,
+    "portal_c": "#e6ddd0",
+    "corner_towers": false,
     "roof_c": "#c19481"
    },
    "phases": [

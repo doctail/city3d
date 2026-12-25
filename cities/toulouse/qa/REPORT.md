@@ -1,6 +1,6 @@
 # QA toulouse
 
-Generato da `python -m kit.qa` il 2026-12-25 09:33. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-25 09:52. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -9,6 +9,7 @@ Generato da `python -m kit.qa` il 2026-12-25 09:33. Esito complessivo: **WARN**
 | c) Densita' storica | PASS |
 | d) Corridoi vuoti | WARN |
 | e) Costo e schedule | WARN |
+| f) Fotogrammi locali | PASS |
 
 ## a) Story e fonti
 
@@ -91,6 +92,13 @@ Generato da `python -m kit.qa` il 2026-12-25 09:33. Esito complessivo: **WARN**
 - **PASS** evento forte entro 45 s
   - primo a 24.5 s
 
+## f) Fotogrammi locali
+
+- **PASS** render locale: 8 fotogrammi in 1060 s
+  - cities/toulouse/qa/render.log
+- **PASS** foglio contatti
+  - cities/toulouse/qa/contact.jpg: guardalo prima del pod (strade come nastri chiari, centro pieno)
+
 ## Immagini
 
 ![corridoi_-10.png](corridoi_-10.png)
@@ -98,3 +106,4 @@ Generato da `python -m kit.qa` il 2026-12-25 09:33. Esito complessivo: **WARN**
 ![corridoi_1800.png](corridoi_1800.png)
 ![corridoi_1900.png](corridoi_1900.png)
 ![corridoi_1950.png](corridoi_1950.png)
+![contact.jpg](contact.jpg)

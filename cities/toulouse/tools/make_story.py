@@ -126,11 +126,13 @@ def lm(name, kind, at, y0, y1, s, fp='none', **p):
     return {'name': name, 'kind': kind, 'at': at, 'footprint': fp, 'params': p, 'phases': [{'y': y0, 'y1': y1}], 'label': True, 'src': [s], 'conf': 'medium'}
 BR = '#d5a797'; BR2 = '#ca9a8a'   # mattone rosato spento (mai arancio)
 landmarks = [
- lm('Saint-Sernin', 'cathedral', [43.60838, 1.44197], 1080, 1120, 'SER', l=115, w=64, nave_h=22, aisle_h=14, crossing='spire', tower_h=65, ang=8, c=BR),
- lm('Jacobins', 'church', [43.60375, 1.44035], 1230, 1335, 'JAC', l=80, w=22, nave_h=30, tower_h=45, ang=0, c=BR2),
+ lm('Saint-Sernin', 'cathedral', [43.60838, 1.44197], 1080, 1120, 'SER', l=115, w=64, nave_h=22, aisle_h=14, crossing='none', facade_towers=0, ang=8, c=BR),
+ lm('Saint-Sernin tower', 'bell_tower', [43.60840, 1.44225], 1100, 1180, 'SER', plan='octagon', style='gothic', w=13, h=65, c=BR),
+ lm('Jacobins', 'church', [43.60375, 1.44035], 1230, 1335, 'JAC', l=80, w=22, nave_h=30, facade_towers=0, ang=0, c=BR2),
+ lm('Jacobins tower', 'bell_tower', [43.60391, 1.44055], 1294, 1299, 'JAC', plan='octagon', style='gothic', w=9, h=45, c=BR2),
  lm('Cathedral', 'cathedral', [43.60000, 1.45070], 1272, 1310, 'TL', l=100, w=40, nave_h=28, tower_h=45, ang=5, c=BR),
  lm('Hotel d\'Assezat', 'palace_courtyard', [43.60038, 1.44188], 1555, 1562, 'TL', l=40, w=35, h=18, ang=10, c=BR),
- lm('Capitole', 'palace_courtyard', [43.60440, 1.44440], 1750, 1760, 'CAP', l=125, w=70, h=20, ang=277, c=BR),
+ lm('Capitole', 'palace_courtyard', [43.60440, 1.44440], 1750, 1760, 'CAP', l=125, w=70, h=20, ang=277, c=BR, windows=True, portal_c='#e6ddd0', corner_towers=False),
  lm('La Grave dome', 'church_dome', [43.60080, 1.43160], 1758, 1845, 'TL', size=34, c=BR, dome_c='#5f8f7c'),
  lm('Matabiau station', 'station', [43.61140, 1.45360], 1903, 1905, 'GAR', l=110, w=50, h=16, ang=80),
 ]
@@ -174,8 +176,8 @@ hist = {
   {'name': 'Bourg Saint-Sernin', 'ring': BOURG, 'born': [400, 1200], 'seed': [43.6050, 1.4420], 'era_height': [[400, 4, 8], [1200, 7, 12]], 'src': ['REM'], 'conf': 'low'},
   {'name': 'Saint-Cyprien', 'ring': CYP, 'born': [1100, 1400], 'seed': [43.5992, 1.4370], 'era_height': [5, 10], 'src': ['MET'], 'conf': 'low'}],
  'walls': [
-  {'name': 'Roman wall', 'ring': ROM, 'built': [10, 40], 'demolished': 1229, 'height': 9, 'width': 3, 'towers_every_m': 70, 'src': ['REM'], 'conf': 'low'},
-  {'name': 'Medieval wall with the bourg', 'ring': BOURG[:5] + ROM[2:] , 'built': [1250, 1350], 'demolished': 1830, 'height': 10, 'width': 3.5, 'towers_every_m': 80, 'src': ['REM'], 'conf': 'low'}],
+  {'name': 'Roman wall', 'ring': ROM, 'built': [10, 40], 'demolished': 1229, 'height': 9, 'width': 3, 'towers_every_m': 70, 'color': '#c4a08f', 'tower_color': '#b59080', 'src': ['REM'], 'conf': 'low'},
+  {'name': 'Medieval wall with the bourg', 'ring': BOURG[:5] + ROM[2:] , 'built': [1250, 1350], 'demolished': 1830, 'height': 10, 'width': 3.5, 'towers_every_m': 80, 'color': '#c4a08f', 'tower_color': '#b59080', 'src': ['REM'], 'conf': 'low'}],
  'gutting': [], 'lost': [], 'bridges': bridges, 'water': water,
  'floods': [{'name': 'Flood of 1875', 'ring': CYP, 'y': 1875.4, 'y1': 1875.55, 'depth': 2.0, 'src': ['CRU'], 'conf': 'medium'}],
  'fires': [
