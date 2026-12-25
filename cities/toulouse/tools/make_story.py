@@ -58,11 +58,11 @@ c(721, 'The siege is broken', 'Duke Eudes of Aquitaine routs the army of al-Samh
 c(1080, 'Saint-Sernin begins', 'A vast brick church for pilgrims on the road to Santiago.', '', 'SER', 'Saint-Sernin')
 c(1096, 'A pope at the altar', 'Urban II consecrates the new church.', '', 'SER', SER)
 c(1180, 'Shares in a watermill', 'The Bazacle mills are run by partners who own shares.', '', 'TL', area(43.6055, 1.4320, 200), 'food', conf='low')
-c(1189, 'The Capitouls', 'The count recognizes a city council. It rules until 1789.', '', 'MET', CAPI, ch='Crusade and Capitouls')
+c(1190, 'The Capitouls', 'The city council moves into its own house: the Capitole.', '', 'MET', CAPI, ch='Crusade and Capitouls')
 c(1218, 'A stone thrown by women', 'Simon de Montfort besieges Toulouse. A catapult worked by', 'women kills him, says the chronicle.', 'HER', area(43.5940, 1.4450, 300), 'people')
 c(1229, 'Peace and a university', 'The treaty of 1229 also founds the university.', '', 'MET', SER)
 c(1230, 'The Jacobins', "The Dominicans' mother church rises in brick.", '', 'JAC', area(43.60375, 1.44035, 180))
-c(1323, 'Seven poets', 'Seven troubadours launch a poetry contest.', 'The Floral Games still exist.', 'ISA', CAPI, 'tradition')
+c(1324, 'Seven poets', 'Seven troubadours hold a poetry contest.', 'The Floral Games still exist.', 'ISA', CAPI, 'tradition')
 c(1369, 'A saint comes to rest', 'The relics of Thomas Aquinas arrive at the Jacobins.', '', 'JAC', area(43.60375, 1.44035, 180), 'people')
 c(1443, 'A Parliament of its own', 'The first royal high court outside Paris is confirmed.', '', 'MET', area(43.5940, 1.4450, 300))
 c(1463, 'The great fire', 'A blaze starts in a bakery. Two thirds of the city burn.', '', 'MET', NOW, ch='Woad and brick', conf='high')
@@ -71,7 +71,7 @@ c(1544, 'A bridge begins', 'The Pont-Neuf will take 88 years to finish.', '', 'T
 c(1556, 'Blue gold', 'Woad, a blue dye plant, pays for palaces', 'like that of the merchant Pierre Assezat.', 'TL', 'Hotel d\'Assezat', 'people')
 c(1562, 'War in the streets', 'Catholics and Protestants fight inside the city.', '', 'TL', CAPI)
 c(1619, 'Burned for his ideas', 'The philosopher Vanini is executed for impiety.', '', 'TL', area(43.5940, 1.4455, 250), 'people')
-c(1629, 'The plague', 'Plague returns again and again. Tens of thousands die.', '', 'TL', CYPA, 'people', conf='low')
+c(1629, 'The plague', 'Plague returns again and again. Thousands die.', '', 'TL', CYPA, 'people', conf='low')
 c(1632, 'A duke beheaded', 'Montmorency, who rose against Richelieu, dies at the Capitole.', '', 'CAP', CAPI, 'people', conf='high')
 c(1681, 'The Canal of Two Seas', 'Riquet\'s canal links Toulouse to the Mediterranean.', '', 'TL', area(43.6115, 1.4530, 500), ch='Canals and Revolution', conf='high')
 c(1750, 'A new face for the Capitole', 'The long pink and white facade goes up.', '', 'CAP', 'Capitole')
@@ -115,6 +115,8 @@ c(979, 'Taillefer', 'Count William III begins one of the longest reigns in the c
 c(1030, 'A wedding that pays', "Marriage to Emma of Provence enlarges the count's lands.", '', 'WH', CAPI, 'people', conf='low')
 c(1126, 'The road to Santiago', 'Pilgrims stop here on the long walk to Spain.', '', 'MET', SER, 'tradition')
 c(1337, 'The palm tree', 'One column opens into a fan of 22 ribs.', 'Look up inside the Jacobins.', 'JAC', area(43.60375, 1.44035, 180))
+c(1270, 'The tower grows', 'Two new storeys rise on the Saint-Sernin bell tower.', '', 'SER', SER)
+c(1478, 'A stone spire', 'Saint-Sernin gets the spire that crowns it today.', '', 'SER', SER)
 C.sort(key=lambda r: r[0])
 cards = []
 for y, t, a, b, kind, s, tg, ch, conf in C:
@@ -129,7 +131,7 @@ def lm(name, kind, at, y0, y1, s, fp='none', **p):
 BR = '#d5a797'; BR2 = '#ca9a8a'   # mattone rosato spento (mai arancio)
 landmarks = [
  lm('Saint-Sernin', 'cathedral', [43.60838, 1.44197], 1080, 1120, 'SER', l=115, w=64, nave_h=22, aisle_h=14, crossing='none', facade_towers=0, facade_proud=0.8, ang=8, c=BR),
- lm('Saint-Sernin tower', 'bell_tower', [43.60840, 1.44225], 1090, 1120, 'SER', plan='octagon', style='gothic', w=13, h=65, c=BR),
+ lm('Saint-Sernin tower', 'bell_tower', [43.60840, 1.44225], 1100, 1120, 'SER', plan='octagon', style='gothic', w=13, h=65, c=BR),
  lm('Jacobins', 'church', [43.60375, 1.44035], 1230, 1335, 'JAC', l=80, w=22, nave_h=30, facade_towers=0, facade_proud=0.8, ang=0, c=BR2),
  lm('Jacobins tower', 'bell_tower', [43.60391, 1.44055], 1294, 1299, 'JAC', plan='octagon', style='gothic', w=9, h=45, c=BR2),
  lm('Cathedral', 'cathedral', [43.60000, 1.45070], 1272, 1310, 'TL', l=100, w=40, nave_h=28, tower_h=45, facade_proud=0.8, ang=5, c=BR),
@@ -191,7 +193,7 @@ WALL = ['#c9998a', '#d0a595', '#bd8d7d', '#d6ad9c', '#c39282', '#dcbbaa', '#e6d8
 ROOF = ['#c2917c', '#cc9c86', '#b48470', '#d2a591', '#bb8c78', '#c49582', '#a98174', '#d6ae9a']
 FLAT = ['#cfc8bb', '#c2bbad', '#d9d2c4', '#b7aea2', '#c4b3a6', '#a9998c']
 STYLE = {'flood_water': '#7a7058', 'flood_rough': 0.12, 'wall_old': WALL, 'wall_new': WALL, 'low': WALL, 'mid': WALL, 'wall_anc': WALL[:5],
-         'roof_old': ROOF, 'roof_new': ROOF, 'old_roof': ROOF, 'roof': ROOF, 'era_split': 1945,
+         'roof_old': ROOF, 'roof_new': ROOF, 'old_roof': ROOF, 'roof': ROOF, 'era_split': 1945, 'no_windows_before': 1850,
          'roof_mix': {'flat_old': 0.1, 'flat_new': 0.6, 'flat': FLAT, 'shade': 0.1, 'patio': 0.1, 'patio_col': ['#8d8474', '#5f6e3f']},
          'water': '#3d6e78', 'water2': '#578a93', 'water_coat': 0.5, 'water_glint': 0.12, 'tree': '#3a5230', 'grass': '#62743f',
          'urban': ['#cdbfae', '#c3b4a3', '#d3c6b5', '#bfae9e', '#c9b9a8', '#b8a899'], 'urban_dark': '#d2c6b8', 'street': '#c8bfb2',
@@ -214,5 +216,9 @@ story = {'version': 1, 'city': city, 'sources': sources, 'history': hist, 'landm
            'orbit': {'deg_s': 2.5, 'el': 36, 'spin': {'until_t': 175, 'deg_s': 4.0, 'ramp': 14}, 'early': {'until_t': 165, 'deg_s': 2.5, 'pan': 0.6, 'pull': 0.2}, 'alt_pull': True, 'dem': True, 'terrain_z': True, 'c_path': CP,
                      'alt_path': [[-10, 600], [1100, 900], [1700, 1300], [1860, 1900], [1930, 2600], [1975, 3600], [2026, 4000]]}},
  'montaggio': {'style': 'mattia', 'channel': 'Timelapse Cities', 'open': [], 'title': ['TOULOUSE', '10 BC TO NOW'], 'end': ['TOULOUSE · 2,000 YEARS', 'WHICH CITY NEXT?'], 'label_years': True, 'cards': cards}}
+for L_ in landmarks:
+    if L_['name'].endswith(' tower'): L_['label'] = False
+    if L_['name'] == 'Saint-Sernin tower':   # piani romanici XII sec., gotici 1260-1280, guglia 1478
+        L_['phases'] = [{'y': 1100, 'y1': 1120}, {'y': 1260, 'y1': 1280, 'groups': ['belfry', 'roof']}, {'y': 1478, 'y1': 1479, 'groups': ['spire']}]
 json.dump(story, open('cities/toulouse/story.json', 'w'), indent=1, ensure_ascii=False)
 print('cards', len(cards), 'human', sum(1 for d in cards if d.get('kind')), 'soste', len(soste), 'water', len(water))

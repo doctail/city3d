@@ -158,6 +158,7 @@
     "#d6ae9a"
    ],
    "era_split": 1945,
+   "no_windows_before": 1850,
    "roof_mix": {
     "flat_old": 0.1,
     "flat_new": 0.6,
@@ -2499,11 +2500,26 @@
    },
    "phases": [
     {
-     "y": 1090,
+     "y": 1100,
      "y1": 1120
+    },
+    {
+     "y": 1260,
+     "y1": 1280,
+     "groups": [
+      "belfry",
+      "roof"
+     ]
+    },
+    {
+     "y": 1478,
+     "y1": 1479,
+     "groups": [
+      "spire"
+     ]
     }
    ],
-   "label": true,
+   "label": false,
    "src": [
     "SER"
    ],
@@ -2561,7 +2577,7 @@
      "y1": 1299
     }
    ],
-   "label": true,
+   "label": false,
    "src": [
     "JAC"
    ],
@@ -3427,10 +3443,10 @@
     "kind": "food"
    },
    {
-    "y": 1189,
+    "y": 1190,
     "title": "The Capitouls",
     "lines": [
-     "The count recognizes a city council. It rules until 1789."
+     "The city council moves into its own house: the Capitole."
     ],
     "hold_s": 5,
     "src": [
@@ -3486,6 +3502,20 @@
     "shot": "medium"
    },
    {
+    "y": 1270,
+    "title": "The tower grows",
+    "lines": [
+     "Two new storeys rise on the Saint-Sernin bell tower."
+    ],
+    "hold_s": 5,
+    "src": [
+     "SER"
+    ],
+    "conf": "medium",
+    "target": "area:[43.6084,1.442,250]",
+    "shot": "medium"
+   },
+   {
     "y": 1271,
     "title": "Now part of France",
     "lines": [
@@ -3500,10 +3530,10 @@
     "shot": "medium"
    },
    {
-    "y": 1323,
+    "y": 1324,
     "title": "Seven poets",
     "lines": [
-     "Seven troubadours launch a poetry contest.",
+     "Seven troubadours hold a poetry contest.",
      "The Floral Games still exist."
     ],
     "hold_s": 5,
@@ -3573,6 +3603,20 @@
     "target": "area:[43.601,1.444,450]",
     "shot": "medium",
     "chapter": "Woad and brick"
+   },
+   {
+    "y": 1478,
+    "title": "A stone spire",
+    "lines": [
+     "Saint-Sernin gets the spire that crowns it today."
+    ],
+    "hold_s": 5,
+    "src": [
+     "SER"
+    ],
+    "conf": "medium",
+    "target": "area:[43.6084,1.442,250]",
+    "shot": "medium"
    },
    {
     "y": 1500,
@@ -3653,7 +3697,7 @@
     "y": 1629,
     "title": "The plague",
     "lines": [
-     "Plague returns again and again. Tens of thousands die."
+     "Plague returns again and again. Thousands die."
     ],
     "hold_s": 5,
     "src": [

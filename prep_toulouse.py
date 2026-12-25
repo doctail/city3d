@@ -87,6 +87,8 @@ for r in pk:
         B.append({'r': ring, 'h': round(float(h), 1), 'y': int(y), 'i': r[0], 'k': r[1], 'hs': hs})
 os.makedirs(DATA, exist_ok=True)
 json.dump(B, open(os.path.join(DATA, 'buildings.json'), 'w'), separators=(',', ':'))
+for b in B:   # prima del 1850 niente sagome da palazzo moderno (altezza massima 16 m)
+    if b['y'] < 1850 and b['h'] > 16: b['h'] = 16.0
 M['pack'] = {'parti_poligono': len(B), 'gruppi': len(pk), 'gruppi_stimati': len(est), 'come': dict(how), 'y0_dopo_stima': sum(1 for b in B if b['y'] <= 0), 'y_min': min(b['y'] for b in B), 'y_<1200': sum(1 for b in B if b['y'] < 1200)}
 # dove sono stimati: per arrondissement e per cella 1 km
 byk = collections.Counter(r[1] for r in pk if not r[2]); M['pack']['stimati_per_insee'] = dict(byk.most_common(20))

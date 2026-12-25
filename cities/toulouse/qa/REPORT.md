@@ -1,6 +1,6 @@
 # QA toulouse
 
-Generato da `python -m kit.qa` il 2026-12-25 11:46. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-25 13:41. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -9,7 +9,6 @@ Generato da `python -m kit.qa` il 2026-12-25 11:46. Esito complessivo: **WARN**
 | c) Densita' storica | PASS |
 | d) Corridoi vuoti | WARN |
 | e) Costo e schedule | PASS |
-| f) Fotogrammi locali | PASS |
 
 ## a) Story e fonti
 
@@ -26,15 +25,15 @@ Generato da `python -m kit.qa` il 2026-12-25 11:46. Esito complessivo: **WARN**
 - **PASS** roads.json
   - 275125 voci
 - **PASS** hist.json
-  - 7080 voci
+  - 7137 voci
 - **PASS** land.json
   - 130 voci
 - **PASS** landmarks.json
-  - 665 voci
+  - 666 voci
 - **PASS** dem.npz
 - **PASS** anni edifici (174342)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di -10 (compaiono all'inizio): 0, d<=y: 0, ring<3: 0
-- **PASS** hist (7080 predecessori)
+- **PASS** hist (7137 predecessori)
   - senza y/d 0, d<y 0, nati dopo 2026: 0
 - **PASS** anni strade (275125 nastri)
   - senza anno 0, dopo 2026: 0; visibili all'inizio 827, nel 1800 5119
@@ -48,9 +47,9 @@ Generato da `python -m kit.qa` il 2026-12-25 11:46. Esito complessivo: **WARN**
 - **PASS** First Tolosa nel 1800
   - 1257 edifici vivi (50/ha, copertura 64%) contro 707 (28/ha, copertura 68%) nel 2026: rapporto 1.78
 - **PASS** Roman city nel 1500
-  - 4373 edifici vivi (53/ha, copertura 60%) contro 2160 (26/ha, copertura 65%) nel 2026: rapporto 2.02
+  - 4430 edifici vivi (54/ha, copertura 60%) contro 2161 (26/ha, copertura 66%) nel 2026: rapporto 2.05
 - **PASS** Roman city nel 1800
-  - 4135 edifici vivi (50/ha, copertura 62%) contro 2160 (26/ha, copertura 65%) nel 2026: rapporto 1.91
+  - 4122 edifici vivi (50/ha, copertura 63%) contro 2161 (26/ha, copertura 66%) nel 2026: rapporto 1.91
 - **PASS** Bourg Saint-Sernin nel 1500
   - 1411 edifici vivi (45/ha, copertura 55%) contro 728 (23/ha, copertura 57%) nel 2026: rapporto 1.94
 - **PASS** Bourg Saint-Sernin nel 1800
@@ -65,7 +64,7 @@ Generato da `python -m kit.qa` il 2026-12-25 11:46. Esito complessivo: **WARN**
 - **WARN** -10: 1 aree vuote allungate
   - #1 131x23 m a (43.59739,1.44300) — corridoi_-10.png
 - **WARN** 90: 1 aree vuote allungate
-  - #1 931x153 m a (43.60291,1.44528) — corridoi_90.png
+  - #1 935x151 m a (43.60291,1.44528) — corridoi_90.png
 - **WARN** 1800: 3 aree vuote allungate
   - #1 132x22 m a (43.60671,1.43809); #2 353x33 m a (43.59703,1.43657); #3 120x29 m a (43.59701,1.44161) — corridoi_1800.png
 - **WARN** 1800: 2 viali larghi gia' visibili (se aperti sventrando: gutting)
@@ -79,25 +78,18 @@ Generato da `python -m kit.qa` il 2026-12-25 11:46. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (6 s)
-  - oggetti citta' 808, cambi in tutto il video 30606, max in un fotogramma 271 (~3 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
+- **PASS** costo dei cambi (7 s)
+  - oggetti citta' 808, cambi in tutto il video 30607, max in un fotogramma 271 (~3 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
 - **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
-  - vuoto massimo 13.4 s (241-255 s)
+  - vuoto massimo 13.3 s (236-249 s)
 - **PASS** ritmo: anni/s per minuto
-  - 0:00  3.00 | 1:00  5.10 | 2:00  5.10 | 3:00  4.74 | 4:00  2.09 | 5:00  2.95 | 6:00  3.22 | 7:00  3.32 | 8:00  1.92 | 9:00  1.55 | 10:00  0.95
+  - 0:00  3.00 | 1:00  5.10 | 2:00  5.47 | 3:00  4.60 | 4:00  2.30 | 5:00  2.52 | 6:00  3.22 | 7:00  3.32 | 8:00  1.91 | 9:00  1.55 | 10:00  0.95
 - **PASS** 9 soste ben formate
 - **PASS** soste ordinate e non sovrapposte
 - **PASS** didascalie "Titolo (data)"
 - **PASS** soste e cartelli sugli anni della story (0,01)
 - **PASS** evento forte entro 45 s
-  - primo a 24.2 s
-
-## f) Fotogrammi locali
-
-- **PASS** render locale: 8 fotogrammi in 1124 s
-  - cities/toulouse/qa/render.log
-- **PASS** foglio contatti
-  - cities/toulouse/qa/contact.jpg: guardalo prima del pod (strade come nastri chiari, centro pieno)
+  - primo a 24.0 s
 
 ## Immagini
 
@@ -106,4 +98,3 @@ Generato da `python -m kit.qa` il 2026-12-25 11:46. Esito complessivo: **WARN**
 ![corridoi_1800.png](corridoi_1800.png)
 ![corridoi_1900.png](corridoi_1900.png)
 ![corridoi_1950.png](corridoi_1950.png)
-![contact.jpg](contact.jpg)

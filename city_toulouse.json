@@ -150,7 +150,7 @@
   "night_lamp": "#ffa955",
   "bulb": 14.0,
   "bulb_size": 1.6,
-  "no_windows_before": 1300,
+  "no_windows_before": 1850,
   "wall_old": [
    "#c9998a",
    "#d0a595",

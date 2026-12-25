@@ -2,56 +2,56 @@
  "didascalie": [],
  "soste": [
   {
-   "t_in": 24.24,
-   "t_out": 30.24,
+   "t_in": 23.97,
+   "t_out": 29.97,
    "title": "Roman Tolosa",
    "sub": "1st century"
   },
   {
-   "t_in": 267.18,
-   "t_out": 279.18,
+   "t_in": 261.59,
+   "t_out": 273.59,
    "title": "Saint-Sernin",
    "sub": "1096"
   },
   {
-   "t_in": 337.68,
-   "t_out": 349.68,
+   "t_in": 336.06,
+   "t_out": 348.06,
    "title": "The Jacobins",
    "sub": "14th century"
   },
   {
-   "t_in": 380.83,
-   "t_out": 386.83,
+   "t_in": 378.59,
+   "t_out": 384.59,
    "title": "The great fire",
    "sub": "1463"
   },
   {
-   "t_in": 443.7,
-   "t_out": 449.7,
+   "t_in": 445.62,
+   "t_out": 451.62,
    "title": "The Pont-Neuf",
    "sub": "1632"
   },
   {
-   "t_in": 477.9,
-   "t_out": 489.9,
+   "t_in": 479.2,
+   "t_out": 491.2,
    "title": "The Capitole",
    "sub": "1750"
   },
   {
-   "t_in": 534.92,
-   "t_out": 540.92,
+   "t_in": 535.65,
+   "t_out": 541.65,
    "title": "The flood",
    "sub": "1875"
   },
   {
-   "t_in": 543.55,
-   "t_out": 555.55,
+   "t_in": 544.14,
+   "t_out": 556.14,
    "title": "Matabiau station",
    "sub": "1905"
   },
   {
-   "t_in": 601.06,
-   "t_out": 607.06,
+   "t_in": 601.33,
+   "t_out": 607.33,
    "title": "Where Concorde flew",
    "sub": "1969"
   }
@@ -70,8 +70,8 @@
    "sober": false
   },
   {
-   "t_in": 10.46,
-   "t_out": 15.46,
+   "t_in": 10.4,
+   "t_out": 15.4,
    "date": "AD 2",
    "title": "The cursed gold",
    "lines": [
@@ -81,8 +81,8 @@
    "sober": false
   },
   {
-   "t_in": 17.92,
-   "t_out": 22.92,
+   "t_in": 17.72,
+   "t_out": 22.72,
    "date": "AD 30",
    "title": "Three kilometres of wall",
    "lines": [
@@ -91,8 +91,8 @@
    "sober": false
   },
   {
-   "t_in": 31.5,
-   "t_out": 36.5,
+   "t_in": 31.16,
+   "t_out": 36.16,
    "date": "AD 60",
    "title": "Queen Pedauque's aqueduct",
    "lines": [
@@ -102,8 +102,8 @@
    "sober": false
   },
   {
-   "t_in": 38.7,
-   "t_out": 43.7,
+   "t_in": 38.24,
+   "t_out": 43.24,
    "date": "AD 85",
    "title": "Palladia Tolosa",
    "lines": [
@@ -112,8 +112,8 @@
    "sober": false
   },
   {
-   "t_in": 45.9,
-   "t_out": 50.9,
+   "t_in": 45.31,
+   "t_out": 50.31,
    "date": "AD 110",
    "title": "Games at Purpan",
    "lines": [
@@ -122,8 +122,8 @@
    "sober": false
   },
   {
-   "t_in": 56.18,
-   "t_out": 61.18,
+   "t_in": 55.3,
+   "t_out": 60.3,
    "date": "AD 170",
    "title": "A city of brick",
    "lines": [
@@ -133,8 +133,8 @@
    "sober": false
   },
   {
-   "t_in": 68.22,
-   "t_out": 73.22,
+   "t_in": 66.94,
+   "t_out": 71.94,
    "date": "AD 250",
    "title": "The bishop and the bull",
    "lines": [
@@ -144,8 +144,8 @@
    "sober": false
   },
   {
-   "t_in": 79.81,
-   "t_out": 84.81,
+   "t_in": 78.17,
+   "t_out": 83.17,
    "date": "AD 325",
    "title": "A poet's school days",
    "lines": [
@@ -155,8 +155,8 @@
    "sober": false
   },
   {
-   "t_in": 87.89,
-   "t_out": 92.89,
+   "t_in": 86.07,
+   "t_out": 91.07,
    "date": "AD 360",
    "title": "A tomb that draws crowds",
    "lines": [
@@ -165,8 +165,8 @@
    "sober": false
   },
   {
-   "t_in": 96.85,
-   "t_out": 101.85,
+   "t_in": 94.81,
+   "t_out": 99.81,
    "date": "AD 405",
    "title": "The bishop who held the gates",
    "lines": [
@@ -175,8 +175,8 @@
    "sober": false
   },
   {
-   "t_in": 102.99,
-   "t_out": 107.99,
+   "t_in": 100.89,
+   "t_out": 105.89,
    "date": "AD 418",
    "title": "Capital of the Visigoths",
    "lines": [
@@ -185,8 +185,8 @@
    "sober": false
   },
   {
-   "t_in": 110.81,
-   "t_out": 115.81,
+   "t_in": 108.54,
+   "t_out": 113.54,
    "date": "AD 450",
    "title": "The golden church",
    "lines": [
@@ -195,8 +195,8 @@
    "sober": false
   },
   {
-   "t_in": 118.09,
-   "t_out": 123.09,
+   "t_in": 115.7,
+   "t_out": 120.7,
    "date": "AD 476",
    "title": "King Euric",
    "lines": [
@@ -205,8 +205,8 @@
    "sober": false
   },
   {
-   "t_in": 125.2,
-   "t_out": 130.2,
+   "t_in": 122.7,
+   "t_out": 127.7,
    "date": "AD 500",
    "title": "Laws for a kingdom",
    "lines": [
@@ -215,8 +215,8 @@
    "sober": false
   },
   {
-   "t_in": 130.82,
-   "t_out": 135.82,
+   "t_in": 128.28,
+   "t_out": 133.28,
    "date": "AD 507",
    "title": "Clovis wins at Vouille",
    "lines": [
@@ -225,8 +225,8 @@
    "sober": false
   },
   {
-   "t_in": 142.68,
-   "t_out": 147.68,
+   "t_in": 139.75,
+   "t_out": 144.75,
    "date": "AD 585",
    "title": "A bishop says no",
    "lines": [
@@ -236,8 +236,8 @@
    "sober": false
   },
   {
-   "t_in": 151.64,
-   "t_out": 156.64,
+   "t_in": 148.49,
+   "t_out": 153.49,
    "date": "AD 630",
    "title": "A capital again",
    "lines": [
@@ -246,8 +246,8 @@
    "sober": false
   },
   {
-   "t_in": 164.64,
-   "t_out": 169.64,
+   "t_in": 161.04,
+   "t_out": 166.04,
    "date": "AD 721",
    "title": "The siege is broken",
    "lines": [
@@ -256,8 +256,8 @@
    "sober": false
   },
   {
-   "t_in": 174.66,
-   "t_out": 179.66,
+   "t_in": 170.78,
+   "t_out": 175.78,
    "date": "AD 778",
    "title": "A kingdom of Aquitaine",
    "lines": [
@@ -266,8 +266,8 @@
    "sober": false
   },
   {
-   "t_in": 181.94,
-   "t_out": 186.94,
+   "t_in": 177.94,
+   "t_out": 182.94,
    "date": "AD 804",
    "title": "The count turns monk",
    "lines": [
@@ -277,8 +277,8 @@
    "sober": false
   },
   {
-   "t_in": 190.46,
-   "t_out": 195.46,
+   "t_in": 186.26,
+   "t_out": 191.26,
    "date": "AD 844",
    "title": "A king at the walls",
    "lines": [
@@ -287,8 +287,8 @@
    "sober": false
   },
   {
-   "t_in": 195.81,
-   "t_out": 200.81,
+   "t_in": 191.59,
+   "t_out": 196.59,
    "date": "AD 848",
    "title": "Vikings up the river",
    "lines": [
@@ -297,8 +297,8 @@
    "sober": false
   },
   {
-   "t_in": 201.16,
-   "t_out": 206.16,
+   "t_in": 196.92,
+   "t_out": 201.92,
    "date": "AD 852",
    "title": "The house of Toulouse",
    "lines": [
@@ -307,8 +307,8 @@
    "sober": false
   },
   {
-   "t_in": 212.5,
-   "t_out": 217.5,
+   "t_in": 207.9,
+   "t_out": 212.9,
    "date": "AD 924",
    "title": "Counts of Toulouse",
    "lines": [
@@ -317,8 +317,8 @@
    "sober": false
   },
   {
-   "t_in": 222.33,
-   "t_out": 227.33,
+   "t_in": 217.47,
+   "t_out": 222.47,
    "date": "AD 979",
    "title": "Taillefer",
    "lines": [
@@ -327,8 +327,8 @@
    "sober": false
   },
   {
-   "t_in": 231.82,
-   "t_out": 236.82,
+   "t_in": 226.7,
+   "t_out": 231.7,
    "date": "1030",
    "title": "A wedding that pays",
    "lines": [
@@ -337,8 +337,8 @@
    "sober": false
   },
   {
-   "t_in": 241.22,
-   "t_out": 253.22,
+   "t_in": 235.85,
+   "t_out": 247.85,
    "date": "1080",
    "title": "Saint-Sernin begins",
    "lines": [
@@ -347,8 +347,8 @@
    "sober": false
   },
   {
-   "t_in": 254.62,
-   "t_out": 259.62,
+   "t_in": 249.18,
+   "t_out": 254.18,
    "date": "1096",
    "title": "A pope at the altar",
    "lines": [
@@ -357,8 +357,8 @@
    "sober": false
   },
   {
-   "t_in": 260.42,
-   "t_out": 265.42,
+   "t_in": 254.93,
+   "t_out": 259.93,
    "date": "1105",
    "title": "A count who went east",
    "lines": [
@@ -367,8 +367,8 @@
    "sober": false
   },
   {
-   "t_in": 279.21,
-   "t_out": 284.21,
+   "t_in": 273.62,
+   "t_out": 278.62,
    "date": "1126",
    "title": "The road to Santiago",
    "lines": [
@@ -377,8 +377,8 @@
    "sober": false
   },
   {
-   "t_in": 288.96,
-   "t_out": 293.96,
+   "t_in": 283.11,
+   "t_out": 288.11,
    "date": "1180",
    "title": "Shares in a watermill",
    "lines": [
@@ -387,18 +387,18 @@
    "sober": false
   },
   {
-   "t_in": 294.75,
-   "t_out": 299.75,
-   "date": "1189",
+   "t_in": 288.94,
+   "t_out": 293.94,
+   "date": "1190",
    "title": "The Capitouls",
    "lines": [
-    "The count recognizes a city council. It rules until 1789."
+    "The city council moves into its own house: the Capitole."
    ],
    "sober": false
   },
   {
-   "t_in": 302.3,
-   "t_out": 307.3,
+   "t_in": 296.26,
+   "t_out": 301.26,
    "date": "1218",
    "title": "A stone thrown by women",
    "lines": [
@@ -408,8 +408,8 @@
    "sober": false
   },
   {
-   "t_in": 308.27,
-   "t_out": 313.27,
+   "t_in": 302.17,
+   "t_out": 307.17,
    "date": "1229",
    "title": "Peace and a university",
    "lines": [
@@ -418,8 +418,8 @@
    "sober": false
   },
   {
-   "t_in": 313.36,
-   "t_out": 318.36,
+   "t_in": 307.26,
+   "t_out": 312.26,
    "date": "1230",
    "title": "The Jacobins",
    "lines": [
@@ -428,8 +428,18 @@
    "sober": false
   },
   {
-   "t_in": 321.96,
-   "t_out": 326.96,
+   "t_in": 315.58,
+   "t_out": 320.58,
+   "date": "1270",
+   "title": "The tower grows",
+   "lines": [
+    "Two new storeys rise on the Saint-Sernin bell tower."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 320.66,
+   "t_out": 325.66,
    "date": "1271",
    "title": "Now part of France",
    "lines": [
@@ -438,19 +448,19 @@
    "sober": false
   },
   {
-   "t_in": 331.54,
-   "t_out": 336.54,
-   "date": "1323",
+   "t_in": 330.06,
+   "t_out": 335.06,
+   "date": "1324",
    "title": "Seven poets",
    "lines": [
-    "Seven troubadours launch a poetry contest.",
+    "Seven troubadours hold a poetry contest.",
     "The Floral Games still exist."
    ],
    "sober": false
   },
   {
-   "t_in": 349.72,
-   "t_out": 354.72,
+   "t_in": 348.09,
+   "t_out": 353.09,
    "date": "1337",
    "title": "The palm tree",
    "lines": [
@@ -460,8 +470,8 @@
    "sober": false
   },
   {
-   "t_in": 357.53,
-   "t_out": 362.53,
+   "t_in": 355.75,
+   "t_out": 360.75,
    "date": "1369",
    "title": "A saint comes to rest",
    "lines": [
@@ -470,8 +480,8 @@
    "sober": false
   },
   {
-   "t_in": 369.04,
-   "t_out": 374.04,
+   "t_in": 366.89,
+   "t_out": 371.89,
    "date": "1443",
    "title": "A Parliament of its own",
    "lines": [
@@ -480,8 +490,8 @@
    "sober": false
   },
   {
-   "t_in": 375.8,
-   "t_out": 380.8,
+   "t_in": 373.55,
+   "t_out": 378.55,
    "date": "1463",
    "title": "The great fire",
    "lines": [
@@ -490,8 +500,18 @@
    "sober": false
   },
   {
-   "t_in": 390.0,
-   "t_out": 395.0,
+   "t_in": 385.75,
+   "t_out": 390.75,
+   "date": "1478",
+   "title": "A stone spire",
+   "lines": [
+    "Saint-Sernin gets the spire that crowns it today."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 392.58,
+   "t_out": 397.58,
    "date": "1500",
    "title": "The woman who never was?",
    "lines": [
@@ -501,8 +521,8 @@
    "sober": false
   },
   {
-   "t_in": 398.87,
-   "t_out": 403.87,
+   "t_in": 401.23,
+   "t_out": 406.23,
    "date": "1544",
    "title": "A bridge begins",
    "lines": [
@@ -511,8 +531,8 @@
    "sober": false
   },
   {
-   "t_in": 404.93,
-   "t_out": 416.93,
+   "t_in": 407.23,
+   "t_out": 419.23,
    "date": "1556",
    "title": "Blue gold",
    "lines": [
@@ -522,8 +542,8 @@
    "sober": false
   },
   {
-   "t_in": 417.45,
-   "t_out": 422.45,
+   "t_in": 419.72,
+   "t_out": 424.72,
    "date": "1562",
    "title": "War in the streets",
    "lines": [
@@ -532,8 +552,8 @@
    "sober": false
   },
   {
-   "t_in": 427.47,
-   "t_out": 432.47,
+   "t_in": 429.46,
+   "t_out": 434.46,
    "date": "1619",
    "title": "Burned for his ideas",
    "lines": [
@@ -542,18 +562,18 @@
    "sober": false
   },
   {
-   "t_in": 433.35,
-   "t_out": 438.35,
+   "t_in": 435.29,
+   "t_out": 440.29,
    "date": "1629",
    "title": "The plague",
    "lines": [
-    "Plague returns again and again. Tens of thousands die."
+    "Plague returns again and again. Thousands die."
    ],
    "sober": false
   },
   {
-   "t_in": 438.61,
-   "t_out": 443.61,
+   "t_in": 440.54,
+   "t_out": 445.54,
    "date": "1632",
    "title": "A duke beheaded",
    "lines": [
@@ -562,8 +582,8 @@
    "sober": false
   },
   {
-   "t_in": 453.87,
-   "t_out": 458.87,
+   "t_in": 455.55,
+   "t_out": 460.55,
    "date": "1681",
    "title": "The Canal of Two Seas",
    "lines": [
@@ -572,8 +592,8 @@
    "sober": false
   },
   {
-   "t_in": 464.94,
-   "t_out": 476.94,
+   "t_in": 466.28,
+   "t_out": 478.28,
    "date": "1750",
    "title": "A new face for the Capitole",
    "lines": [
@@ -582,8 +602,8 @@
    "sober": false
   },
   {
-   "t_in": 489.94,
-   "t_out": 494.94,
+   "t_in": 491.23,
+   "t_out": 496.23,
    "date": "1762",
    "title": "The Calas affair",
    "lines": [
@@ -593,8 +613,8 @@
    "sober": false
   },
   {
-   "t_in": 496.17,
-   "t_out": 501.17,
+   "t_in": 497.39,
+   "t_out": 502.39,
    "date": "1776",
    "title": "Canal de Brienne",
    "lines": [
@@ -603,8 +623,8 @@
    "sober": false
   },
   {
-   "t_in": 503.28,
-   "t_out": 508.28,
+   "t_in": 504.38,
+   "t_out": 509.38,
    "date": "1800",
    "title": "About 50,000 people",
    "lines": [
@@ -613,8 +633,8 @@
    "sober": false
   },
   {
-   "t_in": 509.51,
-   "t_out": 514.51,
+   "t_in": 510.55,
+   "t_out": 515.55,
    "date": "1814",
    "title": "The last battle",
    "lines": [
@@ -624,8 +644,8 @@
    "sober": false
   },
   {
-   "t_in": 517.68,
-   "t_out": 522.68,
+   "t_in": 518.54,
+   "t_out": 523.54,
    "date": "1850",
    "title": "The violet",
    "lines": [
@@ -635,8 +655,8 @@
    "sober": false
   },
   {
-   "t_in": 523.21,
-   "t_out": 528.21,
+   "t_in": 524.03,
+   "t_out": 529.03,
    "date": "1856",
    "title": "The railway arrives",
    "lines": [
@@ -645,8 +665,8 @@
    "sober": false
   },
   {
-   "t_in": 529.88,
-   "t_out": 534.88,
+   "t_in": 530.61,
+   "t_out": 535.61,
    "date": "1875",
    "title": "The Garonne rises",
    "lines": [
@@ -656,8 +676,8 @@
    "sober": false
   },
   {
-   "t_in": 555.59,
-   "t_out": 560.59,
+   "t_in": 556.17,
+   "t_out": 561.17,
    "date": "1907",
    "title": "Red and black",
    "lines": [
@@ -666,8 +686,8 @@
    "sober": false
   },
   {
-   "t_in": 561.47,
-   "t_out": 566.47,
+   "t_in": 562.0,
+   "t_out": 567.0,
    "date": "1917",
    "title": "Planes at Montaudran",
    "lines": [
@@ -676,8 +696,8 @@
    "sober": false
   },
   {
-   "t_in": 567.35,
-   "t_out": 572.35,
+   "t_in": 567.83,
+   "t_out": 572.83,
    "date": "1927",
    "title": "Mail across the desert",
    "lines": [
@@ -687,8 +707,8 @@
    "sober": false
   },
   {
-   "t_in": 573.4,
-   "t_out": 578.4,
+   "t_in": 573.83,
+   "t_out": 578.83,
    "date": "1939",
    "title": "Exiles from Spain",
    "lines": [
@@ -697,8 +717,8 @@
    "sober": false
   },
   {
-   "t_in": 578.84,
-   "t_out": 583.84,
+   "t_in": 579.24,
+   "t_out": 584.24,
    "date": "1944",
    "title": "Bombs on the factories",
    "lines": [
@@ -707,8 +727,8 @@
    "sober": false
   },
   {
-   "t_in": 584.81,
-   "t_out": 589.81,
+   "t_in": 585.15,
+   "t_out": 590.15,
    "date": "1955",
    "title": "The Caravelle",
    "lines": [
@@ -717,8 +737,8 @@
    "sober": false
   },
   {
-   "t_in": 590.34,
-   "t_out": 595.34,
+   "t_in": 590.65,
+   "t_out": 595.65,
    "date": "1961",
    "title": "Le Mirail",
    "lines": [
@@ -727,8 +747,8 @@
    "sober": false
   },
   {
-   "t_in": 596.04,
-   "t_out": 601.04,
+   "t_in": 596.32,
+   "t_out": 601.32,
    "date": "1969",
    "title": "Concorde",
    "lines": [
@@ -737,8 +757,8 @@
    "sober": false
   },
   {
-   "t_in": 607.25,
-   "t_out": 612.25,
+   "t_in": 607.52,
+   "t_out": 612.52,
    "date": "1972",
    "title": "Airbus",
    "lines": [
@@ -748,8 +768,8 @@
    "sober": false
   },
   {
-   "t_in": 614.1,
-   "t_out": 619.1,
+   "t_in": 614.26,
+   "t_out": 619.26,
    "date": "1993",
    "title": "The metro opens",
    "lines": [
@@ -758,8 +778,8 @@
    "sober": false
   },
   {
-   "t_in": 619.8,
-   "t_out": 624.8,
+   "t_in": 619.92,
+   "t_out": 624.92,
    "date": "2001",
    "title": "AZF",
    "lines": [
@@ -769,8 +789,8 @@
    "sober": false
   },
   {
-   "t_in": 626.65,
-   "t_out": 631.65,
+   "t_in": 626.67,
+   "t_out": 631.67,
    "date": "2022",
    "title": "Cassoulet defenders",
    "lines": [
@@ -788,38 +808,38 @@
    "title": "Roman Tolosa"
   },
   {
-   "t_in": 101.79,
-   "t_out": 102.99,
+   "t_in": 99.69,
+   "t_out": 100.89,
    "num": "II",
    "title": "Visigoths and Counts"
   },
   {
-   "t_in": 293.55,
-   "t_out": 294.75,
+   "t_in": 287.74,
+   "t_out": 288.94,
    "num": "III",
    "title": "Crusade and Capitouls"
   },
   {
-   "t_in": 374.04,
-   "t_out": 375.8,
+   "t_in": 371.89,
+   "t_out": 373.55,
    "num": "IV",
    "title": "Woad and brick"
   },
   {
-   "t_in": 451.07,
-   "t_out": 453.87,
+   "t_in": 452.75,
+   "t_out": 455.55,
    "num": "V",
    "title": "Canals and Revolution"
   },
   {
-   "t_in": 522.01,
-   "t_out": 523.21,
+   "t_in": 522.83,
+   "t_out": 524.03,
    "num": "VI",
    "title": "Rails, flood, wings"
   },
   {
-   "t_in": 583.61,
-   "t_out": 584.81,
+   "t_in": 583.95,
+   "t_out": 585.15,
    "num": "VII",
    "title": "Aerospace city"
   }
