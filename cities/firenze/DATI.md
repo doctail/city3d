@@ -28,3 +28,7 @@
 - Scansioni CC BY in models/real (David marmo e bronzo, Porcellino), vedi FONTI.md. `real_models.json` con `hide: false` aggiunge la mesh sul basamento.
 - Kit: firenze_pitti, firenze_sinagoga, firenze_ognissanti, firenze_franchi (pianta a D, Torre di Maratona), piazza e stella di Santa Croce, obelischi di SMN. Misure e anni di dettaglio stimati [non verificati].
 - I modelli Sketchfab di Ponte Vecchio, Battistero e Sinagoga elencati sopra NON sono usati nel render.
+
+## Piazze, Pitti, Palazzo Vecchio (25/12/2026)
+- city_overrides.pavings (story): piazze Signoria, Duomo, Santa Croce, SMN, Pitti, Mercato Nuovo; terra battuta poi pietra, anni stimati [non verificati]. Aiuole SMN dal 2010 [stima].
+- Pitti a tutto sesto con bugnato; Palazzo Vecchio con bifore, ballatoio merlato, orologio.

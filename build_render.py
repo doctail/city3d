@@ -1701,6 +1701,27 @@ def _swap_models():
         RMS.append({'obj': o_, 'nm': r_['replace'], 'year': float(r_['year']), 'hide': r_.get('hide', True)})
         log('modello vero', o_.name, len(f_), 'facce dal', r_['year'])
 if LM: _swap_models()
+# pavimentazioni delle piazze (opt-in: CITY['pavings'] = [{ring, col, y:[da, a], lift}]): griglia di 4 m che segue il rilievo
+for i_, pv_ in enumerate(CITY.get('pavings') or []):
+    ring_ = pv_['ring']; xs_ = [p_[0] for p_ in ring_]; ys_ = [p_[1] for p_ in ring_]
+    def _in(x_, y_):
+        c_ = False
+        for (ax_, ay_), (bx_, by_) in zip(ring_, ring_[1:] + ring_[:1]):
+            if (ay_ > y_) != (by_ > y_) and x_ < (bx_ - ax_) * (y_ - ay_) / (by_ - ay_) + ax_: c_ = not c_
+        return c_
+    bm_ = bmesh.new(); st_ = 4.0; vs_ = {}
+    lift_ = float(CITY.get('road_lift', 0.0)) + 0.5 + float(pv_.get('lift', 0.0)) + 0.01 * (i_ % 7)
+    def _v(ix_, iy_):
+        if (ix_, iy_) not in vs_:
+            x_, y_ = min(xs_) + ix_ * st_, min(ys_) + iy_ * st_
+            vs_[ix_, iy_] = bm_.verts.new((x_, y_, (float(dem_at(x_, y_)) if dem_at is not None else 0.0) + lift_))
+        return vs_[ix_, iy_]
+    for ix_ in range(int((max(xs_) - min(xs_)) / st_) + 1):
+        for iy_ in range(int((max(ys_) - min(ys_)) / st_) + 1):
+            if _in(min(xs_) + (ix_ + 0.5) * st_, min(ys_) + (iy_ + 0.5) * st_):
+                bm_.faces.new([_v(ix_, iy_), _v(ix_ + 1, iy_), _v(ix_ + 1, iy_ + 1), _v(ix_, iy_ + 1)])
+    o_ = obj(f'paving_{i_}', bm_, mat(f'paving_{i_}', srgb(pv_['col']), 0.95)); ZBASE[o_.name] = 0.0
+    VIS.append((o_, 'window', tuple(pv_['y'])))
 if CITY.get('merge_parts') and PARTS:
     from mathutils import Matrix as _Mx
     _grp = {}

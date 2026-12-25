@@ -50,6 +50,24 @@ def _arch(B, F, s, t, face, z0, z1, w, f, g, c=DARK, out=0.3):
                         (s + dt * hw + ds * out, t - ds * hw + dt * out), (s - dt * hw + ds * out, t + ds * hw + dt * out)]), za, zb, c, f=f, g=g, simp=0)
 
 
+def _rarch(B, F, s, t, face, z0, z1, w, f, g, c=DARK, out=0.3):
+    """Finestra/portale a tutto sesto (rettangolo + semicerchio a fette)."""
+    a = math.radians(face); ds, dt = math.cos(a), math.sin(a); r = w / 2; zs = max(z0 + 0.1, z1 - r)
+    cuts = [(z0, zs, r)] + [(zs + (z1 - zs) * i / 5, zs + (z1 - zs) * (i + 1) / 5, r * math.sqrt(1 - ((i + 0.5) / 5) ** 2)) for i in range(5)]
+    for za, zb, hw in cuts:
+        B.prism(F.poly([(s - dt * hw - ds * 0.2, t + ds * hw - dt * 0.2), (s + dt * hw - ds * 0.2, t - ds * hw - dt * 0.2),
+                        (s + dt * hw + ds * out, t - ds * hw + dt * out), (s - dt * hw + ds * out, t + ds * hw + dt * out)]), za, zb, c, f=f, g=g, simp=0)
+
+
+def _bifora(B, F, s, t, face, z0, z1, w, f, g):
+    """Bifora: ghiera chiara a tutto sesto, due luci ad arco e colonnina."""
+    a = math.radians(face); ds, dt = math.cos(a), math.sin(a)
+    _rarch(B, F, s, t, face, z0, z1, w, f, g, c='#e6d6b4', out=0.55)
+    for d in (-w * 0.215, w * 0.215):
+        _rarch(B, F, s - dt * d, t + ds * d, face, z0 + 0.5, z0 + (z1 - z0) * 0.72, w * 0.33, f + 0.01, g, out=0.85)
+    _rarch(B, F, s, t, face, z0 + (z1 - z0) * 0.74, z0 + (z1 - z0) * 0.88, w * 0.2, f + 0.01, g, out=0.85)   # occhio nella lunetta
+
+
 def _bands(B, geom, zs, f, g, c=GREEN, out=0.3, h=0.9):
     for z in zs:
         B.prism(geom.buffer(out, join_style=2), z, z + h, c, f=f, g=g, simp=0)
@@ -262,20 +280,26 @@ def vecchio(ctx):
     for i, (z0, z1) in enumerate(((2.2, 13), (13, 25), (25, 33.5))):
         B.prism(body, z0, z1, BROWN, f=0.15 + 0.18 * i, g='body', simp=0)
         _bands(B, body, (z1 - 0.5,), 0.2 + 0.18 * i, 'body', c=BROWN2, out=0.35, h=0.6)
-    for z0, z1, w in ((15.5, 21.5, 2.6), (26.5, 31.5, 2.6), (4, 8, 1.6)):   # bifore
-        for t in (-16, -9, -2, 5, 12, 19): _arch(B, F, -18.6 + (t + 2) * 0.06, t, 184, z0, z1, w, 0.6, 'body', out=0.5)
-        for s in (-12, -4, 4, 12):
-            _arch(B, F, s, 24, 90, z0, z1, w, 0.6, 'body')
-            _arch(B, F, s, -23.7 - (s + 1) * 0.11, 264, z0, z1, w, 0.6, 'body', out=0.5)
-    gal = body.buffer(1.9, join_style=2)
-    for k, (z0, z1, o) in enumerate(((33.5, 35, 0.7), (35, 36.4, 1.3))):   # mensole del ballatoio
+    for z0, z1 in ((14.5, 23.0), (24.5, 32.5)):   # due ordini di bifore sopra le finestrelle del piano terra
+        for t in (-15.5, -7.5, 0.5, 8.5, 16.5): _bifora(B, F, -18.6 + (t + 2) * 0.06, t, 184, z0, z1, 5.4, 0.6, 'body')
+        for u in (-10, -1, 8):
+            _bifora(B, F, u, 24, 90, z0, z1, 5.4, 0.6, 'body')
+            _bifora(B, F, u, -23.7 - (u + 1) * 0.11, 264, z0, z1, 5.4, 0.6, 'body')
+    for t in (-14, -7, 7, 14): _rarch(B, F, -18.6 + (t + 2) * 0.06, t, 184, 4.0, 8.0, 2.4, 0.6, 'body', out=0.5)
+    _rarch(B, F, -18.5, 0.5, 184, 0.2, 10.0, 5.0, 0.6, 'body', out=0.7)   # portone
+    gal = body.buffer(3.4, join_style=2)
+    for k, (z0, z1, o) in enumerate(((33.5, 35, 1.0), (35, 36.6, 2.2))):   # mensole a gradini del ballatoio
         B.prism(body.buffer(o, join_style=2), z0, z1, BROWN2, f=0.72 + 0.03 * k, g='body', simp=0)
-    B.prism(gal, 36.4, 42, BROWN, f=0.8, g='body', simp=0)
-    for t in range(-20, 24, 4): _box(B, F, -21.8, -19.3, t - 0.8, t + 0.8, 37.2, 39.6, DARK, 0.84, 'body')
-    for s in range(-16, 18, 4):
-        _box(B, F, s - 0.8, s + 0.8, 25.4, 26.2, 37.2, 39.6, DARK, 0.84, 'body')
-    B.hip(body, 42, 5.0, TILE2, f=0.92, g='roof')
-    B.merlons(gal, 42, BROWN, f=0.9, g='merlons', mh=2.4, mw=1.8, gap=1.6, maxn=60)
+    B.prism(gal, 36.6, 42.5, '#b3966c', f=0.8, g='body', simp=0)
+    _bands(B, gal, (36.6, 41.9), 0.82, 'body', c='#e6d6b4', out=0.4, h=0.7)
+    for t in range(-22, 26, 4):   # archetti del ballatoio: lato piazza
+        _rarch(B, F, -23.2 + (t + 2) * 0.05, t, 184, 34.0, 36.4, 2.6, 0.83, 'body', out=0.6)
+        _rarch(B, F, -23.2 + (t + 2) * 0.05, t, 184, 37.8, 40.8, 1.8, 0.84, 'body', out=0.6)
+    for u in range(-18, 20, 4):
+        for tt, face in ((27.4, 90), (-27.0 - (u + 1) * 0.11, 264)):
+            _rarch(B, F, u, tt, face, 37.8, 40.8, 1.8, 0.84, 'body', out=0.5)
+    B.hip(body, 42.5, 5.0, TILE2, f=0.92, g='roof')
+    B.merlons(gal, 42.5, '#b3966c', f=0.9, g='merlons', mh=3.4, mw=2.2, gap=2.0, maxn=70)
     wing = F.poly([(18, -27), (18, 24), (50, 22), (74, 18), (60, -18), (44, -44), (26, -36)])
     B.prism(wing, 0, 29, SIDE, f=0.4, g='wing', simp=0)
     B.hip(wing, 29, 6.0, TILE, f=0.9, g='wing')
@@ -302,7 +326,11 @@ def arnolfo(ctx):
     B.prism(sq(w), 40, 58, BROWN, f=0.35, g='body', simp=0)
     for face, (ds, dt) in zip((0, 90, 180, 270), ((1, 0), (0, 1), (-1, 0), (0, -1))):
         _arch(B, F, ds * w, dt * w, face, 47, 52, 1.6, 0.4, 'body')
-    _disc(B, F, -w, 0, 180, 55, 2.0, '#e8e0c8', 0.45, 'body', out=0.5)   # orologio
+    for face, (ds, dt) in zip((180, 270), ((-1, 0), (0, -1))):   # orologio su piazza e via della Ninna
+        _disc(B, F, ds * w, dt * w, face, 54.5, 3.9, GOLD, 0.45, 'body', out=0.5, n=13)
+        _disc(B, F, ds * w, dt * w, face, 54.5, 3.1, '#f4efe0', 0.46, 'body', out=0.8, n=11)
+    B.beam(F.p3(-w - 1.0, 0, 54.5), F.p3(-w - 1.0, 0, 57.1), 0.5, 0.5, DARK, f=0.47, g='body')
+    B.beam(F.p3(-w - 1.0, 0, 54.5), F.p3(-w - 1.0, -1.9, 54.5), 0.5, 0.5, DARK, f=0.47, g='body')
     for z0, z1, h in ((58, 59.6, 5.0), (59.6, 61.2, 5.7)): B.prism(sq(h), z0, z1, BROWN2, f=0.5, g='body', simp=0)
     B.prism(sq(6.4), 61.2, 66, BROWN, f=0.58, g='belfry', simp=0)
     for face, (ds, dt) in zip((0, 90, 180, 270), ((1, 0), (0, 1), (-1, 0), (0, -1))):
@@ -444,8 +472,6 @@ def santacroce(ctx):
     x, y = F.at(fs - 0.3, 0)
     B.cone(x, y, 1.2, 0.1, nh + 10, nh + 15, WHITE, f=0.95, g='facade', seg=4)
     _campanile_small(B, F, 103.0, 20.0, 8.0, 62.0, '#c9b592', 16.0, '#8f7a62')
-    for k in range(10):   # piazza Santa Croce: pietra, non prato. A strisce: il rilievo (esagerato) sale di ~6 m verso ovest
-        _box(B, F, -3.0 - 11.5 * (k + 1), -3.0 - 11.5 * k, -25.0, 25.0, -1.0, 1.4 + 0.65 * k, '#b7ab97', 0.0, 'nave')
     for k in range(2):   # stella di David (facciata di Niccolo' Matas): due triangoli
         pts = [(5.6 * math.cos(math.radians(90 + 120 * i + 180 * k)), 5.6 * math.sin(math.radians(90 + 120 * i + 180 * k))) for i in range(3)]
         for i in range(3):
@@ -532,7 +558,7 @@ def sanlorenzo(ctx):
 
 
 # ------------------------------------------------------------------ Palazzo Pitti, sinagoga, Ognissanti, stadio Franchi
-STONE, CORNICE = '#c29d6c', '#e0cba0'
+STONE, CORNICE = '#8f6f48', '#e3cfa6'
 
 
 @preset('firenze_pitti')
@@ -544,12 +570,18 @@ def pitti(ctx):
     _box(B, F, -L / 2, L / 2, 8.0, 34.0, 0, h, STONE, 0.2, 'body', top='#8f6c48')
     for z, t in ((12.0, 1.2), (23.5, 1.2), (h - 0.3, 2.0)):
         _box(B, F, -L / 2 - 0.6, L / 2 + 0.6, 7.4, 35.2, z, z + t, CORNICE, 0.3 + z * 0.01, 'body')
-    for z in (3.0, 6.0, 9.0, 17.0, 29.0): _box(B, F, -L / 2 - 0.1, L / 2 + 0.1, 33.8, 34.2, z, z + 0.35, '#8a6942', 0.4, 'body')
-    for i in range(21):
-        u = -L / 2 + L * (i + 0.5) / 21
-        for z0, z1 in ((1.0, 10.0), (14.0, 22.0), (25.0, 33.5)):
-            _arch(B, F, u, 34.0, 90, z0, z1, 5.2, 0.5 + z0 * 0.01, 'body', c=CORNICE, out=0.4)
-            _arch(B, F, u, 34.0, 90, z0, z1 - 1.0, 3.6, 0.55 + z0 * 0.01, 'body', c=DARK, out=0.7)
+    k = 0
+    for row in range(16):   # bugnato: conci sfalsati, sporgenti, di tre toni, con fughe
+        z0 = row * 2.25; u = -L / 2 + (3.0 if row % 2 else 0.0)
+        while u < L / 2 - 1.0:
+            u1 = min(L / 2, u + 6.2); k += 1
+            _box(B, F, u + 0.3, u1 - 0.3, 33.8, 34.5 + 0.2 * (k % 2), z0 + 0.25, z0 + 2.0, ('#c9a574', '#b79263', '#d3b383')[(k * 7) % 3], 0.35 + row * 0.01, 'body')
+            u = u1
+    for i in range(19):
+        u = -L / 2 + L * (i + 0.5) / 19
+        for z0, z1 in ((0.3, 10.8), (13.2, 22.8), (24.7, 34.6)):
+            _rarch(B, F, u, 34.0, 90, z0, z1 + 0.6, 7.6, 0.55 + z0 * 0.005, 'body', c=CORNICE, out=1.0)   # ghiera di conci
+            _rarch(B, F, u, 34.0, 90, z0, z1 - 1.0, 4.6, 0.6 + z0 * 0.005, 'body', c=DARK, out=1.3)
     B.hip(F.rect(-L / 2, L / 2, 8.0, 34.0), h + 1.7, 5.0, TILE, f=0.9, g='body')
     for sg in (-1, 1):   # ali del cortile (verso Boboli) e rondo' sulla piazza
         a, b = sorted((sg * 34.0, sg * 56.0))
@@ -559,7 +591,6 @@ def pitti(ctx):
         for k in range(4):
             v = 40.0 + k * 10.0
             _arch(B, F, sg * 80.0, v, 180 if sg > 0 else 0, 1.0, 10.0, 4.5, 0.6, 'rondo', c=DARK, out=0.5)
-    _box(B, F, -78.0, 78.0, 35.0, 80.0, 0, 0.4, '#bcae95', 0.0, 'body')   # piazza Pitti
     B.clear_geoms = [F.rect(-101.0, 101.0, -46.0, 84.0)]
     return B
 
