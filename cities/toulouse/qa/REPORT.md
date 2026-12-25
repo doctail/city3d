@@ -1,22 +1,21 @@
 # QA toulouse
 
-Generato da `python -m kit.qa` il 2026-12-25 07:58. Esito complessivo: **FAIL**
+Generato da `python -m kit.qa` il 2026-12-25 08:30. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
-| a) Story e fonti | FAIL |
+| a) Story e fonti | PASS |
 | b) DATA | PASS |
 | c) Densita' storica | PASS |
 | d) Corridoi vuoti | WARN |
 | e) Costo e schedule | WARN |
+| f) Fotogrammi locali | PASS |
 
 ## a) Story e fonti
 
 - **PASS** chiavi city
 - **PASS** 28 fonti
 - **PASS** date con fonte
-- **FAIL** coordinate oltre 1,5 x radius_m (lat/lon invertiti?)
-  - history.water[1] Canal du Midi before digging 2 (43.4393,1.6126); history.water[2] Canal du Midi before digging 3 (43.4456,1.5998); history.water[3] Canal du Midi before digging 4 (43.3812,1.7320); history.water[4] Canal du Midi before digging 5 (43.3847,1.7051); history.water[5] Canal du Midi before digging 6 (43.3973,1.6825); history.water[7] Canal Latéral à la Garonne before digging 1 (43.7240,1.3793); history.water[8] Canal Latéral à la Garonne before digging 2 (43.7682,1.3566); history.water[9] Canal Latéral à la Garonne before digging 3 (43.7981,1.3298)
 
 ## b) DATA
 
@@ -76,7 +75,7 @@ Generato da `python -m kit.qa` il 2026-12-25 07:58. Esito complessivo: **FAIL**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (9 s)
+- **PASS** costo dei cambi (7 s)
   - oggetti citta' 699, cambi in tutto il video 25337, max in un fotogramma 274 (~3 s), costo dei soli cambi ~0.08 h (budget 1.0 h)
 - **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 18.1 s (354-372 s); 3 oltre 15 s: 268-285, 309-324, 354-372
@@ -89,6 +88,13 @@ Generato da `python -m kit.qa` il 2026-12-25 07:58. Esito complessivo: **FAIL**
 - **PASS** evento forte entro 45 s
   - primo a 23.9 s
 
+## f) Fotogrammi locali
+
+- **PASS** render locale: 8 fotogrammi in 1277 s
+  - cities/toulouse/qa/render.log
+- **PASS** foglio contatti
+  - cities/toulouse/qa/contact.jpg: guardalo prima del pod (strade come nastri chiari, centro pieno)
+
 ## Immagini
 
 ![corridoi_-10.png](corridoi_-10.png)
@@ -96,3 +102,4 @@ Generato da `python -m kit.qa` il 2026-12-25 07:58. Esito complessivo: **FAIL**
 ![corridoi_1800.png](corridoi_1800.png)
 ![corridoi_1900.png](corridoi_1900.png)
 ![corridoi_1950.png](corridoi_1950.png)
+![contact.jpg](contact.jpg)

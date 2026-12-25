@@ -123,7 +123,7 @@ for y, t, a, b, kind, s, tg, ch, conf in C:
 
 def lm(name, kind, at, y0, y1, s, fp='none', **p):
     return {'name': name, 'kind': kind, 'at': at, 'footprint': fp, 'params': p, 'phases': [{'y': y0, 'y1': y1}], 'label': True, 'src': [s], 'conf': 'medium'}
-BR = '#a5705f'; BR2 = '#94604f'   # mattone rosato spento (mai arancio)
+BR = '#c59080'; BR2 = '#bb8676'   # mattone rosato spento (mai arancio)
 landmarks = [
  lm('Saint-Sernin', 'cathedral', [43.60838, 1.44197], 1080, 1120, 'SER', l=115, w=64, nave_h=22, aisle_h=14, crossing='spire', tower_h=65, ang=8, c=BR),
  lm('Jacobins', 'church', [43.60375, 1.44035], 1230, 1335, 'JAC', l=80, w=22, nave_h=30, tower_h=45, ang=0, c=BR2),
@@ -181,8 +181,8 @@ hist = {
   {'name': 'Raids of 1944', 'ring': ring_fire(43.5730, 1.4830, 400), 'y': 1944.25, 'y1': 1944.4, 'destroy': False, 'flames': 30, 'smoke': 7, 'src': ['BOM'], 'conf': 'medium'},
   {'name': 'AZF', 'ring': ring_fire(43.5665, 1.4290, 200), 'y': 2001.72, 'y1': 2001.8, 'destroy': False, 'flames': 20, 'smoke': 10, 'src': ['AZF'], 'conf': 'high'}]}
 # colori naturali (mai arancio/giallo saturi): mattone rosato spento, coppi spenti
-WALL = ['#b8705c', '#c07d68', '#aa6654', '#c68a73', '#b47462', '#cf9c86', '#d9c2b2', '#bd806c', '#a96b5a', '#e0d2c6']
-ROOF = ['#a85d46', '#b56a50', '#974f3c', '#bd775c', '#9f604d', '#ab654c', '#8c5445', '#c2866c']
+WALL = ['#c9998a', '#d0a595', '#bd8d7d', '#d6ad9c', '#c39282', '#dcbbaa', '#e6d8cc', '#cb9d8c', '#b98a7b', '#eadfd4']
+ROOF = ['#c2917c', '#cc9c86', '#b48470', '#d2a591', '#bb8c78', '#c49582', '#a98174', '#d6ae9a']
 FLAT = ['#cfc8bb', '#c2bbad', '#d9d2c4', '#b7aea2', '#c4b3a6', '#a9998c']
 STYLE = {'flood_water': '#7a7058', 'flood_rough': 0.12, 'wall_old': WALL, 'wall_new': WALL, 'low': WALL, 'mid': WALL, 'wall_anc': WALL[:5],
          'roof_old': ROOF, 'roof_new': ROOF, 'old_roof': ROOF, 'roof': ROOF, 'era_split': 1945,
@@ -196,8 +196,8 @@ city = {'slug': 'toulouse', 'name': 'Toulouse', 'country': 'France', 'lat0': LAT
  'population': [[-10, 10000, 'rough estimate'], [1335, 35000, 'rough estimate'], [1695, 43000, 'historical estimate'], [1790, 64000, 'historical estimate'],
                 [1800, 50171, 'census'], [1841, 90368, 'census'], [1856, 103144, 'census'], [2023, 514819, 'census']],
  'pop_src': ['INS'], 'data_reliable_from': 1919, 'style': STYLE, 'dem_exag': 1.6,
- 'look': {'sun_el': 38, 'exposure': -2.45, 'sun_color': [1.0, 0.96, 0.92], 'sky_tint': [0.93, 0.97, 1.06], 'sky_gain': 2.4,
-          'sky_ramp': [[0.55, 0.68, 0.84], [0.07, 0.22, 0.62], [0.70, 0.80, 0.92], [0.36, 0.56, 0.86], [0.17, 0.40, 0.80]], 'field_colors': ['#77814a', '#8a8f55', '#9b955f', '#6d7a43', '#a59c6a']},
+ 'look': {'sun_el': 38, 'exposure': -2.55, 'sun_color': [1.0, 0.96, 0.92], 'sky_tint': [0.93, 0.97, 1.06], 'sky_gain': 2.4,
+          'sky_ramp': [[0.55, 0.68, 0.84], [0.07, 0.22, 0.62], [0.70, 0.80, 0.92], [0.36, 0.56, 0.86], [0.17, 0.40, 0.80]], 'field_colors': ['#6f7a58', '#7d8463', '#888a6c', '#657052', '#908d74']},
  'city_overrides': {'haze_k': 42000, 'haze_start': 3500, 'tree_scale': [2.4, 4.2]},
  'eras': [[-10, 'Roman Tolosa', '#a50f15'], [418, 'Visigoths', '#7a5a9a'], [507, 'Franks and Counts', '#b5654a'], [1271, 'Kingdom of France', '#2f55a0'], [1792, 'Republic', '#c98a4a']],
  'polities': [{'y': y, 'name': n, 'flag_colors': f, 'src': ['LAR'], 'conf': 'medium'} for y, n, f in [
