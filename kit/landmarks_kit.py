@@ -1037,6 +1037,7 @@ def toulouse_capitole(ctx):
         u = -L / 2 + L * (j + 0.5) / 25
         if abs(u) < 19 or abs(abs(u) - (L / 2 - 9)) < 9: continue
         bay(u, fv, 7.0, 11.0); bay(u, fv, 13.0, 15.8); bay(u, fv - 0.4, 0.6, 3.8)
+    B.prism(F.rect(-L / 2, L / 2, fv - 85.0, fv - 3.4), 0, 0.5, '#cfc3b5', A_STONE, 0.05, 'found', simp=0)   # Place du Capitole: pavimento
     for uc, half, ncol in ((0.0, 17.0, 8), (-(L / 2 - 9), 8.0, 4), (L / 2 - 9, 8.0, 4)):
         B.prism(F.rect(uc - half, uc + half, fv - 1.6, fv), 0, h, c, A_STONE, 0.55, 'portal', simp=0)
         B.prism(F.rect(uc - half - 0.3, uc + half + 0.3, fv - 3.2, fv), 0, 6.0, st, A_STONE, 0.56, 'portal', simp=0)
