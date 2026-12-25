@@ -1,7 +1,7 @@
 #!/bin/bash
 # Bordeaux LONG: tutti i 15.840 fotogrammi (660 s, niente SPARSE), 1080p, 8 campioni. Il GO lo da' la chat.
 # Si ferma con "STOP:" o "ERRORE:" (exit diverso da 0) se GPU, commit, file o lancio non vanno.
-PIN=e1c9922
+PIN=0785254
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
