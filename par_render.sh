@@ -11,7 +11,7 @@ cd "$(dirname "$0")"
 CITY=${CITY:?serve CITY=<slug>}; PAR=${PAR:-3}
 T0=$(date +%s); step(){ echo; echo "=== $1  ($(( $(date +%s) - T0 ))s) ==="; }
 if [ -z "${PAR_SKIP_PREP:-}" ]; then
-  MODE=par; source <(sed '/^cover(){/,$d' run.sh)   # PY, D, SCHED, CARGS, NF, NT, SCHED_N, PAT, DEV (stessa preparazione di run.sh)
+  MODE=par; source <(sed '/^cover(){/,$d' run.sh; echo :)   # PY, D, SCHED, CARGS, NF, NT, SCHED_N, PAT, DEV (stessa preparazione di run.sh)
   cd /workspace/city3d
 else
   PY=${PY:-python3}; D=data_$CITY; SCHED=schedule_$CITY.json; CARGS="--city city_$CITY.json"; DEV=${DEV:-CPU}
