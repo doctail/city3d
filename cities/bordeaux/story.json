@@ -1,0 +1,3700 @@
+{
+ "version": 1,
+ "city": {
+  "slug": "bordeaux",
+  "name": "Bordeaux",
+  "country": "France",
+  "lat0": 44.8378,
+  "lon0": -0.5792,
+  "radius_m": 9000,
+  "start_year": 20,
+  "end_year": 2026,
+  "title": "Bordeaux: The Port of the Moon That Wine Built | 2,000 Years in a 3D Timelapse",
+  "data_source": "custom",
+  "data_dir": "data_bordeaux",
+  "style_preset": "mediterranean",
+  "population": [
+   [
+    20,
+    5000,
+    "rough estimate"
+   ],
+   [
+    200,
+    20000,
+    "rough estimate"
+   ],
+   [
+    400,
+    10000,
+    "rough estimate"
+   ],
+   [
+    900,
+    7000,
+    "rough estimate"
+   ],
+   [
+    1310,
+    30000,
+    "rough estimate"
+   ],
+   [
+    1500,
+    40000,
+    "rough estimate"
+   ],
+   [
+    1550,
+    50000,
+    "historical estimate"
+   ],
+   [
+    1700,
+    45000,
+    "rough estimate"
+   ],
+   [
+    1780,
+    115000,
+    "historical estimate"
+   ],
+   [
+    1793,
+    107198,
+    "census"
+   ],
+   [
+    1800,
+    93570,
+    "census"
+   ],
+   [
+    1861,
+    168422,
+    "census"
+   ],
+   [
+    1901,
+    268186,
+    "census"
+   ],
+   [
+    1954,
+    284494,
+    "census"
+   ],
+   [
+    1975,
+    223131,
+    "census"
+   ],
+   [
+    2023,
+    267991,
+    "census"
+   ]
+  ],
+  "pop_src": [
+   "histfr",
+   "bdxen",
+   "chartrons"
+  ],
+  "eras": [
+   [
+    20,
+    "Roman Burdigala",
+    "#c9a24a"
+   ],
+   [
+    413,
+    "Kingdoms and raiders",
+    "#9c7a52"
+   ],
+   [
+    1154,
+    "English Bordeaux",
+    "#a0483a"
+   ],
+   [
+    1453,
+    "French port",
+    "#5b6f9e"
+   ],
+   [
+    1700,
+    "Golden age",
+    "#b58a4a"
+   ],
+   [
+    1808,
+    "River city",
+    "#8a9a86"
+   ],
+   [
+    1914,
+    "Modern Bordeaux",
+    "#c9c1b0"
+   ]
+  ],
+  "data_reliable_from": 1850,
+  "_start_year_reason": "AD 20: Roman-age town established on the Deveze (founded 1st c. BC, Burdigala source); the early zone holds well over 100 present-day buildings. Zone dates are a reconstruction.",
+  "polities": [
+   {
+    "y": 20,
+    "name": "Roman Empire · Gallia Aquitania",
+    "flag_colors": [
+     "#8e1b1b",
+     "#d4af37"
+    ],
+    "src": [
+     "burd"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 260,
+    "name": "Gallic Empire",
+    "flag_colors": [
+     "#6b2d8b",
+     "#d4af37"
+    ],
+    "src": [
+     "tetricus"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 274,
+    "name": "Roman Empire",
+    "flag_colors": [
+     "#8e1b1b",
+     "#d4af37"
+    ],
+    "src": [
+     "tetricus"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 413,
+    "name": "Visigothic Kingdom",
+    "flag_colors": [
+     "#7a4a1e",
+     "#e0b64a"
+    ],
+    "src": [
+     "histfr"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 507,
+    "name": "Frankish Kingdom · Merovingians",
+    "flag_colors": [
+     "#1f4e9e",
+     "#e0e0e0"
+    ],
+    "src": [
+     "histfr"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 670,
+    "name": "Duchy of Aquitaine",
+    "flag_colors": [
+     "#a32020",
+     "#e0b64a"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 768,
+    "name": "Frankish Kingdom · Carolingians",
+    "flag_colors": [
+     "#1f4e9e",
+     "#d4af37"
+    ],
+    "src": [
+     "histfr"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 877,
+    "name": "Duchy of Gascony",
+    "flag_colors": [
+     "#a32020",
+     "#ffffff"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1040,
+    "name": "Duchy of Aquitaine",
+    "flag_colors": [
+     "#a32020",
+     "#e0b64a"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1137,
+    "name": "Aquitaine · union with the French crown",
+    "flag_colors": [
+     "#1f3f9e",
+     "#d4af37"
+    ],
+    "src": [
+     "cath"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1154,
+    "name": "English Crown · Duchy of Aquitaine",
+    "flag_colors": [
+     "#b31b1b",
+     "#f2c94c"
+    ],
+    "src": [
+     "histfr"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1362,
+    "name": "Principality of Aquitaine · Black Prince",
+    "flag_colors": [
+     "#111111",
+     "#e0b64a"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1372,
+    "name": "English Crown · Duchy of Aquitaine",
+    "flag_colors": [
+     "#b31b1b",
+     "#f2c94c"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1453,
+    "name": "Kingdom of France",
+    "flag_colors": [
+     "#1f3f9e",
+     "#d4af37"
+    ],
+    "src": [
+     "histfr"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1792.72,
+    "name": "French First Republic",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1804.38,
+    "name": "First French Empire",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "pont"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1814.2,
+    "name": "Kingdom of France · Restoration",
+    "flag_colors": [
+     "#ffffff",
+     "#d4af37"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1815.22,
+    "name": "Napoleon's Hundred Days",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "pont"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1815.5,
+    "name": "Kingdom of France · Restoration",
+    "flag_colors": [
+     "#ffffff",
+     "#d4af37"
+    ],
+    "src": [
+     "pont"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1830.58,
+    "name": "July Monarchy",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "quinc"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1848.15,
+    "name": "French Second Republic",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "quinc"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1852.92,
+    "name": "Second French Empire",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "gare"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1870.68,
+    "name": "French Third Republic",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "assembly"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1940.48,
+    "name": "German occupation · Vichy France",
+    "flag_colors": [
+     "#4a4a4a",
+     "#9a9a9a"
+    ],
+    "src": [
+     "mendes"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1944.65,
+    "name": "French Provisional Government",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1946.8,
+    "name": "French Fourth Republic",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "low"
+   },
+   {
+    "y": 1958.76,
+    "name": "French Fifth Republic",
+    "flag_colors": [
+     "#002395",
+     "#ffffff",
+     "#ed2939"
+    ],
+    "src": [
+     "bdxen"
+    ],
+    "conf": "low"
+   }
+  ],
+  "style": {
+   "wall_old": [
+    "#d8cdb4",
+    "#cfc3a8",
+    "#e0d7c2",
+    "#c8bda4",
+    "#ddd2b8",
+    "#d2c8b2"
+   ],
+   "wall_new": [
+    "#dbd2bd",
+    "#d3cab6",
+    "#e3dccb",
+    "#cbc3b0",
+    "#d9ceb4",
+    "#e6e1d3"
+   ],
+   "wall_anc": [
+    "#d6c7a8",
+    "#cdbd9e",
+    "#dccfb2",
+    "#c6b696",
+    "#d1c2a2"
+   ],
+   "roof_old": [
+    "#9f6a55",
+    "#94604d",
+    "#a87560",
+    "#8a5c4c",
+    "#9b6e5b"
+   ],
+   "roof_new": [
+    "#9f7260",
+    "#8f6a5b",
+    "#a57b66",
+    "#8f8c88",
+    "#9b948a"
+   ]
+  }
+ },
+ "sources": {
+  "histfr": {
+   "url": "https://fr.wikipedia.org/wiki/Histoire_de_Bordeaux",
+   "title": "Wikipedia FR, Histoire de Bordeaux",
+   "quote": "Capital of Aquitania late 1st c.; castrum c. 290, area 150 to 32 ha; 413 Visigoths; 507 Franks; 732, 735; 847 Norman siege; 1154-1453 English; early 14th c. over 10,000 people; 1390 Saint-Andre hospital; early 16th c. nearly 50,000; 1453; 1548; 1581 Montaigne mayor; 1653"
+  },
+  "burd": {
+   "url": "https://fr.wikipedia.org/wiki/Burdigala",
+   "title": "Wikipedia FR, Burdigala",
+   "quote": "Founded 1st c. BC; 286 wall 740 x 480 m, 10 m high; amphitheatre; Piliers de Tutelle; Deveze inner harbour"
+  },
+  "barraud": {
+   "url": "https://dl.uc.pt/bitstream/10316.2/37862/1/burdigala_et_l_organisation_de_la_province_romaine_d_aquitaine.pdf",
+   "title": "Barraud & Caillabet-Duloum, Burdigala and the province of Aquitaine (search summary)",
+   "quote": "Early core 5-6 ha on the Puy-Paulin terrace; maximum 150-170 ha at the end of the 2nd century"
+  },
+  "bdxen": {
+   "url": "https://en.wikipedia.org/wiki/Bordeaux",
+   "title": "Wikipedia EN, Bordeaux",
+   "quote": "c. 300 BC Bituriges Vivisci; vines; 845 Vikings; 1227 cathedral; 1362-1372 Black Prince state; 1462 parliament; 1653; 1793 Commune-Franklin; 1870; WWI government; 1940 Sousa Mendes; 1954 population 284,494; 1947-1995 Chaban-Delmas; 2007 UNESCO; 2016 Cite du Vin"
+  },
+  "wine": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Bordeaux_wine",
+   "title": "Wikipedia EN, History of Bordeaux wine",
+   "quote": "Pliny 71 AD; 1205 King John wine orders; 1224; 1308 Libourne 11,000 tons to London; 1855 classification; 1875-1892 phylloxera"
+  },
+  "gallien": {
+   "url": "https://fr.wikipedia.org/wiki/Palais_Gallien",
+   "title": "Wikipedia FR, Palais Gallien",
+   "quote": "Amphitheatre early 2nd century; quarried since the Middle Ages; parts demolished 1793; Galiene legend"
+  },
+  "tutelle": {
+   "url": "https://fr.wikipedia.org/wiki/Piliers_de_Tutelle",
+   "title": "Wikipedia FR, Piliers de Tutelle",
+   "quote": "Late 2nd / early 3rd c., about 26 m tall; razed February 1677 for the glacis of Chateau Trompette"
+  },
+  "tetricus": {
+   "url": "https://en.wikipedia.org/wiki/Tetricus_I",
+   "title": "Wikipedia EN, Tetricus I (search summary)",
+   "quote": "Proclaimed Gallic emperor at Burdigala in spring 271, in his absence"
+  },
+  "ausone": {
+   "url": "https://fr.wikipedia.org/wiki/Ausone",
+   "title": "Wikipedia FR, Ausone",
+   "quote": "Born c. 309/310 in Burdigala or Bazas; praised Bordeaux professors; tutor of Gratian; consul 379"
+  },
+  "seurin": {
+   "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Seurin_de_Bordeaux",
+   "title": "Wikipedia FR, Basilique Saint-Seurin",
+   "quote": "Mid-5th c. oratory; necropolis; legend of Roland horn on the altar"
+  },
+  "timeline": {
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Bordeaux",
+   "title": "Wikipedia EN, Timeline of Bordeaux",
+   "quote": "1096 cathedral consecrated; 1494 Porte Cailhau; 1780 theatre; 1822 Pont de pierre; 1860 Passerelle; 1938 stadium; 1965 Pont Saint-Jean; 1967 Pont d Aquitaine; 2013 Chaban bridge"
+  },
+  "cath": {
+   "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Andr%C3%A9_de_Bordeaux",
+   "title": "Wikipedia FR, Cathedrale Saint-Andre",
+   "quote": "Consecrated 1 May 1096; Eleanor married Louis VII there 27 July 1137; spires 15th century; Pey-Berland tower 15th century"
+  },
+  "pey": {
+   "url": "https://en.wikipedia.org/wiki/Tour_Pey-Berland",
+   "title": "Wikipedia EN, Tour Pey-Berland (search summary)",
+   "quote": "Built about 1440-1500, detached bell tower"
+  },
+  "michel": {
+   "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Michel_de_Bordeaux",
+   "title": "Wikipedia FR, Basilique Saint-Michel",
+   "quote": "Church from c. 1330; tower 1472-1492; spire fell 1768; rebuilt 1861-1869, 114 m; mummies in the crypt 1791-1979"
+  },
+  "cailhau": {
+   "url": "https://en.wikipedia.org/wiki/Porte_Cailhau",
+   "title": "Wikipedia EN, Porte Cailhau",
+   "quote": "Built 1493-1496, partly for the victory of Fornovo; 35 m"
+  },
+  "cloche": {
+   "url": "https://fr.wikipedia.org/wiki/Grosse_cloche_de_Bordeaux",
+   "title": "Wikipedia FR, Grosse cloche",
+   "quote": "15th century gate on the 13th c. Porte Saint-Eloi; bell removed after 1548, returned 1561; rung for the grape harvest; bell cast 1775"
+  },
+  "walls": {
+   "url": "https://marianist.org/PDFs/resources/Footsteps%20of%20WJChaminade.pdf",
+   "title": "Pages on the medieval walls, incl. a Marianist guide and the Revue archeologique de Bordeaux (search summary)",
+   "quote": "Second wall c. 1227 around Saint-Eloi; third wall begun 1302, completed 1327"
+  },
+  "trompette": {
+   "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Trompette_(Bordeaux)",
+   "title": "Wikipedia FR, Chateau Trompette",
+   "quote": "Built 1453-1455; rebuilt as a bastioned citadel from 1664, eleven years; demolished from 1816"
+  },
+  "ha": {
+   "url": "https://fr.wikipedia.org/wiki/Fort_du_H%C3%A2",
+   "title": "Wikipedia FR, Fort du Ha",
+   "quote": "Ordered after 1453, first stone 1456; demolished from 1835; two towers remain"
+  },
+  "pitauds": {
+   "url": "https://en.wikipedia.org/wiki/Revolt_of_the_Pitauds",
+   "title": "Wikipedia EN, Revolt of the Pitauds (search summary)",
+   "quote": "1548 salt tax revolt; 21 August; city lost privileges, 140 death sentences"
+  },
+  "plague": {
+   "url": "https://www.saprat.fr/wp-content/uploads/2025/06/camenae-33-n-3-giacomotto-violaine-2.pdf",
+   "title": "Studies on Montaigne and the 1585 plague (search summary)",
+   "quote": "Plague from June 1585, about 14,000 dead; Montaigne, mayor, was out of town"
+  },
+  "marais": {
+   "url": "https://books.openedition.org/pur/111480",
+   "title": "Marsh drainage under Bradley and Gaussen (search summary)",
+   "quote": "Channels dug from 1611; 1619 agreement says the marsh was nearly dry; Chartreux marsh only imperfectly drained"
+  },
+  "traite": {
+   "url": "https://fr.wikipedia.org/wiki/Traite_n%C3%A9gri%C3%A8re_%C3%A0_Bordeaux",
+   "title": "Wikipedia FR, Traite negriere a Bordeaux",
+   "quote": "First voyage 1672; 508 voyages 1672-1837; about 130,000-150,000 people; third French port"
+  },
+  "chartrons": {
+   "url": "https://history.barnard.edu/sites/default/files/inline-files/thesis_complete.pdf",
+   "title": "Barnard thesis on the Chartrons merchants (search summary)",
+   "quote": "Marshy quarter settled from the 14th c.; Chartrons merchants led overseas trade; population about 115,000 in 1780"
+  },
+  "montesquieu": {
+   "url": "https://dictionnaire-montesquieu.ens-lyon.fr/fr/article/1376476345/en/",
+   "title": "Dictionnaire Montesquieu, Bordeaux and Guyenne (search summary)",
+   "quote": "Montesquieu, president in the Bordeaux parlement and wine estate owner at La Brede"
+  },
+  "bourse": {
+   "url": "https://fr.wikipedia.org/wiki/Place_de_la_Bourse_(Bordeaux)",
+   "title": "Wikipedia FR, Place de la Bourse",
+   "quote": "Built 1730-1755; Gabriel; statue 1743, melted 1792; water mirror 2006, 3,450 m2"
+  },
+  "tourny": {
+   "url": "https://www.bordeaux-metropole.fr/sites/MET-BXMETRO-DRUPAL/files/bm_actes/organismes/bordeaux-metropole/conseils/2024-09-26/Tourny_Bilan.pdf",
+   "title": "Tourny, intendant of Guyenne (search summary)",
+   "quote": "Intendant 1743-1757; allees laid out c. 1745-1747; Palais Rohan begun 1771"
+  },
+  "theatre": {
+   "url": "https://fr.wikipedia.org/wiki/Grand_Th%C3%A9%C3%A2tre_de_Bordeaux",
+   "title": "Wikipedia FR, Grand-Theatre",
+   "quote": "Old theatre burned 28-29 December 1755; built 1773-1780; opened 7 April 1780"
+  },
+  "pont": {
+   "url": "https://fr.wikipedia.org/wiki/Pont_de_pierre_(Bordeaux)",
+   "title": "Wikipedia FR, Pont de pierre",
+   "quote": "1810-1822, opened 1 May 1822; 487 m, 17 arches; Napoleon decree 1808; 19 arches first planned; Richelieu quip is about another first stone"
+  },
+  "goya": {
+   "url": "https://en.wikipedia.org/wiki/Goya",
+   "title": "Wikipedia EN, Goya (search summary)",
+   "quote": "Moved to Bordeaux in 1824, died there 16 April 1828"
+  },
+  "quinc": {
+   "url": "https://fr.wikipedia.org/wiki/Place_des_Quinconces",
+   "title": "Wikipedia FR, Place des Quinconces",
+   "quote": "Laid out 1810-1828; Girondins column 1894-1902; fair since 1854"
+  },
+  "echoppe": {
+   "url": "https://french-property.com/regions/aquitaine/bordeaux_echoppes_architecture",
+   "title": "Bordeaux echoppes (search summary)",
+   "quote": "About 25,000 single-storey stone houses, mostly 1850-1914"
+  },
+  "gare": {
+   "url": "https://fr.wikipedia.org/wiki/Gare_de_Bordeaux-Saint-Jean",
+   "title": "Wikipedia FR, Gare Saint-Jean",
+   "quote": "1855 first station; 1860 passerelle; 1889-1898 current station"
+  },
+  "assembly": {
+   "url": "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/paris-capitale-france-histoire/",
+   "title": "Assembly of 1871 in Bordeaux (search summary)",
+   "quote": "National Assembly sat at the Grand Theatre 12 February - 11 March 1871"
+  },
+  "canele": {
+   "url": "https://fr.wikipedia.org/wiki/Canel%C3%A9",
+   "title": "Wikipedia FR, Cannele",
+   "quote": "No certain origin; nuns legend weak; egg yolks left over from wine fining; first known mention 1937"
+  },
+  "worldcup": {
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bordeaux_(1938_FIFA_World_Cup)",
+   "title": "Wikipedia EN, Battle of Bordeaux (search summary)",
+   "quote": "12 June 1938, Brazil-Czechoslovakia 1-1 at Parc Lescure, three players sent off"
+  },
+  "mendes": {
+   "url": "https://www.yadvashem.org/yv/en/exhibitions/righteous/mendes.asp",
+   "title": "Yad Vashem, Aristides de Sousa Mendes (search summary)",
+   "quote": "June 1940, visas issued in Bordeaux against orders; Righteous Among the Nations 1966"
+  },
+  "base": {
+   "url": "https://fr.wikipedia.org/wiki/Base_sous-marine_de_Bordeaux",
+   "title": "Wikipedia FR, Base sous-marine",
+   "quote": "Built September 1941 to 1943; 245 x 162 m; forced labour; Bassins des Lumieres 2020"
+  },
+  "girondins": {
+   "url": "https://fr.wikipedia.org/wiki/Football_Club_des_Girondins_de_Bordeaux",
+   "title": "Wikipedia FR, FC Girondins de Bordeaux",
+   "quote": "Founded 1936; champions 1950, 1984, 1985, 1987, 1999, 2009; record crowd 1985 v Juventus"
+  },
+  "meriadeck": {
+   "url": "https://www.docomomo.fr/sites/default/files/2018-10/jardins-gambetta-meriadeck.pdf",
+   "title": "Docomomo, Meriadeck (search summary)",
+   "quote": "Popular quarter cleared from the 1950s; rebuilt on slabs 1970-1977"
+  },
+  "tram": {
+   "url": "https://en.wikipedia.org/wiki/Bordeaux_tramway",
+   "title": "Wikipedia EN, Bordeaux tramway (search summary)",
+   "quote": "Opened 21 December 2003; ground-level power in the centre"
+  },
+  "chaban": {
+   "url": "https://fr.wikipedia.org/wiki/Pont_Jacques-Chaban-Delmas",
+   "title": "Wikipedia FR, Pont Chaban-Delmas",
+   "quote": "Inaugurated 16 March 2013; 575 m; lift span 117 m, pylons 77 m"
+  },
+  "rugby": {
+   "url": "https://skysports.com/rugby-union/news/12332/13547285/champions-cup-final-bordeaux-begles-41-19-leinster-as-french-side-dominate-to-retain-title",
+   "title": "Champions Cup finals 2025 and 2026 (search summary)",
+   "quote": "2025: Bordeaux-Begles 28-20 Northampton; 2026: 41-19 Leinster"
+  },
+  "chocolatine": {
+   "url": "https://www.thelocal.fr/20170119/pastry-wars-is-it-a-pain-au-chocolat-or-a-chocolatine",
+   "title": "The Local, pain au chocolat or chocolatine (search summary)",
+   "quote": "South-west France says chocolatine"
+  },
+  "armes": {
+   "url": "https://fr.wikipedia.org/wiki/Armoiries_de_Bordeaux",
+   "title": "Wikipedia FR, Armoiries de Bordeaux",
+   "quote": "Crescent for the Port of the Moon; motto Lilia sola regunt lunam undas castra leonem"
+  },
+  "bassins": {
+   "url": "https://www.bordeaux.fr/les-bassins-a-flot-entre-modernite-et-heritage-portuaire",
+   "title": "Ville de Bordeaux, Bassins a flot (search summary)",
+   "quote": "First dock opened 1879, second dug 1905-1912"
+  },
+  "crues": {
+   "url": "https://www.reperesdecrues.developpement-durable.gouv.fr/export/1224811/site",
+   "title": "Flood marks and Garonne floods (search summary)",
+   "quote": "Floods of June 1875 and 27 December 1999 (storm Martin)"
+  },
+  "alsace": {
+   "url": "https://pop.culture.gouv.fr/notice/joconde/00640077719",
+   "title": "Ministry of Culture notice on the cutting of cours d Alsace-Lorraine (search summary)",
+   "quote": "Works documented in 1867; period 1865-1870 not confirmed on a page"
+  },
+  "ambush": {
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Burdigala",
+   "title": "Wikipedia EN, Battle of Burdigala",
+   "quote": "107 BC, Roman defeat near Burdigala"
+  }
+ },
+ "history": {
+  "zones": [
+   {
+    "name": "Early Burdigala",
+    "ring": [
+     [
+      44.8426,
+      -0.5775
+     ],
+     [
+      44.8426,
+      -0.5712
+     ],
+     [
+      44.841,
+      -0.5692
+     ],
+     [
+      44.8366,
+      -0.5692
+     ],
+     [
+      44.8366,
+      -0.5775
+     ]
+    ],
+    "born": [
+     1,
+     20
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      20,
+      3,
+      6
+     ],
+     [
+      200,
+      4,
+      8
+     ],
+     [
+      1300,
+      5,
+      10
+     ]
+    ],
+    "src": [
+     "burd",
+     "barraud"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   },
+   {
+    "name": "Roman expansion",
+    "ring": [
+     [
+      44.8468,
+      -0.584
+     ],
+     [
+      44.8466,
+      -0.5738
+     ],
+     [
+      44.8426,
+      -0.5712
+     ],
+     [
+      44.841,
+      -0.5692
+     ],
+     [
+      44.8332,
+      -0.5684
+     ],
+     [
+      44.8328,
+      -0.579
+     ],
+     [
+      44.837,
+      -0.5848
+     ]
+    ],
+    "born": [
+     40,
+     200
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      100,
+      3,
+      7
+     ],
+     [
+      1300,
+      5,
+      10
+     ]
+    ],
+    "src": [
+     "barraud",
+     "histfr"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   },
+   {
+    "name": "Saint-Seurin suburb",
+    "ring": [
+     [
+      44.8445,
+      -0.5872
+     ],
+     [
+      44.8445,
+      -0.5838
+     ],
+     [
+      44.8412,
+      -0.5838
+     ],
+     [
+      44.8412,
+      -0.5872
+     ]
+    ],
+    "born": [
+     420,
+     600
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      500,
+      3,
+      6
+     ],
+     [
+      1300,
+      5,
+      9
+     ]
+    ],
+    "src": [
+     "seurin"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   },
+   {
+    "name": "Saint-Eloi quarter",
+    "ring": [
+     [
+      44.8368,
+      -0.5765
+     ],
+     [
+      44.8368,
+      -0.569
+     ],
+     [
+      44.8345,
+      -0.569
+     ],
+     [
+      44.8345,
+      -0.5765
+     ]
+    ],
+    "born": [
+     1050,
+     1227
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      1100,
+      5,
+      9
+     ]
+    ],
+    "src": [
+     "walls"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   },
+   {
+    "name": "Saint-Michel and Sainte-Croix",
+    "ring": [
+     [
+      44.8348,
+      -0.5698
+     ],
+     [
+      44.8348,
+      -0.5598
+     ],
+     [
+      44.8292,
+      -0.5598
+     ],
+     [
+      44.8292,
+      -0.5698
+     ]
+    ],
+    "born": [
+     1150,
+     1327
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      1200,
+      5,
+      10
+     ],
+     [
+      1500,
+      6,
+      12
+     ]
+    ],
+    "src": [
+     "walls",
+     "michel"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   },
+   {
+    "name": "Chartrons",
+    "ring": [
+     [
+      44.858,
+      -0.5755
+     ],
+     [
+      44.858,
+      -0.5668
+     ],
+     [
+      44.8462,
+      -0.5668
+     ],
+     [
+      44.8462,
+      -0.5755
+     ]
+    ],
+    "born": [
+     1400,
+     1750
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      1500,
+      5,
+      9
+     ],
+     [
+      1700,
+      7,
+      13
+     ]
+    ],
+    "src": [
+     "chartrons"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   },
+   {
+    "name": "Tourny's new quarters",
+    "ring": [
+     [
+      44.8495,
+      -0.5848
+     ],
+     [
+      44.8495,
+      -0.5756
+     ],
+     [
+      44.8432,
+      -0.5756
+     ],
+     [
+      44.8432,
+      -0.5848
+     ]
+    ],
+    "born": [
+     1745,
+     1800
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      1750,
+      7,
+      12
+     ]
+    ],
+    "src": [
+     "tourny"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   },
+   {
+    "name": "Meriadeck (old quarter)",
+    "ring": [
+     [
+      44.8412,
+      -0.5915
+     ],
+     [
+      44.8412,
+      -0.5832
+     ],
+     [
+      44.8352,
+      -0.5832
+     ],
+     [
+      44.8352,
+      -0.5915
+     ]
+    ],
+    "born": [
+     1800,
+     1880
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      1850,
+      5,
+      9
+     ]
+    ],
+    "src": [
+     "meriadeck"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   },
+   {
+    "name": "La Bastide",
+    "ring": [
+     [
+      44.8455,
+      -0.56
+     ],
+     [
+      44.8455,
+      -0.55
+     ],
+     [
+      44.837,
+      -0.55
+     ],
+     [
+      44.837,
+      -0.56
+     ]
+    ],
+    "born": [
+     1830,
+     1900
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      1850,
+      5,
+      9
+     ]
+    ],
+    "src": [
+     "pont"
+    ],
+    "conf": "low",
+    "note": "Ring hand drawn and birth years are a reconstruction [approximate]."
+   }
+  ],
+  "walls": [
+   {
+    "name": "Roman wall (castrum)",
+    "ring": [
+     [
+      44.842,
+      -0.5795
+     ],
+     [
+      44.842,
+      -0.5702
+     ],
+     [
+      44.837,
+      -0.5702
+     ],
+     [
+      44.837,
+      -0.5795
+     ]
+    ],
+    "built": [
+     280,
+     290
+    ],
+    "demolished": 1300,
+    "height": 10,
+    "width": 5,
+    "towers_every_m": 55,
+    "src": [
+     "burd",
+     "histfr"
+    ],
+    "conf": "medium",
+    "note": "740 x 480 m from source; position approximate; absorbed by later walls, disappearance year is a choice."
+   },
+   {
+    "name": "Second wall (1227)",
+    "line": [
+     [
+      44.837,
+      -0.5795
+     ],
+     [
+      44.8353,
+      -0.5765
+     ],
+     [
+      44.8353,
+      -0.5716
+     ],
+     [
+      44.8359,
+      -0.569
+     ],
+     [
+      44.8388,
+      -0.5686
+     ],
+     [
+      44.842,
+      -0.57
+     ]
+    ],
+    "built": [
+     1200,
+     1227
+    ],
+    "demolished": 1750,
+    "height": 9,
+    "width": 3,
+    "towers_every_m": 60,
+    "src": [
+     "walls"
+    ],
+    "conf": "low",
+    "note": "Route approximate [not verified]."
+   },
+   {
+    "name": "Third wall (1302-1327)",
+    "line": [
+     [
+      44.83,
+      -0.5598
+     ],
+     [
+      44.8345,
+      -0.566
+     ],
+     [
+      44.8387,
+      -0.5684
+     ],
+     [
+      44.842,
+      -0.569
+     ],
+     [
+      44.8434,
+      -0.575
+     ],
+     [
+      44.844,
+      -0.5806
+     ],
+     [
+      44.8375,
+      -0.5816
+     ],
+     [
+      44.8345,
+      -0.579
+     ],
+     [
+      44.8308,
+      -0.5727
+     ],
+     [
+      44.8294,
+      -0.5628
+     ],
+     [
+      44.83,
+      -0.5598
+     ]
+    ],
+    "built": [
+     1302,
+     1327
+    ],
+    "demolished": 1750,
+    "height": 10,
+    "width": 3,
+    "towers_every_m": 60,
+    "keep": [
+     [
+      44.8309,
+      -0.5727,
+      25
+     ]
+    ],
+    "src": [
+     "walls",
+     "tourny"
+    ],
+    "conf": "low",
+    "note": "Route approximate; demolished piecemeal in the 18th century, single year is a choice."
+   }
+  ],
+  "gutting": [
+   {
+    "name": "Cours d'Alsace-Lorraine",
+    "ring": [
+     [
+      44.83775,
+      -0.5755
+     ],
+     [
+      44.83775,
+      -0.5695
+     ],
+     [
+      44.83715,
+      -0.5695
+     ],
+     [
+      44.83715,
+      -0.5755
+     ]
+    ],
+    "from": 20,
+    "until": 1870,
+    "src": [
+     "alsace"
+    ],
+    "conf": "low",
+    "note": "Opened 1865-1870 (search result only, not read on a page). Position approximate."
+   }
+  ],
+  "lost": [
+   {
+    "name": "Piliers de Tutelle",
+    "ring": [
+     [
+      44.84292,
+      -0.5746
+     ],
+     [
+      44.84292,
+      -0.5742
+     ],
+     [
+      44.84266,
+      -0.5742
+     ],
+     [
+      44.84266,
+      -0.5746
+     ]
+    ],
+    "from": 200,
+    "to": 1677,
+    "h": 24,
+    "src": [
+     "tutelle"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "fires": [
+   {
+    "name": "Raids of 276",
+    "ring": [
+     [
+      44.842,
+      -0.577
+     ],
+     [
+      44.842,
+      -0.571
+     ],
+     [
+      44.837,
+      -0.571
+     ],
+     [
+      44.837,
+      -0.577
+     ]
+    ],
+    "y": 276.0,
+    "y1": 276.1,
+    "destroy": false,
+    "flames": 30,
+    "smoke": 6,
+    "src": [
+     "burd",
+     "gallien"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Viking raid",
+    "ring": [
+     [
+      44.8415,
+      -0.573
+     ],
+     [
+      44.8415,
+      -0.5695
+     ],
+     [
+      44.8375,
+      -0.5695
+     ],
+     [
+      44.8375,
+      -0.573
+     ]
+    ],
+    "y": 848.0,
+    "y1": 848.1,
+    "destroy": false,
+    "flames": 25,
+    "smoke": 5,
+    "src": [
+     "histfr",
+     "bdxen"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Theatre fire of 1755",
+    "ring": [
+     [
+      44.8379,
+      -0.5802
+     ],
+     [
+      44.8379,
+      -0.5793
+     ],
+     [
+      44.8373,
+      -0.5793
+     ],
+     [
+      44.8373,
+      -0.5802
+     ]
+    ],
+    "y": 1755.99,
+    "y1": 1756.05,
+    "destroy": false,
+    "flames": 20,
+    "smoke": 5,
+    "src": [
+     "theatre"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "floods": [
+   {
+    "name": "Flood of 1875",
+    "ring": [
+     [
+      44.86,
+      -0.574
+     ],
+     [
+      44.86,
+      -0.5665
+     ],
+     [
+      44.829,
+      -0.5665
+     ],
+     [
+      44.829,
+      -0.574
+     ]
+    ],
+    "y": 1875.45,
+    "y1": 1875.5,
+    "depth": 0.5,
+    "src": [
+     "crues"
+    ],
+    "conf": "low",
+    "note": "Depth is a visual choice."
+   },
+   {
+    "name": "Storm Martin 1999",
+    "ring": [
+     [
+      44.86,
+      -0.574
+     ],
+     [
+      44.86,
+      -0.5665
+     ],
+     [
+      44.829,
+      -0.5665
+     ],
+     [
+      44.829,
+      -0.574
+     ]
+    ],
+    "y": 1999.99,
+    "y1": 2000.03,
+    "depth": 0.5,
+    "src": [
+     "crues"
+    ],
+    "conf": "low",
+    "note": "Depth is a visual choice."
+   }
+  ],
+  "water": [
+   {
+    "name": "Bassins a flot (before digging)",
+    "ring": [
+     [
+      44.8668,
+      -0.56
+     ],
+     [
+      44.8668,
+      -0.5515
+     ],
+     [
+      44.8632,
+      -0.5515
+     ],
+     [
+      44.8632,
+      -0.56
+     ]
+    ],
+    "from": -9999,
+    "to": 1879,
+    "c": "field",
+    "src": [
+     "bassins"
+    ],
+    "conf": "low",
+    "note": "Ring approximate: check against the OSM basins."
+   }
+  ],
+  "bridges": [
+   {
+    "name": "Pont de Pierre",
+    "line": [
+     [
+      44.8385,
+      -0.5668
+     ],
+     [
+      44.84,
+      -0.5608
+     ]
+    ],
+    "w": 19,
+    "y": 1822.33,
+    "d": null,
+    "snap_land": true,
+    "src": [
+     "pont"
+    ],
+    "conf": "high",
+    "note": "Line approximate; check against OSM."
+   },
+   {
+    "name": "Passerelle Eiffel",
+    "line": [
+     [
+      44.83,
+      -0.5548
+     ],
+     [
+      44.8292,
+      -0.549
+     ]
+    ],
+    "w": 8,
+    "y": 1860.6,
+    "d": null,
+    "snap_land": true,
+    "src": [
+     "gare",
+     "timeline"
+    ],
+    "conf": "medium",
+    "note": "Line approximate; check against OSM."
+   },
+   {
+    "name": "Pont Saint-Jean",
+    "line": [
+     [
+      44.8325,
+      -0.5578
+     ],
+     [
+      44.8335,
+      -0.5515
+     ]
+    ],
+    "w": 20,
+    "y": 1965.0,
+    "d": null,
+    "snap_land": true,
+    "src": [
+     "timeline"
+    ],
+    "conf": "medium",
+    "note": "Line approximate; check against OSM."
+   },
+   {
+    "name": "Pont d'Aquitaine",
+    "line": [
+     [
+      44.8803,
+      -0.544
+     ],
+     [
+      44.8822,
+      -0.53
+     ]
+    ],
+    "w": 22,
+    "y": 1967.0,
+    "d": null,
+    "snap_land": true,
+    "src": [
+     "timeline"
+    ],
+    "conf": "medium",
+    "note": "Line approximate; check against OSM."
+   },
+   {
+    "name": "Pont Jacques Chaban-Delmas",
+    "line": [
+     [
+      44.859,
+      -0.5545
+     ],
+     [
+      44.857,
+      -0.5478
+     ]
+    ],
+    "w": 40,
+    "y": 2013.2,
+    "d": null,
+    "snap_land": true,
+    "src": [
+     "chaban"
+    ],
+    "conf": "high",
+    "note": "Line approximate; check against OSM."
+   }
+  ]
+ },
+ "landmarks": [
+  {
+   "name": "Palais Gallien",
+   "kind": "amphitheatre",
+   "at": [
+    44.8477,
+    -0.583
+   ],
+   "footprint": "none",
+   "params": {
+    "style": "roman",
+    "a_out": 66,
+    "b_out": 56,
+    "h": 25,
+    "arena_k": 0.52,
+    "c": "limestone"
+   },
+   "phases": [
+    {
+     "y": 105,
+     "y1": 115
+    }
+   ],
+   "label": true,
+   "src": [
+    "gallien",
+    "burd"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified].",
+   "demolished": [
+    1793,
+    1794
+   ]
+  },
+  {
+   "name": "Palais Gallien gate",
+   "kind": "gate_towers",
+   "at": [
+    44.8478,
+    -0.5832
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 16,
+    "tower_r": 4,
+    "gap": 6,
+    "depth": 5,
+    "arch_w": 5,
+    "arch_h": 9
+   },
+   "phases": [
+    {
+     "y": 1794,
+     "y1": 1794.2
+    }
+   ],
+   "label": false,
+   "src": [
+    "gallien"
+   ],
+   "conf": "low",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Cathedral of Saint-Andre",
+   "kind": "cathedral",
+   "at": [
+    44.8378,
+    -0.5776
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 124,
+    "w": 44,
+    "nave_h": 29,
+    "tower_h": 81,
+    "ang": 0
+   },
+   "phases": [
+    {
+     "y": 1080,
+     "y1": 1095.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "cath",
+    "timeline"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Basilica of Saint-Seurin",
+   "kind": "church",
+   "at": [
+    44.84258,
+    -0.58527
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 75,
+    "w": 35,
+    "ang": 0
+   },
+   "phases": [
+    {
+     "y": 1000,
+     "y1": 1060
+    }
+   ],
+   "label": true,
+   "src": [
+    "seurin"
+   ],
+   "conf": "low",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Abbey of Sainte-Croix",
+   "kind": "church",
+   "at": [
+    44.8312,
+    -0.5615
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 70,
+    "w": 32,
+    "ang": 0
+   },
+   "phases": [
+    {
+     "y": 1050,
+     "y1": 1120
+    }
+   ],
+   "label": true,
+   "src": [
+    "walls"
+   ],
+   "conf": "low",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Basilica of Saint-Michel",
+   "kind": "church",
+   "at": [
+    44.8344,
+    -0.565
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 73,
+    "w": 38,
+    "ang": 0
+   },
+   "phases": [
+    {
+     "y": 1330,
+     "y1": 1430
+    }
+   ],
+   "label": true,
+   "src": [
+    "michel"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Spire of Saint-Michel",
+   "kind": "bell_tower",
+   "at": [
+    44.83455,
+    -0.5657
+   ],
+   "footprint": "none",
+   "params": {
+    "style": "gothic",
+    "h": 114,
+    "w": 17,
+    "octagonal": true
+   },
+   "phases": [
+    {
+     "y": 1472,
+     "y1": 1491.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "michel"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified].",
+   "demolished": [
+    1768.7,
+    1768.75
+   ]
+  },
+  {
+   "name": "Spire of Saint-Michel rebuilt",
+   "kind": "bell_tower",
+   "at": [
+    44.83455,
+    -0.5657
+   ],
+   "footprint": "none",
+   "params": {
+    "style": "gothic",
+    "h": 114,
+    "w": 17,
+    "octagonal": true
+   },
+   "phases": [
+    {
+     "y": 1861,
+     "y1": 1869
+    }
+   ],
+   "label": true,
+   "src": [
+    "michel"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified].",
+   "label_name": "Spire of Saint-Michel"
+  },
+  {
+   "name": "Tour Pey-Berland",
+   "kind": "bell_tower",
+   "at": [
+    44.83775,
+    -0.5764
+   ],
+   "footprint": "none",
+   "params": {
+    "style": "gothic",
+    "h": 66,
+    "w": 14
+   },
+   "phases": [
+    {
+     "y": 1440,
+     "y1": 1500
+    }
+   ],
+   "label": true,
+   "src": [
+    "pey"
+   ],
+   "conf": "medium",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Grosse Cloche",
+   "kind": "gate_towers",
+   "at": [
+    44.83545,
+    -0.57155
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 40,
+    "tower_r": 6,
+    "gap": 8,
+    "depth": 8,
+    "arch_w": 5,
+    "arch_h": 8,
+    "tower_plan": "round"
+   },
+   "phases": [
+    {
+     "y": 1440,
+     "y1": 1450
+    }
+   ],
+   "label": true,
+   "src": [
+    "cloche"
+   ],
+   "conf": "low",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Porte Cailhau",
+   "kind": "gate_towers",
+   "at": [
+    44.83867,
+    -0.56856
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 35,
+    "tower_r": 5,
+    "gap": 7,
+    "depth": 10,
+    "arch_w": 5,
+    "arch_h": 8,
+    "tower_plan": "round"
+   },
+   "phases": [
+    {
+     "y": 1493,
+     "y1": 1495.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "cailhau"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Chateau Trompette (first castle)",
+   "kind": "castle",
+   "at": [
+    44.8455,
+    -0.5712
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 110,
+    "w": 90,
+    "h": 16,
+    "cones": true
+   },
+   "phases": [
+    {
+     "y": 1453,
+     "y1": 1455
+    }
+   ],
+   "label": true,
+   "src": [
+    "trompette"
+   ],
+   "conf": "medium",
+   "note": "Shape stylised; size and orientation approximate [not verified].",
+   "demolished": [
+    1664,
+    1664.5
+   ],
+   "label_name": "Chateau Trompette"
+  },
+  {
+   "name": "Chateau Trompette citadel",
+   "kind": "genova_fort",
+   "at": [
+    44.8453,
+    -0.5715
+   ],
+   "footprint": "none",
+   "params": {
+    "shape": "star",
+    "l": 340,
+    "w": 340,
+    "h": 14,
+    "keep_h": 26
+   },
+   "phases": [
+    {
+     "y": 1664.5,
+     "y1": 1675
+    }
+   ],
+   "label": true,
+   "src": [
+    "trompette"
+   ],
+   "conf": "medium",
+   "note": "Shape stylised; size and orientation approximate [not verified].",
+   "demolished": [
+    1816,
+    1818
+   ],
+   "label_name": "Chateau Trompette"
+  },
+  {
+   "name": "Fort du Ha",
+   "kind": "castle",
+   "at": [
+    44.8364,
+    -0.5794
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 85,
+    "w": 65,
+    "h": 16,
+    "cones": true
+   },
+   "phases": [
+    {
+     "y": 1456,
+     "y1": 1470
+    }
+   ],
+   "label": true,
+   "src": [
+    "ha"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified].",
+   "demolished": [
+    1835,
+    1846
+   ]
+  },
+  {
+   "name": "Fort du Ha, last tower",
+   "kind": "tower_round",
+   "at": [
+    44.83625,
+    -0.57975
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 28,
+    "w": 11
+   },
+   "phases": [
+    {
+     "y": 1456,
+     "y1": 1470
+    }
+   ],
+   "label": false,
+   "src": [
+    "ha"
+   ],
+   "conf": "low",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Place de la Bourse",
+   "kind": "palace_courtyard",
+   "at": [
+    44.8414,
+    -0.5701
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 120,
+    "w": 60,
+    "h": 20,
+    "wing_w": 16,
+    "ang": 80,
+    "c": "limestone",
+    "fountain": false
+   },
+   "phases": [
+    {
+     "y": 1730,
+     "y1": 1754.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "bourse"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Palais Rohan (City Hall)",
+   "kind": "palace_courtyard",
+   "at": [
+    44.8377,
+    -0.57985
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 80,
+    "w": 65,
+    "h": 18,
+    "wing_w": 15,
+    "c": "limestone"
+   },
+   "phases": [
+    {
+     "y": 1771,
+     "y1": 1779
+    }
+   ],
+   "label": true,
+   "src": [
+    "tourny"
+   ],
+   "conf": "medium",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Grand Theatre",
+   "kind": "genova_opera",
+   "at": [
+    44.84255,
+    -0.57415
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 88,
+    "w": 47,
+    "h": 22,
+    "ang": 0
+   },
+   "phases": [
+    {
+     "y": 1773,
+     "y1": 1779.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "theatre"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Column of the Girondins",
+   "kind": "park_structure",
+   "at": [
+    44.8451,
+    -0.5745
+   ],
+   "footprint": "none",
+   "params": {
+    "kind": "obelisk",
+    "h": 54,
+    "r": 9
+   },
+   "phases": [
+    {
+     "y": 1894,
+     "y1": 1901.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "quinc"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Gare Saint-Jean",
+   "kind": "station",
+   "at": [
+    44.8259,
+    -0.5564
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 300,
+    "w": 60,
+    "h": 19,
+    "c": "limestone",
+    "dome_c": "slate"
+   },
+   "phases": [
+    {
+     "y": 1889,
+     "y1": 1898
+    }
+   ],
+   "label": true,
+   "src": [
+    "gare"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Stade Chaban-Delmas",
+   "kind": "stadium",
+   "at": [
+    44.8292,
+    -0.5978
+   ],
+   "footprint": "none",
+   "params": {
+    "a_out": 100,
+    "b_out": 80,
+    "h": 20
+   },
+   "phases": [
+    {
+     "y": 1935,
+     "y1": 1937.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "girondins",
+    "worldcup"
+   ],
+   "conf": "medium",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Submarine base",
+   "kind": "generic_footprint",
+   "at": [
+    44.869,
+    -0.559
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 245,
+    "w": 162,
+    "h": 20,
+    "roof": "flat",
+    "c": "concrete"
+   },
+   "phases": [
+    {
+     "y": 1941.7,
+     "y1": 1942.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "base"
+   ],
+   "conf": "high",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  },
+  {
+   "name": "Cite du Vin",
+   "kind": "modern_shell",
+   "at": [
+    44.8625,
+    -0.5503
+   ],
+   "footprint": "none",
+   "params": {
+    "shape": "helmet",
+    "h": 36,
+    "c": "#d8c27a"
+   },
+   "phases": [
+    {
+     "y": 2013,
+     "y1": 2015.9
+    }
+   ],
+   "label": true,
+   "src": [
+    "bdxen"
+   ],
+   "conf": "medium",
+   "note": "Shape stylised; size and orientation approximate [not verified]."
+  }
+ ],
+ "regia": {
+  "preset": "story_first",
+  "music": "waking_monument",
+  "duration": 660,
+  "soste": [
+   {
+    "y0": 116,
+    "y1": 116.5,
+    "dur": 7,
+    "caption": "The Palais Gallien (2nd century)",
+    "target": "Palais Gallien",
+    "shot": "medium",
+    "fx": "crowd",
+    "src": [
+     "gallien"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 290,
+    "y1": 290.5,
+    "dur": 7,
+    "caption": "Walls after the raids (c. 290)",
+    "target": "area:[44.8395,-0.575,420]",
+    "shot": "medium",
+    "fx": "hammer",
+    "src": [
+     "burd",
+     "histfr"
+    ],
+    "conf": "medium",
+    "weight": 6
+   },
+   {
+    "y0": 1096,
+    "y1": 1096.5,
+    "dur": 6,
+    "caption": "The cathedral is consecrated (1096)",
+    "target": "Cathedral of Saint-Andre",
+    "shot": "close",
+    "fx": "bell",
+    "src": [
+     "cath"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1456,
+    "y1": 1456.5,
+    "dur": 6,
+    "caption": "Two fortresses watch the city (1456)",
+    "target": "Chateau Trompette (first castle)",
+    "shot": "medium",
+    "fx": "hammer",
+    "src": [
+     "trompette",
+     "ha"
+    ],
+    "conf": "high",
+    "weight": 6
+   },
+   {
+    "y0": 1497,
+    "y1": 1497.5,
+    "dur": 6,
+    "caption": "Porte Cailhau (1496)",
+    "target": "Porte Cailhau",
+    "shot": "close",
+    "fx": "crowd",
+    "src": [
+     "cailhau"
+    ],
+    "conf": "high",
+    "weight": 6
+   },
+   {
+    "y0": 1676,
+    "y1": 1676.5,
+    "dur": 6,
+    "caption": "A citadel for Louis XIV (1675)",
+    "target": "Chateau Trompette citadel",
+    "shot": "medium",
+    "fx": "hammer",
+    "src": [
+     "trompette"
+    ],
+    "conf": "medium",
+    "weight": 6
+   },
+   {
+    "y0": 1755,
+    "y1": 1755.5,
+    "dur": 7,
+    "caption": "Place de la Bourse (1755)",
+    "target": "Place de la Bourse",
+    "shot": "close",
+    "fx": "bell",
+    "src": [
+     "bourse"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1780,
+    "y1": 1780.5,
+    "dur": 6,
+    "caption": "The Grand Theatre opens (1780)",
+    "target": "Grand Theatre",
+    "shot": "close",
+    "fx": "crowd",
+    "src": [
+     "theatre"
+    ],
+    "conf": "high",
+    "weight": 6
+   },
+   {
+    "y0": 1823,
+    "y1": 1823.5,
+    "dur": 7,
+    "caption": "The first bridge (1822)",
+    "target": "area:[44.8393,-0.564,350]",
+    "shot": "medium",
+    "fx": "water",
+    "src": [
+     "pont"
+    ],
+    "conf": "high",
+    "weight": "max"
+   },
+   {
+    "y0": 1902,
+    "y1": 1902.5,
+    "dur": 6,
+    "caption": "The Girondins column (1902)",
+    "target": "Column of the Girondins",
+    "shot": "medium",
+    "fx": "bell",
+    "src": [
+     "quinc"
+    ],
+    "conf": "high",
+    "weight": 6
+   },
+   {
+    "y0": 1943,
+    "y1": 1943.5,
+    "dur": 6,
+    "caption": "The submarine base (1943)",
+    "target": "Submarine base",
+    "shot": "medium",
+    "fx": "hammer",
+    "src": [
+     "base"
+    ],
+    "conf": "high",
+    "weight": 6
+   },
+   {
+    "y0": 2014,
+    "y1": 2014.5,
+    "dur": 7,
+    "caption": "A bridge that lifts (2013)",
+    "target": "area:[44.858,-0.5512,350]",
+    "shot": "medium",
+    "fx": "water",
+    "src": [
+     "chaban"
+    ],
+    "conf": "high",
+    "weight": 6
+   }
+  ],
+  "rmin": 0.5,
+  "rmax": 8.0,
+  "orbit": {
+   "deg_s": 2.0,
+   "el": 37,
+   "c_path": [
+    [
+     20,
+     420,
+     150
+    ],
+    [
+     400,
+     300,
+     100
+    ],
+    [
+     1100,
+     400,
+     -100
+    ],
+    [
+     1500,
+     550,
+     -100
+    ],
+    [
+     1700,
+     500,
+     500
+    ],
+    [
+     1830,
+     500,
+     150
+    ],
+    [
+     1900,
+     100,
+     0
+    ],
+    [
+     1950,
+     100,
+     500
+    ],
+    [
+     2026,
+     400,
+     1200
+    ]
+   ],
+   "alt_path": [
+    [
+     20,
+     800
+    ],
+    [
+     400,
+     900
+    ],
+    [
+     1100,
+     1000
+    ],
+    [
+     1500,
+     1200
+    ],
+    [
+     1750,
+     1500
+    ],
+    [
+     1900,
+     1900
+    ],
+    [
+     2026,
+     2300
+    ]
+   ],
+   "spin": {
+    "until_t": 130,
+    "deg_s": 3.0,
+    "ramp": 20
+   }
+  },
+  "early": {
+   "until_year": 1100,
+   "hold_scale": 1.0,
+   "hold_min": 4.5,
+   "rate_mul": 4.0
+  }
+ },
+ "montaggio": {
+  "style": "mattia",
+  "channel": "Timelapse Cities",
+  "open": [],
+  "title": [
+   "BORDEAUX",
+   "AD 20 TO NOW"
+  ],
+  "end": [
+   "BORDEAUX · 2,000 YEARS",
+   "WHICH CITY NEXT?"
+  ],
+  "events": [],
+  "cards": [
+   {
+    "y": 20,
+    "title": "A port on a crescent",
+    "lines": [
+     "The Garonne bends like a half moon.",
+     "A small Roman-age town sits on its left bank."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "burd",
+     "armes"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8395,-0.5755,800]",
+    "shot": "wide"
+   },
+   {
+    "y": 30,
+    "title": "A Gallic people's town",
+    "lines": [
+     "The Bituriges Vivisci trade here.",
+     "The sea is near, the tide reaches the quays."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr",
+     "bdxen"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 40,
+    "title": "An ambush remembered",
+    "lines": [
+     "In 107 BC Gauls and Germans beat",
+     "a Roman army near Burdigala."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "ambush"
+    ],
+    "conf": "low",
+    "target": "area:[44.8395,-0.5755,800]",
+    "shot": "wide",
+    "kind": "people"
+   },
+   {
+    "y": 71,
+    "title": "Vines on the gravel",
+    "lines": [
+     "Pliny the Elder writes of vines here.",
+     "Wine will shape everything that follows."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "wine"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8395,-0.5755,800]",
+    "shot": "wide",
+    "kind": "food"
+   },
+   {
+    "y": 90,
+    "title": "Capital of Aquitaine",
+    "lines": [
+     "Around AD 70 Burdigala takes over",
+     "as capital of the province."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr",
+     "burd"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8395,-0.5755,800]",
+    "shot": "wide"
+   },
+   {
+    "y": 150,
+    "title": "A secret called Galiene",
+    "lines": [
+     "Legend links the arena to Galiene,",
+     "a princess loved by Charlemagne."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "gallien"
+    ],
+    "conf": "medium",
+    "target": "Palais Gallien",
+    "shot": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 210,
+    "title": "The Pillars of Tutelle",
+    "lines": [
+     "Twenty-four tall columns crown",
+     "the Roman city's great monument."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "tutelle",
+     "burd"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8428,-0.5744,150]",
+    "shot": "medium"
+   },
+   {
+    "y": 271,
+    "title": "An emperor from nowhere",
+    "lines": [
+     "Tetricus is proclaimed emperor here.",
+     "He was not even in town."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "tetricus"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 330,
+    "title": "The poet of Burdigala",
+    "lines": [
+     "Ausonius is born here around 310.",
+     "He praises its teachers and its wine."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "ausone"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 380,
+    "title": "A tutor for an emperor",
+    "lines": [
+     "Ausonius teaches the young Gratian,",
+     "then becomes consul in 379."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "ausone"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 413,
+    "title": "The Visigoths walk in",
+    "lines": [
+     "The city opens its gates",
+     "and passes to the Visigothic kingdom."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8395,-0.5755,800]",
+    "shot": "wide"
+   },
+   {
+    "y": 470,
+    "title": "Saints outside the walls",
+    "lines": [
+     "A chapel rises on an old cemetery:",
+     "the future Saint-Seurin."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "seurin"
+    ],
+    "conf": "medium",
+    "target": "area:[44.843,-0.585,300]",
+    "shot": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 507,
+    "title": "The Franks arrive",
+    "lines": [
+     "After the battle of Vouille,",
+     "Bordeaux joins the Frankish kingdom."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr"
+    ],
+    "conf": "high",
+    "target": "area:[44.8395,-0.5755,800]",
+    "shot": "wide"
+   },
+   {
+    "y": 732,
+    "title": "Raid from Spain",
+    "lines": [
+     "An army from al-Andalus plunders",
+     "the city on its way north."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr",
+     "bdxen"
+    ],
+    "conf": "medium",
+    "target": "area:[44.84,-0.572,1200]",
+    "shot": "wide"
+   },
+   {
+    "y": 778,
+    "title": "Roland's horn",
+    "lines": [
+     "Legend: Charlemagne laid the hero's",
+     "ivory horn on the altar of Saint-Seurin."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "seurin"
+    ],
+    "conf": "low",
+    "target": "Basilica of Saint-Seurin",
+    "shot": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 848,
+    "title": "Vikings on the river",
+    "lines": [
+     "Longships sail up the Garonne",
+     "and pillage the city."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr",
+     "bdxen"
+    ],
+    "conf": "medium",
+    "target": "area:[44.842,-0.569,350]",
+    "shot": "medium"
+   },
+   {
+    "y": 1040,
+    "title": "Dukes of Aquitaine",
+    "lines": [
+     "Bordeaux grows again under dukes",
+     "who rule a large part of the southwest."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr",
+     "bdxen"
+    ],
+    "conf": "low",
+    "target": "area:[44.8395,-0.5755,800]",
+    "shot": "wide"
+   },
+   {
+    "y": 1137,
+    "title": "A royal wedding",
+    "lines": [
+     "Eleanor of Aquitaine, about 15,",
+     "marries the future king of France here."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "cath"
+    ],
+    "conf": "high",
+    "target": "Cathedral of Saint-Andre",
+    "shot": "close",
+    "kind": "people"
+   },
+   {
+    "y": 1154,
+    "title": "Now an English city",
+    "lines": [
+     "Eleanor's new husband, Henry,",
+     "becomes King of England."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr"
+    ],
+    "conf": "high",
+    "target": "area:[44.84,-0.572,1200]",
+    "shot": "wide",
+    "kind": "people"
+   },
+   {
+    "y": 1205,
+    "title": "Wine for the king",
+    "lines": [
+     "The city holds off a Castilian siege.",
+     "King John rewards it with wine orders."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "wine"
+    ],
+    "conf": "medium",
+    "target": "area:[44.842,-0.569,350]",
+    "shot": "medium",
+    "kind": "food"
+   },
+   {
+    "y": 1227,
+    "title": "A wider wall",
+    "lines": [
+     "The city spills past the Roman wall",
+     "and builds a second one."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "walls"
+    ],
+    "conf": "low",
+    "target": "area:[44.8357,-0.5715,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1250,
+    "title": "The Jurade",
+    "lines": [
+     "Twelve jurats and a mayor run the city",
+     "and guard its walls."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "walls"
+    ],
+    "conf": "low",
+    "target": "area:[44.8357,-0.5715,250]",
+    "shot": "medium",
+    "kind": "tradition"
+   },
+   {
+    "y": 1308,
+    "title": "A sea of claret",
+    "lines": [
+     "One harvest sends thousands of tons of",
+     "wine from the region to London."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "wine"
+    ],
+    "conf": "medium",
+    "target": "area:[44.842,-0.569,350]",
+    "shot": "medium",
+    "kind": "food"
+   },
+   {
+    "y": 1327,
+    "title": "The third wall",
+    "lines": [
+     "A new ring takes in Saint-Michel",
+     "and Sainte-Croix."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "walls"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8345,-0.5652,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1365,
+    "title": "The Black Prince's court",
+    "lines": [
+     "Edward of Woodstock rules Aquitaine",
+     "from Bordeaux."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "bdxen"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8395,-0.5755,800]",
+    "shot": "wide",
+    "kind": "people"
+   },
+   {
+    "y": 1390,
+    "title": "A hospital for the poor",
+    "lines": [
+     "Saint-Andre hospital opens",
+     "for the sick and the travelers."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8378,-0.5772,220]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1453,
+    "title": "French again",
+    "lines": [
+     "Castillon ends English rule.",
+     "The crown does not trust the city."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr",
+     "trompette"
+    ],
+    "conf": "high",
+    "target": "area:[44.84,-0.572,1200]",
+    "shot": "wide"
+   },
+   {
+    "y": 1462,
+    "title": "A parliament",
+    "lines": [
+     "The king gives the city a high court.",
+     "Its judges will rule for centuries."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "bdxen"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium"
+   },
+   {
+    "y": 1475,
+    "title": "Lilies rule the moon",
+    "lines": [
+     "The motto: only the lilies rule",
+     "the moon, the waves, the lion."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "armes"
+    ],
+    "conf": "medium",
+    "target": "area:[44.842,-0.569,350]",
+    "shot": "medium",
+    "kind": "saying"
+   },
+   {
+    "y": 1486,
+    "title": "A bell tower apart",
+    "lines": [
+     "Pey-Berland stands beside the cathedral",
+     "so its bells do not shake it."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "pey"
+    ],
+    "conf": "medium",
+    "target": "Tour Pey-Berland",
+    "shot": "close",
+    "kind": "tradition"
+   },
+   {
+    "y": 1530,
+    "title": "The great bell",
+    "lines": [
+     "It rings for fires, alarms",
+     "and the start of the grape harvest."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "cloche"
+    ],
+    "conf": "medium",
+    "target": "Grosse Cloche",
+    "shot": "close",
+    "kind": "tradition"
+   },
+   {
+    "y": 1548,
+    "title": "The salt tax revolt",
+    "lines": [
+     "Crowds kill the king's officers.",
+     "The city is punished and disarmed."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "pitauds"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8357,-0.5715,250]",
+    "shot": "medium"
+   },
+   {
+    "y": 1561,
+    "title": "The bell comes home",
+    "lines": [
+     "Taken away as punishment,",
+     "it returns after thirteen years."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "cloche"
+    ],
+    "conf": "medium",
+    "target": "Grosse Cloche",
+    "shot": "close",
+    "kind": "tradition"
+   },
+   {
+    "y": 1581,
+    "title": "Mayor Montaigne",
+    "lines": [
+     "The writer of the Essays",
+     "runs the city for four years."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr"
+    ],
+    "conf": "high",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1585,
+    "title": "The plague",
+    "lines": [
+     "About 14,000 people die.",
+     "Montaigne stays out of town."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "plague"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1619,
+    "title": "Drying the marshes",
+    "lines": [
+     "Channels drain the swamps west",
+     "of the walls, little by little."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "marais"
+    ],
+    "conf": "low",
+    "target": "area:[44.8385,-0.59,500]",
+    "shot": "medium"
+   },
+   {
+    "y": 1653,
+    "title": "The Fronde ends",
+    "lines": [
+     "Royal troops retake the rebel city.",
+     "Louis XIV wants a fortress on top of it."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "histfr",
+     "trompette"
+    ],
+    "conf": "medium",
+    "target": "area:[44.845,-0.572,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1672,
+    "title": "Ships to Africa",
+    "lines": [
+     "The first slave voyage leaves port.",
+     "More than 500 follow until 1837."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "traite"
+    ],
+    "conf": "high",
+    "target": "area:[44.842,-0.569,350]",
+    "shot": "medium"
+   },
+   {
+    "y": 1677,
+    "title": "The columns fall",
+    "lines": [
+     "Vauban razes the Pillars of Tutelle",
+     "to clear the guns' field of fire."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "tutelle"
+    ],
+    "conf": "high",
+    "target": "area:[44.8432,-0.5735,200]",
+    "shot": "medium"
+   },
+   {
+    "y": 1700,
+    "title": "The Chartrons",
+    "lines": [
+     "North of the walls, Irish, Dutch and",
+     "English merchants run the wine trade."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "chartrons"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8525,-0.5705,500]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1721,
+    "title": "Judge and winegrower",
+    "lines": [
+     "Montesquieu sits in the parliament",
+     "and sells the wine of his own estate."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "montesquieu"
+    ],
+    "conf": "low",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1745,
+    "title": "Monsieur de Tourny",
+    "lines": [
+     "The royal intendant opens avenues",
+     "and gates through the old walls."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "tourny"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8445,-0.576,350]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1756,
+    "title": "Theatre in flames",
+    "lines": [
+     "The old theatre burns in one night.",
+     "The city will build a grander one."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "theatre"
+    ],
+    "conf": "high",
+    "target": "area:[44.8376,-0.5797,150]",
+    "shot": "medium"
+   },
+   {
+    "y": 1768,
+    "title": "The spire falls",
+    "lines": [
+     "A hurricane throws down the great",
+     "spire of Saint-Michel."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "michel"
+    ],
+    "conf": "high",
+    "target": "area:[44.8345,-0.5652,250]",
+    "shot": "close"
+   },
+   {
+    "y": 1771,
+    "title": "A palace for a bishop",
+    "lines": [
+     "Archbishop de Rohan begins the palace",
+     "that is now City Hall."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "tourny"
+    ],
+    "conf": "medium",
+    "target": "Palais Rohan (City Hall)",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1793,
+    "title": "Commune-Franklin",
+    "lines": [
+     "The Revolution renames the city",
+     "after Benjamin Franklin."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "bdxen"
+    ],
+    "conf": "medium",
+    "target": "area:[44.84,-0.572,1200]",
+    "shot": "wide",
+    "kind": "saying"
+   },
+   {
+    "y": 1808,
+    "title": "Napoleon gets stuck",
+    "lines": [
+     "He finds the river too hard to cross",
+     "and orders a bridge."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "pont"
+    ],
+    "conf": "high",
+    "target": "area:[44.842,-0.569,350]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1823,
+    "title": "Why 17 arches?",
+    "lines": [
+     "Legend: one per letter of Napoleon",
+     "Bonaparte. In truth, budget cuts."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "pont"
+    ],
+    "conf": "high",
+    "target": "area:[44.8393,-0.564,300]",
+    "shot": "medium",
+    "kind": "legend"
+   },
+   {
+    "y": 1828,
+    "title": "Goya's last years",
+    "lines": [
+     "The Spanish painter lives in exile",
+     "in Bordeaux and dies here."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "goya"
+    ],
+    "conf": "high",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1850,
+    "title": "The echoppe",
+    "lines": [
+     "Low one-storey stone houses spread:",
+     "about 25,000 of them by 1914."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "echoppe"
+    ],
+    "conf": "medium",
+    "target": "area:[44.84,-0.572,1200]",
+    "shot": "wide",
+    "kind": "tradition"
+   },
+   {
+    "y": 1855,
+    "title": "The 1855 ranking",
+    "lines": [
+     "The best chateaux are ranked by price.",
+     "The list still rules the wine world."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "wine"
+    ],
+    "conf": "high",
+    "target": "area:[44.8525,-0.5705,500]",
+    "shot": "medium",
+    "kind": "food"
+   },
+   {
+    "y": 1871,
+    "title": "Parliament in a theatre",
+    "lines": [
+     "With Paris cut off by war, France's",
+     "Assembly meets in the Grand Theatre."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "assembly"
+    ],
+    "conf": "medium",
+    "target": "Grand Theatre",
+    "shot": "close"
+   },
+   {
+    "y": 1878,
+    "title": "A louse attacks the vines",
+    "lines": [
+     "Phylloxera ruins the vineyards.",
+     "American roots save them."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "wine"
+    ],
+    "conf": "high",
+    "target": "area:[44.8525,-0.5705,500]",
+    "shot": "medium",
+    "kind": "food"
+   },
+   {
+    "y": 1914,
+    "title": "Capital once more",
+    "lines": [
+     "War sends the government",
+     "south to Bordeaux again."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "bdxen"
+    ],
+    "conf": "medium",
+    "target": "area:[44.84,-0.572,1200]",
+    "shot": "wide"
+   },
+   {
+    "y": 1937,
+    "title": "The canele",
+    "lines": [
+     "Its origin is a mystery. Egg yolks left",
+     "over from wine making may explain it."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "canele"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "food"
+   },
+   {
+    "y": 1938,
+    "title": "The Battle of Bordeaux",
+    "lines": [
+     "A World Cup match here turns brutal:",
+     "three players are sent off."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "worldcup"
+    ],
+    "conf": "medium",
+    "target": "Stade Chaban-Delmas",
+    "shot": "medium",
+    "kind": "sport"
+   },
+   {
+    "y": 1940,
+    "title": "Visas for life",
+    "lines": [
+     "Consul Sousa Mendes signs visas",
+     "for refugees, against his orders."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "mendes",
+     "bdxen"
+    ],
+    "conf": "high",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium",
+    "kind": "people"
+   },
+   {
+    "y": 1950,
+    "title": "First football title",
+    "lines": [
+     "The Girondins are champions of France.",
+     "Five more titles will follow."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "girondins"
+    ],
+    "conf": "high",
+    "target": "Stade Chaban-Delmas",
+    "shot": "medium",
+    "kind": "sport"
+   },
+   {
+    "y": 1970,
+    "title": "Meriadeck goes modern",
+    "lines": [
+     "An old working quarter is cleared",
+     "for towers on raised slabs."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "meriadeck"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8383,-0.5872,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1985,
+    "title": "A record crowd",
+    "lines": [
+     "More than 40,000 watch the Girondins",
+     "face Juventus in the European Cup."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "girondins"
+    ],
+    "conf": "medium",
+    "target": "Stade Chaban-Delmas",
+    "shot": "medium",
+    "kind": "sport"
+   },
+   {
+    "y": 2003,
+    "title": "Trams without wires",
+    "lines": [
+     "The new tram draws power from the",
+     "ground to spare the old facades."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "tram"
+    ],
+    "conf": "medium",
+    "target": "area:[44.8398,-0.574,450]",
+    "shot": "medium"
+   },
+   {
+    "y": 2006,
+    "title": "The water mirror",
+    "lines": [
+     "A thin sheet of water now reflects",
+     "the Place de la Bourse."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "bourse"
+    ],
+    "conf": "high",
+    "target": "Place de la Bourse",
+    "shot": "close",
+    "kind": "tradition"
+   },
+   {
+    "y": 2007,
+    "title": "World heritage",
+    "lines": [
+     "UNESCO lists the Port of the Moon.",
+     "A whole historic river city, protected."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "bdxen"
+    ],
+    "conf": "medium",
+    "target": "area:[44.842,-0.569,350]",
+    "shot": "wide"
+   },
+   {
+    "y": 2016,
+    "title": "The City of Wine",
+    "lines": [
+     "A golden swirl rises by the docks:",
+     "a museum for the drink that built it."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "bdxen"
+    ],
+    "conf": "high",
+    "target": "Cite du Vin",
+    "shot": "close",
+    "kind": "food"
+   },
+   {
+    "y": 2018,
+    "title": "Chocolatine!",
+    "lines": [
+     "Here, never ask for a pain au chocolat.",
+     "The South-West has its own word."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "chocolatine"
+    ],
+    "conf": "medium",
+    "target": "area:[44.84,-0.572,1200]",
+    "shot": "wide",
+    "kind": "saying"
+   },
+   {
+    "y": 2025,
+    "title": "Champions of Europe",
+    "lines": [
+     "Bordeaux-Begles win rugby's top cup,",
+     "then win it again in 2026."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "rugby"
+    ],
+    "conf": "high",
+    "target": "Stade Chaban-Delmas",
+    "shot": "medium",
+    "kind": "sport"
+   }
+  ],
+  "chapters": [
+   {
+    "y": 71,
+    "title": "Roman Burdigala"
+   },
+   {
+    "y": 413,
+    "title": "Kingdoms and raiders"
+   },
+   {
+    "y": 1154,
+    "title": "The English centuries"
+   },
+   {
+    "y": 1453,
+    "title": "Under the French lilies"
+   },
+   {
+    "y": 1700,
+    "title": "The golden age"
+   },
+   {
+    "y": 1808,
+    "title": "Across the river"
+   },
+   {
+    "y": 1914,
+    "title": "War and rebirth"
+   }
+  ],
+  "label_years": false,
+  "recap": {
+   "seconds": 20,
+   "text": "2,000 years on the crescent"
+  },
+  "cta": "Which city should grow next? Tell me in the comments",
+  "sources_card": {
+   "seconds": 8,
+   "max": 14,
+   "no_ai": "NO AI: every frame is rendered from open data",
+   "items": [
+    "Buildings, streets, water: open data (BDNB, OpenStreetMap)",
+    "History: Wikipedia FR/EN and others (full list in the description)",
+    "Early building ages are estimates: a reconstruction, not a survey"
+   ]
+  }
+ }
+}
