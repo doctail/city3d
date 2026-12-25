@@ -26,7 +26,6 @@ Se il codice e' stato modificato o si cambia opzione, cancellare la cartella `ou
 - Niente musica: si aggiunge al montaggio o in fase di pubblicazione.
 - Costo misurato su 4 CPU senza GPU: circa 1,5 ore a video (720x1280, ingrandito a 1080x1920). Su GPU non misurato.
 
-## Opzioni aggiunte per Firenze (25/12/2026)
-- Se `city_<slug>.json` ha `grade` (Firenze): resa colore e colori di case/tetti del Long, luce di giorno fino alla fine (niente notte). Le altre citta' non cambiano.
-- `--context fiume` (ponti), `--gia "<monumento>"` (gia' in piedi dal primo fotogramma), `--reale "David=0.4"` (riporta a misura piu' vera), `--zoom`, `--piazza`. `SHORT_TEST=40,95,145,180` sceglie i fotogrammi di `--test`.
-- Comandi approvati di Firenze: `cities/firenze/delivery/go_firenze.sh`.
+## Firenze: Short dentro la citta' vera (25/12/2026)
+Gli Short di Firenze fatti con `short.py` (case e Arno inventati) sono stati bocciati. Si usano `firenze_scene.py` (regia e scritte) e `firenze_pod.sh` (render): stessa scena, modelli e colore del Long (`build_render.py`), 576 fotogrammi 1080x1920 sul pod insieme al Long (`cities/firenze/delivery/go_firenze.sh`).
+Prova locale (foglio di 4 momenti per Short): `PY=<python con bpy> DEV=CPU RES="540 960" bash tools/monument_short/firenze_pod.sh --test`.

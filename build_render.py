@@ -1722,6 +1722,18 @@ for i_, pv_ in enumerate(CITY.get('pavings') or []):
                 bm_.faces.new([_v(ix_, iy_), _v(ix_ + 1, iy_), _v(ix_ + 1, iy_ + 1), _v(ix_, iy_ + 1)])
     o_ = obj(f'paving_{i_}', bm_, mat(f'paving_{i_}', srgb(pv_['col']), 0.95)); ZBASE[o_.name] = 0.0
     VIS.append((o_, 'window', tuple(pv_['y'])))
+# opt-in (Short di Firenze) SCHED['lm_ground']: nei gruppi elencati una parte non nasce prima di cio' che ha sotto (stessa pianta,
+# entro 30 anni): nei dati il tetto di Palazzo Vecchio (1299) precedeva i muri (1308-1314) e restava sospeso.
+for _gr in ((SCHED or {}).get('lm_ground') or []):
+    _ps = sorted([p_ for p_ in PARTS if p_['nm'] in _gr and len(p_['obj'].data.vertices)], key=lambda p_: p_['z0'])
+    _bb = []; _n = 0
+    for p_ in _ps:
+        _vs = p_['obj'].data.vertices; _xs = [v_.co.x for v_ in _vs]; _ys = [v_.co.y for v_ in _vs]
+        _b = (min(_xs), min(_ys), max(_xs), max(_ys), p_['z0'])
+        _y = max([q_[5] for q_ in _bb if q_[4] < _b[4] - 1.0 and q_[0] < _b[2] - 0.3 and q_[2] > _b[0] + 0.3 and q_[1] < _b[3] - 0.3 and q_[3] > _b[1] + 0.3 and p_['b0'] < q_[5] <= p_['b0'] + 30], default=None)
+        if _y is not None: p_['b0'] = p_['b1'] = _y; _n += 1
+        _bb.append(_b + (p_['b0'],))
+    log('lm_ground', _gr[0], _n, 'parti rimandate fino al loro appoggio')
 if CITY.get('merge_parts') and PARTS:
     from mathutils import Matrix as _Mx
     _grp = {}
@@ -1743,6 +1755,16 @@ if CITY.get('merge_parts') and PARTS:
     log('monumenti: parti staccate dalla scena:', len(_rm_o))
     log('monumenti uniti:', len(PARTS), '->', len(_newp), 'oggetti'); PARTS = _newp
     if os.environ.get('STOP_AFTER_MERGE'): log('STOP_AFTER_MERGE: fine prova'); sys.exit(0)
+# opt-in (Short di Firenze) SCHED['lm_ground'] = [[nome, ...], ...]: le parti dei monumenti di un gruppo crescono dal suolo del
+# gruppo e non dalla propria base (una parte alta, a meta' crescita, resta appoggiata a quella sotto: niente blocchi sospesi).
+# A crescita finita la geometria e' identica; senza la chiave (Long) non cambia nulla.
+for _gr in ((SCHED or {}).get('lm_ground') or []):
+    _ps = [p_ for p_ in PARTS if p_['nm'] in _gr]
+    if not _ps: continue
+    _g0 = min(p_['z0'] for p_ in _ps)
+    for p_ in _ps:
+        p_['obj'].data.transform(__import__('mathutils').Matrix.Translation((0, 0, p_['z0'] - _g0))); p_['z0'] = _g0; p_['obj'].location.z = _g0
+    log('lm_ground', _gr[0], len(_ps), 'oggetti dal suolo a %.1f m' % _g0)
 # alberi "cotti" in geometria statica (DOPO il rilievo: gli alberi nascono gia' sul suolo spostato, niente 3,5 milioni
 # di vertici da spostare, e nessuna copia del depsgraph raddoppiata dalle modifiche al suolo): spostare un oggetto con istanze generate al volo costringe Cycles a rifare tutto
 _dg = bpy.context.evaluated_depsgraph_get(); nb = 0
