@@ -687,7 +687,7 @@ def bell_tower(ctx):
         else: B.prism(F.rect(-ww / 2, ww / 2, -ww / 2, ww / 2), z0, z1, c, a, f, g, simp=0)
 
     def course(z, ww, f):   # cornice marcapiano
-        if plan == 'octagon': B.prism(npoly(x, y, (ww / 2 + 0.5) / math.cos(math.pi / 8), 8), z, z + 0.7, 'stone', A_STONE, f, 'body', simp=0)
+        if plan == 'octagon': B.prism(npoly(x, y, (ww / 2 + 0.5) / math.cos(math.pi / 8), 8), z, z + 0.7, ctx.g('cornice_c', 'stone'), A_STONE, f, 'body', simp=0)
         else: B.prism(F.rect(-ww / 2 - 0.5, ww / 2 + 0.5, -ww / 2 - 0.5, ww / 2 + 0.5), z, z + 0.7, 'stone', A_STONE, f, 'body', simp=0)
 
     shaft(0, 2.0, w + 1.2, A_STONE, 0.0, 'found')

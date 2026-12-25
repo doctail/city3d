@@ -131,7 +131,7 @@ def lm(name, kind, at, y0, y1, s, fp='none', **p):
 BR = '#d5a797'; BR2 = '#ca9a8a'   # mattone rosato spento (mai arancio)
 landmarks = [
  lm('Saint-Sernin', 'cathedral', [43.60838, 1.44197], 1080, 1120, 'SER', l=115, w=64, nave_h=22, aisle_h=14, crossing='none', facade_towers=0, facade_proud=0.8, ang=8, c=BR),
- lm('Saint-Sernin tower', 'bell_tower', [43.60840, 1.44225], 1100, 1120, 'SER', plan='octagon', style='gothic', w=13, h=65, c=BR),
+ lm('Saint-Sernin tower', 'bell_tower', [43.60840, 1.44225], 1100, 1120, 'SER', plan='octagon', style='gothic', w=13, h=65, c=BR, cornice_c=BR),
  lm('Jacobins', 'church', [43.60375, 1.44035], 1230, 1335, 'JAC', l=80, w=22, nave_h=30, facade_towers=0, facade_proud=0.8, ang=0, c=BR2),
  lm('Jacobins tower', 'bell_tower', [43.60391, 1.44055], 1294, 1299, 'JAC', plan='octagon', style='gothic', w=9, h=45, c=BR2),
  lm('Cathedral', 'cathedral', [43.60000, 1.45070], 1272, 1310, 'TL', l=100, w=40, nave_h=28, tower_h=45, facade_proud=0.8, ang=5, c=BR),
