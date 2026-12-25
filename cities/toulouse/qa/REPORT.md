@@ -1,6 +1,6 @@
 # QA toulouse
 
-Generato da `python -m kit.qa` il 2026-12-25 10:12. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-25 10:32. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -26,7 +26,7 @@ Generato da `python -m kit.qa` il 2026-12-25 10:12. Esito complessivo: **WARN**
 - **PASS** roads.json
   - 275125 voci
 - **PASS** hist.json
-  - 7053 voci
+  - 7060 voci
 - **PASS** land.json
   - 130 voci
 - **PASS** landmarks.json
@@ -34,7 +34,7 @@ Generato da `python -m kit.qa` il 2026-12-25 10:12. Esito complessivo: **WARN**
 - **PASS** dem.npz
 - **PASS** anni edifici (174342)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di -10 (compaiono all'inizio): 0, d<=y: 0, ring<3: 0
-- **PASS** hist (7053 predecessori)
+- **PASS** hist (7060 predecessori)
   - senza y/d 0, d<y 0, nati dopo 2026: 0
 - **PASS** anni strade (275125 nastri)
   - senza anno 0, dopo 2026: 0; visibili all'inizio 827, nel 1800 5119
@@ -44,13 +44,13 @@ Generato da `python -m kit.qa` il 2026-12-25 10:12. Esito complessivo: **WARN**
 - **PASS** First Tolosa nel -10
   - 1362 edifici vivi (54/ha, copertura 62%) contro 707 (28/ha, copertura 68%) nel 2026: rapporto 1.93
 - **PASS** First Tolosa nel 1500
-  - 1395 edifici vivi (56/ha, copertura 64%) contro 707 (28/ha, copertura 68%) nel 2026: rapporto 1.97
+  - 1396 edifici vivi (56/ha, copertura 64%) contro 707 (28/ha, copertura 68%) nel 2026: rapporto 1.97
 - **PASS** First Tolosa nel 1800
   - 1257 edifici vivi (50/ha, copertura 64%) contro 707 (28/ha, copertura 68%) nel 2026: rapporto 1.78
 - **PASS** Roman city nel 1500
-  - 4356 edifici vivi (53/ha, copertura 59%) contro 2010 (24/ha, copertura 66%) nel 2026: rapporto 2.17
+  - 4358 edifici vivi (53/ha, copertura 59%) contro 2009 (24/ha, copertura 66%) nel 2026: rapporto 2.17
 - **PASS** Roman city nel 1800
-  - 3967 edifici vivi (48/ha, copertura 62%) contro 2010 (24/ha, copertura 66%) nel 2026: rapporto 1.97
+  - 3966 edifici vivi (48/ha, copertura 62%) contro 2009 (24/ha, copertura 66%) nel 2026: rapporto 1.97
 - **PASS** Bourg Saint-Sernin nel 1500
   - 1411 edifici vivi (45/ha, copertura 55%) contro 728 (23/ha, copertura 57%) nel 2026: rapporto 1.94
 - **PASS** Bourg Saint-Sernin nel 1800
@@ -79,8 +79,8 @@ Generato da `python -m kit.qa` il 2026-12-25 10:12. Esito complessivo: **WARN**
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (7 s)
-  - oggetti citta' 806, cambi in tutto il video 30643, max in un fotogramma 271 (~3 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
+- **PASS** costo dei cambi (6 s)
+  - oggetti citta' 808, cambi in tutto il video 30722, max in un fotogramma 271 (~3 s), costo dei soli cambi ~0.10 h (budget 1.0 h)
 - **WARN** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 17.1 s (273-290 s); 2 oltre 15 s: 273-290, 339-354
 - **PASS** ritmo: anni/s per minuto
@@ -94,7 +94,7 @@ Generato da `python -m kit.qa` il 2026-12-25 10:12. Esito complessivo: **WARN**
 
 ## f) Fotogrammi locali
 
-- **PASS** render locale: 8 fotogrammi in 1120 s
+- **PASS** render locale: 8 fotogrammi in 1071 s
   - cities/toulouse/qa/render.log
 - **PASS** foglio contatti
   - cities/toulouse/qa/contact.jpg: guardalo prima del pod (strade come nastri chiari, centro pieno)
