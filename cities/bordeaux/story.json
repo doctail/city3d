@@ -518,6 +518,46 @@
    "water_color": [
     "#857058",
     "#968168"
+   ],
+   "sun_el": 38,
+   "exposure": -2.45,
+   "sky_tint": [
+    0.93,
+    0.97,
+    1.06
+   ],
+   "sky_gain": 2.4,
+   "sky_ramp": [
+    [
+     0.55,
+     0.68,
+     0.84
+    ],
+    [
+     0.07,
+     0.22,
+     0.62
+    ],
+    [
+     0.7,
+     0.8,
+     0.92
+    ],
+    [
+     0.36,
+     0.56,
+     0.86
+    ],
+    [
+     0.17,
+     0.4,
+     0.8
+    ]
+   ],
+   "sun_color": [
+    1.0,
+    0.96,
+    0.9
    ]
   }
  },
@@ -1196,7 +1236,9 @@
      "histfr"
     ],
     "conf": "medium",
-    "note": "740 x 480 m from source; position approximate; absorbed by later walls, disappearance year is a choice."
+    "note": "740 x 480 m from source; position approximate; absorbed by later walls, disappearance year is a choice.",
+    "color": "#bdb5a2",
+    "tower_color": "#aea691"
    },
    {
     "name": "Second wall (1227)",
@@ -1238,7 +1280,9 @@
      "walls"
     ],
     "conf": "low",
-    "note": "Route approximate [not verified]."
+    "note": "Route approximate [not verified].",
+    "color": "#bdb5a2",
+    "tower_color": "#aea691"
    },
    {
     "name": "Third wall (1302-1327)",
@@ -1308,7 +1352,9 @@
      "tourny"
     ],
     "conf": "low",
-    "note": "Route approximate; demolished piecemeal in the 18th century, single year is a choice."
+    "note": "Route approximate; demolished piecemeal in the 18th century, single year is a choice.",
+    "color": "#bdb5a2",
+    "tower_color": "#aea691"
    }
   ],
   "gutting": [
@@ -2623,7 +2669,7 @@
      "The Garonne bends like a half moon.",
      "A small Roman-age town sits on its left bank."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "burd",
      "armes"
@@ -2639,7 +2685,7 @@
      "The Bituriges Vivisci trade here.",
      "The sea is near, the tide reaches the quays."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr",
      "bdxen"
@@ -2656,7 +2702,7 @@
      "In 107 BC Gauls and Germans beat",
      "a Roman army near Burdigala."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "ambush"
     ],
@@ -2672,7 +2718,7 @@
      "Pliny the Elder writes of vines here.",
      "Wine will shape everything that follows."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "wine"
     ],
@@ -2688,7 +2734,7 @@
      "Around AD 70 Burdigala takes over",
      "as capital of the province."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr",
      "burd"
@@ -2704,7 +2750,7 @@
      "Legend links the arena to Galiene,",
      "a princess loved by Charlemagne."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "gallien"
     ],
@@ -2720,7 +2766,7 @@
      "Twenty-four tall columns crown",
      "the Roman city's great monument."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "tutelle",
      "burd"
@@ -2736,7 +2782,7 @@
      "Tetricus is proclaimed emperor here.",
      "He was not even in town."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "tetricus"
     ],
@@ -2752,7 +2798,7 @@
      "Ausonius is born here around 310.",
      "He praises its teachers and its wine."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "ausone"
     ],
@@ -2768,7 +2814,7 @@
      "Ausonius teaches the young Gratian,",
      "then becomes consul in 379."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "ausone"
     ],
@@ -2784,7 +2830,7 @@
      "The city opens its gates",
      "and passes to the Visigothic kingdom."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr"
     ],
@@ -2799,7 +2845,7 @@
      "A chapel rises on an old cemetery:",
      "the future Saint-Seurin."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "seurin"
     ],
@@ -2815,7 +2861,7 @@
      "After the battle of Vouille,",
      "Bordeaux joins the Frankish kingdom."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr"
     ],
@@ -2830,7 +2876,7 @@
      "An army from al-Andalus plunders",
      "the city on its way north."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr",
      "bdxen"
@@ -2846,7 +2892,7 @@
      "Legend: Charlemagne laid the hero's",
      "ivory horn on the altar of Saint-Seurin."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "seurin"
     ],
@@ -2862,7 +2908,7 @@
      "Longships sail up the Garonne",
      "and pillage the city."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr",
      "bdxen"
@@ -2878,7 +2924,7 @@
      "Bordeaux grows again under dukes",
      "who rule a large part of the southwest."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr",
      "bdxen"
@@ -2894,7 +2940,7 @@
      "Eleanor of Aquitaine, about 15,",
      "marries the future king of France here."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "cath"
     ],
@@ -2910,7 +2956,7 @@
      "Eleanor's new husband, Henry,",
      "becomes King of England."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr"
     ],
@@ -2926,7 +2972,7 @@
      "The city holds off a Castilian siege.",
      "King John rewards it with wine orders."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "wine"
     ],
@@ -2942,7 +2988,7 @@
      "The city spills past the Roman wall",
      "and builds a second one."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "walls"
     ],
@@ -2957,7 +3003,7 @@
      "Twelve jurats and a mayor run the city",
      "and guard its walls."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "walls"
     ],
@@ -2973,7 +3019,7 @@
      "One harvest sends thousands of tons of",
      "wine from the region to London."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "wine"
     ],
@@ -2989,7 +3035,7 @@
      "A new ring takes in Saint-Michel",
      "and Sainte-Croix."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "walls"
     ],
@@ -3004,7 +3050,7 @@
      "Edward of Woodstock rules Aquitaine",
      "from Bordeaux."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "bdxen"
     ],
@@ -3020,7 +3066,7 @@
      "Saint-Andre hospital opens",
      "for the sick and the travelers."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr"
     ],
@@ -3036,7 +3082,7 @@
      "Castillon ends English rule.",
      "The crown does not trust the city."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr",
      "trompette"
@@ -3052,7 +3098,7 @@
      "The king gives the city a high court.",
      "Its judges will rule for centuries."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "bdxen"
     ],
@@ -3067,7 +3113,7 @@
      "The motto: only the lilies rule",
      "the moon, the waves, the lion."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "armes"
     ],
@@ -3083,7 +3129,7 @@
      "Pey-Berland stands beside the cathedral",
      "so its bells do not shake it."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "pey"
     ],
@@ -3099,7 +3145,7 @@
      "It rings for fires, alarms",
      "and the start of the grape harvest."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "cloche"
     ],
@@ -3115,7 +3161,7 @@
      "Crowds kill the king's officers.",
      "The city is punished and disarmed."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "pitauds"
     ],
@@ -3130,7 +3176,7 @@
      "Taken away as punishment,",
      "it returns after thirteen years."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "cloche"
     ],
@@ -3146,7 +3192,7 @@
      "The writer of the Essays",
      "runs the city for four years."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr"
     ],
@@ -3162,7 +3208,7 @@
      "About 14,000 people die.",
      "Montaigne stays out of town."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "plague"
     ],
@@ -3178,7 +3224,7 @@
      "Channels drain the swamps west",
      "of the walls, little by little."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "marais"
     ],
@@ -3193,7 +3239,7 @@
      "Royal troops retake the rebel city.",
      "Louis XIV wants a fortress on top of it."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "histfr",
      "trompette"
@@ -3209,7 +3255,7 @@
      "The first slave voyage leaves port.",
      "More than 500 follow until 1837."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "traite"
     ],
@@ -3224,7 +3270,7 @@
      "Vauban razes the Pillars of Tutelle",
      "to clear the guns' field of fire."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "tutelle"
     ],
@@ -3239,7 +3285,7 @@
      "North of the walls, Irish, Dutch and",
      "English merchants run the wine trade."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "chartrons"
     ],
@@ -3255,7 +3301,7 @@
      "Montesquieu sits in the parliament",
      "and sells the wine of his own estate."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "montesquieu"
     ],
@@ -3271,7 +3317,7 @@
      "The royal intendant opens avenues",
      "and gates through the old walls."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "tourny"
     ],
@@ -3287,7 +3333,7 @@
      "The old theatre burns in one night.",
      "The city will build a grander one."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "theatre"
     ],
@@ -3302,7 +3348,7 @@
      "A hurricane throws down the great",
      "spire of Saint-Michel."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "michel"
     ],
@@ -3317,7 +3363,7 @@
      "Archbishop de Rohan begins the palace",
      "that is now City Hall."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "tourny"
     ],
@@ -3333,7 +3379,7 @@
      "The Revolution renames the city",
      "after Benjamin Franklin."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "bdxen"
     ],
@@ -3349,7 +3395,7 @@
      "He finds the river too hard to cross",
      "and orders a bridge."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "pont"
     ],
@@ -3365,7 +3411,7 @@
      "Legend: one per letter of Napoleon",
      "Bonaparte. In truth, budget cuts."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "pont"
     ],
@@ -3381,7 +3427,7 @@
      "The Spanish painter lives in exile",
      "in Bordeaux and dies here."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "goya"
     ],
@@ -3397,7 +3443,7 @@
      "Low one-storey stone houses spread:",
      "about 25,000 of them by 1914."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "echoppe"
     ],
@@ -3413,7 +3459,7 @@
      "The best chateaux are ranked by price.",
      "The list still rules the wine world."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "wine"
     ],
@@ -3429,7 +3475,7 @@
      "With Paris cut off by war, France's",
      "Assembly meets in the Grand Theatre."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "assembly"
     ],
@@ -3444,7 +3490,7 @@
      "Phylloxera ruins the vineyards.",
      "American roots save them."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "wine"
     ],
@@ -3460,7 +3506,7 @@
      "War sends the government",
      "south to Bordeaux again."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "bdxen"
     ],
@@ -3475,7 +3521,7 @@
      "Its origin is a mystery. Egg yolks left",
      "over from wine making may explain it."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "canele"
     ],
@@ -3491,7 +3537,7 @@
      "A World Cup match here turns brutal:",
      "three players are sent off."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "worldcup"
     ],
@@ -3507,7 +3553,7 @@
      "Consul Sousa Mendes signs visas",
      "for refugees, against his orders."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "mendes",
      "bdxen"
@@ -3524,7 +3570,7 @@
      "The Girondins are champions of France.",
      "Five more titles will follow."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "girondins"
     ],
@@ -3540,7 +3586,7 @@
      "An old working quarter is cleared",
      "for towers on raised slabs."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "meriadeck"
     ],
@@ -3555,7 +3601,7 @@
      "More than 40,000 watch the Girondins",
      "face Juventus in the European Cup."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "girondins"
     ],
@@ -3571,7 +3617,7 @@
      "The new tram draws power from the",
      "ground to spare the old facades."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "tram"
     ],
@@ -3586,7 +3632,7 @@
      "A thin sheet of water now reflects",
      "the Place de la Bourse."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "bourse"
     ],
@@ -3602,7 +3648,7 @@
      "UNESCO lists the Port of the Moon.",
      "A whole historic river city, protected."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "bdxen"
     ],
@@ -3617,7 +3663,7 @@
      "A golden swirl rises by the docks:",
      "a museum for the drink that built it."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "bdxen"
     ],
@@ -3633,7 +3679,7 @@
      "Here, never ask for a pain au chocolat.",
      "The South-West has its own word."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "chocolatine"
     ],
@@ -3649,7 +3695,7 @@
      "Bordeaux-Begles win rugby's top cup,",
      "then win it again in 2026."
     ],
-    "hold_s": 5.5,
+    "hold_s": 4.7,
     "src": [
      "rugby"
     ],

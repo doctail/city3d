@@ -48,8 +48,8 @@
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "None",
- "exposure": -2.2,
- "sun_el": 24,
+ "exposure": -2.45,
+ "sun_el": 38,
  "sun_rot": 230,
  "park_trees": 0.02,
  "block_trees": 0.0008,
@@ -188,7 +188,45 @@
    "#d6c8aa",
    "#cfc1a3"
   ],
-  "urban_dark": "#e3d7bf"
+  "urban_dark": "#e3d7bf",
+  "sun_color": [
+   1.0,
+   0.96,
+   0.9
+  ],
+  "sky_tint": [
+   0.93,
+   0.97,
+   1.06
+  ],
+  "sky_ramp": [
+   [
+    0.55,
+    0.68,
+    0.84
+   ],
+   [
+    0.07,
+    0.22,
+    0.62
+   ],
+   [
+    0.7,
+    0.8,
+    0.92
+   ],
+   [
+    0.36,
+    0.56,
+    0.86
+   ],
+   [
+    0.17,
+    0.4,
+    0.8
+   ]
+  ],
+  "sky_gain": 2.4
  },
  "cover": {
   "cam": [
