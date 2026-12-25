@@ -1736,6 +1736,70 @@ for _gr in ((SCHED or {}).get('lm_ground') or []):
         if _y is not None: p_['b0'] = p_['b1'] = _y; _n += 1
         _bb.append(_b + (p_['b0'],))
     log('lm_ground', _gr[0], _n, 'parti rimandate fino al loro appoggio')
+# opt-in (Short di Firenze) SCHED['scaffold'] = {'groups': [[nome, ...]], 'windows': [[f0, f1, anno_finito]]}: impalcature di legno che
+# seguono la pianta a ogni quota (come tools/monument_short/short.py), solo dove si sta ancora costruendo e solo dentro le finestre.
+# Mai sospese: un palo/assito esiste solo se sotto c'e' il suolo del gruppo o un'altra parte (sul ponte: le pile).
+_SC = (SCHED or {}).get('scaffold'); _SCAF = []
+if _SC:
+    from shapely.geometry import MultiPoint, Point
+    from shapely.ops import unary_union
+    _src = []
+    for p_ in PARTS:
+        vs_ = p_['obj'].data.vertices
+        if len(vs_) and any(p_['nm'] in gr_ for gr_ in _SC['groups']):
+            _src.append({'nm': p_['nm'], 'b0': p_['b0'], 'd0': p_['d0'], 'v': [(v_.co.x, v_.co.y, p_['z0'] + v_.co.z) for v_ in vs_]})
+    for p_ in _src:
+        p_['lo'] = min(v_[2] for v_ in p_['v']); p_['hi'] = max(v_[2] for v_ in p_['v']); p_['all'] = MultiPoint([v_[:2] for v_ in p_['v']]).convex_hull
+    _wm = mat('scaffold', srgb('#a07c4e'), 0.9)
+    def _box(V_, F_, x0, y0, x1, y1, w_, za, zb_):   # trave orizzontale (o palo se i due estremi coincidono)
+        dx, dy = x1 - x0, y1 - y0; ln = math.hypot(dx, dy)
+        ux, uy = (dx / ln, dy / ln) if ln > 1e-6 else (1.0, 0.0)
+        if ln <= 1e-6: x0, y0, x1, y1 = x0 - w_, y0, x1 + w_, y1
+        n_ = len(V_)
+        V_ += [(x0 - uy * s_ * w_, y0 + ux * s_ * w_, z_) for z_ in (za, zb_) for s_ in (-1, 1)]
+        V_ += [(x1 - uy * s_ * w_, y1 + ux * s_ * w_, z_) for z_ in (za, zb_) for s_ in (-1, 1)]
+        F_ += [tuple(n_ + i_ for i_ in q_) for q_ in ((0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3))]
+    for gr_ in _SC['groups']:
+        ps_ = [p_ for p_ in _src if p_['nm'] in gr_]
+        if not ps_: continue
+        g0_ = min(p_['lo'] for p_ in ps_); top_ = max(p_['hi'] for p_ in ps_)
+        step_ = max(4.5, (top_ - g0_) / 14.0); z_ = g0_ + step_; lv_ = 0
+        while z_ < top_ + 0.5:
+            cut_ = []
+            for p_ in ps_:
+                if p_['lo'] <= z_ - 0.5 < p_['hi']:
+                    q_ = [v_[:2] for v_ in p_['v'] if v_[2] >= z_ - step_]
+                    h_ = MultiPoint(q_).convex_hull
+                    if h_.area > 0.5: cut_.append(h_)
+            if cut_:
+                under_ = None
+                if lv_:
+                    u_ = [p_['all'] for p_ in _src if p_['lo'] <= z_ - step_ + 0.5 and p_['hi'] >= z_ - step_ - 0.5]   # l'appoggio deve arrivare al piede del palo
+                    under_ = unary_union(u_).buffer(2.2) if u_ else None
+                un_ = unary_union(cut_).buffer(1.6, join_style=2); cells_ = {}   # un oggetto per quota e riquadro di 24 m
+                for pg_ in getattr(un_, 'geoms', [un_]):
+                    if pg_.geom_type != 'Polygon' or pg_.area < 12: continue
+                    ring_ = list(pg_.exterior.simplify(1.0).coords)
+                    for (x0, y0), (x1, y1) in zip(ring_, ring_[1:]):
+                        n_ = max(1, int(math.hypot(x1 - x0, y1 - y0) / 8.0 + 0.99))
+                        for k_ in range(n_):
+                            a_ = (x0 + (x1 - x0) * k_ / n_, y0 + (y1 - y0) * k_ / n_); b_ = (x0 + (x1 - x0) * (k_ + 1) / n_, y0 + (y1 - y0) * (k_ + 1) / n_)
+                            m_ = Point((a_[0] + b_[0]) / 2, (a_[1] + b_[1]) / 2)
+                            pts_ = [a_, ((a_[0] + b_[0]) / 2, (a_[1] + b_[1]) / 2), b_]
+                            if lv_ and (under_ is None or not all(under_.covers(Point(q_)) for q_ in pts_)): continue
+                            near_ = [p_ for p_ in ps_ if p_['all'].distance(m_) < 4.5]
+                            if not near_: continue
+                            V_, F_, near0_ = cells_.setdefault((int(m_.x // 24), int(m_.y // 24)), ([], [], {}))
+                            near0_.update((id(p_), p_) for p_ in near_)
+                            _box(V_, F_, a_[0], a_[1], b_[0], b_[1], 0.6, z_ - 0.3, z_)                     # assito
+                            _box(V_, F_, a_[0], a_[1], b_[0], b_[1], 0.1, z_ + 1.0, z_ + 1.25)              # corrente
+                            for q_ in pts_[:2]: _box(V_, F_, q_[0], q_[1], q_[0], q_[1], 0.2, z_ - step_, z_ + 1.25)   # pali
+                for V_, F_, near0_ in cells_.values():
+                    me_ = bpy.data.meshes.new('scaf'); me_.from_pydata(V_, [], F_); me_.materials.append(_wm)
+                    o_ = bpy.data.objects.new(f'scaf_{len(_SCAF)}', me_); sc.collection.objects.link(o_); o_.location.z = -5000.0   # poi la muove setvis
+                    _SCAF.append((o_, z_, step_, g0_, list(near0_.values())))
+            z_ += step_; lv_ += 1
+    log('impalcature:', len(_SCAF), 'pezzi')
 if CITY.get('merge_parts') and PARTS:
     from mathutils import Matrix as _Mx
     _grp = {}
@@ -1767,6 +1831,28 @@ for _gr in ((SCHED or {}).get('lm_ground') or []):
     for p_ in _ps:
         p_['obj'].data.transform(__import__('mathutils').Matrix.Translation((0, 0, p_['z0'] - _g0))); p_['z0'] = _g0; p_['obj'].location.z = _g0
     log('lm_ground', _gr[0], len(_ps), 'oggetti dal suolo a %.1f m' % _g0)
+# opt-in (Short di Firenze) SCHED['night_glow'] = {'names': [...], 'strength': k, 'exp': e}: nella sola passata notturna i monumenti
+# inquadrati hanno le luci calde (come short.py), col colore della pietra; 'exp' schiarisce la notte. Senza chiave nulla cambia.
+_NG = (SCHED or {}).get('night_glow') if NIGHT else None
+if _NG:
+    _gm = CM.copy(); _gm.name = 'city_glow'; _nt = _gm.node_tree; _N = _nt.nodes; _L = _nt.links.new
+    def _mn(op, a_, b_):
+        n_ = _N.new('ShaderNodeMath'); n_.operation = op
+        for i_, v_ in enumerate((a_, b_)):
+            if isinstance(v_, (int, float)): n_.inputs[i_].default_value = v_
+            else: _L(v_, n_.inputs[i_])
+        return n_.outputs[0]
+    _ca = _N.new('ShaderNodeVertexColor'); _ca.layer_name = 'col'
+    _mul = _N.new('ShaderNodeVectorMath'); _mul.operation = 'MULTIPLY'; _gam = _N.new('ShaderNodeGamma'); _L(_ca.outputs['Color'], _gam.inputs['Color']); _gam.inputs['Gamma'].default_value = 0.55; _L(_gam.outputs[0], _mul.inputs[0]); _mul.inputs[1].default_value = (1.0, 0.68, 0.38)   # gamma: anche la pietra scura si legge
+    _ge = _N.new('ShaderNodeNewGeometry'); _sn = _N.new('ShaderNodeSeparateXYZ'); _L(_ge.outputs['True Normal'], _sn.inputs[0])
+    _face = _mn('ADD', _mn('ADD', _mn('MULTIPLY', _mn('ABSOLUTE', _sn.outputs['X'], 0), 0.45), _mn('MULTIPLY', _mn('ABSOLUTE', _sn.outputs['Y'], 0), 0.2)), 0.45)
+    _k = _mn('MULTIPLY', _mn('MULTIPLY', _face, _mn('SUBTRACT', 1.0, _mn('MULTIPLY', _mn('MAXIMUM', _sn.outputs['Z'], 0.0), 0.55))), float(_NG['strength']))
+    _em = _N.new('ShaderNodeEmission'); _L(_mul.outputs[0], _em.inputs['Color']); _L(_k, _em.inputs['Strength'])
+    _out = _N['Material Output']; _add = _N.new('ShaderNodeAddShader'); _L(_out.inputs['Surface'].links[0].from_socket, _add.inputs[0]); _L(_em.outputs[0], _add.inputs[1]); _L(_add.outputs[0], _out.inputs['Surface'])
+    _n = 0
+    for p_ in PARTS:
+        if p_['nm'] in _NG['names'] and len(p_['obj'].data.materials): p_['obj'].data.materials[0] = _gm; _n += 1
+    log('night_glow: oggetti illuminati', _n)
 # alberi "cotti" in geometria statica (DOPO il rilievo: gli alberi nascono gia' sul suolo spostato, niente 3,5 milioni
 # di vertici da spostare, e nessuna copia del depsgraph raddoppiata dalle modifiche al suolo): spostare un oggetto con istanze generate al volo costringe Cycles a rifare tutto
 _dg = bpy.context.evaluated_depsgraph_get(); nb = 0
@@ -2043,6 +2129,7 @@ for _fi, f in enumerate(_FRAMES):
     t_ = time.time(); sc.frame_set(f); fv = _fv(f); y_ = YF[fv]
     if CITY.get('exposure_years'):   # opt-in (Firenze) [[anno, esposizione]]: la citta' moderna, piu' fitta, non diventa scura
         sc.view_settings.exposure = float(_np.interp(y_, *zip(*CITY['exposure_years']))) + float(ST.get('exp_' + LIGHT, 0.0))
+        sc.view_settings.exposure += float(((SCHED or {}).get('light_exp') or {}).get(LIGHT, 0.0))   # opt-in (Short): notte e tramonto piu' leggibili
     _l = lens_at(f)
     if _VIEWS:
         _v = _VIEWS[_fi]; path = os.path.join(OUT, f'{_v[0]}.{EXT}'); y_ = YF[fv] = float(_v[1]); co.location = _v[2:5]; tg.location = _v[5:8]; _l = float(_v[8]); DF[fv] = float(CITY.get('dur_min', 0.4))
@@ -2066,6 +2153,20 @@ for _fi, f in enumerate(_FRAMES):
     for o_, kind, thr in VIS:
         yv_ = _lm_year(FIRE_LM[o_.name], fv) if (FIRE_LM and _LMY and o_.name in FIRE_LM) else y_
         setvis(o_, (yv_ < thr) if kind == 'appear' else (yv_ >= thr) if kind == 'vanish' else not (thr[0] <= yv_ < thr[1]))
+    if _SCAF:
+        yfin_ = next((w_[2] for w_ in _SC['windows'] if w_[0] <= f <= w_[1]), None); gc_ = {}
+        for o_, z_, step_, g0_, near_ in _SCAF:
+            on_ = False
+            if yfin_ is not None:
+                h_ = 0.0; work_ = False
+                for p_ in near_:
+                    if p_['d0'] is not None and p_['d0'] <= yfin_: continue
+                    g_ = gc_.get(id(p_))
+                    if g_ is None: g_ = gc_[id(p_)] = growth(p_, fv)
+                    if g_ >= 0.002: h_ = max(h_, g0_ + min(g_, 1.0) * (p_['hi'] - g0_))
+                    if p_['b0'] <= yfin_ and g_ < 0.995 and p_['hi'] > z_ - step_: work_ = True
+                on_ = work_ and h_ > 0 and z_ <= h_ + step_
+            setvis(o_, not on_)
     if SHIPS:
         if _SW: SHIPS.set_count(_SW[(_ONLY or [f]).index(f)])
         SHIPS.update(f, FPS, y_)
