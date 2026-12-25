@@ -89,6 +89,8 @@ os.makedirs(DATA, exist_ok=True)
 json.dump(B, open(os.path.join(DATA, 'buildings.json'), 'w'), separators=(',', ':'))
 for b in B:   # prima del 1850 niente sagome da palazzo moderno (altezza massima 16 m)
     if b['y'] < 1850 and b['h'] >= 16: b['h'] = 11.0   # date BDNB sospette: niente torrette isolate
+for b in B:   # tre blocchi isolati dietro il Capitole, data BDNB (1738-1745) non credibile: visti nel render
+    if b['i'] in ('bdnb-bg-FJ9E-7WBP-45VN', 'bdnb-bg-YX32-17MW-N8RG', 'bdnb-bg-QGYW-9ZKG-XGQ6'): b['y'] = 1900
 M['pack'] = {'parti_poligono': len(B), 'gruppi': len(pk), 'gruppi_stimati': len(est), 'come': dict(how), 'y0_dopo_stima': sum(1 for b in B if b['y'] <= 0), 'y_min': min(b['y'] for b in B), 'y_<1200': sum(1 for b in B if b['y'] < 1200)}
 # dove sono stimati: per arrondissement e per cella 1 km
 byk = collections.Counter(r[1] for r in pk if not r[2]); M['pack']['stimati_per_insee'] = dict(byk.most_common(20))
