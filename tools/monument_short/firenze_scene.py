@@ -14,7 +14,7 @@ TEST_U = [0.0, 2.2, 4.2, 6.0]
 # c = centro inquadrato (metri, z gia' col rilievo), az = da che parte sta la camera (gradi da nord), el, d; years = (secondo, anno)
 # Il primo e l'ultimo tratto sono il monumento finito: il video torna indietro, lo ricostruisce e chiude dove era partito.
 SHORTS = [
-    dict(slug='florence_cathedral', name='FLORENCE CATHEDRAL', sub='DUOMO, BELL TOWER, BAPTISTERY', c=(170, 192, 55), az=245, el=31, d=305, sway=3,
+    dict(slug='florence_cathedral', name='FLORENCE CATHEDRAL', sub='DUOMO, BELL TOWER, BAPTISTERY', c=(170, 192, 40), az=245, el=31, d=345, sway=3,
          years=[(0, 1890), (0.6, 1890), (1.3, 1295), (1.5, 1295), (2.9, 1359), (3.7, 1419), (5.0, 1440), (5.4, 1472), (5.7, 1868), (6.6, 1890), (8, 1890)]),
     dict(slug='palazzo_vecchio', name='PALAZZO VECCHIO', sub='LOGGIA DEI LANZI, DAVID, UFFIZI', c=(150, -268, 40), az=308, el=35, d=340,
          years=[(0, 1600), (0.6, 1600), (1.3, 1295), (1.5, 1297), (3.1, 1323), (3.5, 1374), (4.3, 1384), (4.7, 1501), (5.2, 1506), (5.5, 1558), (6.7, 1583), (7.0, 1600), (8, 1600)]),
@@ -79,8 +79,8 @@ def label(src, s, year, dst):
         while f.getlength(txt) > 960 * k and size > 24:
             size -= 2; f = ImageFont.truetype(FONT, int(size * k))
         d.text((im.width / 2, y * k), txt, font=f, fill=(255, 250, 240), anchor='mm', stroke_width=max(1, int(edge * k)), stroke_fill=(20, 14, 10))
-    put(230, str(year), 190, 7); put(368, 'FLORENCE', 50, 4)
-    put(1490, s['name'], 68, 5); put(1566, s['sub'], 36, 3)
+    put(200, str(year), 180, 7); put(320, 'FLORENCE', 48, 4)
+    put(1540, s['name'], 68, 5); put(1614, s['sub'], 36, 3)
     im.save(dst, quality=95)
 
 
