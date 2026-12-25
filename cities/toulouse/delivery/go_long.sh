@@ -1,7 +1,7 @@
 #!/bin/bash
 # Toulouse LONG: 660 s, 15.840 fotogrammi, TUTTI renderizzati sul pod (niente SPARSE). Il GO lo da' la chat.
 # Si ferma con "STOP:" o "ERRORE:" (exit diverso da 0) se GPU, commit, file o rilancio non vanno.
-PIN=27469f5
+PIN=2c0817e
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
