@@ -615,3 +615,69 @@ def bdx_citadel(ctx):
         B.prism(q, 0, 10, ST, A_STONE, 0.38, 'keep', simp=0); B.hip(q, 10, 5.5, SLATE, 0.45)
     _cyl(B, F, 0, 0, 0.4, 0.6, 18, DARK, 1.0, 'keep', 4)
     return B
+
+
+@preset('bdx_sub_base')
+def bdx_sub_base(ctx):
+    """Base sottomarina: 245 x 162 m, 20 m, 11 alveoli sul bacino (-v), tetto spesso a travi (Fangrost), bunker annesso
+    48 x 73 a nord-ovest. u = lungo il bacino."""
+    B, F = Builder(ctx), ctx.F
+    C, C2, C3, DK = '#8f8e88', '#77766f', '#a5a39a', '#22262a'
+    A, D, H = 122.5, 81.0, 20.0
+    _box(B, F, -A, A, -D + 22, D, -3, 14, C, 0.1, 'body')
+    step = 2 * A / 11
+    for i in range(12):   # setti fra gli alveoli, sporgenti nel bacino
+        s = -A + i * step
+        _box(B, F, max(-A, s - 3.6), min(A, s + 3.6), -D, -D + 22, -3, 14, C3, 0.2, 'body')
+    for i in range(11):
+        s0, s1 = -A + i * step + 3.6, -A + (i + 1) * step - 3.6
+        _box(B, F, s0, s1, -D + 21.4, -D + 21.9, -1.4, 11.5, DK, 0.25, 'pens')     # buio in fondo all'alveolo
+        _box(B, F, s0, s1, -D, -D + 22, -1.45, -1.3, DK, 0.22, 'pens')             # acqua scura dentro
+        _box(B, F, s0, s1, -D + 1.5, -D + 22, 11.5, 14, C2, 0.3, 'pens')           # architrave arretrata
+    _box(B, F, -A - 1.5, A + 1.5, -D - 1.5, D + 1.5, 14, H - 3.5, C, 0.4, 'roof')
+    for k in range(int(2 * A / 7)):   # feritoie sotto il tetto
+        s = -A + 4 + k * 7
+        if s < A - 2:
+            for t in (-D - 1.6, D + 1.6): _box(B, F, s, s + 2.2, t - 0.15, t + 0.15, 14.8, 15.8, DK, 0.42, 'roof')
+    _box(B, F, -A - 3.5, A + 3.5, -D - 3.5, D + 3.5, H - 3.5, H, C2, 0.5, 'roof')
+    k = -A + 2
+    while k < A:   # griglia di travi sul tetto
+        _box(B, F, k, k + 3.0, -D - 2, D * 0.55, H, H + 2.2, C3, 0.65, 'roof'); k += 8.5
+    for t in (-D + 4, -20, D * 0.5): _box(B, F, -A - 1, A + 1, t - 1.6, t + 1.6, H + 2.2, H + 3.0, C, 0.75, 'roof')
+    _box(B, F, -A - 48, -A - 3.5, 8, D, -3, 17, C3, 0.6, 'annex'); _box(B, F, -A - 49.5, -A - 3.5, 6.5, D + 1.5, 17, 20, C2, 0.7, 'annex')
+    for j in range(5): _box(B, F, -A - 48.2, -A - 47.8, 16 + j * 13, 22 + j * 13, 6, 9, DK, 0.72, 'annex')
+    return B
+
+
+@preset('bdx_chaban')
+def bdx_chaban(ctx):
+    """Pont Jacques Chaban-Delmas: 575 m, 4 piloni di 77 m su isolotti, campata mobile di 117 m (mostrata sollevata).
+    Usa lm.line (centro = meta' del fiume)."""
+    B = Builder(ctx)
+    (x0, y0), (x1, y1) = ctx.line[0], ctx.line[-1]
+    L0 = math.hypot(x1 - x0, y1 - y0); ux, uy = (x1 - x0) / L0, (y1 - y0) / L0; vx, vy = -uy, ux
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    half, lift, hw, dz, up = 287.5, 58.5, float(ctx.g('w', 32.0)) / 2, 11.0, float(ctx.g('raised_z', 40.0))
+    STEEL, CONC, DECK = '#c9ced3', '#b9b4a8', '#6e7278'
+    def P(s, t): return (cx + ux * s + vx * t, cy + uy * s + vy * t)
+    def quad(s0, s1, t0, t1, z0, z1, c, f, g):
+        B.prism([list(P(s0, t0)), list(P(s1, t0)), list(P(s1, t1)), list(P(s0, t1))], z0, z1, c, A_STONE, f, g, simp=0)
+    for sg in (-1, 1):
+        for i in range(1, 5):   # pile delle campate d'approccio
+            s = sg * (lift + 8 + i * (half - lift - 8) / 5)
+            quad(s - 2.5, s + 2.5, -hw * 0.6, hw * 0.6, -2.5, dz - 2.4, CONC, 0.1 + 0.02 * i, 'piers')
+        quad(*sorted((sg * lift, sg * half)), -hw, hw, dz - 2.4, dz, STEEL, 0.3, 'deck')
+        quad(*sorted((sg * lift, sg * half)), -hw * 0.7, hw * 0.7, dz, dz + 0.3, DECK, 0.32, 'deck')
+    for se in (-1, 1):
+        for te in (-1, 1):
+            s, t = se * (lift + 5), te * (hw + 3)
+            x, y = P(s, t)
+            B.cyl(x, y, 8.0, -2.5, 3.0, CONC, A_STONE, 0.15, 'piers', 16)
+            B.cone(x, y, 4.2, 3.3, 3.0, 30, STEEL, A_STONE, 0.45, 'pylons', 10)
+            B.cone(x, y, 3.3, 2.2, 30, 72, STEEL, A_STONE, 0.6, 'pylons', 10)
+            B.cyl(x, y, 3.0, 72, 77, '#8d9aa6', A_STONE, 0.7, 'pylons', 10)
+            for k in (-1, 1): B.beam((x, y, 70), (*P(se * (lift - 2 - 14 * (k > 0)), te * hw), up + 1), 0.7, 0.7, '#4f5a62', A_STONE, 0.9, 'cables')
+    quad(-lift, lift, -hw, hw, up - 3.0, up, STEEL, 0.8, 'span')
+    quad(-lift, lift, -hw * 0.7, hw * 0.7, up, up + 0.3, DECK, 0.82, 'span')
+    for te in (-1, 1): quad(-lift, lift, te * hw - 0.4, te * hw + 0.4, up, up + 1.6, '#eef0f2', 0.85, 'span')
+    return B

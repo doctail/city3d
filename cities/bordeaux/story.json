@@ -512,7 +512,20 @@
     "#b28069",
     "#8f8c88",
     "#9b948a"
-   ]
+   ],
+   "roof_mix": {
+    "flat_old": 0.06,
+    "flat_new": 0.35,
+    "spread": 0.2,
+    "flat": [
+     "#96928a",
+     "#a9a498",
+     "#84858a",
+     "#b4ab99"
+    ],
+    "shade": 0.14,
+    "wall_long": "#bcb199"
+   }
   },
   "look": {
    "water_color": [
@@ -558,6 +571,18 @@
     1.0,
     0.96,
     0.9
+   ]
+  },
+  "city_overrides": {
+   "fields_style": "parcels",
+   "olive_share": 0.0,
+   "parcel_scale": 0.006,
+   "field_colors": [
+    "#66753f",
+    "#7f8450",
+    "#918c5e",
+    "#5a6c38",
+    "#9a936c"
    ]
   }
  },
@@ -1228,8 +1253,8 @@
      290
     ],
     "demolished": 1300,
-    "height": 10,
-    "width": 5,
+    "height": 14,
+    "width": 9,
     "towers_every_m": 55,
     "src": [
      "burd",
@@ -1237,8 +1262,8 @@
     ],
     "conf": "medium",
     "note": "740 x 480 m from source; position approximate; absorbed by later walls, disappearance year is a choice.",
-    "color": "#bdb5a2",
-    "tower_color": "#aea691"
+    "color": "#ddd7c6",
+    "tower_color": "#d2cab5"
    },
    {
     "name": "Second wall (1227)",
@@ -1273,16 +1298,16 @@
      1227
     ],
     "demolished": 1750,
-    "height": 9,
-    "width": 3,
+    "height": 11,
+    "width": 4.5,
     "towers_every_m": 60,
     "src": [
      "walls"
     ],
     "conf": "low",
     "note": "Route approximate [not verified].",
-    "color": "#bdb5a2",
-    "tower_color": "#aea691"
+    "color": "#ddd7c6",
+    "tower_color": "#d2cab5"
    },
    {
     "name": "Third wall (1302-1327)",
@@ -1337,8 +1362,8 @@
      1327
     ],
     "demolished": 1750,
-    "height": 10,
-    "width": 3,
+    "height": 11,
+    "width": 4.5,
     "towers_every_m": 60,
     "keep": [
      [
@@ -1353,8 +1378,8 @@
     ],
     "conf": "low",
     "note": "Route approximate; demolished piecemeal in the 18th century, single year is a choice.",
-    "color": "#bdb5a2",
-    "tower_color": "#aea691"
+    "color": "#ddd7c6",
+    "tower_color": "#d2cab5"
    }
   ],
   "gutting": [
@@ -1690,28 +1715,6 @@
      "timeline"
     ],
     "conf": "medium",
-    "note": "Line approximate; check against OSM."
-   },
-   {
-    "name": "Pont Jacques Chaban-Delmas",
-    "line": [
-     [
-      44.859,
-      -0.5545
-     ],
-     [
-      44.857,
-      -0.5478
-     ]
-    ],
-    "w": 40,
-    "y": 2013.2,
-    "d": null,
-    "snap_land": true,
-    "src": [
-     "chaban"
-    ],
-    "conf": "high",
     "note": "Line approximate; check against OSM."
    }
   ]
@@ -2294,18 +2297,14 @@
   },
   {
    "name": "Submarine base",
-   "kind": "generic_footprint",
+   "kind": "bdx_sub_base",
    "at": [
-    44.869,
-    -0.559
+    44.870051,
+    -0.558538
    ],
    "footprint": "none",
    "params": {
-    "l": 245,
-    "w": 162,
-    "h": 20,
-    "roof": "flat",
-    "c": "concrete"
+    "ang": -48
    },
    "phases": [
     {
@@ -2318,7 +2317,7 @@
     "base"
    ],
    "conf": "high",
-   "note": "Shape stylised; size and orientation approximate [not verified]."
+   "note": "Stylised from published dimensions; details approximate."
   },
   {
    "name": "Cite du Vin",
@@ -2375,6 +2374,36 @@
    ],
    "conf": "high",
    "note": "Stylised from published dimensions; details approximate."
+  },
+  {
+   "name": "Pont Jacques Chaban-Delmas",
+   "kind": "bdx_chaban",
+   "line": [
+    [
+     44.859,
+     -0.5545
+    ],
+    [
+     44.857,
+     -0.5478
+    ]
+   ],
+   "params": {
+    "w": 32
+   },
+   "footprint": "none",
+   "phases": [
+    {
+     "y": 2009,
+     "y1": 2013.2
+    }
+   ],
+   "label": true,
+   "src": [
+    "chaban"
+   ],
+   "conf": "high",
+   "note": "Stylised; lift span shown raised."
   }
  ],
  "regia": {
@@ -2409,7 +2438,9 @@
      "histfr"
     ],
     "conf": "medium",
-    "weight": 6
+    "weight": 6,
+    "orbit_d": 1100,
+    "orbit_el": 42
    },
    {
     "y0": 1096,
@@ -2452,7 +2483,10 @@
      "cailhau"
     ],
     "conf": "high",
-    "weight": 6
+    "weight": 6,
+    "orbit_az": 80,
+    "orbit_el": 38,
+    "orbit_d": 170
    },
    {
     "y0": 1676,
@@ -2511,7 +2545,10 @@
      "pont"
     ],
     "conf": "high",
-    "weight": "max"
+    "weight": "max",
+    "orbit_d": 620,
+    "orbit_el": 28,
+    "orbit_az": 160
    },
    {
     "y0": 1902,
@@ -2525,7 +2562,9 @@
      "quinc"
     ],
     "conf": "high",
-    "weight": 6
+    "weight": 6,
+    "orbit_d": 230,
+    "orbit_el": 22
    },
    {
     "y0": 1943,
@@ -2652,24 +2691,50 @@
       "The submarine base (1943)"
      ],
      "cam": [
-      1050,
-      3000,
-      430
+      1290,
+      3190,
+      190
      ],
      "look": [
-      1600,
-      3590
+      1620,
+      3560
      ],
      "city": [
-      0,
-      0
+      1620,
+      3560
      ],
      "sweep": 30,
      "blend": 3.0,
      "lift": 0,
      "pivot": [
-      1600,
-      3590
+      1620,
+      3560
+     ]
+    },
+    {
+     "target": "Pont Jacques Chaban-Delmas",
+     "titles": [
+      "A bridge that lifts (2013)"
+     ],
+     "cam": [
+      1983,
+      1679,
+      190
+     ],
+     "look": [
+      2214,
+      2233
+     ],
+     "city": [
+      2214,
+      2233
+     ],
+     "sweep": 30,
+     "blend": 3.0,
+     "lift": 0,
+     "pivot": [
+      2214,
+      2233
      ]
     }
    ]
@@ -3185,7 +3250,10 @@
     "conf": "medium",
     "target": "Grosse Cloche",
     "shot": "close",
-    "kind": "tradition"
+    "kind": "tradition",
+    "orbit_az": 345,
+    "orbit_el": 46,
+    "orbit_d": 190
    },
    {
     "y": 1548,
@@ -3216,7 +3284,10 @@
     "conf": "medium",
     "target": "Grosse Cloche",
     "shot": "close",
-    "kind": "tradition"
+    "kind": "tradition",
+    "orbit_az": 345,
+    "orbit_el": 46,
+    "orbit_d": 190
    },
    {
     "y": 1581,

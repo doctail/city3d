@@ -73,11 +73,11 @@
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
  "field_colors": [
-  "#6f7a3c",
-  "#7c8442",
-  "#8c8a52",
-  "#6a7539",
-  "#94905c"
+  "#66753f",
+  "#7f8450",
+  "#918c5e",
+  "#5a6c38",
+  "#9a936c"
  ],
  "style": {
   "haze": [
@@ -226,7 +226,20 @@
     0.8
    ]
   ],
-  "sky_gain": 2.4
+  "sky_gain": 2.4,
+  "roof_mix": {
+   "flat_old": 0.06,
+   "flat_new": 0.35,
+   "spread": 0.2,
+   "flat": [
+    "#96928a",
+    "#a9a498",
+    "#84858a",
+    "#b4ab99"
+   ],
+   "shade": 0.14,
+   "wall_long": "#bcb199"
+  }
  },
  "cover": {
   "cam": [
@@ -251,5 +264,8 @@
    15840,
    22
   ]
- ]
+ ],
+ "fields_style": "parcels",
+ "olive_share": 0.0,
+ "parcel_scale": 0.006
 }
