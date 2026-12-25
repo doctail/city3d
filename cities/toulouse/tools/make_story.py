@@ -56,14 +56,14 @@ c(418, 'Capital of the Visigoths', 'For nearly a century, a kingdom is ruled fro
 c(507, 'Clovis wins at Vouille', 'The Visigoths lose Toulouse and move on to Spain.', '', 'MET')
 c(721, 'The siege is broken', 'Duke Eudes of Aquitaine routs the army of al-Samh.', '', 'LAR')
 c(1080, 'Saint-Sernin begins', 'A vast brick church for pilgrims on the road to Santiago.', '', 'SER', 'Saint-Sernin')
-c(1096, 'A pope at the altar', 'Urban II consecrates the new church.', '', 'SER', 'Saint-Sernin')
+c(1096, 'A pope at the altar', 'Urban II consecrates the new church.', '', 'SER', SER)
 c(1180, 'Shares in a watermill', 'The Bazacle mills are run by partners who own shares.', '', 'TL', area(43.6055, 1.4320, 200), 'food', conf='low')
 c(1189, 'The Capitouls', 'The count recognizes a city council. It rules until 1789.', '', 'MET', CAPI, ch='Crusade and Capitouls')
 c(1218, 'A stone thrown by women', 'Simon de Montfort besieges Toulouse. A catapult worked by', 'women kills him, says the chronicle.', 'HER', area(43.5940, 1.4450, 300), 'people')
 c(1229, 'Peace and a university', 'The treaty of 1229 also founds the university.', '', 'MET', SER)
-c(1230, 'The Jacobins', "The Dominicans' mother church rises in brick.", '', 'JAC', 'Jacobins')
+c(1230, 'The Jacobins', "The Dominicans' mother church rises in brick.", '', 'JAC', area(43.60375, 1.44035, 180))
 c(1323, 'Seven poets', 'Seven troubadours launch a poetry contest.', 'The Floral Games still exist.', 'ISA', CAPI, 'tradition')
-c(1369, 'A saint comes to rest', 'The relics of Thomas Aquinas arrive at the Jacobins.', '', 'JAC', 'Jacobins', 'people')
+c(1369, 'A saint comes to rest', 'The relics of Thomas Aquinas arrive at the Jacobins.', '', 'JAC', area(43.60375, 1.44035, 180), 'people')
 c(1443, 'A Parliament of its own', 'The first royal high court outside Paris is confirmed.', '', 'MET', area(43.5940, 1.4450, 300))
 c(1463, 'The great fire', 'A blaze starts in a bakery. Two thirds of the city burn.', '', 'MET', NOW, ch='Woad and brick', conf='high')
 c(1500, 'The woman who never was?', 'Clemence Isaure, patron of the poets.', 'Historians doubt she existed.', 'ISA', CAPI, 'legend')
@@ -122,15 +122,15 @@ for y, t, a, b, kind, s, tg, ch, conf in C:
     cards.append(d)
 
 def lm(name, kind, at, y0, y1, s, fp='none', **p):
-    p.setdefault('roof_c', '#b98672')
+    p.setdefault('roof_c', '#c19481')
     return {'name': name, 'kind': kind, 'at': at, 'footprint': fp, 'params': p, 'phases': [{'y': y0, 'y1': y1}], 'label': True, 'src': [s], 'conf': 'medium'}
-BR = '#c59080'; BR2 = '#bb8676'   # mattone rosato spento (mai arancio)
+BR = '#d5a797'; BR2 = '#ca9a8a'   # mattone rosato spento (mai arancio)
 landmarks = [
  lm('Saint-Sernin', 'cathedral', [43.60838, 1.44197], 1080, 1120, 'SER', l=115, w=64, nave_h=22, aisle_h=14, crossing='spire', tower_h=65, ang=8, c=BR),
  lm('Jacobins', 'church', [43.60375, 1.44035], 1230, 1335, 'JAC', l=80, w=22, nave_h=30, tower_h=45, ang=0, c=BR2),
  lm('Cathedral', 'cathedral', [43.60000, 1.45070], 1272, 1310, 'TL', l=100, w=40, nave_h=28, tower_h=45, ang=5, c=BR),
  lm('Hotel d\'Assezat', 'palace_courtyard', [43.60038, 1.44188], 1555, 1562, 'TL', l=40, w=35, h=18, ang=10, c=BR),
- lm('Capitole', 'palace_courtyard', [43.60440, 1.44440], 1750, 1760, 'CAP', l=125, w=70, h=20, ang=97, c=BR),
+ lm('Capitole', 'palace_courtyard', [43.60440, 1.44440], 1750, 1760, 'CAP', l=125, w=70, h=20, ang=277, c=BR),
  lm('La Grave dome', 'church_dome', [43.60080, 1.43160], 1758, 1845, 'TL', size=34, c=BR, dome_c='#5f8f7c'),
  lm('Matabiau station', 'station', [43.61140, 1.45360], 1903, 1905, 'GAR', l=110, w=50, h=16, ang=80),
 ]
@@ -207,7 +207,7 @@ city = {'slug': 'toulouse', 'name': 'Toulouse', 'country': 'France', 'lat0': LAT
    (900, 'County of Toulouse', ['#b22222', '#f2c230']), (1271, 'Kingdom of France', ['#1f3f9e', '#d4af37']), (1792, 'French Republic', ['#0055a4', '#ffffff', '#ef4135'])]]}
 story = {'version': 1, 'city': city, 'sources': sources, 'history': hist, 'landmarks': landmarks,
  'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'soste': soste, 'rmin': 0.5, 'rmax': 8.0, 'lm_recap': True,
-           'orbit': {'deg_s': 2.0, 'el': 36, 'dem': True, 'terrain_z': True, 'c_path': CP,
+           'orbit': {'deg_s': 2.5, 'el': 36, 'spin': {'until_t': 175, 'deg_s': 4.0, 'ramp': 14}, 'early': {'until_t': 165, 'deg_s': 2.5, 'pan': 0.6, 'pull': 0.2}, 'alt_pull': True, 'dem': True, 'terrain_z': True, 'c_path': CP,
                      'alt_path': [[-10, 600], [1100, 900], [1700, 1300], [1860, 1900], [1930, 2600], [1975, 3600], [2026, 4000]]}},
  'montaggio': {'style': 'mattia', 'channel': 'Timelapse Cities', 'open': [], 'title': ['TOULOUSE', '10 BC TO NOW'], 'end': ['TOULOUSE · 2,000 YEARS', 'WHICH CITY NEXT?'], 'label_years': True, 'cards': cards}}
 json.dump(story, open('cities/toulouse/story.json', 'w'), indent=1, ensure_ascii=False)

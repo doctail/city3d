@@ -2461,8 +2461,8 @@
     "crossing": "spire",
     "tower_h": 65,
     "ang": 8,
-    "c": "#c59080",
-    "roof_c": "#b98672"
+    "c": "#d5a797",
+    "roof_c": "#c19481"
    },
    "phases": [
     {
@@ -2490,8 +2490,8 @@
     "nave_h": 30,
     "tower_h": 45,
     "ang": 0,
-    "c": "#bb8676",
-    "roof_c": "#b98672"
+    "c": "#ca9a8a",
+    "roof_c": "#c19481"
    },
    "phases": [
     {
@@ -2519,8 +2519,8 @@
     "nave_h": 28,
     "tower_h": 45,
     "ang": 5,
-    "c": "#c59080",
-    "roof_c": "#b98672"
+    "c": "#d5a797",
+    "roof_c": "#c19481"
    },
    "phases": [
     {
@@ -2547,8 +2547,8 @@
     "w": 35,
     "h": 18,
     "ang": 10,
-    "c": "#c59080",
-    "roof_c": "#b98672"
+    "c": "#d5a797",
+    "roof_c": "#c19481"
    },
    "phases": [
     {
@@ -2574,9 +2574,9 @@
     "l": 125,
     "w": 70,
     "h": 20,
-    "ang": 97,
-    "c": "#c59080",
-    "roof_c": "#b98672"
+    "ang": 277,
+    "c": "#d5a797",
+    "roof_c": "#c19481"
    },
    "phases": [
     {
@@ -2600,9 +2600,9 @@
    "footprint": "none",
    "params": {
     "size": 34,
-    "c": "#c59080",
+    "c": "#d5a797",
     "dome_c": "#5f8f7c",
-    "roof_c": "#b98672"
+    "roof_c": "#c19481"
    },
    "phases": [
     {
@@ -2629,7 +2629,7 @@
     "w": 50,
     "h": 16,
     "ang": 80,
-    "roof_c": "#b98672"
+    "roof_c": "#c19481"
    },
    "phases": [
     {
@@ -2788,8 +2788,20 @@
   "rmax": 8.0,
   "lm_recap": true,
   "orbit": {
-   "deg_s": 2.0,
+   "deg_s": 2.5,
    "el": 36,
+   "spin": {
+    "until_t": 175,
+    "deg_s": 4.0,
+    "ramp": 14
+   },
+   "early": {
+    "until_t": 165,
+    "deg_s": 2.5,
+    "pan": 0.6,
+    "pull": 0.2
+   },
+   "alt_pull": true,
    "dem": true,
    "terrain_z": true,
    "c_path": [
@@ -3302,7 +3314,7 @@
      "SER"
     ],
     "conf": "medium",
-    "target": "Saint-Sernin",
+    "target": "area:[43.6084,1.442,250]",
     "shot": "medium"
    },
    {
@@ -3391,7 +3403,7 @@
      "JAC"
     ],
     "conf": "medium",
-    "target": "Jacobins",
+    "target": "area:[43.60375,1.44035,180]",
     "shot": "medium"
    },
    {
@@ -3435,7 +3447,7 @@
      "JAC"
     ],
     "conf": "medium",
-    "target": "Jacobins",
+    "target": "area:[43.60375,1.44035,180]",
     "shot": "medium",
     "kind": "people"
    },
