@@ -2627,21 +2627,18 @@
   },
   {
    "name": "Capitole",
-   "kind": "palace_courtyard",
+   "kind": "toulouse_capitole",
    "at": [
-    43.6044,
-    1.4444
+    43.6045,
+    1.44455
    ],
    "footprint": "none",
    "params": {
-    "l": 125,
+    "l": 128,
     "w": 70,
-    "h": 20,
+    "h": 18,
     "ang": 277,
     "c": "#d5a797",
-    "windows": true,
-    "portal_c": "#e6ddd0",
-    "corner_towers": false,
     "roof_c": "#c19481"
    },
    "phases": [
@@ -2660,8 +2657,8 @@
    "name": "La Grave dome",
    "kind": "church_dome",
    "at": [
-    43.6008,
-    1.4316
+    43.60081,
+    1.43298
    ],
    "footprint": "none",
    "params": {
