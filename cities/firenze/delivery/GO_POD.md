@@ -26,7 +26,7 @@
 
 ## Incolla nel terminale del pod (A40, RAM >= 30 GB, disco >= 50 GB liberi), una riga
 ```
-mkdir -p /workspace && cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city3d; } && git -C city3d fetch -q origin && git -C city3d show 9d19084:cities/firenze/delivery/go_firenze.sh > go_firenze.sh && bash go_firenze.sh
+mkdir -p /workspace && cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city3d; } && git -C city3d fetch -q origin && git -C city3d show 4f3e1c5:cities/firenze/delivery/go_firenze.sh > go_firenze.sh && bash go_firenze.sh
 ```
 Lo script si ferma con `STOP` se la GPU non e' una A40 con cuInit = 0, stampa `lanciato` solo se il processo esiste, altrimenti `ERRORE: non partito`. Ordine del job: Long, copertine, 3 Short (se il Long fallisce gli Short partono lo stesso). Se la GPU non risponde negli Short, `build_render.py` si ferma (nessun render su CPU).
 
