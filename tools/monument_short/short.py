@@ -63,6 +63,11 @@ for lm_ in LMS:
     parts += LK.build_landmark(lm_, P, LK.Footprints(os.path.join(ROOT, 'out', '_nessun_dato')), story['city'].get('style_preset'), L, story['city'].get('start_year'))[0]
 if not parts: sys.exit('ERRORE: il kit non produce parti per questo monumento')
 MODEL = all((l.get('params') or {}).get('file') for l in LMS)
+own = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'modelli', slug(NAME) + '.py')
+if os.path.exists(own):                                     # modello fatto apposta per lo Short (anni dalla story)
+    env_ = {}; exec(compile(open(own).read(), own, 'exec'), env_)
+    ph_ = [q for l in LMS for q in l['phases']]
+    parts = env_['parts'](min(q['y'] for q in ph_), max(q.get('y1', q['y']) for q in ph_)); MODEL = True
 
 
 def pts_of(p):
