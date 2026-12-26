@@ -36,7 +36,7 @@ GROUND = [['Florence Cathedral'], ["Brunelleschi's Dome"], ["Giotto's Campanile"
 
 # notte: monumenti inquadrati con luci calde (build_render 'night_glow', solo passata --light night) e notte un po' piu' chiara
 GLOW = {'names': [n for g in GROUND for n in g] + ['Baptistery of San Giovanni', 'Santa Reparata', 'David', 'Medieval bridge on the Arno'],
-        'strength': 2.8}
+        'strength': 5.5}
 LIGHT_EXP = {'sunset': 0.7, 'night': 0.8}   # solo Short: tramonto e notte leggibili
 
 
@@ -117,11 +117,23 @@ def years_json(out):
     return Y
 
 
+def blue_night(im):   # notte: il buio attorno vira al blu, le parti illuminate (monumenti, finestre) restano calde
+    import numpy as np
+    from PIL import Image
+    a = np.asarray(im, dtype=np.float32)
+    lum = (a @ np.array([0.299, 0.587, 0.114], dtype=np.float32)) / 255.0
+    m = np.clip((np.maximum(lum, (a[..., 0] - a[..., 2]) / 255.0 * 0.9) - 0.16) / 0.22, 0, 1)
+    m = (m * m * (3 - 2 * m))[..., None]
+    blue = np.stack([lum * 110 + 9, lum * 170 + 22, lum * 270 + 52], axis=-1)
+    return Image.fromarray(np.clip(a * m + blue * (1 - m), 0, 255).astype(np.uint8))
+
+
 def compose(out, i, k):
     from PIL import Image
     im, tot = None, 0.0
     for p, w in light(k).items():
         x = Image.open(path(out, p, frame(i, k))).convert('RGB'); tot += w
+        if p == 'night': x = blue_night(x)
         im = x if im is None else Image.blend(im, x, w / tot)
     return im
 

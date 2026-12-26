@@ -1852,6 +1852,8 @@ if _NG:
     _n = 0
     for p_ in PARTS:
         if p_['nm'] in _NG['names'] and len(p_['obj'].data.materials): p_['obj'].data.materials[0] = _gm; _n += 1
+    for rm_ in RMS:   # modelli veri (David): stesso materiale illuminato, hanno gia' i colori per vertice
+        if any(x_ in _NG['names'] for x_ in rm_['nm']): rm_['obj'].data.materials[0] = _gm; _n += 1
     log('night_glow: oggetti illuminati', _n)
 # alberi "cotti" in geometria statica (DOPO il rilievo: gli alberi nascono gia' sul suolo spostato, niente 3,5 milioni
 # di vertici da spostare, e nessuna copia del depsgraph raddoppiata dalle modifiche al suolo): spostare un oggetto con istanze generate al volo costringe Cycles a rifare tutto
