@@ -3,7 +3,7 @@
 {
 # Firenze: Long (15.840 fotogrammi 1920x1080, 3 processi) + copertine + 3 Short (8 s, 1080x1920, stessa scena del Long; passate giorno/tramonto/notte, 831 fotogrammi, con impalcature),
 # un solo lancio sul pod. Il GO lo da' la chat.
-PIN=3f7b0e5
+PIN=9bc6424
 mkdir -p /workspace; cd /workspace || exit 1
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
