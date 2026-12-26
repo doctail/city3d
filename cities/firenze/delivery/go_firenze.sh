@@ -1,9 +1,9 @@
 #!/bin/bash
 # Tutto in { }: bash legge lo script intero prima del cambio di commit.
 {
-# Firenze: Long (15.840 fotogrammi 1920x1080, 3 processi) + copertine + 3 Short (192 fotogrammi 1080x1920 l'uno, stessa scena del Long),
+# Firenze: Long (15.840 fotogrammi 1920x1080, 3 processi) + copertine + 3 Short (8 s, 1080x1920, stessa scena del Long; passate giorno/tramonto/notte, 831 fotogrammi, con impalcature),
 # un solo lancio sul pod. Il GO lo da' la chat.
-PIN=6379dcf
+PIN=3f7b0e5
 mkdir -p /workspace; cd /workspace || exit 1
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
@@ -38,9 +38,10 @@ while :; do
   pgrep -f job_firenze.sh >/dev/null || { echo "FERMO: processo non attivo"; tail -15 full.log | cut -c1-200; break; }
   if grep -aq "^=== SHORT" full.log; then
     [ $TS -eq 0 ] && TS=$(date +%s)
-    D=$(find out/short_fi/frames -name '*.jpg' 2>/dev/null | wc -l); R=$(find out/short_fi/frames -name '*.jpg' -mmin -5 2>/dev/null | wc -l)
-    [ $(( $(date +%s)-TS )) -gt 1500 ] && [ $R -eq 0 ] && [ $D -lt 576 ] && { echo "FERMO: Short senza fotogrammi nuovi"; tail -10 full.log | cut -c1-200; break; }
-    echo "$(date +%H:%M) SHORT $D/576 ultimi5min $R ETA_min $(( R>0 ? (576-D)*5/R : -1 ))"
+    D=$(find out/short_fi/day out/short_fi/sunset out/short_fi/night -name '*.jpg' 2>/dev/null | wc -l); R=$(find out/short_fi/day out/short_fi/sunset out/short_fi/night -name '*.jpg' -mmin -5 2>/dev/null | wc -l)
+    Q=$(find out/short_fi/day out/short_fi/sunset out/short_fi/night -name '*.jpg' -mmin -40 2>/dev/null | wc -l)   # ogni passata ricostruisce la scena: pause lunghe normali
+    [ $(( $(date +%s)-TS )) -gt 2700 ] && [ $Q -eq 0 ] && [ $D -lt 831 ] && { echo "FERMO: Short senza fotogrammi nuovi"; tail -10 full.log | cut -c1-200; break; }
+    echo "$(date +%H:%M) SHORT $D/831 ultimi5min $R ETA_min $(( R>0 ? (831-D)*5/R : -1 ))"
   else
     E=$(( $(date +%s)-T0 )); B=$(cat out/par_day_*.log 2>/dev/null | grep -ac '\[build\]')
     D=$(find out/par_day_* out/full -name '*.jpg' 2>/dev/null | wc -l); R=$(find out/par_day_* out/full -name '*.jpg' -mmin -5 2>/dev/null | wc -l)
