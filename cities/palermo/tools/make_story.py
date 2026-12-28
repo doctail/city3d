@@ -195,11 +195,11 @@ city = {'slug': 'palermo', 'name': 'Palermo', 'country': 'Italy', 'lat0': LAT0, 
                                {'line': [[38.12045, 13.36900], [38.12045, 13.37070]], 'from': 1975}, {'line': [[38.12225, 13.36930], [38.12225, 13.37130]], 'from': 1985}]},
  'eras': [[-734, 'Phoenician Ziz', '#c9a24a'], [-254, 'Roman Panormus', '#a50f15'], [831, 'Arab Balarm', '#2f6b3a'], [1072, 'Norman kingdom', '#b5654a'],
           [1282, 'Aragon and Spain', '#a03a3a'], [1734, 'Bourbons', '#7cb06a'], [1861, 'Italy', '#c98a4a']],
- 'polities': [{'y': y, 'name': n, 'flag_colors': f, 'src': ['S1'], 'conf': 'medium'} for y, n, f in [
+ 'polities': [{'y': y, 'name': n, 'flag_colors': f, **({'flag': k[0]} if k else {}), 'src': ['S1'], 'conf': 'medium'} for y, n, f, *k in [
    (-734, 'Phoenician and Punic city', ['#6b3a8a', '#c9a24a']), (-254, 'Roman Republic and Empire', ['#a50f15', '#d4af37']), (440, 'Vandals and Goths', ['#7a1f1f', '#d4af37']),
    (535, 'Byzantine Empire', ['#5b2a86', '#d4af37']), (831, 'Emirate of Sicily', ['#2f6b3a', '#ffffff']), (1072, 'Norman Sicily', ['#b22222', '#ffffff']),
    (1194, 'Hohenstaufen Kingdom', ['#111111', '#d4af37']), (1266, 'House of Anjou', ['#1f3f9e', '#d4af37']), (1282, 'Crown of Aragon', ['#fcdd09', '#da121a']),
-   (1516, 'Spanish viceroys', ['#c60b1e', '#ffc400']), (1734, 'Bourbon kingdom', ['#f4f2ea', '#1f3f9e']), (1861, 'Italy', ['#008c45', '#cd212a'])]]}
+   (1516, 'Spanish viceroys', ['#c60b1e', '#ffc400']), (1734, 'Bourbon kingdom', ['#f4f2ea', '#1f3f9e']), (1861, 'Kingdom of Italy', ['#008c45', '#f4f5f0', '#cd212a'], 'v3savoy'), (1946, 'Italy', ['#008c45', '#f4f5f0', '#cd212a'], 'v3')]]}
 qa = {'accept': [{'check': 'nastri', 'reason': 'ritagli di strada ai bordi del taglio di via Roma (circa 160 m2)'}]}
 story = {'version': 1, 'qa': qa, 'city': city, 'sources': sources, 'history': hist, 'landmarks': landmarks,
  'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'soste': soste, 'rmin': 0.5, 'rmax': 8.0, 'lm_recap': True,
