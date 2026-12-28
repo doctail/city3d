@@ -1,24 +1,28 @@
 # QA LIGHT venezia: un verdetto per foglio (OK oppure difetto con minutaggio)
 
-- 0:00-0:27 `out/qa_light_venezia/sheet_00.jpg` => OK: titolo e cartelli interi, isole che emergono, camera in movimento.
-- 0:30-0:57 `out/qa_light_venezia/sheet_01.jpg` => OK con riserva: isole bianche a schegge sull'acqua; il resto leggibile.
-- 1:00-1:27 `out/qa_light_venezia/sheet_02.jpg` => DIFETTO 1:02-1:10 cartello 'San Marco ricostruita' su piazza vuota senza basilica, camera quasi ferma, campanile tagliato in alto; 1:15 etichetta 'Basilica 1070' e scheda 1094 discordi; 1:12-1:17 ovale di sole sull'acqua.
-- 1:30-1:57 `out/qa_light_venezia/sheet_03.jpg` => OK: vedute in movimento; etichetta 1070 con scheda 1094 a 1:30.
-- 2:00-2:27 `out/qa_light_venezia/sheet_04.jpg` => OK con riserva: 2:00 'First Rialto crossing' su vista larga senza ponte riconoscibile; 2:12 campanile davanti alla basilica.
-- 2:30-2:57 `out/qa_light_venezia/sheet_05.jpg` => DIFETTO 2:30-2:57 inquadratura quasi ferma per 30 s; cartello Murano (2:42) senza Murano mostrata.
-- 3:00-3:27 `out/qa_light_venezia/sheet_06.jpg` => DIFETTO 3:22-3:27 'doge decapitato': solo cupole tagliate in basso, Palazzo Ducale fuori quadro, camera quasi ferma.
-- 3:30-3:57 `out/qa_light_venezia/sheet_07.jpg` => DIFETTO 3:45-3:50 Frari irriconoscibile (blocco marrone senza campanile) sotto il cartello sul campanile dei Frari.
-- 4:00-4:27 `out/qa_light_venezia/sheet_08.jpg` => OK: Palazzo Ducale riconoscibile; 4:15-4:27 viste simili ma la camera avanza.
-- 4:30-4:57 `out/qa_light_venezia/sheet_09.jpg` => OK con riserva: Frari scura e piatta (4:42-4:47) ma con campanile.
-- 5:00-5:27 `out/qa_light_venezia/sheet_10.jpg` => DIFETTO 5:00-5:25 vista quasi fissa; 5:27 quasi solo mare, Redentore citato ma non inquadrato.
-- 5:30-5:57 `out/qa_light_venezia/sheet_11.jpg` => DIFETTO 5:30-5:35 cartello Redentore con camera sul mare e la chiesa non visibile; Rialto poi riconoscibile.
-- 6:00-6:27 `out/qa_light_venezia/sheet_12.jpg` => DIFETTO 6:17-6:22 cartello sulla Salute (promessa) su un isolato anonimo, camera ferma; San Marco e telescopio OK.
-- 6:30-6:57 `out/qa_light_venezia/sheet_13.jpg` => DIFETTO 6:30 etichetta 'Redentore' tagliata al bordo destro; 6:30-6:45 quasi ferma. Salute 6:50-6:55 riconoscibile.
-- 7:00-7:27 `out/qa_light_venezia/sheet_14.jpg` => DIFETTO 7:00-7:22 stessa inquadratura per 22 s.
-- 7:30-7:57 `out/qa_light_venezia/sheet_15.jpg` => DIFETTO 7:45 La Fenice sparisce (buco giallo) e 7:47 e' un blocco bianco: irriconoscibile.
-- 8:00-8:27 `out/qa_light_venezia/sheet_16.jpg` => OK con riserva: 8:00-8:22 vista quasi uguale con ovale di sole; ponte sulla terraferma visibile.
-- 8:30-8:57 `out/qa_light_venezia/sheet_17.jpg` => DIFETTO 8:40-8:45 Molino Stucky non riconoscibile (parallelepipedo); 8:55-9:00 etichetta 'Campanile 1903' quando e' crollato (ricostruito 1912).
-- 9:00-9:27 `out/qa_light_venezia/sheet_18.jpg` => OK con riserva: campanile che risale 9:05-9:07 si vede; 9:15-9:27 vista quasi fissa.
-- 9:30-9:57 `out/qa_light_venezia/sheet_19.jpg` => DIFETTO 9:30-9:57 stessa inquadratura per 30 s (guerra, alluvione, Vogalonga senza niente da vedere).
-- 10:00-10:27 `out/qa_light_venezia/sheet_20.jpg` => DIFETTO 10:05-10:10 La Fenice blocco bianco irriconoscibile; 10:15-10:27 vista quasi fissa.
-- 10:30-10:57 `out/qa_light_venezia/sheet_21.jpg` => OK: riassunto, domanda e fonti leggibili (fonti in piccolo).
+- 0:00-0:27 `out/qa_light_venezia/sheet_00.jpg` => OK
+- 0:30-0:57 `out/qa_light_venezia/sheet_01.jpg` => OK (976: fuoco piccolo)
+- 1:00-1:27 `out/qa_light_venezia/sheet_02.jpg` => OK
+- 1:30-1:57 `out/qa_light_venezia/sheet_03.jpg` => OK
+- 2:00-2:27 `out/qa_light_venezia/sheet_04.jpg` => OK (2:20-2:27 Murano sempre in quadro col cartello; volo alto, laguna tra le due sponde)
+- 2:30-2:57 `out/qa_light_venezia/sheet_05.jpg` => OK (2:50-3:00 vista larga, movimento lieve con cartelli nuovi)
+- 3:00-3:27 `out/qa_light_venezia/sheet_06.jpg` => OK
+- 3:30-3:57 `out/qa_light_venezia/sheet_07.jpg` => OK
+- 4:00-4:27 `out/qa_light_venezia/sheet_08.jpg` => OK
+- 4:30-4:57 `out/qa_light_venezia/sheet_09.jpg` => OK
+- 5:00-5:27 `out/qa_light_venezia/sheet_10.jpg` => OK (Redentore: muri, impalcature, facciata, cupola 5:19)
+- 5:30-5:57 `out/qa_light_venezia/sheet_11.jpg` => OK
+- 6:00-6:27 `out/qa_light_venezia/sheet_12.jpg` => OK (6:20-6:27 vista larga)
+- 6:30-6:57 `out/qa_light_venezia/sheet_13.jpg` => OK
+- 7:00-7:27 `out/qa_light_venezia/sheet_14.jpg` => OK
+- 7:30-7:57 `out/qa_light_venezia/sheet_15.jpg` => OK (7:52-7:57 zoom sul ponte ferroviario)
+- 8:00-8:27 `out/qa_light_venezia/sheet_16.jpg` => OK
+- 8:30-8:57 `out/qa_light_venezia/sheet_17.jpg` => OK (8:40-8:42 crollo e macerie del Campanile)
+- 9:00-9:27 `out/qa_light_venezia/sheet_18.jpg` => OK
+- 9:30-9:57 `out/qa_light_venezia/sheet_19.jpg` => OK (1966: piazza allagata)
+- 10:00-10:27 `out/qa_light_venezia/sheet_20.jpg` => OK
+- 10:30-10:57 `out/qa_light_venezia/sheet_21.jpg` => OK
+
+ESITO v4: GATE VERDE, 0 s non guardati (22 fogli, un fotogramma ogni 2,5 s; non video fluido, senza audio).
+Bandiere (opt-in city.polities[].flag): Ducato nessuna (non documentata); Serenissima leone oro su rosso; 1797 blu/giallo; Austria nero/giallo; Regno napoleonico; San Marco 1848 tricolore col leone; Regno d'Italia tricolore con scudo Savoia; RSI e Repubblica tricolore (fonte: en.wikipedia Flag of Venice, Flag of Italy).
+Nota: cancellare montaggio/years_venezia.json a ogni modifica della schedule (non si rigenera).
