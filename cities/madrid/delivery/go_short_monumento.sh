@@ -3,7 +3,7 @@
 {
 # Madrid: 3 Short "monumento che si costruisce" (8 s, 192 fotogrammi l'uno) sulla GPU del pod. Il GO lo da' la chat.
 # Ogni Short esce gia' finito (MP4 1080x1920 con testi): sul PC non serve montaggio.
-PIN=ae9e789
+PIN=cc8e50b
 echo "STOP: modelli Palazzo e Bernabeu non approvati. Chiedere in chat."; exit 9
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
@@ -28,8 +28,8 @@ short() {
   done
 }
 short "Almudena Cathedral"
-short "Royal Palace" --context basamento --azimut -76
-short "Santiago Bernabéu Stadium" --context basamento --azimut 8
+short "Royal Palace" --context basamento --azimut 90
+short "Santiago Bernabéu Stadium" --context basamento --azimut 195
 [ "$(ls $OUT/*.mp4 | wc -l)" = 3 ] && tar -cf out/madrid_short_mon.tar -C $OUT . && echo "PRONTO madrid_short_mon.tar $(date +%T)" || echo "ERRORE: short incompleti"
 EOF
 nohup bash /workspace/short_mon.sh > /workspace/city3d/short_mon.log 2>&1 < /dev/null &
