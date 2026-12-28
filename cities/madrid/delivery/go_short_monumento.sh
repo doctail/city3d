@@ -3,7 +3,7 @@
 {
 # Madrid: 3 Short "monumento che si costruisce" (8 s, 192 fotogrammi l'uno) sulla GPU del pod. Il GO lo da' la chat.
 # Ogni Short esce gia' finito (MP4 1080x1920 con testi): sul PC non serve montaggio.
-PIN=602d2a1
+PIN=ae9e789
 echo "STOP: modelli Palazzo e Bernabeu non approvati. Chiedere in chat."; exit 9
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
