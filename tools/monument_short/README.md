@@ -28,3 +28,4 @@ Se il codice e' stato modificato o si cambia opzione, cancellare la cartella `ou
 
 - Modelli dedicati: `tools/monument_short/modelli/<monumento>.py` (`parts(y0, y1)`) sostituisce le forme del kit (Colosseum, Cathedral of Learning).
 - Giro unico sul pod per piu' Short: `go_shorts17.sh <commit>`.
+- Un modello puo' avere il nome `<citta>_<monumento>.py` e un dizionario `VIEW` (riempimento, altezza camera, luci serali, finestre accese); senza `VIEW` non cambia nulla. Palazzo Reale di Madrid: `--context basamento --azimut 90`; Bernabeu 1947: `--context basamento --azimut 195`.
