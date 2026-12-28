@@ -4,11 +4,6 @@ import math
 
 GRAN, GRAN2, WALL, TRIM, LEAD, PAVE, IRON, GLASS = '#c3bcae', '#aaa396', '#cbc9c2', '#eeeade', '#7c848d', '#bdb4a0', '#3b3a38', '#2b2a2c'
 T = 9.5                                                                  # quota del palazzo sul terrapieno nord
-# ali della Plaza de la Armeria, dalla pianta
-WING_W = [(-57.7, -76), (-57.7, -228), (-88, -229), (-87, -180), (-68, -180), (-68.6, -140.5), (-89, -140), (-88.6, -73.5), (-64, -73.5), (-64, -76)]
-WING_E = [(52, -81), (54, -228), (84, -227), (84, -102), (66, -102), (66, -76), (52, -76)]
-
-
 def parts(y0, y1):
     out = []
     year = lambda z: y0 + (y1 - y0) * min(1, max(0, z) / 50)
@@ -96,10 +91,6 @@ def parts(y0, y1):
         za, zb = T * k / 5, T * (k + 1) / 5
         rbox(-72, 72, -76, 72, za, zb - .12, GRAN)
         rbox(-72.15, 72.15, -76, 72.15, zb - .12, zb, GRAN2, flat=True)
-        rbox(-58, 52, -229, -76, za, zb, GRAN)
-    for poly in (WING_W, WING_E):                                            # ali: volumi lisci (nessuna foto del prospetto)
-        for k in range(8): prism(poly, k * 3.1, (k + 1) * 3.1, GRAN if k < 4 else WALL)
-        prism(poly, 24.8, 25.8, TRIM)
     # facciata del terrapieno nord: porte ad arco, finestrelle e oculi, due scale, balaustra
     for x in (-57, 57): window(x, 72, (-1, 0), 0, 1, 2.0, .1, 6.0, .3, arch=True)
     for k in range(-9, 10):
@@ -178,25 +169,10 @@ def parts(y0, y1):
     cyl(0, cy_, 2.4, 2.4, z, z + .6, TRIM, 8); cyl(0, cy_, 1.3, 1.3, z + .6, z + 3.2, TRIM, 8); cyl(0, cy_, 1.8, .3, z + 3.2, z + 4.8, LEAD, 8)
     cyl(0, cy_, .7, .7, z + 4.8, z + 5.8, '#b8953f', 10)
 
-    # --- attico sud: blocco con orologio e coronamento curvo, quattro statue (testo; visto da dietro nella foto)
-    rbox(-9, 9, -76.5, -72.5, T + 31.2, T + 39.5, WALL); rbox(-9.6, 9.6, -77, -72, T + 39.5, T + 40.4, TRIM)
-    for sy, y in ((1, -72.4), (-1, -76.6)):
-        u = (-sy, 0)
-        panel(0, y - sy * .3, u, [(9 * math.cos(k / 12 * math.pi), T + 40.4 + 3.6 * math.sin(k / 12 * math.pi)) for k in range(13)], .5, TRIM, T + 40.4, T + 44)
-        C = lambda r: [(r * math.cos(k / 20 * 6.2832), T + 40.2 + r * math.sin(k / 20 * 6.2832)) for k in range(20)]
-        panel(0, y + sy * .2, u, C(2.9), .2, IRON, T + 37.3, T + 43.1); panel(0, y + sy * .35, u, C(2.4), .2, '#f4efdc', T + 37.8, T + 42.6, .9, .1)
-        panel(0, y + sy * .5, u, [(-.15, T + 40.0), (.15, T + 40.0), (.12, T + 42.1), (-.12, T + 42.1)], .15, IRON, T + 40, T + 42.1, 0, .2)
-        panel(0, y + sy * .5, u, [(0, T + 40.05), (1.5, T + 40.9), (1.4, T + 41.15), (-.1, T + 40.35)], .15, IRON, T + 40, T + 41.2, 0, .2)
-    for x in (-8, -3.6, 3.6, 8):
-        h = T + (40.4 if abs(x) > 5 else 43.6)
-        cyl(x, -74.5, .8, .45, h, h + 2.2, TRIM, 8); cyl(x, -74.5, .35, .3, h + 2.2, h + 3.0, TRIM, 8)
-
-    # pavimento della Plaza de la Armeria
-    rbox(-57.5, 51.8, -229, -76, T, T + .2, PAVE, flat=True)
     return out
 
 
-VIEW = dict(fill=.40, z0=.27, z1=.55, night_sun=1.2, night_sky=1.5, scaffold=False,
+VIEW = dict(fill=.43, z0=.27, z1=.55, night_sun=1.2, night_sky=1.5, scaffold=False,
             lamps=[(x, 69, T + 2.5, 2600, (1, .74, .47)) for x in (-56, -37, -19, 0, 19, 37, 56)] +
                   [(x, 86, 3.0, 4000, (1, .72, .44)) for x in (-45, -15, 15, 45)] +
-                  [(x, y, T + 6, 6000, (1, .7, .42)) for x, y in ((0, 0), (80, -20), (-80, -20), (0, -100), (0, -190))])
+                  [(x, y, T + 6, 6000, (1, .7, .42)) for x, y in ((0, 0), (80, -20), (-80, -20), (0, -95))])

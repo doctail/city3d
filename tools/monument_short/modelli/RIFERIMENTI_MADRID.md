@@ -24,14 +24,13 @@ Plain: esterno nord, sud, est. Omessa: copertura dei posti coperti citata da TS 
 ## Palazzo
 | Elemento | Fonte |
 |---|---|
-| Pianta: quadrato, cortile, angoli sporgenti, ali della Plaza de la Armeria | MAP |
+| Pianta: quadrato, cortile, angoli sporgenti | MAP |
 | Facciata nord: 21 campate (3+5+5+5+3), colonne su padiglioni e centro, lesene nelle rientranze | P16 |
 | Basamento bugnato a meta' altezza, finestre rettangolari per piano, porte, arco centrale | P16 |
 | Balconi, timpani alternati triangolari/curvi, rilievi nel corpo centrale | P16 |
 | Cornicione, balaustra, stemmi, urne, statue sopra il basamento, tetti di piombo, comignoli | P16 |
 | Cupola della cappella con tamburo, frontoncino, lanterna | P16 |
 | Terrapieno nord: porte ad arco, finestrelle, oculi, due scale, balaustra | P16 |
-| Attico sud con orologio e coronamento curvo, statue | TP + P16 (visto da dietro) |
 Estrapolato: sud, est, ovest ripetono il ritmo della facciata nord (TP descrive basamento e lesene, non il numero di campate).
-Cortile: un solo disegno di finestre, senza portico. Ali: volumi lisci (altezza piena, nessuna foto del prospetto).
-ATTENZIONE date: TP dice che l'ala di San Gil (sud-est) e' un ampliamento successivo al 1760; le ali non sono del 1755.
+Cortile: un solo disegno di finestre, senza portico.
+Tolti: ali e Plaza de la Armeria (posteriori al 1755, TP) e attico sud con orologio (da nord sembrava sospeso sopra la cupola; mai fotografato di fronte).
