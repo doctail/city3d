@@ -47,4 +47,4 @@ Timelapse Cities e' il nuovo canale: sostituisce Year Built e Ledger of Cities (
 - Consegna in `athens-properties/consegne/genova/` (GENOVA_CONSEGNA.md e METADATA_SHORTS.md in 6 lingue, copertina B). Video solo sul PC del proprietario; musiche in `C:\Users\farig\Downloads` (non chiederle).
 - Short monumento: `tools/monument_short/` (modelli `modelli/genova_*.py`). Lanterna geolocalizzata: `short_geo.py` (coordinate, scala e costa vere; promontorio di San Benigno ricostruito).
 - Lezioni: mai un monumento su fondo vuoto o isolotto inventato: geografia vera dal primo giro; niente bandiere con croce; consegna completa di traduzioni e capitoli al primo colpo.
-- Prossime, in ordine: **Venezia, Palermo, Firenze**.
+- **Venezia e' gia' fatta** (proprietario). Prossime: Palermo, Firenze. **Ogni chat lavora al massimo UNA citta'.**
