@@ -25,3 +25,7 @@ Se il codice e' stato modificato o si cambia opzione, cancellare la cartella `ou
 - Con `citta` case, alberi e persone sono inventati, e mura/fossato/fiume non ci sono: non scrivere "every building in its real year".
 - Niente musica: si aggiunge al montaggio o in fase di pubblicazione.
 - Costo misurato su 4 CPU senza GPU: circa 1,5 ore a video (720x1280, ingrandito a 1080x1920). Su GPU non misurato.
+
+- Modelli dedicati: `tools/monument_short/modelli/<monumento>.py` (`parts(y0, y1)`) sostituisce le forme del kit (Colosseum, Cathedral of Learning).
+- Giro unico sul pod per piu' Short: `go_shorts17.sh <commit>`.
+- Un modello puo' avere il nome `<citta>_<monumento>.py` e un dizionario `VIEW` (riempimento, altezza camera, luci serali, finestre accese); senza `VIEW` non cambia nulla. Palazzo Reale di Madrid: `--context basamento --azimut 90`; Bernabeu 1947: `--context basamento --azimut 195`.
