@@ -16,10 +16,10 @@ No AI: every frame is rendered from open data.
 0:00 Gold Rush Port
 0:56 Sand, Fill and Hills
 2:31 The Wooden Metropolis
-3:51 Fire and Rebirth
+3:50 Fire and Rebirth
 4:34 The World Comes Back
-5:46 Bridges
-7:19 Towers and Counterculture
+5:59 Bridges
+7:18 Towers and Counterculture
 9:50 The Glass Skyline
 10:27 1849 to Today, From One Spot
 

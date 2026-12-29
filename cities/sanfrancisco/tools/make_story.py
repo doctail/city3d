@@ -1,5 +1,7 @@
 # Scrive cities/sanfrancisco/story.json. Uso (dalla radice del repo): python cities/sanfrancisco/tools/make_story.py
-import json
+import json, math
+from shapely.geometry import Polygon
+from shapely.ops import unary_union
 
 W = 'https://en.wikipedia.org/wiki/'
 S = {}
@@ -125,8 +127,8 @@ C(1915.5, 'Built to fall apart', 'Most palaces are plaster and burlap. One is lo
 C(1915.99, 'City Hall, round two', 'The mayor moves in, nine years after the fire.', None, 'S25', 'City Hall', conf='high')
 C(1924.0, 'West to the ocean', 'Houses roll across the old dunes', 'of the Sunset and Richmond.', 'S14 S1', 'area:[37.7600,-122.4850,1400]', conf='low', shot='wide')
 C(1928.0, 'The bank that built a pyramid', 'A. P. Giannini founds Transamerica.', 'Its name will end up on the skyline.', 'S40', DOWNTOWN, 'people')
-C(1933.02, 'They said it could not be done', 'Work starts on a bridge across the Golden Gate,', 'with a safety net under the crews.', 'S29', GG, chapter='Bridges', conf='high', shot='wide')
 C(1933.7, "Lillie's tower", 'The fire-chasing girl left money to beautify the city.', 'On Telegraph Hill it becomes Coit Tower.', 'S13', 'Coit Tower', 'people', 'high')
+C(1934.2, 'They said it could not be done', 'Work began in January 1933. First come two towers,', 'taller than any building in the city.', 'S29', GG, chapter='Bridges', conf='high', shot='wide')
 C(1934.6, 'The Rock', 'Alcatraz becomes a federal prison.', "America's most famous address for bad guys.", 'S12', 'Alcatraz cellhouse', conf='high')
 C(1936.86, 'Over the bay to Oakland', 'The Bay Bridge opens,', 'six months before the Golden Gate.', 'S30', BAYB, conf='high', shot='wide')
 C(1937.41, 'A day on foot', 'About 200,000 people walk, run and roller-skate', 'over the new Golden Gate Bridge.', 'S29', GG, 'people', 'high', shot='wide')
@@ -157,8 +159,8 @@ def zone(name, ring, born, seed=None, eh=(5, 9), s='S1', conf='low'):
     return {'name': name, 'ring': ring, 'born': born, 'seed': seed, 'era_height': list(eh), 'src': s.split(), 'conf': conf}
 
 zones = [
-    zone('Presidio quadrangle', [[37.7998, -122.4600], [37.7998, -122.4555], [37.7965, -122.4555], [37.7965, -122.4600]], [1776, 1820], eh=(3, 5), s='S5'),
-    zone('Mission Dolores settlement', [[37.7672, -122.4305], [37.7672, -122.4235], [37.7612, -122.4225], [37.7608, -122.4300]], [1776, 1845], [37.7644, -122.4270], (3, 5), 'S4'),
+    zone('Presidio quadrangle', [[37.7996, -122.4592], [37.7999, -122.4571], [37.7988, -122.4558], [37.7974, -122.4566], [37.7968, -122.4584], [37.7981, -122.4601]], [1776, 1820], eh=(3, 5), s='S5'),
+    zone('Mission Dolores settlement', [[37.7668, -122.4282], [37.7659, -122.4252], [37.7643, -122.4243], [37.7628, -122.4258], [37.7622, -122.4284], [37.7637, -122.4296], [37.7651, -122.4290]], [1776, 1845], [37.7644, -122.4270], (3, 5), 'S4'),
     zone('Yerba Buena village', [[37.7985, -122.4090], [37.7975, -122.4035], [37.7954, -122.4031], [37.7925, -122.4030], [37.7915, -122.4060], [37.7945, -122.4100]], [1835, 1848], [37.7950, -122.4056], (4, 7), 'S2 S3'),
     # corsa all'oro: citta' del 1849-55
     zone('Gold Rush town', [[37.8050, -122.4150], [37.8030, -122.4020], [37.7988, -122.4005], [37.7954, -122.4030], [37.7910, -122.3992], [37.7850, -122.3940], [37.7800, -122.4020], [37.7850, -122.4110], [37.7930, -122.4180]], [1849, 1856], [37.7950, -122.4056], (5, 9), 'S1'),
@@ -178,9 +180,9 @@ FIRE1906 = [[37.8062, -122.4243], [37.7965, -122.4226], [37.7925, -122.4218], [3
 
 fires = [
     {'name': 'Fire of May 1851', 'ring': [[37.7975, -122.4075], [37.7975, -122.4015], [37.7950, -122.4000], [37.7910, -122.3995], [37.7905, -122.4035], [37.7930, -122.4075]],
-     'y': 1851.335, 'y1': 1851.345, 'destroy': True, 'rebuild_years': 0.4, 'origin': [37.7949, -122.4055], 'flames': 30, 'smoke': 6, 'style': 'blaze', 'src': ['S8'], 'conf': 'low'},
+     'y': 1851.335, 'y1': 1851.345, 'destroy': True, 'rebuild_years': 0.4, 'origin': [37.7949, -122.4055], 'flames': 30, 'smoke': 6, 'src': ['S8'], 'conf': 'low'},
     {'name': 'Great Fire of 1906', 'ring': FIRE1906, 'y': 1906.295, 'y1': 1906.312, 'destroy': True, 'rebuild_years': 1.0, 'origin': [37.7850, -122.4000],
-     'flames': 80, 'smoke': 9, 'style': 'blaze', 'src': ['S18', 'S19', 'S20'], 'conf': 'low'},
+     'flames': 80, 'smoke': 9, 'src': ['S18', 'S19', 'S20'], 'conf': 'low'},
     {'name': 'Marina fire of 1989', 'ring': [[37.8030, -122.4380], [37.8030, -122.4355], [37.8012, -122.4355], [37.8012, -122.4380]],
      'y': 1989.79, 'y1': 1989.80, 'destroy': False, 'flames': 12, 'smoke': 3, 'src': ['S42'], 'conf': 'medium'},
 ]
@@ -188,18 +190,45 @@ fires = [
 def water(name, ring, frm, s, conf='low', c='urban'):
     return {'name': name, 'ring': ring, 'from': frm, 'to': 9999, 'c': c, 'src': s.split(), 'conf': conf}
 
+def rough(ring, amp=28.0, step=70.0):
+    out = []
+    for i, a in enumerate(ring):
+        b = ring[(i + 1) % len(ring)]
+        (a1, b1) = sorted([a, b])
+        n = max(1, int(math.hypot((b1[0] - a1[0]) * 110540, (b1[1] - a1[1]) * 88000) / step))
+        for k in range(n):
+            u = k / n
+            la, lo = a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u
+            y, x = (la - 37.77) * 110540, (lo + 122.42) * 88000
+            dx = amp * (math.sin(x / 61.0 + y / 97.0) + 0.6 * math.sin(y / 37.0 - x / 131.0))
+            dy = amp * (math.sin(y / 73.0 - x / 89.0) + 0.6 * math.sin(x / 43.0 + y / 151.0))
+            out.append([round(la + dy / 110540, 6), round(lo + dx / 88000, 6)])
+    return out
+
+
+# anello d'acqua esterno allargato oltre la riva di oggi: altrimenti restava una striscia di terra ("riga gialla") al largo nel 1849
+COVE_OUT = [[37.7992, -122.3988], [37.7955, -122.3985], [37.7920, -122.3960], [37.7895, -122.3955], [37.7888, -122.3880], [37.7910, -122.3855], [37.7957, -122.3895], [37.8020, -122.3965]]
+
 waters = [
-    water('Yerba Buena Cove, inner fill', zones[4]['ring'], 1851, 'S3', 'medium'),
-    water('Yerba Buena Cove, outer fill', zones[5]['ring'], 1860, 'S3'),
-    water('Mission Bay fill, north', [[37.7765, -122.3952], [37.7745, -122.3995], [37.7708, -122.3990], [37.7710, -122.3885], [37.7760, -122.3878]], 1880, 'S28', c='field'),
-    water('Mission Bay fill, south', [[37.7708, -122.3990], [37.7745, -122.3995], [37.7720, -122.4035], [37.7662, -122.4025], [37.7660, -122.3885], [37.7710, -122.3885]], 1905, 'S28', c='field'),
-    water('Marina fill for the 1915 fair', [[37.8032, -122.4485], [37.8063, -122.4478], [37.8078, -122.4400], [37.8072, -122.4335], [37.8035, -122.4335], [37.8024, -122.4420]], 1913, 'S28', 'medium', 'park'),
-    water('Treasure Island', [[37.8165, -122.3785], [37.8322, -122.3752], [37.8290, -122.3598], [37.8138, -122.3660]], 1937, 'S31', 'medium', 'field'),
+    water('Yerba Buena Cove, inner fill', rough(zones[4]['ring'], 14, 50), 1851, 'S3', 'medium'),
+    water('Yerba Buena Cove, outer fill', rough(COVE_OUT, 14, 50), 1860, 'S3'),
+    water('Mission Bay fill, north', rough([[37.7765, -122.3952], [37.7745, -122.3995], [37.7708, -122.3990], [37.7710, -122.3885], [37.7760, -122.3878]]), 1880, 'S28', c='field'),
+    water('Mission Bay fill, south', rough([[37.7708, -122.3990], [37.7745, -122.3995], [37.7720, -122.4035], [37.7662, -122.4025], [37.7660, -122.3885], [37.7710, -122.3885]]), 1905, 'S28', c='field'),
+    water('Marina fill for the 1915 fair', rough([[37.8032, -122.4485], [37.8063, -122.4478], [37.8078, -122.4400], [37.8072, -122.4335], [37.8035, -122.4335], [37.8024, -122.4420]]), 1913, 'S28', 'medium', 'park'),
+    water('Treasure Island', rough([[37.8165, -122.3785], [37.8322, -122.3752], [37.8290, -122.3598], [37.8138, -122.3660]]), 1937, 'S31', 'medium', 'field'),
 ]
 
+def on_land(w):
+    g = Polygon([(lo, la) for la, lo in w['ring']]).buffer(0).intersection(LAND)
+    g = max(getattr(g, 'geoms', [g]), key=lambda q: q.area)
+    return dict(w, ring=[[round(la, 6), round(lo, 6)] for lo, la in g.simplify(0.00002).exterior.coords[:-1]])
+
+
+LAND = unary_union([Polygon([((x / (math.cos(math.radians(37.7749)) * 111320)) - 122.4194, y / 110540 + 37.7749) for x, y in (r['ext'] if isinstance(r, dict) else r)]).buffer(0)
+                    for r in json.load(open('data_sanfrancisco/land.json'))]).buffer(0.0004, join_style=2).buffer(-0.0004, join_style=2)
+waters = [w if w['name'] == 'Treasure Island' else on_land(w) for w in waters]
+
 bridges = [
-    {'name': 'Golden Gate Bridge', 'line': [[37.8075, -122.4749], [37.8324, -122.4795]], 'w': 27, 'y': 1937.4, 'd': None, 'src': ['S29'], 'conf': 'high'},
-    {'name': 'Bay Bridge, west span', 'line': [[37.7865, -122.3905], [37.8082, -122.3657]], 'w': 20, 'y': 1936.86, 'd': None, 'src': ['S30'], 'conf': 'high'},
     {'name': 'Embarcadero Freeway', 'line': [[37.7868, -122.3925], [37.7900, -122.3910], [37.7952, -122.3945], [37.7985, -122.3995]], 'w': 18, 'y': 1959.1, 'd': 1991.5, 'src': ['S36'], 'conf': 'medium'},
 ]
 
@@ -210,9 +239,9 @@ def LM(name, kind, at, y0, y1, s, params, conf='medium', footprint='none', label
 
 RUST, GREY, WHITE = '#8f4a3c', '#9aa0a4', '#e9e6dc'
 landmarks = [
-    LM('Presidio', 'palace_courtyard', [37.7982, -122.4578], 1776.7, 1780, 'S5', {'l': 90, 'w': 90, 'wing_w': 9, 'h': 4, 'c': '#b9a78c', 'roof_c': '#7d5a4c', 'fountain': False}, 'low', demolished=1850),
+    LM('Presidio', 'palace_courtyard', [37.7982, -122.4578], 1776.7, 1780, 'S5', {'l': 105, 'w': 72, 'ang': 17, 'wing_w': 9, 'h': 4, 'c': '#b9a78c', 'roof_c': '#7d5a4c', 'fountain': False}, 'low', demolished=1850),
     LM('Mission Dolores', 'church', [37.76439, -122.42703], 1788, 1791.6, 'S4', {'l': 38, 'w': 12, 'nave_h': 10, 'tower_h': 13, 'c': WHITE, 'roof_c': '#8a5a48', 'ang': 0}, 'high'),
-    LM('Ferry Building', 'generic_footprint', [37.7955, -122.3937], 1896, 1898.5, 'S24', {'h': 17, 'c': '#d8d2c2', 'roof': 'hip', 'roof_h': 5}, 'high', footprint='auto'),
+    LM('Ferry Building', 'generic_footprint', [37.7955, -122.3937], 1896, 1898.5, 'S24', {'h': 14, 'c': '#cfc6b0', 'roof': 'hip', 'roof_h': 7, 'roof_c': '#6f6a66'}, 'high', footprint='auto'),
     LM('Ferry Building clock tower', 'tower_square', [37.7955, -122.3937], 1897, 1898.53, 'S24', {'w': 12, 'h': 75, 'c': '#d8d2c2', 'roof': 'lantern'}, 'high', label=False),
     LM('Old City Hall', 'church_dome', [37.7790, -122.4152], 1871, 1899.4, 'S25', {'size': 60, 'base_h': 20, 'drum_h': 18, 'c': '#cfc8b8', 'dome_c': '#7f8a86', 'plan': 'cross'}, 'low', demolished=[1906.296, 1906.31]),
     LM('City Hall', 'church_dome', [37.77919, -122.41914], 1913.3, 1915.95, 'S25', {'size': 100, 'base_h': 28, 'drum_r': 17, 'drum_h': 28, 'c': '#dcd8cc', 'dome_c': '#6f777c', 'plan': 'cross'}, 'medium', footprint='auto'),
@@ -239,7 +268,12 @@ US = ['#3c3b6e', '#ffffff', '#b22234']
 story = {
     'version': 1,
     'city': {
-        'city_overrides': {'urban_ground': 'off', 'sun_el': 38, 'exposure': -1.55},
+        'city_overrides': {'urban_ground': 'off', 'sun_el': 38, 'exposure': -1.95, 'bin': 1, 'dbin': 2,
+                           'field_colors': ['#585f43', '#616748', '#51593d', '#6c684b', '#5e6345'],
+                           'fire_soft': [f['name'] for f in fires], 'fire_no_ground': [f['name'] for f in fires],
+                           'fire_spots': {'Fire of May 1851': 60, 'Great Fire of 1906': 420, 'Marina fire of 1989': 8},
+                           'fire_scale': {'Great Fire of 1906': 2.0, 'Marina fire of 1989': 0.6}},
+        'water_clip': {'frac': 0.6, 'thin': {'Presidio quadrangle': 0.9, 'Mission Dolores settlement': 0.85, 'Yerba Buena village': 0.45, 'Gold Rush town': 0.45}},
         'slug': 'sanfrancisco', 'name': 'San Francisco', 'country': 'United States', 'lat0': 37.7749, 'lon0': -122.4194, 'radius_m': 9000,
         'start_year': 1849, 'end_year': 2026,
         'title': 'San Francisco: Built on Gold, Sand and Ashes | 177 Years in a 3D Timelapse',
@@ -251,13 +285,14 @@ story = {
                      {'y': 1850.69, 'name': 'City of San Francisco · California, USA', 'flag_colors': US, 'src': ['S2'], 'conf': 'high'}],
         'data_reliable_from': 1910,
         'style': {
-            'wall_old': ['#e6e0d2', '#d9d2c4', '#cfd4d6', '#d8cdbd', '#c9c2b4', '#dfd8cc'],
-            'wall_new': ['#e8e3d8', '#dcd7cc', '#cdd2d4', '#d9cfc0', '#c8c6c0', '#e2ddd2'],
-            'wall_anc': ['#cfc3ad', '#c3b59d', '#d6cbb6'],
-            'roof_old': ['#77706a', '#8a8078', '#6a6662', '#8c6a5c', '#9a928a'],
-            'roof_new': ['#8b8a86', '#a09d96', '#76746f', '#93705f', '#b0aca4'],
-            'urban': ['#a9a291', '#b3ac9b', '#9d9787', '#aea795', '#a9a291', '#a59e8d'], 'urban_dark': '#8f897a', 'street': '#c9c4b6', 'bridge_deck': '#8f8a82',
-            'grass': '#647a3a', 'tree': '#3d5a2c', 'forest_base': '#48602f', 'urban_green': '#687d40', 'park_ground': '#5f7639',
+            'wall_old': ['#e4ddcf', '#d6dde0', '#e3d4cc', '#d9ddd0', '#e8e4da', '#d8d2c2'],
+            'wall_new': ['#e8e3d8', '#dcd7cc', '#d3dade', '#e2d5cb', '#d8ddd2', '#e2ddd2'],
+            'wall_anc': ['#d6ccb8', '#cfc4ac', '#ddd3bf'],
+            'roof_old': ['#a3a19d', '#b0ada6', '#959694', '#b6b0a4', '#9f948b'],
+            'roof_new': ['#a8a6a1', '#b5b2ab', '#959694', '#bcb8af', '#a29a91'],
+            'urban': ['#96948a', '#9e9c91', '#8c8a81', '#999689', '#96948a', '#928f84'], 'urban_dark': '#817f75', 'street': '#a29f97', 'street_old_until': 1872, 'street_earth': '#85765a', 'bridge_deck': '#8f8a82',
+            'grass': '#5d6641', 'tree': '#3a4c30', 'forest_base': '#465535', 'urban_green': '#626c46', 'park_ground': '#56623c',
+            'water': '#1d3c4d', 'water2': '#294e5d', 'water_spec': 0.25, 'water_rough': 0.12,
         },
     },
     'sources': S,
@@ -268,7 +303,16 @@ story = {
     'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'soste': [], 'rmin': 0.5, 'rmax': 8.0,
               'orbit': {'deg_s': 1.6, 'el': 36, 'dem': True, 'terrain_z': True,
                         'c_path': [[1849, 1350, 2150], [1865, 1150, 1700], [1885, 500, 900], [1906, 300, 700], [1930, -300, 500], [1970, -600, 300], [2026, -600, 500]],
-                        'alt_path': [[1849, 650], [1855, 900], [1870, 1500], [1890, 2100], [1906, 2400], [1940, 3000], [2026, 3200]]}},
+                        'alt_path': [[1849, 650], [1855, 900], [1870, 1500], [1890, 2100], [1906, 2400], [1940, 3000], [2026, 3200]],
+                        'hero': [
+                            {'target': 'Ferry Building', 'titles': ['The front door of the city'], 'cam': [2950, 2620, 170], 'look': [2250, 2270]},
+                            {'target': 'Golden Gate south tower', 'titles': ['They said it could not be done'], 'cam': [-7300, 6700, 520], 'look': [-4700, 4350]},
+                            {'target': 'Coit Tower', 'titles': ["Lillie's tower"], 'cam': [1560, 3500, 240], 'look': [1185, 3040], 'sweep': 30},
+                            {'target': 'Bay Bridge tower W2', 'titles': ['Over the bay to Oakland'], 'cam': [5500, 500, 430], 'look': [3550, 2450], 'blend': 3.0, 'blend_out': 2.0},
+                            {'target': 'Golden Gate south tower', 'titles': ['A day on foot'], 'cam': [-7500, 3300, 330], 'look': [-5180, 4900], 'tail': 3.0, 'blend': 2.2},
+                            {'target': 'Transamerica Pyramid', 'titles': ['The Pyramid'], 'cam': [2750, 3150, 420], 'look': [1450, 2200], 'sweep': 30},
+                            {'target': 'Ferry Building', 'titles': ['The freeway comes down'], 'cam': [3000, 1900, 190], 'look': [2250, 2270], 'sweep': 30},
+                        ]}},
     'montaggio': {'style': 'mattia', 'channel': 'Timelapse Cities', 'open': [], 'title': ['SAN FRANCISCO', '1849 TO NOW'],
                   'end': ['SAN FRANCISCO · 177 YEARS', 'WHICH CITY NEXT?'], 'cta': 'Which city should grow next? Tell me in the comments',
                   'label_years': True, 'cards': cards, 'events': []},

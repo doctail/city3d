@@ -48,7 +48,7 @@
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "None",
- "exposure": -1.55,
+ "exposure": -1.95,
  "sun_el": 38,
  "sun_rot": 230,
  "park_trees": 0.02,
@@ -67,17 +67,17 @@
  "dur_min": 0.003,
  "merge_parts": true,
  "dem_band": 30.0,
- "bin": 4,
- "dbin": 8,
+ "bin": 1,
+ "dbin": 2,
  "rewind_hold": 4,
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
  "field_colors": [
-  "#6a8a3f",
-  "#76904a",
-  "#5f7f38",
-  "#86955a",
-  "#6f8a45"
+  "#585f43",
+  "#616748",
+  "#51593d",
+  "#6c684b",
+  "#5e6345"
  ],
  "style": {
   "haze": [
@@ -97,29 +97,29 @@
   "glass_min_area": 400,
   "window": "#2a3a4a",
   "wall_anc": [
-   "#cfc3ad",
-   "#c3b59d",
-   "#d6cbb6"
+   "#d6ccb8",
+   "#cfc4ac",
+   "#ddd3bf"
   ],
-  "urban_green": "#687d40",
+  "urban_green": "#626c46",
   "hedge": "#2f6a25",
   "blocks": "#8f8778",
-  "grass": "#647a3a",
-  "tree": "#3d5a2c",
-  "forest_base": "#48602f",
-  "park_ground": "#5f7639",
+  "grass": "#5d6641",
+  "tree": "#3a4c30",
+  "forest_base": "#465535",
+  "park_ground": "#56623c",
   "reclaim": "#c9b993",
   "urban_phase": "#b8ad98",
-  "street": "#c9c4b6",
+  "street": "#a29f97",
   "rail": "#8a8378",
   "bridge_deck": "#8f8a82",
   "bridge_side": "#a39d92",
   "smoke": "#3a3532",
   "smoke_alpha": 0.85,
   "flood_water": "#946d3c",
-  "water": "#2f6f8a",
-  "water2": "#4a8aa4",
-  "water_rough": 0.02,
+  "water": "#1d3c4d",
+  "water2": "#294e5d",
+  "water_rough": 0.12,
   "wave_scale": 0.025,
   "wave_strength": 0.35,
   "sky_light": 0.35,
@@ -148,51 +148,54 @@
   "bulb": 14.0,
   "bulb_size": 1.6,
   "wall_old": [
-   "#e6e0d2",
-   "#d9d2c4",
-   "#cfd4d6",
-   "#d8cdbd",
-   "#c9c2b4",
-   "#dfd8cc"
+   "#e4ddcf",
+   "#d6dde0",
+   "#e3d4cc",
+   "#d9ddd0",
+   "#e8e4da",
+   "#d8d2c2"
   ],
   "roof_old": [
-   "#77706a",
-   "#8a8078",
-   "#6a6662",
-   "#8c6a5c",
-   "#9a928a"
+   "#a3a19d",
+   "#b0ada6",
+   "#959694",
+   "#b6b0a4",
+   "#9f948b"
   ],
   "wall_new": [
    "#e8e3d8",
    "#dcd7cc",
-   "#cdd2d4",
-   "#d9cfc0",
-   "#c8c6c0",
+   "#d3dade",
+   "#e2d5cb",
+   "#d8ddd2",
    "#e2ddd2"
   ],
   "roof_new": [
-   "#8b8a86",
-   "#a09d96",
-   "#76746f",
-   "#93705f",
-   "#b0aca4"
+   "#a8a6a1",
+   "#b5b2ab",
+   "#959694",
+   "#bcb8af",
+   "#a29a91"
   ],
   "urban": [
-   "#a9a291",
-   "#b3ac9b",
-   "#9d9787",
-   "#aea795",
-   "#a9a291",
-   "#a59e8d"
+   "#96948a",
+   "#9e9c91",
+   "#8c8a81",
+   "#999689",
+   "#96948a",
+   "#928f84"
   ],
-  "urban_dark": "#8f897a"
+  "urban_dark": "#817f75",
+  "street_old_until": 1872,
+  "street_earth": "#85765a",
+  "water_spec": 0.25
  },
  "cover": {
   "cam": [
-   -1626,
+   -1631,
    -7417,
    3769,
-   -427,
+   -431,
    464,
    0
   ],
@@ -210,5 +213,24 @@
    15840,
    22
   ]
- ]
+ ],
+ "fire_soft": [
+  "Fire of May 1851",
+  "Great Fire of 1906",
+  "Marina fire of 1989"
+ ],
+ "fire_no_ground": [
+  "Fire of May 1851",
+  "Great Fire of 1906",
+  "Marina fire of 1989"
+ ],
+ "fire_spots": {
+  "Fire of May 1851": 60,
+  "Great Fire of 1906": 420,
+  "Marina fire of 1989": 8
+ },
+ "fire_scale": {
+  "Great Fire of 1906": 2.0,
+  "Marina fire of 1989": 0.6
+ }
 }

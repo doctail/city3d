@@ -50,8 +50,8 @@ SOSTE (video -> anni):
   5:05.2-5:17.2  1916.0->1916.0  City Hall, round two  [forza 0.0]
   5:26.1-5:31.1  1924.0->1924.0  West to the ocean  [forza 0.0]
   5:35.5-5:40.5  1928.0->1928.0  The bank that built a pyramid  [forza 0.0]
-  5:46.0-5:51.0  1933.0->1933.0  They said it could not be done  [forza 0.0]
-  5:51.8-6:03.8  1933.7->1933.7  Lillie's tower  [forza 0.0]
+  5:46.8-5:58.8  1933.7->1933.7  Lillie's tower  [forza 0.0]
+  5:59.3-6:04.3  1934.2->1934.2  They said it could not be done  [forza 0.0]
   6:04.8-6:16.8  1934.6->1934.6  The Rock  [forza 0.0]
   6:19.2-6:24.2  1936.9->1936.9  Over the bay to Oakland  [forza 0.0]
   6:24.9-6:29.9  1937.4->1937.4  A day on foot  [forza 0.0]
@@ -90,7 +90,7 @@ ANNO OGNI 30 s:
   4:30   1913.3  (0.00 anni/s)
   5:00   1915.5  (0.00 anni/s)
   5:30   1924.0  (0.00 anni/s)
-  6:00   1933.7  (0.00 anni/s)
+  6:00   1934.2  (0.00 anni/s)
   6:30   1937.5  (0.72 anni/s)
   7:00   1951.2  (0.76 anni/s)
   7:30   1961.8  (0.00 anni/s)
@@ -107,3 +107,5 @@ Soste: 66, 428 s (68% del giorno)
 AVVISI:
   - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
   - city_lock: camera riportata sulla citta' per 70 s
+  - hero: 7 inquadrature dedicate ai monumenti isolati
+  - citta' assente 6:24.0-6:34.0: GO vietato (kit/view_gate.py)

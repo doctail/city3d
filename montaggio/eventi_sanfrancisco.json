@@ -442,24 +442,24 @@
    "sober": false
   },
   {
-   "t_in": 346.01,
-   "t_out": 351.01,
-   "date": "1933",
-   "title": "They said it could not be done",
-   "lines": [
-    "Work starts on a bridge across the Golden Gate,",
-    "with a safety net under the crews."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 351.76,
-   "t_out": 363.76,
+   "t_in": 346.76,
+   "t_out": 358.76,
    "date": "1933",
    "title": "Lillie's tower",
    "lines": [
     "The fire-chasing girl left money to beautify the city.",
     "On Telegraph Hill it becomes Coit Tower."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 359.31,
+   "t_out": 364.31,
+   "date": "1934",
+   "title": "They said it could not be done",
+   "lines": [
+    "Work began in January 1933. First come two towers,",
+    "taller than any building in the city."
    ],
    "sober": false
   },
@@ -760,8 +760,8 @@
    "title": "The World Comes Back"
   },
   {
-   "t_in": 343.21,
-   "t_out": 346.01,
+   "t_in": 358.11,
+   "t_out": 359.31,
    "num": "VI",
    "title": "Bridges"
   },
