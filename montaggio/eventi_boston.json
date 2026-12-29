@@ -1,0 +1,669 @@
+{
+ "didascalie": [],
+ "soste": [
+  {
+   "t_in": 100.37,
+   "t_out": 112.37,
+   "title": "Old State House",
+   "sub": "1713"
+  },
+  {
+   "t_in": 122.27,
+   "t_out": 134.27,
+   "title": "Old North Church",
+   "sub": "1723"
+  },
+  {
+   "t_in": 148.07,
+   "t_out": 160.07,
+   "title": "Faneuil Hall",
+   "sub": "1742"
+  },
+  {
+   "t_in": 243.9,
+   "t_out": 255.9,
+   "title": "The golden dome",
+   "sub": "1798"
+  },
+  {
+   "t_in": 316.54,
+   "t_out": 328.54,
+   "title": "Bunker Hill Monument",
+   "sub": "1843"
+  },
+  {
+   "t_in": 384.67,
+   "t_out": 396.67,
+   "title": "Trinity Church",
+   "sub": "1877"
+  },
+  {
+   "t_in": 441.87,
+   "t_out": 453.87,
+   "title": "Fenway Park",
+   "sub": "1912"
+  },
+  {
+   "t_in": 454.61,
+   "t_out": 466.61,
+   "title": "Custom House Tower",
+   "sub": "1915"
+  },
+  {
+   "t_in": 535.33,
+   "t_out": 547.33,
+   "title": "Prudential Tower",
+   "sub": "1964"
+  },
+  {
+   "t_in": 563.96,
+   "t_out": 575.96,
+   "title": "John Hancock Tower",
+   "sub": "1976"
+  }
+ ],
+ "subscribe_t": 90.0,
+ "cards": [
+  {
+   "t_in": 4.4,
+   "t_out": 10.4,
+   "date": "1630",
+   "title": "A peninsula called Shawmut",
+   "lines": [
+    "Boston starts as a small, hilly peninsula,",
+    "tied to the mainland by one thin neck."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 10.62,
+   "t_out": 16.62,
+   "date": "1630",
+   "title": "The hermit on the hill",
+   "lines": [
+    "William Blaxton lived here alone, then",
+    "invited the Puritans over for fresh water."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 18.13,
+   "t_out": 24.13,
+   "date": "1634",
+   "title": "Cows on the Common",
+   "lines": [
+    "The town buys 44 acres to graze cattle:",
+    "Boston Common is born."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 24.57,
+   "t_out": 30.57,
+   "date": "1635",
+   "title": "The first public school",
+   "lines": [
+    "Boston Latin opens. It is still teaching today."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 31.0,
+   "t_out": 37.0,
+   "date": "1636",
+   "title": "A college across the river",
+   "lines": [
+    "A school is founded in what becomes Cambridge.",
+    "It takes the name of John Harvard."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 37.87,
+   "t_out": 43.87,
+   "date": "1638",
+   "title": "Banished for speaking",
+   "lines": [
+    "Anne Hutchinson preaches at home and is",
+    "thrown out of the colony."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 52.97,
+   "t_out": 58.97,
+   "date": "1659",
+   "title": "Christmas is illegal",
+   "lines": [
+    "Puritan Massachusetts fines anyone",
+    "caught celebrating it."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 68.07,
+   "t_out": 74.07,
+   "date": "1680",
+   "title": "The oldest house downtown",
+   "lines": [
+    "A wooden house goes up in North Square.",
+    "It is still standing."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 78.4,
+   "t_out": 84.4,
+   "date": "1690",
+   "title": "The first newspaper",
+   "lines": [
+    "Publick Occurrences prints one issue.",
+    "The government shuts it down."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 91.34,
+   "t_out": 97.34,
+   "date": "1706",
+   "title": "Born on Milk Street",
+   "lines": [
+    "Benjamin Franklin arrives, the son of",
+    "a candle maker."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 113.24,
+   "t_out": 119.24,
+   "date": "1716",
+   "title": "A light in the harbor",
+   "lines": [
+    "Ships are guided in by the first lighthouse",
+    "built in the colonies."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 136.44,
+   "t_out": 142.44,
+   "date": "1729",
+   "title": "Old South Meeting House",
+   "lines": [
+    "The biggest room in town.",
+    "The tea protest will start here."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 165.65,
+   "t_out": 171.65,
+   "date": "1755",
+   "title": "The earth shakes",
+   "lines": [
+    "The Cape Ann earthquake knocks down",
+    "chimneys all over town."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 173.44,
+   "t_out": 179.44,
+   "date": "1760",
+   "title": "Fire sweeps the town",
+   "lines": [
+    "Hundreds of buildings burn in a single night."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 183.77,
+   "t_out": 195.77,
+   "date": "1770",
+   "title": "Five dead on King Street",
+   "lines": [
+    "British soldiers fire into a crowd",
+    "below the Old State House."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 197.48,
+   "t_out": 203.48,
+   "date": "1773",
+   "title": "Tea in the harbor",
+   "lines": [
+    "342 chests go over the side.",
+    "Nobody pays for them."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 204.07,
+   "t_out": 216.07,
+   "date": "1775",
+   "title": "Paul Revere rides",
+   "lines": [
+    "Two lanterns in the North Church steeple:",
+    "the British are coming by water."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 216.46,
+   "t_out": 222.46,
+   "date": "1776",
+   "title": "Evacuation Day",
+   "lines": [
+    "The British sail away on March 17.",
+    "Boston still takes the day off."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 230.82,
+   "t_out": 242.82,
+   "date": "1795",
+   "title": "A time capsule",
+   "lines": [
+    "Samuel Adams and Paul Revere hide it",
+    "in the State House cornerstone."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 257.85,
+   "t_out": 263.85,
+   "date": "1803",
+   "title": "Boston makes new land",
+   "lines": [
+    "Hilltops are carted into the water.",
+    "The city starts growing into its harbor."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 271.87,
+   "t_out": 277.87,
+   "date": "1822",
+   "title": "From town to city",
+   "lines": [
+    "Boston finally elects a mayor."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 279.6,
+   "t_out": 291.6,
+   "date": "1826",
+   "title": "Quincy Market",
+   "lines": [
+    "A granite market hall rises on new land",
+    "behind Faneuil Hall."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 291.95,
+   "t_out": 297.95,
+   "date": "1826",
+   "title": "Oysters since 1826",
+   "lines": [
+    "The Union Oyster House opens",
+    "and never really closes."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 299.77,
+   "t_out": 305.77,
+   "date": "1831",
+   "title": "The Liberator",
+   "lines": [
+    "William Lloyd Garrison prints a call",
+    "to end slavery now."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 308.37,
+   "t_out": 314.37,
+   "date": "1837",
+   "title": "A garden on the mud",
+   "lines": [
+    "The Public Garden is laid out on the edge",
+    "of the tidal flats."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 330.1,
+   "t_out": 336.1,
+   "date": "1847",
+   "title": "The Irish arrive",
+   "lines": [
+    "Famine sends tens of thousands to Boston.",
+    "They will change its politics for good."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 340.0,
+   "t_out": 346.0,
+   "date": "1856",
+   "title": "Boston cream pie",
+   "lines": [
+    "A hotel kitchen invents a \"pie\"",
+    "that is really a cake."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 346.43,
+   "t_out": 352.43,
+   "date": "1857",
+   "title": "Filling the Back Bay",
+   "lines": [
+    "Trains haul gravel day and night.",
+    "A stinking marsh becomes a neighborhood."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 353.08,
+   "t_out": 365.08,
+   "date": "1858",
+   "title": "The Hub of the Solar System",
+   "lines": [
+    "A Boston author crowns the State House.",
+    "The nickname \"the Hub\" sticks."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 367.9,
+   "t_out": 373.9,
+   "date": "1865",
+   "title": "Beantown",
+   "lines": [
+    "Beans, molasses and salt pork, baked all night,",
+    "give the city a nickname."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 377.31,
+   "t_out": 383.31,
+   "date": "1872",
+   "title": "The Great Fire",
+   "lines": [
+    "In two days the business district burns:",
+    "65 acres of downtown."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 396.71,
+   "t_out": 402.71,
+   "date": "1876",
+   "title": "\"Mr. Watson, come here\"",
+   "lines": [
+    "Alexander Graham Bell makes the first",
+    "telephone call in a Boston lab."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 403.57,
+   "t_out": 409.57,
+   "date": "1878",
+   "title": "The Emerald Necklace",
+   "lines": [
+    "Frederick Law Olmsted strings parks",
+    "around the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 417.81,
+   "t_out": 423.81,
+   "date": "1897",
+   "title": "The first marathon",
+   "lines": [
+    "Fifteen runners start out for Boston.",
+    "They still come every April."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 424.11,
+   "t_out": 430.11,
+   "date": "1897",
+   "title": "America's first subway",
+   "lines": [
+    "Trolleys dive under Tremont Street",
+    "and the Common."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 432.41,
+   "t_out": 438.41,
+   "date": "1903",
+   "title": "The first World Series",
+   "lines": [
+    "Boston beats Pittsburgh."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 468.27,
+   "t_out": 474.27,
+   "date": "1919",
+   "title": "The Molasses Flood",
+   "lines": [
+    "A giant tank bursts in the North End.",
+    "21 people die in the wave."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 474.69,
+   "t_out": 486.69,
+   "date": "1920",
+   "title": "The Curse of the Bambino",
+   "lines": [
+    "The Red Sox send Babe Ruth to New York.",
+    "Then they wait 86 years."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 487.99,
+   "t_out": 493.99,
+   "date": "1923",
+   "title": "An airfield on the flats",
+   "lines": [
+    "A runway opens on new land",
+    "in East Boston: today Logan Airport."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 496.16,
+   "t_out": 502.16,
+   "date": "1928",
+   "title": "Boston Garden",
+   "lines": [
+    "One arena for hockey, boxing and,",
+    "later, the Celtics."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 507.79,
+   "t_out": 513.79,
+   "date": "1941",
+   "title": "Make Way for Ducklings",
+   "lines": [
+    "A children's book makes a mother duck",
+    "the most famous walker in town."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 519.42,
+   "t_out": 525.42,
+   "date": "1954",
+   "title": "The Green Monster divides the city",
+   "lines": [
+    "An elevated highway cuts downtown",
+    "off from its own waterfront."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 527.16,
+   "t_out": 533.16,
+   "date": "1958",
+   "title": "The West End is razed",
+   "lines": [
+    "A whole neighborhood is cleared",
+    "for \"urban renewal\"."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 547.63,
+   "t_out": 553.63,
+   "date": "1965",
+   "title": "The Citgo sign",
+   "lines": [
+    "A gas station ad becomes",
+    "the skyline's favorite landmark."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 554.93,
+   "t_out": 560.93,
+   "date": "1968",
+   "title": "Brick and concrete",
+   "lines": [
+    "Scollay Square disappears under",
+    "Government Center."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 582.33,
+   "t_out": 588.33,
+   "date": "1991",
+   "title": "The Big Dig",
+   "lines": [
+    "The highway goes underground.",
+    "It takes about 15 years."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 594.31,
+   "t_out": 606.31,
+   "date": "2004",
+   "title": "The curse is broken",
+   "lines": [
+    "The Red Sox sweep the World Series."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 610.0,
+   "t_out": 616.0,
+   "date": "2013",
+   "title": "Boston Strong",
+   "lines": [
+    "After the Marathon bombing, two words",
+    "hold the city together."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 618.47,
+   "t_out": 624.47,
+   "date": "2019",
+   "title": "The Seaport",
+   "lines": [
+    "Parking lots on 19th-century landfill",
+    "turn into a new district."
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 1.6,
+   "t_out": 4.4,
+   "num": "I",
+   "title": "The Puritan Town"
+  },
+  {
+   "t_in": 180.97,
+   "t_out": 183.77,
+   "num": "II",
+   "title": "Revolution"
+  },
+  {
+   "t_in": 255.05,
+   "t_out": 257.85,
+   "num": "III",
+   "title": "Made Land"
+  },
+  {
+   "t_in": 345.23,
+   "t_out": 346.43,
+   "num": "IV",
+   "title": "The Back Bay"
+  },
+  {
+   "t_in": 374.51,
+   "t_out": 377.31,
+   "num": "V",
+   "title": "Fire and Iron"
+  },
+  {
+   "t_in": 465.47,
+   "t_out": 468.27,
+   "num": "VI",
+   "title": "The Modern City"
+  },
+  {
+   "t_in": 553.63,
+   "t_out": 554.93,
+   "num": "VII",
+   "title": "Tower Age"
+  }
+ ],
+ "recap": {
+  "t_in": 627.5,
+  "t_out": 647.5,
+  "text": "396 years from one spot"
+ },
+ "cta": {
+  "t_in": 647.5,
+  "t_out": 652.0,
+  "text": "Which city should grow next? Tell me in the comments"
+ },
+ "sources_card": {
+  "t_in": 652.0,
+  "t_out": 660.0,
+  "items": [
+   "Buildings and years: City of Boston (Analyze Boston), MassGIS property tax parcels and structures",
+   "Shoreline 1630-1995: Boston Historic Shoreline layer (ArcGIS Online, Northeastern University)",
+   "Present coast: U.S. Census Bureau TIGER",
+   "Before 1870 and for buildings that no longer stand: approximate reconstruction",
+   "History: Wikipedia EN",
+   "Population: U.S. census figures as listed on Wikipedia"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}

@@ -4,3 +4,9 @@
 - Prima del 1800: 50 edifici; prima del 1850: 861. Le origini (1630-1870) vanno ricostruite nella story (zone, costa storica/riempimenti).
 - Cambridge, Somerville, Brookline: vuote nei dati del Comune; aggiunte con `fetch_boston_towns.py` (MassGIS): Cambridge 13.557, Somerville 14.606, Brookline 9.108 sagome (quasi tutte con anno; altezza da numero di piani). Totale 165.884, 97,3% con anno, 4.556 anni stimati.
 - Da fare: controllo edifici su acqua (193 nel solo Comune, da verificare i moli), strade, rilievo, `cities/boston/story.json`, monumenti.
+
+## Storia (29/12/2026)
+- `story.json` si genera con `tools/make_story.py` (non modificarlo a mano): 49 cartelli, 10 monumenti, costa 1630-1995 a fasi, 660 s. Date: `tools/check_facts.py` (controlla solo che anno/numeri compaiano nella pagina Wikipedia).
+- `qa/fix/fix_water.py`: edifici solo su terreno gia' riempito; diradati i villaggi antichi.
+- Verdi: regia_check story_first, view_gate. Edifici sull'acqua (centroide): 0 nel 1650, 4 nel 1800, 172 nel 1850, 27 nel 2026.
+- Da fare: trattini di terra in mare (pezzi <450 m2 della costa moderna), 1878 Emerald Necklace da verificare (Wikipedia 429), DEM, strade, monumenti visti in render, LIGHT. Nessun GO.
