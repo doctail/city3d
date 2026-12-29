@@ -17,7 +17,7 @@ A 3D reconstruction with simplified shapes; David is shown larger than life. The
 #Florence #PalazzoVecchio #Uffizi #history #Shorts
 
 ## 3. ponte_vecchio_short.mp4
-**Title:** Ponte Vecchio: Rebuilt in 1339, Then a Secret Passage #Shorts
+**Title:** Ponte Vecchio: Rebuilt by 1345, Then a Secret Passage #Shorts
 
 **Description:**
 The old bridge falls to the flood of 1333. The Ponte Vecchio rises again on the Arno with shops on both sides, and in 1565 the Vasari Corridor crosses above them, a private passage for the Medici.
