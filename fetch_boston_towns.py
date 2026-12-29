@@ -1,6 +1,6 @@
 # Cambridge, Somerville, Brookline (attorno a Boston): sagome MassGIS Building_Structures + YEAR_BUILT/STORIES del catasto dello Stato.
 # Uso: python fetch_boston_towns.py RAW_DIR   -> aggiunge gli edifici a RAW_DIR/buildings.json (dopo fetch_boston.py; NON ripetere).
-import json, sys, time, requests
+import json, os, sys, time, requests
 from shapely.geometry import Polygon
 from shapely import STRtree
 from shapely.ops import unary_union
@@ -9,19 +9,24 @@ OUT = sys.argv[1]; LAT0, LON0 = 42.3585, -71.0600
 KX = math.cos(math.radians(LAT0)) * 111320; KY = 110540
 B_URL = 'https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/'
 def log(*a): print('[towns]', *a, flush=True)
-def fetch(layer, town, fields):
-    out, off = [], 0
-    while True:
-        p = {'where': f'TOWN_ID={town}', 'outFields': fields, 'returnGeometry': 'true', 'outSR': 4326, 'resultOffset': off, 'resultRecordCount': 2000, 'orderByFields': 'OBJECTID', 'f': 'json'}
-        for t in range(6):
+def fetch(layer, town, fields):   # per OBJECTID crescente (l'offset profondo risponde 400), salvando ogni pagina
+    path = f'{OUT}/_{layer}_{town}.json'
+    out = json.load(open(path)) if os.path.exists(path) else {'f': [], 'done': False}
+    last = max((f['attributes']['OBJECTID'] for f in out['f']), default=0)
+    while not out['done']:
+        p = {'where': f'TOWN_ID={town} AND OBJECTID>{last}', 'outFields': 'OBJECTID,' + fields, 'returnGeometry': 'true', 'outSR': 4326, 'geometryPrecision': 6, 'resultRecordCount': 2000, 'orderByFields': 'OBJECTID', 'f': 'json'}
+        for t in range(10):
             try:
                 j = requests.get(B_URL + layer + '/FeatureServer/0/query', params=p, timeout=240).json()
                 if 'features' in j: break
-            except Exception as e: log('retry', e)
-            time.sleep(5 * (t + 1))
-        else: raise RuntimeError(f'{layer} {town} offset {off}: {j}')
-        fs = j['features']; out += fs; off += len(fs); log(layer, town, off)
-        if not fs or not j.get('exceededTransferLimit'): return out
+            except Exception as e: j = str(e)
+            log('retry', t, str(j)[:120]); time.sleep(10 * (t + 1))
+        else: raise RuntimeError(f'{layer} {town} dopo {last}: {j}')
+        fs = j['features']; out['f'] += fs
+        out['done'] = not fs or not j.get('exceededTransferLimit')
+        if fs: last = fs[-1]['attributes']['OBJECTID']
+        json.dump(out, open(path, 'w')); log(layer, town, len(out['f']))
+    return out['f']
 def polys(f):   # anelli ESRI: orari = esterni (i fori si ignorano)
     for r in (f.get('geometry') or {}).get('rings', []):
         if len(r) >= 4 and sum((r[i + 1][0] - r[i][0]) * (r[i + 1][1] + r[i][1]) for i in range(len(r) - 1)) > 0:
