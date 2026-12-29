@@ -52,7 +52,7 @@ Proposta (non applicata):
 ## DATI PRONTI (29/12): `data_chicago_src/`
 `python prep_chicago.py RAW_DIR DATA_DIR` (sostituisce la "Proposta" sopra). Origine (0,0) = State & Madison 41.8819,-87.6278.
 RAW: g10.geojson (`syp8-uezg`, within_circle 10 km: bldg_id, the_geom, year_built, stories, bldg_sq_fo, shape_area), b.csv, s.csv, res/con/com/par.csv (sopra),
-osmg.json (stessa query Overpass delle torri, con `out tags geom`). Torri: `torri_ctbuh.csv` da `get_ctbuh.py` (CTBUH, solo completate).
+osmg.json (stessa query Overpass delle torri, con `out geom`: `out tags geom` perde le relazioni). Torri: `torri_ctbuh.csv` da `get_ctbuh.py` (CTBUH, solo completate).
 - 141.566 edifici, raggio 10 km; tolti 77.327 garage/capanni.
 - Anno: 114.854 sagoma, 21.278 Cook, 373 CTBUH, 5.061 stimati dai vicini.
 - Torri: anno e altezza CTBUH su contorno OSM (308) o sulla sagoma comunale (65); 7 senza sagoma.
@@ -60,6 +60,22 @@ osmg.json (stessa query Overpass delle torri, con `out tags geom`). Torri: `torr
 
 Da correggere a mano (monumenti):
 - Water Tower (1869): risulta 13 m, 1966.
-- Navy Pier (1916): risulta recente.
 
-Non fatto: lago e fiume, parchi, strade, storia (`story.json`), monumenti, regia, render.
+Non fatto: storia (`story.json`), monumenti, regia, render.
+
+## Acqua, parchi, strade, ponti (29/12)
+`python prep_geo.py RAW_DIR DATA_DIR`, dopo `prep_chicago.py` (riscrive buildings.json).
+RAW: zip TIGER (`www2.census.gov`: GENZ2023 cb_2023_us_county_500k; TIGER2023 AREAWATER 17031 17043 17097 17197 18089),
+Overpass (overpass.openstreetmap.fr, riquadro 41.785,-87.760,41.978,-87.500, `out geom`/`out tags geom`): o_roads.json (highway fino a residential + rail/subway/light_rail senza tunnel),
+o_parks.json (leisure=park, way e relation, `out geom`), o_navy.json (name="Navy Pier").
+- 141.555 edifici, 0 sull'acqua (12 tolti); Navy Pier aggiunto come terra, anno 1916.
+- 128 ponti; strade e ferrovie con anno dagli edifici vicini [Guessing per la singola via].
+- Credito in descrizione: OpenStreetMap (ODbL), City of Chicago, Cook County, US Census, CTBUH.
+
+Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli anni 1920) sono quelle di oggi; anni dei parchi storici.
+
+## Storia (story.json, 29/12/2026)
+- 69 cartelli (24 "umani"), 8 capitoli, 5 soste, preset story_first, 660 s. Titolo: "Chicago: The City That Burned and Built Higher | 193 Years in a 3D Timelapse".
+- Gate: regia_check OK, view_gate OK. `kit qa` ROSSO solo in d) (corridoi vuoti 1900/1933/1950 e 3 ritagli di nastro autostradale < 100 m2).
+- Autostrade: corridoi.py -> history.gutting (case fino al 1960); nastri autostradali datati 1960 (prep_geo.py).
+- Da controllare: perimetro dell'incendio 1871 (a mano), altezza Water Tower (47 m), cartelli con conf "low". Cartella cities/chicago/ non ha ancora METADATA/descrizione.
