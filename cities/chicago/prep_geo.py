@@ -40,7 +40,7 @@ C = np.array([np.mean(b['r'], axis=0) for b in B]); BY = np.array([b['y'] for b 
 keep = []; tolti = []
 for b, c in zip(B, C):
     p = Point(c)
-    if NP.buffer(5).contains(p): b['y'] = 1916; keep.append(b)
+    if NP.buffer(5).contains(p): b['y'] = 1916 if b['h'] < 30 else b['y']; keep.append(b)   # le torri all'ingresso (Lake Point) tengono il loro anno
     elif LP.contains(p): keep.append(b)
     else: tolti.append(b)
 B = keep; save('buildings', B)
