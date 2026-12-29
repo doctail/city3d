@@ -64,6 +64,7 @@
  "urban_ground": "footprints",
  "urban_buffer": 2.0,
  "urban_close": 2.0,
+ "urban_tile": 1000,
  "dur_min": 0.003,
  "merge_parts": true,
  "dem_band": 30.0,

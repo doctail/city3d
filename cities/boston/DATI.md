@@ -13,3 +13,4 @@
 
 ## Render di prova (29/12/2026)
 8 fotogrammi 1280x720 8 campioni, CPU 4 core: 13 s a fotogramma; costruzione scena 65 min (64 min solo "suolo urbano dalle impronte", 619731 triangoli). Difetti: riempimenti Back Bay e spezzoni chiari sull acqua (1856), blocco di tetti grigi inclinati (1915), 1630 troppo edificata, strade bianche molto forti. Custom House e Bunker Hill passati da mattone a pietra (non ri-renderizzati).
+Con urban_tile=1000: suolo urbano da 3824 s a 143 s, scena pronta in ~3,5 min; fotogramma 2026 identico a vista, torri in pietra.

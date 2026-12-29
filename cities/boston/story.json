@@ -12,6 +12,7 @@
   "title": "Boston: The City That Built Itself on the Sea | 396 Years in a 3D Timelapse",
   "data_source": "custom",
   "data_dir": "data_boston",
+  "urban_tile": 1000,
   "style_preset": "central",
   "population": [
    [
