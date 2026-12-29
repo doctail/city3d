@@ -100,10 +100,10 @@ LANDMARKS = [
     lm('Old North Church', 'church', 42.36634, -71.05447, 1723, {'l': 30, 'w': 17, 'nave_h': 13, 'tower_h': 53}, 'W_OldNorth'),
     lm('Faneuil Hall', 'hall_market', 42.36004, -71.05618, 1742, {}, 'W_Faneuil'),
     lm('Massachusetts State House', 'church_dome', 42.35873, -71.06373, 1798, {'size': 52, 'base_h': 22, 'drum_r': 10, 'dome_c': 'gold'}, 'W_StateHouse'),
-    lm('Bunker Hill Monument', 'tower_square', 42.37634, -71.06075, 1843, {'h': 67, 'w': 9}, 'W_BunkerHill', fp='none'),
+    lm('Bunker Hill Monument', 'tower_square', 42.37634, -71.06075, 1843, {'h': 67, 'w': 9, 'c': 'stone', 'belfry': False}, 'W_BunkerHill', fp='none'),
     lm('Trinity Church', 'church_dome', 42.34996, -71.07548, 1877, {'size': 40, 'base_h': 20, 'drum_r': 8}, 'W_Trinity'),
     lm('Fenway Park', 'stadium', 42.34666, -71.09722, 1912, {'a_out': 100, 'b_out': 85, 'h': 16, 'roof': False}, 'W_Fenway', fp='none'),
-    lm('Custom House Tower', 'tower_square', 42.35910, -71.05340, 1915, {'h': 151, 'w': 22}, 'W_CustomHouse'),
+    lm('Custom House Tower', 'tower_square', 42.35910, -71.05340, 1915, {'h': 151, 'w': 22, 'c': 'stone'}, 'W_CustomHouse'),
     lm('Prudential Tower', 'skyscraper', 42.34714, -71.08248, 1964, {'h': 228, 'crown': 'mast'}, 'W_Prudential'),
     lm('200 Clarendon (Hancock Tower)', 'skyscraper', 42.34938, -71.07479, 1976, {'h': 241, 'setbacks': []}, 'W_Hancock', label='John Hancock Tower'),
 ]

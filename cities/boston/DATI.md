@@ -10,3 +10,6 @@
 - `qa/fix/fix_water.py`: edifici solo su terreno gia' riempito; diradati i villaggi antichi.
 - Verdi: regia_check story_first, view_gate. Edifici sull'acqua (centroide): 0 nel 1650, 4 nel 1800, 172 nel 1850, 27 nel 2026.
 - Da fare: trattini di terra in mare (pezzi <450 m2 della costa moderna), 1878 Emerald Necklace da verificare (Wikipedia 429), DEM, strade, monumenti visti in render, LIGHT. Nessun GO.
+
+## Render di prova (29/12/2026)
+8 fotogrammi 1280x720 8 campioni, CPU 4 core: 13 s a fotogramma; costruzione scena 65 min (64 min solo "suolo urbano dalle impronte", 619731 triangoli). Difetti: riempimenti Back Bay e spezzoni chiari sull acqua (1856), blocco di tetti grigi inclinati (1915), 1630 troppo edificata, strade bianche molto forti. Custom House e Bunker Hill passati da mattone a pietra (non ri-renderizzati).

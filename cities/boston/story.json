@@ -237840,7 +237840,9 @@
    "footprint": "none",
    "params": {
     "h": 67,
-    "w": 9
+    "w": 9,
+    "c": "stone",
+    "belfry": false
    },
    "phases": [
     {
@@ -237918,7 +237920,8 @@
    "footprint": "auto",
    "params": {
     "h": 151,
-    "w": 22
+    "w": 22,
+    "c": "stone"
    },
    "phases": [
     {
