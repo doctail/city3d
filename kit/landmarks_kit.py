@@ -1907,9 +1907,13 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
     if cl is None: cl = kind not in ('wall_segment', 'walls', 'bridge_arches', 'bridge') and _demol(lm) is None and not prm.get('no_clear')
     own = getattr(B, 'clear_geoms', None)   # opt-in (Firenze): il preset dichiara le aree da liberare (anelli, ponti)
     if cl and own is not None:
+        until = getattr(B, 'clear_until', None)   # opt-in (Firenze, ghetto): gli edifici nati dopo restano
         for g in own:
             r = ring(g, 0.3)
-            if r: clear.append({'r': r, 'y': round(y_first, 2)} if start is not None and y_first > start else r)
+            if r:
+                c_ = {'r': r, 'y': round(y_first, 2)} if start is not None and y_first > start else r
+                if until is not None and isinstance(c_, dict): c_['until'] = until
+                clear.append(c_)
     elif cl:
         if fp is not None: g = fp.buffer(1.0)
         else:
@@ -1917,6 +1921,9 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
             g = unary_union(shp).convex_hull.buffer(2.0) if shp else None
         r = ring(g, 0.3) if g is not None else None
         if r: clear.append({'r': r, 'y': round(y_first, 2)} if start is not None and y_first > start else r)
+    hr = prm.get('hist_rings')   # opt-in (Firenze): predecessori generati sulle impronte gia' renderizzate (stessa sequenza casuale)
+    if hr is not None:
+        for i_, c_ in enumerate(c_ for c_ in clear if isinstance(c_, dict)): c_['hr'] = hr if i_ == 0 else []
     label = None
     if lm.get('label', True):
         ys = [p['y'] for p in parts]; ds = [p['d'] for p in parts if 'd' in p]

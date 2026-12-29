@@ -65,31 +65,47 @@ def loggia(ctx):
 
 @preset('ghetto_recinto')
 def ghetto(ctx):
-    """Il ghetto: recinto alto e continuo con due porte, case strette e alte all'interno."""
-    B = Builder(ctx); F = _frame(ctx); l = float(ctx.g('l', 100.0)); w = float(ctx.g('w', 80.0)); h = float(ctx.g('h', 22.0))
-    wall = '#f6efd9'
-    def seg(u0, u1, v0, v1):
-        B.prism(F.rect(u0, u1, v0, v1), 0, h, wall, f=0.3, g='body', top='#5a1f1a', simp=0)
-        B.prism(F.rect(u0 - 0.4, u1 + 0.4, v0 - 0.4, v1 + 0.4), h, h + 2.0, '#5a1f1a', f=0.35, g='body', simp=0)
-    t = 3.0
-    for s in (-1, 1):
-        v = s * w / 2
-        seg(-l / 2, -5, v - t / 2, v + t / 2); seg(5, l / 2, v - t / 2, v + t / 2)
-        u = s * l / 2
-        seg(u - t / 2, u + t / 2, -w / 2, w / 2)
-        B.prism(F.rect(-7, -5, v - 3, v + 3), 0, h + 5, '#8d3f32', f=0.5, g='body', simp=0)
-        B.prism(F.rect(5, 7, v - 3, v + 3), 0, h + 5, '#8d3f32', f=0.5, g='body', simp=0)
-        B.prism(F.rect(-7, 7, v - 2, v + 2), h - 4, h + 2, '#8d3f32', f=0.6, g='body', simp=0)
+    """Il ghetto: un isolato fitto di case alte e strette, il muro e' la cortina continua delle case stesse (stesso intonaco),
+    due porte (nord e sud), vicoli stretti e una piazzetta. Nessuna fascia vuota attorno."""
+    B = Builder(ctx); F = _frame(ctx); l = float(ctx.g('l', 100.0)); w = float(ctx.g('w', 80.0))
+    walls = ['#cbb98a', '#d2c497', '#d7d0ba', '#c2ab7d', '#cebf93', '#b89f7a', '#d5cfbc', '#c8b283']   # intonaci e tetti della citta'
+    roofs = ['#b38263', '#a8775a', '#bb8b6a', '#ae7e60', '#c09272', '#9f7056', '#b68566', '#aa7b5e']
     rnd = random.Random(1571)
-    for i in range(6):
-        for j in range(4):
-            u = -l / 2 + 8 + i * (l - 16) / 5.0; v = -w / 2 + 11 + j * (w - 22) / 3.0
-            if abs(u) < 9 and abs(v) < 9: continue
-            hh = rnd.uniform(17, 27); q = F.rect(u - 6, u + 6, v - 6.5, v + 6.5)
-            B.prism(q, 0, hh, rnd.choice(['#d8b98a', '#c99a72', '#e0cfa8']), a=0.6, f=0.4, g='body', simp=0)
-            B.hip(q, hh, 2.6, ROOF, f=0.8, g='roof')
-    B.clear_geoms = [F.rect(-l / 2 - 9, l / 2 + 9, s * w / 2 - 9, s * w / 2 + 9) for s in (-1, 1)] + \
-        [F.rect(s * l / 2 - 9, s * l / 2 + 9, -w / 2 + 9, w / 2 - 9) for s in (-1, 1)]   # solo il vicolo lungo il muro
+
+    def house(u0, u1, v0, v1, h, along):
+        B.prism(F.rect(u0, u1, v0, v1), 0, h, rnd.choice(walls), a=1.0, f=rnd.uniform(0.05, 0.6), g='body', simp=0)
+        B.gable(F, u0, u1, v0, v1, h, rnd.uniform(1.8, 3.0), rnd.choice(walls), rnd.choice(roofs), f=0.8, g='roof', along=along)
+
+    def row(a0, a1, b0, b1, along, lo=26.0, hi=33.0):   # fila di case contigue da a0 ad a1 (along='u' o 'v'), profonde b0..b1
+        a = a0
+        while a < a1 - 0.1:
+            a2 = min(a1, a + rnd.uniform(6.5, 10.5))
+            if a1 - a2 < 5.0: a2 = a1
+            if along == 'u': house(a, a2, b0, b1, rnd.uniform(lo, hi), 'v')
+            else: house(b0, b1, a, a2, rnd.uniform(lo, hi), 'u')
+            a = a2
+    D, G = 12.0, 4.0                                  # profondita' della cortina, mezza porta
+    for v0, v1, sg in ((-w / 2, -w / 2 + D, -1), (w / 2 - D, w / 2, 1)):
+        row(-l / 2, -G, v0, v1, 'u'); row(G, l / 2, v0, v1, 'u')
+        B.prism(F.rect(-G, G, v0, v1), 9.0, 29.0, '#b89f7a', a=1.0, f=0.5, g='body', simp=0)   # casa sopra la porta
+        B.gable(F, -G, G, v0, v1, 29.0, 3.0, '#b89f7a', '#9f7056', f=0.85, g='roof', along='v')
+        face = v1 - 0.6 if sg < 0 else v0 + 0.6
+        B.prism(F.rect(-G, G, face - 0.6, face + 0.6), 0, 9.0, '#3b3027', f=0.3, g='body', simp=0)   # fondo scuro dell'androne
+    for u0, u1 in ((-l / 2, -l / 2 + D), (l / 2 - D, l / 2)):
+        row(-w / 2 + D, w / 2 - D, u0, u1, 'v')
+    vi0, vi1 = -w / 2 + D + 2.5, w / 2 - D - 2.5      # interno: tre isolati per due, vicoli di 2,5 m
+    ui0, ui1 = -l / 2 + D + 2.5, l / 2 - D - 2.5
+    du, dv = (ui1 - ui0 - 2 * 2.5) / 3.0, (vi1 - vi0 - 2.5) / 2.0
+    for i in range(3):
+        for j in range(2):
+            u0, v0 = ui0 + i * (du + 2.5), vi0 + j * (dv + 2.5)
+            if i == 1:                                 # al centro la piazzetta
+                if j == 0: row(u0, u0 + du, v0, v0 + dv - 6.0, 'u', 23.0, 33.0)
+                else: row(u0, u0 + du, v0 + 6.0, v0 + dv, 'u', 23.0, 33.0)
+                continue
+            row(u0, u0 + du, v0, v0 + dv / 2 - 0.2, 'u', 23.0, 33.0); row(u0, u0 + du, v0 + dv / 2 + 0.2, v0 + dv, 'u', 23.0, 33.0)
+    B.clear_geoms = [F.rect(-l / 2 - 2, l / 2 + 2, -w / 2 - 2, w / 2 + 2)]
+    B.clear_until = 1886.0                             # la piazza moderna nata dopo la demolizione resta
     return B
 
 

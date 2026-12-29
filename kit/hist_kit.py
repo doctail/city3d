@@ -269,8 +269,8 @@ def clear_pass(ctx, D, hist, rnd):
     with open(f) as fh: L = json.load(fh)
     T = [c for c in (L.get('clear') or []) if isinstance(c, dict)] if isinstance(L, dict) else []
     n = 0
-    for c in T:
-        R = _poly(c['r']); RP = prep(R); yc = float(c['y']); cc = R.centroid; z = ctx.zone_at(cc.x, cc.y)
+    for c, rr in [(c, rr) for c in T for rr in c.get('hr', [c['r']])]:
+        R = _poly(rr); RP = prep(R); yc = float(c['y']); cc = R.centroid; z = ctx.zone_at(cc.x, cc.y)
         if not z or z['b0'] >= yc - 8: continue
         hist = [h for h in hist if not (h.get('kit') == 'zone' and RP.contains(_poly(h['r']).centroid))]
         (x0, y0), (x1, y1) = list(R.minimum_rotated_rectangle.exterior.coords)[:2]; ang = math.degrees(math.atan2(y1 - y0, x1 - x0))

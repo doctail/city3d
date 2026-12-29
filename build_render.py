@@ -422,15 +422,37 @@ LM = json.load(open(f'{DATA}/landmarks.json')) if os.path.exists(f'{DATA}/landma
 if LM:   # monumenti modellati: gli edifici (veri e storici) dentro le loro impronte spariscono
     from shapely.prepared import prep as _prep
     _clr = _prep(unary_union([Polygon(r_).buffer(0) for r_ in LM['clear'] if not isinstance(r_, dict)]))
+    # opt-in (Firenze, 29/12): voci di clear con 'hr' = impronte del render gia' fatto. La sequenza casuale dei colori resta quella
+    # di allora (un montaggio a pezzi non sfarfalla): edifici '_ghost' consumano solo i colori, quelli '_extra' ne usano di propri.
+    _ref = None
+    if any(isinstance(c_, dict) and 'hr' in c_ for c_ in LM['clear']):
+        _ctr = [Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r'])) for b_ in blds]
+        _od = [b_.get('d', 99999) for b_ in blds]; _ok = [not _clr.contains(q_) for q_ in _ctr]
+        for c_ in [c_ for c_ in LM['clear'] if isinstance(c_, dict)]:
+            for _r in c_.get('hr', [c_['r']]):
+                _cp = _prep(Polygon(_r).buffer(0))
+                for i_, q_ in enumerate(_ctr):
+                    if _ok[i_] and _cp.contains(q_): _od[i_] = min(_od[i_], c_['y'])
+            _ok = [k_ and _od[i_] > blds[i_]['y'] for i_, k_ in enumerate(_ok)]
+        _ref = [(b_, _ok[i_], _od[i_]) for i_, b_ in enumerate(blds)]
     _n0 = len(blds)
     blds = [b_ for b_ in blds if not _clr.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r'])))]
     # clear a tempo {"r", "y"} (kit, 12 nov): gli edifici dentro restano fino all'anno del monumento (d = min(d, y)), poi via
     for c_ in [c_ for c_ in LM['clear'] if isinstance(c_, dict)]:
         _cp = _prep(Polygon(c_['r']).buffer(0))
         for b_ in blds:
-            if _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))): b_['d'] = min(b_.get('d', 99999), c_['y'])
+            if b_['y'] < c_.get('until', 99999) and _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))): b_['d'] = min(b_.get('d', 99999), c_['y'])
         blds = [b_ for b_ in blds if b_.get('d', 99999) > b_['y']]
     log('monumenti:', len(LM['parts']), 'parti; tolti', _n0 - len(blds), 'edifici nelle impronte')
+    if _ref:
+        _kept = {id(b_) for b_ in blds}; blds = []; _ng = _ne = 0
+        for b_, ok_, od_ in _ref:
+            if not ok_ and id(b_) not in _kept: continue
+            if ok_: b_['_od'] = od_
+            else: b_['_extra'] = True; _ne += 1
+            if id(b_) not in _kept: b_['_ghost'] = True; _ng += 1
+            blds.append(b_)
+        log('colori di riferimento: fantasmi', _ng, 'nuovi', _ne)
 if '--crop' in a:   # prove locali con poca memoria: solo gli edifici dentro un rettangolo (metri)
     cx0, cy0, cx1, cy1 = map(float, opt('--crop', 4)); blds = [b_ for b_ in blds if cx0 < b_['r'][0][0] < cx1 and cy0 < b_['r'][0][1] < cy1]
     hist = [h_ for h_ in hist if cx0 < h_['r'][0][0] < cx1 and cy0 < h_['r'][0][1] < cy1]; log('ritaglio', len(blds))
@@ -561,6 +583,7 @@ def ckey(b_, orig=False):
     # 'y1': cantiere lungo (es. Plaza de Espana 1914-1929): blocco a parte, cresce da y a y1 invece che nella durata standard
     # orig=True: chiave dell'edificio PRIMA di water_fix (NYC): serve solo a tenere l'ordine di costruzione (e quindi la sequenza di rnd) identico
     dd_ = b_.get('d', 99999); y1_ = b_.get('y1', 0); y_ = b_['y']
+    if orig and '_od' in b_: dd_ = b_['_od']
     if orig and b_.get('yb_water'):
         y_ = b_['y_orig']
         if 'd_orig' in b_: dd_ = b_['d_orig'] if b_['d_orig'] is not None else 99999
@@ -576,9 +599,17 @@ def flush(cur):
     m_.attributes.new('yb', 'FLOAT', 'POINT').data.foreach_set('value', vy_); m_.attributes.new('yd', 'FLOAT', 'POINT').data.foreach_set('value', vd_)
     CHUNKS.append({'obj': o_, 'b0': k_[0] if k_[3] else k_[0] * BIN, 'b1': (k_[0] + 1) * BIN, 'span': (k_[3] - k_[0]) if k_[3] else None, 'd0': (k_[1] if k_[1] != 99999 else None), 'd1': ((k_[1] + k_[4]) if k_[1] != 99999 else None)})
     return len(m_.vertices)
+_trash = bmesh.new(); _tcol = _trash.loops.layers.color.new('col')
 for b in blds:
+    if b.get('_ghost'):   # tolto oggi, c'era nel render di riferimento: consuma i colori e basta
+        _np0 = len(polys); add_bld(_trash, _tcol, [], [], b); del polys[_np0:]; del polys_y[_np0:]; continue
+    if b.get('_extra'):   # c'e' solo oggi: colori propri, la sequenza comune non si sposta
+        _main = rnd; rnd = random.Random(int(round(b['r'][0][0] * 10)) * 83492791 ^ int(round(b['r'][0][1] * 10)))
+        k_ = ckey(b)
+        if k_ not in MODC: _bm = bmesh.new(); MODC[k_] = (k_, _bm, _bm.loops.layers.color.new('col'), [], [])
+        add_bld(MODC[k_][1], MODC[k_][2], MODC[k_][3], MODC[k_][4], b); rnd = _main; continue
     k_ = ckey(b)
-    if b.get('yb_water'):
+    if b.get('yb_water') or ('_od' in b and b['_od'] != b.get('d', 99999)):
         if k_ not in MODC: _bm = bmesh.new(); MODC[k_] = (k_, _bm, _bm.loops.layers.color.new('col'), [], [])
         add_bld(MODC[k_][1], MODC[k_][2], MODC[k_][3], MODC[k_][4], b); continue
     if cur is None or cur[0] != k_:
@@ -587,6 +618,7 @@ for b in blds:
     add_bld(cur[1], cur[2], cur[3], cur[4], b)
 if cur: nv += flush(cur)
 for _c in MODC.values(): nv += flush(_c)
+_trash.free(); blds = [b_ for b_ in blds if not b_.get('_ghost')]
 log('città in', len(CHUNKS), 'blocchi per anno,', nv, 'vertici')
 
 # ---------- crescita: Geometry Nodes ----------

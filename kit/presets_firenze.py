@@ -645,29 +645,36 @@ def ognissanti(ctx):
 
 @preset('firenze_franchi')
 def franchi(ctx):
-    """Stadio di Nervi: pianta a D (tribuna coperta dritta a ovest), cemento senza finestre, Torre di Maratona a est.
-    u = nord, +v = ovest. Misure stimate [non verificate]."""
+    """Stadio di Nervi: pianta a D, lato dritto = tribuna coperta (l'edificio lungo vero del rilievo, 196 x 24 m, asse 52 gradi
+    da est), cemento senza finestre, Torre di Maratona sul lato opposto. u = lungo la tribuna (verso nord-est), +v = verso la
+    tribuna (nord-ovest); 'at' = centro del campo, 62 m a sud-est dell'asse della tribuna. Quote stimate [non verificate]."""
     B, F = Builder(ctx), ctx.F
     CONC, VIOLA = '#cbc7bb', '#8d7ba6'
     def pt(a, b, vmax, th): return (a * math.cos(th), min(b * math.sin(th), vmax))
-    _box(B, F, -62.0, 62.0, -36.0, 36.0, 0, 0.5, '#5f9a48', 0.0, 'body')
-    for u0, u1, v0, v1 in ((-52, 52, -31, -30.2), (-52, 52, 30.2, 31), (-52, -51.2, -31, 31), (51.2, 52, -31, 31), (-0.4, 0.4, -31, 31)):
-        _box(B, F, u0, u1, v0, v1, 0.5, 0.65, '#f2f2ec', 0.02, 'body')
+    # il rilievo sotto lo stadio sale fino a 2 m sopra il centro: piazzale, campo e spalti stanno sopra il terreno
+    B.prism(F.poly([pt(72.5, 45.5, 40.5, 2 * math.pi * i / 48) for i in range(48)]), -2.0, 2.3, '#b9b5a8', f=0.0, g='body', simp=0)
+    _box(B, F, -60.0, 60.0, -38.0, 38.0, 2.3, 2.7, '#5f9a48', 0.0, 'body')
+    for u0, u1, v0, v1 in ((-52, 52, -34, -33), (-52, 52, 33, 34), (-52, -51, -34, 34), (51, 52, -34, 34), (-0.5, 0.5, -34, 34)):
+        _box(B, F, u0, u1, v0, v1, 2.7, 2.9, '#f2f2ec', 0.02, 'body')
     n = 48
     for i in range(n):
         t0, t1 = 2 * math.pi * i / n, 2 * math.pi * (i + 1) / n; tm = (t0 + t1) / 2
-        o0, o1 = pt(112, 80, 56, t0), pt(112, 80, 56, t1); i0, i1 = pt(70, 45, 38, t0), pt(70, 45, 38, t1)
-        q = F.poly([o0, o1, i1, i0])
-        ax = F.dirv(math.cos(tm) / 112, math.sin(tm) / 80) if 80 * math.sin(tm) < 56 else F.dirv(0.0, 1.0)
-        B.wedge(q, 0, 2.0, 16.0, ax, CONC, VIOLA if i % 4 else CONC, 0.05, 0.2 + 0.4 * i / n, 'body')
-        k = 1.035
-        B.prism(F.poly([o0, o1, (o1[0] * k, o1[1] * k), (o0[0] * k, o0[1] * k)]), 0, 19.0, CONC, f=0.2 + 0.5 * i / n, g='body', simp=0)
-    _box(B, F, -78.0, 78.0, 40.0, 60.0, 26.0, 27.5, '#efece2', 0.85, 'body')   # pensilina della tribuna
-    for u in range(-72, 73, 24): _box(B, F, u - 1.0, u + 1.0, 55.0, 58.0, 0, 26.0, CONC, 0.6, 'body')
-    _box(B, F, -4.0, 4.0, -92.0, -86.0, 0, 68.0, '#f1eee4', 0.3, 'tower')   # Torre di Maratona
+        o0, o1 = pt(125, 80, 50, t0), pt(125, 80, 50, t1); i0, i1 = pt(72, 45, 40, t0), pt(72, 45, 40, t1)
+        straight = 80 * math.sin(tm) >= 50
+        ax = F.dirv(0.0, 1.0) if straight else F.dirv(math.cos(tm) / 125, math.sin(tm) / 80)
+        B.wedge(F.poly([o0, o1, i1, i0]), -2.0, 3.0, 8.0 if straight else 16.0, ax, CONC, VIOLA if i % 4 else CONC, 0.05, 0.2 + 0.4 * i / n, 'body')
+        if not straight:
+            k = 1.035
+            B.prism(F.poly([o0, o1, (o1[0] * k, o1[1] * k), (o0[0] * k, o0[1] * k)]), -2.0, 19.0, CONC, f=0.2 + 0.5 * i / n, g='body', simp=0)
+    B.wedge(F.rect(-98.0, 98.0, 50.0, 70.0), -2.0, 8.0, 18.0, F.dirv(0.0, 1.0), CONC, VIOLA, 0.05, 0.4, 'body')   # gradinata della tribuna
+    _box(B, F, -98.0, 98.0, 70.0, 74.0, -2.0, 20.0, CONC, 0.5, 'body')                                              # fronte sulla strada
+    _box(B, F, -86.0, 86.0, 52.0, 76.0, 26.0, 27.5, '#efece2', 0.85, 'body')   # pensilina della tribuna
+    for u in range(-84, 85, 24): _box(B, F, u - 1.0, u + 1.0, 70.0, 73.0, 20.0, 26.0, CONC, 0.6, 'body')
+    _box(B, F, -4.0, 4.0, -92.0, -86.0, -2.0, 68.0, '#f1eee4', 0.3, 'tower')   # Torre di Maratona
     _box(B, F, -1.4, 1.4, -93.2, -92.0, 4.0, 62.0, '#54606a', 0.6, 'tower')
     _box(B, F, -6.0, 6.0, -94.0, -84.0, 56.0, 58.0, CONC, 0.8, 'tower')
     x, y = F.at(0, -89.0); B.cyl(x, y, 0.6, 68.0, 80.0, '#8a8f96', f=0.95, g='tower', seg=5)
+    B.clear_geoms = [F.ell(0, 0, 131.0, 86.0, n=48), F.rect(-101.0, 101.0, 38.0, 77.0)]
     return B
 
 
