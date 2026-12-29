@@ -88,7 +88,7 @@ H = np.array([b['h'] for b in B]); hk = H >= 2; ht = cKDTree(C[hk]); hv = H[hk]
 for i in np.where(~hk)[0]:
     d, ix = ht.query(C[i], k=6, distance_upper_bound=150); ok = ix[d < np.inf]
     H[i] = float(np.median(hv[ok])) if len(ok) else 7.0
-json.dump([{'r': b['r'], 'h': round(float(H[i]), 1), 'y': int(Y[i])} for i, b in enumerate(B)], open(f'{OUT}/buildings.json', 'w'), separators=(',', ':'))
+json.dump([{'r': b['r'], 'h': round(float(H[i]), 1), 'y': int(Y[i])} for i, b in enumerate(B) if not Polygon(b['r']).buffer(0).is_empty], open(f'{OUT}/buildings.json', 'w'), separators=(',', ':'))
 json.dump({'edifici': len(B), 'con_anno': int(sum(1 for v in raw if v)), 'stimati': dict(how), 'lotti_nuovi': added,
            'prima_1906': int((Y < 1906).sum()), 'h_max': float(H.max()), 'picchi': SP}, open(f'{OUT}/misure_sf.json', 'w'), indent=1)
 

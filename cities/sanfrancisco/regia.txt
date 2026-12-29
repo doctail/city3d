@@ -1,0 +1,109 @@
+San Francisco: regia automatica (kit/regia_kit.py)
+
+Durata 11:00.0  fotogrammi 15840  inquadrature 3  stacco medio ogni 220.0 s
+Musica: waking_monument  b_start 260.0  notte None
+
+ANCORE (video -> anno):
+   0:00.0   1849.00  
+   0:00.5   1849.00  
+   0:01.0   1849.00  
+  10:27.5   2026.00  
+
+SOSTE (video -> anni):
+  0:04.4-0:09.4  1849.0->1849.0  A town on a cold, sandy tip  [forza 0.0]
+  0:09.4-0:21.4  1849.0->1849.0  1776: a fort and a mission  [forza 0.0]
+  0:21.5-0:26.5  1849.1->1849.1  Named after a mint  [forza 0.0]
+  0:26.7-0:31.7  1849.3->1849.3  25 times bigger  [forza 0.0]
+  0:32.0-0:37.0  1849.5->1849.5  The ship that became a hotel  [forza 0.0]
+  0:37.3-0:42.3  1849.8->1849.8  Sourdough since 1849  [forza 0.0]
+  0:44.0-0:49.0  1851.3->1851.3  Burned again  [forza 0.0]
+  0:49.7-0:54.7  1852.0->1852.0  Chocolate from the Gold Rush  [forza 0.0]
+  0:56.4-1:01.4  1853.5->1853.5  Building on the bay  [forza 0.0]
+  1:04.1-1:09.1  1856.0->1856.0  Grant Avenue  [forza 0.0]
+  1:12.2-1:17.2  1858.8->1858.8  The girl who chased fires  [forza 0.0]
+  1:18.2-1:23.2  1859.7->1859.7  Emperor of the United States  [forza 0.0]
+  1:25.1-1:30.1  1861.4->1861.4  Guns in the bay  [forza 0.0]
+  1:33.5-1:38.5  1864.5->1864.5  Over the hills  [forza 0.0]
+  1:41.2-1:46.2  1867.0->1867.0  Goodbye, Mission Bay  [forza 0.0]
+  1:50.1-1:55.1  1870.5->1870.5  Forest on sand dunes  [forza 0.0]
+  1:58.3-2:03.3  1873.4->1873.4  Jeans get rivets  [forza 0.0]
+  2:03.5-2:08.5  1873.6->1873.6  Too steep for horses  [forza 0.0]
+  2:12.3-2:17.3  1877.0->1877.0  The hills fill up  [forza 0.0]
+  2:20.6-2:25.6  1880.0->1880.0  "The coldest winter..."  [forza 0.0]
+  2:31.1-2:36.1  1885.0->1885.0  Victorian rows  [forza 0.0]
+  2:41.6-2:46.6  1890.0->1890.0  Cioppino  [forza 0.0]
+  2:51.6-2:56.6  1894.5->1894.5  A cookie with a fortune  [forza 0.0]
+  2:58.4-3:10.4  1896.2->1896.2  A swimming palace by the ocean  [forza 0.0]
+  3:13.0-3:25.0  1898.5->1898.5  The front door of the city  [forza 0.0]
+  3:26.1-3:38.1  1899.5->1899.5  A city hall 27 years late  [forza 0.0]
+  3:43.0-3:48.0  1904.0->1904.0  Queen of the West Coast  [forza 0.0]
+  3:50.6-3:55.6  1906.3->1906.3  5:12 a.m., April 18  [forza 0.0]
+  3:55.6-4:00.6  1906.3->1906.3  Then the fire  [forza 0.0]
+  4:00.6-4:05.6  1906.3->1906.3  The little golden hydrant  [forza 0.0]
+  4:05.6-4:10.6  1906.3->1906.3  Kitchens on the sidewalk  [forza 0.0]
+  4:13.0-4:18.0  1908.5->1908.5  Back, fast  [forza 0.0]
+  4:21.8-4:26.8  1912.0->1912.0  Run from bay to breakers  [forza 0.0]
+  4:28.2-4:33.2  1913.3->1913.3  A dome to beat them all  [forza 0.0]
+  4:34.0-4:39.0  1914.0->1914.0  New land for a party  [forza 0.0]
+  4:40.3-4:52.3  1915.1->1915.1  The Tower of Jewels  [forza 0.0]
+  4:52.7-5:04.7  1915.5->1915.5  Built to fall apart  [forza 0.0]
+  5:05.2-5:17.2  1916.0->1916.0  City Hall, round two  [forza 0.0]
+  5:26.1-5:31.1  1924.0->1924.0  West to the ocean  [forza 0.0]
+  5:35.5-5:40.5  1928.0->1928.0  The bank that built a pyramid  [forza 0.0]
+  5:46.0-5:51.0  1933.0->1933.0  They said it could not be done  [forza 0.0]
+  5:51.8-6:03.8  1933.7->1933.7  Lillie's tower  [forza 0.0]
+  6:04.8-6:16.8  1934.6->1934.6  The Rock  [forza 0.0]
+  6:19.2-6:24.2  1936.9->1936.9  Over the bay to Oakland  [forza 0.0]
+  6:24.9-6:29.9  1937.4->1937.4  A day on foot  [forza 0.0]
+  6:31.7-6:36.7  1939.1->1939.1  An island made for a fair  [forza 0.0]
+  6:45.1-6:50.1  1946.7->1946.7  The 49ers kick off  [forza 0.0]
+  6:54.8-6:59.8  1951.0->1951.0  The fisherman's son  [forza 0.0]
+  7:01.9-7:06.9  1952.9->1952.9  Irish coffee, by the cable car  [forza 0.0]
+  7:12.9-7:17.9  1958.3->1958.3  Giants go west  [forza 0.0]
+  7:18.8-7:23.8  1959.1->1959.1  A freeway on the waterfront  [forza 0.0]
+  7:26.7-7:31.7  1961.8->1961.8  The burrito grows up  [forza 0.0]
+  7:38.0-7:43.0  1967.5->1967.5  Summer of Love  [forza 0.0]
+  7:45.7-7:50.7  1969.9->1969.9  Indians of All Tribes  [forza 0.0]
+  7:53.7-8:05.7  1972.7->1972.7  The Pyramid  [forza 0.0]
+  8:12.6-8:24.6  1978.9->1978.9  A black day at City Hall  [forza 0.0]
+  8:28.1-8:33.1  1982.1->1982.1  The Catch  [forza 0.0]
+  8:41.6-8:46.6  1989.8->1989.8  5:04 p.m., October 17  [forza 0.0]
+  8:46.9-8:51.9  1990.0->1990.0  New neighbors at Pier 39  [forza 0.0]
+  8:53.5-9:05.5  1991.5->1991.5  The freeway comes down  [forza 0.0]
+  9:15.1-9:20.1  2000.3->2000.3  A ballpark on a lagoon  [forza 0.0]
+  9:23.1-9:35.1  2003.0->2003.0  A market under the clock  [forza 0.0]
+  9:38.8-9:43.8  2006.3->2006.3  5:12 a.m. at the fountain  [forza 0.0]
+  9:50.1-9:55.1  2012.0->2012.0  South of Market goes up  [forza 0.0]
+  10:01.7-10:13.7  2018.0->2018.0  Salesforce Tower  [forza 0.0]
+  10:18.1-10:23.1  2022.0->2022.0  Still on the edge  [forza 0.0]
+
+ANNO OGNI 30 s:
+  0:00   1849.0  (0.00 anni/s)
+  0:30   1849.3  (0.00 anni/s)
+  1:00   1853.5  (0.00 anni/s)
+  1:30   1861.4  (0.34 anni/s)
+  2:00   1873.4  (0.00 anni/s)
+  2:30   1884.0  (0.91 anni/s)
+  3:00   1896.2  (0.00 anni/s)
+  3:30   1899.5  (0.00 anni/s)
+  4:00   1906.3  (0.00 anni/s)
+  4:30   1913.3  (0.00 anni/s)
+  5:00   1915.5  (0.00 anni/s)
+  5:30   1924.0  (0.00 anni/s)
+  6:00   1933.7  (0.00 anni/s)
+  6:30   1937.5  (0.72 anni/s)
+  7:00   1951.2  (0.76 anni/s)
+  7:30   1961.8  (0.00 anni/s)
+  8:00   1972.7  (0.00 anni/s)
+  8:30   1982.1  (0.00 anni/s)
+  9:00   1991.5  (0.00 anni/s)
+  9:30   2003.0  (0.00 anni/s)
+  10:00   2016.5  (0.91 anni/s)
+  10:30   1856.7  (5.81 anni/s)
+
+Velocita fuori dalle soste: mediana 0.91 anni/s, max 0.9 anni/s
+Soste: 66, 428 s (68% del giorno)
+
+AVVISI:
+  - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
+  - city_lock: camera riportata sulla citta' per 70 s
