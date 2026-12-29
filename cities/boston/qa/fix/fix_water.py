@@ -1,11 +1,12 @@
 # Niente case sull'acqua prima dei riempimenti: ogni edificio (vero o predecessore) dentro una fase di story.history.water
 # nasce solo quando il terreno esiste e muore quando torna acqua. Idempotente (y_w0/d_w0 = valori di partenza).
-import json, random, sys
+import json, os, random, sys
 from shapely.geometry import Polygon, Point
 from shapely import STRtree
 D = sys.argv[1]
 ph = json.load(open(f'{D}/landphases.json')); G = [Polygon(p['r']).buffer(0) for p in ph]; T = STRtree(G)
-for name in ('buildings', 'hist'):
+for name in ('buildings', 'hist', 'roads'):
+    if name == 'roads' and not os.path.exists(f'{D}/roads.json'): continue
     B = json.load(open(f'{D}/{name}.json')); late = gone = 0
     THIN = {'Cambridge village': 0.7, 'Roxbury': 0.7, 'Dorchester': 0.8, 'Somerville farms and village': 0.75, 'Charlestown': 0.35, 'East Boston': 0.35, 'South Boston': 0.3, 'Cambridgeport and East Cambridge': 0.35}   # villaggi radi
     R = random.Random(1630)
