@@ -7,7 +7,7 @@ cd /workspace/city3d || exit 1
 if [ "$1" != "--bg" ]; then
   pgrep -f "turbo\.sh --bg" >/dev/null && { echo "turbo gia' attivo"; tail -5 /workspace/turbo.log; exit 0; }
   nohup bash "$0" --bg > /workspace/turbo.log 2>&1 < /dev/null &
-  echo "turbo avviato: seguo il log (Ctrl+C ferma solo la vista)"; exec tail -n +1 -f /workspace/turbo.log
+  echo "turbo avviato: seguo il log (Ctrl+C ferma solo la vista)"; exec tail -n +1 -f --pid=$! /workspace/turbo.log
 fi
 M=$(pgrep -f "build_render\.py -- [^ ]+ out/full " | head -1)
 [ -n "$M" ] || { echo "STOP: il render principale non c'e', non faccio niente"; exit 1; }
@@ -49,6 +49,6 @@ while kill -0 $M 2>/dev/null; do
   fi
 done
 for p in "${H[@]}"; do kill $p 2>/dev/null; done
-echo "render principale finito: aiutanti chiusi $(date +%T)"
+echo "render principale finito: aiutanti chiusi $(date +%T). Questo log finisce qui: gli Short proseguono, controlla all.log per PRONTO"
 exit 0
 }
