@@ -48,3 +48,18 @@ Proposta (non applicata):
 1. Le 340 torri prendono sagoma e altezza da OSM, al posto delle sagome comunali (credito OSM/ODbL in descrizione).
 2. Anni delle torri dal 2009 controllati a mano (start_date in OSM quasi sempre vuoto).
 3. Senza piani: altezza tipica degli edifici vicini.
+
+## DATI PRONTI (29/12): `data_chicago_src/`
+`python prep_chicago.py RAW_DIR DATA_DIR` (sostituisce la "Proposta" sopra). Origine (0,0) = State & Madison 41.8819,-87.6278.
+RAW: g10.geojson (`syp8-uezg`, within_circle 10 km: bldg_id, the_geom, year_built, stories, bldg_sq_fo, shape_area), b.csv, s.csv, res/con/com/par.csv (sopra),
+osmg.json (stessa query Overpass delle torri, con `out tags geom`). Torri: `torri_ctbuh.csv` da `get_ctbuh.py` (CTBUH, solo completate).
+- 141.566 edifici, raggio 10 km; tolti 77.327 garage/capanni.
+- Anno: 114.854 sagoma, 21.278 Cook, 373 CTBUH, 5.061 stimati dai vicini.
+- Torri: anno e altezza CTBUH su contorno OSM (308) o sulla sagoma comunale (65); 7 senza sagoma.
+- Altezza stimata dai vicini: 31.043 (22%).
+
+Da correggere a mano (monumenti):
+- Water Tower (1869): risulta 13 m, 1966.
+- Navy Pier (1916): risulta recente.
+
+Non fatto: lago e fiume, parchi, strade, storia (`story.json`), monumenti, regia, render.
