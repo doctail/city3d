@@ -31,3 +31,20 @@ Script: `check_cook.py`. File in `d/`, da `datacatalog.cookcountyil.gov/resource
 ## Aperto
 - Verificare se nelle sagome mancano del tutto le torri costruite dopo il 2008.
 - Prima del 1871 (incendio) la citta' va ricostruita: l'archivio contiene solo gli edifici di oggi.
+
+## Torri e altezze (29/12)
+Script `check_torri.py`, risultato `torri_osm.json` (340 torri). File in `d/`:
+- osm.json: overpass.openstreetmap.fr, Chicago (Q1297): building con height>=100 o levels>=28, building:part con height>=150, `out tags center`.
+- g.geojson: `syp8-uezg` con shape_area>3000 o stories>=10 (bldg_id, the_geom, year_built, stories, bldg_name1).
+
+Risultato [Likely: confronto per distanza, anno da OSM, sagoma o particella Cook]:
+- Torri: 275 corrette, 41 con sagoma troppo bassa o senza piani, 24 senza sagoma.
+- Dal 2009: 50 torri; 20 assenti, 17 con la sagoma vecchia, 13 corrette.
+- Cinque torri senza alcun anno; alcune senza nome in OSM (anche la piu' alta, 349 m).
+
+Altezze [Certain]: 12,9% delle sagome >= 800 non ha il numero di piani (61.241).
+
+Proposta (non applicata):
+1. Le 340 torri prendono sagoma e altezza da OSM, al posto delle sagome comunali (credito OSM/ODbL in descrizione).
+2. Anni delle torri dal 2009 controllati a mano (start_date in OSM quasi sempre vuoto).
+3. Senza piani: altezza tipica degli edifici vicini.
