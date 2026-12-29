@@ -79,3 +79,9 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - Gate: regia_check OK, view_gate OK. `kit qa` ROSSO solo in d) (corridoi vuoti 1900/1933/1950 e 3 ritagli di nastro autostradale < 100 m2).
 - Autostrade: corridoi.py -> history.gutting (case fino al 1960); nastri autostradali datati 1960 (prep_geo.py).
 - Da controllare: perimetro dell'incendio 1871 (a mano), altezza Water Tower (47 m), cartelli con conf "low". Cartella cities/chicago/ non ha ancora METADATA/descrizione.
+
+## Prima prova fotogrammi (29/12/2026, locale, 960x540, ~12 s/fotogramma su 4 CPU)
+- kit qa: nessun FAIL (WARN). Corridoi ferroviari dichiarati in story.qa.accept.
+- Corretto: autostrade sul fiume, Lake Point Tower datata 1916, città del 1833 troppo piena (history.growth), suolo urbano a riquadri (urban_tile=1000: prima oltre 27 min, ora pochi minuti).
+- DIFETTI APERTI: fronte lago sud 1871-73 coperto all'80% senza strade (predecessori di zona + lotti dei corridoi); case del 1833 uniformi e a blocco; 12 predecessori sul bordo dell'acqua; l'incendio non è stato ancora visto in un fotogramma.
+- `kit build` ora dura ~5 min (con growth).
