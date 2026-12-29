@@ -3,7 +3,7 @@
 # Sagome+altezze: ynuv-fyni (LiDAR 2010). Anni: roll 2025 wv5m-vpq2 unito per block+lot. Lotti nuovi senza sagoma: acdm-wktn.
 import io, json, math, os, sys, time, random, zipfile, collections
 import numpy as np, requests, shapefile
-from shapely.geometry import shape, Polygon, MultiPolygon, box
+from shapely.geometry import shape, LineString, Polygon, MultiPolygon, box
 from shapely.ops import unary_union
 from scipy.spatial import cKDTree
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
@@ -101,7 +101,9 @@ for r in soda('3psu-pn9h', 'line,active,layer,classcode', lim=20000):
         pts = [P(c) for c in l.simplify(0.00001).coords]
         if len(pts) < 2: continue
         d, ix = bt.query(np.mean(pts, axis=0), k=12, distance_upper_bound=250); ok = ix[d < np.inf]
-        roads.append({'r': pts, 'y': int(np.percentile(Y[ok], 15)) if len(ok) else 1950, 'rail': 0})
+        rib = LineString(pts).buffer(4.5, cap_style='flat', join_style='mitre')
+        if rib.geom_type != 'Polygon' or rib.area < 1: continue
+        roads.append({'r': [[round(x, 2), round(y, 2)] for x, y in list(rib.exterior.coords)[:-1]], 'y': int(np.percentile(Y[ok], 15)) if len(ok) else 1950, 'rail': 0})
 json.dump(roads, open(f'{OUT}/roads.json', 'w'), separators=(',', ':')); log('strade', len(roads))
 
 parks = [ring(p, 0.00002) for r in soda('3nje-yn2u', 'the_geom') for p in polys(r.get('the_geom')) if p.area > 2e-7]

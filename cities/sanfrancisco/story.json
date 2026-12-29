@@ -1,6 +1,11 @@
 {
  "version": 1,
  "city": {
+  "city_overrides": {
+   "urban_ground": "off",
+   "sun_el": 38,
+   "exposure": -1.55
+  },
   "slug": "sanfrancisco",
   "name": "San Francisco",
   "country": "United States",
@@ -216,7 +221,9 @@
     "#a9a291",
     "#b3ac9b",
     "#9d9787",
-    "#aea795"
+    "#aea795",
+    "#a9a291",
+    "#a59e8d"
    ],
    "urban_dark": "#8f897a",
    "street": "#c9c4b6",

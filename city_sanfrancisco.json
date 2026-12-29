@@ -48,8 +48,8 @@
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "None",
- "exposure": -2.0,
- "sun_el": 18,
+ "exposure": -1.55,
+ "sun_el": 38,
  "sun_rot": 230,
  "park_trees": 0.02,
  "block_trees": 0.0008,
@@ -61,7 +61,7 @@
  "land_from_buildings": true,
  "land_close": 15,
  "blocks_by_building": true,
- "urban_ground": "footprints",
+ "urban_ground": "off",
  "urban_buffer": 2.0,
  "urban_close": 2.0,
  "dur_min": 0.003,
@@ -181,7 +181,9 @@
    "#a9a291",
    "#b3ac9b",
    "#9d9787",
-   "#aea795"
+   "#aea795",
+   "#a9a291",
+   "#a59e8d"
   ],
   "urban_dark": "#8f897a"
  },

@@ -239,6 +239,7 @@ US = ['#3c3b6e', '#ffffff', '#b22234']
 story = {
     'version': 1,
     'city': {
+        'city_overrides': {'urban_ground': 'off', 'sun_el': 38, 'exposure': -1.55},
         'slug': 'sanfrancisco', 'name': 'San Francisco', 'country': 'United States', 'lat0': 37.7749, 'lon0': -122.4194, 'radius_m': 9000,
         'start_year': 1849, 'end_year': 2026,
         'title': 'San Francisco: Built on Gold, Sand and Ashes | 177 Years in a 3D Timelapse',
@@ -255,7 +256,7 @@ story = {
             'wall_anc': ['#cfc3ad', '#c3b59d', '#d6cbb6'],
             'roof_old': ['#77706a', '#8a8078', '#6a6662', '#8c6a5c', '#9a928a'],
             'roof_new': ['#8b8a86', '#a09d96', '#76746f', '#93705f', '#b0aca4'],
-            'urban': ['#a9a291', '#b3ac9b', '#9d9787', '#aea795'], 'urban_dark': '#8f897a', 'street': '#c9c4b6', 'bridge_deck': '#8f8a82',
+            'urban': ['#a9a291', '#b3ac9b', '#9d9787', '#aea795', '#a9a291', '#a59e8d'], 'urban_dark': '#8f897a', 'street': '#c9c4b6', 'bridge_deck': '#8f8a82',
             'grass': '#647a3a', 'tree': '#3d5a2c', 'forest_base': '#48602f', 'urban_green': '#687d40', 'park_ground': '#5f7639',
         },
     },

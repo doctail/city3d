@@ -1,14 +1,15 @@
 # QA sanfrancisco
 
-Generato da `python -m kit.qa` il 2026-12-29 11:53. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-29 12:39. Esito complessivo: **FAIL**
 
 | Sezione | Esito |
 |---|---|
 | a) Story e fonti | WARN |
 | b) DATA | PASS |
 | c) Densita' storica | PASS |
-| d) Corridoi vuoti | WARN |
+| d) Corridoi vuoti | FAIL |
 | e) Costo e schedule | WARN |
+| f) Fotogrammi locali | PASS |
 
 ## a) Story e fonti
 
@@ -38,7 +39,7 @@ Generato da `python -m kit.qa` il 2026-12-29 11:53. Esito complessivo: **WARN**
 - **PASS** hist (77579 predecessori)
   - senza y/d 0, d<y 0, nati dopo 2026: 0
 - **PASS** anni strade (16378 nastri)
-  - senza anno 0, dopo 2026: 0; visibili all'inizio 45, nel 1800 19
+  - senza anno 0, dopo 2026: 0; visibili all'inizio 260, nel 1800 51
 
 ## c) Densita' storica
 
@@ -51,18 +52,20 @@ Generato da `python -m kit.qa` il 2026-12-29 11:53. Esito complessivo: **WARN**
 
 ## d) Corridoi vuoti
 
-- **WARN** 1849: 4 aree vuote allungate
-  - #1 665x100 m a (37.76405,-122.42663); #2 206x17 m a (37.76655,-122.42536); #3 233x30 m a (37.76412,-122.42522); #4 191x13 m a (37.76309,-122.42509) — corridoi_1849.png
-- **WARN** 1900: 2 corridoi accettati (FAIL -> WARN)
-  - #0 142x19 m a (37.78233,-122.44648) — modern street through Western Addition blocks; accepted; #0 179x31 m a (37.76906,-122.40911) — wide SoMa street; accepted
-- **WARN** 1900: 20 aree vuote allungate
-  - #1 2694x568 m a (37.79182,-122.40772); #2 612x104 m a (37.80145,-122.43318); #3 180x21 m a (37.80174,-122.42566); #4 926x32 m a (37.79362,-122.39197); #5 4797x965 m a (37.76742,-122.41952); #6 170x23 m a (37.78332,-122.44757) — corridoi_1900.png
-- **WARN** 1900: 6 viali larghi gia' visibili (se aperti sventrando: gutting)
-  - #21 4803x46 m a (37.77712,-122.42011); #22 1563x33 m a (37.78117,-122.43395); #23 1389x18 m a (37.79463,-122.39386); #24 1249x51 m a (37.76344,-122.40618); #25 538x27 m a (37.78171,-122.44586)
-- **WARN** 1949: 60 aree vuote allungate
-  - #1 2828x485 m a (37.79182,-122.40993); #2 576x56 m a (37.80141,-122.43311); #3 182x20 m a (37.80174,-122.42563); #4 248x33 m a (37.80062,-122.43791); #5 505x46 m a (37.80004,-122.44275); #6 3483x744 m a (37.78258,-122.43463) — corridoi_1949.png
-- **WARN** 1950: 60 aree vuote allungate
-  - #1 2829x485 m a (37.79182,-122.40993); #2 572x56 m a (37.80141,-122.43311); #3 182x20 m a (37.80174,-122.42563); #4 248x33 m a (37.80062,-122.43791); #5 505x46 m a (37.80004,-122.44275); #6 3486x745 m a (37.78258,-122.43463) — corridoi_1950.png
+- **WARN** 1849: 3 aree vuote allungate
+  - #1 340x33 m a (37.79792,-122.45950); #2 168x21 m a (37.79783,-122.45702); #3 392x50 m a (37.79738,-122.45755) — corridoi_1849.png
+- **WARN** 1849: 3 viali larghi gia' visibili (se aperti sventrando: gutting)
+  - #4 541x47 m a (37.76423,-122.42738); #5 367x67 m a (37.79816,-122.45775); #6 333x18 m a (37.79242,-122.40481)
+- **FAIL** 1900: 1 corridoi con forma di strada moderna (niente case, niente nastro)
+  - #1 185x39 m a (37.78549,-122.39508) — corridoi_1900.png
+- **WARN** 1900: 70 aree vuote allungate
+  - #2 143x33 m a (37.80550,-122.41704); #3 141x19 m a (37.80364,-122.42086); #4 1043x73 m a (37.79617,-122.44632); #5 340x33 m a (37.79792,-122.45950); #6 168x21 m a (37.79783,-122.45702); #7 132x32 m a (37.79812,-122.43659) — corridoi_1900.png
+- **WARN** 1900: 35 viali larghi gia' visibili (se aperti sventrando: gutting)
+  - #72 4891x254 m a (37.77493,-122.41827); #73 3915x157 m a (37.78254,-122.43607); #74 2064x21 m a (37.75828,-122.41677); #75 1887x26 m a (37.79282,-122.40506); #76 1712x38 m a (37.75739,-122.40934)
+- **WARN** 1949: 67 aree vuote allungate
+  - #1 141x19 m a (37.80364,-122.42086); #2 179x34 m a (37.79922,-122.44773); #3 168x16 m a (37.79917,-122.45605); #4 168x21 m a (37.79783,-122.45702); #5 727x49 m a (37.79523,-122.44713); #6 183x11 m a (37.79765,-122.39627) — corridoi_1949.png
+- **WARN** 1950: 67 aree vuote allungate
+  - #1 141x19 m a (37.80364,-122.42086); #2 179x34 m a (37.79922,-122.44773); #3 168x16 m a (37.79917,-122.45605); #4 168x21 m a (37.79783,-122.45702); #5 727x49 m a (37.79523,-122.44713); #6 183x11 m a (37.79765,-122.39627) — corridoi_1950.png
 
 ## e) Costo e schedule
 
@@ -70,9 +73,17 @@ Generato da `python -m kit.qa` il 2026-12-29 11:53. Esito complessivo: **WARN**
   - oggetti citta' 1575, cambi in tutto il video 79930, max in un fotogramma 705 (~8 s), costo dei soli cambi ~0.27 h (budget 1.0 h)
 - **WARN** nessuna sosta nello schedule
 
+## f) Fotogrammi locali
+
+- **PASS** render locale: 3 fotogrammi in 266 s
+  - cities/sanfrancisco/qa/render.log
+- **PASS** foglio contatti
+  - cities/sanfrancisco/qa/contact.jpg: guardalo prima del pod (strade come nastri chiari, centro pieno)
+
 ## Immagini
 
 ![corridoi_1849.png](corridoi_1849.png)
 ![corridoi_1900.png](corridoi_1900.png)
 ![corridoi_1949.png](corridoi_1949.png)
 ![corridoi_1950.png](corridoi_1950.png)
+![contact.jpg](contact.jpg)
