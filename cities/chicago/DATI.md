@@ -14,11 +14,20 @@ Fonte: `data.cityofchicago.org` `syp8-uezg`, 820.606 sagome. Script: `check_anni
 ## Lettura [Likely]
 - I piccoli senza anno sono in gran parte garage e capanni dietro le case.
 
-## Riempimento proposto (non ancora fatto)
-1. Piccoli (< 800): anno dell'edificio datato piu' vicino.
-2. Grandi (>= 800): Cook County Assessor se l'unione riesce, altrimenti mediana degli 8 vicini (errore misurato su case datate: mediana 3 anni, 75% entro 13, 90% entro 39).
-3. Monumenti e torri dopo il 2008: a mano, da fonti.
+## Cook County: unione VERIFICATA (29/12) [Certain]
+Script: `check_cook.py`. File in `d/`, da `datacatalog.cookcountyil.gov/resource/<id>.csv`, township_code 70-77:
+`x54s-btds` year=2025 (res.csv: pin, char_yrblt), `3r7i-mrz4` year=2025 (con.csv), `csik-bsws` (com.csv: keypin, pins, yearbuilt), `pabr-t5kh` (par.csv: pin, pin10, x_3435, y_3435).
+- Unione: sagoma -> particella con il centro piu' vicino (80 piedi), anno per pin10.
+- Sagome >= 800 senza anno: recuperate 43.801 su 56.303 (78%); il totale >= 800 passa da 88% a 97%.
+- Controllo su sagome con anno: differenza mediana 1 anno, 90% entro 3 [le due fonti sono probabilmente lo stesso catasto, Likely].
+- Wrigley Building 1923; Water Tower e Shedd Aquarium: assenti (a mano).
+
+## Regola di riempimento
+1. Anno della sagoma; se manca, Cook County.
+2. Piccoli (< 800) senza anno: edificio datato piu' vicino (96% ne ha uno entro 100 piedi).
+3. Resto: mediana degli 8 vicini (errore: mediana 3 anni, 90% entro 39).
+4. Monumenti e torri dopo il 2008: a mano.
 
 ## Aperto
-- Cook County (`datacatalog.cookcountyil.gov`) bloccato dalla rete dell'ambiente.
+- Verificare se nelle sagome mancano del tutto le torri costruite dopo il 2008.
 - Prima del 1871 (incendio) la citta' va ricostruita: l'archivio contiene solo gli edifici di oggi.
