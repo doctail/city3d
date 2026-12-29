@@ -816,12 +816,28 @@ if UG_FOOT:
     _land_all = unary_union([lgeom] + [Polygon(ph_['r']).buffer(0) for ph_ in _PH]) if _PH else lgeom
     if EM: _land_all = unary_union([_land_all, EM_AREA])
     _cum = Polygon(); _ugi = 0; _ug_items = []
-    for k_ in sorted(_grp):
-        u_ = unary_union(_grp[k_]).buffer(_UGC, quad_segs=2).buffer(-_UGC, quad_segs=2)
-        new_ = u_.difference(_cum).intersection(_land_all).simplify(1.5); _cum = _cum.union(u_)
-        if new_.is_empty: continue
-        for t_ in _sh.constrained_delaunay_triangles(new_).geoms:
-            if t_.area > 0.5: _ug_items.append((list(t_.exterior.coords)[:-1], float(k_))); _ugi += 1
+    _TL = float(CITY.get('urban_tile', 0))   # opt-in (Chicago): l'unione cumulativa su >100K edifici e' quadratica; a riquadri di urban_tile metri e' lineare
+    if _TL:
+        _m = _UGR + _UGC + 2; _tiles = _dd(lambda: _dd(list))
+        for k_, ps_ in _grp.items():
+            for p_ in ps_:
+                x0_, y0_, x1_, y1_ = p_.bounds
+                for i_ in range(int((x0_ - _m) // _TL), int((x1_ + _m) // _TL) + 1):
+                    for j_ in range(int((y0_ - _m) // _TL), int((y1_ + _m) // _TL) + 1): _tiles[(i_, j_)][k_].append(p_)
+        _work = [(_sh.box(i_ * _TL, j_ * _TL, (i_ + 1) * _TL, (j_ + 1) * _TL), g_) for (i_, j_), g_ in sorted(_tiles.items())]
+    else:
+        _work = [(None, _grp)]
+    for _box, _g in _work:
+        _cum = Polygon(); _land = _land_all
+        if _box is not None:
+            _land = _land_all.intersection(_box)
+            if _land.is_empty: continue
+        for k_ in sorted(_g):
+            u_ = unary_union(_g[k_]).buffer(_UGC, quad_segs=2).buffer(-_UGC, quad_segs=2)
+            new_ = u_.difference(_cum).intersection(_land).simplify(1.5); _cum = _cum.union(u_)
+            if new_.is_empty: continue
+            for t_ in _sh.constrained_delaunay_triangles(new_).geoms:
+                if t_.geom_type == 'Polygon' and t_.area > 0.5: _ug_items.append((list(t_.exterior.coords)[:-1], float(k_))); _ugi += 1
     # quota 0,05: libera (0 terreno, 0,01-0,03 fasi/riporti, 0,08 palude, 0,10 strade, 0,12 isolati, 0,25 parchi).
     # A 0,12 era complanare con gli isolati: i raggi d'ombra colpivano l'altra superficie = macchie nere.
     UG = chunked('urban_g', _ug_items, 0.05, mat('ugdbg', srgb('#ff00ff'), 0.9) if os.environ.get('UGDEBUG') else land_mat('urban'), 'appear', binw=10.0)
