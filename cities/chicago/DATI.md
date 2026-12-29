@@ -1,0 +1,65 @@
+# Chicago: anni di costruzione (misurato il 29/12/2026)
+
+Fonte: `data.cityofchicago.org` `syp8-uezg`, 820.606 sagome. Script: `check_anni.py` (CSV in `d/`: b.csv = attributi, s.csv = `shape_area`, `bldg_name1`).
+
+## Cosa manca [Certain]
+- Con anno 54,4% (centro 5 km 53,5%).
+- Senza anno 373.921; 366.765 di questi non hanno neppure superficie e piani.
+- Area della sagoma: mediana 490 (piedi quadrati) senza anno, 1.302 con anno.
+- Sagome >= 800 piedi quadrati: 417.536 con anno, 56.304 senza (88% con anno).
+- Torri >= 10 piani nel centro: 96,5% con anno.
+- Anni fermi al ~2008: 239 edifici nel 2010, meno di 70 l'anno dopo. Picco 2006 (14.778) sospetto.
+- Senza anno anche Wrigley Building (27 piani).
+
+## Lettura [Likely]
+- I piccoli senza anno sono in gran parte garage e capanni dietro le case.
+
+## Cook County: unione VERIFICATA (29/12) [Certain]
+Script: `check_cook.py`. File in `d/`, da `datacatalog.cookcountyil.gov/resource/<id>.csv`, township_code 70-77:
+`x54s-btds` year=2025 (res.csv: pin, char_yrblt), `3r7i-mrz4` year=2025 (con.csv), `csik-bsws` (com.csv: keypin, pins, yearbuilt), `pabr-t5kh` (par.csv: pin, pin10, x_3435, y_3435).
+- Unione: sagoma -> particella con il centro piu' vicino (80 piedi), anno per pin10.
+- Sagome >= 800 senza anno: recuperate 43.801 su 56.303 (78%); il totale >= 800 passa da 88% a 97%.
+- Controllo su sagome con anno: differenza mediana 1 anno, 90% entro 3 [le due fonti sono probabilmente lo stesso catasto, Likely].
+- Wrigley Building 1923; Water Tower e Shedd Aquarium: assenti (a mano).
+
+## Regola di riempimento
+1. Anno della sagoma; se manca, Cook County.
+2. Piccoli (< 800) senza anno: edificio datato piu' vicino (96% ne ha uno entro 100 piedi).
+3. Resto: mediana degli 8 vicini (errore: mediana 3 anni, 90% entro 39).
+4. Monumenti e torri dopo il 2008: a mano.
+
+## Aperto
+- Verificare se nelle sagome mancano del tutto le torri costruite dopo il 2008.
+- Prima del 1871 (incendio) la citta' va ricostruita: l'archivio contiene solo gli edifici di oggi.
+
+## Torri e altezze (29/12)
+Script `check_torri.py`, risultato `torri_osm.json` (340 torri). File in `d/`:
+- osm.json: overpass.openstreetmap.fr, Chicago (Q1297): building con height>=100 o levels>=28, building:part con height>=150, `out tags center`.
+- g.geojson: `syp8-uezg` con shape_area>3000 o stories>=10 (bldg_id, the_geom, year_built, stories, bldg_name1).
+
+Risultato [Likely: confronto per distanza, anno da OSM, sagoma o particella Cook]:
+- Torri: 275 corrette, 41 con sagoma troppo bassa o senza piani, 24 senza sagoma.
+- Dal 2009: 50 torri; 20 assenti, 17 con la sagoma vecchia, 13 corrette.
+- Cinque torri senza alcun anno; alcune senza nome in OSM (anche la piu' alta, 349 m).
+
+Altezze [Certain]: 12,9% delle sagome >= 800 non ha il numero di piani (61.241).
+
+Proposta (non applicata):
+1. Le 340 torri prendono sagoma e altezza da OSM, al posto delle sagome comunali (credito OSM/ODbL in descrizione).
+2. Anni delle torri dal 2009 controllati a mano (start_date in OSM quasi sempre vuoto).
+3. Senza piani: altezza tipica degli edifici vicini.
+
+## DATI PRONTI (29/12): `data_chicago_src/`
+`python prep_chicago.py RAW_DIR DATA_DIR` (sostituisce la "Proposta" sopra). Origine (0,0) = State & Madison 41.8819,-87.6278.
+RAW: g10.geojson (`syp8-uezg`, within_circle 10 km: bldg_id, the_geom, year_built, stories, bldg_sq_fo, shape_area), b.csv, s.csv, res/con/com/par.csv (sopra),
+osmg.json (stessa query Overpass delle torri, con `out tags geom`). Torri: `torri_ctbuh.csv` da `get_ctbuh.py` (CTBUH, solo completate).
+- 141.566 edifici, raggio 10 km; tolti 77.327 garage/capanni.
+- Anno: 114.854 sagoma, 21.278 Cook, 373 CTBUH, 5.061 stimati dai vicini.
+- Torri: anno e altezza CTBUH su contorno OSM (308) o sulla sagoma comunale (65); 7 senza sagoma.
+- Altezza stimata dai vicini: 31.043 (22%).
+
+Da correggere a mano (monumenti):
+- Water Tower (1869): risulta 13 m, 1966.
+- Navy Pier (1916): risulta recente.
+
+Non fatto: lago e fiume, parchi, strade, storia (`story.json`), monumenti, regia, render.
