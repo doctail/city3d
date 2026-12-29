@@ -147,4 +147,41 @@ print('post_build: vie sotto i ponti tolte', len(roads) - len(keep))
 # lastre piatte dei due ponti rimaste in DATA (le rifa' questo script in quota)
 BF = f'{D}/bridges.json'
 json.dump([q for q in json.load(open(BF)) if q.get('name') not in ('Golden Gate Bridge', 'Bay Bridge, west span')], open(BF, 'w'), separators=(',', ':'))
+# ricostruzione dopo il 1906: dal 1908, cosi' le macerie grigie restano in vista (i blocchi per anno mostravano subito le case nuove)
+BL = f'{D}/buildings.json'
+bl = json.load(open(BL))
+for b in bl:
+    if 'y_kit0' in b and 1906.2 < b['y'] < 1908.0: b['y'] = round(1908.0 + (b['y'] - 1906.3), 3)
+# blocchi per anno (bin del city json): anni di nascita e demolizione al multiplo successivo, cosi' il predecessore sparisce
+# proprio quando compare il blocco nuovo (sovrapposti = tetti neri). bin 3 per stare nel budget dei cambi (bin 1 = 1,7 h).
+B = float(json.load(open('city_sanfrancisco.json')).get('bin', 4))
+up = lambda v: float(B * math.ceil(v / B))
+for b in bl:
+    if 1849 < b['y'] < 9000: b['y'] = up(b['y'])
+json.dump(bl, open(BL, 'w'))
+HF = f'{D}/hist.json'
+hh = json.load(open(HF))
+for b in hh:
+    if 1849 < b['y'] < 9000: b['y'] = up(b['y'])
+    if b.get('d', 99999) < 9000 and not 1906.28 < b['d'] < 1906.33: b['d'] = up(b['d'])
+json.dump(hh, open(HF, 'w'))
+# strade: compaiono con gli edifici accanto (nel 1849 solo il villaggio e i suoi sentieri, non la griglia intera sul terreno vuoto)
+import numpy as np
+from shapely.geometry import Point
+from shapely.strtree import STRtree
+born = [b for n in ('buildings', 'hist') for b in json.load(open(f'{D}/{n}.json')) if b['y'] < 9000]
+pts = [Point(sum(p[0] for p in b['r']) / len(b['r']), sum(p[1] for p in b['r']) / len(b['r'])) for b in born]
+ys = np.array([min(b['y'], b.get('y_kit0', b['y'])) for b in born]); tree = STRtree(pts)
+roads = json.load(open(RF)); late = 0
+for r in roads:
+    r.setdefault('y0', r['y'])
+    c = Polygon(r['r']).representative_point()
+    for rad in (30, 90):
+        hit = tree.query(c, predicate='dwithin', distance=rad)
+        if len(hit): r['y'] = max(r['y0'], float(ys[hit].min())); break
+    else:
+        r['y'] = max(r['y0'], 1900.0)
+    late += r['y'] > r['y0']
+json.dump(roads, open(RF, 'w'), separators=(',', ':'))
+print('post_build: vie ritardate', late)
 print('post_build: parti', len(d['parts']), 'di cui fatte a mano', len(custom))

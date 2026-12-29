@@ -941,6 +941,69 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
     except Exception: pass
     for fi_ in _fr:
         pg = Polygon(fi_['poly']); y0_, y1_ = fi_['y'], fi_['y1']; _nv0 = len(VIS)
+        if CITY.get('fire_ash'):   # opt-in (San Francisco): fiamme basse rosso scuro, fumo grigio che copre, poi macerie grigie fino alla ricostruzione
+            _M = __import__('mathutils')
+            if 'fa_fl' not in globals():
+                fa_fl = [emat('fa_red', (0.22, 0.022, 0.008), 2.2), emat('fa_ember', (0.55, 0.11, 0.015), 2.4)]
+                fa_ru = [mat('fa_rubble1', srgb('#34312e'), 1.0), mat('fa_rubble2', srgb('#46423e'), 1.0), mat('fa_ash', srgb('#4f4b47'), 1.0)]
+                fa_sm = []
+                for k_, (c_, al_) in enumerate((('#35312e', 0.5), ('#66615c', 0.36), ('#97928c', 0.24))):
+                    m_ = mat(f'fa_smoke{k_}', srgb(c_), 1.0); m_.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = al_
+                    try: m_.surface_render_method = 'BLENDED'
+                    except Exception: pass
+                    fa_sm.append(m_)
+            dead_ = []
+            for b_ in blds:
+                d_ = b_.get('d', 99999)
+                if not (b_.get('dfine') and y0_ - 0.003 <= d_ <= y1_ + 0.003): continue
+                q_ = Polygon(b_['r']).buffer(0)
+                if not q_.is_empty and q_.geom_type == 'Polygon' and pg.contains(q_.centroid): dead_.append((d_, q_))
+            burns_ = not dead_   # incendio senza demolizioni (Marina 1989): solo fiamme e fumo sugli edifici in piedi
+            if burns_:
+                for b_ in blds:
+                    q_ = Polygon(b_['r']).buffer(0)
+                    if b_['y'] <= y0_ and b_.get('d', 99999) > y1_ and q_.geom_type == 'Polygon' and not q_.is_empty and pg.contains(q_.centroid): dead_.append((y0_, q_))
+            k_sz = 1.0 if pg.area > 500000 else 0.5   # incendio piccolo: sbuffi piu' piccoli
+            if dead_:
+                NB_ = 6; span_ = max(1e-4, y1_ - y0_); end_ = y1_ + float(fi_.get('rebuild', 2.0)) + float(CITY.get('fire_ruins_extra', 0.0))
+                bins_ = [[] for _ in range(NB_)]
+                for d_, q_ in dead_: bins_[max(0, min(NB_ - 1, int((d_ - y0_) / span_ * NB_)))].append((d_, q_))
+                def prism_(bm_, q_, z0_, z1_):
+                    r_ = list(q_.exterior.coords)[:-1]
+                    if not q_.exterior.is_ccw: r_ = r_[::-1]
+                    try:
+                        vb_ = [bm_.verts.new((x, y, z0_)) for x, y in r_]; vt_ = [bm_.verts.new((x, y, z1_)) for x, y in r_]
+                        bm_.faces.new(vt_)
+                        for i_ in range(len(r_)): bm_.faces.new((vb_[i_], vb_[(i_ + 1) % len(r_)], vt_[(i_ + 1) % len(r_)], vt_[i_]))
+                    except ValueError: pass
+                for k_, bl_ in enumerate(bins_):
+                    if not bl_: continue
+                    t0_ = min(d_ for d_, _ in bl_) - 0.0004
+                    rub_ = [bmesh.new() for _ in range(3)]
+                    for d_, q_ in ([] if burns_ else bl_):
+                        j_ = frnd.randrange(2); in_ = q_.buffer(-0.8)
+                        prism_(rub_[2], q_.buffer(2.0, join_style=2).simplify(1.0), 0.0, 0.45 + 0.02 * frnd.random())
+                        if not in_.is_empty and in_.geom_type == 'Polygon' and frnd.random() < 0.8: prism_(rub_[j_], in_.simplify(0.8), 0.5, 1.2 + frnd.random() ** 2 * 3.0)
+                    for j_, bm_ in enumerate(rub_): o_ = obj(f'fa_rubble_{k_}_{j_}', bm_, fa_ru[j_]); VIS.append((o_, 'window', (t0_, end_)))
+                    for j_, share_ in enumerate((0.35, 0.16)):
+                        bm_ = bmesh.new()
+                        for d_, q_ in bl_:
+                            if frnd.random() > share_: continue
+                            c_ = q_.centroid; h_ = frnd.uniform(16, 36) * (1.0 if j_ == 0 else 0.6)
+                            bmesh.ops.create_cone(bm_, cap_ends=True, segments=5, radius1=frnd.uniform(5, 9) * (1.0 if j_ == 0 else 0.6), radius2=0.3, depth=h_, matrix=_M.Matrix.Translation((c_.x + frnd.uniform(-4, 4), c_.y + frnd.uniform(-4, 4), 4 + j_ * 3 + h_ / 2)))
+                        o_ = obj(f'fa_flame_{k_}_{j_}', bm_, fa_fl[j_]); VIS.append((o_, 'window', (t0_, y1_ + 0.06)))
+                    sm_ = [bmesh.new() for _ in range(3)]
+                    for _ in range(min(int(fi_.get('smoke', 8)) * 4, 2 + len(bl_) // 40)):
+                        c_ = frnd.choice(bl_)[1].centroid
+                        for k2 in range(7):
+                            z_ = 30 + k2 * 38 + frnd.uniform(-10, 10); rr_ = frnd.uniform(16, 26) * (1 + 0.3 * k2) * k_sz
+                            M_ = _M.Matrix.Translation((c_.x + 0.55 * z_ + frnd.uniform(-25, 25), c_.y - 0.1 * z_ + frnd.uniform(-25, 25), z_)) @ _M.Matrix.Diagonal((1.25, 1.0, 0.85, 1.0))
+                            bmesh.ops.create_icosphere(sm_[min(2, k2 // 2)], subdivisions=2, radius=rr_, matrix=M_)
+                    for j_, bm_ in enumerate(sm_):
+                        for f_ in bm_.faces: f_.smooth = True
+                        o_ = obj(f'fa_smoke_{k_}_{j_}', bm_, fa_sm[j_]); o_.visible_shadow = False; VIS.append((o_, 'window', (t0_ + 0.001, y1_ + 0.2)))
+                log('incendio cenere', fi_.get('name'), len(dead_), 'edifici')
+            continue
         if fi_.get('style') == 'blaze':   # incendio v2 (opt-in per citta', story.history.fires[].style): segue gli edifici bruciati, ondata di fiamme, braci, terreno carbonizzato, colonne di fumo
             _M = __import__('mathutils'); from shapely.ops import unary_union as _uu
             if 'bz_char' not in globals():

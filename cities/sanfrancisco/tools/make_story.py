@@ -23,11 +23,10 @@ src('S12', W + 'Alcatraz_Island', 'Wikipedia, Alcatraz Island', '85 cannons in 1
 src('S13', W + 'Coit_Tower', 'Wikipedia, Coit Tower', 'Lillie Hitchcock Coit (1843-1929); tower 64 m built 1932-1933')
 src('S14', W + 'Golden_Gate_Park', 'Wikipedia, Golden Gate Park', 'Carved out of sand and shore dunes; dunes covered three quarters of the park')
 src('S15', 'https://quoteinvestigator.com/2011/11/30/coldest-winter/', 'Quote Investigator, The coldest winter I ever spent', 'No evidence Mark Twain said it')
-src('S16', 'https://www.history.com/this-day-in-history/may-20/levi-strauss-and-jacob-davis-receive-patent-for-blue-jeans', 'HISTORY, patent for blue jeans, 20 May 1873')
+src('S16', W + 'Levi_Strauss_%26_Co.', 'Wikipedia, Levi Strauss & Co.', 'May 20, 1873: patent for riveted work pants, with tailor Jacob Davis')
 src('S17', 'https://www.sfmta.com/node/12041', 'SFMTA, Cable Car History', 'First test on Clay Street, August 1873')
 src('S18', W + '1906_San_Francisco_earthquake', 'Wikipedia, 1906 San Francisco earthquake', '05:12 on 18 April; over 80% of the city destroyed; 227,000-300,000 homeless of about 410,000')
 src('S19', 'https://www.pbs.org/wgbh/americanexperience/features/ansel-san-francisco-earthquake', 'PBS American Experience, the 1906 earthquake and fire', 'Fire burned out by 21 April; more than 28,000 buildings')
-src('S20', 'https://www.guardiansofthecity.org/sffd/fires/great_fires/1906/fire_boundry.html', 'SF Fire Department Museum, boundary of the 1906 fire', 'Read only as search snippet: Van Ness, Dolores, 20th, Townsend')
 src('S21', 'https://www.kqed.org/news/11742748/unwrapping-the-california-origins-of-the-fortune-cookie', 'KQED, origins of the fortune cookie')
 src('S22', W + 'Cioppino', 'Wikipedia, Cioppino', 'Late 1800s, Italian fishermen of North Beach, Meiggs Wharf')
 src('S23', W + 'Sutro_Baths', 'Wikipedia, Sutro Baths', 'Opened 14 March 1896; burned June 1966')
@@ -40,7 +39,7 @@ src('S29', W + 'Golden_Gate_Bridge', 'Wikipedia, Golden Gate Bridge', 'Construct
 src('S30', W + 'San_Francisco%E2%80%93Oakland_Bay_Bridge', 'Wikipedia, Bay Bridge', 'Opened 12 November 1936')
 src('S31', W + 'Treasure_Island,_San_Francisco', 'Wikipedia, Treasure Island', 'Built 1936-37 for the 1939 exposition')
 src('S32', W + 'Buena_Vista_Cafe', 'Wikipedia, Buena Vista Cafe', 'Irish coffee served from 10 November 1952')
-src('S33', 'https://www.49ers.com/', 'San Francisco 49ers, first home game 1 September 1946 at Kezar Stadium (search result)')
+src('S33', W + '1946_San_Francisco_49ers_season', 'Wikipedia, 1946 San Francisco 49ers season', 'First league home game 8 September 1946 at Kezar Stadium')
 src('S34', 'https://sfmuseum.org/hist10/dimaggio1.html', 'Museum of the City of San Francisco, Joe DiMaggio')
 src('S35', 'https://foundsf.org/1958-1994:_The_Giant_Years', 'FoundSF, The Giant Years', 'First Giants game in San Francisco, 15 April 1958')
 src('S36', W + 'California_State_Route_480', 'Wikipedia, Embarcadero Freeway', 'First section 5 February 1959; removed after 1989')
@@ -48,7 +47,7 @@ src('S37', 'https://www.tasteatlas.com/best-dishes-in-san-francisco', 'TasteAtla
 src('S38', 'https://pier39.com/sealions/', 'PIER 39, sea lions arrived January 1990')
 src('S39', W + 'Occupation_of_Alcatraz', 'Wikipedia, Occupation of Alcatraz', '20 November 1969 - June 1971')
 src('S40', W + 'Transamerica_Pyramid', 'Wikipedia, Transamerica Pyramid', 'Completed 1972, 260 m, on the former shoreline of Yerba Buena Cove')
-src('S41', 'https://www.49ers.com/news/75-for-75-super-bowl-xvi-antics-bill-walsh-joe-montana-cincinnati-bengals', '49ers, Super Bowl XVI, 24 January 1982')
+src('S41', W + 'The_Catch_(American_football)', 'Wikipedia, The Catch', '10 January 1982; the 49ers went on to win Super Bowl XVI')
 src('S42', W + '1989_Loma_Prieta_earthquake', 'Wikipedia, 1989 Loma Prieta earthquake', '17 October 1989, 5:04 p.m., during the World Series')
 src('S43', W + 'Salesforce_Tower', 'Wikipedia, Salesforce Tower', 'Opened 2018, 326 m, 61 floors')
 src('S44', 'https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/', 'US Census Bureau, Working Paper 27, urban populations 1860-1990')
@@ -92,9 +91,9 @@ C(1849.04, '1776: a fort and a mission', 'Spain founds the Presidio and Mission 
 C(1849.1, 'Named after a mint', 'In 1835 William Richardson settles by the cove.', 'The village takes its name from a herb: yerba buena.', 'S2', PLAZA, 'people', 'high')
 C(1849.3, '25 times bigger', 'About 1,000 people in early 1848.', 'About 25,000 by December 1849.', 'S1', PLAZA, 'people')
 C(1849.55, 'The ship that became a hotel', 'Crews run for the goldfields. The whaler Niantic', 'is hauled ashore and rented out as rooms.', 'S6', COVE, 'legend')
-C(1849.8, 'Sourdough since 1849', 'Isidore Boudin starts baking. The bakery says it still', 'feeds the same "mother dough".', 'S7', NBEACH, 'food')
+C(1849.8, 'Sourdough since 1849', 'Isidore Boudin starts baking. The bakery says it still', 'uses the same sourdough starter.', 'S7', NBEACH, 'food')
 C(1851.34, 'Burned again', 'May 1851: fire eats up to three quarters of the town.', None, 'S8', PLAZA, conf='medium')
-C(1852.0, 'Chocolate from the Gold Rush', 'Domingo Ghirardelli opens the business', 'that still carries his name.', 'S9', PLAZA, 'food')
+C(1852.0, 'Chocolate from the Gold Rush', 'Domingo Ghirardelli, from Italy, founds the company', 'that still carries his name.', 'S9', PLAZA, 'food')
 C(1853.5, 'Building on the bay', 'Sand, rubble and old hulls push the shore east.', "Today's Financial District sits on the fill.", 'S3 S1', COVE, chapter='Sand, Fill and Hills', conf='medium')
 C(1856.0, 'Grant Avenue', 'Chinese newcomers build what is now', 'the oldest Chinatown in North America.', 'S10', CTOWN, 'people')
 C(1858.8, 'The girl who chased fires', 'At 15, Lillie Hitchcock cheers on a fire crew.', "Remember her: she'll leave the city a tower.", 'S13', 'area:[37.8025,-122.4058,300]', 'legend')
@@ -128,12 +127,12 @@ C(1915.99, 'City Hall, round two', 'The mayor moves in, nine years after the fir
 C(1924.0, 'West to the ocean', 'Houses roll across the old dunes', 'of the Sunset and Richmond.', 'S14 S1', 'area:[37.7600,-122.4850,1400]', conf='low', shot='wide')
 C(1928.0, 'The bank that built a pyramid', 'A. P. Giannini founds Transamerica.', 'Its name will end up on the skyline.', 'S40', DOWNTOWN, 'people')
 C(1933.7, "Lillie's tower", 'The fire-chasing girl left money to beautify the city.', 'On Telegraph Hill it becomes Coit Tower.', 'S13', 'Coit Tower', 'people', 'high')
-C(1934.2, 'They said it could not be done', 'Work began in January 1933. First come two towers,', 'taller than any building in the city.', 'S29', GG, chapter='Bridges', conf='high', shot='wide')
+C(1934.2, 'They said it could not be done', 'Work began in January 1933. Two towers go up,', '746 feet above the water.', 'S29', GG, chapter='Bridges', conf='high', shot='wide')
 C(1934.6, 'The Rock', 'Alcatraz becomes a federal prison.', "America's most famous address for bad guys.", 'S12', 'Alcatraz cellhouse', conf='high')
 C(1936.86, 'Over the bay to Oakland', 'The Bay Bridge opens,', 'six months before the Golden Gate.', 'S30', BAYB, conf='high', shot='wide')
 C(1937.41, 'A day on foot', 'About 200,000 people walk, run and roller-skate', 'over the new Golden Gate Bridge.', 'S29', GG, 'people', 'high', shot='wide')
 C(1939.1, 'An island made for a fair', 'Treasure Island, built from bay mud,', 'hosts the 1939 world exposition.', 'S31', TI, conf='high')
-C(1946.67, 'The 49ers kick off', 'First home game at Kezar Stadium', 'in Golden Gate Park.', 'S33', 'area:[37.7670,-122.4560,350]', 'sport')
+C(1946.67, 'The 49ers kick off', 'First league game at home: September 1946,', 'at Kezar Stadium in Golden Gate Park.', 'S33', 'area:[37.7670,-122.4560,350]', 'sport')
 C(1951.0, "The fisherman's son", 'Joe DiMaggio grew up in North Beach.', 'His father fished from the Wharf.', 'S34', WHARF, 'sport')
 C(1952.86, 'Irish coffee, by the cable car', 'The Buena Vista cafe starts pouring the drink', 'that San Francisco adopted.', 'S32', 'area:[37.8065,-122.4207,200]', 'food', 'high')
 C(1958.29, 'Giants go west', 'Baseball arrives from New York,', 'with a young Willie Mays.', 'S35', 'area:[37.7670,-122.4100,800]', 'sport', 'high')
@@ -181,8 +180,8 @@ FIRE1906 = [[37.8062, -122.4243], [37.7965, -122.4226], [37.7925, -122.4218], [3
 fires = [
     {'name': 'Fire of May 1851', 'ring': [[37.7975, -122.4075], [37.7975, -122.4015], [37.7950, -122.4000], [37.7910, -122.3995], [37.7905, -122.4035], [37.7930, -122.4075]],
      'y': 1851.335, 'y1': 1851.345, 'destroy': True, 'rebuild_years': 0.4, 'origin': [37.7949, -122.4055], 'flames': 30, 'smoke': 6, 'src': ['S8'], 'conf': 'low'},
-    {'name': 'Great Fire of 1906', 'ring': FIRE1906, 'y': 1906.295, 'y1': 1906.312, 'destroy': True, 'rebuild_years': 1.0, 'origin': [37.7850, -122.4000],
-     'flames': 80, 'smoke': 9, 'src': ['S18', 'S19', 'S20'], 'conf': 'low'},
+    {'name': 'Great Fire of 1906', 'ring': FIRE1906, 'y': 1906.295, 'y1': 1906.312, 'destroy': True, 'rebuild_years': 2.2, 'origin': [37.7850, -122.4000],
+     'flames': 80, 'smoke': 9, 'src': ['S18', 'S19'], 'conf': 'low'},
     {'name': 'Marina fire of 1989', 'ring': [[37.8030, -122.4380], [37.8030, -122.4355], [37.8012, -122.4355], [37.8012, -122.4380]],
      'y': 1989.79, 'y1': 1989.80, 'destroy': False, 'flames': 12, 'smoke': 3, 'src': ['S42'], 'conf': 'medium'},
 ]
@@ -268,12 +267,10 @@ US = ['#3c3b6e', '#ffffff', '#b22234']
 story = {
     'version': 1,
     'city': {
-        'city_overrides': {'urban_ground': 'off', 'sun_el': 38, 'exposure': -1.95, 'bin': 1, 'dbin': 2,
+        'city_overrides': {'urban_ground': 'off', 'sun_el': 38, 'exposure': -1.95, 'bin': 3, 'dbin': 3,
                            'field_colors': ['#585f43', '#616748', '#51593d', '#6c684b', '#5e6345'],
-                           'fire_soft': [f['name'] for f in fires], 'fire_no_ground': [f['name'] for f in fires],
-                           'fire_spots': {'Fire of May 1851': 60, 'Great Fire of 1906': 420, 'Marina fire of 1989': 8},
-                           'fire_scale': {'Great Fire of 1906': 2.0, 'Marina fire of 1989': 0.6}},
-        'water_clip': {'frac': 0.6, 'thin': {'Presidio quadrangle': 0.9, 'Mission Dolores settlement': 0.85, 'Yerba Buena village': 0.45, 'Gold Rush town': 0.45}},
+                           'fire_ash': True, 'fire_ruins_extra': 1.7, 'urban_grid': False},
+        'water_clip': {'frac': 0.6, 'thin': {'Presidio quadrangle': 0.9, 'Mission Dolores settlement': 0.72, 'Yerba Buena village': 0.45, 'Gold Rush town': 0.45}},
         'slug': 'sanfrancisco', 'name': 'San Francisco', 'country': 'United States', 'lat0': 37.7749, 'lon0': -122.4194, 'radius_m': 9000,
         'start_year': 1849, 'end_year': 2026,
         'title': 'San Francisco: Built on Gold, Sand and Ashes | 177 Years in a 3D Timelapse',
@@ -290,7 +287,10 @@ story = {
             'wall_anc': ['#d6ccb8', '#cfc4ac', '#ddd3bf'],
             'roof_old': ['#a3a19d', '#b0ada6', '#959694', '#b6b0a4', '#9f948b'],
             'roof_new': ['#a8a6a1', '#b5b2ab', '#959694', '#bcb8af', '#a29a91'],
-            'urban': ['#96948a', '#9e9c91', '#8c8a81', '#999689', '#96948a', '#928f84'], 'urban_dark': '#817f75', 'street': '#a29f97', 'street_old_until': 1872, 'street_earth': '#85765a', 'bridge_deck': '#8f8a82',
+            'urban': ['#96948a', '#9e9c91', '#8c8a81', '#999689', '#96948a', '#928f84'], 'urban_dark': '#817f75', 'street': '#a29f97', 'street_old_until': 1872, 'street_earth': '#95876a',
+            # cielo azzurro: valori alti perche' l'esposizione e' -1.95
+            'haze': [1.7, 2.35, 3.1], 'sky_ramp': [[1.7, 2.35, 3.1], [0.42, 0.95, 2.2], [1.75, 2.45, 3.2], [1.25, 2.05, 3.15], [0.75, 1.5, 2.85]],
+            'sky_glow_col': [0.25, 0.25, 0.25], 'cloud_col': [2.9, 3.0, 3.15], 'bridge_deck': '#8f8a82',
             'grass': '#5d6641', 'tree': '#3a4c30', 'forest_base': '#465535', 'urban_green': '#626c46', 'park_ground': '#56623c',
             'water': '#1d3c4d', 'water2': '#294e5d', 'water_spec': 0.25, 'water_rough': 0.12,
         },
@@ -299,7 +299,8 @@ story = {
     'history': {'zones': zones, 'walls': [], 'gutting': [], 'lost': [], 'fires': fires, 'water': waters, 'bridges': bridges},
     'landmarks': landmarks,
     'qa': {'accept': [{'check': 'corridoi', 'where': [37.78233, -122.44648, 142, 19], 'reason': 'modern street through Western Addition blocks; accepted'},
-                      {'check': 'corridoi', 'where': [37.76906, -122.40911, 179, 31], 'reason': 'wide SoMa street; accepted'}]},
+                      {'check': 'corridoi', 'where': [37.76906, -122.40911, 179, 31], 'reason': 'wide SoMa street; accepted'},
+                      {'check': 'corridoi', 'where': [37.78332, -122.4386, 138, 31], 'reason': 'modern street in the Western Addition; accepted'}]},
     'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'soste': [], 'rmin': 0.5, 'rmax': 8.0,
               'orbit': {'deg_s': 1.6, 'el': 36, 'dem': True, 'terrain_z': True,
                         'c_path': [[1849, 1350, 2150], [1865, 1150, 1700], [1885, 500, 900], [1906, 300, 700], [1930, -300, 500], [1970, -600, 300], [2026, -600, 500]],
@@ -310,7 +311,7 @@ story = {
                             {'target': 'Coit Tower', 'titles': ["Lillie's tower"], 'cam': [1560, 3500, 240], 'look': [1185, 3040], 'sweep': 30},
                             {'target': 'Bay Bridge tower W2', 'titles': ['Over the bay to Oakland'], 'cam': [5500, 500, 430], 'look': [3550, 2450], 'blend': 3.0, 'blend_out': 2.0},
                             {'target': 'Golden Gate south tower', 'titles': ['A day on foot'], 'cam': [-7500, 3300, 330], 'look': [-5180, 4900], 'tail': 3.0, 'blend': 2.2},
-                            {'target': 'Transamerica Pyramid', 'titles': ['The Pyramid'], 'cam': [2750, 3150, 420], 'look': [1450, 2200], 'sweep': 30},
+                            {'target': 'Transamerica Pyramid', 'titles': ['The Pyramid'], 'cam': [2150, 2780, 330], 'look': [1460, 2240], 'sweep': 30},
                             {'target': 'Ferry Building', 'titles': ['The freeway comes down'], 'cam': [3000, 1900, 190], 'look': [2250, 2270], 'sweep': 30},
                         ]}},
     'montaggio': {'style': 'mattia', 'channel': 'Timelapse Cities', 'open': [], 'title': ['SAN FRANCISCO', '1849 TO NOW'],

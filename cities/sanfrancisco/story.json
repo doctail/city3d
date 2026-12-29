@@ -5,8 +5,8 @@
    "urban_ground": "off",
    "sun_el": 38,
    "exposure": -1.95,
-   "bin": 1,
-   "dbin": 2,
+   "bin": 3,
+   "dbin": 3,
    "field_colors": [
     "#585f43",
     "#616748",
@@ -14,31 +14,15 @@
     "#6c684b",
     "#5e6345"
    ],
-   "fire_soft": [
-    "Fire of May 1851",
-    "Great Fire of 1906",
-    "Marina fire of 1989"
-   ],
-   "fire_no_ground": [
-    "Fire of May 1851",
-    "Great Fire of 1906",
-    "Marina fire of 1989"
-   ],
-   "fire_spots": {
-    "Fire of May 1851": 60,
-    "Great Fire of 1906": 420,
-    "Marina fire of 1989": 8
-   },
-   "fire_scale": {
-    "Great Fire of 1906": 2.0,
-    "Marina fire of 1989": 0.6
-   }
+   "fire_ash": true,
+   "fire_ruins_extra": 1.7,
+   "urban_grid": false
   },
   "water_clip": {
    "frac": 0.6,
    "thin": {
     "Presidio quadrangle": 0.9,
-    "Mission Dolores settlement": 0.85,
+    "Mission Dolores settlement": 0.72,
     "Yerba Buena village": 0.45,
     "Gold Rush town": 0.45
    }
@@ -265,7 +249,49 @@
    "urban_dark": "#817f75",
    "street": "#a29f97",
    "street_old_until": 1872,
-   "street_earth": "#85765a",
+   "street_earth": "#95876a",
+   "haze": [
+    1.7,
+    2.35,
+    3.1
+   ],
+   "sky_ramp": [
+    [
+     1.7,
+     2.35,
+     3.1
+    ],
+    [
+     0.42,
+     0.95,
+     2.2
+    ],
+    [
+     1.75,
+     2.45,
+     3.2
+    ],
+    [
+     1.25,
+     2.05,
+     3.15
+    ],
+    [
+     0.75,
+     1.5,
+     2.85
+    ]
+   ],
+   "sky_glow_col": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "cloud_col": [
+    2.9,
+    3.0,
+    3.15
+   ],
    "bridge_deck": "#8f8a82",
    "grass": "#5d6641",
    "tree": "#3a4c30",
@@ -353,8 +379,9 @@
    "quote": "No evidence Mark Twain said it"
   },
   "S16": {
-   "url": "https://www.history.com/this-day-in-history/may-20/levi-strauss-and-jacob-davis-receive-patent-for-blue-jeans",
-   "title": "HISTORY, patent for blue jeans, 20 May 1873"
+   "url": "https://en.wikipedia.org/wiki/Levi_Strauss_%26_Co.",
+   "title": "Wikipedia, Levi Strauss & Co.",
+   "quote": "May 20, 1873: patent for riveted work pants, with tailor Jacob Davis"
   },
   "S17": {
    "url": "https://www.sfmta.com/node/12041",
@@ -370,11 +397,6 @@
    "url": "https://www.pbs.org/wgbh/americanexperience/features/ansel-san-francisco-earthquake",
    "title": "PBS American Experience, the 1906 earthquake and fire",
    "quote": "Fire burned out by 21 April; more than 28,000 buildings"
-  },
-  "S20": {
-   "url": "https://www.guardiansofthecity.org/sffd/fires/great_fires/1906/fire_boundry.html",
-   "title": "SF Fire Department Museum, boundary of the 1906 fire",
-   "quote": "Read only as search snippet: Van Ness, Dolores, 20th, Townsend"
   },
   "S21": {
    "url": "https://www.kqed.org/news/11742748/unwrapping-the-california-origins-of-the-fortune-cookie",
@@ -436,8 +458,9 @@
    "quote": "Irish coffee served from 10 November 1952"
   },
   "S33": {
-   "url": "https://www.49ers.com/",
-   "title": "San Francisco 49ers, first home game 1 September 1946 at Kezar Stadium (search result)"
+   "url": "https://en.wikipedia.org/wiki/1946_San_Francisco_49ers_season",
+   "title": "Wikipedia, 1946 San Francisco 49ers season",
+   "quote": "First league home game 8 September 1946 at Kezar Stadium"
   },
   "S34": {
    "url": "https://sfmuseum.org/hist10/dimaggio1.html",
@@ -472,8 +495,9 @@
    "quote": "Completed 1972, 260 m, on the former shoreline of Yerba Buena Cove"
   },
   "S41": {
-   "url": "https://www.49ers.com/news/75-for-75-super-bowl-xvi-antics-bill-walsh-joe-montana-cincinnati-bengals",
-   "title": "49ers, Super Bowl XVI, 24 January 1982"
+   "url": "https://en.wikipedia.org/wiki/The_Catch_(American_football)",
+   "title": "Wikipedia, The Catch",
+   "quote": "10 January 1982; the 49ers went on to win Super Bowl XVI"
   },
   "S42": {
    "url": "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake",
@@ -1103,7 +1127,7 @@
     "y": 1906.295,
     "y1": 1906.312,
     "destroy": true,
-    "rebuild_years": 1.0,
+    "rebuild_years": 2.2,
     "origin": [
      37.785,
      -122.4
@@ -1112,8 +1136,7 @@
     "smoke": 9,
     "src": [
      "S18",
-     "S19",
-     "S20"
+     "S19"
     ],
     "conf": "low"
    },
@@ -2935,6 +2958,16 @@
      31
     ],
     "reason": "wide SoMa street; accepted"
+   },
+   {
+    "check": "corridoi",
+    "where": [
+     37.78332,
+     -122.4386,
+     138,
+     31
+    ],
+    "reason": "modern street in the Western Addition; accepted"
    }
   ]
  },
@@ -3104,13 +3137,13 @@
       "The Pyramid"
      ],
      "cam": [
-      2750,
-      3150,
-      420
+      2150,
+      2780,
+      330
      ],
      "look": [
-      1450,
-      2200
+      1460,
+      2240
      ],
      "sweep": 30
     },
@@ -3233,7 +3266,7 @@
     "title": "Sourdough since 1849",
     "lines": [
      "Isidore Boudin starts baking. The bakery says it still",
-     "feeds the same \"mother dough\"."
+     "uses the same sourdough starter."
     ],
     "hold_s": 5,
     "src": [
@@ -3262,7 +3295,7 @@
     "y": 1852.0,
     "title": "Chocolate from the Gold Rush",
     "lines": [
-     "Domingo Ghirardelli opens the business",
+     "Domingo Ghirardelli, from Italy, founds the company",
      "that still carries his name."
     ],
     "hold_s": 5,
@@ -3797,8 +3830,8 @@
     "y": 1934.2,
     "title": "They said it could not be done",
     "lines": [
-     "Work began in January 1933. First come two towers,",
-     "taller than any building in the city."
+     "Work began in January 1933. Two towers go up,",
+     "746 feet above the water."
     ],
     "hold_s": 5,
     "src": [
@@ -3874,8 +3907,8 @@
     "y": 1946.67,
     "title": "The 49ers kick off",
     "lines": [
-     "First home game at Kezar Stadium",
-     "in Golden Gate Park."
+     "First league game at home: September 1946,",
+     "at Kezar Stadium in Golden Gate Park."
     ],
     "hold_s": 5,
     "src": [

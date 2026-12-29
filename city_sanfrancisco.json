@@ -67,8 +67,8 @@
  "dur_min": 0.003,
  "merge_parts": true,
  "dem_band": 30.0,
- "bin": 1,
- "dbin": 2,
+ "bin": 3,
+ "dbin": 3,
  "rewind_hold": 4,
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
@@ -81,9 +81,9 @@
  ],
  "style": {
   "haze": [
-   0.8,
-   0.88,
-   0.96
+   1.7,
+   2.35,
+   3.1
   ],
   "era_split": 1940,
   "pitched_until": 1930,
@@ -187,7 +187,44 @@
   ],
   "urban_dark": "#817f75",
   "street_old_until": 1872,
-  "street_earth": "#85765a",
+  "street_earth": "#95876a",
+  "sky_ramp": [
+   [
+    1.7,
+    2.35,
+    3.1
+   ],
+   [
+    0.42,
+    0.95,
+    2.2
+   ],
+   [
+    1.75,
+    2.45,
+    3.2
+   ],
+   [
+    1.25,
+    2.05,
+    3.15
+   ],
+   [
+    0.75,
+    1.5,
+    2.85
+   ]
+  ],
+  "sky_glow_col": [
+   0.25,
+   0.25,
+   0.25
+  ],
+  "cloud_col": [
+   2.9,
+   3.0,
+   3.15
+  ],
   "water_spec": 0.25
  },
  "cover": {
@@ -214,23 +251,7 @@
    22
   ]
  ],
- "fire_soft": [
-  "Fire of May 1851",
-  "Great Fire of 1906",
-  "Marina fire of 1989"
- ],
- "fire_no_ground": [
-  "Fire of May 1851",
-  "Great Fire of 1906",
-  "Marina fire of 1989"
- ],
- "fire_spots": {
-  "Fire of May 1851": 60,
-  "Great Fire of 1906": 420,
-  "Marina fire of 1989": 8
- },
- "fire_scale": {
-  "Great Fire of 1906": 2.0,
-  "Marina fire of 1989": 0.6
- }
+ "fire_ash": true,
+ "fire_ruins_extra": 1.7,
+ "urban_grid": false
 }
