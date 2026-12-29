@@ -73,3 +73,9 @@ o_parks.json (leisure=park, way e relation, `out geom`), o_navy.json (name="Navy
 - Credito in descrizione: OpenStreetMap (ODbL), City of Chicago, Cook County, US Census, CTBUH.
 
 Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli anni 1920) sono quelle di oggi; anni dei parchi storici.
+
+## Storia (story.json, 29/12/2026)
+- 69 cartelli (24 "umani"), 8 capitoli, 5 soste, preset story_first, 660 s. Titolo: "Chicago: The City That Burned and Built Higher | 193 Years in a 3D Timelapse".
+- Gate: regia_check OK, view_gate OK. `kit qa` ROSSO solo in d) (corridoi vuoti 1900/1933/1950 e 3 ritagli di nastro autostradale < 100 m2).
+- Autostrade: corridoi.py -> history.gutting (case fino al 1960); nastri autostradali datati 1960 (prep_geo.py).
+- Da controllare: perimetro dell'incendio 1871 (a mano), altezza Water Tower (47 m), cartelli con conf "low". Cartella cities/chicago/ non ha ancora METADATA/descrizione.

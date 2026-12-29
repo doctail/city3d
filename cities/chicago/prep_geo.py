@@ -68,7 +68,7 @@ for e in osm('o_roads.json'):
     for g in geoms(e):
         ys = [v for v in (urban_year(*g.interpolate(f, normalized=True).coords[0]) for f in (0.2, 0.5, 0.8)) if v is not None]
         if not ys: st['senza_anno_saltate'] += 1; continue
-        y = min(2026, int(np.median(ys)) + 2) // 2 * 2
+        y = 1960 if t.get('highway', '').startswith('motorway') else min(2026, int(np.median(ys)) + 2) // 2 * 2   # autostrade urbane: 1955-62
         if t.get('bridge') not in (None, 'no') and WP.intersects(g): br.append((g.buffer(w / 2 + 1, cap_style=2), y)); st['ponti'] += 1; continue
         for p, q in zip(g.coords, g.coords[1:]):
             s = LineString([p, q])
