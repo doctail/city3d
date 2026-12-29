@@ -1,0 +1,340 @@
+# Madrid — metadata (Timelapse Cities)
+
+## LONG
+Impostazioni: Education; lingua inglese; contenuto sintetico NO; schermata finale ultimi 20 s.
+
+### Tag
+```
+madrid history, history of madrid, historia de madrid, madrid timelapse, madrid 3d, madrid 1561, alcazar of madrid, royal palace madrid, prado museum, gran via, plaza mayor, madrid legends, las meninas, dos de mayo, spanish civil war madrid, la movida, spain history, city evolution 3d, city evolution timelapse, historical reconstruction, 3d timelapse, timelapse cities
+```
+
+### English
+Titolo:
+```
+Madrid: The Frontier Fort That Ruled an Empire | 1,166 Years in a 3D Timelapse
+```
+Descrizione:
+```
+Around 860 an emir built a fort on a ridge above a small river. Watch what grew around it for 1,166 years, with the people and legends behind it: the Virgin in the wall, the cats, a king of Armenia, the ghost on the roof, Las Meninas, the fire of the Alcázar, the Second of May, the siege, La Movida.
+
+No narration. Just the city and its stories.
+
+0:00 A fort above a small river
+0:27 1085 — Castile takes the town
+0:42 The Moor's field
+0:53 Isidore, the farmer
+1:18 A king of Armenia as lord of Madrid
+1:47 1561 — The court arrives
+2:37 1619 — Plaza Mayor
+3:03 Las Meninas
+3:34 1734 — The Alcázar burns
+3:55 A new Royal Palace
+4:47 1808 — The Second of May
+5:02 1819 — The Prado opens
+5:34 Railway, water and the Ensanche
+6:15 Chotis, churros and twelve grapes
+6:52 Real Madrid and Atlético
+7:10 1910 — The Gran Vía
+7:48 1936 — War and siege
+8:34 A much bigger city
+9:12 1975 to 1992 — Democracy and La Movida
+9:59 Four towers and the buried ring road
+10:27 1,166 years from one spot
+
+Which city should grow next? Tell me in the comments.
+
+Facts from Wikipedia and the sources shown in the video. Legends and traditions are labelled as such on screen.
+
+Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Roads, water and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses (via Wikipedia ES); earlier figures are historical estimates. Older neighbourhoods, city walls, fields and the landmarks are illustrative reconstructions, not surveyed footprints.
+Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
+Rendered in Blender.
+
+#Madrid #TimelapseCities #Timelapse
+```
+Commento fissato:
+```
+Which city should grow next, and which story must it not miss? Older parts of Madrid are an approximate reconstruction: if a date or a building is wrong, tell me and I will fix it.
+```
+
+### Español
+Titolo:
+```
+Madrid: la fortaleza de frontera que gobernó un imperio | 1.166 años en 3D
+```
+Descrizione:
+```
+Hacia el año 860 un emir levantó una fortaleza sobre un cerro, junto a un río pequeño. Mira lo que creció a su alrededor durante 1.166 años, con sus personas y leyendas: la Virgen de la muralla, los gatos, un rey de Armenia, el fantasma del tejado, Las Meninas, el incendio del Alcázar, el Dos de Mayo, el asedio, La Movida.
+
+Sin narración. Solo la ciudad y sus historias.
+
+0:00 Una fortaleza sobre un río pequeño
+0:27 1085 — La villa pasa a Castilla
+0:42 El Campo del Moro
+0:53 Isidro, el labrador
+1:18 Un rey de Armenia, señor de Madrid
+1:47 1561 — Llega la corte
+2:37 1619 — La Plaza Mayor
+3:03 Las Meninas
+3:34 1734 — Arde el Alcázar
+3:55 Un nuevo Palacio Real
+4:47 1808 — El Dos de Mayo
+5:02 1819 — Abre el Prado
+5:34 Ferrocarril, agua y Ensanche
+6:15 Chotis, churros y doce uvas
+6:52 Real Madrid y Atlético
+7:10 1910 — La Gran Vía
+7:48 1936 — Guerra y asedio
+8:34 Una ciudad mucho mayor
+9:12 1975 a 1992 — Democracia y La Movida
+9:59 Cuatro torres y la M-30 soterrada
+10:27 1.166 años desde un mismo punto
+
+¿Qué ciudad debe crecer ahora? Dímelo en los comentarios.
+
+Datos de Wikipedia y otras fuentes. Las leyendas y tradiciones se indican como tales en pantalla (textos en inglés).
+
+Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Roads, water and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses (via Wikipedia ES); earlier figures are historical estimates. Older neighbourhoods, city walls, fields and the landmarks are illustrative reconstructions, not surveyed footprints.
+Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
+Rendered in Blender.
+
+#Madrid #TimelapseCities #Timelapse
+```
+Commento fissato:
+```
+¿Qué ciudad debe crecer ahora y qué historia no puede faltar? El Madrid antiguo es una reconstrucción aproximada: si una fecha o un edificio está mal, dímelo y lo corrijo.
+```
+
+### Italiano
+Titolo:
+```
+Madrid: il forte di frontiera che governò un impero | 1.166 anni in 3D
+```
+Descrizione:
+```
+Verso l'860 un emiro costruì un forte su un'altura, sopra un piccolo fiume. Guarda che cosa gli è cresciuto attorno in 1.166 anni, con le persone e le leggende: la Vergine nel muro, i "gatti", un re d'Armenia, il fantasma sul tetto, Las Meninas, l'incendio dell'Alcázar, il Due Maggio, l'assedio, La Movida.
+
+Nessuna voce narrante. Solo la città e le sue storie.
+
+0:00 A fort above a small river
+0:27 1085 — Castile takes the town
+0:42 The Moor's field
+0:53 Isidore, the farmer
+1:18 A king of Armenia as lord of Madrid
+1:47 1561 — The court arrives
+2:37 1619 — Plaza Mayor
+3:03 Las Meninas
+3:34 1734 — The Alcázar burns
+3:55 A new Royal Palace
+4:47 1808 — The Second of May
+5:02 1819 — The Prado opens
+5:34 Railway, water and the Ensanche
+6:15 Chotis, churros and twelve grapes
+6:52 Real Madrid and Atlético
+7:10 1910 — The Gran Vía
+7:48 1936 — War and siege
+8:34 A much bigger city
+9:12 1975 to 1992 — Democracy and La Movida
+9:59 Four towers and the buried ring road
+10:27 1,166 years from one spot
+
+Quale città deve crescere dopo? Scrivilo nei commenti.
+
+Fatti da Wikipedia e altre fonti. Leggende e tradizioni sono indicate come tali sullo schermo (testi in inglese).
+
+Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Roads, water and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses (via Wikipedia ES); earlier figures are historical estimates. Older neighbourhoods, city walls, fields and the landmarks are illustrative reconstructions, not surveyed footprints.
+Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
+Rendered in Blender.
+
+#Madrid #TimelapseCities #Timelapse
+```
+Commento fissato:
+```
+Quale città deve crescere dopo, e quale storia non può mancare? La Madrid antica è una ricostruzione approssimativa: se una data o un edificio è sbagliato, ditemelo e lo correggo.
+```
+
+### Deutsch
+Titolo:
+```
+Madrid: Die Grenzfestung, die ein Weltreich regierte | 1.166 Jahre in 3D
+```
+Descrizione:
+```
+Um 860 baute ein Emir eine Festung auf einem Höhenzug über einem kleinen Fluss. Sieh, was in 1.166 Jahren darum gewachsen ist, mit Menschen und Legenden: die Jungfrau in der Mauer, die "Katzen", ein König von Armenien, der Geist auf dem Dach, Las Meninas, der Brand des Alcázar, der 2. Mai, die Belagerung, La Movida.
+
+Ohne Sprecher. Nur die Stadt und ihre Geschichten.
+
+0:00 A fort above a small river
+0:27 1085 — Castile takes the town
+0:42 The Moor's field
+0:53 Isidore, the farmer
+1:18 A king of Armenia as lord of Madrid
+1:47 1561 — The court arrives
+2:37 1619 — Plaza Mayor
+3:03 Las Meninas
+3:34 1734 — The Alcázar burns
+3:55 A new Royal Palace
+4:47 1808 — The Second of May
+5:02 1819 — The Prado opens
+5:34 Railway, water and the Ensanche
+6:15 Chotis, churros and twelve grapes
+6:52 Real Madrid and Atlético
+7:10 1910 — The Gran Vía
+7:48 1936 — War and siege
+8:34 A much bigger city
+9:12 1975 to 1992 — Democracy and La Movida
+9:59 Four towers and the buried ring road
+10:27 1,166 years from one spot
+
+Welche Stadt soll als Nächstes wachsen? Schreib es in die Kommentare.
+
+Fakten aus Wikipedia und weiteren Quellen. Legenden und Traditionen sind im Video als solche gekennzeichnet (Texte auf Englisch).
+
+Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Roads, water and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses (via Wikipedia ES); earlier figures are historical estimates. Older neighbourhoods, city walls, fields and the landmarks are illustrative reconstructions, not surveyed footprints.
+Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
+Rendered in Blender.
+
+#Madrid #TimelapseCities #Timelapse
+```
+Commento fissato:
+```
+Welche Stadt soll als Nächstes wachsen, und welche Geschichte darf nicht fehlen? Das alte Madrid ist eine ungefähre Rekonstruktion: Wenn ein Datum oder Gebäude falsch ist, sag es mir, ich korrigiere es.
+```
+
+### Français
+Titolo:
+```
+Madrid : le fort frontière qui gouverna un empire | 1 166 ans en 3D
+```
+Descrizione:
+```
+Vers 860, un émir bâtit un fort sur une hauteur, au-dessus d'une petite rivière. Regardez ce qui a grandi autour pendant 1 166 ans, avec ses personnages et ses légendes : la Vierge dans la muraille, les « chats », un roi d'Arménie, le fantôme sur le toit, Les Ménines, l'incendie de l'Alcázar, le Deux Mai, le siège, La Movida.
+
+Sans narration. Juste la ville et ses histoires.
+
+0:00 A fort above a small river
+0:27 1085 — Castile takes the town
+0:42 The Moor's field
+0:53 Isidore, the farmer
+1:18 A king of Armenia as lord of Madrid
+1:47 1561 — The court arrives
+2:37 1619 — Plaza Mayor
+3:03 Las Meninas
+3:34 1734 — The Alcázar burns
+3:55 A new Royal Palace
+4:47 1808 — The Second of May
+5:02 1819 — The Prado opens
+5:34 Railway, water and the Ensanche
+6:15 Chotis, churros and twelve grapes
+6:52 Real Madrid and Atlético
+7:10 1910 — The Gran Vía
+7:48 1936 — War and siege
+8:34 A much bigger city
+9:12 1975 to 1992 — Democracy and La Movida
+9:59 Four towers and the buried ring road
+10:27 1,166 years from one spot
+
+Quelle ville doit grandir ensuite ? Dites-le en commentaire.
+
+Faits tirés de Wikipédia et d'autres sources. Les légendes et traditions sont signalées à l'écran (textes en anglais).
+
+Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Roads, water and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses (via Wikipedia ES); earlier figures are historical estimates. Older neighbourhoods, city walls, fields and the landmarks are illustrative reconstructions, not surveyed footprints.
+Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
+Rendered in Blender.
+
+#Madrid #TimelapseCities #Timelapse
+```
+Commento fissato:
+```
+Quelle ville doit grandir ensuite, et quelle histoire ne faut-il pas oublier ? Le vieux Madrid est une reconstitution approximative : si une date ou un bâtiment est faux, dites-le et je corrigerai.
+```
+
+### Português
+Titolo:
+```
+Madrid: o forte de fronteira que governou um império | 1.166 anos em 3D
+```
+Descrizione:
+```
+Por volta de 860 um emir ergueu um forte numa elevação, sobre um pequeno rio. Vê o que cresceu à sua volta durante 1.166 anos, com as pessoas e as lendas: a Virgem na muralha, os "gatos", um rei da Arménia, o fantasma no telhado, As Meninas, o incêndio do Alcázar, o Dois de Maio, o cerco, La Movida.
+
+Sem narração. Só a cidade e as suas histórias.
+
+0:00 A fort above a small river
+0:27 1085 — Castile takes the town
+0:42 The Moor's field
+0:53 Isidore, the farmer
+1:18 A king of Armenia as lord of Madrid
+1:47 1561 — The court arrives
+2:37 1619 — Plaza Mayor
+3:03 Las Meninas
+3:34 1734 — The Alcázar burns
+3:55 A new Royal Palace
+4:47 1808 — The Second of May
+5:02 1819 — The Prado opens
+5:34 Railway, water and the Ensanche
+6:15 Chotis, churros and twelve grapes
+6:52 Real Madrid and Atlético
+7:10 1910 — The Gran Vía
+7:48 1936 — War and siege
+8:34 A much bigger city
+9:12 1975 to 1992 — Democracy and La Movida
+9:59 Four towers and the buried ring road
+10:27 1,166 years from one spot
+
+Que cidade deve crescer a seguir? Diz nos comentários.
+
+Factos da Wikipédia e de outras fontes. Lendas e tradições estão assinaladas no ecrã (textos em inglês).
+
+Data: Dirección General del Catastro (INSPIRE Buildings, Spanish cadastre). Roads, water and parks © OpenStreetMap contributors (ODbL). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA). Population: INE censuses (via Wikipedia ES); earlier figures are historical estimates. Older neighbourhoods, city walls, fields and the landmarks are illustrative reconstructions, not surveyed footprints.
+Music: "Waking to Reality" — Unicorn Heads; "Monument" — TrackTribe (YouTube Audio Library). Sound effects: original.
+Rendered in Blender.
+
+#Madrid #TimelapseCities #Timelapse
+```
+Commento fissato:
+```
+Que cidade deve crescer a seguir, e que história não pode faltar? A Madrid antiga é uma reconstrução aproximada: se uma data ou um edifício estiver errado, diz-me e eu corrijo.
+```
+
+### Capitoli (spagnolo)
+```
+0:00 Una fortaleza sobre un río pequeño
+0:27 1085 — La villa pasa a Castilla
+0:42 El Campo del Moro
+0:53 Isidro, el labrador
+1:18 Un rey de Armenia, señor de Madrid
+1:47 1561 — Llega la corte
+2:37 1619 — La Plaza Mayor
+3:03 Las Meninas
+3:34 1734 — Arde el Alcázar
+3:55 Un nuevo Palacio Real
+4:47 1808 — El Dos de Mayo
+5:02 1819 — Abre el Prado
+5:34 Ferrocarril, agua y Ensanche
+6:15 Chotis, churros y doce uvas
+6:52 Real Madrid y Atlético
+7:10 1910 — La Gran Vía
+7:48 1936 — Guerra y asedio
+8:34 Una ciudad mucho mayor
+9:12 1975 a 1992 — Democracia y La Movida
+9:59 Cuatro torres y la M-30 soterrada
+10:27 1.166 años desde un mismo punto
+```
+
+## Reddit (r/Madrid; controllare le regole prima)
+Título: Madrid desde el año 860 hasta hoy en 3D: ¿en qué año aparece tu edificio? (sin IA, datos abiertos)
+
+He hecho un timelapse en 3D de cómo creció Madrid, de la fortaleza de Mayrit a las cuatro torres. Están las leyendas, la llegada de la corte, el incendio del Alcázar, el Dos de Mayo, el asedio y La Movida.
+Los edificios que siguen en pie aparecen en el año que consta en el Catastro. La ciudad antigua es una reconstrucción aproximada.
+Si algo de tu barrio está mal, dime la calle y el año y lo corrijo.
+
+Luego, en inglés, r/spain.
+
+## Distribuzione
+1. r/Madrid, después r/spain y r/es, uno al día.
+2. Grupos de Facebook de historia de Madrid: pedir permiso a los administradores.
+3. Medios y blogs locales (Somos Madrid, Telemadrid, Madrid Secreto): contactos por verificar.
+
+## Nota de prensa (ES)
+Asunto: Un vídeo en 3D muestra cómo creció Madrid desde el año 860
+Buenos días: he publicado un vídeo en 3D con 1.166 años de Madrid, de la fortaleza de Mayrit a las cuatro torres, con sus historias y leyendas. Los edificios actuales aparecen en el año que consta en el Catastro; la ciudad anterior es una reconstrucción aproximada, indicada como tal. No usa imágenes generadas por IA. Puedo enviarles el enlace y explicar el método. Un saludo

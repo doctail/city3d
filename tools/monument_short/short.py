@@ -63,6 +63,17 @@ for lm_ in LMS:
     parts += LK.build_landmark(lm_, P, LK.Footprints(os.path.join(ROOT, 'out', '_nessun_dato')), story['city'].get('style_preset'), L, story['city'].get('start_year'))[0]
 if not parts: sys.exit('ERRORE: il kit non produce parti per questo monumento')
 MODEL = all((l.get('params') or {}).get('file') for l in LMS)
+own = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'modelli', slug(NAME) + '.py')
+env_ = {}
+own_c = os.path.join(os.path.dirname(own), A.city + '_' + os.path.basename(own))
+if os.path.exists(own_c): own = own_c                      # <citta>_<monumento>.py: per nomi ripetuti in piu' citta'
+if os.path.exists(own):                                     # modello fatto apposta per lo Short (anni dalla story)
+    exec(compile(open(own).read(), own, 'exec'), env_)
+    ph_ = [q for l in LMS for q in l['phases']]
+    parts = env_['parts'](min(q['y'] for q in ph_), max(q.get('y1', q['y']) for q in ph_)); MODEL = True
+# opzioni facoltative del modello (VIEW); senza VIEW tutto resta come prima
+V = dict(fill=.47, z0=.16, z1=.31, night_sun=.35, night_sky=1.0, lamps=(), scaffold=True)
+V.update(env_.get('VIEW', {}))
 
 
 def pts_of(p):
@@ -268,7 +279,7 @@ def make(p):
         prof, u, v, (mx, my), dp = p['prof'], p['u'], p['v'], p['m'], p['dp']; n = len(prof)
         vs = [(mx - cx + u[0] * a + v[0] * d * dp, my - cy + u[1] * a + v[1] * d * dp, z) for d in (-1, 1) for a, z in prof]
         fs = [tuple(range(n)), tuple(range(2 * n - 1, n - 1, -1))] + [(i, i + n, (i + 1) % n + n, (i + 1) % n) for i in range(n)]
-        return mesh('arch', vs, fs, mat('#1b1714')), Vector((0, 0, 0))
+        return mesh('arch', vs, fs, mat(p.get('fill', '#1b1714'), p.get('lit', 0), 'flat' if p.get('fill') and not p.get('lit') else None)), Vector((0, 0, 0))
     q = dict(p, name='m', zbase=0.0)
     for k in ('r',):
         if k in q: q[k] = [(a - cx, b - cy) for a, b in q[k]]
@@ -276,6 +287,9 @@ def make(p):
     if 'p0' in q: q['p0'] = [q['p0'][0] - cx, q['p0'][1] - cy, q['p0'][2]]; q['p1'] = [q['p1'][0] - cx, q['p1'][1] - cy, q['p1'][2]]
     o, _ = _env['_lmesh'](q)
     o.scale = (1, 1, 1)
+    if p.get('flat'):                                # superfici senza conci (erba, linee, tetti)
+        o.data.materials.clear(); o.data.materials.append(mat(p['c'], 0, 'flat'))
+        for f_ in o.data.polygons: f_.material_index = 0
     return o, o.location.copy()
 
 
@@ -315,7 +329,7 @@ def timed(o, on, off):
 wood = dm('#7c5f42'); solid = [p for p in parts if p['t'] == 'prism' and not dark(p['c'])]
 step = max(2.6, H / 16); z = step; level = 0
 ground_land = sorted((zrange(p)[0], p['_land']) for p in pieces)
-while z < H * .92 and solid:
+while z < H * .92 and solid and V['scaffold']:
     cut = [Polygon(p['r']).buffer(0) for p in solid if p['z0'] <= z < p['z1']]
     if cut:
         u_ = unary_union(cut).buffer(1.7, join_style=2)
@@ -411,7 +425,7 @@ if A.azimut is not None: face = math.radians(A.azimut)
 if A.flip: face += math.pi
 sun_az = math.degrees(face) + 35                    # il sole illumina il lato ripreso
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; bg = w.node_tree.nodes['Background']
-for f, el, e, c, k in ((1, 24, 4.8, (1, .84, .62), .8), (190, 17, 4.6, (1, .75, .5), .7), (265, 6, 3.0, (1, .55, .32), .55), (N, 35, .35, (.5, .62, 1), 1)):
+for f, el, e, c, k in ((1, 24, 4.8, (1, .84, .62), .8), (190, 17, 4.6, (1, .75, .5), .7), (265, 6, 3.0, (1, .55, .32), .55), (N, 35, V['night_sun'], (.5, .62, 1), V['night_sky'])):
     so.rotation_euler = (math.radians(90 - el), 0, math.radians(sun_az + 70 + f * .2)); so.keyframe_insert('rotation_euler', frame=f)
     sun.energy = e; sun.color = c; sun.keyframe_insert('energy', frame=f); sun.keyframe_insert('color', frame=f)
     bg.inputs[1].default_value = k; bg.inputs[1].keyframe_insert('default_value', frame=f)
@@ -453,6 +467,11 @@ amt = nd('ShaderNodeMath', operation='MULTIPLY'); Ln(sm.outputs[0], amt.inputs[0
 for f, v in ((1, 0), (270, 0), (N, .8)): amt.inputs[1].default_value = v; amt.inputs[1].keyframe_insert('default_value', frame=f)
 Ln(mix(amt.outputs[0], final.outputs[2], (1, 1, 1, 1)).outputs[2], bg.inputs[0])
 
+for x_, y_, z_, watt, colr in V['lamps']:                                   # luci proprie del modello, accese la sera
+    l = bpy.data.lights.new('vl', 'POINT'); l.color = colr; l.shadow_soft_size = 1.0
+    o = link(bpy.data.objects.new('vl', l)); o.location = (x_ - cx, y_ - cy, z_)
+    for f, e in ((1, 0), (220, 0), (290, watt), (N, watt)): l.energy = e; l.keyframe_insert('energy', frame=f)
+
 # ---------------------------------------------------------------- camera
 cam = bpy.data.cameras.new('c'); cam.lens = 36; cam.clip_end = 5000; co = link(bpy.data.objects.new('c', cam)); sc.camera = co
 tg = link(bpy.data.objects.new('t', None))
@@ -461,7 +480,7 @@ tr = co.constraints.new('TRACK_TO'); tr.target = tg; tr.track_axis = 'TRACK_NEGA
 
 def dist(a):                                        # il monumento sta nel formato 9:16 sia in larghezza sia in altezza
     q = [-(p - cx) * math.sin(a) + (q_ - cy) * math.cos(a) for p, q_ in allpts]
-    return max((max(q) - min(q)) / .47, H / .50, 55.0)
+    return max((max(q) - min(q)) / V['fill'], H / .50, 55.0)
 
 
 def lerp(a, b, t): return a + (b - a) * t
@@ -478,11 +497,11 @@ def story_t(o):
 
 def place(o):
     if o <= CO:                                     # parte esattamente dall'ultima inquadratura: il video gira in loop
-        t = (o - 1) / (CO - 1); a = face + .10 * t; d = dist(face) * (1 - .12 * t); z = (.16 - .014 * t) * dist(face); tz = .55 * H
+        t = (o - 1) / (CO - 1); a = face + .10 * t; d = dist(face) * (1 - .12 * t); z = (V['z0'] - .014 * t) * dist(face); tz = .55 * H
     else:
         t = (o - CO - 1) / (NO - CO - 1); s = 1 - (1 - t) ** 1.7
         a = face - math.radians(330) * (1 - s); d = lerp(dist(a), dist(face), s ** 3) * (1 + .06 * math.sin(t * math.pi))
-        z = dist(face) * (.31 - .15 * s ** 3 + .04 * math.sin(t * math.pi)); tz = lerp(.27, .55, min(1, t * 1.4)) * H
+        z = dist(face) * (V['z1'] - (V['z1'] - V['z0']) * s ** 3 + .04 * math.sin(t * math.pi)); tz = lerp(.27, .55, min(1, t * 1.4)) * H
     co.location = (d * math.cos(a), d * math.sin(a), z); tg.location = (0, 0, tz)
 
 

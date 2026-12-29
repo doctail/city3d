@@ -42,3 +42,9 @@ Timelapse Cities e' il nuovo canale: sostituisce Year Built e Ledger of Cities (
 - `kit/qa_light.py make <citta> parti.mp4...` crea fogli da 12 fotogrammi (uno ogni 2,5 s, minutaggio scritto) e `QA_LIGHT_<citta>.md` con una riga per foglio. `check` e' rosso finche' una riga e' senza verdetto.
 - La LIGHT va fatta CON overlay e montaggio finale (quella senza overlay non basta). Vietato dire "ok"/"controllato" senza gate verde; nel rapporto la prima riga dice esito del gate e quanti secondi NON sono stati guardati.
 - Cercare sempre: mura/tracciati interrotti, isole o terreno sotto l'acqua, monumenti irriconoscibili durante la sosta, monumento chiave assente dalle inquadrature, blocchi sopra parchi, zoom su un incrocio.
+
+## Genova CHIUSA (28/12/2026, ordine del proprietario)
+- Consegna in `athens-properties/consegne/genova/` (GENOVA_CONSEGNA.md e METADATA_SHORTS.md in 6 lingue, copertina B). Video solo sul PC del proprietario; musiche in `C:\Users\farig\Downloads` (non chiederle).
+- Short monumento: `tools/monument_short/` (modelli `modelli/genova_*.py`). Lanterna geolocalizzata: `short_geo.py` (coordinate, scala e costa vere; promontorio di San Benigno ricostruito).
+- Lezioni: mai un monumento su fondo vuoto o isolotto inventato: geografia vera dal primo giro; niente bandiere con croce; consegna completa di traduzioni e capitoli al primo colpo.
+- **Venezia e' gia' fatta** (proprietario). Prossime: Palermo, Firenze. **Ogni chat lavora al massimo UNA citta'.**
