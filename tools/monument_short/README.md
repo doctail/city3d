@@ -5,6 +5,8 @@ Stile approvato dal proprietario il 25/12/2026; regola fissata il 30/12/2026 dop
 ## Regola (prevale su tutto)
 - **Short: SEMPRE dentro la scena vera della citta' del Long** (metodo `tools/monument_short/firenze_scene.py` + `firenze_pod.sh`), MAI su sfondo nero o su plastico (`--context basamento` vietato), MAI con case inventate al posto della citta'. Notte -> costruzione di giorno con impalcature -> tramonto -> notte, in loop, 8 s, 1080x1920, tutti i fotogrammi, **sul pod insieme al Long**; nessun link al Long; poi montaggio audio (`montaggio/short_audio.py`) e copertine. L'eccezione "Short in locale" e' abolita.
 
+Codice di render di Firenze (`build_render.py`: `--light`, `lm_ground`, `scaffold`, `night_glow`; `firenze_scene.py`, `firenze_pod.sh`): unito in main il 30/12/2026, da riusare per la prossima citta'. Dopo l'unione `firenze_pod.sh --test` NON e' stato completato: provarlo (locale) prima del primo GO che lo usa.
+
 ## Comando da incollare in una chat di produzione
 > Fai lo Short "monumento che si costruisce" di **<MONUMENTO>** (<citta>): segui `tools/monument_short/README.md` del repo city3d.
 
