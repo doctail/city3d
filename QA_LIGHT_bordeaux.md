@@ -1,0 +1,24 @@
+# QA LIGHT bordeaux: un verdetto per foglio (OK oppure difetto con minutaggio)
+
+- 0:00-0:27 `out/qa_light_bordeaux/sheet_00.jpg` => OK
+- 0:30-0:57 `out/qa_light_bordeaux/sheet_01.jpg` => OK
+- 1:00-1:27 `out/qa_light_bordeaux/sheet_02.jpg` => OK
+- 1:30-1:57 `out/qa_light_bordeaux/sheet_03.jpg` => 1:52-1:57 la scheda parla di Saint-Seurin ma la chiesa non si vede
+- 2:00-2:27 `out/qa_light_bordeaux/sheet_04.jpg` => OK
+- 2:30-2:57 `out/qa_light_bordeaux/sheet_05.jpg` => OK
+- 3:00-3:27 `out/qa_light_bordeaux/sheet_06.jpg` => OK
+- 3:30-3:57 `out/qa_light_bordeaux/sheet_07.jpg` => 3:52 il forte sparisce e si ricostruisce
+- 4:00-4:27 `out/qa_light_bordeaux/sheet_08.jpg` => 4:05-4:10 disco bianco sul fiume
+- 4:30-4:57 `out/qa_light_bordeaux/sheet_09.jpg` => OK
+- 5:00-5:27 `out/qa_light_bordeaux/sheet_10.jpg` => OK
+- 5:30-5:57 `out/qa_light_bordeaux/sheet_11.jpg` => OK
+- 6:00-6:27 `out/qa_light_bordeaux/sheet_12.jpg` => OK
+- 6:30-6:57 `out/qa_light_bordeaux/sheet_13.jpg` => OK
+- 7:00-7:27 `out/qa_light_bordeaux/sheet_14.jpg` => 7:05-7:15 disco bianco sul fiume
+- 7:30-7:57 `out/qa_light_bordeaux/sheet_15.jpg` => OK
+- 8:00-8:27 `out/qa_light_bordeaux/sheet_16.jpg` => 8:07 la colonna sparisce e si ricostruisce; 8:22 oggetto blu al bordo
+- 8:30-8:57 `out/qa_light_bordeaux/sheet_17.jpg` => OK
+- 9:00-9:27 `out/qa_light_bordeaux/sheet_18.jpg` => 9:17 grande prato vuoto
+- 9:30-9:57 `out/qa_light_bordeaux/sheet_19.jpg` => OK
+- 10:00-10:27 `out/qa_light_bordeaux/sheet_20.jpg` => 10:17 grande prato vuoto
+- 10:30-10:57 `out/qa_light_bordeaux/sheet_21.jpg` => GRAVE 10:30-10:47 recap: monumenti moderni presenti dall anno 20
