@@ -372,12 +372,12 @@ def golden():
             for t in (-9, 9): beam(P(s, t * 1.3, b + 1), P(s + 12, t * 1.7, b + 20), 1.6, 'steel', on, off)
     # ancoraggi e piloni
     south_end, north_end = -345.0, L + 345.0
-    for s in (south_end, -455.0, north_end):
+    for s in (south_end, -455.0):
         gz = ground(*P(s, 0, 0)[:2]) if PMAIN.contains(Point(*P(s, 0, 0)[:2])) else 0
-        for t in (-14, 14): pbox(s, t, 8, 5, min(gz, 2) - 3, DZ + 14, 'concrete', 1933.25)
-    for s, y_ in ((-640.0, 1933.3), (north_end + 70, 1933.2)):
+        for t in (-14, 14): pbox(s, t, 8, 5, min(gz, 2) - 3, DZ + 14, 'concrete', 1936.1)
+    for s, y_ in ((-640.0, 1933.3),):
         gz = ground(*P(s, 0, 0)[:2])
-        pbox(s, 0, 22, 17, min(gz, DZ - 30) - 8, DZ - 12, 'found', y_)
+        pbox(s, 0, 22, 17, min(gz, DZ - 30) - 8, DZ - 12, 'found', 1936.05)
     # arco d'acciaio sopra Fort Point
     pts = []
     for i in range(13):
