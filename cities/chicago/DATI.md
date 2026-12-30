@@ -93,3 +93,9 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - Incendio: style 'blaze', regia.lock_keep_disaster=True (opt-in in kit/regia_kit.py e kit/view_gate.py).
 - kit qa WARN, regia_check OK. view_gate ROSSO 2:03-2:12 ("citta assente"): e' il quartiere che brucia.
 - Da fare: fiamme ancora a cono; perimetro dell'incendio disegnato a mano; LIGHT e QA di regia sul video intero.
+
+## Anteprima regia (30/12/2026): 264 fotogrammi, uno ogni 2,5 s - ROSSO
+- 1875-1960: centro quasi vuoto (probabile causa: history.zone_max_area=700 toglie i predecessori sotto i grandi edifici).
+- 2:12: finito l'incendio la camera salta in un altro quartiere; i cartelli sull'incendio stanno sul posto sbagliato.
+- 0:40-7:00: inquadratura quasi sempre uguale sul lungolago, molto prato vuoto.
+- Fiamme a cono. Anteprima senza overlay vero: non vale come GATE LIGHT.
