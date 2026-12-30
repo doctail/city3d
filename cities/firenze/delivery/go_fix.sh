@@ -1,7 +1,7 @@
 #!/bin/bash
 # Tutto in { }: bash legge lo script intero prima del cambio di commit.
 {
-# Firenze: rifa' SOLO 5 intervalli del Long (3323 fotogrammi 1920x1080, 8 campioni, 3 processi, denoise automatico = OptiX) col commit 3a2baa4.
+# Firenze: rifa' SOLO 4 intervalli del Long (4412 fotogrammi 1920x1080, 8 campioni, 3 processi, denoise automatico = OptiX) col commit 3a2baa4.
 # Uscita: out/firenze_fix.tar (cartella fix/ con i jpg numerati come nel video, 00001 = primo fotogramma). Il GO lo da' la chat.
 PIN=3a2baa4
 export W=${W:-/workspace}   # W diverso solo per le prove in locale
@@ -23,13 +23,13 @@ MODE=fix; source <(sed "s#/workspace#$W#g; /^cover(){/,\$d" run.sh; echo :)
 cd $W/city3d; set +e
 mkdir -p out/fix; find out/fix -name '*.jpg' -size 0 -delete
 $PY - <<'PYEOF'
-F = [f for a, b in ((8040, 8200), (10150, 12340), (13000, 13290), (13910, 14120), (15061, 15529)) for f in range(a, b + 1)]
-assert len(F) == 3323
+F = [f for a, b in ((7950, 8200), (9950, 13430), (13910, 14120), (15061, 15529)) for f in range(a, b + 1)]
+assert len(F) == 4412
 n = (len(F) + 2) // 3
 for k in range(3): open(f'out/fix_list_{k}.txt', 'w').write(','.join(map(str, F[k * n:(k + 1) * n])))
 open('out/fix_all.txt', 'w').write('\n'.join(f'{f:05d}.jpg' for f in F) + '\n')
 PYEOF
-echo "RENDER fix: 3323 fotogrammi, 3 processi, dispositivo $DEV"
+echo "RENDER fix: 4412 fotogrammi, 3 processi, dispositivo $DEV"
 P=()
 for k in 0 1 2; do
   $PY build_render.py -- $D out/fix --frames 1 15840 --only $(cat out/fix_list_$k.txt) --res 1920 1080 --samples 8 --device $DEV --schedule $SCHED $CARGS > out/fix_$k.log 2>&1 &
@@ -48,9 +48,9 @@ while :; do
   pgrep -f job_fix.sh >/dev/null || { echo "FERMO: processo non attivo"; tail -15 full.log | cut -c1-200; break; }
   E=\$(( \$(date +%s)-T0 )); B=\$(cat out/fix_[0-2].log 2>/dev/null | grep -ac '\\[build\\]')
   D=\$(find out/fix -name '*.jpg' 2>/dev/null | wc -l); R=\$(find out/fix -name '*.jpg' -mmin -5 2>/dev/null | wc -l)
-  [ \$E -gt 900 ] && [ \$B -eq 0 ] && [ \$D -lt 3323 ] && { echo "FERMO: dopo 15 min nessuna riga [build]"; break; }
-  [ \$E -gt 2700 ] && [ \$R -eq 0 ] && [ \$D -lt 3323 ] && { echo "FERMO: nessun fotogramma nuovo da 5 min"; break; }
-  echo "\$(date +%H:%M) FIX \$D/3323 ultimi5min \$R ETA_min \$(( R>0 ? (3323-D)*5/R : -1 ))"
+  [ \$E -gt 900 ] && [ \$B -eq 0 ] && [ \$D -lt 4412 ] && { echo "FERMO: dopo 15 min nessuna riga [build]"; break; }
+  [ \$E -gt 2700 ] && [ \$R -eq 0 ] && [ \$D -lt 4412 ] && { echo "FERMO: nessun fotogramma nuovo da 5 min"; break; }
+  echo "\$(date +%H:%M) FIX \$D/4412 ultimi5min \$R ETA_min \$(( R>0 ? (4412-D)*5/R : -1 ))"
   sleep \${PASSO:-60}
 done
 EOA
