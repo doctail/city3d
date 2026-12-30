@@ -941,33 +941,47 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
     except Exception: pass
     for fi_ in _fr:
         pg = Polygon(fi_['poly']); y0_, y1_ = fi_['y'], fi_['y1']; _nv0 = len(VIS)
-        if CITY.get('fire_ash'):   # opt-in (San Francisco): fiamme basse rosso scuro, fumo grigio che copre, poi macerie grigie fino alla ricostruzione
-            _M = __import__('mathutils')
+        if CITY.get('fire_ash'):   # opt-in (San Francisco): fronte che avanza (edifici in fiamme), fumo sfilacciato e sfumato, rovine con muri e camini fino alla ricostruzione
+            _M = __import__('mathutils'); _nz = _M.noise
             if 'fa_fl' not in globals():
-                fa_fl = [emat('fa_red', (0.22, 0.022, 0.008), 2.2), emat('fa_ember', (0.55, 0.11, 0.015), 2.4)]
-                fa_ru = [mat('fa_rubble1', srgb('#34312e'), 1.0), mat('fa_rubble2', srgb('#46423e'), 1.0), mat('fa_ash', srgb('#4f4b47'), 1.0)]
-                fa_sm = []
-                for k_, (c_, al_) in enumerate((('#35312e', 0.5), ('#66615c', 0.36), ('#97928c', 0.24))):
-                    m_ = mat(f'fa_smoke{k_}', srgb(c_), 1.0); m_.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = al_
-                    try: m_.surface_render_method = 'BLENDED'
-                    except Exception: pass
-                    fa_sm.append(m_)
+                fa_fl = [emat('fa_red', (0.40, 0.05, 0.01), 3.5), emat('fa_ember', (0.70, 0.22, 0.04), 4.0)]
+                fa_ru = [mat('fa_ash', srgb('#433c37'), 1.0), mat('fa_wall', srgb('#a89686'), 1.0), mat('fa_brick', srgb('#7d4a38'), 1.0), mat('fa_char', srgb('#231e1b'), 1.0)]
+                fa_burn = emat('fa_burning', (0.36, 0.065, 0.016), 2.0)
+                def smoke_mat_(name_, hexc_, alpha_):   # bordo sfumato (alpha -> 0 sulla sagoma) e opacita' a chiazze (rumore)
+                    m_ = bpy.data.materials.new(name_); m_.use_nodes = True; nt_ = m_.node_tree; nt_.nodes.clear()
+                    N_ = nt_.nodes.new; K_ = nt_.links.new
+                    out_ = N_('ShaderNodeOutputMaterial'); mix_ = N_('ShaderNodeMixShader'); tr_ = N_('ShaderNodeBsdfTransparent'); em_ = N_('ShaderNodeEmission')
+                    em_.inputs['Color'].default_value = (*srgb(hexc_)[:3], 1.0); em_.inputs['Strength'].default_value = 5.0   # exposure -1.95
+                    lw_ = N_('ShaderNodeLayerWeight'); lw_.inputs['Blend'].default_value = 0.5
+                    inv_ = N_('ShaderNodeMath'); inv_.operation = 'SUBTRACT'; inv_.inputs[0].default_value = 1.0; K_(lw_.outputs['Facing'], inv_.inputs[1])
+                    pw_ = N_('ShaderNodeMath'); pw_.operation = 'POWER'; K_(inv_.outputs[0], pw_.inputs[0]); pw_.inputs[1].default_value = 1.5
+                    ge_ = N_('ShaderNodeNewGeometry'); no_ = N_('ShaderNodeTexNoise'); no_.inputs['Scale'].default_value = 0.035; no_.inputs['Detail'].default_value = 3.0; K_(ge_.outputs['Position'], no_.inputs['Vector'])
+                    mr_ = N_('ShaderNodeMapRange'); mr_.inputs['From Min'].default_value = 0.32; mr_.inputs['From Max'].default_value = 0.66; K_(no_.outputs['Fac'], mr_.inputs['Value'])
+                    a1_ = N_('ShaderNodeMath'); a1_.operation = 'MULTIPLY'; K_(pw_.outputs[0], a1_.inputs[0]); K_(mr_.outputs['Result'], a1_.inputs[1])
+                    a2_ = N_('ShaderNodeMath'); a2_.operation = 'MULTIPLY'; K_(a1_.outputs[0], a2_.inputs[0]); a2_.inputs[1].default_value = alpha_
+                    K_(a2_.outputs[0], mix_.inputs['Fac']); K_(tr_.outputs[0], mix_.inputs[1]); K_(em_.outputs[0], mix_.inputs[2]); K_(mix_.outputs[0], out_.inputs['Surface'])
+                    return m_
+                fa_sm = [smoke_mat_('fa_smoke0', '#4f453f', 1.0), smoke_mat_('fa_smoke1', '#827b75', 0.75), smoke_mat_('fa_smoke2', '#bab6af', 0.45)]
             dead_ = []
             for b_ in blds:
                 d_ = b_.get('d', 99999)
                 if not (b_.get('dfine') and y0_ - 0.003 <= d_ <= y1_ + 0.003): continue
                 q_ = Polygon(b_['r']).buffer(0)
-                if not q_.is_empty and q_.geom_type == 'Polygon' and pg.contains(q_.centroid): dead_.append((d_, q_))
+                if not q_.is_empty and q_.geom_type == 'Polygon' and pg.contains(q_.centroid): dead_.append((d_, q_, b_.get('h', 8.0)))
             burns_ = not dead_   # incendio senza demolizioni (Marina 1989): solo fiamme e fumo sugli edifici in piedi
             if burns_:
                 for b_ in blds:
                     q_ = Polygon(b_['r']).buffer(0)
-                    if b_['y'] <= y0_ and b_.get('d', 99999) > y1_ and q_.geom_type == 'Polygon' and not q_.is_empty and pg.contains(q_.centroid): dead_.append((y0_, q_))
-            k_sz = 1.0 if pg.area > 500000 else 0.5   # incendio piccolo: sbuffi piu' piccoli
+                    if b_['y'] <= y0_ and b_.get('d', 99999) > y1_ and q_.geom_type == 'Polygon' and not q_.is_empty and pg.contains(q_.centroid): dead_.append((y0_ + frnd.random() * (y1_ - y0_) * 0.5, q_, b_.get('h', 8.0)))
+            k_sz = 1.0 if pg.area > 500000 else 0.45
             if dead_:
-                NB_ = 6; span_ = max(1e-4, y1_ - y0_); end_ = y1_ + float(fi_.get('rebuild', 2.0)) + float(CITY.get('fire_ruins_extra', 0.0))
+                NB_ = 30 if pg.area > 500000 else 4; span_ = max(1e-4, y1_ - y0_); end_ = y1_ + float(fi_.get('rebuild', 2.0))
+                # anno di ricostruzione: l'edificio di oggi che prende il posto (le rovine spariscono quando compare)
+                newy_ = {}
+                for b_ in blds:
+                    if 'y_kit0' in b_: newy_[(round(b_['r'][0][0]), round(b_['r'][0][1]))] = b_['y']
                 bins_ = [[] for _ in range(NB_)]
-                for d_, q_ in dead_: bins_[max(0, min(NB_ - 1, int((d_ - y0_) / span_ * NB_)))].append((d_, q_))
+                for it_ in dead_: bins_[max(0, min(NB_ - 1, int((it_[0] - y0_) / span_ * NB_)))].append(it_)
                 def prism_(bm_, q_, z0_, z1_):
                     r_ = list(q_.exterior.coords)[:-1]
                     if not q_.exterior.is_ccw: r_ = r_[::-1]
@@ -976,32 +990,74 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                         bm_.faces.new(vt_)
                         for i_ in range(len(r_)): bm_.faces.new((vb_[i_], vb_[(i_ + 1) % len(r_)], vt_[(i_ + 1) % len(r_)], vt_[i_]))
                     except ValueError: pass
+                def wall_(bm_, a_, b2_, h_, th_=1.1):
+                    dx_, dy_ = b2_[0] - a_[0], b2_[1] - a_[1]; L_ = math.hypot(dx_, dy_)
+                    if L_ < 1.5: return
+                    ox_, oy_ = -dy_ / L_ * th_ / 2, dx_ / L_ * th_ / 2
+                    lo_ = [(a_[0] - ox_, a_[1] - oy_), (b2_[0] - ox_, b2_[1] - oy_), (b2_[0] + ox_, b2_[1] + oy_), (a_[0] + ox_, a_[1] + oy_)]
+                    vb_ = [bm_.verts.new((x, y, 0.0)) for x, y in lo_]; ha_, hb_ = h_, h_ * frnd.uniform(0.35, 1.0)   # cresta rotta
+                    vt_ = [bm_.verts.new((x, y, z)) for (x, y), z in zip(lo_, (ha_, hb_, hb_, ha_))]
+                    bm_.faces.new(vt_)
+                    for i_ in range(4): bm_.faces.new((vb_[i_], vb_[(i_ + 1) % 4], vt_[(i_ + 1) % 4], vt_[i_]))
                 for k_, bl_ in enumerate(bins_):
                     if not bl_: continue
-                    t0_ = min(d_ for d_, _ in bl_) - 0.0004
-                    rub_ = [bmesh.new() for _ in range(3)]
-                    for d_, q_ in ([] if burns_ else bl_):
-                        j_ = frnd.randrange(2); in_ = q_.buffer(-0.8)
-                        prism_(rub_[2], q_.buffer(2.0, join_style=2).simplify(1.0), 0.0, 0.45 + 0.02 * frnd.random())
-                        if not in_.is_empty and in_.geom_type == 'Polygon' and frnd.random() < 0.8: prism_(rub_[j_], in_.simplify(0.8), 0.5, 1.2 + frnd.random() ** 2 * 3.0)
-                    for j_, bm_ in enumerate(rub_): o_ = obj(f'fa_rubble_{k_}_{j_}', bm_, fa_ru[j_]); VIS.append((o_, 'window', (t0_, end_)))
-                    for j_, share_ in enumerate((0.35, 0.16)):
+                    t0_ = y0_ + span_ * k_ / NB_
+                    step_ = span_ / NB_
+                    groups_ = {}
+                    for d_, q_, h0_ in bl_:
+                        key_ = (round(q_.exterior.coords[0][0]), round(q_.exterior.coords[0][1]))
+                        groups_.setdefault(min(end_ + 2.0, max(y1_ + 0.5, newy_.get(key_, end_))), []).append((d_, q_, h0_))
+                    for gi_, (te_, gl_) in enumerate(sorted(groups_.items())):
+                        if burns_: break
+                        rub_ = [bmesh.new() for _ in range(4)]
+                        for d_, q_, h0_ in gl_:
+                            sq_ = q_.simplify(1.5)
+                            if sq_.geom_type != 'Polygon' or sq_.is_empty: continue
+                            gq_ = q_.buffer(3.5, join_style=2).simplify(2.0)
+                            prism_(rub_[0 if frnd.random() < 0.72 else 3], gq_ if gq_.geom_type == 'Polygon' else sq_, 0.0, 0.3 + 0.2 * frnd.random())
+                            r_ = list(sq_.exterior.coords)
+                            edges_ = [(r_[i_], r_[i_ + 1]) for i_ in range(len(r_) - 1)]
+                            for a_, b2_ in frnd.sample(edges_, min(len(edges_), frnd.choice((1, 2, 2, 3)))):
+                                f0_ = frnd.uniform(0, 0.35); f1_ = frnd.uniform(0.6, 1.0)
+                                p0_ = (a_[0] + (b2_[0] - a_[0]) * f0_, a_[1] + (b2_[1] - a_[1]) * f0_); p1_ = (a_[0] + (b2_[0] - a_[0]) * f1_, a_[1] + (b2_[1] - a_[1]) * f1_)
+                                wall_(rub_[1 if frnd.random() < 0.6 else 2], p0_, p1_, max(1.6, min(h0_, 14.0) * frnd.uniform(0.2, 0.75)))
+                            if frnd.random() < 0.3:   # camini rimasti in piedi
+                                c_ = sq_.representative_point(); ch_ = frnd.uniform(6, 12)
+                                bmesh.ops.create_cube(rub_[2], size=1.0, matrix=_M.Matrix.Translation((c_.x, c_.y, ch_ / 2)) @ _M.Matrix.Diagonal((1.3, 1.3, ch_, 1.0)))
+                        for j_, bm_ in enumerate(rub_): o_ = obj(f'fa_ruin_{k_}_{gi_}_{j_}', bm_, fa_ru[j_]); VIS.append((o_, 'window', (t0_ + step_ * 1.5, te_)))
+                    # fronte: i palazzi che stanno bruciando (sagoma intera, brace scura) e lingue di fiamma
+                    bm_ = bmesh.new()
+                    for d_, q_, h0_ in bl_:
+                        if frnd.random() < 0.55:
+                            sq_ = q_.buffer(0.2).simplify(1.0)
+                            if sq_.geom_type == 'Polygon' and not sq_.is_empty: prism_(bm_, sq_, 0.0, max(2.0, h0_ * frnd.uniform(0.35, 1.0)))
+                    o_ = obj(f'fa_burn_{k_}', bm_, fa_burn); o_.visible_shadow = False; VIS.append((o_, 'window', (t0_, t0_ + step_ * 1.5)))
+                    for j_, share_ in enumerate((0.5, 0.3)):
                         bm_ = bmesh.new()
-                        for d_, q_ in bl_:
+                        for d_, q_, h0_ in bl_:
                             if frnd.random() > share_: continue
-                            c_ = q_.centroid; h_ = frnd.uniform(16, 36) * (1.0 if j_ == 0 else 0.6)
-                            bmesh.ops.create_cone(bm_, cap_ends=True, segments=5, radius1=frnd.uniform(5, 9) * (1.0 if j_ == 0 else 0.6), radius2=0.3, depth=h_, matrix=_M.Matrix.Translation((c_.x + frnd.uniform(-4, 4), c_.y + frnd.uniform(-4, 4), 4 + j_ * 3 + h_ / 2)))
-                        o_ = obj(f'fa_flame_{k_}_{j_}', bm_, fa_fl[j_]); VIS.append((o_, 'window', (t0_, y1_ + 0.06)))
+                            c_ = q_.centroid
+                            for _ in range(frnd.randrange(1, 4)):
+                                h_ = frnd.uniform(16, 40) * (1.0 if j_ == 0 else 0.6); rb_ = frnd.uniform(4.0, 10.0)
+                                M_ = _M.Matrix.Translation((c_.x + frnd.uniform(-8, 8) + h_ * 0.25, c_.y + frnd.uniform(-8, 8), h0_ * 0.6 + h_ / 2)) @ _M.Matrix.Rotation(frnd.uniform(0.2, 0.55), 4, 'Y') @ _M.Matrix.Rotation(frnd.uniform(0, 6.3), 4, 'Z')
+                                bmesh.ops.create_cone(bm_, cap_ends=False, segments=4, radius1=rb_, radius2=0.0, depth=h_, matrix=M_)
+                        o_ = obj(f'fa_flame_{k_}_{j_}', bm_, fa_fl[j_]); o_.visible_shadow = False; VIS.append((o_, 'window', (t0_, t0_ + step_ * (2.5 if j_ == 0 else 3.5))))
+                    # fumo: pennacchi di sbuffi deformi e inclinati dal vento, piu' chiari e larghi in alto
                     sm_ = [bmesh.new() for _ in range(3)]
-                    for _ in range(min(int(fi_.get('smoke', 8)) * 4, 2 + len(bl_) // 40)):
-                        c_ = frnd.choice(bl_)[1].centroid
-                        for k2 in range(7):
-                            z_ = 30 + k2 * 38 + frnd.uniform(-10, 10); rr_ = frnd.uniform(16, 26) * (1 + 0.3 * k2) * k_sz
-                            M_ = _M.Matrix.Translation((c_.x + 0.55 * z_ + frnd.uniform(-25, 25), c_.y - 0.1 * z_ + frnd.uniform(-25, 25), z_)) @ _M.Matrix.Diagonal((1.25, 1.0, 0.85, 1.0))
-                            bmesh.ops.create_icosphere(sm_[min(2, k2 // 2)], subdivisions=2, radius=rr_, matrix=M_)
+                    for _ in range(max(1, min(5, len(bl_) // 170)) if not burns_ else 1):
+                        c_ = frnd.choice(bl_)[1].centroid; lean_ = frnd.uniform(1.0, 2.2); drift_ = frnd.uniform(-0.55, 0.35); tall_ = frnd.uniform(0.6, 1.25)
+                        for k2 in range(16):
+                            u_ = k2 / 15.0; z_ = (18 + 330 * u_ * tall_) * (k_sz ** 0.5) + frnd.uniform(-8, 8); rr_ = (14 + 62 * u_) * frnd.uniform(0.6, 1.35) * k_sz
+                            px_ = c_.x + lean_ * z_ + frnd.uniform(-0.5, 0.5) * rr_; py_ = c_.y + drift_ * z_ + frnd.uniform(-0.6, 0.6) * rr_
+                            tmp_ = bmesh.new(); bmesh.ops.create_icosphere(tmp_, subdivisions=3, radius=rr_)
+                            sd_ = _M.Vector((frnd.uniform(0, 99), frnd.uniform(0, 99), frnd.uniform(0, 99)))
+                            for v_ in tmp_.verts:
+                                v_.co *= 1.0 + 0.55 * _nz.noise(v_.co / rr_ * 1.7 + sd_) + 0.25 * _nz.noise(v_.co / rr_ * 4.0 + sd_)
+                                v_.co.x *= 1.35; v_.co.z *= 0.8; v_.co += _M.Vector((px_, py_, z_))
+                            me_ = bpy.data.meshes.new('fa_tmp'); tmp_.to_mesh(me_); tmp_.free(); sm_[min(2, int(u_ * 3))].from_mesh(me_); bpy.data.meshes.remove(me_)
                     for j_, bm_ in enumerate(sm_):
                         for f_ in bm_.faces: f_.smooth = True
-                        o_ = obj(f'fa_smoke_{k_}_{j_}', bm_, fa_sm[j_]); o_.visible_shadow = False; VIS.append((o_, 'window', (t0_ + 0.001, y1_ + 0.2)))
+                        o_ = obj(f'fa_smoke_{k_}_{j_}', bm_, fa_sm[j_]); o_.visible_shadow = False; VIS.append((o_, 'window', (t0_ + 0.0001, t0_ + step_ * 4.5)))
                 log('incendio cenere', fi_.get('name'), len(dead_), 'edifici')
             continue
         if fi_.get('style') == 'blaze':   # incendio v2 (opt-in per citta', story.history.fires[].style): segue gli edifici bruciati, ondata di fiamme, braci, terreno carbonizzato, colonne di fumo
@@ -1232,6 +1288,8 @@ if parks:
         c_ = Polygon(r).centroid; py_ = urban_year(c_.x, c_.y) if (urban_year and hist) else 0
         for x0_, y0_, x1_, y1_, yr_ in CITY['parks']:   # parchi storici con anno noto (NYC: Central Park 1858)
             if x0_ < c_.x < x1_ and y0_ < c_.y < y1_: py_ = max(py_, yr_)
+        for x0_, y0_, x1_, y1_, yr_ in CITY.get('parks_fixed', []):   # anno certo del parco, anche prima del quartiere (San Francisco: Golden Gate Park 1871)
+            if x0_ < c_.x < x1_ and y0_ < c_.y < y1_: py_ = yr_
         if EM and EM_AREA.contains(c_): py_ = max(py_, EM['open_year'])   # niente giardini che galleggiano sulla laguna
         _pit.append(([tuple(v) for v in r], py_))
     PO = chunked('parks', _pit, 0.25, mat('grass', srgb(ST.get('grass', '#5d7a3a')), 1.0), 'appear')
@@ -1926,6 +1984,7 @@ log('dati di costruzione liberati')
 sc.render.engine = 'CYCLES'; sc.cycles.samples = SAMPLES; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 3
 sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 1; sc.cycles.transmission_bounces = 0; sc.cycles.volume_bounces = 0
 sc.cycles.transparent_max_bounces = 2; sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False
+if CITY.get('fire_ash'): sc.cycles.transparent_max_bounces = 64   # fumo sfumato: molti veli sovrapposti
 sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.05
 DEV = opt('--device', 1, 'OPTIX' if GPU else 'CPU')
 if DEV in ('OPTIX', 'CUDA'):

@@ -70,7 +70,7 @@ SOSTE (video -> anni):
   8:41.6-8:46.6  1989.8->1989.8  5:04 p.m., October 17  [forza 0.0]
   8:46.9-8:51.9  1990.0->1990.0  New neighbors at Pier 39  [forza 0.0]
   8:53.5-9:05.5  1991.5->1991.5  The freeway comes down  [forza 0.0]
-  9:15.1-9:20.1  2000.3->2000.3  A ballpark on a lagoon  [forza 0.0]
+  9:15.1-9:20.1  2000.3->2000.3  A ballpark by the water  [forza 0.0]
   9:23.1-9:35.1  2003.0->2003.0  A market under the clock  [forza 0.0]
   9:38.8-9:43.8  2006.3->2006.3  5:12 a.m. at the fountain  [forza 0.0]
   9:50.1-9:55.1  2012.0->2012.0  South of Market goes up  [forza 0.0]
@@ -106,6 +106,6 @@ Soste: 66, 428 s (68% del giorno)
 
 AVVISI:
   - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
-  - city_lock: camera riportata sulla citta' per 70 s
-  - hero: 7 inquadrature dedicate ai monumenti isolati
-  - citta' assente 6:24.0-6:34.0: GO vietato (kit/view_gate.py)
+  - city_lock: camera riportata sulla citta' per 107 s
+  - hero: 19 inquadrature dedicate ai monumenti isolati
+  - citta' assente 6:24.0-6:30.0: GO vietato (kit/view_gate.py)

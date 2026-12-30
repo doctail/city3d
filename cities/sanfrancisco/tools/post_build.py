@@ -161,6 +161,28 @@ for b in bl:
 json.dump(bl, open(BL, 'w'))
 HF = f'{D}/hist.json'
 hh = json.load(open(HF))
+# incendio del 1906: il fronte avanza in tre giorni (18-21 aprile): prima SoMa e il centro dal porto e Hayes Valley, poi
+# Chinatown/Nob Hill/Mission verso ovest, per ultimi North Beach e Russian Hill. Chiazze di 130 m per un fronte irregolare.
+import random
+Y0, Y1 = 1906.295, 1906.3045
+ORIG = [(L(37.7885, -122.3955), 0.0), (L(37.7765, -122.4230), 0.14)]
+rnd = random.Random(1906); cell = {}
+
+
+def front(r):
+    x, y = sum(p[0] for p in r) / len(r), sum(p[1] for p in r) / len(r)
+    k = (int((x + y * 0.3) // 130), int((y - x * 0.3) // 130))
+    if k not in cell: cell[k] = rnd.uniform(-0.07, 0.07)
+    f = min(s + math.dist((x, y), o) / 3900 for o, s in ORIG)
+    if y > L(37.7990, 0)[1]: f = max(f, 0.66 + (y - L(37.7990, 0)[1]) / 4000)
+    elif y < L(37.7660, 0)[1]: f = max(f, 0.45 + (L(37.7660, 0)[1] - y) / 4000)
+    return round(Y0 + (Y1 - Y0) * min(0.97, max(0.0, f + cell[k])), 5)
+
+
+n_fire = 0
+for b in hh:
+    if 1906.28 < b.get('d', 99999) < 1906.33: b['d'] = front(b['r']); n_fire += 1
+print('post_build: edifici nel fronte 1906', n_fire)
 for b in hh:
     if 1849 < b['y'] < 9000: b['y'] = up(b['y'])
     if b.get('d', 99999) < 9000 and not 1906.28 < b['d'] < 1906.33: b['d'] = up(b['d'])
@@ -185,3 +207,137 @@ for r in roads:
 json.dump(roads, open(RF, 'w'), separators=(',', ':'))
 print('post_build: vie ritardate', late)
 print('post_build: parti', len(d['parts']), 'di cui fatte a mano', len(custom))
+# Niente laghi come buchi nella terra (con il rilievo diventavano crateri): i fori interni si chiudono.
+land_ = json.load(open(f'{D}/land.json'))
+for q_ in land_:
+    if isinstance(q_, dict): q_['holes'] = []
+json.dump(land_, open(f'{D}/land.json', 'w'), separators=(',', ':'))
+# Alcatraz: scogli a terrazze (l'isola non e' un foglio piatto) e il forte del 1854-1909 (cittadella e cannoni).
+from shapely.geometry import LineString
+isl = Polygon([(-514, 5919), (-411, 5938), (-376, 5905), (-183, 5784), (-100, 5618), (-105, 5601), (-174, 5565), (-215, 5566), (-271, 5618), (-438, 5728), (-516, 5896)])
+d = json.load(open(F))
+if not any(x.get('name') == 'Alcatraz rock' for x in d['parts']):
+    for x in d['parts']:
+        if x.get('name', '').startswith('Alcatraz'):
+            for k_ in ('z0', 'z1', 'zb'):
+                if k_ in x: x[k_] += 12.0
+    gz_ = [round(isl.centroid.x, 1), round(isl.centroid.y, 1)]
+    def add(name, g, z0, z1, c, y, die=None):
+        q = dict(t='prism', name=name, a=STONE, y=y, gz=gz_, r=[[round(a, 2), round(b, 2)] for a, b in list(g.exterior.coords)[:-1]], z0=z0, z1=z1, c=c)
+        if die: q['d'] = die
+        d['parts'].append(q)
+    for off, z0, z1, c in ((-4, -2.0, 4.0, '#8a7f6c'), (-13, 4.0, 8.0, '#968a74'), (-24, 8.0, 12.0, '#a2967f')):
+        g = isl.buffer(off, join_style=1).simplify(4)
+        for h_ in (g.geoms if g.geom_type == 'MultiPolygon' else [g]): add('Alcatraz rock', h_, z0, z1, c, 0)
+    cx_, cy_ = L(37.8267, -122.4230); ang = math.radians(-40); ux, uy = math.cos(ang), math.sin(ang)
+    def box(du, dv, l, w):
+        x, y = cx_ + ux * du - uy * dv, cy_ + uy * du + ux * dv
+        return Polygon([(x + ux * a - uy * b, y + uy * a + ux * b) for a, b in ((-l / 2, -w / 2), (l / 2, -w / 2), (l / 2, w / 2), (-l / 2, w / 2))])
+    add('Alcatraz fort', box(0, 0, 62, 30), 12.0, 24.0, '#9b7560', 1854.0, 1909.0)
+    add('Alcatraz fort', box(0, 0, 66, 34), 24.0, 25.2, '#b8ad9b', 1854.3, 1909.0)
+    rim = isl.buffer(-15).exterior
+    for i_ in range(18):   # cannoni sul bordo: basamento chiaro e canna scura verso il mare
+        pt = rim.interpolate(i_ / 18, normalized=True); ox, oy = pt.x - isl.centroid.x, pt.y - isl.centroid.y; n_ = math.hypot(ox, oy) or 1; ox, oy = ox / n_, oy / n_
+        add('Alcatraz fort', pt.buffer(5, resolution=2), 8.0, 13.0, '#b8ad9b', 1854.0, 1909.0)
+        add('Alcatraz fort', LineString([(pt.x, pt.y), (pt.x + ox * 11, pt.y + oy * 11)]).buffer(1.3, cap_style=2), 13.0, 15.5, '#2e2c2a', 1854.6, 1909.0)
+    json.dump(d, open(F, 'w'), separators=(',', ':'))
+    print('post_build: Alcatraz scogli e forte')
+# parco del Golden Gate: il bosco sulle dune dal 1871 (non quando arrivano le case)
+CF = 'city_sanfrancisco.json'; C_ = json.load(open(CF)); C_['parks_fixed'] = [[-8100, -1250, -2300, 20, 1871.0]]
+json.dump(C_, open(CF, 'w'), separators=(',', ':'))
+# moli: gli edifici oltre la riva (solo lungo il porto) poggiano su un impalcato collegato a terra, non galleggiano;
+# Pier 48/50 non prima del 1920; le vie che restano nell'acqua si tolgono.
+from shapely.ops import unary_union, nearest_points
+from shapely.prepared import prep
+LAND = unary_union([(Polygon(q['ext'], q.get('holes', [])) if isinstance(q, dict) else Polygon(q)).buffer(0) for q in json.load(open(f'{D}/land.json'))])
+LAND = LAND.buffer(45, join_style=2).buffer(-45, join_style=2)
+dry = prep(LAND.buffer(15))
+bl = json.load(open(f'{D}/buildings.json'))
+p50 = L(37.7735, -122.3829)
+piers = []
+for b in bl:
+    if b['y'] >= 9000: continue
+    q = Polygon(b['r']).buffer(0); c = q.representative_point()
+    if dry.intersects(c): continue
+    if math.dist((c.x, c.y), p50) < 450 and b['y'] < 1920: b['y'] = 1920.0
+    piers.append((b['y'], q, c))
+json.dump(bl, open(f'{D}/buildings.json', 'w'))
+decks_p = []
+for y, q, c in piers:
+    shore = nearest_points(LAND, c)[0]
+    deck = unary_union([q.buffer(7, join_style=2), LineString([(c.x, c.y), (shore.x, shore.y)]).buffer(6, cap_style=2)]).simplify(1.5)
+    for g in (deck.geoms if deck.geom_type == 'MultiPolygon' else [deck]):
+        decks_p.append((y, g, shore))
+d = json.load(open(F))
+d['parts'] = [x for x in d['parts'] if x.get('name') != 'Pier deck']
+for y, g, sh in decks_p:
+    d['parts'].append(dict(t='prism', name='Pier deck', a=STONE, y=y, gz=[round(sh.x, 1), round(sh.y, 1)],
+                           r=[[round(x, 2), round(z, 2)] for x, z in list(g.exterior.coords)[:-1]], z0=-1.0, z1=0.35, c='#8d8577'))
+json.dump(d, open(F, 'w'), separators=(',', ':'))
+roads = json.load(open(RF))
+keep = [r for r in roads if dry.intersects(Polygon(r['r']).representative_point())]
+json.dump(keep, open(RF, 'w'), separators=(',', ':'))
+print('post_build: moli', len(piers), 'vie in acqua tolte', len(roads) - len(keep))
+# anni dello schedule durante l'incendio: salgono in modo continuo (tre giorni), non a due scatti
+SF = 'schedule_sanfrancisco.json'
+S = json.load(open(SF)); ys_ = S['years']
+ta = next(t for t, y in ys_ if y >= 1906.2935); tb = next(t for t, y in ys_ if y >= 1906.32)
+keys = [k for k in ys_ if k[0] < ta + 1.0] + [[ta + 2.0, 1906.2952], [tb - 0.6, 1906.3048], [tb, 1906.33]] + [k for k in ys_ if k[0] > tb + 0.01]
+S['years'] = keys
+json.dump(S, open(SF, 'w'), separators=(',', ':'))
+print('post_build: incendio negli anni dello schedule fra', round(ta, 1), 'e', round(tb, 1), 's')
+# ogni scheda deve inquadrare il suo soggetto: dove la regia generale lo lascia fuori campo, la camera (stesso angolo) si
+# allontana un poco (max 1,35x) e si sposta verso il soggetto, con passaggi morbidi (niente scatti fra una scheda e l'altra).
+ST = json.load(open('cities/sanfrancisco/story.json'))
+TG = {c['title']: c.get('target') for c in ST['montaggio']['cards']}
+HERO = {t for h in ST['regia']['orbit']['hero'] for t in h['titles']}
+cam = S.get('cam0') or S['cam']; S['cam0'] = cam
+ct = np.array([k[0] for k in cam]); pos = np.array([k[1] for k in cam], float); tgt = np.array([k[2] for k in cam], float)
+grid = np.arange(0.0, S['duration'] + 0.01, 0.25)
+P = np.column_stack([np.interp(grid, ct, pos[:, i]) for i in range(3)]); T = np.column_stack([np.interp(grid, ct, tgt[:, i]) for i in range(3)])
+keys_t, keys_v = [0.0], [(0.0, 0.0, 1.0)]
+for c in S['cards']:
+    spec = TG.get(c['title']) or ''
+    if not spec.startswith('area:') or c['title'] in HERO:   # schede su monumento/incendio: l'inquadratura della regia resta com'e'
+        keys_t += [c['t_in'], c['t_out']]; keys_v += [(0.0, 0.0, 1.0)] * 2; continue
+    a = json.loads(spec[5:]); q = L(a[0], a[1])
+    m = (grid >= c['t_in']) & (grid <= c['t_out'])
+    dist = float(np.linalg.norm(P[m] - T[m], axis=1).mean()); look = T[m].mean(axis=0)
+    dx, dy = q[0] - look[0], q[1] - look[1]; off = math.hypot(dx, dy); ok = 0.2 * dist
+    z = min(1.35, max(1.0, off / (0.42 * dist))) if off > ok else 1.0
+    k = max(0.0, off - ok * z) / off if off > 1 else 0.0
+    keys_t += [c['t_in'], c['t_out']]; keys_v += [(dx * k, dy * k, z)] * 2
+end = (S.get('end_plan') or {}).get('recap'); end = end[0] if end else S['duration']
+keys_t += [max(end, keys_t[-1] + 4.0), S['duration'] + 4.0]; keys_v += [(0.0, 0.0, 1.0)] * 2
+V = np.column_stack([np.interp(grid, keys_t, [v[i] for v in keys_v]) for i in range(3)])
+ker = np.exp(-0.5 * (np.arange(-24, 25) / 9.0) ** 2); ker /= ker.sum()
+V = np.column_stack([np.convolve(np.pad(V[:, i], 24, mode='edge'), ker, 'valid') for i in range(3)])
+# dove lo spostamento farebbe sparire la citta' (acqua, parchi vuoti) si torna verso la regia generale
+sys.path.insert(0, '.')
+from kit import view_gate as VG
+PTS = VG.points(D); Yk = np.array(S['years'], float); yr = np.interp(grid, Yk[:, 0], Yk[:, 1])
+for it in range(4):
+    w = np.ones(len(grid))
+    for i in range(0, len(grid), 2):
+        if np.abs(V[i, :2]).max() < 50: continue
+        nt = T[i] + (V[i, 0], V[i, 1], 0.0)
+        if VG.coverage(PTS, yr[i], nt + (P[i] - T[i]) * V[i, 2], nt, 35) < VG.THR * 1.5: w[max(0, i - 12):i + 13] = 0.55
+    if w.min() == 1.0: break
+    w = np.convolve(np.pad(w, 24, mode='edge'), ker, 'valid')
+    V[:, 0] *= w; V[:, 1] *= w; V[:, 2] = 1 + (V[:, 2] - 1) * w
+out = []
+for k_, (p_, t_) in enumerate(zip(pos, tgt)):
+    dx, dy, z = (float(np.interp(ct[k_], grid, V[:, i])) for i in range(3))
+    nt = t_ + (dx, dy, 0.0); np_ = nt + (p_ - t_) * z
+    out.append([cam[k_][0], [round(float(v), 1) for v in np_], [round(float(v), 1) for v in nt]] + cam[k_][3:])
+# le inquadrature dedicate (regia.orbit.hero) restano quelle: la scheda vicina non le trascina
+W_ = np.zeros(len(grid))
+for c in S['cards']:
+    if c['title'] in HERO: W_ = np.maximum(W_, np.clip(np.minimum((grid - (c['t_in'] - 1.0)) / 1.5, (c['t_out'] + 1.0 - grid) / 1.5), 0.0, 1.0))
+for k_, key in enumerate(out):
+    w_ = float(np.interp(ct[k_], grid, W_)); w_ = w_ * w_ * (3 - 2 * w_)
+    for j_, raw in ((1, pos[k_]), (2, tgt[k_])): key[j_] = [round(float(v * (1 - w_) + r_ * w_), 1) for v, r_ in zip(key[j_], raw)]
+S['cam'] = out
+json.dump(S, open(SF, 'w'), separators=(',', ':'))
+sp = np.linalg.norm(np.diff(V[:, :2], axis=0), axis=1) / 0.25
+print('post_build: camera sulle schede, spostamento massimo %.0f m, velocita\' massima %.0f m/s' % (np.abs(V[:, :2]).max(), sp.max()))

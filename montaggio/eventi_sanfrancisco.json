@@ -162,8 +162,8 @@
    "date": "1867",
    "title": "Goodbye, Mission Bay",
    "lines": [
-    "A causeway closes it off. Fill follows",
-    "for half a century."
+    "Refuse and fill start to swallow the shallow bay.",
+    "Railyards and factories follow."
    ],
    "sober": false
   },
@@ -218,7 +218,7 @@
    "title": "\"The coldest winter...\"",
    "lines": [
     "\"...was a summer in San Francisco.\" Everyone quotes",
-    "Mark Twain. He never said it."
+    "Mark Twain. The line is apocryphal."
    ],
    "sober": false
   },
@@ -294,8 +294,8 @@
    "date": "1904",
    "title": "Queen of the West Coast",
    "lines": [
-    "About 400,000 people, mostly in wooden buildings.",
-    "The fire chiefs are worried."
+    "About 400,000 people live here:",
+    "the biggest city on the West Coast."
    ],
    "sober": false
   },
@@ -317,7 +317,7 @@
    "title": "Then the fire",
    "lines": [
     "Broken mains, little water. It burns for three days",
-    "and takes more than 28,000 buildings."
+    "and takes about 25,000 buildings."
    ],
    "sober": false
   },
@@ -415,7 +415,8 @@
    "date": "1916",
    "title": "City Hall, round two",
    "lines": [
-    "The mayor moves in, nine years after the fire."
+    "The new dome is finished in time",
+    "for the World's Fair."
    ],
    "sober": false
   },
@@ -425,8 +426,8 @@
    "date": "1924",
    "title": "West to the ocean",
    "lines": [
-    "Houses roll across the old dunes",
-    "of the Sunset and Richmond."
+    "Rows of houses march across the old sand dunes",
+    "of the Sunset toward the ocean."
    ],
    "sober": false
   },
@@ -502,7 +503,7 @@
    "date": "1939",
    "title": "An island made for a fair",
    "lines": [
-    "Treasure Island, built from bay mud,",
+    "Treasure Island, built from dredged bay sand,",
     "hosts the 1939 world exposition."
    ],
    "sober": false
@@ -524,8 +525,8 @@
    "date": "1951",
    "title": "The fisherman's son",
    "lines": [
-    "Joe DiMaggio grew up in North Beach.",
-    "His father fished from the Wharf."
+    "Joe DiMaggio grew up in North Beach,",
+    "the son of a fisherman."
    ],
    "sober": false
   },
@@ -546,8 +547,8 @@
    "date": "1958",
    "title": "Giants go west",
    "lines": [
-    "Baseball arrives from New York,",
-    "with a young Willie Mays."
+    "Major league baseball reaches San Francisco:",
+    "the Giants move west from New York."
    ],
    "sober": false
   },
@@ -601,8 +602,8 @@
    "date": "1972",
    "title": "The Pyramid",
    "lines": [
-    "853 feet on the old shoreline. Many hated it.",
-    "Now it is on every postcard."
+    "853 feet on the old shoreline.",
+    "It faced opposition, and got built anyway."
    ],
    "sober": false
   },
@@ -645,8 +646,8 @@
    "date": "1990",
    "title": "New neighbors at Pier 39",
    "lines": [
-    "Sea lions haul out on the docks.",
-    "They never fully leave."
+    "Sea lions take over the boat docks.",
+    "More than 1,700 were there in 2009."
    ],
    "sober": false
   },
@@ -665,10 +666,10 @@
    "t_in": 555.14,
    "t_out": 560.14,
    "date": "2000",
-   "title": "A ballpark on a lagoon",
+   "title": "A ballpark by the water",
    "lines": [
-    "The Giants move to the Mission Bay waterfront,",
-    "where there was once water."
+    "The Giants open a ballpark in China Basin,",
+    "on a shore that was once bay."
    ],
    "sober": false
   },
@@ -678,8 +679,8 @@
    "date": "2003",
    "title": "A market under the clock",
    "lines": [
-    "Restored, the Ferry Building turns into",
-    "a food hall with a farmers market."
+    "Restored, the Ferry Building turns into a food hall,",
+    "with a farmers market outside."
    ],
    "sober": false
   },
@@ -689,8 +690,8 @@
    "date": "2006",
    "title": "5:12 a.m. at the fountain",
    "lines": [
-    "Every April 18, San Franciscans gather at Lotta's",
-    "Fountain to remember 1906."
+    "Every April 18, people gather before dawn",
+    "at Lotta's Fountain to remember 1906."
    ],
    "sober": false
   },
@@ -700,8 +701,8 @@
    "date": "2012",
    "title": "South of Market goes up",
    "lines": [
-    "Glass towers replace parking lots",
-    "and old warehouses."
+    "Glass towers rise around",
+    "a new transit center."
    ],
    "sober": false
   },
@@ -797,12 +798,12 @@
    "Wikipedia, Yerba Buena Cove",
    "Wikipedia, Mission San Francisco de Asis",
    "Wikipedia, Presidio of San Francisco",
-   "National Park Service, Niantic: Buried Gold Rush Ship",
+   "Wikipedia, Niantic (whaling vessel)",
    "Wikipedia, Boudin Bakery",
    "Wikipedia, San Francisco Fire of 1851",
    "Wikipedia, Ghirardelli Chocolate Company",
    "Wikipedia, Chinatown, San Francisco",
-   "The Emperor Norton Trust, life of Emperor Norton",
+   "Wikipedia, Emperor Norton",
    "Wikipedia, Alcatraz Island",
    "Wikipedia, Coit Tower",
    "Wikipedia, Golden Gate Park"

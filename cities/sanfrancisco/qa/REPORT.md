@@ -1,6 +1,6 @@
 # QA sanfrancisco
 
-Generato da `python -m kit.qa` il 2026-12-29 14:05. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-30 06:52. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -25,20 +25,20 @@ Generato da `python -m kit.qa` il 2026-12-29 14:05. Esito complessivo: **WARN**
 - **PASS** buildings.json
   - 177889 voci
 - **PASS** roads.json
-  - 16373 voci
+  - 16255 voci
 - **PASS** hist.json
-  - 76599 voci
+  - 77511 voci
 - **PASS** land.json
   - 63 voci
 - **PASS** landmarks.json
-  - 769 voci
+  - 947 voci
 - **PASS** dem.npz
 - **WARN** anni edifici (177889)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 5, prima di 1849 (compaiono all'inizio): 2, d<=y: 0, ring<3: 0
-- **WARN** hist (76599 predecessori)
-  - senza y/d 0, d<y 299, nati dopo 2026: 0
-- **WARN** anni strade (16373 nastri)
-  - senza anno 0, dopo 2026: 4; visibili all'inizio 174, nel 1800 8
+- **WARN** hist (77511 predecessori)
+  - senza y/d 0, d<y 275, nati dopo 2026: 0
+- **WARN** anni strade (16255 nastri)
+  - senza anno 0, dopo 2026: 4; visibili all'inizio 172, nel 1800 11
 
 ## c) Densita' storica
 
@@ -47,27 +47,27 @@ Generato da `python -m kit.qa` il 2026-12-29 14:05. Esito complessivo: **WARN**
 - **WARN** Mission Dolores settlement nel 1849
   - 149 edifici vivi (10/ha, copertura 13%) contro 276 (18/ha, copertura 42%) nel 2026: rapporto 0.54
 - **PASS** Yerba Buena village nel 1849
-  - 702 edifici vivi (20/ha, copertura 28%) contro 568 (16/ha, copertura 55%) nel 2026: rapporto 1.24
+  - 710 edifici vivi (21/ha, copertura 28%) contro 568 (16/ha, copertura 55%) nel 2026: rapporto 1.25
 
 ## d) Corridoi vuoti
 
 - **WARN** 1849: 1 aree vuote allungate
   - #1 172x38 m a (37.79602,-122.40737) — corridoi_1849.png
 - **WARN** 1849: 4 viali larghi gia' visibili (se aperti sventrando: gutting)
-  - #2 333x58 m a (37.76450,-122.42723); #3 310x19 m a (37.79780,-122.40755); #4 302x27 m a (37.79269,-122.40482); #5 263x31 m a (37.79629,-122.40525)
-- **WARN** 1900: 80 aree vuote allungate
-  - #1 150x34 m a (37.80552,-122.41705); #2 143x20 m a (37.80364,-122.42085); #3 134x19 m a (37.80105,-122.40134); #4 255x48 m a (37.79989,-122.43271); #5 167x36 m a (37.79722,-122.39637); #6 372x55 m a (37.79532,-122.39377) — corridoi_1900.png
-- **WARN** 1900: 44 viali larghi gia' visibili (se aperti sventrando: gutting)
-  - #81 4905x274 m a (37.77661,-122.41998); #82 2261x123 m a (37.77863,-122.43582); #83 2095x29 m a (37.79467,-122.39902); #84 1873x26 m a (37.75786,-122.41600); #85 1723x39 m a (37.75736,-122.40805)
-- **WARN** 1949: 62 aree vuote allungate
-  - #1 143x20 m a (37.80364,-122.42085); #2 177x32 m a (37.79924,-122.44771); #3 165x20 m a (37.79781,-122.45703); #4 722x47 m a (37.79523,-122.44712); #5 167x36 m a (37.79722,-122.39637); #6 285x30 m a (37.79537,-122.39414) — corridoi_1949.png
-- **WARN** 1950: 59 aree vuote allungate
-  - #1 143x20 m a (37.80364,-122.42085); #2 177x32 m a (37.79924,-122.44771); #3 165x20 m a (37.79781,-122.45703); #4 722x47 m a (37.79523,-122.44712); #5 167x36 m a (37.79722,-122.39637); #6 285x30 m a (37.79537,-122.39414) — corridoi_1950.png
+  - #2 333x58 m a (37.76450,-122.42723); #3 307x18 m a (37.79590,-122.40341); #4 302x27 m a (37.79269,-122.40482); #5 263x31 m a (37.79629,-122.40525)
+- **WARN** 1900: 70 aree vuote allungate
+  - #1 150x34 m a (37.80552,-122.41705); #2 260x26 m a (37.80145,-122.43792); #3 134x19 m a (37.80105,-122.40134); #4 200x38 m a (37.79872,-122.43582); #5 167x36 m a (37.79722,-122.39637); #6 372x55 m a (37.79532,-122.39377) — corridoi_1900.png
+- **WARN** 1900: 36 viali larghi gia' visibili (se aperti sventrando: gutting)
+  - #71 4994x363 m a (37.77646,-122.42114); #72 2116x32 m a (37.79467,-122.39902); #73 1914x27 m a (37.75786,-122.41582); #74 1228x83 m a (37.75258,-122.42169); #75 753x25 m a (37.75450,-122.41209)
+- **WARN** 1949: 64 aree vuote allungate
+  - #1 177x32 m a (37.79924,-122.44771); #2 165x20 m a (37.79781,-122.45703); #3 722x47 m a (37.79523,-122.44712); #4 167x36 m a (37.79722,-122.39637); #5 120x19 m a (37.79714,-122.41430); #6 285x30 m a (37.79537,-122.39414) — corridoi_1949.png
+- **WARN** 1950: 64 aree vuote allungate
+  - #1 177x32 m a (37.79924,-122.44771); #2 165x20 m a (37.79781,-122.45703); #3 722x47 m a (37.79523,-122.44712); #4 167x36 m a (37.79722,-122.39637); #5 120x19 m a (37.79714,-122.41430); #6 285x30 m a (37.79537,-122.39414) — corridoi_1950.png
 
 ## e) Costo e schedule
 
-- **PASS** costo dei cambi (9 s)
-  - oggetti citta' 3327, cambi in tutto il video 189073, max in un fotogramma 979 (~12 s), costo dei soli cambi ~0.63 h (budget 1.0 h)
+- **PASS** costo dei cambi (10 s)
+  - oggetti citta' 3378, cambi in tutto il video 192066, max in un fotogramma 969 (~12 s), costo dei soli cambi ~0.64 h (budget 1.0 h)
 - **WARN** nessuna sosta nello schedule
 
 ## Immagini
