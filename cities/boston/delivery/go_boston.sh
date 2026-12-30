@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Boston, comando unico sul pod A40 (Long + LIGHT). Il GO lo da' la chat. Rilanciare e' sicuro: riprende dai fotogrammi mancanti.
 {
-PIN=__PIN__
+PIN=f5ed11011e7605e2b537fa50ef7426f78da2c2e0
 cd /workspace || exit 1
 if ! pgrep -f "run.sh full" >/dev/null; then
   nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
