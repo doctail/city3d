@@ -1086,6 +1086,9 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     if R.get('preset') == 'story_first' or R.get('city_lock'):
         from kit import view_gate as VG
         if (R.get('orbit') or {}).get('recap_max_d'): sched['recap_max_d'] = float(R['orbit']['recap_max_d'])   # opt-in (Venezia): recap non piu' largo di cosi' (citta' grande in campo)
+        if R.get('lock_keep_disaster'):   # opt-in (Chicago): durante incendio/disastro il quartiere vuoto E' la notizia, la camera non scappa
+            caps_ = {x.get('caption') for x in R.get('soste', []) if sosta_is_disaster(x)}
+            sched['lock_skip'] = [[x[0] - 3.0, x[1] + 3.0] for x in sched.get('soste', []) if x[4] in caps_]
         P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
         if R.get('lm_recap'): sched['lm_recap'] = True   # opt-in: nel recap i monumenti rifanno gli anni con la citta' (build_render)

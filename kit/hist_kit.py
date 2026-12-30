@@ -207,6 +207,7 @@ def zones_pass(ctx, blds, rnd):
         try: p = _poly(b['r'])
         except Exception: continue
         if p.is_empty or p.area < 15: continue
+        if p.area > float(ctx.H.get('zone_max_area', 1e12)): continue   # opt-in (Chicago): i grandi fabbricati di oggi non diventano distese di casette
         c = p.centroid; z = ctx.zone_at(c.x, c.y)
         if not z: continue
         u = _births(ctx, z, c.x, c.y, rnd)
@@ -265,6 +266,7 @@ def gutting_pass(ctx, blds, tree, rnd):
         ang = math.degrees(math.atan2(e[1][1] - e[0][1], e[1][0] - e[0][0]))
         n = 0
         for q in _lots(void, ang, G.centroid, rnd) if not void.is_empty else []:
+            if 'fill' in g and rnd.random() > float(g['fill']): continue   # opt-in: corridoi autostradali meno fitti (non si sommano ai predecessori di zona)
             cc = q.centroid; z = ctx.zone_at(cc.x, cc.y)
             f1 = max(f0, ctx.ramp(z, cc.x, cc.y)) if z else f0      # mai prima della zona che le contiene
             born = f1 + rnd.uniform(0, 10) if f1 > ctx.start else (ctx.start + rnd.uniform(0.3, 2.5) if ctx.H.get('seed_after_start') else min(f1, ctx.start - rnd.uniform(1, 6)))
@@ -427,7 +429,7 @@ def _backup(D, name):
 def roads_pass(ctx, D):
     """Strade: nei gutting compaiono a 'until'; nelle zone i vicoli (larghezza < LANE_W) compaiono con la zona
     (max(rampa, prima casa vicina)) se l'anno attuale e' piu' tardo. I viali larghi non vengono anticipati."""
-    G = [(prep(_poly(ctx.P.ring(g['ring']))), _poly(ctx.P.ring(g['ring'])), float(g['until']), float(g.get('road_frac', 0.3))) for g in ctx.H.get('gutting', []) or []]   # road_frac (opt-in per gutting): quota di nastro dentro il ring oltre la quale aspetta 'until'
+    G = [(prep(_poly(ctx.P.ring(g['ring']))), _poly(ctx.P.ring(g['ring'])), float(g['until']), float(g.get('road_frac', 0.3))) for g in ctx.H.get('gutting', []) or [] if not g.get('keep_roads')]   # keep_roads (opt-in): le traverse restano visibili anche prima di 'until'   # road_frac (opt-in per gutting): quota di nastro dentro il ring oltre la quale aspetta 'until'
     if not (G or ctx.zones) or not (os.path.exists(os.path.join(D, 'roads.json')) or os.path.exists(os.path.join(D, 'roads_orig.json'))):
         return (0, 0)
     roads = _backup(D, 'roads'); n = m = 0
