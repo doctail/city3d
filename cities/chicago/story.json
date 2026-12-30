@@ -1,6 +1,7 @@
 {
  "version": 1,
  "city": {
+  "city_overrides": {"exposure_years": [[1833, -2.05], [1960, -2.05], [1995, -1.65], [2030, -1.65]]},
   "slug": "chicago",
   "name": "Chicago",
   "country": "United States",
@@ -162,10 +163,11 @@
    "urban_dark": "#66635a",
    "street": "#8f8d85",
    "street_earth": "#837d70",
+   "window": "#46596a",
    "glass": [
-    "#8c9aa3",
-    "#7f909b",
-    "#97a5ad"
+    "#a9b7c0",
+    "#9cadb8",
+    "#b4c1c8"
    ],
    "roof_old": [
     "#8a6a5a",
@@ -185,48 +187,7 @@
    "rail_fix": true
   },
   "style_preset": "central",
-  "population": [
-   [
-    1833,
-    350,
-    "historical estimate"
-   ],
-   [
-    1837,
-    4170,
-    "census"
-   ],
-   [
-    1850,
-    29963,
-    "census"
-   ],
-   [
-    1860,
-    112172,
-    "historical estimate"
-   ],
-   [
-    1870,
-    298977,
-    "census"
-   ],
-   [
-    1890,
-    1099850,
-    "census"
-   ],
-   [
-    1950,
-    3620962,
-    "census"
-   ],
-   [
-    2020,
-    2746388,
-    "census"
-   ]
-  ],
+  "population": [[1833, 350, "historical estimate"], [1837, 4170, "census"], [1840, 4470, "census"], [1850, 29963, "census"], [1860, 112172, "census"], [1870, 298977, "census"], [1880, 503185, "census"], [1890, 1099850, "census"], [1900, 1698575, "census"], [1910, 2185283, "census"], [1920, 2701705, "census"], [1930, 3376438, "census"], [1940, 3396808, "census"], [1950, 3620962, "census"], [1960, 3550404, "census"], [1970, 3366957, "census"], [1980, 3005072, "census"], [1990, 2783726, "census"], [2000, 2896016, "census"], [2010, 2695598, "census"], [2020, 2746388, "census"]],
   "pop_src": [
    "S1",
    "S2"
@@ -16571,7 +16532,7 @@
    "footprint": "auto",
    "params": {
     "h": 55,
-    "c": "limestone"
+    "c": "#aaa393"
    },
    "phases": [
     {
