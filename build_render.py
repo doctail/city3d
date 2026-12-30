@@ -967,7 +967,7 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                     _m = mat('bz_smoke', srgb(_c), 1.0); _m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = _al; bz_smokes.append(_m)
             soft_ = bool(fi_.get('soft_flames'))   # opt-in (Chicago): lingue basse e irregolari, fumo a velo invece di coni e palloni
             if soft_:
-                bz_ember = emat('bz_ember_s', (0.42, 0.05, 0.008), 1.3); bz_fl = emat('bz_flame_s', (0.52, 0.07, 0.006), 3.0); bz_core = emat('bz_core_s', (0.85, 0.30, 0.04), 4.5)
+                bz_ember = emat('bz_ember_s', (0.20, 0.028, 0.008), 0.9); bz_fl = emat('bz_flame_s', (0.40, 0.050, 0.006), 2.2); bz_core = emat('bz_core_s', (0.85, 0.30, 0.04), 4.5)
                 bz_smokes = []
                 for _c, _al in (('#57514b', 0.30), ('#77716a', 0.21), ('#9c978f', 0.13)):
                     _m = mat('bz_smoke_s', srgb(_c), 1.0); _m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = _al; bz_smokes.append(_m)
@@ -993,7 +993,7 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                 bmesh.ops.triangulate(bm_, faces=bm_.faces); o_ = obj(f'bz_char_{k_}', bm_, bz_char); VIS.append((o_, 'window', (t0_, y1_ + rb_)))
                 bm_ = bmesh.new()
                 for d_, q_ in bl_:
-                    if frnd.random() < 0.6:
+                    if frnd.random() < (0.12 if soft_ else 0.6):
                         qs_ = q_.buffer(-1.2)
                         if qs_.is_empty or qs_.geom_type != 'Polygon': continue
                         try: bm_.faces.new([bm_.verts.new((x, y, zat(x, y) + 0.95)) for x, y in list(qs_.exterior.coords)[:-1]])
@@ -1001,7 +1001,7 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                 bmesh.ops.triangulate(bm_, faces=bm_.faces); o_ = obj(f'bz_ember_{k_}', bm_, bz_ember); VIS.append((o_, 'window', (t0_, y1_ + 0.08)))
                 bmo_ = bmesh.new(); bmc_ = bmesh.new()
                 for d_, q_ in bl_:
-                    if frnd.random() > 0.55: continue
+                    if frnd.random() > (0.22 if soft_ else 0.55): continue
                     if soft_:
                         c_ = q_.centroid
                         for _i in range(frnd.randint(2, 4)):

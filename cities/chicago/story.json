@@ -16569,7 +16569,8 @@
    ],
    "footprint": "auto",
    "params": {
-    "h": 55
+    "h": 55,
+    "c": "limestone"
    },
    "phases": [
     {
@@ -16649,18 +16650,6 @@
     "fx": "build",
     "conf": "medium",
     "orbit_d": 1400
-   },
-   {
-    "y0": 1916.3,
-    "y1": 1916.32,
-    "dur": 11,
-    "caption": "Navy Pier (1916)",
-    "target": "area:[41.8917,-87.605,300]",
-    "shot": "close",
-    "drone_d": 1500,
-    "fx": "build",
-    "conf": "medium",
-    "orbit_d": 1500
    },
    {
     "y0": 1922.3,

@@ -2,97 +2,91 @@
  "didascalie": [],
  "soste": [
   {
-   "t_in": 38.24,
-   "t_out": 49.24,
+   "t_in": 39.11,
+   "t_out": 50.11,
    "title": "The First Railroad",
    "sub": "1848"
   },
   {
-   "t_in": 91.5,
-   "t_out": 102.5,
+   "t_in": 93.57,
+   "t_out": 104.57,
    "title": "Water Tower",
    "sub": "1869"
   },
   {
-   "t_in": 108.92,
-   "t_out": 120.92,
+   "t_in": 111.13,
+   "t_out": 123.13,
    "title": "The Great Fire",
    "sub": "1871"
   },
   {
-   "t_in": 163.94,
-   "t_out": 174.94,
+   "t_in": 166.93,
+   "t_out": 177.93,
    "title": "LaSalle Street",
    "sub": "1885"
   },
   {
-   "t_in": 211.91,
-   "t_out": 222.91,
+   "t_in": 215.58,
+   "t_out": 226.58,
    "title": "The Elevated Loop",
    "sub": "1897"
   },
   {
-   "t_in": 263.83,
-   "t_out": 274.83,
-   "title": "Navy Pier",
-   "sub": "1916"
-  },
-  {
-   "t_in": 288.3,
-   "t_out": 299.3,
+   "t_in": 282.4,
+   "t_out": 293.4,
    "title": "Wrigley Building and Tribune Tower",
    "sub": "1922-1925"
   },
   {
-   "t_in": 323.89,
-   "t_out": 334.89,
+   "t_in": 318.43,
+   "t_out": 329.43,
    "title": "Board of Trade",
    "sub": "1930"
   },
   {
-   "t_in": 389.59,
-   "t_out": 400.59,
+   "t_in": 385.57,
+   "t_out": 396.57,
    "title": "Prudential Building",
    "sub": "1955"
   },
   {
-   "t_in": 425.69,
-   "t_out": 436.69,
+   "t_in": 422.18,
+   "t_out": 433.18,
    "title": "Marina City",
    "sub": "1964"
   },
   {
-   "t_in": 454.59,
-   "t_out": 465.59,
+   "t_in": 451.36,
+   "t_out": 462.36,
    "title": "875 North Michigan",
    "sub": "1969"
   },
   {
-   "t_in": 483.48,
-   "t_out": 494.48,
+   "t_in": 480.54,
+   "t_out": 491.54,
    "title": "Willis Tower",
    "sub": "1974"
   },
   {
-   "t_in": 523.78,
-   "t_out": 534.78,
+   "t_in": 521.74,
+   "t_out": 532.74,
    "title": "Wacker Drive",
    "sub": "1990"
   },
   {
-   "t_in": 565.81,
-   "t_out": 576.81,
+   "t_in": 564.86,
+   "t_out": 575.86,
    "title": "Trump Tower",
    "sub": "2009"
   },
   {
-   "t_in": 598.2,
-   "t_out": 609.2,
+   "t_in": 597.87,
+   "t_out": 608.87,
    "title": "St. Regis Chicago",
    "sub": "2020"
   }
  ],
- "subscribe_t": 102.5,
+ "subscribe_t": 105.0,
  "cards": [
   {
    "t_in": 4.4,
@@ -106,8 +100,8 @@
    "sober": false
   },
   {
-   "t_in": 9.63,
-   "t_out": 14.63,
+   "t_in": 9.66,
+   "t_out": 14.66,
    "date": "1833",
    "title": "The First Neighbor",
    "lines": [
@@ -117,8 +111,8 @@
    "sober": false
   },
   {
-   "t_in": 16.73,
-   "t_out": 21.73,
+   "t_in": 16.95,
+   "t_out": 21.95,
    "date": "1837",
    "title": "Now a City",
    "lines": [
@@ -128,8 +122,8 @@
    "sober": false
   },
   {
-   "t_in": 24.05,
-   "t_out": 29.05,
+   "t_in": 24.51,
+   "t_out": 29.51,
    "date": "1841",
    "title": "Prairie All Around",
    "lines": [
@@ -138,8 +132,8 @@
    "sober": false
   },
   {
-   "t_in": 31.38,
-   "t_out": 36.38,
+   "t_in": 32.06,
+   "t_out": 37.06,
    "date": "1845",
    "title": "A Boomtown on the Water",
    "lines": [
@@ -148,8 +142,8 @@
    "sober": false
   },
   {
-   "t_in": 50.27,
-   "t_out": 55.27,
+   "t_in": 51.24,
+   "t_out": 56.24,
    "date": "1850",
    "title": "Thirty Thousand",
    "lines": [
@@ -158,8 +152,8 @@
    "sober": false
   },
   {
-   "t_in": 57.02,
-   "t_out": 62.02,
+   "t_in": 58.16,
+   "t_out": 63.16,
    "date": "1853",
    "title": "A City of Wood",
    "lines": [
@@ -168,8 +162,8 @@
    "sober": false
   },
   {
-   "t_in": 63.76,
-   "t_out": 68.76,
+   "t_in": 65.07,
+   "t_out": 70.07,
    "date": "1856",
    "title": "The City That Stood Up",
    "lines": [
@@ -179,8 +173,8 @@
    "sober": false
   },
   {
-   "t_in": 71.67,
-   "t_out": 76.67,
+   "t_in": 73.27,
+   "t_out": 78.27,
    "date": "1861",
    "title": "Breakfast Upstairs",
    "lines": [
@@ -190,8 +184,8 @@
    "sober": false
   },
   {
-   "t_in": 79.57,
-   "t_out": 84.57,
+   "t_in": 81.45,
+   "t_out": 86.45,
    "date": "1865",
    "title": "The Stockyards Open",
    "lines": [
@@ -201,8 +195,8 @@
    "sober": false
   },
   {
-   "t_in": 86.32,
-   "t_out": 91.32,
+   "t_in": 88.37,
+   "t_out": 93.37,
    "date": "1869",
    "title": "The Water Tower",
    "lines": [
@@ -211,8 +205,8 @@
    "sober": false
   },
   {
-   "t_in": 103.92,
-   "t_out": 108.92,
+   "t_in": 106.12,
+   "t_out": 111.12,
    "date": "1871",
    "title": "The Great Fire",
    "lines": [
@@ -222,8 +216,8 @@
    "sober": false
   },
   {
-   "t_in": 120.96,
-   "t_out": 125.96,
+   "t_in": 123.17,
+   "t_out": 128.17,
    "date": "1871",
    "title": "What Was Lost",
    "lines": [
@@ -233,8 +227,8 @@
    "sober": false
   },
   {
-   "t_in": 127.83,
-   "t_out": 132.83,
+   "t_in": 130.23,
+   "t_out": 135.23,
    "date": "1875",
    "title": "The Cow Did Not Do It",
    "lines": [
@@ -243,8 +237,8 @@
    "sober": false
   },
   {
-   "t_in": 132.95,
-   "t_out": 137.95,
+   "t_in": 135.35,
+   "t_out": 140.35,
    "date": "1875",
    "title": "Still Standing",
    "lines": [
@@ -254,8 +248,8 @@
    "sober": false
   },
   {
-   "t_in": 138.07,
-   "t_out": 143.07,
+   "t_in": 140.48,
+   "t_out": 145.48,
    "date": "1875",
    "title": "A Park Made of Rubble",
    "lines": [
@@ -265,8 +259,8 @@
    "sober": false
   },
   {
-   "t_in": 143.42,
-   "t_out": 148.42,
+   "t_in": 145.86,
+   "t_out": 150.86,
    "date": "1876",
    "title": "Why \"Windy City\"?",
    "lines": [
@@ -276,8 +270,8 @@
    "sober": false
   },
   {
-   "t_in": 149.58,
-   "t_out": 154.58,
+   "t_in": 152.14,
+   "t_out": 157.14,
    "date": "1878",
    "title": "Brick After the Fire",
    "lines": [
@@ -286,8 +280,8 @@
    "sober": false
   },
   {
-   "t_in": 158.65,
-   "t_out": 163.65,
+   "t_in": 161.61,
+   "t_out": 166.61,
    "date": "1885",
    "title": "The First Skyscraper?",
    "lines": [
@@ -297,8 +291,8 @@
    "sober": false
   },
   {
-   "t_in": 176.38,
-   "t_out": 181.38,
+   "t_in": 179.51,
+   "t_out": 184.51,
    "date": "1888",
    "title": "The Rookery",
    "lines": [
@@ -307,8 +301,8 @@
    "sober": false
   },
   {
-   "t_in": 182.54,
-   "t_out": 187.54,
+   "t_in": 185.79,
+   "t_out": 190.79,
    "date": "1890",
    "title": "A Million People",
    "lines": [
@@ -317,8 +311,8 @@
    "sober": false
   },
   {
-   "t_in": 189.46,
-   "t_out": 194.46,
+   "t_in": 192.9,
+   "t_out": 197.9,
    "date": "1893",
    "title": "The World Comes to Chicago",
    "lines": [
@@ -327,8 +321,8 @@
    "sober": false
   },
   {
-   "t_in": 194.58,
-   "t_out": 199.58,
+   "t_in": 198.03,
+   "t_out": 203.03,
    "date": "1893",
    "title": "Snack of the Fair",
    "lines": [
@@ -338,8 +332,8 @@
    "sober": false
   },
   {
-   "t_in": 199.7,
-   "t_out": 204.7,
+   "t_in": 203.15,
+   "t_out": 208.15,
    "date": "1893",
    "title": "The Chicago Dog",
    "lines": [
@@ -348,8 +342,8 @@
    "sober": false
   },
   {
-   "t_in": 206.62,
-   "t_out": 211.62,
+   "t_in": 210.26,
+   "t_out": 215.26,
    "date": "1897",
    "title": "The Loop",
    "lines": [
@@ -359,8 +353,8 @@
    "sober": false
   },
   {
-   "t_in": 224.35,
-   "t_out": 229.35,
+   "t_in": 228.16,
+   "t_out": 233.16,
    "date": "1900",
    "title": "The River Runs Backward",
    "lines": [
@@ -370,8 +364,8 @@
    "sober": false
   },
   {
-   "t_in": 229.41,
-   "t_out": 234.41,
+   "t_in": 233.23,
+   "t_out": 238.23,
    "date": "1900",
    "title": "A Dawn Raid",
    "lines": [
@@ -381,8 +375,8 @@
    "sober": false
   },
   {
-   "t_in": 234.93,
-   "t_out": 239.93,
+   "t_in": 238.8,
+   "t_out": 243.8,
    "date": "1901",
    "title": "A Park Gets a Name",
    "lines": [
@@ -391,8 +385,8 @@
    "sober": false
   },
   {
-   "t_in": 242.26,
-   "t_out": 247.26,
+   "t_in": 246.36,
+   "t_out": 251.36,
    "date": "1905",
    "title": "1 North Dearborn",
    "lines": [
@@ -401,8 +395,8 @@
    "sober": false
   },
   {
-   "t_in": 251.33,
-   "t_out": 256.33,
+   "t_in": 255.82,
+   "t_out": 260.82,
    "date": "1912",
    "title": "Michigan Avenue Wall",
    "lines": [
@@ -411,8 +405,8 @@
    "sober": false
   },
   {
-   "t_in": 258.65,
-   "t_out": 263.65,
+   "t_in": 263.38,
+   "t_out": 268.38,
    "date": "1916",
    "title": "The Great Migration",
    "lines": [
@@ -422,8 +416,8 @@
    "sober": false
   },
   {
-   "t_in": 276.7,
-   "t_out": 281.7,
+   "t_in": 270.65,
+   "t_out": 275.65,
    "date": "1919",
    "title": "Red Summer",
    "lines": [
@@ -433,8 +427,8 @@
    "sober": false
   },
   {
-   "t_in": 283.13,
-   "t_out": 288.13,
+   "t_in": 277.21,
+   "t_out": 282.21,
    "date": "1922",
    "title": "The Wrigley Building",
    "lines": [
@@ -443,8 +437,8 @@
    "sober": false
   },
   {
-   "t_in": 300.86,
-   "t_out": 305.86,
+   "t_in": 295.11,
+   "t_out": 300.11,
    "date": "1925",
    "title": "Tribune Tower",
    "lines": [
@@ -453,8 +447,8 @@
    "sober": false
   },
   {
-   "t_in": 307.02,
-   "t_out": 312.02,
+   "t_in": 301.39,
+   "t_out": 306.39,
    "date": "1927",
    "title": "Capone's City",
    "lines": [
@@ -463,8 +457,8 @@
    "sober": false
   },
   {
-   "t_in": 313.19,
-   "t_out": 318.19,
+   "t_in": 307.67,
+   "t_out": 312.67,
    "date": "1929",
    "title": "Palmolive Building",
    "lines": [
@@ -473,8 +467,8 @@
    "sober": false
   },
   {
-   "t_in": 318.77,
-   "t_out": 323.77,
+   "t_in": 313.31,
+   "t_out": 318.31,
    "date": "1930",
    "title": "Three Million and Rising",
    "lines": [
@@ -483,8 +477,8 @@
    "sober": false
   },
   {
-   "t_in": 335.05,
-   "t_out": 340.05,
+   "t_in": 329.61,
+   "t_out": 334.61,
    "date": "1930",
    "title": "Board of Trade",
    "lines": [
@@ -493,8 +487,8 @@
    "sober": false
   },
   {
-   "t_in": 341.85,
-   "t_out": 346.85,
+   "t_in": 336.59,
+   "t_out": 341.59,
    "date": "1933",
    "title": "A Century of Progress",
    "lines": [
@@ -503,8 +497,8 @@
    "sober": false
   },
   {
-   "t_in": 347.08,
-   "t_out": 352.08,
+   "t_in": 341.85,
+   "t_out": 346.85,
    "date": "1934",
    "title": "135 South LaSalle",
    "lines": [
@@ -513,8 +507,8 @@
    "sober": false
   },
   {
-   "t_in": 354.41,
-   "t_out": 359.41,
+   "t_in": 349.4,
+   "t_out": 354.4,
    "date": "1938",
    "title": "Bronzeville",
    "lines": [
@@ -523,8 +517,8 @@
    "sober": false
   },
   {
-   "t_in": 362.32,
-   "t_out": 367.32,
+   "t_in": 357.59,
+   "t_out": 362.59,
    "date": "1943",
    "title": "Deep Dish",
    "lines": [
@@ -533,8 +527,8 @@
    "sober": false
   },
   {
-   "t_in": 368.48,
-   "t_out": 373.48,
+   "t_in": 363.87,
+   "t_out": 368.87,
    "date": "1945",
    "title": "The Curse of the Goat",
    "lines": [
@@ -544,8 +538,8 @@
    "sober": false
   },
   {
-   "t_in": 376.39,
-   "t_out": 381.39,
+   "t_in": 372.06,
+   "t_out": 377.06,
    "date": "1950",
    "title": "The Peak",
    "lines": [
@@ -554,8 +548,8 @@
    "sober": false
   },
   {
-   "t_in": 384.3,
-   "t_out": 389.3,
+   "t_in": 380.26,
+   "t_out": 385.26,
    "date": "1955",
    "title": "Prudential Building",
    "lines": [
@@ -564,8 +558,8 @@
    "sober": false
   },
   {
-   "t_in": 403.19,
-   "t_out": 408.19,
+   "t_in": 399.43,
+   "t_out": 404.43,
    "date": "1960",
    "title": "Roads Through the City",
    "lines": [
@@ -574,8 +568,8 @@
    "sober": false
   },
   {
-   "t_in": 409.3,
-   "t_out": 414.3,
+   "t_in": 405.65,
+   "t_out": 410.65,
    "date": "1961",
    "title": "Neighborhoods Split",
    "lines": [
@@ -584,8 +578,8 @@
    "sober": false
   },
   {
-   "t_in": 414.47,
-   "t_out": 419.47,
+   "t_in": 410.84,
+   "t_out": 415.84,
    "date": "1962",
    "title": "A Green River",
    "lines": [
@@ -595,8 +589,8 @@
    "sober": false
   },
   {
-   "t_in": 420.52,
-   "t_out": 425.52,
+   "t_in": 416.99,
+   "t_out": 421.99,
    "date": "1964",
    "title": "Marina City",
    "lines": [
@@ -605,8 +599,8 @@
    "sober": false
   },
   {
-   "t_in": 437.09,
-   "t_out": 442.09,
+   "t_in": 433.61,
+   "t_out": 438.61,
    "date": "1965",
    "title": "Daley Center",
    "lines": [
@@ -615,8 +609,8 @@
    "sober": false
   },
   {
-   "t_in": 443.83,
-   "t_out": 448.83,
+   "t_in": 440.53,
+   "t_out": 445.53,
    "date": "1968",
    "title": "Lake Point Tower",
    "lines": [
@@ -625,8 +619,8 @@
    "sober": false
   },
   {
-   "t_in": 449.41,
-   "t_out": 454.41,
+   "t_in": 446.17,
+   "t_out": 451.17,
    "date": "1969",
    "title": "875 North Michigan",
    "lines": [
@@ -635,8 +629,8 @@
    "sober": false
   },
   {
-   "t_in": 466.91,
-   "t_out": 471.91,
+   "t_in": 463.82,
+   "t_out": 468.82,
    "date": "1971",
    "title": "The Yards Fall Silent",
    "lines": [
@@ -645,8 +639,8 @@
    "sober": false
   },
   {
-   "t_in": 472.73,
-   "t_out": 477.73,
+   "t_in": 469.71,
+   "t_out": 474.71,
    "date": "1973",
    "title": "Aon Center",
    "lines": [
@@ -655,8 +649,8 @@
    "sober": false
   },
   {
-   "t_in": 478.31,
-   "t_out": 483.31,
+   "t_in": 475.35,
+   "t_out": 480.35,
    "date": "1974",
    "title": "The Tallest in the World",
    "lines": [
@@ -665,8 +659,8 @@
    "sober": false
   },
   {
-   "t_in": 497.79,
-   "t_out": 502.79,
+   "t_in": 495.17,
+   "t_out": 500.17,
    "date": "1980",
    "title": "A Fighter Pilot's Airport",
    "lines": [
@@ -675,8 +669,8 @@
    "sober": false
   },
   {
-   "t_in": 504.53,
-   "t_out": 509.53,
+   "t_in": 502.08,
+   "t_out": 507.08,
    "date": "1983",
    "title": "One Magnificent Mile",
    "lines": [
@@ -685,8 +679,8 @@
    "sober": false
   },
   {
-   "t_in": 513.02,
-   "t_out": 518.02,
+   "t_in": 510.91,
+   "t_out": 515.91,
    "date": "1989",
    "title": "The Franklin",
    "lines": [
@@ -695,8 +689,8 @@
    "sober": false
   },
   {
-   "t_in": 518.6,
-   "t_out": 523.6,
+   "t_in": 516.55,
+   "t_out": 521.55,
    "date": "1990",
    "title": "Glass Along Wacker",
    "lines": [
@@ -705,8 +699,8 @@
    "sober": false
   },
   {
-   "t_in": 538.66,
-   "t_out": 543.66,
+   "t_in": 537.01,
+   "t_out": 542.01,
    "date": "1997",
    "title": "Mrs. O'Leary, Cleared",
    "lines": [
@@ -715,8 +709,8 @@
    "sober": false
   },
   {
-   "t_in": 545.4,
-   "t_out": 550.4,
+   "t_in": 543.92,
+   "t_out": 548.92,
    "date": "2000",
    "title": "Park Tower",
    "lines": [
@@ -725,8 +719,8 @@
    "sober": false
   },
   {
-   "t_in": 553.31,
-   "t_out": 558.31,
+   "t_in": 552.12,
+   "t_out": 557.12,
    "date": "2005",
    "title": "Wacker Drive Twins",
    "lines": [
@@ -735,8 +729,8 @@
    "sober": false
   },
   {
-   "t_in": 560.64,
-   "t_out": 565.64,
+   "t_in": 559.67,
+   "t_out": 564.67,
    "date": "2009",
    "title": "Trump Tower and Aqua",
    "lines": [
@@ -745,8 +739,8 @@
    "sober": false
   },
   {
-   "t_in": 579.53,
-   "t_out": 584.53,
+   "t_in": 578.85,
+   "t_out": 583.85,
    "date": "2014",
    "title": "OneEleven",
    "lines": [
@@ -755,8 +749,8 @@
    "sober": false
   },
   {
-   "t_in": 586.86,
-   "t_out": 591.86,
+   "t_in": 586.4,
+   "t_out": 591.4,
    "date": "2018",
    "title": "NEMA and One Bennett Park",
    "lines": [
@@ -765,8 +759,8 @@
    "sober": false
   },
   {
-   "t_in": 593.02,
-   "t_out": 598.02,
+   "t_in": 592.68,
+   "t_out": 597.68,
    "date": "2020",
    "title": "St. Regis",
    "lines": [
@@ -775,8 +769,8 @@
    "sober": false
   },
   {
-   "t_in": 610.17,
-   "t_out": 615.17,
+   "t_in": 609.95,
+   "t_out": 614.95,
    "date": "2022",
    "title": "One Chicago",
    "lines": [
@@ -785,8 +779,8 @@
    "sober": false
   },
   {
-   "t_in": 615.76,
-   "t_out": 620.76,
+   "t_in": 615.58,
+   "t_out": 620.58,
    "date": "2023",
    "title": "Still Building",
    "lines": [
@@ -795,8 +789,8 @@
    "sober": false
   },
   {
-   "t_in": 621.34,
-   "t_out": 626.34,
+   "t_in": 621.22,
+   "t_out": 626.22,
    "date": "2024",
    "title": "1000M",
    "lines": [
@@ -813,44 +807,44 @@
    "title": "Mud and Prairie"
   },
   {
-   "t_in": 62.02,
-   "t_out": 63.76,
+   "t_in": 63.16,
+   "t_out": 65.07,
    "num": "II",
    "title": "Raising the City"
   },
   {
-   "t_in": 101.12,
-   "t_out": 103.92,
+   "t_in": 103.32,
+   "t_out": 106.12,
    "num": "III",
    "title": "The City Burns"
   },
   {
-   "t_in": 136.87,
-   "t_out": 138.07,
+   "t_in": 139.28,
+   "t_out": 140.48,
    "num": "IV",
    "title": "Rising Again"
   },
   {
-   "t_in": 187.54,
-   "t_out": 189.46,
+   "t_in": 190.79,
+   "t_out": 192.9,
    "num": "V",
    "title": "The White City"
   },
   {
-   "t_in": 273.9,
-   "t_out": 276.7,
+   "t_in": 268.38,
+   "t_out": 270.65,
    "num": "VI",
    "title": "Jazz Age, Hard Age"
   },
   {
-   "t_in": 373.59,
-   "t_out": 376.39,
+   "t_in": 369.26,
+   "t_out": 372.06,
    "num": "VII",
    "title": "Steel and Glass"
   },
   {
-   "t_in": 517.4,
-   "t_out": 518.6,
+   "t_in": 515.35,
+   "t_out": 516.55,
    "num": "VIII",
    "title": "The New Skyline"
   }
