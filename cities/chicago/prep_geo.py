@@ -63,12 +63,18 @@ save('parks', [r for q in polys(PK) if q.area > 1500 for r in ([ring(q.exterior.
 WID = {'motorway': 22, 'trunk': 18, 'primary': 16, 'secondary': 13, 'tertiary': 11, 'residential': 8, 'unclassified': 8, 'motorway_link': 9, 'trunk_link': 9, 'primary_link': 9}
 wet = box(-12000, -12000, 12000, 12000).difference(land); WP = prep(wet)
 quads = collections.defaultdict(list); br = []; st = collections.Counter()
+# la maglia stradale fino al 1871 era gia' tracciata: non aspetta le case di oggi (senza, il fronte lago sud e' una massa di tetti)
+PLAT = [(prep(Polygon([((lo - LON0) * KX, (la - LAT0) * KY) for la, lo in z])), y) for z, y in (
+    ([[41.9110, -87.6670], [41.9110, -87.6270], [41.8850, -87.6210], [41.8530, -87.6200], [41.8530, -87.6670]], 1850),
+    ([[41.9250, -87.6870], [41.9250, -87.6330], [41.8920, -87.6120], [41.8230, -87.6030], [41.8230, -87.6870]], 1862))]
 for e in osm('o_roads.json'):
     t = e.get('tags', {}); rail = 'railway' in t; w = 6 if rail else WID.get(t.get('highway'), 8)
     for g in geoms(e):
         ys = [v for v in (urban_year(*g.interpolate(f, normalized=True).coords[0]) for f in (0.2, 0.5, 0.8)) if v is not None]
         if not ys: st['senza_anno_saltate'] += 1; continue
         y = 1960 if t.get('highway', '').startswith('motorway') else min(2026, int(np.median(ys)) + 2) // 2 * 2   # autostrade urbane: 1955-62
+        if not rail and not t.get('highway', '').startswith('motorway'):
+            y = min(y, next((py for pz, py in PLAT if pz.contains(g.interpolate(0.5, normalized=True))), y))
         if t.get('bridge') not in (None, 'no') and WP.intersects(g): br.append((g.buffer(w / 2 + 1, cap_style=2), y)); st['ponti'] += 1; continue
         for p, q in zip(g.coords, g.coords[1:]):
             s = LineString([p, q])
