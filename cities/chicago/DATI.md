@@ -117,3 +117,7 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - Popolazione: tutti i censimenti 1840-2020 (prima il contatore interpolava 1890-1950 e nel 1930 segnava 2,4 M invece di 3,4 M).
 - Scritta del riepilogo abbassata (copriva il contatore). Water Tower in pietra smorzata (era giallo acceso).
 - Anteprima con overlay vista ogni 2,5 s (205 fotogrammi, 18 fogli). Non e' il gate ufficiale `kit/qa_light.py` su mp4.
+
+## Citta' moderna schiarita (30/12/2026, richiesta del proprietario)
+- `city.city_overrides.exposure_years`: -2.05 fino al 1960, -1.65 dal 1995; vetri e finestre piu' chiari (story.json).
+- Edifici col centro sull'acqua: 0 su 141.554 (tolto un capanno del 1913). Misura sul centro dell'impronta, contro `land.json`.

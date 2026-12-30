@@ -1,6 +1,7 @@
 {
  "version": 1,
  "city": {
+  "city_overrides": {"exposure_years": [[1833, -2.05], [1960, -2.05], [1995, -1.65], [2030, -1.65]]},
   "slug": "chicago",
   "name": "Chicago",
   "country": "United States",
@@ -162,10 +163,11 @@
    "urban_dark": "#66635a",
    "street": "#8f8d85",
    "street_earth": "#837d70",
+   "window": "#46596a",
    "glass": [
-    "#8c9aa3",
-    "#7f909b",
-    "#97a5ad"
+    "#a9b7c0",
+    "#9cadb8",
+    "#b4c1c8"
    ],
    "roof_old": [
     "#8a6a5a",
