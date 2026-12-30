@@ -2,7 +2,7 @@
 
 Non lanciare finche' il proprietario non approva i fotogrammi 1080p e la chat non scrive GO.
 Commit di render FISSO: `7e8a4c8` (branch claude/eager-wozniak-uz3fpg). 540 s, 12.960 fotogrammi, tutti sul pod.
-Costo [stima da Valencia, non misurato su Tolosa]: 15.840 x 2,2-2,5 s su A40 = 9,7-11 h, circa 5-7 EUR. Sopra 3,5 s/fotogramma a regime: scrivere in chat.
+Costo [stima da Valencia, non misurato su Tolosa]: 12.960 x 2,2-2,5 s su A40 = 8-9 h, piu i 2 Short (circa 1 h), circa 5-6 EUR. Sopra 3,5 s/fotogramma a regime: scrivere in chat.
 
 ## 1. Lancio (A40)
 ```
@@ -15,4 +15,4 @@ bash /workspace/city3d/cities/toulouse/delivery/avanza_long.sh
 ## 3. Errori
 Non rilanciare, non spegnere: mandare in chat `grep -a -E "STOP|INCOMPLET|ERRORE|rror|Killed" /workspace/city3d/full.log | tail -8 | cut -c1-200`.
 ## 4. Fine
-Scaricare out/toulouse_full.mp4, out/years.json, full.log, poi Terminate.
+Dopo il Long partono da soli i 2 Short. Aspettare `PRONTO out/shorts_toulouse.tar`, poi scaricare out/toulouse_full.mp4, out/shorts_toulouse.tar, out/years.json, full.log, short.log e Terminate.

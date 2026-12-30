@@ -16,5 +16,6 @@ for f in buildings land parks roads dem landmarks; do ls data_toulouse_src/$f.*.
 { [ -e out/full ] || pgrep -f "run.sh full" >/dev/null; } && { echo "STOP: out/full esiste o un render e' attivo: e' un RILANCIO. NON rilanciare: scrivere in chat la riga di errore."; exit 5; }
 rm -rf data_toulouse   # si rigenera da data_toulouse_src (mai dati vecchi di un altro giro)
 nohup env CITY=toulouse PAR=1 NOCOVER=1 BPYV=5.3.1 SAMPLES=8 SCHED_OVR=cities/toulouse/orbit/long/schedule_long.json bash run.sh full > /workspace/city3d/full.log 2>&1 < /dev/null &
+nohup bash cities/toulouse/delivery/short_pod.sh > /workspace/city3d/short.log 2>&1 < /dev/null &
 sleep 60
 if pgrep -f "run.sh full" >/dev/null; then echo "lanciato (commit $PIN)"; else echo "ERRORE: il render si e' fermato"; grep -a . /workspace/city3d/full.log | tail -15 | cut -c1-200; exit 6; fi
