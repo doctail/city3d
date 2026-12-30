@@ -423,7 +423,7 @@ if LM:   # monumenti modellati: gli edifici (veri e storici) dentro le loro impr
     from shapely.prepared import prep as _prep
     _clr = _prep(unary_union([Polygon(r_).buffer(0) for r_ in LM['clear'] if not isinstance(r_, dict)]))
     # opt-in (Firenze, 29/12): voci di clear con 'hr' = impronte del render gia' fatto. La sequenza casuale dei colori resta quella
-    # di allora (un montaggio a pezzi non sfarfalla): edifici '_ghost' consumano solo i colori, quelli '_extra' ne usano di propri.
+    # di allora (un montaggio a pezzi non sfarfalla): gli edifici '_ghost' consumano solo i colori; quelli gia' tolti allora restano tolti.
     _ref = None
     if any(isinstance(c_, dict) and 'hr' in c_ for c_ in LM['clear']):
         _ctr = [Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r'])) for b_ in blds]
@@ -441,18 +441,22 @@ if LM:   # monumenti modellati: gli edifici (veri e storici) dentro le loro impr
     for c_ in [c_ for c_ in LM['clear'] if isinstance(c_, dict)]:
         _cp = _prep(Polygon(c_['r']).buffer(0))
         for b_ in blds:
-            if b_['y'] < c_.get('until', 99999) and _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))): b_['d'] = min(b_.get('d', 99999), c_['y'])
+            if b_['y'] < c_.get('until', 99999) and _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))):
+                if 'until' in c_ and c_['y'] < b_.get('d', 99999): b_['_fine'] = True   # demolito proprio a y, non col blocco di dbin anni (vuoto prima del monumento)
+                b_['d'] = min(b_.get('d', 99999), c_['y'])
+        if 'until' in c_:
+            for b_ in blds:
+                if b_.get('kit') == 'clear' and c_['y'] - 1.0 <= b_.get('d', 99999) <= c_['y']: b_['_fine'] = True
         blds = [b_ for b_ in blds if b_.get('d', 99999) > b_['y']]
     log('monumenti:', len(LM['parts']), 'parti; tolti', _n0 - len(blds), 'edifici nelle impronte')
     if _ref:
-        _kept = {id(b_) for b_ in blds}; blds = []; _ng = _ne = 0
+        _kept = {id(b_) for b_ in blds}; blds = []; _ng = 0
         for b_, ok_, od_ in _ref:
-            if not ok_ and id(b_) not in _kept: continue
-            if ok_: b_['_od'] = od_
-            else: b_['_extra'] = True; _ne += 1
+            if not ok_: continue   # gia' tolto nel render di riferimento: resta tolto, non consuma colori
+            b_['_od'] = od_
             if id(b_) not in _kept: b_['_ghost'] = True; _ng += 1
             blds.append(b_)
-        log('colori di riferimento: fantasmi', _ng, 'nuovi', _ne)
+        log('colori di riferimento: fantasmi', _ng)
 if '--crop' in a:   # prove locali con poca memoria: solo gli edifici dentro un rettangolo (metri)
     cx0, cy0, cx1, cy1 = map(float, opt('--crop', 4)); blds = [b_ for b_ in blds if cx0 < b_['r'][0][0] < cx1 and cy0 < b_['r'][0][1] < cy1]
     hist = [h_ for h_ in hist if cx0 < h_['r'][0][0] < cx1 and cy0 < h_['r'][0][1] < cy1]; log('ritaglio', len(blds))
@@ -587,7 +591,7 @@ def ckey(b_, orig=False):
     if orig and b_.get('yb_water'):
         y_ = b_['y_orig']
         if 'd_orig' in b_: dd_ = b_['d_orig'] if b_['d_orig'] is not None else 99999
-    w_ = FINE_D if b_.get('dfine') else DBIN   # dfine (kit, fuochi 'destroy'): demolizione in blocchi stretti, il blocco scala da d0 (con dbin 50 spariva dal 1900)
+    w_ = FINE_D if b_.get('dfine') or (b_.get('_fine') and not orig) else DBIN   # dfine (kit, fuochi 'destroy'): demolizione in blocchi stretti, il blocco scala da d0 (con dbin 50 spariva dal 1900)
     return (int(y_) if y1_ else int(y_ // BIN), (dd_ // w_) * w_ if dd_ < 9000 else 99999, int(round(b_.get('_band', 0.0))), int(y1_), w_)
 blds.sort(key=lambda b_: ckey(b_, True))
 cur = None; nv = 0; MODC = {}   # MODC: edifici spostati da water_fix, in blocchi propri col loro anno vero; gli altri blocchi restano come prima
@@ -603,13 +607,8 @@ _trash = bmesh.new(); _tcol = _trash.loops.layers.color.new('col')
 for b in blds:
     if b.get('_ghost'):   # tolto oggi, c'era nel render di riferimento: consuma i colori e basta
         _np0 = len(polys); add_bld(_trash, _tcol, [], [], b); del polys[_np0:]; del polys_y[_np0:]; continue
-    if b.get('_extra'):   # c'e' solo oggi: colori propri, la sequenza comune non si sposta
-        _main = rnd; rnd = random.Random(int(round(b['r'][0][0] * 10)) * 83492791 ^ int(round(b['r'][0][1] * 10)))
-        k_ = ckey(b)
-        if k_ not in MODC: _bm = bmesh.new(); MODC[k_] = (k_, _bm, _bm.loops.layers.color.new('col'), [], [])
-        add_bld(MODC[k_][1], MODC[k_][2], MODC[k_][3], MODC[k_][4], b); rnd = _main; continue
     k_ = ckey(b)
-    if b.get('yb_water') or ('_od' in b and b['_od'] != b.get('d', 99999)):
+    if b.get('yb_water') or b.get('_fine') or ('_od' in b and b['_od'] != b.get('d', 99999)):
         if k_ not in MODC: _bm = bmesh.new(); MODC[k_] = (k_, _bm, _bm.loops.layers.color.new('col'), [], [])
         add_bld(MODC[k_][1], MODC[k_][2], MODC[k_][3], MODC[k_][4], b); continue
     if cur is None or cur[0] != k_:

@@ -5190,6 +5190,7 @@
   }
  ],
  "regia": {
+  "lm_recap": true,
   "preset": "story_first",
   "music": "waking_monument",
   "duration": 660,

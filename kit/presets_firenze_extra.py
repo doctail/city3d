@@ -105,7 +105,7 @@ def ghetto(ctx):
                 continue
             row(u0, u0 + du, v0, v0 + dv / 2 - 0.2, 'u', 23.0, 33.0); row(u0, u0 + du, v0 + dv / 2 + 0.2, v0 + dv, 'u', 23.0, 33.0)
     B.clear_geoms = [F.rect(-l / 2 - 2, l / 2 + 2, -w / 2 - 2, w / 2 + 2)]
-    B.clear_until = 1886.0                             # la piazza moderna nata dopo la demolizione resta
+    B.clear_until = 1569.5                             # si toglie solo il tessuto di prima; la citta' dopo resta come nel render
     return B
 
 
