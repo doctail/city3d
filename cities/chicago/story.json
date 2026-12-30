@@ -180,7 +180,8 @@
     "#6d6a68",
     "#83807c",
     "#8f7564"
-   ]
+   ],
+   "bridge_fix": true
   },
   "style_preset": "central",
   "population": [
@@ -16529,7 +16530,7 @@
     "y": 1871.767,
     "y1": 1871.78,
     "destroy": true,
-    "rebuild_years": 1.5,
+    "rebuild_years": 0.5,
     "origin": [
      41.8694,
      -87.6425
@@ -16541,11 +16542,22 @@
      "S5"
     ],
     "conf": "medium",
-    "note": "Perimetro approssimato a mano, da controllare sulla mappa della Library of Congress"
+    "note": "Perimetro approssimato a mano, da controllare sulla mappa della Library of Congress",
+    "soft_flames": true
    }
   ],
   "water": [],
-  "bridges": []
+  "bridges": [],
+  "zone_big": {
+   "max": 8000,
+   "w": 18,
+   "d": 30,
+   "fill": 0.85,
+   "h": [
+    9,
+    18
+   ]
+  }
  },
  "landmarks": [
   {
@@ -16579,63 +16591,280 @@
   "duration": 660,
   "soste": [
    {
+    "y0": 1848.2,
+    "y1": 1848.22,
+    "dur": 11,
+    "caption": "The First Railroad (1848)",
+    "target": "area:[41.8890,-87.6395,250]",
+    "shot": "close",
+    "drone_d": 1100,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 900
+   },
+   {
     "y0": 1869.3,
     "y1": 1869.32,
-    "dur": 7,
+    "dur": 11,
     "caption": "Water Tower (1869)",
     "target": "area:[41.8972,-87.6244,120]",
     "shot": "close",
     "drone_d": 1100,
     "fx": "build",
-    "conf": "medium"
+    "conf": "medium",
+    "orbit_d": 800
    },
    {
     "y0": 1871.77,
     "y1": 1871.79,
-    "dur": 9,
+    "dur": 12,
     "caption": "The Great Fire (1871)",
     "target": "fire:Great Chicago Fire",
     "shot": "wide",
     "drone_d": 2500,
     "fx": "fire",
-    "conf": "medium"
+    "conf": "medium",
+    "orbit_d": 3300
+   },
+   {
+    "y0": 1885.5,
+    "y1": 1885.52,
+    "dur": 11,
+    "caption": "LaSalle Street (1885)",
+    "target": "area:[41.8795,-87.632,220]",
+    "shot": "close",
+    "drone_d": 1100,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 900
+   },
+   {
+    "y0": 1897.5,
+    "y1": 1897.52,
+    "dur": 11,
+    "caption": "The Elevated Loop (1897)",
+    "target": "area:[41.881,-87.63,300]",
+    "shot": "close",
+    "drone_d": 1500,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 1400
+   },
+   {
+    "y0": 1916.3,
+    "y1": 1916.32,
+    "dur": 11,
+    "caption": "Navy Pier (1916)",
+    "target": "area:[41.8917,-87.605,300]",
+    "shot": "close",
+    "drone_d": 1500,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 1500
    },
    {
     "y0": 1922.3,
     "y1": 1922.32,
-    "dur": 7,
+    "dur": 11,
     "caption": "Wrigley Building and Tribune Tower (1922-1925)",
     "target": "area:[41.8897,-87.6241,200]",
     "shot": "close",
     "drone_d": 1100,
     "fx": "build",
-    "conf": "medium"
+    "conf": "medium",
+    "orbit_d": 1000
+   },
+   {
+    "y0": 1930.2,
+    "y1": 1930.22,
+    "dur": 11,
+    "caption": "Board of Trade (1930)",
+    "target": "area:[41.878,-87.632,250]",
+    "shot": "close",
+    "drone_d": 1100,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 1800
+   },
+   {
+    "y0": 1955.5,
+    "y1": 1955.52,
+    "dur": 11,
+    "caption": "Prudential Building (1955)",
+    "target": "area:[41.8847,-87.6228,220]",
+    "shot": "close",
+    "drone_d": 1100,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 1700
+   },
+   {
+    "y0": 1964.3,
+    "y1": 1964.32,
+    "dur": 11,
+    "caption": "Marina City (1964)",
+    "target": "area:[41.888,-87.629,220]",
+    "shot": "close",
+    "drone_d": 1100,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 1500
+   },
+   {
+    "y0": 1969.3,
+    "y1": 1969.32,
+    "dur": 11,
+    "caption": "875 North Michigan (1969)",
+    "target": "area:[41.8988,-87.623,220]",
+    "shot": "close",
+    "drone_d": 1100,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 2100
    },
    {
     "y0": 1974.3,
     "y1": 1974.32,
-    "dur": 7,
+    "dur": 11,
     "caption": "Willis Tower (1974)",
     "target": "area:[41.8788,-87.6359,200]",
     "shot": "close",
     "drone_d": 1100,
     "fx": "build",
-    "conf": "medium"
+    "conf": "medium",
+    "orbit_d": 2600
+   },
+   {
+    "y0": 1990.3,
+    "y1": 1990.32,
+    "dur": 11,
+    "caption": "Wacker Drive (1990)",
+    "target": "area:[41.883,-87.6368,220]",
+    "shot": "close",
+    "drone_d": 1100,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 2200
+   },
+   {
+    "y0": 2009.3,
+    "y1": 2009.32,
+    "dur": 11,
+    "caption": "Trump Tower (2009)",
+    "target": "area:[41.8889,-87.6264,220]",
+    "shot": "close",
+    "drone_d": 1100,
+    "fx": "build",
+    "conf": "medium",
+    "orbit_d": 2400
    },
    {
     "y0": 2020.3,
     "y1": 2020.32,
-    "dur": 7,
+    "dur": 11,
     "caption": "St. Regis Chicago (2020)",
     "target": "area:[41.8873,-87.6177,200]",
     "shot": "close",
     "drone_d": 1100,
     "fx": "build",
-    "conf": "medium"
+    "conf": "medium",
+    "orbit_d": 2400
    }
   ],
   "rmin": 0.5,
-  "rmax": 8.0
+  "rmax": 8.0,
+  "orbit": {
+   "deg_s": 1.0,
+   "el": 36,
+   "c_path": [
+    [
+     1833,
+     -650,
+     600
+    ],
+    [
+     1837,
+     -500,
+     500
+    ],
+    [
+     1850,
+     -200,
+     400
+    ],
+    [
+     1871,
+     -150,
+     700
+    ],
+    [
+     1873,
+     -100,
+     300
+    ],
+    [
+     1900,
+     0,
+     100
+    ],
+    [
+     1940,
+     100,
+     200
+    ],
+    [
+     1970,
+     100,
+     600
+    ],
+    [
+     2026,
+     150,
+     500
+    ]
+   ],
+   "alt_path": [
+    [
+     1833,
+     480
+    ],
+    [
+     1840,
+     700
+    ],
+    [
+     1850,
+     1100
+    ],
+    [
+     1871,
+     1600
+    ],
+    [
+     1900,
+     1800
+    ],
+    [
+     1940,
+     1900
+    ],
+    [
+     1970,
+     2100
+    ],
+    [
+     2026,
+     2300
+    ]
+   ],
+   "early": {
+    "until_t": 640,
+    "deg_s": 1.0,
+    "pan": 0.75,
+    "pull": 0.3
+   },
+   "alt_pull": true
+  }
  },
  "montaggio": {
   "open": [
@@ -16678,7 +16907,8 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "kind": "people"
+    "kind": "people",
+    "target": "area:[41.8892,-87.623,200]"
    },
    {
     "y": 1837.0,
@@ -16753,7 +16983,8 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "chapter": "Raising the City"
+    "chapter": "Raising the City",
+    "target": "area:[41.8825,-87.63,200]"
    },
    {
     "y": 1861,
@@ -16767,7 +16998,8 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "kind": "people"
+    "kind": "people",
+    "target": "area:[41.8843,-87.6305,200]"
    },
    {
     "y": 1865.98,
@@ -16820,10 +17052,11 @@
      "S5"
     ],
     "conf": "medium",
-    "shot": "medium"
+    "shot": "medium",
+    "target": "area:[41.8850,-87.6450,200]"
    },
    {
-    "y": 1871.8,
+    "y": 1875.0,
     "title": "The Cow Did Not Do It",
     "lines": [
      "A reporter later said he made up the cow story."
@@ -16833,10 +17066,11 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "kind": "legend"
+    "kind": "legend",
+    "target": "area:[41.8715,-87.642,200]"
    },
    {
-    "y": 1871.9,
+    "y": 1875.2,
     "title": "Still Standing",
     "lines": [
      "The Water Tower survives the flames.",
@@ -16847,10 +17081,11 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "kind": "legend"
+    "kind": "legend",
+    "target": "area:[41.8972,-87.6244,200]"
    },
    {
-    "y": 1873,
+    "y": 1875.4,
     "title": "A Park Made of Rubble",
     "lines": [
      "Fire debris is dumped into the lake.",
@@ -16862,7 +17097,8 @@
     "conf": "medium",
     "shot": "medium",
     "kind": "people",
-    "chapter": "Rising Again"
+    "chapter": "Rising Again",
+    "target": "area:[41.876,-87.62,200]"
    },
    {
     "y": 1876,
@@ -16901,7 +17137,8 @@
      "S12"
     ],
     "conf": "medium",
-    "shot": "medium"
+    "shot": "medium",
+    "target": "area:[41.8795,-87.632,200]"
    },
    {
     "y": 1888,
@@ -16913,7 +17150,8 @@
      "S18"
     ],
     "conf": "medium",
-    "shot": "medium"
+    "shot": "medium",
+    "target": "area:[41.8791,-87.632,200]"
    },
    {
     "y": 1890,
@@ -16979,7 +17217,8 @@
      "S15"
     ],
     "conf": "medium",
-    "shot": "medium"
+    "shot": "medium",
+    "target": "area:[41.881,-87.63,200]"
    },
    {
     "y": 1900.0,
@@ -16992,7 +17231,8 @@
      "S16"
     ],
     "conf": "medium",
-    "shot": "medium"
+    "shot": "medium",
+    "target": "area:[41.887,-87.6375,200]"
    },
    {
     "y": 1900.1,
@@ -17196,7 +17436,8 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "kind": "food"
+    "kind": "food",
+    "target": "area:[41.8922,-87.6268,200]"
    },
    {
     "y": 1945,
@@ -17274,7 +17515,8 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "kind": "tradition"
+    "kind": "tradition",
+    "target": "area:[41.888,-87.626,200]"
    },
    {
     "y": 1964,
@@ -17347,7 +17589,8 @@
      "S18"
     ],
     "conf": "medium",
-    "shot": "medium"
+    "shot": "medium",
+    "target": "area:[41.8853,-87.6214,200]"
    },
    {
     "y": 1974,
@@ -17409,7 +17652,8 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "chapter": "The New Skyline"
+    "chapter": "The New Skyline",
+    "target": "area:[41.883,-87.6368,200]"
    },
    {
     "y": 1997,
@@ -17422,7 +17666,8 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "kind": "legend"
+    "kind": "legend",
+    "target": "area:[41.8715,-87.642,200]"
    },
    {
     "y": 2000,
@@ -17458,7 +17703,8 @@
      "S18"
     ],
     "conf": "medium",
-    "shot": "medium"
+    "shot": "medium",
+    "target": "area:[41.888,-87.6235,200]"
    },
    {
     "y": 2014,
@@ -17518,7 +17764,8 @@
      "S18"
     ],
     "conf": "medium",
-    "shot": "medium"
+    "shot": "medium",
+    "target": "area:[41.8868,-87.636,200]"
    },
    {
     "y": 2024,
