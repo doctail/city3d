@@ -380,8 +380,9 @@ def check_corridors(story, D, DD, R, qadir, objs):
             (A_ if ff >= 0.3 else D_).append(k)
         # nastri visibili prima del gutting / gutting non riempiti
         gb, gv = [], []
+        kr_ = {g.get('name', 'gutting') for g in G if g.get('keep_roads')}   # corridoio a densita' del contorno: niente controllo di nastri/vuoto
         for ring, gf, gu, gn in gr:
-            if not (gf <= Y < gu): continue
+            if not (gf <= Y < gu) or gn in kr_: continue
             gm = _mask([ring], shape, x0, yb0, cell) & ok_ground & _mask([r for r, b in zf if b <= Y], shape, x0, yb0, cell)   # solo dove una zona e' gia' nata per intero
             if not gm.any(): continue
             gin = ndimage.binary_erosion(gm, iterations=2)   # 8 m dal bordo: i nastri che sfiorano il ring non contano
