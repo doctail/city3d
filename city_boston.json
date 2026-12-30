@@ -64,7 +64,6 @@
  "urban_ground": "footprints",
  "urban_buffer": 2.0,
  "urban_close": 2.0,
- "urban_tile": 1000,
  "dur_min": 0.003,
  "merge_parts": true,
  "dem_band": 30.0,
@@ -80,6 +79,8 @@
   "#6e7c48",
   "#848b5a"
  ],
+ "urban_tile": 1000,
+ "urban_ground_timed": true,
  "style": {
   "haze": [
    0.8,
@@ -111,7 +112,7 @@
   "park_ground": "#5f8a3e",
   "reclaim": "#c9b993",
   "urban_phase": "#b8ad98",
-  "street": "#c9c1b0",
+  "street": "#a9a294",
   "rail": "#8a8378",
   "bridge_deck": "#b9b2a4",
   "bridge_side": "#a39d92",

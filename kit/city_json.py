@@ -103,6 +103,7 @@ def build_city(story):
         if k in c: cfg[k] = c[k]
     st = dict(style)
     if c.get('urban_tile'): cfg['urban_tile'] = c['urban_tile']   # suolo urbano a riquadri (citta' molto grandi)
+    if c.get('urban_ground_timed'): cfg['urban_ground_timed'] = True
     # look reale (opzionale): city.look = {palette: "cities/<slug>/palette.json" (da kit/colour_kit.py), sun_color: [r,g,b], sky_horizon: [r,g,b] lineare, exposure, sun_energy, sky_light}
     # Senza city.look il json generato e' identico a prima.
     lk = c.get('look') or {}

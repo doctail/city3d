@@ -14,3 +14,6 @@
 ## Render di prova (29/12/2026)
 8 fotogrammi 1280x720 8 campioni, CPU 4 core: 13 s a fotogramma; costruzione scena 65 min (64 min solo "suolo urbano dalle impronte", 619731 triangoli). Difetti: riempimenti Back Bay e spezzoni chiari sull acqua (1856), blocco di tetti grigi inclinati (1915), 1630 troppo edificata, strade bianche molto forti. Custom House e Bunker Hill passati da mattone a pietra (non ri-renderizzati).
 Con urban_tile=1000: suolo urbano da 3824 s a 143 s, scena pronta in ~3,5 min; fotogramma 2026 identico a vista, torri in pietra.
+
+## Correzioni (30/12/2026)
+urban_ground_timed (suolo e isolati solo su terra gia riempita); South End ridisegnato; 1630 diradata; strade #a9a294; autostrade solo dal 1950 (HWY_MIN=1950, marchio hwy in roads.json). Strade: rigenerare con HWY_MIN=1950 python3 prep_nyc_roads.py data_boston, gzip in data_boston_src, togliere data_boston/roads_orig.json, poi kit build. Restano: edifici sull acqua 189 (1850), 27 (2026); DEM; camera ferma (10 intervalli); tempo morto 624-648 s.

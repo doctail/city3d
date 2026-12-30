@@ -8,7 +8,7 @@ ph = json.load(open(f'{D}/landphases.json')); G = [Polygon(p['r']).buffer(0) for
 for name in ('buildings', 'hist', 'roads'):
     if name == 'roads' and not os.path.exists(f'{D}/roads.json'): continue
     B = json.load(open(f'{D}/{name}.json')); late = gone = 0
-    THIN = {'Cambridge village': 0.7, 'Roxbury': 0.7, 'Dorchester': 0.8, 'Somerville farms and village': 0.75, 'Charlestown': 0.35, 'East Boston': 0.35, 'South Boston': 0.3, 'Cambridgeport and East Cambridge': 0.35}   # villaggi radi
+    THIN = {'First houses of 1630': 0.6, 'Cambridge village': 0.7, 'Roxbury': 0.7, 'Dorchester': 0.8, 'Somerville farms and village': 0.75, 'Charlestown': 0.35, 'East Boston': 0.35, 'South Boston': 0.3, 'Cambridgeport and East Cambridge': 0.35}   # villaggi radi
     R = random.Random(1630)
     for b in B:
         if 'y_w0' in b: b['y'] = b.pop('y_w0'); d = b.pop('d_w0'); b.pop('d', None) if d is None else b.__setitem__('d', d)

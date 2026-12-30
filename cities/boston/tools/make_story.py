@@ -83,7 +83,8 @@ ZONES = [
     zone('Cambridge village', [1636, 1780], [4, 7], [(42.3695, -71.1250), (42.3695, -71.1110), (42.3790, -71.1110), (42.3790, -71.1250)]),
     zone('Roxbury', [1632, 1820], [4, 7], [(42.3250, -71.0950), (42.3250, -71.0800), (42.3355, -71.0800), (42.3355, -71.0950)]),
     zone('Dorchester', [1632, 1850], [4, 7], [(42.2900, -71.0720), (42.2900, -71.0550), (42.3080, -71.0550), (42.3080, -71.0720)]),
-    zone('South End on the Neck', [1800, 1860], [8, 12], [(42.3355, -71.0800), (42.3430, -71.0600), (42.3520, -71.0600), (42.3505, -71.0730)]),
+    {'name': 'South End on the Neck', 'ring': ring((42.3340, -71.0800), (42.3420, -71.0610), (42.3500, -71.0600), (42.3505, -71.0690), (42.3470, -71.0755), (42.3400, -71.0840)),
+     'born': [1800, 1860], 'seed': [42.3490, -71.0620], 'era_height': [8, 12], 'src': ['W_History'], 'conf': 'low'},
     zone('South Boston', [1805, 1865], [6, 10], [(42.3300, -71.0560), (42.3300, -71.0300), (42.3400, -71.0300), (42.3400, -71.0560)]),
     zone('East Boston', [1835, 1870], [6, 10], [(42.3680, -71.0450), (42.3680, -71.0300), (42.3800, -71.0300), (42.3800, -71.0450)]),
     zone('Cambridgeport and East Cambridge', [1800, 1865], [6, 10], [(42.3600, -71.1100), (42.3600, -71.0750), (42.3740, -71.0750), (42.3740, -71.1100)]),
@@ -189,7 +190,7 @@ def story():
     pop += [[y, n, 'census'] for y, n in [(1790, 18320), (1800, 24937), (1810, 33787), (1820, 43298), (1830, 61392), (1840, 93383), (1850, 136881), (1860, 177840), (1870, 250526), (1880, 362839), (1890, 448477), (1900, 560892), (1910, 670585), (1920, 748060), (1930, 781188), (1940, 770816), (1950, 801444), (1960, 697197), (1970, 641071), (1980, 562994), (1990, 574283), (2000, 589141), (2010, 617594), (2020, 675647)]]
     return {'version': 1,
       'city': {'slug': 'boston', 'name': 'Boston', 'country': 'United States', 'lat0': LAT0, 'lon0': LON0, 'radius_m': 11000, 'start_year': 1630, 'end_year': 2026,
-               'title': 'Boston: The City That Built Itself on the Sea | 396 Years in a 3D Timelapse', 'data_source': 'custom', 'data_dir': 'data_boston', 'urban_tile': 1000, 'style_preset': 'central',
+               'title': 'Boston: The City That Built Itself on the Sea | 396 Years in a 3D Timelapse', 'data_source': 'custom', 'data_dir': 'data_boston', 'urban_tile': 1000, 'urban_ground_timed': True, 'style': {'street': '#a9a294'}, 'style_preset': 'central',
                'population': pop, 'pop_src': ['W_Boston'], 'data_reliable_from': 1870,
                'eras': [[1630, 'Puritan town', '#c9a24a'], [1775, 'Revolution', '#b4553d'], [1800, 'Port city', '#7d9c5a'], [1872, 'Industrial city', '#8a8f99'], [1950, 'Modern Boston', '#6aa0c8']],
                'polities': [{'y': 1630, 'name': 'Massachusetts Bay Colony', 'flag_colors': ['#f4f1e8']}, {'y': 1692, 'name': 'Province of Massachusetts Bay', 'flag_colors': ['#f4f1e8']}, {'y': 1776.5, 'name': 'United States', 'flag_colors': ['#b22234', '#f4f1e8', '#3c3b6e']}]},

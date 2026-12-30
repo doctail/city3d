@@ -99,3 +99,4 @@ Soste: 59, 456 s (73% del giorno)
 
 AVVISI:
   - durata 660.0 oltre la musica (511.5 s): la musica continua con rientro e dissolvenze
+  - city_lock: camera riportata sulla citta' per 13 s

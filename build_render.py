@@ -827,14 +827,28 @@ if UG_FOOT:
         _work = [(_sh.box(i_ * _TL, j_ * _TL, (i_ + 1) * _TL, (j_ + 1) * _TL), g_) for (i_, j_), g_ in sorted(_tiles.items())]
     else:
         _work = [(None, _grp)]
+    # opt-in (Boston): il suolo urbano sta solo sulla terra che esiste in quel decennio; la parte ancora in acqua aspetta il riempimento
+    _TIMED = bool(CITY.get('urban_ground_timed') and _PH); _lk = {}
+    def _land_at(y_):
+        key_ = tuple(sorted({(p_['from'], p_['to']) for p_ in _PH if p_['from'] <= y_ < p_['to']}))
+        if key_ not in _lk:
+            on_ = set(key_)
+            _lk[key_] = unary_union([lgeom] + [Polygon(p_['r']).buffer(0) for p_ in _PH if (p_['from'], p_['to']) in on_])
+        return _lk[key_]
     for _box, _g in _work:
-        _cum = Polygon(); _land = _land_all
+        _cum = Polygon(); _land = _land_all; _wait = Polygon()
         if _box is not None:
             _land = _land_all.intersection(_box)
             if _land.is_empty: continue
         for k_ in sorted(_g):
             u_ = unary_union(_g[k_]).buffer(_UGC, quad_segs=2).buffer(-_UGC, quad_segs=2)
-            new_ = u_.difference(_cum).intersection(_land).simplify(1.5); _cum = _cum.union(u_)
+            if _TIMED:
+                _todo = unary_union([u_, _wait]).difference(_cum)
+                new_ = _todo.intersection(_land_at(k_))
+                if _box is not None: new_ = new_.intersection(_box)
+                _wait = _todo.difference(new_); _cum = _cum.union(new_); new_ = new_.simplify(1.5)
+            else:
+                new_ = u_.difference(_cum).intersection(_land).simplify(1.5); _cum = _cum.union(u_)
             if new_.is_empty: continue
             for t_ in _sh.constrained_delaunay_triangles(new_).geoms:
                 if t_.geom_type == 'Polygon' and t_.area > 0.5: _ug_items.append((list(t_.exterior.coords)[:-1], float(k_))); _ugi += 1
@@ -1145,6 +1159,14 @@ for r in ([] if CITY.get('blocks_by_decade') else blocks):
         _ii = _ptree.query(Polygon(r))
         if len(_ii): by = max(by, min(polys_y[i_] for i_ in _ii))
     _bit.append((r, by))
+if CITY.get('urban_ground_timed') and _PH:   # opt-in (Boston): nessun isolato prima che il terreno sotto sia riempito
+    _wg = [Polygon(p_['r']).buffer(0) for p_ in _PH if p_['from'] > -9000]; _wf = [p_['from'] for p_ in _PH if p_['from'] > -9000]
+    _wt = _STR(_wg)
+    def _wy(r_):
+        q_ = Polygon(r_).buffer(0); cov_ = {}
+        for i_ in _wt.query(q_, predicate='intersects'): cov_[_wf[i_]] = cov_.get(_wf[i_], 0) + q_.intersection(_wg[i_]).area
+        return max([f_ for f_, a_ in cov_.items() if a_ > 0.2 * q_.area] or [-9999])
+    _bit = [(r_, max(y_, _wy(r_))) for r_, y_ in _bit]
 if CITY.get('no_blocks'): _bit = []   # opt-in (Venezia): le lastre per cella coprivano corti vuote e, sovrapposte, davano strisce nere
 BO = chunked('blocks', _bit, 0.12, mat('blocks', srgb(ST.get('blocks', '#b4ab9c')), 0.9), 'appear')
 def night_glow(m_, base, peak, scale=0.035):
