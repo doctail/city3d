@@ -192,7 +192,9 @@
    "#c9c1af",
    "#b9b09e"
   ],
-  "urban_dark": "#d6cebd"
+  "urban_dark": "#d6cebd",
+  "site_ground": "#968d7d",
+  "glint_free": true
  },
  "cover": {
   "cam": [

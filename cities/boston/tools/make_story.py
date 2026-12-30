@@ -190,7 +190,7 @@ def story():
     pop += [[y, n, 'census'] for y, n in [(1790, 18320), (1800, 24937), (1810, 33787), (1820, 43298), (1830, 61392), (1840, 93383), (1850, 136881), (1860, 177840), (1870, 250526), (1880, 362839), (1890, 448477), (1900, 560892), (1910, 670585), (1920, 748060), (1930, 781188), (1940, 770816), (1950, 801444), (1960, 697197), (1970, 641071), (1980, 562994), (1990, 574283), (2000, 589141), (2010, 617594), (2020, 675647)]]
     return {'version': 1,
       'city': {'slug': 'boston', 'name': 'Boston', 'country': 'United States', 'lat0': LAT0, 'lon0': LON0, 'radius_m': 11000, 'start_year': 1630, 'end_year': 2026,
-               'title': 'Boston: The City That Built Itself on the Sea | 396 Years in a 3D Timelapse', 'data_source': 'custom', 'data_dir': 'data_boston', 'urban_tile': 1000, 'urban_ground_timed': True, 'style': {'street': '#a9a294'}, 'style_preset': 'central',
+               'title': 'Boston: The City That Built Itself on the Sea | 396 Years in a 3D Timelapse', 'data_source': 'custom', 'data_dir': 'data_boston', 'urban_tile': 1000, 'urban_ground_timed': True, 'style': {'street': '#a9a294', 'site_ground': '#968d7d', 'glint_free': True}, 'style_preset': 'central',
                'population': pop, 'pop_src': ['W_Boston'], 'data_reliable_from': 1870,
                'eras': [[1630, 'Puritan town', '#c9a24a'], [1775, 'Revolution', '#b4553d'], [1800, 'Port city', '#7d9c5a'], [1872, 'Industrial city', '#8a8f99'], [1950, 'Modern Boston', '#6aa0c8']],
                'polities': [{'y': 1630, 'name': 'Massachusetts Bay Colony', 'flag_colors': ['#f4f1e8']}, {'y': 1692, 'name': 'Province of Massachusetts Bay', 'flag_colors': ['#f4f1e8']}, {'y': 1776.5, 'name': 'United States', 'flag_colors': ['#b22234', '#f4f1e8', '#3c3b6e']}]},
@@ -201,7 +201,7 @@ def story():
         'fires': [{'name': 'Great Boston Fire of 1760', 'ring': ring((42.3545, -71.0565), (42.3550, -71.0520), (42.3590, -71.0525), (42.3585, -71.0575)), 'y': 1760.22, 'y1': 1760.24, 'destroy': True, 'rebuild_years': 4, 'flames': 30, 'smoke': 6, 'src': ['W_Fire1760'], 'conf': 'low'},
                   {'name': 'Great Boston Fire of 1872', 'ring': ring((42.3522, -71.0600), (42.3530, -71.0530), (42.3578, -71.0515), (42.3575, -71.0592)), 'y': 1872.86, 'y1': 1872.87, 'destroy': True, 'rebuild_years': 3, 'flames': 45, 'smoke': 9, 'src': ['W_Fire1872'], 'conf': 'medium'}]},
       'landmarks': LANDMARKS,
-      'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'orbit': {'c_path': [[1630, 0, 0], [1800, -200, -100], [1850, -500, -500], [1880, -1200, -900], [1920, -1800, -1500], [1960, -1200, -1000], [2026, -800, -600]]}, 'rmin': 0.5, 'rmax': 8.0,
+      'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'orbit': {'deg_s': 1.7, 'c_path': [[1630, 0, 0], [1800, -200, -100], [1850, -500, -500], [1880, -1200, -900], [1920, -1800, -1500], [1960, -1200, -1000], [2026, -800, -600]]}, 'rmin': 0.5, 'rmax': 8.0,
                 'soste': [{'y0': a, 'y1': b, 'dur': 6, 'caption': c, 'target': n, 'shot': 'medium', 'fx': 'hammer', 'src': next(l['src'] for l in LANDMARKS if l['name'] == n), 'conf': 'high'} for n, a, b, c in SOSTE]},
       'montaggio': {'channel': 'Timelapse Cities', 'open': ['BOSTON, 1630', 'a hilly peninsula', '396 YEARS', 'Open data, reconstruction before 1870'], 'title': ['BOSTON', '1630 TO NOW'],
                     'end': ['BOSTON · 396 YEARS', 'WHICH CITY NEXT?'], 'cards': cards, 'cta': 'Which city should grow next? Tell me in the comments',

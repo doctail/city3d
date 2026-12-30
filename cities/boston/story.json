@@ -15,7 +15,9 @@
   "urban_tile": 1000,
   "urban_ground_timed": true,
   "style": {
-   "street": "#a9a294"
+   "street": "#a9a294",
+   "site_ground": "#968d7d",
+   "glint_free": true
   },
   "style_preset": "central",
   "population": [
@@ -237909,6 +237911,7 @@
   "music": "waking_monument",
   "duration": 660,
   "orbit": {
+   "deg_s": 1.7,
    "c_path": [
     [
      1630,

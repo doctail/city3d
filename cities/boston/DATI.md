@@ -17,3 +17,6 @@ Con urban_tile=1000: suolo urbano da 3824 s a 143 s, scena pronta in ~3,5 min; f
 
 ## Correzioni (30/12/2026)
 urban_ground_timed (suolo e isolati solo su terra gia riempita); South End ridisegnato; 1630 diradata; strade #a9a294; autostrade solo dal 1950 (HWY_MIN=1950, marchio hwy in roads.json). Strade: rigenerare con HWY_MIN=1950 python3 prep_nyc_roads.py data_boston, gzip in data_boston_src, togliere data_boston/roads_orig.json, poi kit build. Restano: edifici sull acqua 189 (1850), 27 (2026); DEM; camera ferma (10 intervalli); tempo morto 624-648 s.
+
+## Seconda tornata (30/12/2026)
+fix_water: finestre di terra unite (un edificio ricompare dopo il riempimento), banchine per 30 edifici sui moli, scalo ferroviario Back Bay in ghiaia 1872-1963. Camera orbit.deg_s=1.7 (0 intervalli fermi). glint_free (niente macchia di sole). 1878 confermato da ricerca web. Sull acqua: 0 (1 residuo nel 1880 e 1950 con il conteggio a centroide). Restano: tratto 624-648 s senza schede (e il recap), DEM non fatto, LIGHT dopo il render, costo pod da misurare.
