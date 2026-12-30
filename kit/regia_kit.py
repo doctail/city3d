@@ -1088,7 +1088,13 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         if (R.get('orbit') or {}).get('recap_max_d'): sched['recap_max_d'] = float(R['orbit']['recap_max_d'])   # opt-in (Venezia): recap non piu' largo di cosi' (citta' grande in campo)
         if R.get('lock_keep_disaster'):   # opt-in (Chicago): durante incendio/disastro il quartiere vuoto E' la notizia, la camera non scappa
             caps_ = {x.get('caption') for x in R.get('soste', []) if sosta_is_disaster(x)}
-            sched['lock_skip'] = [[x[0] - 3.0, x[1] + 3.0] for x in sched.get('soste', []) if x[4] in caps_]
+            sched['lock_skip'] = []
+            _Y = np.array(sched['years'], float)
+            for x in sched.get('soste', []):
+                if x[4] not in caps_: continue
+                yr_ = x[3] + max([float(f.get('rebuild_years', 3)) for f in (story.get('history') or {}).get('fires', [])] or [3]) + 0.5   # finche' non si ricostruisce
+                later = _Y[(_Y[:, 0] > x[1]) & (_Y[:, 1] >= yr_), 0]
+                sched['lock_skip'].append([x[0] - 3.0, float(later[0]) if len(later) else x[1] + 3.0])
         P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
         if R.get('lm_recap'): sched['lm_recap'] = True   # opt-in: nel recap i monumenti rifanno gli anni con la citta' (build_render)

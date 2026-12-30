@@ -269,7 +269,9 @@
    "#6d6a68",
    "#83807c",
    "#8f7564"
-  ]
+  ],
+  "bridge_fix": true,
+  "rail_fix": true
  },
  "cover": {
   "cam": [

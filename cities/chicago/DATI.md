@@ -99,3 +99,11 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - 2:12: finito l'incendio la camera salta in un altro quartiere; i cartelli sull'incendio stanno sul posto sbagliato.
 - 0:40-7:00: inquadratura quasi sempre uguale sul lungolago, molto prato vuoto.
 - Fiamme a cono. Anteprima senza overlay vero: non vale come GATE LIGHT.
+
+## Correzioni del 30/12/2026 (dopo anteprima rossa)
+- Centro 1875-1960: history.zone_big (isolati medi al posto dei grandi fabbricati). Opt-in in kit/hist_kit.py.
+- Camera: regia.orbit (mancava) + tappe su aree con orbit_d; scartate le tappe su canale, macelli e fiera (nessun volume modellato li').
+- Incendio: fires[].soft_flames (build_render.py), transparent_max_bounces 16 solo con quella chiave. Ponti: style.bridge_fix.
+- genera_story.py e' superato: la fonte valida e' story.json.
+- Secondo giro: fiamme piu' rade e scure, Water Tower in pietra chiara, tolta la tappa Navy Pier (solo molo e acqua). Edifici >25 m fuori dalla terra: 1 su 1597 (a 5,8 km dal centro).
+- Terzo giro: 9 altezze false da torri.csv (cloni di Lake Point Tower, Aon, Prudential) riportate a 12-40 m in data_chicago/buildings.json; binari a quota 0,14 (style.rail_fix, erano complanari alle strade = linee nere); tolti i cartelli Stockyards, chiusura macelli e fiera 1933 (li' non ci sono edifici nel modello), Bronzeville legato alla sua area; crescita 1850/1860 ridotta (history.growth); fiamme semitrasparenti con nucleo.

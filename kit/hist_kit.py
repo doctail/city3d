@@ -207,16 +207,20 @@ def zones_pass(ctx, blds, rnd):
         try: p = _poly(b['r'])
         except Exception: continue
         if p.is_empty or p.area < 15: continue
-        if p.area > float(ctx.H.get('zone_max_area', 1e12)): continue   # opt-in (Chicago): i grandi fabbricati di oggi non diventano distese di casette
+        big = None
+        if p.area > float(ctx.H.get('zone_max_area', 1e12)):   # opt-in (Chicago): i grandi fabbricati di oggi non diventano distese di casette
+            big = ctx.H.get('zone_big')                        # opt-in: al loro posto isolati di taglia media {max, w, d, fill, h}
+            if not big or p.area > float(big['max']): continue
         c = p.centroid; z = ctx.zone_at(c.x, c.y)
         if not z: continue
         u = _births(ctx, z, c.x, c.y, rnd)
         if b['y'] <= u + 25: continue          # l'edificio di oggi e' tra i primi del lotto
-        for q in (g for part in _polys(p) for g in split(part)):
+        for q in (g for part in _polys(p) for g in (split(part, big['w'], big['d']) if big else split(part))):
+            if big and rnd.random() > float(big.get('fill', 1.0)): continue
             born = u + rnd.uniform(0, 3) if u > ctx.start else u
             died = b['y'] - rnd.uniform(0.3, 1.5)
             if died - born < 8: continue
-            out.append({'r': _ring_out(q), 'h': _height(z['eh'], born, rnd), 'y': round(born, 2), 'd': round(died, 2),
+            out.append({'r': _ring_out(q), 'h': round(rnd.uniform(*big['h']), 1) if big and 'h' in big else _height(z['eh'], born, rnd), 'y': round(born, 2), 'd': round(died, 2),
                         'zone': z['name'], 'kit': 'zone'})
     return out
 
@@ -670,6 +674,7 @@ def build(story, D=None, seed=11, quiet=False):
                  'flames': f.get('flames', 40), 'smoke': min(9, f.get('smoke', 6)), 'houses': burned.get(f.get('name', 'fire'), 0)}
             if f.get('origin'): e['origin'] = list(ctx.P.L(*f['origin']))
             if f.get('style'): e['style'] = f['style']; e['rebuild'] = f.get('rebuild_years', 3)   # opt-in: build_render disegna l'incendio v2 ('blaze')
+            if f.get('soft_flames'): e['soft_flames'] = True
             fj.append(e)
         json.dump(fj, open(os.path.join(D, 'fires.json'), 'w'))
     if H.get('floods'):   # piene: acqua fangosa sul DEM, vedi build_render.py (DATA/floods.json)
