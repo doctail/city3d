@@ -207,15 +207,20 @@ def zones_pass(ctx, blds, rnd):
         try: p = _poly(b['r'])
         except Exception: continue
         if p.is_empty or p.area < 15: continue
+        big = None
+        if p.area > float(ctx.H.get('zone_max_area', 1e12)):   # opt-in (Chicago): i grandi fabbricati di oggi non diventano distese di casette
+            big = ctx.H.get('zone_big')                        # opt-in: al loro posto isolati di taglia media {max, w, d, fill, h}
+            if not big or p.area > float(big['max']): continue
         c = p.centroid; z = ctx.zone_at(c.x, c.y)
         if not z: continue
         u = _births(ctx, z, c.x, c.y, rnd)
         if b['y'] <= u + 25: continue          # l'edificio di oggi e' tra i primi del lotto
-        for q in (g for part in _polys(p) for g in split(part)):
+        for q in (g for part in _polys(p) for g in (split(part, big['w'], big['d']) if big else split(part))):
+            if big and rnd.random() > float(big.get('fill', 1.0)): continue
             born = u + rnd.uniform(0, 3) if u > ctx.start else u
             died = b['y'] - rnd.uniform(0.3, 1.5)
             if died - born < 8: continue
-            out.append({'r': _ring_out(q), 'h': _height(z['eh'], born, rnd), 'y': round(born, 2), 'd': round(died, 2),
+            out.append({'r': _ring_out(q), 'h': round(rnd.uniform(*big['h']), 1) if big and 'h' in big else _height(z['eh'], born, rnd), 'y': round(born, 2), 'd': round(died, 2),
                         'zone': z['name'], 'kit': 'zone'})
     return out
 
@@ -265,6 +270,7 @@ def gutting_pass(ctx, blds, tree, rnd):
         ang = math.degrees(math.atan2(e[1][1] - e[0][1], e[1][0] - e[0][0]))
         n = 0
         for q in _lots(void, ang, G.centroid, rnd) if not void.is_empty else []:
+            if 'fill' in g and rnd.random() > float(g['fill']): continue   # opt-in: corridoi autostradali meno fitti (non si sommano ai predecessori di zona)
             cc = q.centroid; z = ctx.zone_at(cc.x, cc.y)
             f1 = max(f0, ctx.ramp(z, cc.x, cc.y)) if z else f0      # mai prima della zona che le contiene
             born = f1 + rnd.uniform(0, 10) if f1 > ctx.start else (ctx.start + rnd.uniform(0.3, 2.5) if ctx.H.get('seed_after_start') else min(f1, ctx.start - rnd.uniform(1, 6)))
@@ -286,8 +292,8 @@ def clear_pass(ctx, D, hist, rnd):
     with open(f) as fh: L = json.load(fh)
     T = [c for c in (L.get('clear') or []) if isinstance(c, dict)] if isinstance(L, dict) else []
     n = 0
-    for c in T:
-        R = _poly(c['r']); RP = prep(R); yc = float(c['y']); cc = R.centroid; z = ctx.zone_at(cc.x, cc.y)
+    for c, rr in [(c, rr) for c in T for rr in c.get('hr', [c['r']])]:
+        R = _poly(rr); RP = prep(R); yc = float(c['y']); cc = R.centroid; z = ctx.zone_at(cc.x, cc.y)
         if not z or z['b0'] >= yc - 8: continue
         hist = [h for h in hist if not (h.get('kit') == 'zone' and RP.contains(_poly(h['r']).centroid))]
         (x0, y0), (x1, y1) = list(R.minimum_rotated_rectangle.exterior.coords)[:2]; ang = math.degrees(math.atan2(y1 - y0, x1 - x0))
@@ -427,7 +433,7 @@ def _backup(D, name):
 def roads_pass(ctx, D):
     """Strade: nei gutting compaiono a 'until'; nelle zone i vicoli (larghezza < LANE_W) compaiono con la zona
     (max(rampa, prima casa vicina)) se l'anno attuale e' piu' tardo. I viali larghi non vengono anticipati."""
-    G = [(prep(_poly(ctx.P.ring(g['ring']))), _poly(ctx.P.ring(g['ring'])), float(g['until']), float(g.get('road_frac', 0.3))) for g in ctx.H.get('gutting', []) or []]   # road_frac (opt-in per gutting): quota di nastro dentro il ring oltre la quale aspetta 'until'
+    G = [(prep(_poly(ctx.P.ring(g['ring']))), _poly(ctx.P.ring(g['ring'])), float(g['until']), float(g.get('road_frac', 0.3))) for g in ctx.H.get('gutting', []) or [] if not g.get('keep_roads')]   # keep_roads (opt-in): le traverse restano visibili anche prima di 'until'   # road_frac (opt-in per gutting): quota di nastro dentro il ring oltre la quale aspetta 'until'
     if not (G or ctx.zones) or not (os.path.exists(os.path.join(D, 'roads.json')) or os.path.exists(os.path.join(D, 'roads_orig.json'))):
         return (0, 0)
     roads = _backup(D, 'roads'); n = m = 0
@@ -440,7 +446,7 @@ def roads_pass(ctx, D):
             if gp.contains(c) or (q.area > 0 and q.intersection(gpoly).area > frac * q.area):
                 gut = True
                 if r['y'] < until: r['y'] = until; n += 1
-        if gut or r.get('rail') or q.length <= 0 or 2 * q.area / q.length >= LANE_W: continue
+        if gut or r.get('rail') or r.get('hwy') or q.length <= 0 or 2 * q.area / q.length >= LANE_W: continue
         z = ctx.zone_at(c.x, c.y)
         if not z: continue
         f = ctx.first_near(c.x, c.y)
@@ -668,6 +674,7 @@ def build(story, D=None, seed=11, quiet=False):
                  'flames': f.get('flames', 40), 'smoke': min(9, f.get('smoke', 6)), 'houses': burned.get(f.get('name', 'fire'), 0)}
             if f.get('origin'): e['origin'] = list(ctx.P.L(*f['origin']))
             if f.get('style'): e['style'] = f['style']; e['rebuild'] = f.get('rebuild_years', 3)   # opt-in: build_render disegna l'incendio v2 ('blaze')
+            if f.get('soft_flames'): e['soft_flames'] = True
             fj.append(e)
         json.dump(fj, open(os.path.join(D, 'fires.json'), 'w'))
     if H.get('floods'):   # piene: acqua fangosa sul DEM, vedi build_render.py (DATA/floods.json)

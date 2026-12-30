@@ -1,0 +1,92 @@
+San Francisco: regia automatica (kit/regia_kit.py)
+
+Durata 8:10.0  fotogrammi 11760  inquadrature 3  stacco medio ogni 163.3 s
+Musica: waking_monument  b_start 238.5  notte None
+
+ANCORE (video -> anno):
+   0:00.0   1849.00  
+   0:00.5   1849.00  
+   0:01.0   1849.00  
+   7:52.5   2026.00  
+
+SOSTE (video -> anni):
+  0:04.4-0:09.4  1849.0->1849.0  A town on a cold, sandy tip  [forza 0.0]
+  0:09.4-0:21.4  1849.0->1849.0  1776: a fort and a mission  [forza 0.0]
+  0:21.5-0:26.5  1849.1->1849.1  Named after a mint  [forza 0.0]
+  0:26.6-0:31.6  1849.3->1849.3  25 times bigger  [forza 0.0]
+  0:31.8-0:36.8  1849.5->1849.5  The ship that became a hotel  [forza 0.0]
+  0:37.9-0:42.9  1851.3->1851.3  Burned again  [forza 0.0]
+  0:44.3-0:49.3  1853.5->1853.5  Building on the bay  [forza 0.0]
+  0:52.8-0:57.8  1858.8->1858.8  The girl who chased fires  [forza 0.0]
+  0:58.4-1:03.4  1859.7->1859.7  Emperor of the United States  [forza 0.0]
+  1:04.5-1:09.5  1861.4->1861.4  Guns in the bay  [forza 0.0]
+  1:13.1-1:18.1  1867.0->1867.0  Goodbye, Mission Bay  [forza 0.0]
+  1:22.3-1:27.3  1873.4->1873.4  Jeans get rivets  [forza 0.0]
+  1:27.4-1:32.4  1873.6->1873.6  Too steep for horses  [forza 0.0]
+  1:36.2-1:41.2  1879.5->1879.5  Forest on sand dunes  [forza 0.0]
+  1:44.8-1:49.8  1885.0->1885.0  Victorian rows  [forza 0.0]
+  1:57.1-2:09.1  1896.2->1896.2  A swimming palace by the ocean  [forza 0.0]
+  2:10.6-2:22.6  1898.5->1898.5  The front door of the city  [forza 0.0]
+  2:23.2-2:35.2  1899.5->1899.5  A city hall 27 years late  [forza 0.0]
+  2:39.7-2:44.7  1906.3->1906.3  5:12 a.m., April 18  [forza 0.0]
+  2:44.7-2:49.7  1906.3->1906.3  Then the fire  [forza 0.0]
+  2:49.7-2:54.7  1906.3->1906.3  The little golden hydrant  [forza 0.0]
+  2:54.7-2:59.7  1906.3->1906.3  Kitchens on the sidewalk  [forza 0.0]
+  3:01.1-3:06.1  1908.5->1908.5  Back, fast  [forza 0.0]
+  3:08.4-3:13.4  1912.0->1912.0  Run from bay to breakers  [forza 0.0]
+  3:14.7-3:19.7  1914.0->1914.0  New land for a party  [forza 0.0]
+  3:20.4-3:32.4  1915.1->1915.1  The Tower of Jewels  [forza 0.0]
+  3:32.6-3:44.6  1915.5->1915.5  Built to fall apart  [forza 0.0]
+  3:45.0-3:57.0  1916.0->1916.0  City Hall, round two  [forza 0.0]
+  4:04.8-4:09.8  1928.0->1928.0  The bank that built a pyramid  [forza 0.0]
+  4:13.5-4:25.5  1933.7->1933.7  Lillie's tower  [forza 0.0]
+  4:25.8-4:30.8  1934.2->1934.2  They said it could not be done  [forza 0.0]
+  4:31.1-4:43.1  1934.6->1934.6  The Rock  [forza 0.0]
+  4:44.5-4:49.5  1936.9->1936.9  Over the bay to Oakland  [forza 0.0]
+  4:49.9-4:54.9  1937.4->1937.4  A day on foot  [forza 0.0]
+  4:56.0-5:01.0  1939.1->1939.1  An island made for a fair  [forza 0.0]
+  5:08.7-5:13.7  1951.0->1951.0  The fisherman's son  [forza 0.0]
+  5:18.5-5:23.5  1958.3->1958.3  Giants go west  [forza 0.0]
+  5:24.0-5:29.0  1959.1->1959.1  A freeway on the waterfront  [forza 0.0]
+  5:34.5-5:39.5  1967.5->1967.5  Summer of Love  [forza 0.0]
+  5:41.0-5:46.0  1969.9->1969.9  Indians of All Tribes  [forza 0.0]
+  5:47.8-5:59.8  1972.7->1972.7  The Pyramid  [forza 0.0]
+  6:03.9-6:15.9  1978.9->1978.9  A black day at City Hall  [forza 0.0]
+  6:17.9-6:22.9  1982.1->1982.1  The Catch  [forza 0.0]
+  6:28.0-6:33.0  1989.8->1989.8  5:04 p.m., October 17  [forza 0.0]
+  6:33.1-6:38.1  1990.0->1990.0  New neighbors at Pier 39  [forza 0.0]
+  6:39.1-6:51.1  1991.5->1991.5  The freeway comes down  [forza 0.0]
+  6:56.8-7:01.8  2000.3->2000.3  A ballpark by the water  [forza 0.0]
+  7:03.5-7:15.5  2003.0->2003.0  A market under the clock  [forza 0.0]
+  7:21.4-7:26.4  2012.0->2012.0  South of Market goes up  [forza 0.0]
+  7:30.3-7:42.3  2018.0->2018.0  Salesforce Tower  [forza 0.0]
+  7:44.9-7:49.9  2022.0->2022.0  Still on the edge  [forza 0.0]
+
+ANNO OGNI 30 s:
+  0:00   1849.0  (0.00 anni/s)
+  0:30   1849.3  (0.00 anni/s)
+  1:00   1859.7  (0.00 anni/s)
+  1:30   1873.6  (0.00 anni/s)
+  2:00   1896.2  (0.00 anni/s)
+  2:30   1899.5  (0.00 anni/s)
+  3:00   1906.8  (1.54 anni/s)
+  3:30   1915.1  (0.00 anni/s)
+  4:00   1920.7  (1.54 anni/s)
+  4:30   1934.2  (0.00 anni/s)
+  5:00   1939.1  (0.00 anni/s)
+  5:30   1960.6  (1.54 anni/s)
+  6:00   1972.9  (1.26 anni/s)
+  6:30   1989.8  (0.00 anni/s)
+  7:00   2000.3  (0.00 anni/s)
+  7:30   2017.5  (1.54 anni/s)
+  8:00   2026.0  (0.00 anni/s)
+
+Velocita fuori dalle soste: mediana 1.54 anni/s, max 1.5 anni/s
+Soste: 51, 353 s (75% del giorno)
+
+AVVISI:
+  - durata 490.0 < modello 511.5: b_start spostato a 238.5 (le ancore di A dopo 226 s cadono)
+  - city_lock: camera riportata sulla citta' per 121 s
+  - hero: 18 inquadrature dedicate ai monumenti isolati
+  - citta' assente 1:04.0-1:07.0: GO vietato (kit/view_gate.py)
+  - citta' assente 4:49.0-4:56.0: GO vietato (kit/view_gate.py)

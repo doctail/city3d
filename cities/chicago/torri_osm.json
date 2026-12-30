@@ -1,0 +1,3062 @@
+[
+{
+"name": "Willis Tower",
+"lat": 41.8787345,
+"lon": -87.6359618,
+"h": 527.0,
+"anno": 1973,
+"sd": "1973",
+"cat": "ok"
+},
+{
+"name": "Trump International Hotel & Tower Chicago",
+"lat": 41.8888728,
+"lon": -87.6264574,
+"h": 423.0,
+"anno": 2009,
+"sd": "2009",
+"cat": "ok"
+},
+{
+"name": "875 N Michigan",
+"lat": 41.8988181,
+"lon": -87.6230946,
+"h": 457.0,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Aon Center",
+"lat": 41.8852816,
+"lon": -87.6215479,
+"h": 346.0,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Franklin Center North Tower",
+"lat": 41.8802888,
+"lon": -87.6347327,
+"h": 306.9,
+"anno": 1992,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Two Prudential Plaza",
+"lat": 41.885418,
+"lon": -87.6227198,
+"h": 303.0,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "311 South Wacker Drive",
+"lat": 41.8774636,
+"lon": -87.6359002,
+"h": 292.9,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "One Prudential Plaza",
+"lat": 41.8849261,
+"lon": -87.6231404,
+"h": 278.0,
+"anno": 2006,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "NEMA Chicago",
+"lat": 41.8669744,
+"lon": -87.6230836,
+"h": 277.2,
+"anno": 2018,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "400 Lake Shore - North Tower",
+"lat": 41.8898749,
+"lon": -87.6148778,
+"h": 267.0,
+"anno": 2007,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Chase Tower",
+"lat": 41.8816195,
+"lon": -87.6301407,
+"h": 260.0,
+"anno": 1969,
+"sd": "1969",
+"cat": "ok"
+},
+{
+"name": "Park Tower",
+"lat": 41.8970803,
+"lon": -87.6253716,
+"h": 257.0,
+"anno": 1927,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "One Bennett Park",
+"lat": 41.8914917,
+"lon": -87.6157218,
+"h": 257.0,
+"anno": 2008,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "Salesforce Tower",
+"lat": 41.8873861,
+"lon": -87.6376602,
+"h": 255.0,
+"anno": 2019,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "110 North Wacker",
+"lat": 41.883754,
+"lon": -87.6374651,
+"h": 249.0,
+"anno": 2019,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "1000M",
+"lat": 41.8699141,
+"lon": -87.6248339,
+"h": 240.0,
+"anno": 2024,
+"sd": "2024",
+"cat": "bassa"
+},
+{
+"name": "300 North LaSalle",
+"lat": 41.888223,
+"lon": -87.6331408,
+"h": 239.12,
+"anno": 2008,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "",
+"lat": 41.8823269,
+"lon": -87.6304344,
+"h": 234.0,
+"anno": 1979,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Chicago Title & Trust Building",
+"lat": 41.884911,
+"lon": -87.6305225,
+"h": 230.0,
+"anno": 1986,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "150 N Riverside",
+"lat": 41.8852801,
+"lon": -87.6384547,
+"h": 229.0,
+"anno": 2017,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "River Point",
+"lat": 41.8861772,
+"lon": -87.6394532,
+"h": 222.0,
+"anno": 2015,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Olympia Centre",
+"lat": 41.8962391,
+"lon": -87.6234942,
+"h": 221.0,
+"anno": 1986,
+"sd": "1986",
+"cat": "ok"
+},
+{
+"name": "330 North Wabash",
+"lat": 41.8886549,
+"lon": -87.6275952,
+"h": 211.84,
+"anno": 1971,
+"sd": "1971",
+"cat": "ok"
+},
+{
+"name": "Waldorf Astoria Chicago",
+"lat": 41.8996921,
+"lon": -87.6276158,
+"h": 209.0,
+"anno": 2008,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "111 South Wacker",
+"lat": 41.8802904,
+"lon": -87.6363171,
+"h": 208.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "181 West Madison",
+"lat": 41.8815803,
+"lon": -87.6333577,
+"h": 207.0,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "71 South Wacker",
+"lat": 41.8809964,
+"lon": -87.6360456,
+"h": 207.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Wolf Point East",
+"lat": 41.8877919,
+"lon": -87.6367607,
+"h": 207.0,
+"anno": 1975,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "340 on the Park",
+"lat": 41.8847936,
+"lon": -87.6188059,
+"h": 205.0,
+"anno": 2007,
+"sd": "2007",
+"cat": "ok"
+},
+{
+"name": "77 West Wacker",
+"lat": 41.8865179,
+"lon": -87.6305507,
+"h": 203.61,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "UBS Tower",
+"lat": 41.8823313,
+"lon": -87.6361424,
+"h": 198.0,
+"anno": 2001,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Richard J. Daley Center",
+"lat": 41.8840956,
+"lon": -87.630206,
+"h": 197.5,
+"anno": 1965,
+"sd": "1965",
+"cat": "ok"
+},
+{
+"name": "55 East Erie",
+"lat": 41.8938662,
+"lon": -87.6260831,
+"h": 197.0,
+"anno": 2002,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "River East Center",
+"lat": 41.8914329,
+"lon": -87.6181949,
+"h": 196.29,
+"anno": 0,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Grand Plaza Apartments",
+"lat": 41.8919203,
+"lon": -87.628553,
+"h": 195.0,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Millennium Centre",
+"lat": 41.8928562,
+"lon": -87.6292351,
+"h": 194.7,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "155 North Wacker",
+"lat": 41.8848281,
+"lon": -87.6363203,
+"h": 194.0,
+"anno": 1954,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "OneEleven",
+"lat": 41.8865122,
+"lon": -87.6314558,
+"h": 192.0,
+"anno": 1986,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "The Heritage at Millennium Park",
+"lat": 41.8840005,
+"lon": -87.6257629,
+"h": 192.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8915507,
+"lon": -87.6123123,
+"h": 197.5,
+"anno": 1967,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Essex on the Park",
+"lat": 41.8714845,
+"lon": -87.6247395,
+"h": 189.0,
+"anno": 1961,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "One Magnificent Mile",
+"lat": 41.9004031,
+"lon": -87.6247615,
+"h": 188.1,
+"anno": 1984,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Chicago Place",
+"lat": 41.8953344,
+"lon": -87.6249444,
+"h": 185.0,
+"anno": 1991,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "30 East Huron Private Residences",
+"lat": 41.8951934,
+"lon": -87.6265636,
+"h": 184.79999999999998,
+"anno": 1980,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Chicago Board of Trade Building",
+"lat": 41.8775057,
+"lon": -87.631783,
+"h": 184.0,
+"anno": 1930,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Heller International Building",
+"lat": 41.8809122,
+"lon": -87.6404132,
+"h": 183.0,
+"anno": 1991,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "151 North Franklin",
+"lat": 41.8848307,
+"lon": -87.6348931,
+"h": 183.0,
+"anno": 2017,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Madison Plaza",
+"lat": 41.8823139,
+"lon": -87.6343433,
+"h": 182.0,
+"anno": 1982,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "353 North Clark",
+"lat": 41.8889278,
+"lon": -87.6301472,
+"h": 190.0,
+"anno": 2009,
+"sd": "2009",
+"cat": "ok"
+},
+{
+"name": "1000 Lake Shore Plaza",
+"lat": 41.9010447,
+"lon": -87.6246498,
+"h": 181.5,
+"anno": 1966,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Grant",
+"lat": 41.8671059,
+"lon": -87.6220366,
+"h": 181.0,
+"anno": 2009,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Clare at Water Tower",
+"lat": 41.8972697,
+"lon": -87.626317,
+"h": 179.0,
+"anno": 0,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Optima Signature",
+"lat": 41.8915111,
+"lon": -87.6215993,
+"h": 179.0,
+"anno": 2015,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "North Pier Tower",
+"lat": 41.8908347,
+"lon": -87.6147718,
+"h": 177.09,
+"anno": 1989,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Crain Communications Building",
+"lat": 41.8848264,
+"lon": -87.6249715,
+"h": 177.4,
+"anno": 1984,
+"sd": "1984",
+"cat": "ok"
+},
+{
+"name": "One South Dearborn",
+"lat": 41.8816523,
+"lon": -87.6287331,
+"h": 174.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Loews Chicago Downtown",
+"lat": 41.8898641,
+"lon": -87.6190926,
+"h": 174.0,
+"anno": 2017,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "Onterie Center",
+"lat": 41.8938587,
+"lon": -87.6162527,
+"h": 173.74,
+"anno": 1985,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8953513,
+"lon": -87.6289579,
+"h": 171.6,
+"anno": 1999,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Fordham",
+"lat": 41.8952929,
+"lon": -87.6273143,
+"h": 171.6,
+"anno": 2002,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Parkshore",
+"lat": 41.8856684,
+"lon": -87.6147069,
+"h": 169.0,
+"anno": 1991,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Michigan Plaza South",
+"lat": 41.8860789,
+"lon": -87.6235609,
+"h": 169.0,
+"anno": 1960,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Streeter Place",
+"lat": 41.8922029,
+"lon": -87.6180845,
+"h": 168.76,
+"anno": 2010,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Newberry Plaza",
+"lat": 41.9014234,
+"lon": -87.628896,
+"h": 168.5,
+"anno": 1972,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "BMO Tower",
+"lat": 41.8772668,
+"lon": -87.6399973,
+"h": 168.29999999999998,
+"anno": 1989,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "30 North LaSalle",
+"lat": 41.8828454,
+"lon": -87.6329139,
+"h": 167.0,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "One South Wacker",
+"lat": 41.8815667,
+"lon": -87.6361476,
+"h": 167.0,
+"anno": 1982,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Kluczynski Federal Building",
+"lat": 41.8784548,
+"lon": -87.6298984,
+"h": 166.0,
+"anno": 1975,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Park Millennium",
+"lat": 41.8865964,
+"lon": -87.6215131,
+"h": 166.0,
+"anno": 2002,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "AMLI River North",
+"lat": 41.889771,
+"lon": -87.6307007,
+"h": 165.0,
+"anno": 2013,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Franklin Center South Tower",
+"lat": 41.8797475,
+"lon": -87.6347593,
+"h": 163.9,
+"anno": 1992,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "North Harbor Tower",
+"lat": 41.8854441,
+"lon": -87.6154753,
+"h": 169.0,
+"anno": 1988,
+"sd": "1988",
+"cat": "ok"
+},
+{
+"name": "The Pinnacle",
+"lat": 41.8944957,
+"lon": -87.6271472,
+"h": 163.0,
+"anno": 2004,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Plaza 440",
+"lat": 41.8904775,
+"lon": -87.6274106,
+"h": 161.7,
+"anno": 1991,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The New York Private Residences",
+"lat": 41.9495582,
+"lon": -87.6458651,
+"h": 161.7,
+"anno": 1986,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Windsor at Ontario Place",
+"lat": 41.8936862,
+"lon": -87.6274538,
+"h": 161.7,
+"anno": 1983,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Kingsbury Plaza",
+"lat": 41.8909805,
+"lon": -87.6400454,
+"h": 161.7,
+"anno": 2006,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Park Place Tower",
+"lat": 41.9543929,
+"lon": -87.6472335,
+"h": 161.7,
+"anno": 1930,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "One North LaSalle",
+"lat": 41.8823196,
+"lon": -87.6320267,
+"h": 161.0,
+"anno": 1930,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "35 East Wacker",
+"lat": 41.8865278,
+"lon": -87.6267919,
+"h": 160.65,
+"anno": 1926,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Harbor Point",
+"lat": 41.8849379,
+"lon": -87.6147978,
+"h": 168.0,
+"anno": 1975,
+"sd": "1975",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8907031,
+"lon": -87.6191194,
+"h": 160.0,
+"anno": 2017,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "Kemper Building",
+"lat": 41.8865268,
+"lon": -87.6274295,
+"h": 159.0,
+"anno": 1961,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Columbian",
+"lat": 41.8677568,
+"lon": -87.624658,
+"h": 158.0,
+"anno": 2008,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Club Quarters Hotel, Wacker at Michigan",
+"lat": 41.8876164,
+"lon": -87.6254422,
+"h": 158.0,
+"anno": 1928,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "191 North Wacker",
+"lat": 41.8853711,
+"lon": -87.6364835,
+"h": 157.0,
+"anno": 2002,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "425 South Financial Place",
+"lat": 41.875949,
+"lon": -87.6322273,
+"h": 157.0,
+"anno": 1985,
+"sd": "1985",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8929007,
+"lon": -87.6149528,
+"h": 156.36,
+"anno": 2006,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "",
+"lat": 41.9801626,
+"lon": -87.6546504,
+"h": 156.31,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "LaSalle - Wacker Building",
+"lat": 41.8865139,
+"lon": -87.6320028,
+"h": 156.0,
+"anno": 1930,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1555 North Astor",
+"lat": 41.9110305,
+"lon": -87.6273467,
+"h": 155.1,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Arrive Michigan Avenue",
+"lat": 41.8649089,
+"lon": -87.6245813,
+"h": 155.1,
+"anno": 1898,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Cirrus",
+"lat": 41.8863413,
+"lon": -87.6146275,
+"h": 155.1,
+"anno": 2022,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "321 North Clark",
+"lat": 41.8882523,
+"lon": -87.630618,
+"h": 155.0,
+"anno": 1987,
+"sd": "1987",
+"cat": "ok"
+},
+{
+"name": "Jessie White State of Illinois Building",
+"lat": 41.8803133,
+"lon": -87.6319164,
+"h": 155.0,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "215 West Apartments",
+"lat": 41.8828561,
+"lon": -87.6344603,
+"h": 155.0,
+"anno": 2010,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "10 South LaSalle",
+"lat": 41.8816022,
+"lon": -87.6327621,
+"h": 153.0,
+"anno": 1949,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "120 North LaSalle",
+"lat": 41.8837108,
+"lon": -87.6329637,
+"h": 153.0,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "200 South Wacker",
+"lat": 41.8790348,
+"lon": -87.6373719,
+"h": 152.0,
+"anno": 1981,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Tides",
+"lat": 41.8867038,
+"lon": -87.6180653,
+"h": 152.0,
+"anno": 2007,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Parkview West",
+"lat": 41.8914499,
+"lon": -87.6172536,
+"h": 151.64,
+"anno": 2006,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "NBC Tower",
+"lat": 41.889888,
+"lon": -87.6210333,
+"h": 151.5,
+"anno": 1988,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "50 East Chestnut",
+"lat": 41.8985947,
+"lon": -87.6261633,
+"h": 151.0,
+"anno": 1901,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "727 West Madison",
+"lat": 41.8814138,
+"lon": -87.6468742,
+"h": 150.8,
+"anno": 2020,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "PNC Centre",
+"lat": 41.8823065,
+"lon": -87.6349709,
+"h": 150.0,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "235 West Van Buren Street",
+"lat": 41.8765962,
+"lon": -87.6346578,
+"h": 150.0,
+"anno": 2009,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Wolf Point West",
+"lat": 41.8876319,
+"lon": -87.6382695,
+"h": 150.0,
+"anno": 1975,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "MILA",
+"lat": 41.886113,
+"lon": -87.6249995,
+"h": 149.0,
+"anno": 2014,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Malibu East",
+"lat": 41.9919135,
+"lon": -87.6547545,
+"h": 148.5,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "333 Wacker Drive",
+"lat": 41.8861417,
+"lon": -87.6359838,
+"h": 148.0,
+"anno": 1983,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "AT&T",
+"lat": 41.8814774,
+"lon": -87.640205,
+"h": 148.0,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "33 North LaSalle",
+"lat": 41.8828542,
+"lon": -87.632026,
+"h": 146.0,
+"anno": 1928,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Eugenie Terrace on the Park",
+"lat": 41.9137805,
+"lon": -87.6338344,
+"h": 145.2,
+"anno": 1987,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9331224,
+"lon": -87.6370038,
+"h": 145.2,
+"anno": 1968,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Bankers Building",
+"lat": 41.8790885,
+"lon": -87.6311841,
+"h": 145.0,
+"anno": 1927,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Columbus Plaza",
+"lat": 41.8876183,
+"lon": -87.6212103,
+"h": 143.0,
+"anno": 1980,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "InterContinental Chicago Hotel",
+"lat": 41.8913494,
+"lon": -87.6235459,
+"h": 143.0,
+"anno": 1965,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Omni Chicago Hotel",
+"lat": 41.894724,
+"lon": -87.62493,
+"h": 143.0,
+"anno": 2012,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "73 East Lake",
+"lat": 41.8854206,
+"lon": -87.6254818,
+"h": 143.0,
+"anno": 1927,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Regatta",
+"lat": 41.887171,
+"lon": -87.6162842,
+"h": 142.0,
+"anno": 2007,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "500 North Lake Shore Drive",
+"lat": 41.8914567,
+"lon": -87.6147751,
+"h": 142.0,
+"anno": 2013,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Plaza on DeWitt",
+"lat": 41.8986722,
+"lon": -87.6196585,
+"h": 141.9,
+"anno": 1966,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Walton Residence",
+"lat": 41.9002351,
+"lon": -87.6251874,
+"h": 141.9,
+"anno": 1984,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "East Point",
+"lat": 41.9927425,
+"lon": -87.6544527,
+"h": 141.9,
+"anno": 1970,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "James House",
+"lat": 41.9104076,
+"lon": -87.6326976,
+"h": 141.9,
+"anno": 1971,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "200 N Dearborn",
+"lat": 41.8860681,
+"lon": -87.6299118,
+"h": 141.0,
+"anno": 1989,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Randolph Tower",
+"lat": 41.8848347,
+"lon": -87.6336297,
+"h": 140.8,
+"anno": 1929,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Residences at Grand Plaza",
+"lat": 41.8921938,
+"lon": -87.629246,
+"h": 140.0,
+"anno": 2002,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Swissotel Chicago",
+"lat": 41.887361,
+"lon": -87.619528,
+"h": 139.0,
+"anno": 1989,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Equitable Building",
+"lat": 41.8896121,
+"lon": -87.6229913,
+"h": 139.0,
+"anno": 1965,
+"sd": "1965",
+"cat": "ok"
+},
+{
+"name": "Eugenie Square",
+"lat": 41.9126095,
+"lon": -87.633569,
+"h": 138.6,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Accenture Tower",
+"lat": 41.8823454,
+"lon": -87.6404856,
+"h": 138.6,
+"anno": 1988,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "2626 North Lakeview",
+"lat": 41.9302456,
+"lon": -87.6399794,
+"h": 138.6,
+"anno": 1968,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Hawthorne House",
+"lat": 41.9451234,
+"lon": -87.642137,
+"h": 138.6,
+"anno": 1966,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.893268,
+"lon": -87.6151002,
+"h": 138.08,
+"anno": 2006,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Residence Inn Chicago Downtown/Loop",
+"lat": 41.8816856,
+"lon": -87.6319511,
+"h": 138.0,
+"anno": 1919,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Riverbend",
+"lat": 41.8874916,
+"lon": -87.6395494,
+"h": 138.0,
+"anno": 2002,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Shoreham",
+"lat": 41.8867214,
+"lon": -87.6168263,
+"h": 137.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Lake & Wells Apartments",
+"lat": 41.8860534,
+"lon": -87.6343934,
+"h": 137.0,
+"anno": 1928,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Fifth Third Center",
+"lat": 41.8787018,
+"lon": -87.6389977,
+"h": 137.0,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "369 Grand",
+"lat": 41.8913107,
+"lon": -87.6378557,
+"h": 136.55,
+"anno": 1949,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "The Reed",
+"lat": 41.8723901,
+"lon": -87.6347514,
+"h": 135.29999999999998,
+"anno": 2023,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "300 South Wacker",
+"lat": 41.8776686,
+"lon": -87.6371271,
+"h": 135.0,
+"anno": 1971,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Optima Center Chicago",
+"lat": 41.8912064,
+"lon": -87.6223014,
+"h": 135.0,
+"anno": 2012,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "1001 South State",
+"lat": 41.8700544,
+"lon": -87.6270777,
+"h": 134.0,
+"anno": 2016,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "Willoughby Tower",
+"lat": 41.8818952,
+"lon": -87.6248704,
+"h": 133.5,
+"anno": 1929,
+"sd": "1929",
+"cat": "ok"
+},
+{
+"name": "225 West Wacker",
+"lat": 41.8862799,
+"lon": -87.6350928,
+"h": 132.0,
+"anno": 1989,
+"sd": "1989",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8841117,
+"lon": -87.6364894,
+"h": 132.0,
+"anno": 1986,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Carlyle",
+"lat": 41.9020067,
+"lon": -87.6247283,
+"h": 132.0,
+"anno": 1967,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9027432,
+"lon": -87.625109,
+"h": 132.0,
+"anno": 1979,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9061682,
+"lon": -87.625847,
+"h": 132.0,
+"anno": 1965,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Silver Tower",
+"lat": 41.8921249,
+"lon": -87.6360126,
+"h": 132.0,
+"anno": 2007,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "McClurg Court Center",
+"lat": 41.8930024,
+"lon": -87.6179661,
+"h": 131.0,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "McClurg Court Center",
+"lat": 41.8932293,
+"lon": -87.6186394,
+"h": 131.0,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "American Medical Association",
+"lat": 41.8914269,
+"lon": -87.6273365,
+"h": 130.0,
+"anno": 2010,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Fairmont Hotel Chicago",
+"lat": 41.886094,
+"lon": -87.6211527,
+"h": 130.0,
+"anno": 1986,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "225 West Randolph",
+"lat": 41.8841137,
+"lon": -87.6347981,
+"h": 130.0,
+"anno": 1966,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Sky55",
+"lat": 41.8660206,
+"lon": -87.6235871,
+"h": 129.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1700 East 56th Street",
+"lat": 41.7936515,
+"lon": -87.583212,
+"h": 128.7,
+"anno": 1970,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Lincoln Park 2550",
+"lat": 41.9290756,
+"lon": -87.6396252,
+"h": 128.7,
+"anno": 0,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Malibu Condominiums",
+"lat": 41.9913151,
+"lon": -87.6548213,
+"h": 128.7,
+"anno": 1971,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9010813,
+"lon": -87.6279886,
+"h": 128.7,
+"anno": 1971,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "2 East Erie",
+"lat": 41.8943418,
+"lon": -87.6276875,
+"h": 128.7,
+"anno": 2002,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9187352,
+"lon": -87.6368677,
+"h": 128.7,
+"anno": 1971,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Walton on the Park",
+"lat": 41.8994291,
+"lon": -87.6287681,
+"h": 128.7,
+"anno": 2010,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Gallery on Wells Apartments",
+"lat": 41.8936014,
+"lon": -87.6338386,
+"h": 128.7,
+"anno": 1973,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "",
+"lat": 41.9023501,
+"lon": -87.6347948,
+"h": 128.7,
+"anno": 2020,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "The Elm at Clark",
+"lat": 41.9026136,
+"lon": -87.6318399,
+"h": 128.7,
+"anno": 1988,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Old Town Park III",
+"lat": 41.9024887,
+"lon": -87.6358564,
+"h": 128.7,
+"anno": 2020,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "Skybridge",
+"lat": 41.882741,
+"lon": -87.6467011,
+"h": 128.0,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "444 North Michigan",
+"lat": 41.89069,
+"lon": -87.6247891,
+"h": 128.0,
+"anno": 1976,
+"sd": "1976",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8993912,
+"lon": -87.6278871,
+"h": 126.0,
+"anno": 2008,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Northern Trust Bank",
+"lat": 41.8797266,
+"lon": -87.6364044,
+"h": 126.0,
+"anno": 1973,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "150 South Wacker",
+"lat": 41.8796557,
+"lon": -87.637474,
+"h": 126.0,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Pittsfield Building",
+"lat": 41.8829527,
+"lon": -87.6257356,
+"h": 125.39999999999999,
+"anno": 1927,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Hallmark",
+"lat": 41.9359867,
+"lon": -87.6374288,
+"h": 125.39999999999999,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "3150 North Lake Shore Drive",
+"lat": 41.9389537,
+"lon": -87.6387764,
+"h": 125.39999999999999,
+"anno": 1963,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Heitman Center",
+"lat": 41.8853865,
+"lon": -87.6330162,
+"h": 125.0,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "State & Chestnut",
+"lat": 41.8980787,
+"lon": -87.6277678,
+"h": 125.0,
+"anno": 2016,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Onni Fulton Market",
+"lat": 41.8883531,
+"lon": -87.6461849,
+"h": 125.0,
+"anno": 2013,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Two First National Building",
+"lat": 41.8813001,
+"lon": -87.6311922,
+"h": 124.0,
+"anno": 1973,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8797503,
+"lon": -87.6341684,
+"h": 124.0,
+"anno": 1992,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Museum Tower",
+"lat": 41.8661569,
+"lon": -87.6213838,
+"h": 124.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Time-Life Building",
+"lat": 41.8922134,
+"lon": -87.6196978,
+"h": 123.14,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Montgomery",
+"lat": 41.8960087,
+"lon": -87.6421812,
+"h": 123.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Palmolive Building",
+"lat": 41.8997698,
+"lon": -87.6235093,
+"h": 122.1,
+"anno": 1929,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Regents Park South",
+"lat": 41.8027713,
+"lon": -87.5848115,
+"h": 122.1,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Cascade",
+"lat": 41.8865447,
+"lon": -87.6154378,
+"h": 122.1,
+"anno": 0,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "Metropolitan Tower",
+"lat": 41.8779651,
+"lon": -87.6248964,
+"h": 122.1,
+"anno": 1924,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Millennium Park Plaza",
+"lat": 41.8852435,
+"lon": -87.6241455,
+"h": 122.0,
+"anno": 1982,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Avondale Center",
+"lat": 41.8823026,
+"lon": -87.6311885,
+"h": 122.0,
+"anno": 1922,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8886989,
+"lon": -87.6493066,
+"h": 122.0,
+"anno": 2022,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "Ralph H. Metcalfe Federal Building",
+"lat": 41.8776965,
+"lon": -87.6304358,
+"h": 121.0,
+"anno": 1991,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "333 North Michigan",
+"lat": 41.8878105,
+"lon": -87.6242101,
+"h": 121.0,
+"anno": 1927,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Marmon Building",
+"lat": 41.8828534,
+"lon": -87.634997,
+"h": 120.0,
+"anno": 1986,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8847644,
+"lon": -87.6373521,
+"h": 120.0,
+"anno": 1971,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8952156,
+"lon": -87.6231834,
+"h": 120.0,
+"anno": 1973,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Buckingham",
+"lat": 41.8848128,
+"lon": -87.6179561,
+"h": 119.0,
+"anno": 1982,
+"sd": "1982",
+"cat": "ok"
+},
+{
+"name": "The Chicagoan",
+"lat": 41.8963895,
+"lon": -87.6258981,
+"h": 118.8,
+"anno": 1989,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Boeing World Headquarters",
+"lat": 41.8838236,
+"lon": -87.6387644,
+"h": 171.0,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Regents Park North",
+"lat": 41.8036654,
+"lon": -87.5848319,
+"h": 118.8,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Chestnut Tower",
+"lat": 41.8976031,
+"lon": -87.632319,
+"h": 118.8,
+"anno": 2000,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1212 Lake Shore Drive Condominium",
+"lat": 41.9045546,
+"lon": -87.6254787,
+"h": 118.8,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9090078,
+"lon": -87.6266025,
+"h": 118.8,
+"anno": 1967,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Chandler",
+"lat": 41.8871452,
+"lon": -87.6154011,
+"h": 118.0,
+"anno": 2008,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Wells Street Tower",
+"lat": 41.8732105,
+"lon": -87.6333096,
+"h": 118.0,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "41 East 8th Street",
+"lat": 41.8715502,
+"lon": -87.6262519,
+"h": 118.0,
+"anno": 1901,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Fairbanks at Cityfront Place",
+"lat": 41.8913987,
+"lon": -87.6208158,
+"h": 117.91,
+"anno": 2004,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Dirksen Federal Building and US Courthouse",
+"lat": 41.8788181,
+"lon": -87.628962,
+"h": 117.0,
+"anno": 1965,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "George W. Dunne Cook County Administration Building",
+"lat": 41.8828632,
+"lon": -87.6299532,
+"h": 115.5,
+"anno": 1965,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "200 East Delaware",
+"lat": 41.8995141,
+"lon": -87.6212932,
+"h": 115.5,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Pearson",
+"lat": 41.8978879,
+"lon": -87.6194176,
+"h": 115.5,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "2500 North Lakeview",
+"lat": 41.9282163,
+"lon": -87.6397237,
+"h": 115.5,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Flora",
+"lat": 41.8881152,
+"lon": -87.6552977,
+"h": 115.5,
+"anno": 2024,
+"sd": "2024",
+"cat": "assente"
+},
+{
+"name": "33 West Monroe",
+"lat": 41.8803821,
+"lon": -87.6288292,
+"h": 114.0,
+"anno": 1934,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1400 Museum Park",
+"lat": 41.8644854,
+"lon": -87.6236875,
+"h": 114.0,
+"anno": 2007,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Astoria Tower",
+"lat": 41.870823,
+"lon": -87.6270882,
+"h": 113.0,
+"anno": 2009,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Arkadia Tower",
+"lat": 41.8789033,
+"lon": -87.6467837,
+"h": 112.4,
+"anno": 2015,
+"sd": "2015",
+"cat": "assente"
+},
+{
+"name": "Elm Street Plaza",
+"lat": 41.9029182,
+"lon": -87.6304075,
+"h": 112.19999999999999,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1550 North Lake Shore Drive",
+"lat": 41.9109577,
+"lon": -87.6268029,
+"h": 112.19999999999999,
+"anno": 1951,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "South Shore Beach Apartments",
+"lat": 41.7618029,
+"lon": -87.5567049,
+"h": 112.19999999999999,
+"anno": 1968,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1111 South Wabash",
+"lat": 41.8687652,
+"lon": -87.6254055,
+"h": 112.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "K2",
+"lat": 41.8887967,
+"lon": -87.646437,
+"h": 112.0,
+"anno": 2013,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Echelon Chicago",
+"lat": 41.8883866,
+"lon": -87.644004,
+"h": 111.0,
+"anno": 2008,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Kinzie Park Tower",
+"lat": 41.8910071,
+"lon": -87.6422162,
+"h": 111.0,
+"anno": 2000,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "One Illinois Center",
+"lat": 41.8876897,
+"lon": -87.6235768,
+"h": 110.0,
+"anno": 1970,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "990 North Lake Shore Drive",
+"lat": 41.900327,
+"lon": -87.6199686,
+"h": 108.89999999999999,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.7914369,
+"lon": -87.6236394,
+"h": 108.89999999999999,
+"anno": 2008,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1720 S Michigan",
+"lat": 41.8586137,
+"lon": -87.6244282,
+"h": 108.89999999999999,
+"anno": 2007,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Michigan Terrace Condos",
+"lat": 41.8919451,
+"lon": -87.623567,
+"h": 108.89999999999999,
+"anno": 1966,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1133 North Dearborn",
+"lat": 41.9028312,
+"lon": -87.6295117,
+"h": 108.89999999999999,
+"anno": 1988,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Hyatt Regency Chicago",
+"lat": 41.8874924,
+"lon": -87.6222342,
+"h": 108.89999999999999,
+"anno": 1980,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Elle Apartments",
+"lat": 41.8717206,
+"lon": -87.6325817,
+"h": 108.89999999999999,
+"anno": 2017,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "230 West Monroe",
+"lat": 41.8810082,
+"lon": -87.6349153,
+"h": 107.5,
+"anno": 1970,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Florsheim Tower",
+"lat": 41.8860574,
+"lon": -87.6331064,
+"h": 107.0,
+"anno": 1984,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "303 East Wacker",
+"lat": 41.8872914,
+"lon": -87.6202742,
+"h": 106.0,
+"anno": 1979,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Sofitel Chicago Magnificent Mile",
+"lat": 41.8986829,
+"lon": -87.6273173,
+"h": 106.0,
+"anno": 2001,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Linea",
+"lat": 41.8853779,
+"lon": -87.6345989,
+"h": 106.0,
+"anno": 1924,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Park Alexandria",
+"lat": 41.8799169,
+"lon": -87.6420639,
+"h": 106.0,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Americana Towers",
+"lat": 41.9123173,
+"lon": -87.6351985,
+"h": 105.6,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Adler Place",
+"lat": 41.8594759,
+"lon": -87.6204293,
+"h": 105.6,
+"anno": 2009,
+"sd": "2009",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9051017,
+"lon": -87.6255024,
+"h": 105.6,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1111 North Dearborn",
+"lat": 41.9021673,
+"lon": -87.6294391,
+"h": 105.6,
+"anno": 1981,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Two Illinois Center",
+"lat": 41.8869545,
+"lon": -87.6230536,
+"h": 105.6,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Gold Coast Galleria",
+"lat": 41.9013365,
+"lon": -87.6318079,
+"h": 105.6,
+"anno": 1989,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Builders Building",
+"lat": 41.8865126,
+"lon": -87.6332527,
+"h": 104.0,
+"anno": 1986,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Concourse at 203",
+"lat": 41.8860614,
+"lon": -87.6317012,
+"h": 103.0,
+"anno": 1986,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "University Hall",
+"lat": 41.8737759,
+"lon": -87.651001,
+"h": 103.0,
+"anno": 1965,
+"sd": "1965",
+"cat": "ok"
+},
+{
+"name": "Century Tower",
+"lat": 41.8860541,
+"lon": -87.6336591,
+"h": 102.4,
+"anno": 1930,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "1212 South Michigan",
+"lat": 41.8669819,
+"lon": -87.6244214,
+"h": 102.3,
+"anno": 1980,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Bellevue Place",
+"lat": 41.9019058,
+"lon": -87.6256652,
+"h": 102.3,
+"anno": 1971,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8985141,
+"lon": -87.6317193,
+"h": 102.3,
+"anno": 1984,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Aur\u00e9lien",
+"lat": 41.8974373,
+"lon": -87.630847,
+"h": 102.3,
+"anno": 1934,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "TransUnion Building",
+"lat": 41.8778501,
+"lon": -87.6313129,
+"h": 102.0,
+"anno": 1961,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Michigan Plaza North",
+"lat": 41.8864387,
+"lon": -87.6237871,
+"h": 102.0,
+"anno": 1980,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Concord City Centre",
+"lat": 41.8835726,
+"lon": -87.6342177,
+"h": 101.0,
+"anno": 1927,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "525 West Monroe",
+"lat": 41.8802211,
+"lon": -87.6403867,
+"h": 100.5,
+"anno": 1983,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Lancaster",
+"lat": 41.8862462,
+"lon": -87.6160497,
+"h": 99.0,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Vetro",
+"lat": 41.8740675,
+"lon": -87.6333315,
+"h": 99.0,
+"anno": 2009,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "525 Hawthorne",
+"lat": 41.9442344,
+"lon": -87.6421064,
+"h": 99.0,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Hollywood Towers",
+"lat": 41.9860325,
+"lon": -87.6545648,
+"h": 99.0,
+"anno": 1966,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Horizon House",
+"lat": 41.9866482,
+"lon": -87.6544472,
+"h": 99.0,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Long Grove House",
+"lat": 41.8551335,
+"lon": -87.6231711,
+"h": 99.0,
+"anno": 1970,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Astor House",
+"lat": 41.9070499,
+"lon": -87.6281811,
+"h": 99.0,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Chestnut Place Apartments",
+"lat": 41.8984226,
+"lon": -87.6288586,
+"h": 99.0,
+"anno": 1981,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Faulkner House",
+"lat": 41.9096514,
+"lon": -87.6312421,
+"h": 99.0,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Lincoln Park Tower",
+"lat": 41.9180497,
+"lon": -87.6370057,
+"h": 99.0,
+"anno": 1967,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9083579,
+"lon": -87.6264049,
+"h": 99.0,
+"anno": 1984,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "530 Lake Shore Drive",
+"lat": 41.8921294,
+"lon": -87.6149836,
+"h": 99.0,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Parker",
+"lat": 41.8853696,
+"lon": -87.6470691,
+"h": 97.8,
+"anno": 1902,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Imprint",
+"lat": 41.8731583,
+"lon": -87.6303163,
+"h": 96.0,
+"anno": 1983,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "1000 South Clark",
+"lat": 41.8695002,
+"lon": -87.631245,
+"h": 96.0,
+"anno": 2014,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "The Elizabeth",
+"lat": 41.8863317,
+"lon": -87.6582682,
+"h": 96.0,
+"anno": 2024,
+"sd": "2024",
+"cat": "bassa"
+},
+{
+"name": "Pearson on the Park",
+"lat": 41.8978904,
+"lon": -87.6206737,
+"h": 95.69999999999999,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "680 North Lake Shore Drive",
+"lat": 41.8946661,
+"lon": -87.6166669,
+"h": 95.69999999999999,
+"anno": 1926,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Michigan Avenue Tower 1",
+"lat": 41.8659821,
+"lon": -87.6245828,
+"h": 95.69999999999999,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Bel Harbour",
+"lat": 41.9405621,
+"lon": -87.6404466,
+"h": 95.69999999999999,
+"anno": 1967,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Imperial Towers",
+"lat": 41.9601352,
+"lon": -87.6477296,
+"h": 95.69999999999999,
+"anno": 1962,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Granville Beach Condo",
+"lat": 41.994389,
+"lon": -87.6548665,
+"h": 95.69999999999999,
+"anno": 1932,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Granville Tower",
+"lat": 41.9943005,
+"lon": -87.6559632,
+"h": 95.69999999999999,
+"anno": 1970,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Tiara",
+"lat": 41.9935591,
+"lon": -87.654917,
+"h": 95.69999999999999,
+"anno": 1970,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Astor Tower",
+"lat": 41.9060002,
+"lon": -87.6276276,
+"h": 95.69999999999999,
+"anno": 1968,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "John Fewkes Tower",
+"lat": 41.897743,
+"lon": -87.6301309,
+"h": 95.69999999999999,
+"anno": 1967,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Ritchie Tower",
+"lat": 41.9063903,
+"lon": -87.6268617,
+"h": 95.69999999999999,
+"anno": 1964,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Caravel",
+"lat": 41.8935151,
+"lon": -87.6293013,
+"h": 95.69999999999999,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Hemingway House",
+"lat": 41.9160829,
+"lon": -87.6351166,
+"h": 95.69999999999999,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Lowell House",
+"lat": 41.9080941,
+"lon": -87.6311771,
+"h": 95.69999999999999,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Commonwealth Plaza East",
+"lat": 41.9331253,
+"lon": -87.6384606,
+"h": 95.69999999999999,
+"anno": 1955,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.9243997,
+"lon": -87.636988,
+"h": 95.69999999999999,
+"anno": 1978,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "2400 North Lakeview",
+"lat": 41.9258607,
+"lon": -87.6394269,
+"h": 95.69999999999999,
+"anno": 1966,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "3150 North Sheridan",
+"lat": 41.9392251,
+"lon": -87.6398748,
+"h": 95.69999999999999,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Cooper",
+"lat": 41.8725872,
+"lon": -87.6339891,
+"h": 95.69999999999999,
+"anno": 2019,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "Burnham Pointe",
+"lat": 41.8727487,
+"lon": -87.6309576,
+"h": 95.0,
+"anno": 2008,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Esplanade Apartments I",
+"lat": 41.8994776,
+"lon": -87.6195559,
+"h": 92.39999999999999,
+"anno": 1955,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Esplanade Apartments II",
+"lat": 41.8998347,
+"lon": -87.6199381,
+"h": 92.39999999999999,
+"anno": 1958,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "5000 East End Building",
+"lat": 41.8040818,
+"lon": -87.5857762,
+"h": 92.39999999999999,
+"anno": 1928,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Seven 7 Seven",
+"lat": 41.8721879,
+"lon": -87.6272087,
+"h": 92.39999999999999,
+"anno": 1984,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Noble Square Co-Op",
+"lat": 41.9031417,
+"lon": -87.6654792,
+"h": 92.39999999999999,
+"anno": 1969,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "SoNo",
+"lat": 41.9089822,
+"lon": -87.6502498,
+"h": 92.39999999999999,
+"anno": 2008,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "3600 North Lake Shore Drive",
+"lat": 41.948964,
+"lon": -87.6442043,
+"h": 92.39999999999999,
+"anno": 1959,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Cambridge Manor",
+"lat": 41.8446565,
+"lon": -87.6209281,
+"h": 92.39999999999999,
+"anno": 1971,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Michigan Avenue Tower II",
+"lat": 41.8637752,
+"lon": -87.6245531,
+"h": 92.39999999999999,
+"anno": 2007,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Eliot House",
+"lat": 41.9053957,
+"lon": -87.6318763,
+"h": 92.39999999999999,
+"anno": 1962,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "State Tower",
+"lat": 41.9048199,
+"lon": -87.6290576,
+"h": 92.39999999999999,
+"anno": 1981,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8936437,
+"lon": -87.6213275,
+"h": 92.39999999999999,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Alcott House",
+"lat": 41.9092584,
+"lon": -87.6324733,
+"h": 92.39999999999999,
+"anno": 1960,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Bryant House",
+"lat": 41.9088498,
+"lon": -87.6319561,
+"h": 92.39999999999999,
+"anno": 1962,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Cummings House",
+"lat": 41.9074873,
+"lon": -87.6324228,
+"h": 92.39999999999999,
+"anno": 1962,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Dickinson House",
+"lat": 41.9070565,
+"lon": -87.6319003,
+"h": 92.39999999999999,
+"anno": 1964,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Constellation",
+"lat": 41.9110402,
+"lon": -87.6298048,
+"h": 92.39999999999999,
+"anno": 1967,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Commonwealth Plaza West",
+"lat": 41.9334047,
+"lon": -87.638894,
+"h": 92.39999999999999,
+"anno": 1955,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Paul G. Stewart Apartments II",
+"lat": 41.8207179,
+"lon": -87.616224,
+"h": 92.39999999999999,
+"anno": 1973,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Wade",
+"lat": 41.8938634,
+"lon": -87.6155916,
+"h": 90.83,
+"anno": 1985,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "The Grand on Grand",
+"lat": 41.8918889,
+"lon": -87.6344273,
+"h": 87.0,
+"anno": 2004,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "180 North Jefferson",
+"lat": 41.8854108,
+"lon": -87.6430649,
+"h": 85.0,
+"anno": 2004,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.851934,
+"lon": -87.6182657,
+"h": 50.0,
+"anno": 1998,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8790957,
+"lon": -87.6359056,
+"h": 355.0,
+"anno": 1974,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8872723,
+"lon": -87.6177371,
+"h": 349.0,
+"anno": 2021,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "",
+"lat": 41.8774672,
+"lon": -87.6354008,
+"h": 282.0,
+"anno": 1990,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "Four Seasons Hotel Chicago",
+"lat": 41.899605,
+"lon": -87.6250371,
+"h": 265.4,
+"anno": 1988,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "",
+"lat": 41.8865131,
+"lon": -87.6201516,
+"h": 261.8,
+"anno": 2008,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "Water Tower Place",
+"lat": 41.8978515,
+"lon": -87.6223574,
+"h": 261.0,
+"anno": 1976,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8812649,
+"lon": -87.6255733,
+"h": 249.56,
+"anno": 1902,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "",
+"lat": 41.8848454,
+"lon": -87.6199063,
+"h": 227.0,
+"anno": 1899,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "",
+"lat": 41.8864295,
+"lon": -87.6290953,
+"h": 193.55,
+"anno": 1988,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8776376,
+"lon": -87.6322704,
+"h": 184.0,
+"anno": 1930,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.877399,
+"lon": -87.6256537,
+"h": 183.0,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8798034,
+"lon": -87.6288558,
+"h": 180.0,
+"anno": 2003,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8882082,
+"lon": -87.6284867,
+"h": 179.2,
+"anno": 1967,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8879577,
+"lon": -87.6291397,
+"h": 179.2,
+"anno": 1962,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8872113,
+"lon": -87.6170966,
+"h": 179.0,
+"anno": 2021,
+"sd": "",
+"cat": "assente"
+},
+{
+"name": "",
+"lat": 41.8801732,
+"lon": -87.625727,
+"h": 178.0,
+"anno": 1972,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8797541,
+"lon": -87.6326947,
+"h": 175.0,
+"anno": 1985,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8899104,
+"lon": -87.6257827,
+"h": 166.0,
+"anno": 0,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8797803,
+"lon": -87.6315646,
+"h": 163.0,
+"anno": 1934,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8979725,
+"lon": -87.6252347,
+"h": 161.0,
+"anno": 1974,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "",
+"lat": 41.8932592,
+"lon": -87.6169226,
+"h": 157.0,
+"anno": 1964,
+"sd": "",
+"cat": "bassa"
+},
+{
+"name": "",
+"lat": 41.8923974,
+"lon": -87.6190165,
+"h": 156.67,
+"anno": 2005,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "400 East Ohio Street",
+"lat": 41.8928381,
+"lon": -87.6174108,
+"h": 154.0,
+"anno": 1983,
+"sd": "",
+"cat": "ok"
+},
+{
+"name": "",
+"lat": 41.8849961,
+"lon": -87.6501643,
+"h": 151.0,
+"anno": 2006,
+"sd": "",
+"cat": "bassa"
+}
+]

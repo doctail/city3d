@@ -1,0 +1,648 @@
+{
+ "didascalie": [],
+ "soste": [],
+ "subscribe_t": 90.0,
+ "cards": [
+  {
+   "t_in": 4.4,
+   "t_out": 9.4,
+   "date": "1849",
+   "title": "A town on a cold, sandy tip",
+   "lines": [
+    "Fog, dunes and steep hills at the mouth of a huge bay.",
+    "Gold was found in 1848. Now the world is coming."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 9.43,
+   "t_out": 21.43,
+   "date": "1849",
+   "title": "1776: a fort and a mission",
+   "lines": [
+    "Spain founds the Presidio and Mission Dolores,",
+    "three weeks apart. Ohlone land for thousands of years."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 21.47,
+   "t_out": 26.47,
+   "date": "1849",
+   "title": "Named after a mint",
+   "lines": [
+    "In 1835 William Richardson settles by the cove.",
+    "The village takes its name from a herb: yerba buena."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 26.6,
+   "t_out": 31.6,
+   "date": "1849",
+   "title": "25 times bigger",
+   "lines": [
+    "About 1,000 people in early 1848.",
+    "About 25,000 by December 1849."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 31.76,
+   "t_out": 36.76,
+   "date": "1849",
+   "title": "The ship that became a hotel",
+   "lines": [
+    "Crews run for the goldfields. The whaler Niantic",
+    "is hauled ashore and rented out as rooms."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 37.92,
+   "t_out": 42.92,
+   "date": "1851",
+   "title": "Burned again",
+   "lines": [
+    "May 1851: fire eats up to three quarters of the town."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 44.33,
+   "t_out": 49.33,
+   "date": "1853",
+   "title": "Building on the bay",
+   "lines": [
+    "Sand, rubble and old hulls push the shore east.",
+    "Today's Financial District sits on the fill."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 52.77,
+   "t_out": 57.77,
+   "date": "1858",
+   "title": "The girl who chased fires",
+   "lines": [
+    "At 15, Lillie Hitchcock cheers on a fire crew.",
+    "Remember her: she'll leave the city a tower."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 58.36,
+   "t_out": 63.36,
+   "date": "1859",
+   "title": "Emperor of the United States",
+   "lines": [
+    "A broke businessman, Joshua Norton, crowns himself.",
+    "The city happily plays along for 20 years."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 64.46,
+   "t_out": 69.46,
+   "date": "1861",
+   "title": "Guns in the bay",
+   "lines": [
+    "As the Civil War starts, Alcatraz",
+    "is a fort with 85 cannons."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 73.11,
+   "t_out": 78.11,
+   "date": "1867",
+   "title": "Goodbye, Mission Bay",
+   "lines": [
+    "Refuse and fill start to swallow the shallow bay.",
+    "Railyards and factories follow."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 82.25,
+   "t_out": 87.25,
+   "date": "1873",
+   "title": "Jeans get rivets",
+   "lines": [
+    "May 1873: Levi Strauss and tailor Jacob Davis",
+    "patent riveted work pants."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 87.4,
+   "t_out": 92.4,
+   "date": "1873",
+   "title": "Too steep for horses",
+   "lines": [
+    "Andrew Hallidie's first cable car",
+    "rolls down Clay Street."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 96.23,
+   "t_out": 101.23,
+   "date": "1879",
+   "title": "Forest on sand dunes",
+   "lines": [
+    "Golden Gate Park was mostly drifting sand.",
+    "By 1879, about 155,000 trees hold it down."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 104.81,
+   "t_out": 109.81,
+   "date": "1885",
+   "title": "Victorian rows",
+   "lines": [
+    "Block after block of wooden houses",
+    "covers the Western Addition."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 117.09,
+   "t_out": 129.09,
+   "date": "1896",
+   "title": "A swimming palace by the ocean",
+   "lines": [
+    "Adolph Sutro opens the Sutro Baths,",
+    "huge glass-roofed pools above the surf."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 130.61,
+   "t_out": 142.61,
+   "date": "1898",
+   "title": "The front door of the city",
+   "lines": [
+    "The Ferry Building opens. Its 245-foot clock tower",
+    "greets everyone arriving by water."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 143.24,
+   "t_out": 155.24,
+   "date": "1899",
+   "title": "A city hall 27 years late",
+   "lines": [
+    "Started in 1871, finally done.",
+    "It will stand for seven years."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 159.66,
+   "t_out": 164.66,
+   "date": "1906",
+   "title": "5:12 a.m., April 18",
+   "lines": [
+    "A great earthquake on the San Andreas Fault",
+    "throws the city out of bed."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 164.66,
+   "t_out": 169.66,
+   "date": "1906",
+   "title": "Then the fire",
+   "lines": [
+    "Broken mains, little water. It burns for three days",
+    "and takes about 25,000 buildings."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 169.66,
+   "t_out": 174.66,
+   "date": "1906",
+   "title": "The little golden hydrant",
+   "lines": [
+    "At 20th and Church one hydrant kept flowing,",
+    "the story goes, and helped save the Mission."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 174.68,
+   "t_out": 179.68,
+   "date": "1906",
+   "title": "Kitchens on the sidewalk",
+   "lines": [
+    "Over 200,000 are homeless. Tents fill the parks",
+    "and families cook in the street."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 181.09,
+   "t_out": 186.09,
+   "date": "1908",
+   "title": "Back, fast",
+   "lines": [
+    "New blocks rise on the burned lots",
+    "before the ashes are forgotten."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 188.37,
+   "t_out": 193.37,
+   "date": "1912",
+   "title": "Run from bay to breakers",
+   "lines": [
+    "New Year's Day 1912: the first Cross City Race.",
+    "Today it is half race, half costume party."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 194.67,
+   "t_out": 199.67,
+   "date": "1914",
+   "title": "New land for a party",
+   "lines": [
+    "Mud, sand and quake rubble fill the Marina",
+    "for a world fair."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 200.41,
+   "t_out": 212.41,
+   "date": "1915",
+   "title": "The Tower of Jewels",
+   "lines": [
+    "The Panama-Pacific Expo opens with a 435-foot tower",
+    "hung with more than 100,000 cut glass gems."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 212.64,
+   "t_out": 224.64,
+   "date": "1915",
+   "title": "Built to fall apart",
+   "lines": [
+    "Most palaces are plaster and burlap. One is loved",
+    "too much to lose: the Palace of Fine Arts."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 224.96,
+   "t_out": 236.96,
+   "date": "1916",
+   "title": "City Hall, round two",
+   "lines": [
+    "The new dome is finished in time",
+    "for the World's Fair."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 244.77,
+   "t_out": 249.77,
+   "date": "1928",
+   "title": "The bank that built a pyramid",
+   "lines": [
+    "A. P. Giannini founds Transamerica.",
+    "Its name will end up on the skyline."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 253.48,
+   "t_out": 265.48,
+   "date": "1933",
+   "title": "Lillie's tower",
+   "lines": [
+    "The fire-chasing girl left money to beautify the city.",
+    "On Telegraph Hill it becomes Coit Tower."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 265.8,
+   "t_out": 270.8,
+   "date": "1934",
+   "title": "They said it could not be done",
+   "lines": [
+    "Work began in January 1933. Two towers go up,",
+    "746 feet above the water."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 271.06,
+   "t_out": 283.06,
+   "date": "1934",
+   "title": "The Rock",
+   "lines": [
+    "Alcatraz becomes a federal prison.",
+    "America's most famous address for bad guys."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 284.53,
+   "t_out": 289.53,
+   "date": "1936",
+   "title": "Over the bay to Oakland",
+   "lines": [
+    "The Bay Bridge opens,",
+    "six months before the Golden Gate."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 289.89,
+   "t_out": 294.89,
+   "date": "1937",
+   "title": "A day on foot",
+   "lines": [
+    "About 200,000 people walk, run and roller-skate",
+    "over the new Golden Gate Bridge."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 295.99,
+   "t_out": 300.99,
+   "date": "1939",
+   "title": "An island made for a fair",
+   "lines": [
+    "Treasure Island, built from dredged bay sand,",
+    "hosts the 1939 world exposition."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 308.73,
+   "t_out": 313.73,
+   "date": "1951",
+   "title": "The fisherman's son",
+   "lines": [
+    "Joe DiMaggio grew up in North Beach,",
+    "the son of a fisherman."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 318.47,
+   "t_out": 323.47,
+   "date": "1958",
+   "title": "Giants go west",
+   "lines": [
+    "Major league baseball reaches San Francisco:",
+    "the Giants move west from New York."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 324.0,
+   "t_out": 329.0,
+   "date": "1959",
+   "title": "A freeway on the waterfront",
+   "lines": [
+    "The Embarcadero Freeway cuts the Ferry Building",
+    "off from the city."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 334.46,
+   "t_out": 339.46,
+   "date": "1967",
+   "title": "Summer of Love",
+   "lines": [
+    "Thousands of young people flood Haight-Ashbury.",
+    "Flowers optional, music not."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 341.01,
+   "t_out": 346.01,
+   "date": "1969",
+   "title": "Indians of All Tribes",
+   "lines": [
+    "Native American activists take over Alcatraz",
+    "and hold it for 19 months."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 347.84,
+   "t_out": 359.84,
+   "date": "1972",
+   "title": "The Pyramid",
+   "lines": [
+    "853 feet on the old shoreline.",
+    "It faced opposition, and got built anyway."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 363.88,
+   "t_out": 375.88,
+   "date": "1978",
+   "title": "A black day at City Hall",
+   "lines": [
+    "Mayor George Moscone and Supervisor Harvey Milk",
+    "are assassinated."
+   ],
+   "sober": true
+  },
+  {
+   "t_in": 377.93,
+   "t_out": 382.93,
+   "date": "1982",
+   "title": "The Catch",
+   "lines": [
+    "Joe Montana to Dwight Clark. Weeks later",
+    "the 49ers win their first Super Bowl."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 387.95,
+   "t_out": 392.95,
+   "date": "1989",
+   "title": "5:04 p.m., October 17",
+   "lines": [
+    "The Loma Prieta quake hits just before a World Series",
+    "game. Fires break out in the Marina."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 393.12,
+   "t_out": 398.12,
+   "date": "1990",
+   "title": "New neighbors at Pier 39",
+   "lines": [
+    "Sea lions take over the boat docks.",
+    "More than 1,700 were there in 2009."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 399.07,
+   "t_out": 411.07,
+   "date": "1991",
+   "title": "The freeway comes down",
+   "lines": [
+    "The quake did the arguing. The waterfront",
+    "and the Ferry Building come back."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 416.77,
+   "t_out": 421.77,
+   "date": "2000",
+   "title": "A ballpark by the water",
+   "lines": [
+    "The Giants open a ballpark in China Basin,",
+    "on a shore that was once bay."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 423.54,
+   "t_out": 435.54,
+   "date": "2003",
+   "title": "A market under the clock",
+   "lines": [
+    "Restored, the Ferry Building turns into a food hall,",
+    "with a farmers market outside."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 441.4,
+   "t_out": 446.4,
+   "date": "2012",
+   "title": "South of Market goes up",
+   "lines": [
+    "Glass towers rise around",
+    "a new transit center."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 450.31,
+   "t_out": 462.31,
+   "date": "2018",
+   "title": "Salesforce Tower",
+   "lines": [
+    "1,070 feet: the new top of the skyline,",
+    "with a light show on its crown."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 464.9,
+   "t_out": 469.9,
+   "date": "2022",
+   "title": "Still on the edge",
+   "lines": [
+    "Fog, hills, faults and all.",
+    "What would you build here next?"
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 1.6,
+   "t_out": 4.4,
+   "num": "I",
+   "title": "Gold Rush Port"
+  },
+  {
+   "t_in": 42.92,
+   "t_out": 44.33,
+   "num": "II",
+   "title": "Sand, Fill and Hills"
+  },
+  {
+   "t_in": 102.01,
+   "t_out": 104.81,
+   "num": "III",
+   "title": "The Wooden Metropolis"
+  },
+  {
+   "t_in": 156.86,
+   "t_out": 159.66,
+   "num": "IV",
+   "title": "Fire and Rebirth"
+  },
+  {
+   "t_in": 193.37,
+   "t_out": 194.67,
+   "num": "V",
+   "title": "The World Comes Back"
+  },
+  {
+   "t_in": 264.6,
+   "t_out": 265.8,
+   "num": "VI",
+   "title": "Bridges"
+  },
+  {
+   "t_in": 322.8,
+   "t_out": 324.0,
+   "num": "VII",
+   "title": "Towers and Counterculture"
+  },
+  {
+   "t_in": 438.6,
+   "t_out": 441.4,
+   "num": "VIII",
+   "title": "The Glass Skyline"
+  }
+ ],
+ "recap": {
+  "t_in": 472.5,
+  "t_out": 477.5,
+  "text": "177 years from one spot in 5 seconds"
+ },
+ "cta": {
+  "t_in": 477.5,
+  "t_out": 482.0,
+  "text": "Which city should grow next? Tell me in the comments"
+ },
+ "sources_card": {
+  "t_in": 482.0,
+  "t_out": 490.0,
+  "items": [
+   "Wikipedia, History of San Francisco",
+   "Wikipedia, Yerba Buena, California",
+   "Wikipedia, Yerba Buena Cove",
+   "Wikipedia, Mission San Francisco de Asis",
+   "Wikipedia, Presidio of San Francisco",
+   "Wikipedia, Niantic (whaling vessel)",
+   "Wikipedia, Boudin Bakery",
+   "Wikipedia, San Francisco Fire of 1851",
+   "Wikipedia, Ghirardelli Chocolate Company",
+   "Wikipedia, Chinatown, San Francisco",
+   "Wikipedia, Emperor Norton",
+   "Wikipedia, Alcatraz Island",
+   "Wikipedia, Coit Tower",
+   "Wikipedia, Golden Gate Park"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}

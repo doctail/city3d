@@ -1,5 +1,7 @@
 # Kit montaggio (Year Built): dal render 3D al video finale
 
+> Nota 30/12/2026: durata del Long non fissa e Short solo dentro la scena vera della citta' (CLAUDE.md, "Durata e Short"). Le indicazioni diverse qui sotto (ritagli del Long, sfondi sfocati, durate fisse) sono storiche.
+
 Tutti i comandi si lanciano dalla radice del repo `city3d`. `<slug>` = nome città (es. `valencia`).
 File per città richiesti in `montaggio/`: `eventi_<slug>.json`, `labels_<slug>.json`, `labs_<slug>.json`
 (`years_<slug>.json` si ricava da `schedule_<slug>.json` se manca; `eventi` si costruisce da `story.montaggio.events` se manca).

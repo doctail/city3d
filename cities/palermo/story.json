@@ -534,15 +534,31 @@
    },
    {
     "y": 1861,
-    "name": "Italy",
+    "name": "Kingdom of Italy",
     "flag_colors": [
      "#008c45",
+     "#f4f5f0",
      "#cd212a"
     ],
+    "flag": "v3savoy",
     "src": [
      "S1"
     ],
-    "conf": "medium"
+    "conf": "high"
+   },
+   {
+    "y": 1946,
+    "name": "Italy",
+    "flag_colors": [
+     "#008c45",
+     "#f4f5f0",
+     "#cd212a"
+    ],
+    "flag": "v3",
+    "src": [
+     "S1"
+    ],
+    "conf": "high"
    }
   ]
  },

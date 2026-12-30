@@ -1,0 +1,45 @@
+[build] edifici 177889 (1s, 795 MB)
+[build] predecessori storici 77579 (1s, 924 MB)
+[build] rilievo sotto gli edifici: max 330 m (8s, 962 MB)
+[build] monumenti: 218 parti; tolti 10 edifici nelle impronte (23s, 964 MB)
+/home/user/city3d/build_render.py:76: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('city'); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new; b = N['Principled BSDF']
+[build] città in 12206 blocchi per anno, 4621713 vertici (47s, 1521 MB)
+/home/user/city3d/build_render.py:274: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('land_' + mode); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new; b = N['Principled BSDF']
+[build] terra in 166 blocchi (52s, 1598 MB)
+/home/user/city3d/build_render.py:55: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']
+/home/user/city3d/build_render.py:264: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('laguna'); m.use_nodes = True; N = m.node_tree.nodes; L = m.node_tree.links.new; b = N['Principled BSDF']
+[build] terra a fasi 190 poligoni in 24 finestre (52s, 1598 MB)
+[build] strade 16378 (52s, 1618 MB)
+[build] ponti 3 (52s, 1618 MB)
+/home/user/city3d/build_render.py:931: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m_ = bpy.data.materials.new(name); m_.use_nodes = True; nt_ = m_.node_tree; N_ = nt_.nodes
+[build] incendio v2 Fire of May 1851 1008 edifici bruciati (53s, 1618 MB)
+[build] incendio v2 Great Fire of 1906 30348 edifici bruciati (214s, 1734 MB)
+[build] incendi 3 (214s, 1734 MB)
+[build] boschi 0 celle in 0 blocchi (214s, 1734 MB)
+[build] isolati 9949 (235s, 1834 MB)
+[build] parchi 197 (237s, 2266 MB)
+[build] terra 63 poligoni (237s, 2266 MB)
+[build] monumenti costruiti: 218 parti (237s, 2266 MB)
+[build] rilievo applicato: 1752474 vertici, massimo 1070 m (248s, 2570 MB)
+[build] monumenti: parti staccate dalla scena: 82 (248s, 2570 MB)
+[build] monumenti uniti: 218 -> 158 oggetti (248s, 2570 MB)
+[build] alberi cotti: 5039337 vertici (251s, 3663 MB)
+/home/user/city3d/build_render.py:1703: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True
+[build] blocchi: 12206 città, 460 statici (251s, 3663 MB)
+[build] dati di costruzione liberati (251s, 3567 MB)
+[build] CPU (251s, 3567 MB)
+[build] denoiser nessuno (251s, 3567 MB)
+[build] render 1 -> 48 480x270 4 campioni (251s, 3567 MB)
+04:17.734  render           | Saved: '/home/user/city3d/cities/sanfrancisco/qa/frames/0009.jpg'
+[build] fotogramma 9: 6.0s (anno 1849)
+04:20.929  render           | Saved: '/home/user/city3d/cities/sanfrancisco/qa/frames/0025.jpg'
+[build] fotogramma 25: 3.2s (anno 1900)
+04:24.314  render           | Saved: '/home/user/city3d/cities/sanfrancisco/qa/frames/0041.jpg'
+[build] fotogramma 41: 3.4s (anno 2026)
+[build] FATTO 3 fotogrammi, 4.20s a fotogramma (264s, 6367 MB)
