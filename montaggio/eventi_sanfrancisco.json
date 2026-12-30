@@ -168,19 +168,8 @@
    "sober": false
   },
   {
-   "t_in": 110.1,
-   "t_out": 115.1,
-   "date": "1870",
-   "title": "Forest on sand dunes",
-   "lines": [
-    "Golden Gate Park begins on drifting sand.",
-    "First job: plant enough to hold the dunes down."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 118.27,
-   "t_out": 123.27,
+   "t_in": 113.27,
+   "t_out": 118.27,
    "date": "1873",
    "title": "Jeans get rivets",
    "lines": [
@@ -190,8 +179,8 @@
    "sober": false
   },
   {
-   "t_in": 123.52,
-   "t_out": 128.52,
+   "t_in": 118.52,
+   "t_out": 123.52,
    "date": "1873",
    "title": "Too steep for horses",
    "lines": [
@@ -201,13 +190,24 @@
    "sober": false
   },
   {
-   "t_in": 132.26,
-   "t_out": 137.26,
+   "t_in": 127.26,
+   "t_out": 132.26,
    "date": "1877",
    "title": "The hills fill up",
    "lines": [
     "Cable lines open Nob Hill and beyond",
     "to new houses."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 135.02,
+   "t_out": 140.02,
+   "date": "1879",
+   "title": "Forest on sand dunes",
+   "lines": [
+    "Golden Gate Park was mostly drifting sand.",
+    "By 1879, about 155,000 trees hold it down."
    ],
    "sober": false
   },

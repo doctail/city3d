@@ -301,7 +301,8 @@
    "water2": "#294e5d",
    "water_spec": 0.06,
    "water_rough": 0.25,
-   "water_glint": 0.45
+   "water_glint": 0.45,
+   "hedge": "#4e5838"
   }
  },
  "sources": {
@@ -372,7 +373,7 @@
   "S14": {
    "url": "https://en.wikipedia.org/wiki/Golden_Gate_Park",
    "title": "Wikipedia, Golden Gate Park",
-   "quote": "Carved out of sand and shore dunes; dunes covered three quarters of the park"
+   "quote": "Dunes covered three quarters of the park; 155,000 trees planted by 1879"
   },
   "S15": {
    "url": "https://en.wikipedia.org/wiki/San_Franciscan_Nights",
@@ -2781,7 +2782,8 @@
     "drum_h": 18,
     "c": "#cfc8b8",
     "dome_c": "#7f8a86",
-    "plan": "cross"
+    "plan": "cross",
+    "roof_c": "#98968e"
    },
    "phases": [
     {
@@ -2814,7 +2816,8 @@
     "drum_h": 28,
     "c": "#dcd8cc",
     "dome_c": "#6f777c",
-    "plan": "cross"
+    "plan": "cross",
+    "roof_c": "#a7a59c"
    },
    "phases": [
     {
@@ -3468,18 +3471,21 @@
     {
      "target": "Ferry Building",
      "titles": [
-      "Kitchens on the sidewalk"
+      "Kitchens on the sidewalk",
+      "Back, fast"
      ],
      "cam": [
-      -7200,
-      -950,
-      850
+      300,
+      -2400,
+      2300
      ],
      "look": [
-      -4900,
-      -500
+      500,
+      900
      ],
-     "blend": 3
+     "blend": 3,
+     "sweep": 25,
+     "tail": 2.0
     },
     {
      "target": "Ferry Building",
@@ -3865,17 +3871,17 @@
     "target": "area:[37.7720,-122.3950,700]"
    },
    {
-    "y": 1870.5,
+    "y": 1879.5,
     "title": "Forest on sand dunes",
     "lines": [
-     "Golden Gate Park begins on drifting sand.",
-     "First job: plant enough to hold the dunes down."
+     "Golden Gate Park was mostly drifting sand.",
+     "By 1879, about 155,000 trees hold it down."
     ],
     "hold_s": 5,
     "src": [
      "S14"
     ],
-    "conf": "medium",
+    "conf": "high",
     "shot": "wide",
     "target": "area:[37.7697,-122.4820,1200]"
    },

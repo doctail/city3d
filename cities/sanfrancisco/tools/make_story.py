@@ -21,7 +21,7 @@ src('S10', W + 'Chinatown,_San_Francisco', 'Wikipedia, Chinatown, San Francisco'
 src('S11', W + 'Emperor_Norton', 'Wikipedia, Emperor Norton', 'Declared himself Emperor in 1859; bankrupt 1856; died 1880')
 src('S12', W + 'Alcatraz_Island', 'Wikipedia, Alcatraz Island', '85 cannons in 1861; main cell block completed 1912')
 src('S13', W + 'Coit_Tower', 'Wikipedia, Coit Tower', 'Lillie Hitchcock Coit (1843-1929); tower 64 m built 1932-1933')
-src('S14', W + 'Golden_Gate_Park', 'Wikipedia, Golden Gate Park', 'Carved out of sand and shore dunes; dunes covered three quarters of the park')
+src('S14', W + 'Golden_Gate_Park', 'Wikipedia, Golden Gate Park', 'Dunes covered three quarters of the park; 155,000 trees planted by 1879')
 src('S15', W + 'San_Franciscan_Nights', 'Wikipedia, San Franciscan Nights', 'Calls the coldest winter line an apocryphal Mark Twain saying')
 src('S16', W + 'Levi_Strauss_%26_Co.', 'Wikipedia, Levi Strauss & Co.', 'May 20, 1873: patent for riveted work pants, with tailor Jacob Davis')
 src('S17', W + 'San_Francisco_cable_car_system', 'Wikipedia, San Francisco cable car system', 'Clay Street Hill Railroad inaugural run, 2 August 1873')
@@ -101,7 +101,7 @@ C(1859.71, 'Emperor of the United States', 'A broke businessman, Joshua Norton, 
 C(1861.4, 'Guns in the bay', 'As the Civil War starts, Alcatraz', 'is a fort with 85 cannons.', 'S12', ALC)
 C(1864.5, 'Over the hills', 'The town spills south of Market Street', 'and climbs toward the western dunes.', 'S1', SOMA, conf='low')
 C(1867.0, 'Goodbye, Mission Bay', 'Refuse and fill start to swallow the shallow bay.', 'Railyards and factories follow.', 'S49', 'area:[37.7720,-122.3950,700]', conf='low')
-C(1870.5, 'Forest on sand dunes', 'Golden Gate Park begins on drifting sand.', 'First job: plant enough to hold the dunes down.', 'S14', GGPARK, conf='medium', shot='wide')
+C(1879.5, 'Forest on sand dunes', 'Golden Gate Park was mostly drifting sand.', 'By 1879, about 155,000 trees hold it down.', 'S14', GGPARK, conf='high', shot='wide')
 C(1873.38, 'Jeans get rivets', 'May 1873: Levi Strauss and tailor Jacob Davis', 'patent riveted work pants.', 'S16', DOWNTOWN, 'people', 'high')
 C(1873.6, 'Too steep for horses', "Andrew Hallidie's first cable car", 'rolls down Clay Street.', 'S17', NOB, 'tradition', 'high')
 C(1877.0, 'The hills fill up', 'Cable lines open Nob Hill and beyond', 'to new houses.', 'S17 S1', NOB, conf='low')
@@ -269,8 +269,8 @@ landmarks = [
     LM('Mission Dolores', 'church', [37.76439, -122.42703], 1788, 1791.6, 'S4', {'l': 38, 'w': 12, 'nave_h': 10, 'tower_h': 13, 'c': WHITE, 'roof_c': '#8a5a48', 'ang': 0}, 'high'),
     LM('Ferry Building', 'generic_footprint', [37.7955, -122.3937], 1896, 1898.5, 'S24', {'h': 14, 'c': '#cfc6b0', 'roof': 'hip', 'roof_h': 7, 'roof_c': '#6f6a66'}, 'high', footprint='auto'),
     LM('Ferry Building clock tower', 'tower_square', [37.7955, -122.3937], 1897, 1898.53, 'S24', {'w': 12, 'h': 75, 'c': '#d8d2c2', 'roof': 'lantern'}, 'high', label=False),
-    LM('Old City Hall', 'church_dome', [37.7790, -122.4152], 1871, 1899.4, 'S25', {'size': 60, 'base_h': 20, 'drum_h': 18, 'c': '#cfc8b8', 'dome_c': '#7f8a86', 'plan': 'cross'}, 'low', demolished=[1906.296, 1906.31]),
-    LM('City Hall', 'church_dome', [37.77919, -122.41914], 1913.3, 1915.95, 'S25', {'size': 100, 'base_h': 28, 'drum_r': 17, 'drum_h': 28, 'c': '#dcd8cc', 'dome_c': '#6f777c', 'plan': 'cross'}, 'medium', footprint='auto'),
+    LM('Old City Hall', 'church_dome', [37.7790, -122.4152], 1871, 1899.4, 'S25', {'size': 60, 'base_h': 20, 'drum_h': 18, 'c': '#cfc8b8', 'dome_c': '#7f8a86', 'plan': 'cross', 'roof_c': '#98968e'}, 'low', demolished=[1906.296, 1906.31]),
+    LM('City Hall', 'church_dome', [37.77919, -122.41914], 1913.3, 1915.95, 'S25', {'size': 100, 'base_h': 28, 'drum_r': 17, 'drum_h': 28, 'c': '#dcd8cc', 'dome_c': '#6f777c', 'plan': 'cross', 'roof_c': '#a7a59c'}, 'medium', footprint='auto'),
     LM('Sutro Baths', 'hall_market', [37.7803, -122.5133], 1894, 1896.2, 'S23', {'l': 150, 'w': 70, 'h': 9, 'domes': False, 'ang': 75, 'c': '#d9d3c4'}, 'medium', demolished=1966.5),
     LM('Tower of Jewels', 'tower_square', [37.8038, -122.4420], 1914, 1915.12, 'S27', {'w': 24, 'h': 133, 'c': '#d9cdb4', 'roof': 'dome'}, 'medium', demolished=[1915.93, 1916.2]),
     LM('Palace of Fine Arts', 'church_dome', [37.80278, -122.44833], 1914, 1915.1, 'S27', {'size': 42, 'base_h': 24, 'plan': 'octagon', 'c': '#c9b59a', 'dome_c': '#8d7a66', 'roof_c': '#9a8069'}, 'medium', footprint='auto'),
@@ -319,7 +319,7 @@ story = {
             'haze': [1.7, 2.35, 3.1], 'sky_ramp': [[1.7, 2.35, 3.1], [0.42, 0.95, 2.2], [1.75, 2.45, 3.2], [1.25, 2.05, 3.15], [0.75, 1.5, 2.85]],
             'sky_glow_col': [0.25, 0.25, 0.25], 'cloud_col': [2.9, 3.0, 3.15], 'bridge_deck': '#8f8a82',
             'grass': '#5d6641', 'tree': '#3a4c30', 'forest_base': '#465535', 'urban_green': '#626c46', 'park_ground': '#56623c',
-            'water': '#1d3c4d', 'water2': '#294e5d', 'water_spec': 0.06, 'water_rough': 0.25, 'water_glint': 0.45,
+            'water': '#1d3c4d', 'water2': '#294e5d', 'water_spec': 0.06, 'water_rough': 0.25, 'water_glint': 0.45, 'hedge': '#4e5838',
         },
     },
     'sources': S,
@@ -344,7 +344,7 @@ story = {
                             {'target': 'Ferry Building', 'titles': ['Forest on sand dunes'], 'cam': [-7600, -950, 900], 'look': [-5000, -500], 'blend': 3},
                             {'target': 'Ferry Building', 'titles': ['A cookie with a fortune'], 'cam': [-5500, -850, 450], 'look': [-4350, -550], 'blend': 3},
                             {'target': 'Ferry Building', 'titles': ['Goodbye, Mission Bay'], 'cam': [3600, -1250, 650], 'look': [2100, -300], 'blend': 3},
-                            {'target': 'Ferry Building', 'titles': ['Kitchens on the sidewalk'], 'cam': [-7200, -950, 850], 'look': [-4900, -500], 'blend': 3},
+                            {'target': 'Ferry Building', 'titles': ['Kitchens on the sidewalk', 'Back, fast'], 'cam': [300, -2400, 2300], 'look': [500, 900], 'blend': 3, 'sweep': 25, 'tail': 2.0},
                             {'target': 'Ferry Building', 'titles': ['An island made for a fair'], 'cam': [5900, 6600, 850], 'look': [4100, 5100], 'blend': 2, 'lift': 500},
                             {'target': 'Ferry Building', 'titles': ['New neighbors at Pier 39'], 'cam': [1350, 4850, 380], 'look': [780, 3750], 'blend': 3},
                             {'target': 'Mission Dolores', 'titles': ['1776: a fort and a mission'], 'cam': [-420, -1560, 270], 'look': [-672, -1150], 'blend': 3},

@@ -212,6 +212,42 @@ land_ = json.load(open(f'{D}/land.json'))
 for q_ in land_:
     if isinstance(q_, dict): q_['holes'] = []
 json.dump(land_, open(f'{D}/land.json', 'w'), separators=(',', ':'))
+# laghi e bacini a quota zero nel rilievo (buchi neri a cratere): quota interpolata dai bordi
+import numpy as np
+from scipy import ndimage
+import shapely
+z_ = np.load(f'{D}/dem.npz'); DEM = z_['D'].astype(float); X0, Y0, CL = float(z_['x0']), float(z_['y0']), float(z_['cell'])
+inner = unary_union_ = None
+from shapely.ops import unary_union
+inner = unary_union([Polygon(q_['ext'] if isinstance(q_, dict) else q_).buffer(0) for q_ in land_]).buffer(-60)
+low = DEM <= 1.0
+yy, xx = np.nonzero(low); ins = shapely.contains_xy(inner, X0 + xx * CL, Y0 + yy * CL)
+cand = np.zeros_like(low); cand[yy[ins], xx[ins]] = True
+lab, nl = ndimage.label(cand); fill = np.zeros_like(low)
+for i_, sl_ in enumerate(ndimage.find_objects(lab), 1):
+    sl2 = tuple(slice(max(0, s.start - 4), s.stop + 4) for s in sl_); m_ = lab[sl2] == i_
+    ring_ = ndimage.binary_dilation(m_, iterations=3) & ~m_
+    if ring_.any() and np.median(DEM[sl2][ring_]) > 8.0: fill[sl2] |= ndimage.binary_dilation(m_, iterations=2)
+for _ in range(800):
+    av = ndimage.uniform_filter(DEM, 3); DEM[fill] = av[fill]
+kw = {k_: z_[k_] for k_ in z_.files}; kw['D'] = DEM.astype(z_['D'].dtype); np.savez_compressed(f'{D}/dem.npz', **kw)
+print('post_build: rilievo, celle di lago riempite', int(fill.sum()))
+# 1849: paese piu' piccolo e sparso; nella Yerba Buena Cove niente vie ne' case prima della colmata (1851)
+import random as _rn
+PLAZA = L(37.7949, -122.4056); PH_ = json.load(open(f'{D}/landphases.json'))
+cove_ = unary_union([Polygon(q_['r']).buffer(8) for q_ in PH_ if 'Cove' in q_.get('name', '')])
+for n_ in ('buildings', 'hist', 'roads'):
+    B_ = json.load(open(f'{D}/{n_}.json')); r_ = _rn.Random(1849); late_ = 0
+    for b_ in B_:
+        if b_['y'] >= 1851.0: continue
+        g_ = Polygon(b_['r']).buffer(0); c_ = g_.representative_point(); far_ = math.dist((c_.x, c_.y), PLAZA)
+        new_ = None
+        if g_.intersects(cove_): new_ = 1851.1
+        elif b_["y"] < 1849.6 and far_ < 1600 and r_.random() > (0.3 if far_ < 220 else 0.1 if far_ < 450 else 0.04): new_ = 1851.02 + 0.3 * r_.random()
+        if new_ is None: continue
+        if 'd' in b_: new_ = min(new_, b_['d'] - 0.05)
+        if new_ > b_['y']: b_['y'] = round(new_, 3); late_ += 1
+    json.dump(B_, open(f'{D}/{n_}.json', 'w')); print('post_build: 1849 rimandati', n_, late_)
 # Alcatraz: scogli a terrazze (l'isola non e' un foglio piatto) e il forte del 1854-1909 (cittadella e cannoni).
 from shapely.geometry import LineString
 isl = Polygon([(-514, 5919), (-411, 5938), (-376, 5905), (-183, 5784), (-100, 5618), (-105, 5601), (-174, 5565), (-215, 5566), (-271, 5618), (-438, 5728), (-516, 5896)])
@@ -243,7 +279,7 @@ if not any(x.get('name') == 'Alcatraz rock' for x in d['parts']):
     json.dump(d, open(F, 'w'), separators=(',', ':'))
     print('post_build: Alcatraz scogli e forte')
 # parco del Golden Gate: il bosco sulle dune dal 1871 (non quando arrivano le case)
-CF = 'city_sanfrancisco.json'; C_ = json.load(open(CF)); C_['parks_fixed'] = [[-8100, -1250, -2300, 20, 1871.0]]
+CF = 'city_sanfrancisco.json'; C_ = json.load(open(CF)); C_['parks_fixed'] = [[-8100, -1250, -2300, 20, 1875.0]]; C_['phase_seam'] = 6.0
 json.dump(C_, open(CF, 'w'), separators=(',', ':'))
 # moli: gli edifici oltre la riva (solo lungo il porto) poggiano su un impalcato collegato a terra, non galleggiano;
 # Pier 48/50 non prima del 1920; le vie che restano nell'acqua si tolgono.

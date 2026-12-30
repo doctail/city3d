@@ -693,7 +693,11 @@ for ph_ in _PH:
             _ph_items.setdefault((ph_['from'], ph_['to'], ph_.get('c', 'field')), []).append(list(g_.buffer(1.5, join_style=2).exterior.coords)[:-1])   # 1,5 m oltre il buco nella terra: niente crepe da cui si vede l'acqua sotto
 if _ph_cut:   # un solo taglio (Parigi: centinaia di zone a fasi, i tagli in serie rendevano la terra invalida)
     from shapely.validation import make_valid as _mv
-    lgeom = _mv(lgeom.difference(unary_union(_ph_cut)))
+    cut_ = unary_union(_ph_cut)
+    if CITY.get('phase_seam'):   # opt-in (San Francisco): niente fili di terra fra un lotto e l'altro della colmata (sembravano vie fantasma nella baia)
+        s_ = float(CITY['phase_seam']); cut_ = cut_.buffer(s_, join_style=2).buffer(-s_ + 0.5, join_style=2)
+    lgeom = _mv(lgeom.difference(cut_))
+    if CITY.get('phase_seam'): lgeom = unary_union([g_ for g_ in getattr(lgeom, 'geoms', [lgeom]) if g_.geom_type == 'Polygon' and g_.area > 3000 or g_.geom_type == 'MultiPolygon'])
     lgeom = unary_union([g_ for g_ in getattr(lgeom, 'geoms', [lgeom]) if g_.geom_type in ('Polygon', 'MultiPolygon')])
 # opt-in (Venezia): DATA/emerge.json {"area": [{"ext", "holes"}], "tiles": [[ring, from, to, c]]}: isole che emergono dalla laguna
 EM = json.load(open(f'{DATA}/emerge.json')) if os.path.exists(f'{DATA}/emerge.json') else None
@@ -945,7 +949,7 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
             _M = __import__('mathutils'); _nz = _M.noise
             if 'fa_fl' not in globals():
                 fa_fl = [emat('fa_red', (0.40, 0.05, 0.01), 3.5), emat('fa_ember', (0.70, 0.22, 0.04), 4.0)]
-                fa_ru = [mat('fa_ash', srgb('#433c37'), 1.0), mat('fa_wall', srgb('#a89686'), 1.0), mat('fa_brick', srgb('#7d4a38'), 1.0), mat('fa_char', srgb('#231e1b'), 1.0)]
+                fa_ru = [mat('fa_ash', srgb('#383330'), 1.0), mat('fa_wall', srgb('#a89686'), 1.0), mat('fa_brick', srgb('#7d4a38'), 1.0), mat('fa_char', srgb('#231e1b'), 1.0)]
                 fa_burn = emat('fa_burning', (0.36, 0.065, 0.016), 2.0)
                 def smoke_mat_(name_, hexc_, alpha_):   # bordo sfumato (alpha -> 0 sulla sagoma) e opacita' a chiazze (rumore)
                     m_ = bpy.data.materials.new(name_); m_.use_nodes = True; nt_ = m_.node_tree; nt_.nodes.clear()
