@@ -12,6 +12,8 @@ Uso:  python -m kit.hist_kit build <slug|story.json> [DATA]
 """
 import collections, json, math, os, random, sys
 
+import numpy as np
+
 from shapely.geometry import LineString, Point, Polygon, box
 from shapely.prepared import prep
 from shapely import affinity
@@ -205,16 +207,36 @@ def zones_pass(ctx, blds, rnd):
         try: p = _poly(b['r'])
         except Exception: continue
         if p.is_empty or p.area < 15: continue
+        big = None
+        if p.area > float(ctx.H.get('zone_max_area', 1e12)):   # opt-in (Chicago): i grandi fabbricati di oggi non diventano distese di casette
+            big = ctx.H.get('zone_big')                        # opt-in: al loro posto isolati di taglia media {max, w, d, fill, h}
+            if not big or p.area > float(big['max']): continue
         c = p.centroid; z = ctx.zone_at(c.x, c.y)
         if not z: continue
         u = _births(ctx, z, c.x, c.y, rnd)
         if b['y'] <= u + 25: continue          # l'edificio di oggi e' tra i primi del lotto
-        for q in (g for part in _polys(p) for g in split(part)):
+        for q in (g for part in _polys(p) for g in (split(part, big['w'], big['d']) if big else split(part))):
+            if big and rnd.random() > float(big.get('fill', 1.0)): continue
             born = u + rnd.uniform(0, 3) if u > ctx.start else u
             died = b['y'] - rnd.uniform(0.3, 1.5)
             if died - born < 8: continue
-            out.append({'r': _ring_out(q), 'h': _height(z['eh'], born, rnd), 'y': round(born, 2), 'd': round(died, 2),
+            out.append({'r': _ring_out(q), 'h': round(rnd.uniform(*big['h']), 1) if big and 'h' in big else _height(z['eh'], born, rnd), 'y': round(born, 2), 'd': round(died, 2),
                         'zone': z['name'], 'kit': 'zone'})
+    return out
+
+
+def growth_pass(ctx, hist, rnd):
+    """OPZIONALE (Venezia): history.growth = {"curve": [[anno, quota], ...], "seeds": [[lat, lon], ...]}: i predecessori di zona non nascono
+    tutti con la zona, ma seguono la curva (prima i piu' vicini ai nuclei). Senza la chiave non cambia nulla."""
+    G = ctx.H['growth']; S = [ctx.P.L(*p) for p in G['seeds']]; ys, qs = [c[0] for c in G['curve']], [c[1] for c in G['curve']]
+    def score(h):
+        x, y = h['r'][0]; return min(math.hypot(x - a, y - b) for a, b in S) / 600.0 + rnd.random() * 0.9
+    out = []; n = max(1, len(hist))
+    for i, (_, h) in enumerate(sorted(((score(h), h) for h in hist), key=lambda q: q[0])):
+        q = (i + 0.5) / n
+        born = ys[0] - rnd.uniform(1, 6) if q <= qs[0] else float(np.interp(q, qs, ys))
+        h['y'] = round(max(h['y'], born), 2)
+        if h['d'] - h['y'] >= 8: out.append(h)
     return out
 
 
@@ -248,6 +270,7 @@ def gutting_pass(ctx, blds, tree, rnd):
         ang = math.degrees(math.atan2(e[1][1] - e[0][1], e[1][0] - e[0][0]))
         n = 0
         for q in _lots(void, ang, G.centroid, rnd) if not void.is_empty else []:
+            if 'fill' in g and rnd.random() > float(g['fill']): continue   # opt-in: corridoi autostradali meno fitti (non si sommano ai predecessori di zona)
             cc = q.centroid; z = ctx.zone_at(cc.x, cc.y)
             f1 = max(f0, ctx.ramp(z, cc.x, cc.y)) if z else f0      # mai prima della zona che le contiene
             born = f1 + rnd.uniform(0, 10) if f1 > ctx.start else (ctx.start + rnd.uniform(0.3, 2.5) if ctx.H.get('seed_after_start') else min(f1, ctx.start - rnd.uniform(1, 6)))
@@ -410,7 +433,7 @@ def _backup(D, name):
 def roads_pass(ctx, D):
     """Strade: nei gutting compaiono a 'until'; nelle zone i vicoli (larghezza < LANE_W) compaiono con la zona
     (max(rampa, prima casa vicina)) se l'anno attuale e' piu' tardo. I viali larghi non vengono anticipati."""
-    G = [(prep(_poly(ctx.P.ring(g['ring']))), _poly(ctx.P.ring(g['ring'])), float(g['until']), float(g.get('road_frac', 0.3))) for g in ctx.H.get('gutting', []) or []]   # road_frac (opt-in per gutting): quota di nastro dentro il ring oltre la quale aspetta 'until'
+    G = [(prep(_poly(ctx.P.ring(g['ring']))), _poly(ctx.P.ring(g['ring'])), float(g['until']), float(g.get('road_frac', 0.3))) for g in ctx.H.get('gutting', []) or [] if not g.get('keep_roads')]   # keep_roads (opt-in): le traverse restano visibili anche prima di 'until'   # road_frac (opt-in per gutting): quota di nastro dentro il ring oltre la quale aspetta 'until'
     if not (G or ctx.zones) or not (os.path.exists(os.path.join(D, 'roads.json')) or os.path.exists(os.path.join(D, 'roads_orig.json'))):
         return (0, 0)
     roads = _backup(D, 'roads'); n = m = 0
@@ -423,7 +446,7 @@ def roads_pass(ctx, D):
             if gp.contains(c) or (q.area > 0 and q.intersection(gpoly).area > frac * q.area):
                 gut = True
                 if r['y'] < until: r['y'] = until; n += 1
-        if gut or r.get('rail') or q.length <= 0 or 2 * q.area / q.length >= LANE_W: continue
+        if gut or r.get('rail') or r.get('hwy') or q.length <= 0 or 2 * q.area / q.length >= LANE_W: continue
         z = ctx.zone_at(c.x, c.y)
         if not z: continue
         f = ctx.first_near(c.x, c.y)
@@ -529,6 +552,62 @@ def landphases(ctx, objs=()):
     return out
 
 
+def emerge_pass(ctx, D, objs):
+    """OPZIONALE (Venezia): history.emerge = {"boxes": [[lat0, lon0, lat1, lon1]], "step": anni, "open_year": anno, "mud": quota}.
+    Dentro i riquadri la terra e' acqua finche' non ci nasce un edificio (alone ~14 m); prima affiorano chiazze di barena (quota mud);
+    cio' che non si costruisce mai diventa terra (orti) a open_year. Senza la chiave nulla cambia."""
+    import shapely
+    E = ctx.H['emerge']; step = float(E.get('step', 25)); oy = float(E.get('open_year', 1500)); rnd = random.Random(1717)
+    with open(os.path.join(D, 'land.json')) as f:
+        land = [Polygon(r['ext'], r.get('holes', [])).buffer(0) for r in json.load(f)]
+    bx = unary_union([Polygon(ctx.P.ring([[a, b], [a, d], [c, d], [c, b]])) for a, b, c, d in E['boxes']])
+    area = unary_union([p for p in land if bx.intersects(p)]).intersection(bx)
+    wr = [_poly(ctx.P.ring(w['ring'])) for w in ctx.H.get('water', []) or []]
+    if wr: area = area.difference(unary_union(wr))
+    for r_ in E.get('solid', []): area = area.difference(_poly(ctx.P.ring(r_)))   # piazze e moli storici: terra da sempre
+    area = shapely.make_valid(area.simplify(0.5))
+    by = collections.defaultdict(list)
+    for o in objs:
+        if o.get('y', 1e9) >= 9000 or len(o.get('r', [])) < 3: continue
+        q = _poly(o['r'])
+        if area.intersects(q): by[math.floor(o['y'] / step) * step - 1].append(q.buffer(14, quad_segs=2))
+    tiles = []
+
+    def add(g, a, b, c):
+        if a >= b: return
+        for p_ in _polys(g):
+            if p_.area < (150 if c == 'campo' else 4): continue
+            for t in shapely.constrained_delaunay_triangles(p_.simplify(0.4)).geoms:
+                if t.area > 1: tiles.append([[[round(x, 1), round(y, 1)] for x, y in list(t.exterior.coords)[:-1]], a, b, c])
+
+    def blob(x, y, R):   # barena: lingua di fango dal bordo irregolare
+        an = R.uniform(0, math.pi); r0 = R.uniform(35, 80); k = R.uniform(1.4, 2.4); pts = []
+        for i in range(14):
+            t = i * math.tau / 14; r = r0 * R.uniform(0.55, 1.35); u, v = r * k * math.cos(t), r / k * 1.3 * math.sin(t)
+            pts.append((x + u * math.cos(an) - v * math.sin(an), y + u * math.sin(an) + v * math.cos(an)))
+        return Polygon(pts).buffer(0)
+
+    def mud(g, until):   # chiazze di barena dove si costruira' piu' tardi
+        if g.is_empty: return
+        x0, y0, x1, y1 = g.bounds; C = 190.0; bs = []; yy = math.floor(y0 / C) * C
+        while yy < y1:
+            xx = math.floor(x0 / C) * C
+            while xx < x1:
+                R = random.Random(int(xx) * 92821 ^ int(yy) * 68917)
+                if R.random() < float(E.get('mud', 0.3)): bs.append(blob(xx + R.uniform(20, 170), yy + R.uniform(20, 170), R))
+                xx += C
+            yy += C
+        if bs: add(g.intersection(unary_union(bs)), -9999, until, 'mud')
+    cum = Polygon()
+    for u in sorted(by):
+        g = unary_union(by[u]).buffer(12, quad_segs=2).buffer(-12, quad_segs=2)
+        new = g.difference(cum).intersection(area); cum = unary_union([cum, g])
+        add(new, u, 99999, 'campo'); add(new, oy, u, 'field'); mud(new, min(u, oy))
+    rest = area.difference(cum)
+    add(rest, oy, 99999, 'field'); mud(rest, oy)
+    return {'open_year': oy, 'area': [{'ext': _ring_out(p_, 1), 'holes': [[[round(x, 1), round(y, 1)] for x, y in list(h.coords)[:-1]] for h in p_.interiors]} for p_ in _polys(area)], 'tiles': tiles}
+
+
 def water_clip_pass(ctx, D, hist, cfg):
     """Opt-in (story city.water_clip = {"frac": 0.5, "land_close": 15}): predecessors (hist) whose footprint is < frac on land, or whose
     centroid is outside the land polygon, are never shown: y=99998, d=99999 (the entry stays in the list so every other building keeps its index
@@ -567,6 +646,7 @@ def build(story, D=None, seed=11, quiet=False):
     good = [b for b in blds if len(b.get('r', [])) >= 3]
     tree = STRtree([_poly(b['r']) for b in good])
     hist = zones_pass(ctx, good, random.Random(seed))
+    if H.get('growth'): hist = growth_pass(ctx, hist, random.Random(seed + 7))
     gut, filled = gutting_pass(ctx, good, tree, random.Random(seed + 1))
     hist += gut + lost_pass(ctx)
     hist, ncl = clear_pass(ctx, D, hist, random.Random(seed + 4))
@@ -584,6 +664,9 @@ def build(story, D=None, seed=11, quiet=False):
         ph = landphases(ctx, good + hist)
         if os.path.exists(os.path.join(D, 'landphases.json')): _backup(D, 'landphases')
         json.dump(ph, open(os.path.join(D, 'landphases.json'), 'w'))
+    if H.get('emerge'):
+        em = emerge_pass(ctx, D, good + hist)
+        with open(os.path.join(D, 'emerge.json'), 'w') as f_: json.dump(em, f_)
     if H.get('fires'):
         fj = []
         for f in H['fires']:
@@ -591,6 +674,7 @@ def build(story, D=None, seed=11, quiet=False):
                  'flames': f.get('flames', 40), 'smoke': min(9, f.get('smoke', 6)), 'houses': burned.get(f.get('name', 'fire'), 0)}
             if f.get('origin'): e['origin'] = list(ctx.P.L(*f['origin']))
             if f.get('style'): e['style'] = f['style']; e['rebuild'] = f.get('rebuild_years', 3)   # opt-in: build_render disegna l'incendio v2 ('blaze')
+            if f.get('soft_flames'): e['soft_flames'] = True
             fj.append(e)
         json.dump(fj, open(os.path.join(D, 'fires.json'), 'w'))
     if H.get('floods'):   # piene: acqua fangosa sul DEM, vedi build_render.py (DATA/floods.json)

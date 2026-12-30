@@ -1,6 +1,6 @@
 # QA genova
 
-Generato da `python -m kit.qa` il 2026-12-23 14:57. Esito complessivo: **WARN**
+Generato da `python -m kit.qa` il 2026-12-24 08:13. Esito complessivo: **WARN**
 
 | Sezione | Esito |
 |---|---|
@@ -13,7 +13,7 @@ Generato da `python -m kit.qa` il 2026-12-23 14:57. Esito complessivo: **WARN**
 ## a) Story e fonti
 
 - **PASS** chiavi city
-- **PASS** 47 fonti
+- **PASS** 48 fonti
 - **PASS** date con fonte
 - **WARN** date fuori dall'intervallo del video
   - history.walls[3] New Walls (Mura Nuove): 99999; history.water[0] Inner harbour quays: 9999; history.water[1] Inner harbour quays: 9999; history.water[2] Inner harbour quays: 9999; history.water[3] Inner harbour quays: 9999; history.water[4] Inner harbour quays: 9999; history.water[5] Inner harbour quays: 9999; history.water[6] Inner harbour quays: 9999
@@ -23,7 +23,7 @@ Generato da `python -m kit.qa` il 2026-12-23 14:57. Esito complessivo: **WARN**
 - **PASS** cartella DATA
   - data_genova
 - **PASS** buildings.json
-  - 45956 voci
+  - 45954 voci
 - **PASS** roads.json
   - 18728 voci
 - **PASS** hist.json
@@ -33,7 +33,7 @@ Generato da `python -m kit.qa` il 2026-12-23 14:57. Esito complessivo: **WARN**
 - **PASS** landmarks.json
   - 1413 voci
 - **PASS** dem.npz
-- **PASS** anni edifici (45956)
+- **PASS** anni edifici (45954)
   - senza anno 0, anno 0 (segnaposto): 0, dopo 2026: 0, prima di -500 (compaiono all'inizio): 0, d<=y: 0, ring<3: 0
 - **PASS** hist (5497 predecessori)
   - senza y/d 0, d<y 0, nati dopo 2026: 0
@@ -112,7 +112,7 @@ Generato da `python -m kit.qa` il 2026-12-23 14:57. Esito complessivo: **WARN**
 ## e) Costo e schedule
 
 - **PASS** costo dei cambi (2 s)
-  - oggetti citta' 1780, cambi in tutto il video 53654, max in un fotogramma 1004 (~12 s), costo dei soli cambi ~0.18 h (budget 1.0 h)
+  - oggetti citta' 2518, cambi in tutto il video 74176, max in un fotogramma 1596 (~19 s), costo dei soli cambi ~0.25 h (budget 1.0 h)
 - **PASS** ritmo: nessun vuoto > 15 s senza stimolo nuovo
   - vuoto massimo 14.4 s (265-279 s)
 - **PASS** ritmo: anni/s per minuto

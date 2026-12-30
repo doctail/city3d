@@ -36,7 +36,8 @@ for r in raw:
     if ys: y = int(np.median(ys)) + 2; stat['anno_da_edifici'] += 1
     elif t == '2': y = 1950; stat['autostrada_default_1950_Guessing'] += 1
     else: stat['senza_edifici_700m_saltato'] += 1; continue
-    rd.append((g, w, min(2026, int(max(y, 1600)) // 2 * 2)))
+    if t == '2': y = max(y, float(os.environ.get('HWY_MIN', 0)))   # opt-in (Boston): niente autostrade prima del dopoguerra
+    rd.append((g, w, min(2026, int(max(y, 1600)) // 2 * 2) + (0.5 if t == '2' and os.environ.get('HWY_MIN') else 0)))   # +0,5 = marchio autostrada (resta separata nell'unione)
 log('segmenti', len(rd), dict(stat))
 quads = collections.defaultdict(list)
 for g, w, y in rd:
@@ -63,7 +64,7 @@ for ix in range(nx_):
             for q in (u.geoms if hasattr(u, 'geoms') else [u]):
                 if not isinstance(q, Polygon) or q.area < 5: continue
                 for tr in shapely.constrained_delaunay_triangles(q).geoms:
-                    if tr.area > 0.05: roads.append({'r': [[round(x, 2), round(v, 2)] for x, v in list(tr.exterior.coords)[:-1]], 'y': int(k), 'rail': 0})
+                    if tr.area > 0.05: roads.append({'r': [[round(x, 2), round(v, 2)] for x, v in list(tr.exterior.coords)[:-1]], 'y': int(k), 'rail': 0, **({'hwy': 1} if k % 1 else {})})
 json.dump(roads, open(os.path.join(DATA, 'roads.json'), 'w'), separators=(',', ':'))
 yy = [r['y'] for r in roads]
 log(f'roads.json: {len(roads)} triangoli da {len(rd)} segmenti; anni {min(yy)}..{max(yy)}; mediana {int(np.median(yy))}')

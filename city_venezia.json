@@ -1,0 +1,257 @@
+{
+ "name": "venezia",
+ "_doc": "Venice (Italy). Generato da kit/city_json.py da cities/venezia/story.json (preset 'mediterranean'). Non modificare a mano: cambia la story e rigenera.",
+ "_generated_by": "kit/city_json.py",
+ "lat0": 45.4371,
+ "lon0": 12.3326,
+ "radius_m": 9000.0,
+ "hist": "hist_venezia",
+ "story": "cities/venezia/story.json",
+ "core_box": [
+  -9000.0,
+  -9000.0,
+  9000.0,
+  9000.0
+ ],
+ "forest_box": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "parks": [],
+ "roads": [],
+ "outer": {
+  "centers": [
+   [
+    45.4371,
+    12.3326
+   ]
+  ],
+  "curve": [
+   [
+    0,
+    9999
+   ],
+   [
+    1,
+    9999
+   ]
+  ],
+  "max": 9999
+ },
+ "min_area_m2": 12,
+ "land_half_m": 40000,
+ "grid_deg": 0,
+ "marsh": false,
+ "haze_k": 1000000000.0,
+ "water_z": -1.5,
+ "view_transform": "Standard",
+ "look": "None",
+ "exposure": -1.9,
+ "sun_el": 24,
+ "sun_rot": 230,
+ "park_trees": 0.02,
+ "block_trees": 0.0,
+ "tree_scale": [
+  1.8,
+  3.2
+ ],
+ "tree_lift": 2.5,
+ "land_from_buildings": true,
+ "land_close": 0.3,
+ "blocks_by_building": true,
+ "urban_ground": "footprints",
+ "urban_buffer": 2.5,
+ "urban_close": 2.5,
+ "dur_min": 0.003,
+ "merge_parts": true,
+ "dem_band": 30.0,
+ "bin": 6,
+ "dbin": 16,
+ "rewind_hold": 4,
+ "ms_per_cambio": 12.0,
+ "budget_cambi_h": 1.0,
+ "field_colors": [
+  "#4f5c3a",
+  "#566341",
+  "#495636",
+  "#5d6845",
+  "#525e3e"
+ ],
+ "fire_soft": [
+  "Revolt of 976",
+  "La Fenice arson 1996",
+  "La Fenice fire 1836",
+  "Fondaco dei Tedeschi fire",
+  "Great Council Hall fire"
+ ],
+ "fire_scale": {
+  "Revolt of 976": 0.45,
+  "La Fenice arson 1996": 0.45,
+  "La Fenice fire 1836": 0.45,
+  "Fondaco dei Tedeschi fire": 0.45,
+  "Great Council Hall fire": 0.45
+ },
+ "fire_spots": {
+  "Revolt of 976": 18,
+  "La Fenice arson 1996": 18,
+  "La Fenice fire 1836": 18,
+  "Fondaco dei Tedeschi fire": 18,
+  "Great Council Hall fire": 18
+ },
+ "style": {
+  "haze": [
+   0.8,
+   0.88,
+   0.96
+  ],
+  "era_split": 1880,
+  "pitched_until": 1700,
+  "pitched_max_area": 400,
+  "glass": [
+   "#7fb2d0",
+   "#6ea6c8",
+   "#8ec0da"
+  ],
+  "glass_h": 60,
+  "glass_min_area": 400,
+  "window": "#2a3a4a",
+  "wall_anc": [
+   "#c4baaa",
+   "#bdb09c",
+   "#cac3b5",
+   "#b2a190",
+   "#beb4a4"
+  ],
+  "urban_green": "#4d5e3e",
+  "hedge": "#2d422c",
+  "blocks": "#8f8778",
+  "grass": "#485a36",
+  "tree": "#2f4329",
+  "forest_base": "#40553a",
+  "park_ground": "#46573a",
+  "reclaim": "#a8a294",
+  "urban_phase": "#86827b",
+  "street": "#928e86",
+  "rail": "#8a8378",
+  "bridge_deck": "#b9b4a8",
+  "bridge_side": "#a39d92",
+  "smoke": "#3a3532",
+  "smoke_alpha": 0.85,
+  "flood_water": "#033c49",
+  "water": "#033c49",
+  "water2": "#033c49",
+  "water_rough": 0.02,
+  "wave_scale": 0.025,
+  "wave_strength": 0.35,
+  "sky_light": 0.5,
+  "sun_energy": 4.2,
+  "sky_in_reflections": true,
+  "sunset_el": 4.0,
+  "sunset_sun": 9.0,
+  "exp_sunset": 0.35,
+  "twilight_sun": 0.12,
+  "twilight_sky": 0.05,
+  "twilight_sky_col": "#1f2f5a",
+  "exp_twilight": 0.0,
+  "night_bld_off": 0.82,
+  "night_floor_off": 0.45,
+  "night_win_off": 0.22,
+  "night_win": 4.5,
+  "night_street": 0.9,
+  "night_sky": 0.01,
+  "moon": 0.05,
+  "night_ground": [
+   0.6,
+   6.0,
+   0.25
+  ],
+  "night_lamp": "#ffa955",
+  "bulb": 14.0,
+  "bulb_size": 1.6,
+  "no_windows_before": 1300,
+  "wall_old": [
+   "#c5c1b8",
+   "#b9b2a7",
+   "#cccac4",
+   "#b1a69c",
+   "#a49289",
+   "#beb9ae",
+   "#a69c92",
+   "#afa299"
+  ],
+  "roof_old": [
+   "#a28b80",
+   "#978176",
+   "#ab958b",
+   "#907c73",
+   "#9c877d"
+  ],
+  "wall_new": [
+   "#c5c2bb",
+   "#bab4a8",
+   "#cccac3",
+   "#d0ceca",
+   "#c8c6c1",
+   "#aa9f97",
+   "#c0bbb2"
+  ],
+  "roof_new": [
+   "#a48e83",
+   "#988378",
+   "#ad978c",
+   "#a7a099",
+   "#c0b8ae"
+  ],
+  "urban": [
+   "#8a867f",
+   "#85817a",
+   "#8e8a83",
+   "#807c76",
+   "#88847d",
+   "#827e78"
+  ],
+  "urban_dark": "#928e87",
+  "emerge_ground": "#857d70",
+  "emerge_mud": "#5f624c",
+  "sun_color": [
+   1.0,
+   0.975,
+   0.955
+  ],
+  "emerge_field": "#5d6b47",
+  "water_spec": 0,
+  "zoom_exposure": -0.45,
+  "zoom_street": "#565b61",
+  "glint_free": true,
+  "flood_rough": 0.02
+ },
+ "cover": {
+  "cam": [
+   -157,
+   -4267,
+   2432,
+   617,
+   818,
+   0
+  ],
+  "lens": 35,
+  "years": [
+   900,
+   2026
+  ],
+  "night_years": []
+ },
+ "shorts": [
+  [
+   "A",
+   1,
+   15840,
+   22
+  ]
+ ],
+ "no_blocks": true,
+ "flat_noshadow": true,
+ "window_uv": "tangent"
+}

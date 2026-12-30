@@ -1,9 +1,9 @@
 # Genova: METADATA (YouTube)
 
-Orari dei capitoli dallo schedule locale (kit build, 660 s): ricontrollare su `years_genova.json` del render vero.
+Canale: Timelapse Cities. Capitoli dagli orari della v5 (`montaggio/eventi_genova.json`, schedule 660 s).
 
 ## Title
-Genoa: A City Trapped Between Mountains and Sea | 2,500 Years in 3D
+Genoa: Trapped Between Mountains and Sea | 2,500 Years in a 3D Timelapse
 
 ## Thumbnail text
 500 BC > NOW
@@ -17,13 +17,13 @@ Which city should grow next? Tell me in the comments.
 
 CHAPTERS
 0:00 A village above a cove (500 BC)
-1:12 I · Rome and the long dark
-2:47 II · The Superb
-5:16 III · Doges, bankers, admirals
-6:58 IV · The walls on the ridges
-7:57 V · From Napoleon to Italy
-9:06 VI · Port of the world
-9:51 VII · Today
+0:29 Rome and the long dark
+1:12 The Superb
+3:58 Doges, bankers, admirals
+6:00 The walls on the ridges
+7:09 From Napoleon to Italy
+8:39 Port of the world
+9:49 Today
 
 SOURCES AND LICENSES
 - Buildings, streets, parks: © OpenStreetMap contributors (ODbL).

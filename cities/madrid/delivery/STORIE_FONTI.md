@@ -30,3 +30,6 @@
 - 1947 [sport] The Bernabéu opens: Real Madrid's stadium is completed in 1947. | S35 https://en.wikipedia.org/wiki/Bernab%C3%A9u_(stadium)
 - 1980 [tradition] La Movida: After the dictatorship, Malasaña stays up all night: music, film, freedom. | S71 https://en.wikipedia.org/wiki/La_Movida_Madrile%C3%B1a
 - 1991 [sport] Two fountains, two clubs: Real fans celebrate at Cibeles, Atlético fans at Neptune. | S72 https://www.barcelo.com/guia-turismo/en/spain/madrid/things-to-do/fuente-de-neptuno/
+
+## Short
+- 1945-1947 Bernabéu: lavori da giugno 1945, inaugurazione 14 dicembre 1947, stadio nato in un campo aperto non edificato (la pagina cita ABC 2016) | S35 https://en.wikipedia.org/wiki/Bernab%C3%A9u_(stadium)

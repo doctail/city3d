@@ -2,6 +2,12 @@
 
 Timelapse Cities e' il nuovo canale: sostituisce Year Built e Ledger of Cities (ordine del proprietario, 11/12/2026).
 
+## Durata e Short (ordine del proprietario, 30/12/2026, dopo Firenze) — prevale su ogni testo precedente
+- **Durata del Long: nessuna durata fissa.** La decide il contenuto: circa 10-11 s per cartello (Firenze: 60 cartelli, 660 s) + recap 20 s; il video e' piu' corto o piu' lungo secondo quello che c'e' da dire. Niente cartelli riempitivi per allungare, niente tagli per stare in una cifra. `regia.duration` = `"auto"` (o assente) => `round(n_cartelli*10.7+20)`; un numero solo se il proprietario lo chiede. Fotogrammi (durata x 24), costo pod, soglie dello script GO, musica e capitoli si calcolano sulla durata reale.
+- **Short: SEMPRE dentro la scena vera della citta' del Long** (metodo `tools/monument_short/firenze_scene.py` + `firenze_pod.sh`), MAI su sfondo nero o su plastico (`--context basamento` vietato), MAI con case inventate al posto della citta'. Notte -> costruzione di giorno con impalcature -> tramonto -> notte, in loop, 8 s, 1080x1920, tutti i fotogrammi, **sul pod insieme al Long**; nessun link al Long; poi montaggio audio (`montaggio/short_audio.py`) e copertine. L'eccezione "Short in locale" e' abolita.
+
+Firenze chiusa e pubblicata su YouTube (30/12/2026): `cities/firenze/delivery/CHIUSA.md`. Le righe sotto su Short ESB/`short_geo.py` sono storiche.
+
 ## Formula nuova (provata su New York)
 - **Long**: camera alta che gira piano (0,9 gradi/s, quota 1.400 m), anni che corrono; sulle voci con monumento zoom esponenziale dentro (3 s), SOSTA con anno della citta' FERMO e il monumento che cresce con le sue fasi (`lm_year`), zoom fuori (3 s). Niente voli: causa del mal di mare del vecchio NYC (81% in volo).
 - **Short**: un monumento, un video (primo: Empire State, 44 s, 1056 fotogrammi, citta' ferma al 1930). I prossimi piu' veloci (~34 s).
@@ -42,3 +48,9 @@ Timelapse Cities e' il nuovo canale: sostituisce Year Built e Ledger of Cities (
 - `kit/qa_light.py make <citta> parti.mp4...` crea fogli da 12 fotogrammi (uno ogni 2,5 s, minutaggio scritto) e `QA_LIGHT_<citta>.md` con una riga per foglio. `check` e' rosso finche' una riga e' senza verdetto.
 - La LIGHT va fatta CON overlay e montaggio finale (quella senza overlay non basta). Vietato dire "ok"/"controllato" senza gate verde; nel rapporto la prima riga dice esito del gate e quanti secondi NON sono stati guardati.
 - Cercare sempre: mura/tracciati interrotti, isole o terreno sotto l'acqua, monumenti irriconoscibili durante la sosta, monumento chiave assente dalle inquadrature, blocchi sopra parchi, zoom su un incrocio.
+
+## Genova CHIUSA (28/12/2026, ordine del proprietario)
+- Consegna in `athens-properties/consegne/genova/` (GENOVA_CONSEGNA.md e METADATA_SHORTS.md in 6 lingue, copertina B). Video solo sul PC del proprietario; musiche in `C:\Users\farig\Downloads` (non chiederle).
+- Short monumento: `tools/monument_short/` (modelli `modelli/genova_*.py`). Lanterna geolocalizzata: `short_geo.py` (coordinate, scala e costa vere; promontorio di San Benigno ricostruito).
+- Lezioni: mai un monumento su fondo vuoto o isolotto inventato: geografia vera dal primo giro; niente bandiere con croce; consegna completa di traduzioni e capitoli al primo colpo.
+- **Venezia e' gia' fatta** (proprietario). Prossime: Palermo, Firenze. **Ogni chat lavora al massimo UNA citta'.**

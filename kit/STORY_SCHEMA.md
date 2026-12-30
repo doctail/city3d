@@ -93,6 +93,12 @@ Anni: float, negativi = a.C. Ogni data storica porta `src` (id in `sources`) e `
 }
 ```
 
+## Durata e Short (ordine del proprietario, 30/12/2026, dopo Firenze) — vale per ogni story
+- **Durata del Long: nessuna durata fissa.** La decide il contenuto: circa 10-11 s per cartello (Firenze: 60 cartelli, 660 s) + recap 20 s; il video e' piu' corto o piu' lungo secondo quello che c'e' da dire. Niente cartelli riempitivi per allungare, niente tagli per stare in una cifra. `regia.duration` = `"auto"` (o assente) => `round(n_cartelli*10.7+20)`; un numero solo se il proprietario lo chiede. Fotogrammi (durata x 24), costo pod, soglie dello script GO, musica e capitoli si calcolano sulla durata reale.
+- **Short: SEMPRE dentro la scena vera della citta' del Long** (metodo `tools/monument_short/firenze_scene.py` + `firenze_pod.sh`), MAI su sfondo nero o su plastico (`--context basamento` vietato), MAI con case inventate al posto della citta'. Notte -> costruzione di giorno con impalcature -> tramonto -> notte, in loop, 8 s, 1080x1920, tutti i fotogrammi, **sul pod insieme al Long**; nessun link al Long; poi montaggio audio (`montaggio/short_audio.py`) e copertine. L'eccezione "Short in locale" e' abolita.
+
+Con `preset: "story_first"` `kit/geo.py` calcola la durata dai cartelli quando e' `"auto"`; lo schedule porta `duration_auto` e `sfx_kit.py` fa seguire la musica. Le story con un numero restano identiche.
+
 ## Regole che il kit controlla da solo (`kit/qa.py`)
 1. Ogni `history.*`, `landmarks[*]`, `soste[*]` con un anno ha `src` esistente in `sources` (salvo `conf: "low"` dichiarato).
 2. Città piena all'anno di partenza: edifici vivi al `start_year` dentro le zone ≥ soglia di densità.

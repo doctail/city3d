@@ -100,7 +100,7 @@ EST = city.get('est_until', Y0 if Y0 >= 1800 else 1800)
 if 'est_until' not in city: warn.append(f'city.est_until assente: uso {EST} (prima di quell\'anno la popolazione e\' mostrata con "~")')
 EXTRA_C = {}
 if POPSRC: EXTRA_C['POPSRC'] = POPSRC
-if city.get('polities'): EXTRA_C['POLITIES'] = sorted(([q['y'], q['name'], q.get('flag_colors') or []] for q in city['polities']), key=lambda q: q[0])
+if city.get('polities'): EXTRA_C['POLITIES'] = sorted(([q['y'], q['name'], q.get('flag_colors') or []] + ([q['flag']] if q.get('flag') else []) for q in city['polities']), key=lambda q: q[0])
 if city.get('data_reliable_from') is not None: EXTRA_C['RELIABLE_FROM'] = city['data_reliable_from']
 C = {'Y0': Y0, 'Y1': Y1, 'POPMAX': POPMAX, 'EST_UNTIL': EST, 'TICKS': TICKS, 'popLabel': city.get('pop_label', f'CITY OF {name.upper()}'),
      'POP': POP, 'ERAS': city['eras'], **EXTRA_C}

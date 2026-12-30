@@ -1025,7 +1025,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         def lerp3(a, b, u): return tuple(a[i] + (b[i] - a[i]) * u for i in range(3))
         for t0, t1, s in SOSTA_T:
             tg = s.get('_tg')
-            if tg is None or (tg.get('kind') != 'landmark' and 'orbit_d' not in s and not (OZ.get('card_zoom') and 'orbit_d' in (s.get('_c') or {}))) or t1 - t0 < ZIN + ZOUT + 1.0: continue   # orbit_d sulla sosta: zoom anche su aree/incendi
+            if tg is None or (tg.get('kind') != 'landmark' and 'orbit_d' not in s and 'orbit_d' not in (s.get('_c') or {})) or t1 - t0 < ZIN + ZOUT + 1.0: continue   # orbit_d sulla sosta: zoom anche su aree/incendi
             mul, el = SHOT.get(s.get('shot', 'medium'), SHOT['medium'])
             _o = dict(s.get('_c') or {}); _o.update({k_: v_ for k_, v_ in s.items() if k_.startswith('orbit_')})   # opt-in per sosta/scheda: orbit_d (m), orbit_el (gradi), orbit_az (gradi, da dove guarda la camera)
             d = min(max(mul * (180.0 + 1.3 * max(tg['R'], 0.6 * tg['h'], 40.0)), 2.3 * tg['h']), 0.8 * dof(t0 + ZIN)); T3 = (tg['x'], tg['y'], (_gz(tg['x'], tg['y']) if _dem is not None else (D.zdem(tg['x'], tg['y']) if TZ else 0.0)) + min(0.45 * tg['h'], 220.0))   # torre intera nell'inquadratura verticale
@@ -1034,13 +1034,14 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             def azz(t, u_, _daz=_daz): return azo(t) + _daz * u_
             wps = [w for w in wps if not (t0 - 0.5 <= w[0] <= t1 + 0.5)]
             ZT.append([round(t0, 2), round(t1, 2), tg['name']])
+            _arc = float(_o.get('orbit_arc', 0.0))   # opt-in per scheda: volo piu' alto a meta' (dk * (1 + arc*sin)), per non attraversare il vuoto
             for k in range(0, 7):   # zoom-in esponenziale: d = d_o * (d/d_o)^u, bersaglio e inclinazione con smoothstep
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = dof(t0 + ZIN) * (d / dof(t0 + ZIN)) ** u
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t0 + ZIN * u; Tk = lerp3(Cof(tt), T3, ue); dk = dof(t0 + ZIN) * (d / dof(t0 + ZIN)) ** u * (1.0 + _arc * math.sin(math.pi * u))
                 wps.append((tt, Tk, dk, _el_ok(Tk, dk, el_o + (el - el_o) * ue, azz(tt, ue)), azz(tt, ue), 35))
             for tt in np.arange(t0 + ZIN + 1.5, t1 - ZOUT - 0.7, 1.5): wps.append((tt, T3, d, _el_ok(T3, d, el, azz(tt, 1.0)), azz(tt, 1.0), 35))
             wps.append((t1 - ZOUT, T3, d, _el_ok(T3, d, el, azz(t1 - ZOUT, 1.0)), azz(t1 - ZOUT, 1.0), 35))
             for k in range(1, 7):
-                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (dof(t1) / d) ** u
+                u = k / 6; ue = u * u * (3 - 2 * u); tt = t1 - ZOUT + ZOUT * u; Tk = lerp3(T3, Cof(tt), ue); dk = d * (dof(t1) / d) ** u * (1.0 + _arc * math.sin(math.pi * u))
                 wps.append((tt, Tk, dk, _el_ok(Tk, dk, el + (el_o - el) * ue, azz(tt, 1.0 - ue)), azz(tt, 1.0 - ue), 35))
         cam = continuous_cam(wps, DUR)
     elif cont:
@@ -1081,7 +1082,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     if night: sched['night_t'] = night_t
     if drone: sched['camera'] = 'drone'; sched['drone'] = drone_info
     if orbit: sched['camera'] = 'orbit_high'; sched['lm_year'] = LMY; sched['zoom_t'] = ZT
-    if drone and tinfo['natural']: sched['duration_auto'] = True
+    if (drone and tinfo['natural']) or R.get('duration_computed'): sched['duration_auto'] = True   # sfx_kit: la musica segue la durata
     if b_start is not None: sched['b_start'] = b_start
     sched['soste'] = [[round(t0, 2), round(t1, 2), s['y0'], s['y1'], s['caption']] for t0, t1, s in SOSTA_T if not s.get('_card')]
     if story_mode:
@@ -1095,10 +1096,20 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     # citta' sempre in campo (preset story_first o regia.city_lock): dove la camera guarderebbe il vuoto torna sul nucleo abitato
     if R.get('preset') == 'story_first' or R.get('city_lock'):
         from kit import view_gate as VG
+        if (R.get('orbit') or {}).get('recap_max_d'): sched['recap_max_d'] = float(R['orbit']['recap_max_d'])   # opt-in (Venezia): recap non piu' largo di cosi' (citta' grande in campo)
+        if R.get('lock_keep_disaster'):   # opt-in (Chicago): durante incendio/disastro il quartiere vuoto E' la notizia, la camera non scappa
+            caps_ = {x.get('caption') for x in R.get('soste', []) if sosta_is_disaster(x)}
+            sched['lock_skip'] = []
+            _Y = np.array(sched['years'], float)
+            for x in sched.get('soste', []):
+                if x[4] not in caps_: continue
+                yr_ = x[3] + max([float(f.get('rebuild_years', 3)) for f in (story.get('history') or {}).get('fires', [])] or [3]) + 0.5   # finche' non si ricostruisce
+                later = _Y[(_Y[:, 0] > x[1]) & (_Y[:, 1] >= yr_), 0]
+                sched['lock_skip'].append([x[0] - 3.0, float(later[0]) if len(later) else x[1] + 3.0])
         skip_ = (R.get('orbit') or {}).get('lock_skip') or []   # opt-in (Firenze): cartelli/soste (per titolo) che il city_lock non sposta (soggetto piccolo ai margini)
         if skip_:
             W_ = [(c['t_in'], c['t_out'], c['title']) for c in sched.get('cards', [])] + [(x[0], x[1], x[4]) for x in sched['soste']]
-            sched['lock_skip'] = [[a_ - 5.0, b_ + 5.0] for a_, b_, n_ in W_ if n_ in skip_]
+            sched['lock_skip'] = sched.get('lock_skip', []) + [[a_ - 5.0, b_ + 5.0] for a_, b_, n_ in W_ if n_ in skip_]
         P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
         if R.get('lm_recap'): sched['lm_recap'] = True   # opt-in: nel recap i monumenti rifanno gli anni con la citta' (build_render)

@@ -797,8 +797,8 @@
    "fire_spots": {
     "Mago destroys Genoa": 16
    },
-   "haze_k": 38000,
-   "haze_start": 1500,
+   "haze_k": 70000,
+   "haze_start": 2500,
    "sun_el": 33,
    "exposure": -2.35,
    "tall_core": {
@@ -8768,24 +8768,6 @@
    },
    "hero": [
     {
-     "target": "Lanterna",
-     "titles": [
-      "A tower for the sailors"
-     ],
-     "d": 700,
-     "h": 300,
-     "lift": 900,
-     "blend": 4,
-     "city": [
-      -1500,
-      0
-     ],
-     "tg_pow": 4,
-     "tg_pow_out": 0.6,
-     "tail": 0.8,
-     "blend_out": 2.0
-    },
-    {
      "target": "Commenda di San Giovanni di Pre",
      "titles": [
       "A hostel for pilgrims"
@@ -8810,24 +8792,6 @@
       -929,
       948
      ]
-    },
-    {
-     "target": "Lanterna",
-     "titles": [
-      "The Lanterna we know",
-      "The Lanterna rebuilt (1543)"
-     ],
-     "d": 950,
-     "h": 300,
-     "sweep": 110,
-     "lift": 900,
-     "city": [
-      -1500,
-      0
-     ],
-     "blend": 4,
-     "tg_pow": 4,
-     "tg_pow_out": 8
     },
     {
      "target": "Cathedral of San Lorenzo",
@@ -8872,63 +8836,6 @@
      ]
     },
     {
-     "target": "Forte Sperone",
-     "titles": [
-      "A wall over the mountains",
-      "The New Walls on the ridges (1626-1639)"
-     ],
-     "cam": [
-      -581,
-      4712,
-      1318
-     ],
-     "look": [
-      -191,
-      -122
-     ],
-     "city": [
-      -200,
-      0
-     ],
-     "sweep": 30,
-     "blend": 4.0,
-     "lift": 200,
-     "pivot": [
-      -492,
-      3616
-     ],
-     "blend_out": 4.0,
-     "mm": 35
-    },
-    {
-     "target": "Forte Diamante",
-     "titles": [
-      "Forte Diamante guards the ridge (1750s)"
-     ],
-     "cam": [
-      602,
-      7476,
-      1806
-     ],
-     "look": [
-      -110,
-      836
-     ],
-     "city": [
-      -200,
-      0
-     ],
-     "sweep": 14,
-     "blend": 4.5,
-     "lift": 200,
-     "pivot": [
-      442,
-      5985
-     ],
-     "blend_out": 4.0,
-     "mm": 35
-    },
-    {
      "target": "Aquarium of Genoa",
      "titles": [
       "Back to the old harbor",
@@ -8945,57 +8852,258 @@
      "lift": 500
     },
     {
+     "target": "Lanterna",
+     "titles": [
+      "A tower for the sailors"
+     ],
+     "cam": [
+      -4214,
+      402,
+      278
+     ],
+     "look": [
+      -2914,
+      131
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 36,
+     "blend": 0.15,
+     "blend_out": 0.15,
+     "lift": 0,
+     "pivot": [
+      -2335,
+      -282
+     ],
+     "mm": 50,
+     "tail": 2.0
+    },
+    {
+     "target": "Lanterna",
+     "titles": [
+      "The Lanterna we know"
+     ],
+     "cam": [
+      -3335,
+      -2014,
+      778
+     ],
+     "look": [
+      -1939,
+      -401
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 36,
+     "blend": 0.4,
+     "blend_out": 0.15,
+     "lift": 0,
+     "pivot": [
+      -2335,
+      -282
+     ],
+     "mm": 50
+    },
+    {
+     "target": "Lanterna",
+     "titles": [
+      "The Lanterna rebuilt (1543)"
+     ],
+     "cam": [
+      -2993,
+      -521,
+      178
+     ],
+     "look": [
+      -2210,
+      -281
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 44,
+     "blend": 0.15,
+     "blend_out": 0.15,
+     "lift": 0,
+     "pivot": [
+      -2335,
+      -282
+     ],
+     "mm": 70
+    },
+    {
+     "target": "Forte Sperone",
+     "titles": [
+      "A wall over the mountains",
+      "The New Walls on the ridges (1626-1639)"
+     ],
+     "cam": [
+      -1058,
+      4184,
+      1509
+     ],
+     "look": [
+      93,
+      2104
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 50,
+     "blend": 2.5,
+     "blend_out": 2.5,
+     "lift": 0,
+     "pivot": [
+      -492,
+      3618
+     ],
+     "mm": 35
+    },
+    {
+     "target": "Forte Diamante",
+     "titles": [
+      "Forte Diamante guards the ridge (1750s)"
+     ],
+     "cam": [
+      -308,
+      7284,
+      2129
+     ],
+     "look": [
+      1146,
+      3089
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 30,
+     "blend": 2.5,
+     "blend_out": 0.15,
+     "lift": 0,
+     "pivot": [
+      442,
+      5985
+     ],
+     "mm": 36
+    },
+    {
+     "target": "Teatro Carlo Felice",
+     "titles": [
+      "The Carlo Felice opens"
+     ],
+     "cam": [
+      743,
+      256,
+      504
+     ],
+     "look": [
+      22,
+      62
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 50,
+     "blend": 1.5,
+     "blend_out": 0.15,
+     "lift": 0,
+     "pivot": [
+      67,
+      74
+     ],
+     "mm": 35
+    },
+    {
+     "target": "Teatro Carlo Felice",
+     "titles": [
+      "Teatro Carlo Felice (1828)"
+     ],
+     "cam": [
+      67,
+      -346,
+      274
+     ],
+     "look": [
+      67,
+      140
+     ],
+     "city": [
+      -200,
+      0
+     ],
+     "sweep": 70,
+     "blend": 0.15,
+     "blend_out": 1.5,
+     "lift": 0,
+     "pivot": [
+      67,
+      74
+     ],
+     "mm": 35
+    },
+    {
      "target": "Santa Maria Assunta di Carignano",
      "titles": [
       "Santa Maria di Carignano (1552-1603)"
      ],
      "cam": [
-      -222,
-      -656,
-      270
+      -232,
+      -1076,
+      560
      ],
      "look": [
-      144,
-      -530
+      -47,
+      -377
      ],
      "city": [
       -200,
       0
      ],
-     "sweep": 50,
-     "blend": 3.0,
-     "lift": 300,
+     "sweep": 40,
+     "blend": 1.5,
+     "blend_out": 1.5,
+     "lift": 0,
      "pivot": [
       68,
       -556
-     ]
+     ],
+     "mm": 35
     },
     {
-     "target": "Teatro Carlo Felice",
+     "target": "Piazza Principe",
      "titles": [
-      "The Carlo Felice opens",
-      "Teatro Carlo Felice (1828)"
+      "Through the mountains"
      ],
      "cam": [
-      -23,
-      -166,
-      193
+      -1534,
+      1094,
+      249
      ],
      "look": [
-      76,
-      98
+      -994,
+      967
      ],
      "city": [
       -200,
       0
      ],
-     "sweep": 50,
-     "blend": 3.0,
-     "lift": 300,
+     "sweep": 40,
+     "blend": 1.5,
+     "blend_out": 1.5,
+     "lift": 0,
      "pivot": [
-      67,
-      74
-     ]
+      -1034,
+      1094
+     ],
+     "mm": 35
     }
    ],
    "early": {
@@ -9126,6 +9234,18 @@
       1350
      ],
      [
+      600,
+      1600
+     ],
+     [
+      800,
+      2500
+     ],
+     [
+      950,
+      1900
+     ],
+     [
       1100,
       1700
      ],
@@ -9143,19 +9263,19 @@
      ],
      [
       1800,
-      2800
+      2600
      ],
      [
       1900,
-      3300
+      2900
      ],
      [
       1970,
-      4600
+      3200
      ],
      [
       2026,
-      4600
+      3200
      ]
     ],
     "below": 4.0,

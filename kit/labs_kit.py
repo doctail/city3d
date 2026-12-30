@@ -95,6 +95,7 @@ def run(story, schedule=None, eventi=None, labels=None, data_dir=None, out=None,
         p = pos(n, t)
         if p is None: return False
         x, y, z = p; y_ = yr(t)
+        if any(n == k and y0_ <= y_ < y1_ for k, y0_, y1_ in (story.get('montaggio', {}) or {}).get('label_skip', [])): return False   # opt-in: monumento assente (Campanile crollato)
         return z > 0 and 70 < x < 1850 and 180 < y < 900 and pts[n]['from'] <= y_ < END.get(n, 9999)
     wins = []
     for n in pts:

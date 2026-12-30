@@ -1,0 +1,14 @@
+{
+ "edifici": 177894,
+ "con_anno": 166394,
+ "stimati": {
+  "mediana": 3635,
+  "vicini": 7865
+ },
+ "lotti_nuovi": 754,
+ "prima_1906": 21767,
+ "h_max": 218.4,
+ "picchi": {
+  "1900": 12
+ }
+}

@@ -49,15 +49,34 @@ const Chapter = ({e, k}) => (<AbsoluteFill style={{alignItems: 'center', justify
     <span style={{width: 110, height: 2, background: ACC}} />
   </div></AbsoluteFill>);
 
+// bandiera del cartellino: di default strisce orizzontali uguali (invariato); q[3] opt-in da story.city.polities[].flag
+const FlagBox = ({q, cols, w, h, r}) => { const k = q && q[3]; if (k === 'none') return null;
+  const box = {width: w, height: h, borderRadius: r, overflow: 'hidden', display: 'flex', flexDirection: 'column', boxShadow: '0 0 0 2px rgba(255,255,255,0.35)'};
+  if (!k) return <div style={box}>{cols.map((c, i) => <div key={i} style={{flex: 1, background: c}} />)}</div>;
+  const G = '#d4af37';
+  // leone di San Marco stilizzato (oro): corpo, testa con criniera e aureola, ala, coda, zampe, libro
+  const lion = <g fill={G} stroke={G}><circle cx="17" cy="14" r="6.5" /><circle cx="17" cy="14" r="8.6" fill="none" strokeWidth="1" />
+    <path d="M18 17 L39 17 Q45 19 43 25 L20 25 Q15 22 18 17 Z" /><path d="M24 18 Q26 6 42 4 Q38 9 39 10 Q36 11 37 13 Q34 14 34 18 Z" />
+    <path d="M20 24 L19 33 L23 33 L25 25 Z M29 25 L31 33 L35 33 L33 25 Z M39 24 L42 33 L46 33 L43 22 Z" /><path d="M43 21 Q53 20 49 10" fill="none" strokeWidth="2.4" />
+    <rect x="7" y="23" width="10" height="9" rx="1" /></g>;
+  const tri = <g><rect width="18" height="36" fill={cols[0]} /><rect x="18" width="18" height="36" fill={cols[1]} /><rect x="36" width="18" height="36" fill={cols[2]} /></g>;
+  return <div style={box}><svg width={w} height={h} viewBox="0 0 54 36" preserveAspectRatio="none">
+    {k === 'smark' ? <g><rect width="54" height="36" fill={cols[0]} /><rect x="1.5" y="1.5" width="51" height="33" fill="none" stroke={G} strokeWidth="3" />{lion}</g> : null}
+    {k === 'napo' ? <g><rect width="54" height="36" fill={cols[0]} /><polygon points="27,2 52,18 27,34 2,18" fill={cols[1]} /><rect x="19" y="11" width="16" height="14" fill={cols[2]} /></g> : null}
+    {k === 'v3' || k === 'v3lion' || k === 'v3savoy' ? tri : null}
+    {k === 'v3savoy' ? <g><path d="M21 11 H33 V20 Q33 25 27 27 Q21 25 21 20 Z" fill="#ce2b37" stroke="#1f3f9e" strokeWidth="1.2" /><path d="M25.6 12 H28.4 V26 H25.6 Z M22 17 H32 V19.8 H22 Z" fill="#ffffff" /></g> : null}
+    {k === 'v3lion' ? <g><rect width="23" height="19" fill="#ffffff" /><g transform="scale(0.42)"><rect width="54" height="40" fill="#a50f15" />{lion}</g></g> : null}
+  </svg></div>; };
+
 const PolityChip = ({C, year}) => { const q = polityAt(C, year); if (!q) return null; const cols = q[2] && q[2].length ? q[2] : ['#888'];
   return (<div style={{position: 'absolute', left: 80, bottom: 300, display: 'inline-flex', alignItems: 'center', gap: 14, padding: '10px 22px 10px 12px', borderRadius: 10, background: BOX}}>
-    <div style={{width: 54, height: 36, borderRadius: 4, overflow: 'hidden', display: 'flex', flexDirection: 'column', boxShadow: '0 0 0 2px rgba(255,255,255,0.35)'}}>{cols.map((c, i) => <div key={i} style={{flex: 1, background: c}} />)}</div>
+    <FlagBox q={q} cols={cols} w={54} h={36} r={4} />
     <div style={{font: '700 24px Montserrat', letterSpacing: 2, color: INK}}>{q[1]}</div></div>); };
 
 // stile "mattia": polity e era sulla stessa riga
 const HudLine = ({C, year, era}) => { const q = polityAt(C, year); const cols = q ? (q[2] && q[2].length ? q[2] : ['#888']) : null; const dup = q && q[1].toLowerCase().includes(era[1].toLowerCase());
   return (<div style={{position: 'absolute', left: 80, bottom: 206, display: 'inline-flex', alignItems: 'center', gap: 12, padding: '7px 18px 7px 10px', borderRadius: 9, background: BOX}}>
-    {q ? <div style={{width: 40, height: 26, borderRadius: 3, overflow: 'hidden', display: 'flex', flexDirection: 'column', boxShadow: '0 0 0 2px rgba(255,255,255,0.35)'}}>{cols.map((c, i) => <div key={i} style={{flex: 1, background: c}} />)}</div> : null}
+    {q ? <FlagBox q={q} cols={cols} w={40} h={26} r={3} /> : null}
     {q ? <div style={{font: '700 20px Montserrat', letterSpacing: 1.5, color: INK}}>{q[1]}</div> : null}
     {q && !dup ? <span style={{width: 1, height: 20, background: 'rgba(246,241,231,0.4)'}} /> : null}
     {!dup ? <span style={{width: 11, height: 11, borderRadius: 6, background: era[2]}} /> : null}
