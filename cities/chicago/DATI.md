@@ -85,3 +85,30 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - Corretto: autostrade sul fiume, Lake Point Tower datata 1916, città del 1833 troppo piena (history.growth), suolo urbano a riquadri (urban_tile=1000: prima oltre 27 min, ora pochi minuti).
 - DIFETTI APERTI: fronte lago sud 1871-73 coperto all'80% senza strade (predecessori di zona + lotti dei corridoi); case del 1833 uniformi e a blocco; 12 predecessori sul bordo dell'acqua; l'incendio non è stato ancora visto in un fotogramma.
 - `kit build` ora dura ~5 min (con growth).
+
+## Seconda prova (30/12/2026): difetti e colori
+- Colori naturali (city.look + palette us_industrial smorzata), acqua blu-grigia, vetro grigio.
+- 1833: 140 capanne sparse (history.lost) al posto dei blocchi fitti; history.zone_max_area=700.
+- Corridoi autostradali: history.gutting con fill=0.3 e keep_roads=True (opt-in nuovi in kit/hist_kit.py e kit/qa.py: niente controllo nastri/vuoto su questi).
+- Incendio: style 'blaze', regia.lock_keep_disaster=True (opt-in in kit/regia_kit.py e kit/view_gate.py).
+- kit qa WARN, regia_check OK. view_gate ROSSO 2:03-2:12 ("citta assente"): e' il quartiere che brucia.
+- Da fare: fiamme ancora a cono; perimetro dell'incendio disegnato a mano; LIGHT e QA di regia sul video intero.
+
+## Anteprima regia (30/12/2026): 264 fotogrammi, uno ogni 2,5 s - ROSSO
+- 1875-1960: centro quasi vuoto (probabile causa: history.zone_max_area=700 toglie i predecessori sotto i grandi edifici).
+- 2:12: finito l'incendio la camera salta in un altro quartiere; i cartelli sull'incendio stanno sul posto sbagliato.
+- 0:40-7:00: inquadratura quasi sempre uguale sul lungolago, molto prato vuoto.
+- Fiamme a cono. Anteprima senza overlay vero: non vale come GATE LIGHT.
+
+## Correzioni del 30/12/2026 (dopo anteprima rossa)
+- Centro 1875-1960: history.zone_big (isolati medi al posto dei grandi fabbricati). Opt-in in kit/hist_kit.py.
+- Camera: regia.orbit (mancava) + tappe su aree con orbit_d; scartate le tappe su canale, macelli e fiera (nessun volume modellato li').
+- Incendio: fires[].soft_flames (build_render.py), transparent_max_bounces 16 solo con quella chiave. Ponti: style.bridge_fix.
+- genera_story.py e' superato: la fonte valida e' story.json.
+- Secondo giro: fiamme piu' rade e scure, Water Tower in pietra chiara, tolta la tappa Navy Pier (solo molo e acqua). Edifici >25 m fuori dalla terra: 1 su 1597 (a 5,8 km dal centro).
+- Terzo giro: 9 altezze false da torri.csv (cloni di Lake Point Tower, Aon, Prudential) riportate a 12-40 m in data_chicago/buildings.json; binari a quota 0,14 (style.rail_fix, erano complanari alle strade = linee nere); tolti i cartelli Stockyards, chiusura macelli e fiera 1933 (li' non ci sono edifici nel modello), Bronzeville legato alla sua area; crescita 1850/1860 ridotta (history.growth); fiamme semitrasparenti con nucleo.
+
+## Durata e strade (30/12/2026)
+- Durata 512 s (la musica), 40 schede. 660 s era il default del kit.
+- Superstrade: la build (roads_pass) anticipava i pezzi stretti alla data del quartiere (comparivano dal 1850). Ora hanno `hwy`=1 e anno 1960 sul tracciato OSM motorway, in `data_chicago_src/roads.json.gz`.
+- Tolte Bronzeville (quartiere quasi vuoto nel modello) e le schede di torri che non si distinguono; fiamme piu' spente.

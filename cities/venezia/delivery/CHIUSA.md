@@ -1,7 +1,7 @@
 # Venezia — CHIUSA (30/12/2026, ordine del proprietario)
 
 - Long: 660 s, 15.840 fotogrammi, renderizzati sul pod (commit 8681359). LIGHT con overlay guardata a un fotogramma ogni 2,5 s: OK (movimento e audio non controllati).
-- Short (3): renderizzati (basilica, Palazzo Ducale, Salute). Audio e copertine: `montaggio/short_audio.py`. Versioni montate NON controllate.
+- Short (3): renderizzati (basilica, Palazzo Ducale, Salute). Audio e copertine: `montaggio/short_audio.py`. Versioni montate NON controllate. Fatti su basamento il 29/12, PRIMA della regola del 30/12 (Short dentro la scena vera): da non prendere come modello.
 - Metadata: `delivery/METADATA_LONG.md`, `delivery/SHORT_METADATA.md`. Copertina: `delivery/copertine/`. Montaggio: `delivery/DOPO_POD.md`.
 - NON confermati in chat alla chiusura: download del tar, Terminate del pod, montaggio sul PC, pubblicazione.
 

@@ -1,5 +1,7 @@
 # PRODUZIONE TIMELAPSE — canale "Year Built"
 
+> Nota 30/12/2026: durata del Long non fissa e Short solo dentro la scena vera della citta' (CLAUDE.md, "Durata e Short"). Le indicazioni diverse qui sotto (ritagli del Long, sfondi sfocati, durate fisse) sono storiche.
+
 Secondo progetto dentro "carta animata": timelapse 3D di città che crescono, senza voce. Canale YouTube separato (kit del canale in `city3d/canale_yearbuilt.md`). Questo file è la memoria tra una chat e l'altra per i timelapse; per i video storici valgono `claude/PRODUZIONE.md` e `claude/STATO.md`.
 
 ## Regole di Fabio (sempre)

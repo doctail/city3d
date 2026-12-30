@@ -48,8 +48,8 @@
  "water_z": -1.5,
  "view_transform": "Standard",
  "look": "None",
- "exposure": -2.0,
- "sun_el": 22,
+ "exposure": -2.05,
+ "sun_el": 36,
  "sun_rot": 140,
  "park_trees": 0.02,
  "block_trees": 0.0008,
@@ -73,11 +73,11 @@
  "ms_per_cambio": 12.0,
  "budget_cambi_h": 1.0,
  "field_colors": [
-  "#677a43",
-  "#78854e",
-  "#8a8a58",
-  "#6e7c48",
-  "#848b5a"
+  "#59613f",
+  "#636a46",
+  "#6e6d4b",
+  "#676344",
+  "#545c3c"
  ],
  "urban_tile": 1000,
  "style": {
@@ -90,36 +90,36 @@
   "pitched_until": 1850,
   "pitched_max_area": 600,
   "glass": [
-   "#7fb2d0",
-   "#6ea6c8",
-   "#8ec0da"
+   "#8c9aa3",
+   "#7f909b",
+   "#97a5ad"
   ],
   "glass_h": 70,
   "glass_min_area": 400,
   "window": "#2a3a4a",
   "wall_anc": [
-   "#cfc8bc",
-   "#bdb6aa",
-   "#c9c2b4"
+   "#c7c6c2",
+   "#b8b7b5",
+   "#cbcbc8"
   ],
-  "urban_green": "#7fb04e",
+  "urban_green": "#5b6740",
   "hedge": "#2f6a25",
-  "blocks": "#8f8778",
-  "grass": "#6f9440",
-  "tree": "#3b5a2c",
+  "blocks": "#817f79",
+  "grass": "#56633a",
+  "tree": "#37462a",
   "forest_base": "#5d9c3f",
-  "park_ground": "#5f8a3e",
+  "park_ground": "#57663b",
   "reclaim": "#c9b993",
   "urban_phase": "#b8ad98",
-  "street": "#c9c1b0",
+  "street": "#8f8d85",
   "rail": "#8a8378",
   "bridge_deck": "#b9b2a4",
   "bridge_side": "#a39d92",
   "smoke": "#3a3532",
   "smoke_alpha": 0.85,
   "flood_water": "#946d3c",
-  "water": "#2f6f86",
-  "water2": "#4a8ea3",
+  "water": "#1f3f4a",
+  "water2": "#2b515b",
   "water_rough": 0.02,
   "wave_scale": 0.025,
   "wave_strength": 0.55,
@@ -149,49 +149,129 @@
   "bulb": 14.0,
   "bulb_size": 1.6,
   "wall_old": [
-   "#e4dac4",
-   "#d9cdb1",
-   "#e9e1cf",
-   "#cdbf9f",
-   "#d4c6a6",
-   "#c8b896",
-   "#ddd0b5",
-   "#bfae8c"
+   "#b79c92",
+   "#a98b81",
+   "#c2b7a5",
+   "#c0c1bd",
+   "#a38278",
+   "#9c8278"
   ],
   "roof_old": [
-   "#6a6f77",
-   "#767a80",
-   "#5f646b",
-   "#8a5f4b",
-   "#94654f",
-   "#70757c"
+   "#8a6a5a",
+   "#77574a",
+   "#6d6a68",
+   "#83807c",
+   "#8f7564"
   ],
   "wall_new": [
-   "#e8dfca",
-   "#e2d7bf",
-   "#ece5d4",
-   "#ddd1b6",
-   "#d6c9ab",
-   "#efe9dc",
-   "#cfc3a6"
+   "#b2958b",
+   "#a28075",
+   "#bcab97",
+   "#b8ada1",
+   "#c3bbaf",
+   "#bfbcb7"
   ],
   "roof_new": [
-   "#7f868f",
-   "#8b9199",
-   "#737a83",
-   "#969ca3",
-   "#6a7179",
-   "#7a7f86"
+   "#a8a8ab",
+   "#9b9794",
+   "#b0aca9",
+   "#919194",
+   "#a69d96",
+   "#b5b5b7",
+   "#9d9da0"
   ],
   "urban": [
-   "#cdc5b4",
-   "#c5bdab",
-   "#d2cab9",
-   "#bdb5a3",
-   "#c9c1af",
-   "#b9b09e"
+   "#6f6c5e",
+   "#757264",
+   "#7a776a",
+   "#807d70",
+   "#6f6c5e",
+   "#777467"
   ],
-  "urban_dark": "#d6cebd"
+  "urban_dark": "#66635a",
+  "sun_color": [
+   1.0,
+   0.97,
+   0.93
+  ],
+  "sky_horizon": [
+   0.78,
+   0.83,
+   0.9
+  ],
+  "sky_tint": [
+   0.93,
+   0.98,
+   1.04
+  ],
+  "wall_eras": [
+   [
+    1915,
+    [
+     "#b2958b",
+     "#a28075",
+     "#bcab97",
+     "#b8ada1",
+     "#98766b",
+     "#c3bbaf",
+     "#a88a7f",
+     "#bfbcb7",
+     "#9a7d6c"
+    ]
+   ],
+   [
+    1950,
+    [
+     "#b79c91",
+     "#a5877b",
+     "#c3b6a2",
+     "#c1bbb3",
+     "#9d796e",
+     "#cac1b4",
+     "#ae9186",
+     "#bab8b3",
+     "#9f8570"
+    ]
+   ],
+   [
+    9999,
+    [
+     "#c8c6bf",
+     "#c0bfb9",
+     "#c9c9be",
+     "#b3b2af",
+     "#a9948d",
+     "#c9c8c3",
+     "#bdbab4",
+     "#b8b7b5"
+    ]
+   ]
+  ],
+  "wall_tall": [
+   "#aaadb1",
+   "#9a9ea2",
+   "#b3b5b7",
+   "#babab8",
+   "#8a8e93",
+   "#a5a8aa"
+  ],
+  "roof_tall": [
+   "#86898d",
+   "#93969a"
+  ],
+  "tall_h": 35,
+  "water_coat": 0.25,
+  "water_glint": 0.85,
+  "street_earth": "#837d70",
+  "roof": [
+   "#8a6a5a",
+   "#77574a",
+   "#6d6a68",
+   "#83807c",
+   "#8f7564"
+  ],
+  "bridge_fix": true,
+  "rail_fix": true
  },
  "cover": {
   "cam": [
@@ -213,8 +293,8 @@
   [
    "A",
    1,
-   15840,
-   22
+   12288,
+   18
   ]
  ]
 }

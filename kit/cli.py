@@ -44,7 +44,7 @@ MODEL = {
     "sources": {},
     "history": {"zones": [], "walls": [], "gutting": [], "lost": [], "fires": [], "water": [], "bridges": []},
     "landmarks": [],
-    "regia": {"preset": "story_first", "music": "waking_monument", "duration": 660,
+    "regia": {"preset": "story_first", "music": "waking_monument", "duration": "auto",
               "soste": [], "rmin": 0.5, "rmax": 8.0},
     "montaggio": {"open": [], "title": [], "end": [], "events": []},
 }
