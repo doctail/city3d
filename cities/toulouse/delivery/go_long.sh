@@ -1,5 +1,5 @@
 #!/bin/bash
-# Toulouse LONG: 660 s, 15.840 fotogrammi, TUTTI renderizzati sul pod (niente SPARSE). Il GO lo da' la chat.
+# Toulouse LONG: 540 s, 12.960 fotogrammi, TUTTI renderizzati sul pod (niente SPARSE). Il GO lo da' la chat.
 # Si ferma con "STOP:" o "ERRORE:" (exit diverso da 0) se GPU, commit, file o rilancio non vanno.
 PIN=e703bb7
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }

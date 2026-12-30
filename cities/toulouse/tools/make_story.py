@@ -212,8 +212,8 @@ city = {'slug': 'toulouse', 'name': 'Toulouse', 'country': 'France', 'lat0': LAT
    (-10, 'Roman Empire', ['#a50f15', '#d4af37']), (418, 'Visigothic Kingdom', ['#7a1f1f', '#d4af37']), (507, 'Frankish rule', ['#2f55a0', '#d4af37']),
    (900, 'County of Toulouse', ['#b22222', '#f2c230']), (1271, 'Kingdom of France', ['#1f3f9e', '#d4af37']), (1792, 'French Republic', ['#0055a4', '#ffffff', '#ef4135'])]]}
 story = {'version': 1, 'city': city, 'sources': sources, 'history': hist, 'landmarks': landmarks,
- 'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'soste': soste, 'rmin': 0.5, 'rmax': 8.0, 'lm_recap': True,
-           'orbit': {'deg_s': 2.5, 'el': 36, 'spin': {'until_t': 175, 'deg_s': 4.0, 'ramp': 14}, 'early': {'until_t': 165, 'deg_s': 2.5, 'pan': 0.6, 'pull': 0.2}, 'alt_pull': True, 'dem': True, 'terrain_z': True, 'c_path': CP,
+ 'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 540, 'soste': soste, 'rmin': 0.5, 'rmax': 8.0, 'lm_recap': True,
+           'orbit': {'deg_s': 2.5, 'el': 36, 'spin': {'until_t': 143, 'deg_s': 4.0, 'ramp': 14}, 'early': {'until_t': 135, 'deg_s': 2.5, 'pan': 0.6, 'pull': 0.2}, 'alt_pull': True, 'dem': True, 'terrain_z': True, 'c_path': CP,
                      'alt_path': [[-10, 600], [1100, 900], [1700, 1300], [1860, 1900], [1930, 2600], [1975, 3600], [2026, 4000]]}},
  'montaggio': {'style': 'mattia', 'channel': 'Timelapse Cities', 'open': [], 'title': ['TOULOUSE', '10 BC TO NOW'], 'end': ['TOULOUSE · 2,000 YEARS', 'WHICH CITY NEXT?'], 'label_years': True, 'cards': cards}}
 for L_ in landmarks:

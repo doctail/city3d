@@ -2729,7 +2729,7 @@
  "regia": {
   "preset": "story_first",
   "music": "waking_monument",
-  "duration": 660,
+  "duration": 540,
   "soste": [
    {
     "y0": 45,
@@ -2873,12 +2873,12 @@
    "deg_s": 2.5,
    "el": 36,
    "spin": {
-    "until_t": 175,
+    "until_t": 143,
     "deg_s": 4.0,
     "ramp": 14
    },
    "early": {
-    "until_t": 165,
+    "until_t": 135,
     "deg_s": 2.5,
     "pan": 0.6,
     "pull": 0.2
