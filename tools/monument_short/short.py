@@ -72,7 +72,7 @@ if os.path.exists(own):                                     # modello fatto appo
     ph_ = [q for l in LMS for q in l['phases']]
     parts = env_['parts'](min(q['y'] for q in ph_), max(q.get('y1', q['y']) for q in ph_)); MODEL = True
 # opzioni facoltative del modello (VIEW); senza VIEW tutto resta come prima
-V = dict(fill=.47, z0=.16, z1=.31, night_sun=.35, night_sky=1.0, lamps=(), scaffold=True)
+V = dict(fill=.47, z0=.16, z1=.31, night_sun=.35, night_sky=1.0, lamps=(), scaffold=True, sweep=330)
 V.update(env_.get('VIEW', {}))
 
 
@@ -370,7 +370,28 @@ def house(x, y, w):
                 a += 2.4
 
 
-if A.context == 'citta':
+ctx_ = os.path.splitext(own)[0] + '_contesto.json'
+if A.context == 'citta' and os.path.exists(ctx_):                            # case vere: piante e altezze dai dati della citta'
+    circle(600, -2, -.1, dm('#6d675e', 'pave')); walls = ['#b9785c', '#c08a6a', '#a9694f', '#c9b49a', '#b58b72']
+    roofs = ['#99654c', '#8a5b47', '#a5745a']; wv = {0: ([], []), 1: ([], [])}
+    for k, b in enumerate(json.load(open(ctx_))):
+        ring = [(a + cx * 0, q) for a, q in b['r']]; h = max(3.5, b['h']) - 1.0
+        prism(ring, 0, h, dm(walls[k % 5])); prism(ring, h, h + 1.0, dm(roofs[k % 3], 'tile'))
+        g_ = Polygon(ring).buffer(0)
+        if g_.geom_type != 'Polygon' or g_.centroid.distance(Point(0, 0)) > 260: continue
+        pts = list(g_.exterior.coords); sg = 1 if g_.exterior.is_ccw else -1
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            ln = math.hypot(x1 - x0, y1 - y0)
+            if ln < 3: continue
+            u = ((x1 - x0) / ln, (y1 - y0) / ln); n = (u[1] * sg, -u[0] * sg); na = int(ln // 2.6)
+            for i in range(na):
+                t = (i + .5) * ln / na; mx_, my_ = x0 + u[0] * t + n[0] * .12 - cx, y0 + u[1] * t + n[1] * .12 - cy
+                for fl in range(int((h - 1) // 3.2)):
+                    z = 1.3 + 3.2 * fl; V_, F_ = wv[1 if random.random() < .18 else 0]; m0 = len(V_)
+                    V_ += [(mx_ - u[0] * .5, my_ - u[1] * .5, z), (mx_ + u[0] * .5, my_ + u[1] * .5, z), (mx_ + u[0] * .5, my_ + u[1] * .5, z + 1.7), (mx_ - u[0] * .5, my_ - u[1] * .5, z + 1.7)]
+                    F_.append((m0, m0 + 1, m0 + 2, m0 + 3))
+    for lit, (V_, F_) in wv.items(): mesh('win%d' % lit, V_, F_, dm('#2a2622', None, 2.5 if lit else 0))
+elif A.context == 'citta':
     circle(450 + R, -2, -.1, dm('#5f5a52', 'pave')); circle(R + 13, -.1, .03, dm('#8f8575', 'pave'))
     protos = []
     for k in range(10):
@@ -500,7 +521,7 @@ def place(o):
         t = (o - 1) / (CO - 1); a = face + .10 * t; d = dist(face) * (1 - .12 * t); z = (V['z0'] - .014 * t) * dist(face); tz = .55 * H
     else:
         t = (o - CO - 1) / (NO - CO - 1); s = 1 - (1 - t) ** 1.7
-        a = face - math.radians(330) * (1 - s); d = lerp(dist(a), dist(face), s ** 3) * (1 + .06 * math.sin(t * math.pi))
+        a = face - math.radians(V['sweep']) * (1 - s); d = lerp(dist(a), dist(face), s ** 3) * (1 + .06 * math.sin(t * math.pi))
         z = dist(face) * (V['z1'] - (V['z1'] - V['z0']) * s ** 3 + .04 * math.sin(t * math.pi)); tz = lerp(.27, .55, min(1, t * 1.4)) * H
     co.location = (d * math.cos(a), d * math.sin(a), z); tg.location = (0, 0, tz)
 

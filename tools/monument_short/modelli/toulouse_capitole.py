@@ -33,7 +33,7 @@ def parts(y0, y1):
         panel(x - .06, y, A(hw, z0, z1, rise), .18, GLASS, 0 if (not lit or n_win[0] % 6 == 2) else 2.0 + (n_win[0] % 3) * .5, .1)
 
     # 21 campate: padiglione (3), ala (6), avancorpo centrale (3), ala (6), padiglione (3)
-    BAY = 6.0
+    BAY = 5.0
     groups = [('pav', 3), ('ala', 6), ('cen', 3), ('ala', 6), ('pav', 3)]
     L = BAY * sum(n for _, n in groups) + 2.0
     y = -L / 2 + 1.0
@@ -100,6 +100,10 @@ def parts(y0, y1):
                 cyl(x - .15, yc, .3, .1, 19.2, 20.4, STONE2, 8)
         box(x + .6, 12, ya, yb, 17.2, 18.4, ROOF, flat=True)         # tetto basso in coppi dietro la balaustra
     # retro e cortile: volumi lisci (non si vedono nella foto)
-    for x0, x1, ya, yb in ((12, 70, -L / 2, -L / 2 + 14), (12, 70, L / 2 - 14, L / 2), (56, 70, -L / 2 + 14, L / 2 - 14)):
+    for x0, x1, ya, yb in ((12, 46, -L / 2, -L / 2 + 14), (12, 46, L / 2 - 14, L / 2), (34, 46, -L / 2 + 14, L / 2 - 14)):
         box(x0, x1, ya, yb, 0, 15.6, BRICK); box(x0, x1, ya, yb, 15.6, 17.0, ROOF, flat=True)
     return out
+
+
+# facciata da un lato solo: la camera resta davanti, il retro (non fotografato) non si inquadra
+VIEW = dict(sweep=80, z0=.34, z1=.46)
