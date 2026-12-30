@@ -1,0 +1,4681 @@
+{
+ "version": 1,
+ "city": {
+  "city_overrides": {
+   "urban_ground": "off",
+   "sun_el": 38,
+   "exposure": -1.95,
+   "bin": 3,
+   "dbin": 3,
+   "field_colors": [
+    "#585f43",
+    "#616748",
+    "#51593d",
+    "#6c684b",
+    "#5e6345"
+   ],
+   "fire_ash": true,
+   "fire_ruins_extra": 1.7,
+   "urban_grid": false
+  },
+  "water_clip": {
+   "frac": 0.6,
+   "thin": {
+    "Presidio quadrangle": 0.9,
+    "Mission Dolores settlement": 0.72,
+    "Yerba Buena village": 0.45,
+    "Gold Rush town": 0.45
+   }
+  },
+  "slug": "sanfrancisco",
+  "name": "San Francisco",
+  "country": "United States",
+  "lat0": 37.7749,
+  "lon0": -122.4194,
+  "radius_m": 9000,
+  "start_year": 1849,
+  "end_year": 2026,
+  "title": "San Francisco: Built on Gold, Sand and Ashes | 177 Years in a 3D Timelapse",
+  "data_source": "custom",
+  "data_dir": "data_sanfrancisco",
+  "style_preset": "atlantic",
+  "population": [
+   [
+    1849,
+    1000,
+    "historical estimate"
+   ],
+   [
+    1849.95,
+    25000,
+    "historical estimate"
+   ],
+   [
+    1860,
+    56802,
+    "census"
+   ],
+   [
+    1870,
+    149473,
+    "census"
+   ],
+   [
+    1880,
+    233959,
+    "census"
+   ],
+   [
+    1890,
+    298997,
+    "census"
+   ],
+   [
+    1900,
+    342782,
+    "census"
+   ],
+   [
+    1910,
+    416912,
+    "census"
+   ],
+   [
+    1920,
+    506676,
+    "census"
+   ],
+   [
+    1930,
+    634394,
+    "census"
+   ],
+   [
+    1940,
+    634536,
+    "census"
+   ],
+   [
+    1950,
+    775357,
+    "census"
+   ],
+   [
+    1960,
+    740316,
+    "census"
+   ],
+   [
+    1970,
+    715674,
+    "census"
+   ],
+   [
+    1980,
+    678974,
+    "census"
+   ],
+   [
+    1990,
+    723959,
+    "census"
+   ],
+   [
+    2000,
+    776733,
+    "census"
+   ],
+   [
+    2010,
+    805235,
+    "census"
+   ],
+   [
+    2020,
+    873965,
+    "census"
+   ]
+  ],
+  "pop_src": [
+   "S1",
+   "S44"
+  ],
+  "eras": [
+   [
+    1849,
+    "Gold Rush port",
+    "#b9a06a"
+   ],
+   [
+    1870,
+    "Wooden metropolis",
+    "#8f7a9c"
+   ],
+   [
+    1906,
+    "Fire and rebirth",
+    "#8f5a52"
+   ],
+   [
+    1933,
+    "City of bridges",
+    "#6f8f86"
+   ],
+   [
+    1959,
+    "Towers and counterculture",
+    "#7d96a8"
+   ],
+   [
+    2000,
+    "Tech city",
+    "#6aa0c8"
+   ]
+  ],
+  "polities": [
+   {
+    "y": 1849.0,
+    "name": "Yerba Buena becomes San Francisco · US military rule",
+    "flag_colors": [
+     "#3c3b6e",
+     "#ffffff",
+     "#b22234"
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "high"
+   },
+   {
+    "y": 1850.69,
+    "name": "City of San Francisco · California, USA",
+    "flag_colors": [
+     "#3c3b6e",
+     "#ffffff",
+     "#b22234"
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "high"
+   }
+  ],
+  "data_reliable_from": 1910,
+  "style": {
+   "wall_old": [
+    "#e4ddcf",
+    "#d6dde0",
+    "#e3d4cc",
+    "#d9ddd0",
+    "#e8e4da",
+    "#d8d2c2"
+   ],
+   "wall_new": [
+    "#e8e3d8",
+    "#dcd7cc",
+    "#d3dade",
+    "#e2d5cb",
+    "#d8ddd2",
+    "#e2ddd2"
+   ],
+   "wall_anc": [
+    "#d6ccb8",
+    "#cfc4ac",
+    "#ddd3bf"
+   ],
+   "roof_old": [
+    "#a3a19d",
+    "#b0ada6",
+    "#959694",
+    "#b6b0a4",
+    "#9f948b"
+   ],
+   "roof_new": [
+    "#a8a6a1",
+    "#b5b2ab",
+    "#959694",
+    "#bcb8af",
+    "#a29a91"
+   ],
+   "urban": [
+    "#96948a",
+    "#9e9c91",
+    "#8c8a81",
+    "#999689",
+    "#96948a",
+    "#928f84"
+   ],
+   "urban_dark": "#817f75",
+   "street": "#a29f97",
+   "street_old_until": 1872,
+   "street_earth": "#95876a",
+   "haze": [
+    1.7,
+    2.35,
+    3.1
+   ],
+   "sky_ramp": [
+    [
+     1.7,
+     2.35,
+     3.1
+    ],
+    [
+     0.42,
+     0.95,
+     2.2
+    ],
+    [
+     1.75,
+     2.45,
+     3.2
+    ],
+    [
+     1.25,
+     2.05,
+     3.15
+    ],
+    [
+     0.75,
+     1.5,
+     2.85
+    ]
+   ],
+   "sky_glow_col": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "cloud_col": [
+    2.9,
+    3.0,
+    3.15
+   ],
+   "bridge_deck": "#8f8a82",
+   "grass": "#5d6641",
+   "tree": "#3a4c30",
+   "forest_base": "#465535",
+   "urban_green": "#626c46",
+   "park_ground": "#56623c",
+   "water": "#1d3c4d",
+   "water2": "#294e5d",
+   "water_spec": 0.06,
+   "water_rough": 0.25,
+   "water_glint": 0.45,
+   "hedge": "#4e5838"
+  }
+ },
+ "sources": {
+  "S1": {
+   "url": "https://en.wikipedia.org/wiki/History_of_San_Francisco",
+   "title": "Wikipedia, History of San Francisco",
+   "quote": "Population rose from 1,000 to 25,000 between January 1848 and December 1849; downtown built over the former Yerba Buena Cove"
+  },
+  "S2": {
+   "url": "https://en.wikipedia.org/wiki/Yerba_Buena,_California",
+   "title": "Wikipedia, Yerba Buena, California",
+   "quote": "Presidio 18 Sep 1776, Mission 9 Oct 1776; settlement founded 1834; Richardson homestead 1835"
+  },
+  "S3": {
+   "url": "https://en.wikipedia.org/wiki/Yerba_Buena_Cove",
+   "title": "Wikipedia, Yerba Buena Cove",
+   "quote": "Cove between Clarks Point and Rincon Point, beach at Montgomery Street; filled between the Gold Rush and 1860"
+  },
+  "S4": {
+   "url": "https://en.wikipedia.org/wiki/Mission_San_Francisco_de_As%C3%ADs",
+   "title": "Wikipedia, Mission San Francisco de Asis",
+   "quote": "Adobe chapel completed 2 Aug 1791, oldest intact building in the city"
+  },
+  "S5": {
+   "url": "https://en.wikipedia.org/wiki/Presidio_of_San_Francisco",
+   "title": "Wikipedia, Presidio of San Francisco"
+  },
+  "S6": {
+   "url": "https://en.wikipedia.org/wiki/Niantic_(whaling_vessel)",
+   "title": "Wikipedia, Niantic (whaling vessel)",
+   "quote": "Crew deserted for the gold rush; run aground and converted into a storeship and hotel"
+  },
+  "S7": {
+   "url": "https://en.wikipedia.org/wiki/Boudin_Bakery",
+   "title": "Wikipedia, Boudin Bakery",
+   "quote": "Established 1849 by Isidore Boudin"
+  },
+  "S8": {
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_Fire_of_1851",
+   "title": "Wikipedia, San Francisco Fire of 1851",
+   "quote": "May 3-4 1851, as much as three quarters of the city"
+  },
+  "S9": {
+   "url": "https://en.wikipedia.org/wiki/Ghirardelli_Chocolate_Company",
+   "title": "Wikipedia, Ghirardelli Chocolate Company",
+   "quote": "San Francisco company dating to 1852"
+  },
+  "S10": {
+   "url": "https://en.wikipedia.org/wiki/Chinatown,_San_Francisco",
+   "title": "Wikipedia, Chinatown, San Francisco",
+   "quote": "Oldest Chinatown in North America, Grant Avenue and Stockton Street"
+  },
+  "S11": {
+   "url": "https://en.wikipedia.org/wiki/Emperor_Norton",
+   "title": "Wikipedia, Emperor Norton",
+   "quote": "Declared himself Emperor in 1859; bankrupt 1856; died 1880"
+  },
+  "S12": {
+   "url": "https://en.wikipedia.org/wiki/Alcatraz_Island",
+   "title": "Wikipedia, Alcatraz Island",
+   "quote": "85 cannons in 1861; main cell block completed 1912"
+  },
+  "S13": {
+   "url": "https://en.wikipedia.org/wiki/Coit_Tower",
+   "title": "Wikipedia, Coit Tower",
+   "quote": "Lillie Hitchcock Coit (1843-1929); tower 64 m built 1932-1933"
+  },
+  "S14": {
+   "url": "https://en.wikipedia.org/wiki/Golden_Gate_Park",
+   "title": "Wikipedia, Golden Gate Park",
+   "quote": "Dunes covered three quarters of the park; 155,000 trees planted by 1879"
+  },
+  "S15": {
+   "url": "https://en.wikipedia.org/wiki/San_Franciscan_Nights",
+   "title": "Wikipedia, San Franciscan Nights",
+   "quote": "Calls the coldest winter line an apocryphal Mark Twain saying"
+  },
+  "S16": {
+   "url": "https://en.wikipedia.org/wiki/Levi_Strauss_%26_Co.",
+   "title": "Wikipedia, Levi Strauss & Co.",
+   "quote": "May 20, 1873: patent for riveted work pants, with tailor Jacob Davis"
+  },
+  "S17": {
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_cable_car_system",
+   "title": "Wikipedia, San Francisco cable car system",
+   "quote": "Clay Street Hill Railroad inaugural run, 2 August 1873"
+  },
+  "S18": {
+   "url": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake",
+   "title": "Wikipedia, 1906 San Francisco earthquake",
+   "quote": "05:12 on 18 April; over 80% of the city destroyed; 227,000-300,000 homeless of about 410,000"
+  },
+  "S21": {
+   "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+   "title": "Wikipedia, Fortune cookie",
+   "quote": "Served at the Japanese Tea Garden in the early 1900s"
+  },
+  "S22": {
+   "url": "https://en.wikipedia.org/wiki/Cioppino",
+   "title": "Wikipedia, Cioppino",
+   "quote": "Late 1800s, Italian fishermen of North Beach, Meiggs Wharf"
+  },
+  "S23": {
+   "url": "https://en.wikipedia.org/wiki/Sutro_Baths",
+   "title": "Wikipedia, Sutro Baths",
+   "quote": "Opened 14 March 1896; burned June 1966"
+  },
+  "S24": {
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building",
+   "title": "Wikipedia, Ferry Building",
+   "quote": "Opened 13 July 1898; 75 m clock tower; survived 1906 and 1989"
+  },
+  "S25": {
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_City_Hall",
+   "title": "Wikipedia, San Francisco City Hall",
+   "quote": "Old hall 1871-1899; ground broken 5 April 1913; mayor moved in December 1915"
+  },
+  "S26": {
+   "url": "https://en.wikipedia.org/wiki/Bay_to_Breakers",
+   "title": "Wikipedia, Bay to Breakers",
+   "quote": "First run 1 January 1912 as the Cross City Race"
+  },
+  "S27": {
+   "url": "https://en.wikipedia.org/wiki/Panama%E2%80%93Pacific_International_Exposition",
+   "title": "Wikipedia, Panama-Pacific International Exposition",
+   "quote": "20 February - 4 December 1915; Tower of Jewels 435 ft"
+  },
+  "S28": {
+   "url": "https://en.wikipedia.org/wiki/Marina_District,_San_Francisco",
+   "title": "Wikipedia, Marina District",
+   "quote": "Landfill: quake rubble and mostly dredged bay mud and sand, for the 1915 exposition"
+  },
+  "S29": {
+   "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+   "title": "Wikipedia, Golden Gate Bridge",
+   "quote": "Construction 5 January 1933; opened May 1937; 200,000 on foot; 4,200 ft span"
+  },
+  "S30": {
+   "url": "https://en.wikipedia.org/wiki/San_Francisco%E2%80%93Oakland_Bay_Bridge",
+   "title": "Wikipedia, Bay Bridge",
+   "quote": "Opened 12 November 1936"
+  },
+  "S31": {
+   "url": "https://en.wikipedia.org/wiki/Treasure_Island,_San_Francisco",
+   "title": "Wikipedia, Treasure Island",
+   "quote": "Built 1936-37 for the 1939 exposition"
+  },
+  "S32": {
+   "url": "https://en.wikipedia.org/wiki/Buena_Vista_Cafe",
+   "title": "Wikipedia, Buena Vista Cafe",
+   "quote": "Irish coffee served from 10 November 1952"
+  },
+  "S33": {
+   "url": "https://en.wikipedia.org/wiki/1946_San_Francisco_49ers_season",
+   "title": "Wikipedia, 1946 San Francisco 49ers season",
+   "quote": "First league home game 8 September 1946 at Kezar Stadium"
+  },
+  "S34": {
+   "url": "https://en.wikipedia.org/wiki/Joe_DiMaggio",
+   "title": "Wikipedia, Joe DiMaggio",
+   "quote": "Family moved to North Beach; father a fisherman"
+  },
+  "S35": {
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_Giants",
+   "title": "Wikipedia, San Francisco Giants",
+   "quote": "Moved from New York to San Francisco in 1958"
+  },
+  "S36": {
+   "url": "https://en.wikipedia.org/wiki/California_State_Route_480",
+   "title": "Wikipedia, Embarcadero Freeway",
+   "quote": "First section 5 February 1959; removed after 1989"
+  },
+  "S37": {
+   "url": "https://en.wikipedia.org/wiki/Mission_burrito",
+   "title": "Wikipedia, Mission burrito",
+   "quote": "Popular from the 1960s in the Mission District; rice, beans, meat, foil"
+  },
+  "S38": {
+   "url": "https://en.wikipedia.org/wiki/Pier_39",
+   "title": "Wikipedia, Pier 39",
+   "quote": "Sea lions first hauled out September 1989; more than 1,700 in 2009"
+  },
+  "S39": {
+   "url": "https://en.wikipedia.org/wiki/Occupation_of_Alcatraz",
+   "title": "Wikipedia, Occupation of Alcatraz",
+   "quote": "20 November 1969 - June 1971"
+  },
+  "S40": {
+   "url": "https://en.wikipedia.org/wiki/Transamerica_Pyramid",
+   "title": "Wikipedia, Transamerica Pyramid",
+   "quote": "Completed 1972, 260 m, on the former shoreline of Yerba Buena Cove"
+  },
+  "S41": {
+   "url": "https://en.wikipedia.org/wiki/The_Catch_(American_football)",
+   "title": "Wikipedia, The Catch",
+   "quote": "10 January 1982; the 49ers went on to win Super Bowl XVI"
+  },
+  "S42": {
+   "url": "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake",
+   "title": "Wikipedia, 1989 Loma Prieta earthquake",
+   "quote": "17 October 1989, 5:04 p.m., during the World Series"
+  },
+  "S43": {
+   "url": "https://en.wikipedia.org/wiki/Salesforce_Tower",
+   "title": "Wikipedia, Salesforce Tower",
+   "quote": "Opened 2018, 326 m, 61 floors"
+  },
+  "S44": {
+   "url": "https://en.wikipedia.org/wiki/Demographics_of_San_Francisco",
+   "title": "Wikipedia, Demographics of San Francisco",
+   "quote": "U.S. Decennial Census counts 1860-2020"
+  },
+  "S46": {
+   "url": "https://en.wikipedia.org/wiki/Golden_Fire_Hydrant",
+   "title": "Wikipedia, Golden Fire Hydrant",
+   "quote": "Used by the fire department to stop the fire spreading through the Mission District"
+  },
+  "S47": {
+   "url": "https://en.wikipedia.org/wiki/Lotta's_Fountain",
+   "title": "Wikipedia, Lotta's Fountain",
+   "quote": "People gather before dawn each April 18"
+  },
+  "S49": {
+   "url": "https://en.wikipedia.org/wiki/Mission_Bay,_San_Francisco",
+   "title": "Wikipedia, Mission Bay",
+   "quote": "Infill from the mid-1800s; 1906 debris; railyards"
+  },
+  "S50": {
+   "url": "https://en.wikipedia.org/wiki/Sunset_District,_San_Francisco",
+   "title": "Wikipedia, Sunset District",
+   "quote": "Dunes built over at scale after 1906; more by the 1930s"
+  },
+  "S48": {
+   "url": "https://en.wikipedia.org/wiki/Oracle_Park",
+   "title": "Wikipedia, Oracle Park",
+   "quote": "Opened 31 March 2000 in China Basin"
+  }
+ },
+ "history": {
+  "zones": [
+   {
+    "name": "Presidio quadrangle",
+    "ring": [
+     [
+      37.7996,
+      -122.4592
+     ],
+     [
+      37.7999,
+      -122.4571
+     ],
+     [
+      37.7988,
+      -122.4558
+     ],
+     [
+      37.7974,
+      -122.4566
+     ],
+     [
+      37.7968,
+      -122.4584
+     ],
+     [
+      37.7981,
+      -122.4601
+     ]
+    ],
+    "born": [
+     1776,
+     1820
+    ],
+    "seed": null,
+    "era_height": [
+     3,
+     5
+    ],
+    "src": [
+     "S5"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Mission Dolores settlement",
+    "ring": [
+     [
+      37.7668,
+      -122.4282
+     ],
+     [
+      37.7659,
+      -122.4252
+     ],
+     [
+      37.7643,
+      -122.4243
+     ],
+     [
+      37.7628,
+      -122.4258
+     ],
+     [
+      37.7622,
+      -122.4284
+     ],
+     [
+      37.7637,
+      -122.4296
+     ],
+     [
+      37.7651,
+      -122.429
+     ]
+    ],
+    "born": [
+     1776,
+     1845
+    ],
+    "seed": [
+     37.7644,
+     -122.427
+    ],
+    "era_height": [
+     3,
+     5
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Yerba Buena village",
+    "ring": [
+     [
+      37.7985,
+      -122.409
+     ],
+     [
+      37.7975,
+      -122.4035
+     ],
+     [
+      37.7954,
+      -122.4031
+     ],
+     [
+      37.7925,
+      -122.403
+     ],
+     [
+      37.7915,
+      -122.406
+     ],
+     [
+      37.7945,
+      -122.41
+     ]
+    ],
+    "born": [
+     1835,
+     1848
+    ],
+    "seed": [
+     37.795,
+     -122.4056
+    ],
+    "era_height": [
+     4,
+     7
+    ],
+    "src": [
+     "S2",
+     "S3"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Gold Rush town",
+    "ring": [
+     [
+      37.805,
+      -122.415
+     ],
+     [
+      37.803,
+      -122.402
+     ],
+     [
+      37.7988,
+      -122.4005
+     ],
+     [
+      37.7954,
+      -122.403
+     ],
+     [
+      37.791,
+      -122.3992
+     ],
+     [
+      37.785,
+      -122.394
+     ],
+     [
+      37.78,
+      -122.402
+     ],
+     [
+      37.785,
+      -122.411
+     ],
+     [
+      37.793,
+      -122.418
+     ]
+    ],
+    "born": [
+     1849,
+     1856
+    ],
+    "seed": [
+     37.795,
+     -122.4056
+    ],
+    "era_height": [
+     5,
+     9
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Cove fill, inner",
+    "ring": [
+     [
+      37.7988,
+      -122.4005
+     ],
+     [
+      37.7954,
+      -122.403
+     ],
+     [
+      37.7945,
+      -122.4028
+     ],
+     [
+      37.791,
+      -122.399
+     ],
+     [
+      37.7895,
+      -122.3955
+     ],
+     [
+      37.792,
+      -122.396
+     ],
+     [
+      37.7955,
+      -122.3985
+     ],
+     [
+      37.7992,
+      -122.3988
+     ]
+    ],
+    "born": [
+     1852,
+     1856
+    ],
+    "seed": null,
+    "era_height": [
+     6,
+     11
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Cove fill, outer",
+    "ring": [
+     [
+      37.7992,
+      -122.3988
+     ],
+     [
+      37.7955,
+      -122.3985
+     ],
+     [
+      37.792,
+      -122.396
+     ],
+     [
+      37.7895,
+      -122.3955
+     ],
+     [
+      37.7892,
+      -122.3905
+     ],
+     [
+      37.7905,
+      -122.3885
+     ],
+     [
+      37.795,
+      -122.3932
+     ],
+     [
+      37.8003,
+      -122.3988
+     ]
+    ],
+    "born": [
+     1861,
+     1868
+    ],
+    "seed": null,
+    "era_height": [
+     6,
+     11
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "City of the 1860s-70s",
+    "ring": [
+     [
+      37.807,
+      -122.422
+     ],
+     [
+      37.805,
+      -122.415
+     ],
+     [
+      37.793,
+      -122.418
+     ],
+     [
+      37.785,
+      -122.411
+     ],
+     [
+      37.78,
+      -122.402
+     ],
+     [
+      37.785,
+      -122.394
+     ],
+     [
+      37.7778,
+      -122.3955
+     ],
+     [
+      37.7745,
+      -122.4
+     ],
+     [
+      37.7718,
+      -122.4045
+     ],
+     [
+      37.766,
+      -122.405
+     ],
+     [
+      37.759,
+      -122.412
+     ],
+     [
+      37.758,
+      -122.426
+     ],
+     [
+      37.772,
+      -122.435
+     ],
+     [
+      37.787,
+      -122.434
+     ],
+     [
+      37.798,
+      -122.43
+     ]
+    ],
+    "born": [
+     1856,
+     1880
+    ],
+    "seed": [
+     37.793,
+     -122.406
+    ],
+    "era_height": [
+     6,
+     11
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Victorian city 1880-1906",
+    "ring": [
+     [
+      37.8,
+      -122.448
+     ],
+     [
+      37.79,
+      -122.447
+     ],
+     [
+      37.78,
+      -122.448
+     ],
+     [
+      37.768,
+      -122.45
+     ],
+     [
+      37.75,
+      -122.435
+     ],
+     [
+      37.745,
+      -122.42
+     ],
+     [
+      37.75,
+      -122.405
+     ],
+     [
+      37.766,
+      -122.405
+     ],
+     [
+      37.759,
+      -122.412
+     ],
+     [
+      37.758,
+      -122.426
+     ],
+     [
+      37.772,
+      -122.435
+     ],
+     [
+      37.787,
+      -122.434
+     ],
+     [
+      37.798,
+      -122.43
+     ],
+     [
+      37.803,
+      -122.43
+     ]
+    ],
+    "born": [
+     1878,
+     1904
+    ],
+    "seed": [
+     37.78,
+     -122.418
+    ],
+    "era_height": [
+     6,
+     11
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low"
+   }
+  ],
+  "walls": [],
+  "gutting": [],
+  "lost": [],
+  "fires": [
+   {
+    "name": "Fire of May 1851",
+    "ring": [
+     [
+      37.7975,
+      -122.4075
+     ],
+     [
+      37.7975,
+      -122.4015
+     ],
+     [
+      37.795,
+      -122.4
+     ],
+     [
+      37.791,
+      -122.3995
+     ],
+     [
+      37.7905,
+      -122.4035
+     ],
+     [
+      37.793,
+      -122.4075
+     ]
+    ],
+    "y": 1851.335,
+    "y1": 1851.345,
+    "destroy": true,
+    "rebuild_years": 0.4,
+    "origin": [
+     37.7949,
+     -122.4055
+    ],
+    "flames": 30,
+    "smoke": 6,
+    "src": [
+     "S8"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Great Fire of 1906",
+    "ring": [
+     [
+      37.806686,
+      -122.416003
+     ],
+     [
+      37.800025,
+      -122.415984
+     ],
+     [
+      37.7999,
+      -122.4173
+     ],
+     [
+      37.7983,
+      -122.417
+     ],
+     [
+      37.7982,
+      -122.4183
+     ],
+     [
+      37.7973,
+      -122.418
+     ],
+     [
+      37.797,
+      -122.4159
+     ],
+     [
+      37.7976,
+      -122.4157
+     ],
+     [
+      37.7975,
+      -122.4138
+     ],
+     [
+      37.7991,
+      -122.4141
+     ],
+     [
+      37.7992,
+      -122.415
+     ],
+     [
+      37.8001,
+      -122.4152
+     ],
+     [
+      37.800027,
+      -122.415968
+     ],
+     [
+      37.806686,
+      -122.415987
+     ],
+     [
+      37.8068,
+      -122.414
+     ],
+     [
+      37.8057,
+      -122.4128
+     ],
+     [
+      37.807,
+      -122.41
+     ],
+     [
+      37.8062,
+      -122.4075
+     ],
+     [
+      37.805165,
+      -122.405854
+     ],
+     [
+      37.803198,
+      -122.405747
+     ],
+     [
+      37.803,
+      -122.4072
+     ],
+     [
+      37.8015,
+      -122.4069
+     ],
+     [
+      37.8014,
+      -122.4081
+     ],
+     [
+      37.8001,
+      -122.4078
+     ],
+     [
+      37.7998,
+      -122.405
+     ],
+     [
+      37.8005,
+      -122.4049
+     ],
+     [
+      37.8006,
+      -122.4031
+     ],
+     [
+      37.8023,
+      -122.4034
+     ],
+     [
+      37.8022,
+      -122.4047
+     ],
+     [
+      37.8033,
+      -122.405
+     ],
+     [
+      37.8032,
+      -122.405732
+     ],
+     [
+      37.805155,
+      -122.405838
+     ],
+     [
+      37.804,
+      -122.404
+     ],
+     [
+      37.8015,
+      -122.4005
+     ],
+     [
+      37.799,
+      -122.3978
+     ],
+     [
+      37.796654,
+      -122.396057
+     ],
+     [
+      37.796375,
+      -122.401672
+     ],
+     [
+      37.7965,
+      -122.4017
+     ],
+     [
+      37.7964,
+      -122.4026
+     ],
+     [
+      37.7974,
+      -122.4028
+     ],
+     [
+      37.7971,
+      -122.4051
+     ],
+     [
+      37.7953,
+      -122.4047
+     ],
+     [
+      37.7956,
+      -122.4015
+     ],
+     [
+      37.796362,
+      -122.401669
+     ],
+     [
+      37.796642,
+      -122.396048
+     ],
+     [
+      37.7955,
+      -122.3952
+     ],
+     [
+      37.793,
+      -122.3938
+     ],
+     [
+      37.7892,
+      -122.3902
+     ],
+     [
+      37.7855,
+      -122.3895
+     ],
+     [
+      37.7815,
+      -122.3892
+     ],
+     [
+      37.78,
+      -122.3902
+     ],
+     [
+      37.7765,
+      -122.3946
+     ],
+     [
+      37.7735,
+      -122.3983
+     ],
+     [
+      37.7706,
+      -122.404
+     ],
+     [
+      37.7697,
+      -122.409
+     ],
+     [
+      37.7712,
+      -122.4108
+     ],
+     [
+      37.7688,
+      -122.415
+     ],
+     [
+      37.7656,
+      -122.4147
+     ],
+     [
+      37.7655,
+      -122.4166
+     ],
+     [
+      37.7621,
+      -122.4163
+     ],
+     [
+      37.762,
+      -122.4188
+     ],
+     [
+      37.7587,
+      -122.4184
+     ],
+     [
+      37.7583,
+      -122.4258
+     ],
+     [
+      37.7638,
+      -122.4262
+     ],
+     [
+      37.7692,
+      -122.4269
+     ],
+     [
+      37.7714,
+      -122.4256
+     ],
+     [
+      37.7719,
+      -122.4243
+     ],
+     [
+      37.7737,
+      -122.424
+     ],
+     [
+      37.7762,
+      -122.4246
+     ],
+     [
+      37.7807,
+      -122.4254
+     ],
+     [
+      37.781,
+      -122.422
+     ],
+     [
+      37.784,
+      -122.4214
+     ],
+     [
+      37.7873,
+      -122.4213
+     ],
+     [
+      37.7875,
+      -122.4233
+     ],
+     [
+      37.7913,
+      -122.4241
+     ],
+     [
+      37.7915,
+      -122.4222
+     ],
+     [
+      37.7967,
+      -122.4232
+     ],
+     [
+      37.8,
+      -122.4239
+     ],
+     [
+      37.8045,
+      -122.4246
+     ],
+     [
+      37.8052,
+      -122.419
+     ],
+     [
+      37.8066,
+      -122.4175
+     ]
+    ],
+    "y": 1906.295,
+    "y1": 1906.3045,
+    "destroy": true,
+    "rebuild_years": 2.2,
+    "origin": [
+     37.785,
+     -122.4
+    ],
+    "flames": 80,
+    "smoke": 9,
+    "src": [
+     "S18"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Marina fire of 1989",
+    "ring": [
+     [
+      37.803,
+      -122.438
+     ],
+     [
+      37.803,
+      -122.4355
+     ],
+     [
+      37.8012,
+      -122.4355
+     ],
+     [
+      37.8012,
+      -122.438
+     ]
+    ],
+    "y": 1989.79,
+    "y1": 1989.8,
+    "destroy": false,
+    "flames": 12,
+    "smoke": 3,
+    "src": [
+     "S42"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "water": [
+   {
+    "name": "Yerba Buena Cove, inner fill",
+    "ring": [
+     [
+      37.798775,
+      -122.400121
+     ],
+     [
+      37.798988,
+      -122.39942
+     ],
+     [
+      37.79915,
+      -122.398728
+     ],
+     [
+      37.79875,
+      -122.39862
+     ],
+     [
+      37.798377,
+      -122.398628
+     ],
+     [
+      37.797985,
+      -122.39878
+     ],
+     [
+      37.797535,
+      -122.398865
+     ],
+     [
+      37.796449,
+      -122.398635
+     ],
+     [
+      37.795361,
+      -122.398645
+     ],
+     [
+      37.794995,
+      -122.398289
+     ],
+     [
+      37.794697,
+      -122.397841
+     ],
+     [
+      37.794363,
+      -122.397544
+     ],
+     [
+      37.793918,
+      -122.397354
+     ],
+     [
+      37.793379,
+      -122.397026
+     ],
+     [
+      37.792841,
+      -122.396574
+     ],
+     [
+      37.79239,
+      -122.396249
+     ],
+     [
+      37.792032,
+      -122.396059
+     ],
+     [
+      37.791642,
+      -122.395911
+     ],
+     [
+      37.791193,
+      -122.395624
+     ],
+     [
+      37.790656,
+      -122.395471
+     ],
+     [
+      37.790059,
+      -122.395498
+     ],
+     [
+      37.789471,
+      -122.395443
+     ],
+     [
+      37.790069,
+      -122.396673
+     ],
+     [
+      37.790295,
+      -122.397257
+     ],
+     [
+      37.790697,
+      -122.398607
+     ],
+     [
+      37.790947,
+      -122.399212
+     ],
+     [
+      37.791349,
+      -122.39951
+     ],
+     [
+      37.791787,
+      -122.39976
+     ],
+     [
+      37.792185,
+      -122.400125
+     ],
+     [
+      37.792713,
+      -122.401006
+     ],
+     [
+      37.792939,
+      -122.401278
+     ],
+     [
+      37.79464,
+      -122.402789
+     ],
+     [
+      37.795075,
+      -122.402831
+     ],
+     [
+      37.795444,
+      -122.402915
+     ],
+     [
+      37.796136,
+      -122.402578
+     ],
+     [
+      37.796573,
+      -122.4022
+     ],
+     [
+      37.797478,
+      -122.401221
+     ],
+     [
+      37.797867,
+      -122.400939
+     ],
+     [
+      37.798636,
+      -122.400712
+     ]
+    ],
+    "from": 1851,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "S3"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Yerba Buena Cove, outer fill",
+    "ring": [
+     [
+      37.799492,
+      -122.398419
+     ],
+     [
+      37.800135,
+      -122.397924
+     ],
+     [
+      37.789,
+      -122.387842
+     ],
+     [
+      37.788754,
+      -122.38817
+     ],
+     [
+      37.788863,
+      -122.389255
+     ],
+     [
+      37.788898,
+      -122.39022
+     ],
+     [
+      37.789007,
+      -122.390787
+     ],
+     [
+      37.789365,
+      -122.392064
+     ],
+     [
+      37.789408,
+      -122.392679
+     ],
+     [
+      37.78924,
+      -122.393739
+     ],
+     [
+      37.789246,
+      -122.394246
+     ],
+     [
+      37.789471,
+      -122.395443
+     ],
+     [
+      37.790059,
+      -122.395498
+     ],
+     [
+      37.790656,
+      -122.395471
+     ],
+     [
+      37.791193,
+      -122.395624
+     ],
+     [
+      37.791642,
+      -122.395911
+     ],
+     [
+      37.792032,
+      -122.396059
+     ],
+     [
+      37.79239,
+      -122.396249
+     ],
+     [
+      37.792841,
+      -122.396574
+     ],
+     [
+      37.793379,
+      -122.397026
+     ],
+     [
+      37.793918,
+      -122.397354
+     ],
+     [
+      37.794363,
+      -122.397544
+     ],
+     [
+      37.794697,
+      -122.397841
+     ],
+     [
+      37.794995,
+      -122.398289
+     ],
+     [
+      37.795361,
+      -122.398645
+     ],
+     [
+      37.796449,
+      -122.398635
+     ],
+     [
+      37.797535,
+      -122.398865
+     ],
+     [
+      37.797985,
+      -122.39878
+     ],
+     [
+      37.798377,
+      -122.398628
+     ],
+     [
+      37.79875,
+      -122.39862
+     ],
+     [
+      37.79915,
+      -122.398728
+     ]
+    ],
+    "from": 1860,
+    "to": 9999,
+    "c": "urban",
+    "src": [
+     "S3"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Mission Bay fill, north",
+    "ring": [
+     [
+      37.776498,
+      -122.394106
+     ],
+     [
+      37.776683,
+      -122.393055
+     ],
+     [
+      37.776482,
+      -122.392453
+     ],
+     [
+      37.776313,
+      -122.3921
+     ],
+     [
+      37.776262,
+      -122.391546
+     ],
+     [
+      37.775763,
+      -122.389367
+     ],
+     [
+      37.775953,
+      -122.388351
+     ],
+     [
+      37.776315,
+      -122.387661
+     ],
+     [
+      37.775601,
+      -122.387527
+     ],
+     [
+      37.774631,
+      -122.387906
+     ],
+     [
+      37.773592,
+      -122.387964
+     ],
+     [
+      37.77274,
+      -122.388323
+     ],
+     [
+      37.772188,
+      -122.388802
+     ],
+     [
+      37.771814,
+      -122.388455
+     ],
+     [
+      37.771354,
+      -122.388216
+     ],
+     [
+      37.771222,
+      -122.388817
+     ],
+     [
+      37.770796,
+      -122.389851
+     ],
+     [
+      37.77067,
+      -122.391024
+     ],
+     [
+      37.770828,
+      -122.391912
+     ],
+     [
+      37.770798,
+      -122.393129
+     ],
+     [
+      37.771074,
+      -122.394135
+     ],
+     [
+      37.77128,
+      -122.395326
+     ],
+     [
+      37.77101,
+      -122.396255
+     ],
+     [
+      37.770667,
+      -122.396753
+     ],
+     [
+      37.770707,
+      -122.397863
+     ],
+     [
+      37.770574,
+      -122.398923
+     ],
+     [
+      37.771652,
+      -122.398948
+     ],
+     [
+      37.772568,
+      -122.399052
+     ],
+     [
+      37.773152,
+      -122.39881
+     ],
+     [
+      37.773664,
+      -122.39933
+     ],
+     [
+      37.774448,
+      -122.399607
+     ],
+     [
+      37.774633,
+      -122.399066
+     ],
+     [
+      37.774771,
+      -122.397997
+     ],
+     [
+      37.775265,
+      -122.39687
+     ],
+     [
+      37.775729,
+      -122.396297
+     ],
+     [
+      37.775869,
+      -122.396023
+     ],
+     [
+      37.776152,
+      -122.395357
+     ]
+    ],
+    "from": 1880,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S28"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Mission Bay fill, south",
+    "ring": [
+     [
+      37.770707,
+      -122.397863
+     ],
+     [
+      37.770667,
+      -122.396753
+     ],
+     [
+      37.77101,
+      -122.396255
+     ],
+     [
+      37.77128,
+      -122.395326
+     ],
+     [
+      37.771074,
+      -122.394135
+     ],
+     [
+      37.770798,
+      -122.393129
+     ],
+     [
+      37.770828,
+      -122.391912
+     ],
+     [
+      37.77067,
+      -122.391024
+     ],
+     [
+      37.770796,
+      -122.389851
+     ],
+     [
+      37.771222,
+      -122.388817
+     ],
+     [
+      37.771354,
+      -122.388216
+     ],
+     [
+      37.770596,
+      -122.388379
+     ],
+     [
+      37.769625,
+      -122.388154
+     ],
+     [
+      37.768714,
+      -122.388349
+     ],
+     [
+      37.768041,
+      -122.388885
+     ],
+     [
+      37.767509,
+      -122.388714
+     ],
+     [
+      37.766862,
+      -122.388659
+     ],
+     [
+      37.765974,
+      -122.388703
+     ],
+     [
+      37.766232,
+      -122.389206
+     ],
+     [
+      37.766386,
+      -122.390006
+     ],
+     [
+      37.766067,
+      -122.391063
+     ],
+     [
+      37.765737,
+      -122.391995
+     ],
+     [
+      37.765844,
+      -122.392576
+     ],
+     [
+      37.766032,
+      -122.393047
+     ],
+     [
+      37.766024,
+      -122.393838
+     ],
+     [
+      37.76616,
+      -122.395041
+     ],
+     [
+      37.766452,
+      -122.39628
+     ],
+     [
+      37.76637,
+      -122.397143
+     ],
+     [
+      37.765955,
+      -122.397652
+     ],
+     [
+      37.765838,
+      -122.398217
+     ],
+     [
+      37.766048,
+      -122.39912
+     ],
+     [
+      37.766115,
+      -122.400184
+     ],
+     [
+      37.766131,
+      -122.401014
+     ],
+     [
+      37.766405,
+      -122.401519
+     ],
+     [
+      37.766574,
+      -122.402048
+     ],
+     [
+      37.766985,
+      -122.402606
+     ],
+     [
+      37.767393,
+      -122.402794
+     ],
+     [
+      37.768035,
+      -122.402837
+     ],
+     [
+      37.768891,
+      -122.403351
+     ],
+     [
+      37.769706,
+      -122.403464
+     ],
+     [
+      37.770263,
+      -122.403199
+     ],
+     [
+      37.77062,
+      -122.4034
+     ],
+     [
+      37.771046,
+      -122.403412
+     ],
+     [
+      37.771738,
+      -122.403065
+     ],
+     [
+      37.772136,
+      -122.402439
+     ],
+     [
+      37.772772,
+      -122.402297
+     ],
+     [
+      37.773153,
+      -122.40185
+     ],
+     [
+      37.773346,
+      -122.400885
+     ],
+     [
+      37.773831,
+      -122.400033
+     ],
+     [
+      37.774448,
+      -122.399607
+     ],
+     [
+      37.773664,
+      -122.39933
+     ],
+     [
+      37.773152,
+      -122.39881
+     ],
+     [
+      37.772568,
+      -122.399052
+     ],
+     [
+      37.771652,
+      -122.398948
+     ],
+     [
+      37.770574,
+      -122.398923
+     ]
+    ],
+    "from": 1905,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S28"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Marina fill for the 1915 fair",
+    "ring": [
+     [
+      37.803623,
+      -122.448418
+     ],
+     [
+      37.804407,
+      -122.448458
+     ],
+     [
+      37.805494,
+      -122.448063
+     ],
+     [
+      37.806098,
+      -122.447655
+     ],
+     [
+      37.806116,
+      -122.447449
+     ],
+     [
+      37.805316,
+      -122.447304
+     ],
+     [
+      37.805965,
+      -122.442409
+     ],
+     [
+      37.806556,
+      -122.442538
+     ],
+     [
+      37.807173,
+      -122.43564
+     ],
+     [
+      37.806842,
+      -122.435578
+     ],
+     [
+      37.806997,
+      -122.434383
+     ],
+     [
+      37.806972,
+      -122.434165
+     ],
+     [
+      37.806648,
+      -122.434044
+     ],
+     [
+      37.805783,
+      -122.433917
+     ],
+     [
+      37.805875,
+      -122.433522
+     ],
+     [
+      37.805317,
+      -122.433197
+     ],
+     [
+      37.804758,
+      -122.433094
+     ],
+     [
+      37.804334,
+      -122.433485
+     ],
+     [
+      37.803734,
+      -122.43341
+     ],
+     [
+      37.803777,
+      -122.434566
+     ],
+     [
+      37.803024,
+      -122.435758
+     ],
+     [
+      37.803003,
+      -122.43672
+     ],
+     [
+      37.802752,
+      -122.438012
+     ],
+     [
+      37.802476,
+      -122.439008
+     ],
+     [
+      37.80267,
+      -122.43954
+     ],
+     [
+      37.802848,
+      -122.440155
+     ],
+     [
+      37.802636,
+      -122.441258
+     ],
+     [
+      37.802555,
+      -122.442474
+     ],
+     [
+      37.802738,
+      -122.443197
+     ],
+     [
+      37.802578,
+      -122.44357
+     ],
+     [
+      37.802327,
+      -122.443988
+     ],
+     [
+      37.802537,
+      -122.444808
+     ],
+     [
+      37.803074,
+      -122.446015
+     ],
+     [
+      37.803313,
+      -122.447242
+     ],
+     [
+      37.803144,
+      -122.448621
+     ]
+    ],
+    "from": 1913,
+    "to": 9999,
+    "c": "park",
+    "src": [
+     "S28"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Treasure Island",
+    "ring": [
+     [
+      37.816213,
+      -122.378744
+     ],
+     [
+      37.816938,
+      -122.378221
+     ],
+     [
+      37.81779,
+      -122.377727
+     ],
+     [
+      37.818637,
+      -122.377941
+     ],
+     [
+      37.819342,
+      -122.378226
+     ],
+     [
+      37.819848,
+      -122.378023
+     ],
+     [
+      37.82022,
+      -122.377859
+     ],
+     [
+      37.820609,
+      -122.377797
+     ],
+     [
+      37.82116,
+      -122.377292
+     ],
+     [
+      37.821929,
+      -122.376805
+     ],
+     [
+      37.822837,
+      -122.377022
+     ],
+     [
+      37.82372,
+      -122.377324
+     ],
+     [
+      37.824423,
+      -122.377114
+     ],
+     [
+      37.824897,
+      -122.376918
+     ],
+     [
+      37.825229,
+      -122.376848
+     ],
+     [
+      37.825594,
+      -122.376364
+     ],
+     [
+      37.826149,
+      -122.375884
+     ],
+     [
+      37.82694,
+      -122.376103
+     ],
+     [
+      37.82787,
+      -122.376421
+     ],
+     [
+      37.828761,
+      -122.376205
+     ],
+     [
+      37.829458,
+      -122.375977
+     ],
+     [
+      37.829921,
+      -122.3759
+     ],
+     [
+      37.830249,
+      -122.375437
+     ],
+     [
+      37.830621,
+      -122.374964
+     ],
+     [
+      37.831186,
+      -122.375186
+     ],
+     [
+      37.831978,
+      -122.375517
+     ],
+     [
+      37.831857,
+      -122.374877
+     ],
+     [
+      37.831849,
+      -122.373864
+     ],
+     [
+      37.831748,
+      -122.372691
+     ],
+     [
+      37.831649,
+      -122.371697
+     ],
+     [
+      37.831596,
+      -122.371059
+     ],
+     [
+      37.831362,
+      -122.370654
+     ],
+     [
+      37.830886,
+      -122.370171
+     ],
+     [
+      37.830561,
+      -122.36938
+     ],
+     [
+      37.83069,
+      -122.368314
+     ],
+     [
+      37.83094,
+      -122.367229
+     ],
+     [
+      37.830766,
+      -122.366381
+     ],
+     [
+      37.83021,
+      -122.365819
+     ],
+     [
+      37.82981,
+      -122.365356
+     ],
+     [
+      37.829798,
+      -122.364739
+     ],
+     [
+      37.829868,
+      -122.363858
+     ],
+     [
+      37.829758,
+      -122.362821
+     ],
+     [
+      37.829582,
+      -122.361853
+     ],
+     [
+      37.829437,
+      -122.361102
+     ],
+     [
+      37.82917,
+      -122.360533
+     ],
+     [
+      37.828764,
+      -122.359974
+     ],
+     [
+      37.828332,
+      -122.359646
+     ],
+     [
+      37.827873,
+      -122.359897
+     ],
+     [
+      37.82732,
+      -122.360669
+     ],
+     [
+      37.826693,
+      -122.361123
+     ],
+     [
+      37.826055,
+      -122.361154
+     ],
+     [
+      37.825435,
+      -122.361277
+     ],
+     [
+      37.824806,
+      -122.361469
+     ],
+     [
+      37.82412,
+      -122.361512
+     ],
+     [
+      37.823381,
+      -122.361805
+     ],
+     [
+      37.822665,
+      -122.362547
+     ],
+     [
+      37.822075,
+      -122.363008
+     ],
+     [
+      37.821644,
+      -122.362769
+     ],
+     [
+      37.821292,
+      -122.362583
+     ],
+     [
+      37.820858,
+      -122.363051
+     ],
+     [
+      37.820215,
+      -122.363663
+     ],
+     [
+      37.819365,
+      -122.363932
+     ],
+     [
+      37.818453,
+      -122.364147
+     ],
+     [
+      37.817669,
+      -122.364411
+     ],
+     [
+      37.817115,
+      -122.364388
+     ],
+     [
+      37.816744,
+      -122.364331
+     ],
+     [
+      37.816396,
+      -122.36487
+     ],
+     [
+      37.815918,
+      -122.365681
+     ],
+     [
+      37.815262,
+      -122.365879
+     ],
+     [
+      37.8145,
+      -122.365596
+     ],
+     [
+      37.813748,
+      -122.365672
+     ],
+     [
+      37.814259,
+      -122.366296
+     ],
+     [
+      37.814454,
+      -122.367344
+     ],
+     [
+      37.814218,
+      -122.368589
+     ],
+     [
+      37.814077,
+      -122.369627
+     ],
+     [
+      37.814449,
+      -122.370229
+     ],
+     [
+      37.815024,
+      -122.370547
+     ],
+     [
+      37.815269,
+      -122.370986
+     ],
+     [
+      37.815198,
+      -122.371845
+     ],
+     [
+      37.815199,
+      -122.373056
+     ],
+     [
+      37.815376,
+      -122.374242
+     ],
+     [
+      37.815555,
+      -122.375051
+     ],
+     [
+      37.815751,
+      -122.375465
+     ],
+     [
+      37.81611,
+      -122.37581
+     ],
+     [
+      37.816455,
+      -122.376462
+     ],
+     [
+      37.816445,
+      -122.377526
+     ]
+    ],
+    "from": 1937,
+    "to": 9999,
+    "c": "field",
+    "src": [
+     "S31"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "bridges": [
+   {
+    "name": "Embarcadero Freeway",
+    "line": [
+     [
+      37.7868,
+      -122.3925
+     ],
+     [
+      37.79,
+      -122.391
+     ],
+     [
+      37.7952,
+      -122.3945
+     ],
+     [
+      37.7985,
+      -122.3995
+     ]
+    ],
+    "w": 18,
+    "y": 1959.1,
+    "d": 1991.5,
+    "src": [
+     "S36"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "landmarks": [
+  {
+   "name": "Presidio",
+   "kind": "palace_courtyard",
+   "at": [
+    37.7982,
+    -122.4578
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 105,
+    "w": 72,
+    "ang": 17,
+    "wing_w": 9,
+    "h": 4,
+    "c": "#b9a78c",
+    "roof_c": "#7d5a4c",
+    "fountain": false
+   },
+   "phases": [
+    {
+     "y": 1776.7,
+     "y1": 1780
+    }
+   ],
+   "label": true,
+   "src": [
+    "S5"
+   ],
+   "conf": "low",
+   "demolished": 1850
+  },
+  {
+   "name": "Mission Dolores",
+   "kind": "church",
+   "at": [
+    37.76439,
+    -122.42703
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 38,
+    "w": 12,
+    "nave_h": 10,
+    "tower_h": 13,
+    "c": "#e9e6dc",
+    "roof_c": "#8a5a48",
+    "ang": 0
+   },
+   "phases": [
+    {
+     "y": 1788,
+     "y1": 1791.6
+    }
+   ],
+   "label": true,
+   "src": [
+    "S4"
+   ],
+   "conf": "high"
+  },
+  {
+   "name": "Ferry Building",
+   "kind": "generic_footprint",
+   "at": [
+    37.7955,
+    -122.3937
+   ],
+   "footprint": "auto",
+   "params": {
+    "h": 14,
+    "c": "#cfc6b0",
+    "roof": "hip",
+    "roof_h": 7,
+    "roof_c": "#6f6a66"
+   },
+   "phases": [
+    {
+     "y": 1896,
+     "y1": 1898.5
+    }
+   ],
+   "label": true,
+   "src": [
+    "S24"
+   ],
+   "conf": "high"
+  },
+  {
+   "name": "Ferry Building clock tower",
+   "kind": "tower_square",
+   "at": [
+    37.7955,
+    -122.3937
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 12,
+    "h": 75,
+    "c": "#d8d2c2",
+    "roof": "lantern"
+   },
+   "phases": [
+    {
+     "y": 1897,
+     "y1": 1898.53
+    }
+   ],
+   "label": false,
+   "src": [
+    "S24"
+   ],
+   "conf": "high"
+  },
+  {
+   "name": "Old City Hall",
+   "kind": "church_dome",
+   "at": [
+    37.779,
+    -122.4152
+   ],
+   "footprint": "none",
+   "params": {
+    "size": 60,
+    "base_h": 20,
+    "drum_h": 18,
+    "c": "#cfc8b8",
+    "dome_c": "#7f8a86",
+    "plan": "cross",
+    "roof_c": "#98968e"
+   },
+   "phases": [
+    {
+     "y": 1871,
+     "y1": 1899.4
+    }
+   ],
+   "label": true,
+   "src": [
+    "S25"
+   ],
+   "conf": "low",
+   "demolished": [
+    1906.296,
+    1906.31
+   ]
+  },
+  {
+   "name": "City Hall",
+   "kind": "church_dome",
+   "at": [
+    37.77919,
+    -122.41914
+   ],
+   "footprint": "auto",
+   "params": {
+    "size": 100,
+    "base_h": 28,
+    "drum_r": 17,
+    "drum_h": 28,
+    "c": "#dcd8cc",
+    "dome_c": "#6f777c",
+    "plan": "cross",
+    "roof_c": "#a7a59c"
+   },
+   "phases": [
+    {
+     "y": 1913.3,
+     "y1": 1915.95
+    }
+   ],
+   "label": true,
+   "src": [
+    "S25"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Sutro Baths",
+   "kind": "hall_market",
+   "at": [
+    37.7803,
+    -122.5133
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 150,
+    "w": 70,
+    "h": 9,
+    "domes": false,
+    "ang": 75,
+    "c": "#d9d3c4"
+   },
+   "phases": [
+    {
+     "y": 1894,
+     "y1": 1896.2
+    }
+   ],
+   "label": true,
+   "src": [
+    "S23"
+   ],
+   "conf": "medium",
+   "demolished": 1966.5
+  },
+  {
+   "name": "Tower of Jewels",
+   "kind": "tower_square",
+   "at": [
+    37.8038,
+    -122.442
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 24,
+    "h": 133,
+    "c": "#d9cdb4",
+    "roof": "dome"
+   },
+   "phases": [
+    {
+     "y": 1914,
+     "y1": 1915.12
+    }
+   ],
+   "label": true,
+   "src": [
+    "S27"
+   ],
+   "conf": "medium",
+   "demolished": [
+    1915.93,
+    1916.2
+   ]
+  },
+  {
+   "name": "Palace of Fine Arts",
+   "kind": "church_dome",
+   "at": [
+    37.80278,
+    -122.44833
+   ],
+   "footprint": "auto",
+   "params": {
+    "size": 42,
+    "base_h": 24,
+    "plan": "octagon",
+    "c": "#c9b59a",
+    "dome_c": "#8d7a66",
+    "roof_c": "#9a8069"
+   },
+   "phases": [
+    {
+     "y": 1914,
+     "y1": 1915.1
+    }
+   ],
+   "label": true,
+   "src": [
+    "S27"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Alcatraz cellhouse",
+   "kind": "generic_footprint",
+   "at": [
+    37.8267,
+    -122.423
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 150,
+    "w": 50,
+    "h": 16,
+    "ang": -40,
+    "c": "#d5d0c2",
+    "roof": "parapet",
+    "roof_c": "#8d8a82"
+   },
+   "phases": [
+    {
+     "y": 1909,
+     "y1": 1912
+    }
+   ],
+   "label": true,
+   "src": [
+    "S12"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Alcatraz lighthouse",
+   "kind": "lighthouse",
+   "at": [
+    37.8262,
+    -122.4222
+   ],
+   "footprint": "none",
+   "params": {
+    "h": 29,
+    "rad": 3,
+    "band_c": "#d5d0c2",
+    "c": "#d5d0c2"
+   },
+   "phases": [
+    {
+     "y": 1909,
+     "y1": 1912
+    }
+   ],
+   "label": false,
+   "src": [
+    "S12"
+   ],
+   "conf": "low"
+  },
+  {
+   "name": "Coit Tower",
+   "kind": "tower_round",
+   "at": [
+    37.8025,
+    -122.40583
+   ],
+   "footprint": "none",
+   "params": {
+    "rad": 7,
+    "h": 64,
+    "top": "flat",
+    "c": "#ddd8ca"
+   },
+   "phases": [
+    {
+     "y": 1932.3,
+     "y1": 1933.7
+    }
+   ],
+   "label": true,
+   "src": [
+    "S13"
+   ],
+   "conf": "high",
+   "clear": false
+  },
+  {
+   "name": "Golden Gate south tower",
+   "kind": "tower_square",
+   "at": [
+    37.814,
+    -122.4777
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 20,
+    "h": 227,
+    "c": "#8f4a3c",
+    "roof": "flat",
+    "belfry": false
+   },
+   "phases": [
+    {
+     "y": 1933.5,
+     "y1": 1936
+    }
+   ],
+   "label": false,
+   "src": [
+    "S29"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Golden Gate north tower",
+   "kind": "tower_square",
+   "at": [
+    37.8256,
+    -122.4791
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 20,
+    "h": 227,
+    "c": "#8f4a3c",
+    "roof": "flat",
+    "belfry": false
+   },
+   "phases": [
+    {
+     "y": 1933.5,
+     "y1": 1936
+    }
+   ],
+   "label": false,
+   "src": [
+    "S29"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Bay Bridge tower W2",
+   "kind": "tower_square",
+   "at": [
+    37.7912,
+    -122.385
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 14,
+    "h": 140,
+    "c": "#9aa0a4",
+    "roof": "flat",
+    "belfry": false
+   },
+   "phases": [
+    {
+     "y": 1934,
+     "y1": 1936
+    }
+   ],
+   "label": false,
+   "src": [
+    "S30"
+   ],
+   "conf": "low"
+  },
+  {
+   "name": "Bay Bridge tower W5",
+   "kind": "tower_square",
+   "at": [
+    37.803,
+    -122.3715
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 14,
+    "h": 140,
+    "c": "#9aa0a4",
+    "roof": "flat",
+    "belfry": false
+   },
+   "phases": [
+    {
+     "y": 1934,
+     "y1": 1936
+    }
+   ],
+   "label": false,
+   "src": [
+    "S30"
+   ],
+   "conf": "low"
+  },
+  {
+   "name": "Transamerica Pyramid",
+   "kind": "skyscraper",
+   "at": [
+    37.7952,
+    -122.4028
+   ],
+   "footprint": "auto",
+   "params": {
+    "h": 215,
+    "l": 44,
+    "w": 44,
+    "setbacks": [
+     [
+      0.25,
+      0.82
+     ],
+     [
+      0.5,
+      0.62
+     ],
+     [
+      0.75,
+      0.42
+     ]
+    ],
+    "crown": "spire",
+    "c": "#d9d6cc"
+   },
+   "phases": [
+    {
+     "y": 1969.5,
+     "y1": 1972.6
+    }
+   ],
+   "label": true,
+   "src": [
+    "S40"
+   ],
+   "conf": "medium"
+  },
+  {
+   "name": "Salesforce Tower",
+   "kind": "skyscraper",
+   "at": [
+    37.7899,
+    -122.3969
+   ],
+   "footprint": "auto",
+   "params": {
+    "h": 326,
+    "l": 52,
+    "w": 52,
+    "plan": "round",
+    "setbacks": [
+     [
+      0.7,
+      0.88
+     ],
+     [
+      0.86,
+      0.72
+     ]
+    ],
+    "c": "#9fb4c0"
+   },
+   "phases": [
+    {
+     "y": 2014,
+     "y1": 2018.0
+    }
+   ],
+   "label": true,
+   "src": [
+    "S43"
+   ],
+   "conf": "high"
+  }
+ ],
+ "qa": {
+  "accept": [
+   {
+    "check": "corridoi",
+    "where": [
+     37.78233,
+     -122.44648,
+     142,
+     19
+    ],
+    "reason": "modern street through Western Addition blocks; accepted"
+   },
+   {
+    "check": "corridoi",
+    "where": [
+     37.76906,
+     -122.40911,
+     179,
+     31
+    ],
+    "reason": "wide SoMa street; accepted"
+   },
+   {
+    "check": "corridoi",
+    "where": [
+     37.78332,
+     -122.4386,
+     138,
+     31
+    ],
+    "reason": "modern street in the Western Addition; accepted"
+   }
+  ]
+ },
+ "regia": {
+  "preset": "story_first",
+  "music": "waking_monument",
+  "duration": 660,
+  "soste": [],
+  "rmin": 0.5,
+  "rmax": 8.0,
+  "orbit": {
+   "early": {
+    "until_t": 108,
+    "deg_s": 1.6,
+    "pan": 0.9,
+    "pull": 0.3
+   },
+   "alt_pull": true,
+   "deg_s": 1.6,
+   "el": 36,
+   "dem": true,
+   "terrain_z": true,
+   "c_path": [
+    [
+     1849,
+     1350,
+     2150
+    ],
+    [
+     1865,
+     1150,
+     1700
+    ],
+    [
+     1885,
+     500,
+     900
+    ],
+    [
+     1906,
+     300,
+     700
+    ],
+    [
+     1930,
+     -300,
+     500
+    ],
+    [
+     1970,
+     -600,
+     300
+    ],
+    [
+     2026,
+     -600,
+     500
+    ]
+   ],
+   "alt_path": [
+    [
+     1849,
+     650
+    ],
+    [
+     1855,
+     900
+    ],
+    [
+     1870,
+     1500
+    ],
+    [
+     1890,
+     2100
+    ],
+    [
+     1906,
+     2400
+    ],
+    [
+     1940,
+     3000
+    ],
+    [
+     2026,
+     3200
+    ]
+   ],
+   "hero": [
+    {
+     "target": "Ferry Building",
+     "titles": [
+      "The front door of the city"
+     ],
+     "cam": [
+      2950,
+      2620,
+      170
+     ],
+     "look": [
+      2250,
+      2270
+     ]
+    },
+    {
+     "target": "Golden Gate south tower",
+     "titles": [
+      "They said it could not be done"
+     ],
+     "cam": [
+      -7300,
+      6700,
+      520
+     ],
+     "look": [
+      -4700,
+      4350
+     ]
+    },
+    {
+     "target": "Coit Tower",
+     "titles": [
+      "Lillie's tower"
+     ],
+     "cam": [
+      1560,
+      3500,
+      240
+     ],
+     "look": [
+      1185,
+      3040
+     ],
+     "sweep": 30
+    },
+    {
+     "target": "Bay Bridge tower W2",
+     "titles": [
+      "Over the bay to Oakland"
+     ],
+     "cam": [
+      5500,
+      500,
+      430
+     ],
+     "look": [
+      3550,
+      2450
+     ],
+     "blend": 3.0,
+     "blend_out": 2.0
+    },
+    {
+     "target": "Golden Gate south tower",
+     "titles": [
+      "A day on foot"
+     ],
+     "cam": [
+      -7500,
+      3300,
+      330
+     ],
+     "look": [
+      -5180,
+      4900
+     ],
+     "blend": 2.2,
+     "blend_out": 1.5
+    },
+    {
+     "target": "Transamerica Pyramid",
+     "titles": [
+      "The Pyramid"
+     ],
+     "cam": [
+      2150,
+      2780,
+      330
+     ],
+     "look": [
+      1460,
+      2240
+     ],
+     "sweep": 30
+    },
+    {
+     "target": "Ferry Building",
+     "titles": [
+      "The freeway comes down"
+     ],
+     "cam": [
+      3000,
+      1900,
+      190
+     ],
+     "look": [
+      2250,
+      2270
+     ],
+     "sweep": 30
+    },
+    {
+     "target": "Ferry Building",
+     "titles": [
+      "Forest on sand dunes"
+     ],
+     "cam": [
+      -7600,
+      -950,
+      900
+     ],
+     "look": [
+      -5000,
+      -500
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Ferry Building",
+     "titles": [
+      "A cookie with a fortune"
+     ],
+     "cam": [
+      -5500,
+      -850,
+      450
+     ],
+     "look": [
+      -4350,
+      -550
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Ferry Building",
+     "titles": [
+      "Goodbye, Mission Bay"
+     ],
+     "cam": [
+      3600,
+      -1250,
+      650
+     ],
+     "look": [
+      2100,
+      -300
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Ferry Building",
+     "titles": [
+      "Kitchens on the sidewalk",
+      "Back, fast"
+     ],
+     "cam": [
+      300,
+      -2400,
+      2300
+     ],
+     "look": [
+      500,
+      900
+     ],
+     "blend": 3,
+     "sweep": 25,
+     "tail": 2.0
+    },
+    {
+     "target": "Ferry Building",
+     "titles": [
+      "An island made for a fair"
+     ],
+     "cam": [
+      5900,
+      6600,
+      850
+     ],
+     "look": [
+      4100,
+      5100
+     ],
+     "blend": 2,
+     "lift": 500
+    },
+    {
+     "target": "Ferry Building",
+     "titles": [
+      "New neighbors at Pier 39"
+     ],
+     "cam": [
+      1350,
+      4850,
+      380
+     ],
+     "look": [
+      780,
+      3750
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Mission Dolores",
+     "titles": [
+      "1776: a fort and a mission"
+     ],
+     "cam": [
+      -420,
+      -1560,
+      270
+     ],
+     "look": [
+      -672,
+      -1150
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Alcatraz cellhouse",
+     "titles": [
+      "Guns in the bay"
+     ],
+     "cam": [
+      120,
+      6900,
+      430
+     ],
+     "look": [
+      -330,
+      5300
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Alcatraz cellhouse",
+     "titles": [
+      "The Rock"
+     ],
+     "cam": [
+      120,
+      6900,
+      430
+     ],
+     "look": [
+      -330,
+      5300
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Alcatraz cellhouse",
+     "titles": [
+      "Indians of All Tribes"
+     ],
+     "cam": [
+      120,
+      6900,
+      430
+     ],
+     "look": [
+      -330,
+      5300
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Sutro Baths",
+     "titles": [
+      "A swimming palace by the ocean"
+     ],
+     "cam": [
+      -9300,
+      720,
+      700
+     ],
+     "look": [
+      -7900,
+      480
+     ],
+     "blend": 3
+    },
+    {
+     "target": "Palace of Fine Arts",
+     "titles": [
+      "Built to fall apart"
+     ],
+     "cam": [
+      -2800,
+      3640,
+      300
+     ],
+     "look": [
+      -2528,
+      3098
+     ],
+     "blend": 3
+    }
+   ]
+  }
+ },
+ "montaggio": {
+  "style": "mattia",
+  "channel": "Timelapse Cities",
+  "open": [],
+  "title": [
+   "SAN FRANCISCO",
+   "1849 TO NOW"
+  ],
+  "end": [
+   "SAN FRANCISCO · 177 YEARS",
+   "WHICH CITY NEXT?"
+  ],
+  "cta": "Which city should grow next? Tell me in the comments",
+  "label_years": true,
+  "cards": [
+   {
+    "y": 1849.0,
+    "title": "A town on a cold, sandy tip",
+    "lines": [
+     "Fog, dunes and steep hills at the mouth of a huge bay.",
+     "Gold was found in 1848. Now the world is coming."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "shot": "wide",
+    "target": "area:[37.7950,-122.4056,260]",
+    "chapter": "Gold Rush Port"
+   },
+   {
+    "y": 1849.04,
+    "title": "1776: a fort and a mission",
+    "lines": [
+     "Spain founds the Presidio and Mission Dolores,",
+     "three weeks apart. Ohlone land for thousands of years."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S2",
+     "S5"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "Mission Dolores"
+   },
+   {
+    "y": 1849.1,
+    "title": "Named after a mint",
+    "lines": [
+     "In 1835 William Richardson settles by the cove.",
+     "The village takes its name from a herb: yerba buena."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S2"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7950,-122.4056,260]",
+    "kind": "people"
+   },
+   {
+    "y": 1849.3,
+    "title": "25 times bigger",
+    "lines": [
+     "About 1,000 people in early 1848.",
+     "About 25,000 by December 1849."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7950,-122.4056,260]",
+    "kind": "people"
+   },
+   {
+    "y": 1849.55,
+    "title": "The ship that became a hotel",
+    "lines": [
+     "Crews run for the goldfields. The whaler Niantic",
+     "is hauled ashore and rented out as rooms."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S6"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7940,-122.3990,450]",
+    "kind": "legend"
+   },
+   {
+    "y": 1849.8,
+    "title": "Sourdough since 1849",
+    "lines": [
+     "Isidore Boudin starts baking. The bakery says it still",
+     "uses the same sourdough starter."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S7"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.8040,-122.4120,500]",
+    "kind": "food"
+   },
+   {
+    "y": 1851.34,
+    "title": "Burned again",
+    "lines": [
+     "May 1851: fire eats up to three quarters of the town."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S8"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7950,-122.4056,260]"
+   },
+   {
+    "y": 1852.0,
+    "title": "Chocolate from the Gold Rush",
+    "lines": [
+     "Domingo Ghirardelli, from Italy, founds the company",
+     "that still carries his name."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S9"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7950,-122.4056,260]",
+    "kind": "food"
+   },
+   {
+    "y": 1853.5,
+    "title": "Building on the bay",
+    "lines": [
+     "Sand, rubble and old hulls push the shore east.",
+     "Today's Financial District sits on the fill."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S3",
+     "S1"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7940,-122.3990,450]",
+    "chapter": "Sand, Fill and Hills"
+   },
+   {
+    "y": 1856.0,
+    "title": "Grant Avenue",
+    "lines": [
+     "Chinese newcomers build what is now",
+     "the oldest Chinatown in North America."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S10"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7945,-122.4070,300]",
+    "kind": "people"
+   },
+   {
+    "y": 1858.8,
+    "title": "The girl who chased fires",
+    "lines": [
+     "At 15, Lillie Hitchcock cheers on a fire crew.",
+     "Remember her: she'll leave the city a tower."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S13"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.8025,-122.4058,300]",
+    "kind": "legend"
+   },
+   {
+    "y": 1859.71,
+    "title": "Emperor of the United States",
+    "lines": [
+     "A broke businessman, Joshua Norton, crowns himself.",
+     "The city happily plays along for 20 years."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S11"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7950,-122.4056,260]",
+    "kind": "legend"
+   },
+   {
+    "y": 1861.4,
+    "title": "Guns in the bay",
+    "lines": [
+     "As the Civil War starts, Alcatraz",
+     "is a fort with 85 cannons."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S12"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.8267,-122.4228,300]"
+   },
+   {
+    "y": 1864.5,
+    "title": "Over the hills",
+    "lines": [
+     "The town spills south of Market Street",
+     "and climbs toward the western dunes."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7830,-122.4020,600]"
+   },
+   {
+    "y": 1867.0,
+    "title": "Goodbye, Mission Bay",
+    "lines": [
+     "Refuse and fill start to swallow the shallow bay.",
+     "Railyards and factories follow."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S49"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7720,-122.3950,700]"
+   },
+   {
+    "y": 1879.5,
+    "title": "Forest on sand dunes",
+    "lines": [
+     "Golden Gate Park was mostly drifting sand.",
+     "By 1879, about 155,000 trees hold it down."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S14"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "area:[37.7697,-122.4820,1200]"
+   },
+   {
+    "y": 1873.38,
+    "title": "Jeans get rivets",
+    "lines": [
+     "May 1873: Levi Strauss and tailor Jacob Davis",
+     "patent riveted work pants."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S16"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7920,-122.4010,500]",
+    "kind": "people"
+   },
+   {
+    "y": 1873.6,
+    "title": "Too steep for horses",
+    "lines": [
+     "Andrew Hallidie's first cable car",
+     "rolls down Clay Street."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S17"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7930,-122.4140,450]",
+    "kind": "tradition"
+   },
+   {
+    "y": 1877.0,
+    "title": "The hills fill up",
+    "lines": [
+     "Cable lines open Nob Hill and beyond",
+     "to new houses."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S17",
+     "S1"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7930,-122.4140,450]"
+   },
+   {
+    "y": 1880.0,
+    "title": "\"The coldest winter...\"",
+    "lines": [
+     "\"...was a summer in San Francisco.\" Everyone quotes",
+     "Mark Twain. The line is apocryphal."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S15"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "area:[37.7750,-122.4300,3500]",
+    "kind": "saying"
+   },
+   {
+    "y": 1885.0,
+    "title": "Victorian rows",
+    "lines": [
+     "Block after block of wooden houses",
+     "covers the Western Addition."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7760,-122.4230,500]",
+    "chapter": "The Wooden Metropolis"
+   },
+   {
+    "y": 1890.0,
+    "title": "Cioppino",
+    "lines": [
+     "Italian fishermen in North Beach toss the catch",
+     "into one pot. A local classic is born."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S22"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.8085,-122.4120,350]",
+    "kind": "food"
+   },
+   {
+    "y": 1894.5,
+    "title": "A cookie with a fortune",
+    "lines": [
+     "The park's Japanese Tea Garden later serves",
+     "them to guests. Yes, in San Francisco."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S21"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7700,-122.4700,250]",
+    "kind": "food"
+   },
+   {
+    "y": 1896.2,
+    "title": "A swimming palace by the ocean",
+    "lines": [
+     "Adolph Sutro opens the Sutro Baths,",
+     "huge glass-roofed pools above the surf."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S23"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "Sutro Baths",
+    "kind": "people"
+   },
+   {
+    "y": 1898.53,
+    "title": "The front door of the city",
+    "lines": [
+     "The Ferry Building opens. Its 245-foot clock tower",
+     "greets everyone arriving by water."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S24"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "Ferry Building"
+   },
+   {
+    "y": 1899.5,
+    "title": "A city hall 27 years late",
+    "lines": [
+     "Started in 1871, finally done.",
+     "It will stand for seven years."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S25"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Old City Hall",
+    "kind": "people"
+   },
+   {
+    "y": 1904.0,
+    "title": "Queen of the West Coast",
+    "lines": [
+     "About 400,000 people live here:",
+     "the biggest city on the West Coast."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S18"
+    ],
+    "conf": "medium",
+    "shot": "wide",
+    "target": "area:[37.7920,-122.4010,500]"
+   },
+   {
+    "y": 1906.294,
+    "title": "5:12 a.m., April 18",
+    "lines": [
+     "A great earthquake on the San Andreas Fault",
+     "throws the city out of bed."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S18"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7800,-122.4170,500]",
+    "chapter": "Fire and Rebirth"
+   },
+   {
+    "y": 1906.297,
+    "title": "Then the fire",
+    "lines": [
+     "Broken mains, little water. It burns for three days",
+     "and takes about 25,000 buildings."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S18"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "fire:Great Fire of 1906"
+   },
+   {
+    "y": 1906.301,
+    "title": "The little golden hydrant",
+    "lines": [
+     "At 20th and Church one hydrant kept flowing,",
+     "the story goes, and helped save the Mission."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S46"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7588,-122.4280,200]",
+    "kind": "legend"
+   },
+   {
+    "y": 1906.33,
+    "title": "Kitchens on the sidewalk",
+    "lines": [
+     "Over 200,000 are homeless. Tents fill the parks",
+     "and families cook in the street."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S18"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7697,-122.4820,1200]",
+    "kind": "people"
+   },
+   {
+    "y": 1908.5,
+    "title": "Back, fast",
+    "lines": [
+     "New blocks rise on the burned lots",
+     "before the ashes are forgotten."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S18"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7920,-122.4010,500]"
+   },
+   {
+    "y": 1912.0,
+    "title": "Run from bay to breakers",
+    "lines": [
+     "New Year's Day 1912: the first Cross City Race.",
+     "Today it is half race, half costume party."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S26"
+    ],
+    "conf": "medium",
+    "shot": "wide",
+    "target": "area:[37.7720,-122.4400,1500]",
+    "kind": "sport"
+   },
+   {
+    "y": 1913.27,
+    "title": "A dome to beat them all",
+    "lines": [
+     "Ground is broken for a new City Hall",
+     "on Van Ness Avenue."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S25"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7800,-122.4170,500]"
+   },
+   {
+    "y": 1914.0,
+    "title": "New land for a party",
+    "lines": [
+     "Mud, sand and quake rubble fill the Marina",
+     "for a world fair."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S28"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.8045,-122.4400,600]",
+    "chapter": "The World Comes Back"
+   },
+   {
+    "y": 1915.14,
+    "title": "The Tower of Jewels",
+    "lines": [
+     "The Panama-Pacific Expo opens with a 435-foot tower",
+     "hung with more than 100,000 cut glass gems."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S27"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "Tower of Jewels"
+   },
+   {
+    "y": 1915.5,
+    "title": "Built to fall apart",
+    "lines": [
+     "Most palaces are plaster and burlap. One is loved",
+     "too much to lose: the Palace of Fine Arts."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S27"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Palace of Fine Arts",
+    "kind": "legend"
+   },
+   {
+    "y": 1915.99,
+    "title": "City Hall, round two",
+    "lines": [
+     "The new dome is finished in time",
+     "for the World's Fair."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S25"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "City Hall"
+   },
+   {
+    "y": 1924.0,
+    "title": "West to the ocean",
+    "lines": [
+     "Rows of houses march across the old sand dunes",
+     "of the Sunset toward the ocean."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S50",
+     "S14"
+    ],
+    "conf": "low",
+    "shot": "wide",
+    "target": "area:[37.7600,-122.4850,1400]"
+   },
+   {
+    "y": 1928.0,
+    "title": "The bank that built a pyramid",
+    "lines": [
+     "A. P. Giannini founds Transamerica.",
+     "Its name will end up on the skyline."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S40"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7920,-122.4010,500]",
+    "kind": "people"
+   },
+   {
+    "y": 1933.7,
+    "title": "Lillie's tower",
+    "lines": [
+     "The fire-chasing girl left money to beautify the city.",
+     "On Telegraph Hill it becomes Coit Tower."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S13"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "Coit Tower",
+    "kind": "people"
+   },
+   {
+    "y": 1934.2,
+    "title": "They said it could not be done",
+    "lines": [
+     "Work began in January 1933. Two towers go up,",
+     "746 feet above the water."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S29"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "area:[37.8200,-122.4785,1400]",
+    "chapter": "Bridges"
+   },
+   {
+    "y": 1934.6,
+    "title": "The Rock",
+    "lines": [
+     "Alcatraz becomes a federal prison.",
+     "America's most famous address for bad guys."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S12"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "Alcatraz cellhouse"
+   },
+   {
+    "y": 1936.86,
+    "title": "Over the bay to Oakland",
+    "lines": [
+     "The Bay Bridge opens,",
+     "six months before the Golden Gate."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S30"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "area:[37.7990,-122.3770,1400]"
+   },
+   {
+    "y": 1937.41,
+    "title": "A day on foot",
+    "lines": [
+     "About 200,000 people walk, run and roller-skate",
+     "over the new Golden Gate Bridge."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S29"
+    ],
+    "conf": "high",
+    "shot": "wide",
+    "target": "area:[37.8200,-122.4785,1400]",
+    "kind": "people"
+   },
+   {
+    "y": 1939.1,
+    "title": "An island made for a fair",
+    "lines": [
+     "Treasure Island, built from dredged bay sand,",
+     "hosts the 1939 world exposition."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S31"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.8230,-122.3710,900]"
+   },
+   {
+    "y": 1946.67,
+    "title": "The 49ers kick off",
+    "lines": [
+     "First league game at home: September 1946,",
+     "at Kezar Stadium in Golden Gate Park."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S33"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7670,-122.4560,350]",
+    "kind": "sport"
+   },
+   {
+    "y": 1951.0,
+    "title": "The fisherman's son",
+    "lines": [
+     "Joe DiMaggio grew up in North Beach,",
+     "the son of a fisherman."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S34"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.8085,-122.4120,350]",
+    "kind": "sport"
+   },
+   {
+    "y": 1952.86,
+    "title": "Irish coffee, by the cable car",
+    "lines": [
+     "The Buena Vista cafe starts pouring the drink",
+     "that San Francisco adopted."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S32"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.8065,-122.4207,200]",
+    "kind": "food"
+   },
+   {
+    "y": 1958.29,
+    "title": "Giants go west",
+    "lines": [
+     "Major league baseball reaches San Francisco:",
+     "the Giants move west from New York."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S35"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7670,-122.4100,800]",
+    "kind": "sport"
+   },
+   {
+    "y": 1959.1,
+    "title": "A freeway on the waterfront",
+    "lines": [
+     "The Embarcadero Freeway cuts the Ferry Building",
+     "off from the city."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S36",
+     "S24"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7960,-122.3950,500]",
+    "chapter": "Towers and Counterculture"
+   },
+   {
+    "y": 1961.75,
+    "title": "The burrito grows up",
+    "lines": [
+     "Mission District taquerias wrap rice, beans and meat",
+     "in one giant foil package."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S37"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7600,-122.4210,600]",
+    "kind": "food"
+   },
+   {
+    "y": 1967.5,
+    "title": "Summer of Love",
+    "lines": [
+     "Thousands of young people flood Haight-Ashbury.",
+     "Flowers optional, music not."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7700,-122.4470,450]",
+    "kind": "tradition"
+   },
+   {
+    "y": 1969.89,
+    "title": "Indians of All Tribes",
+    "lines": [
+     "Native American activists take over Alcatraz",
+     "and hold it for 19 months."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S39"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.8267,-122.4228,300]",
+    "kind": "people"
+   },
+   {
+    "y": 1972.7,
+    "title": "The Pyramid",
+    "lines": [
+     "853 feet on the old shoreline.",
+     "It faced opposition, and got built anyway."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S40"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Transamerica Pyramid"
+   },
+   {
+    "y": 1978.91,
+    "title": "A black day at City Hall",
+    "lines": [
+     "Mayor George Moscone and Supervisor Harvey Milk",
+     "are assassinated."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S25"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "City Hall",
+    "kind": "people",
+    "sober": true
+   },
+   {
+    "y": 1982.07,
+    "title": "The Catch",
+    "lines": [
+     "Joe Montana to Dwight Clark. Weeks later",
+     "the 49ers win their first Super Bowl."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S41"
+    ],
+    "conf": "medium",
+    "shot": "wide",
+    "target": "area:[37.7750,-122.4300,3500]",
+    "kind": "sport"
+   },
+   {
+    "y": 1989.79,
+    "title": "5:04 p.m., October 17",
+    "lines": [
+     "The Loma Prieta quake hits just before a World Series",
+     "game. Fires break out in the Marina."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S42"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.8045,-122.4400,600]"
+   },
+   {
+    "y": 1990.05,
+    "title": "New neighbors at Pier 39",
+    "lines": [
+     "Sea lions take over the boat docks.",
+     "More than 1,700 were there in 2009."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S38"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.8100,-122.4105,150]",
+    "kind": "legend"
+   },
+   {
+    "y": 1991.5,
+    "title": "The freeway comes down",
+    "lines": [
+     "The quake did the arguing. The waterfront",
+     "and the Ferry Building come back."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S36"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "Ferry Building"
+   },
+   {
+    "y": 2000.27,
+    "title": "A ballpark by the water",
+    "lines": [
+     "The Giants open a ballpark in China Basin,",
+     "on a shore that was once bay."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S48",
+     "S49"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "area:[37.7786,-122.3893,200]",
+    "kind": "sport"
+   },
+   {
+    "y": 2003.0,
+    "title": "A market under the clock",
+    "lines": [
+     "Restored, the Ferry Building turns into a food hall,",
+     "with a farmers market outside."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S24"
+    ],
+    "conf": "medium",
+    "shot": "medium",
+    "target": "Ferry Building",
+    "kind": "food"
+   },
+   {
+    "y": 2006.29,
+    "title": "5:12 a.m. at the fountain",
+    "lines": [
+     "Every April 18, people gather before dawn",
+     "at Lotta's Fountain to remember 1906."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S47",
+     "S18"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "area:[37.7880,-122.4033,150]",
+    "kind": "tradition"
+   },
+   {
+    "y": 2012.0,
+    "title": "South of Market goes up",
+    "lines": [
+     "Glass towers rise around",
+     "a new transit center."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S43"
+    ],
+    "conf": "low",
+    "shot": "medium",
+    "target": "area:[37.7830,-122.4020,600]",
+    "chapter": "The Glass Skyline"
+   },
+   {
+    "y": 2018.02,
+    "title": "Salesforce Tower",
+    "lines": [
+     "1,070 feet: the new top of the skyline,",
+     "with a light show on its crown."
+    ],
+    "hold_s": 5,
+    "src": [
+     "S43"
+    ],
+    "conf": "high",
+    "shot": "medium",
+    "target": "Salesforce Tower"
+   },
+   {
+    "y": 2022.0,
+    "title": "Still on the edge",
+    "lines": [
+     "Fog, hills, faults and all.",
+     "What would you build here next?"
+    ],
+    "hold_s": 5,
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "shot": "wide",
+    "target": "area:[37.7750,-122.4300,3500]",
+    "kind": "people"
+   }
+  ],
+  "events": []
+ }
+}
