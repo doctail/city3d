@@ -110,5 +110,5 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 
 ## Durata e strade (30/12/2026)
 - Durata 512 s (la musica), 40 schede. 660 s era il default del kit.
-- Superstrade: 836 pezzi di `roads.json` erano datati prima del 1960 (comparivano dal 1850 nel riepilogo): riportati a 1960 sul tracciato OSM motorway. Il file originale e' `data_chicago_src/roads.json.gz`.
+- Superstrade: la build (roads_pass) anticipava i pezzi stretti alla data del quartiere (comparivano dal 1850). Ora hanno `hwy`=1 e anno 1960 sul tracciato OSM motorway, in `data_chicago_src/roads.json.gz`.
 - Tolte Bronzeville (quartiere quasi vuoto nel modello) e le schede di torri che non si distinguono; fiamme piu' spente.
