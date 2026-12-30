@@ -107,3 +107,8 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - genera_story.py e' superato: la fonte valida e' story.json.
 - Secondo giro: fiamme piu' rade e scure, Water Tower in pietra chiara, tolta la tappa Navy Pier (solo molo e acqua). Edifici >25 m fuori dalla terra: 1 su 1597 (a 5,8 km dal centro).
 - Terzo giro: 9 altezze false da torri.csv (cloni di Lake Point Tower, Aon, Prudential) riportate a 12-40 m in data_chicago/buildings.json; binari a quota 0,14 (style.rail_fix, erano complanari alle strade = linee nere); tolti i cartelli Stockyards, chiusura macelli e fiera 1933 (li' non ci sono edifici nel modello), Bronzeville legato alla sua area; crescita 1850/1860 ridotta (history.growth); fiamme semitrasparenti con nucleo.
+
+## Durata e strade (30/12/2026)
+- Durata 512 s (la musica), 40 schede. 660 s era il default del kit.
+- Superstrade: 836 pezzi di `roads.json` erano datati prima del 1960 (comparivano dal 1850 nel riepilogo): riportati a 1960 sul tracciato OSM motorway. Il file originale e' `data_chicago_src/roads.json.gz`.
+- Tolte Bronzeville (quartiere quasi vuoto nel modello) e le schede di torri che non si distinguono; fiamme piu' spente.
