@@ -12,4 +12,5 @@ $PY $REPO/prep_toulouse.py $OUT/dep31.zip $DATA
 $PY $REPO/osm_toulouse.py $OUT/hg.osm.pbf $OUT/osm
 $PY $REPO/prep_toulouse_osm.py $OUT/osm $OUT/dem $DATA land
 $PY $REPO/prep_toulouse_osm.py $OUT/osm $OUT/dem $DATA roads
+$PY $REPO/cities/toulouse/tools/percees.py $OUT/osm $DATA
 $PY $REPO/prep_toulouse_osm.py $OUT/osm $OUT/dem $DATA dem

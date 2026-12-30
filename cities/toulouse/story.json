@@ -2570,6 +2570,7 @@
     "w": 9,
     "h": 45,
     "c": "#ca9a8a",
+    "cornice_c": "#ca9a8a",
     "roof_c": "#c19481"
    },
    "phases": [
