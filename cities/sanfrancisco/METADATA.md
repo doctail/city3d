@@ -1,4 +1,4 @@
-# San Francisco: METADATA (YouTube, Timelapse Cities) - BOZZA, orari dallo schedule (660 s, da rifare sul render finale)
+# San Francisco: METADATA (YouTube, Timelapse Cities) - BOZZA, orari dallo schedule (490 s, da rifare sul render finale)
 
 ## Title
 San Francisco: Built on Gold, Sand and Ashes | 177 Years in a 3D Timelapse
@@ -14,14 +14,14 @@ No AI: every frame is rendered from open data.
 
 ## Chapters
 0:00 Gold Rush Port
-0:56 Sand, Fill and Hills
-2:31 The Wooden Metropolis
-3:50 Fire and Rebirth
-4:34 The World Comes Back
-5:59 Bridges
-7:18 Towers and Counterculture
-9:50 The Glass Skyline
-10:27 1849 to Today, From One Spot
+0:44 Sand, Fill and Hills
+1:44 The Wooden Metropolis
+2:39 Fire and Rebirth
+3:14 The World Comes Back
+4:25 Bridges
+5:24 Towers and Counterculture
+7:21 The Glass Skyline
+7:52 1849 to Today, From One Spot
 
 ## Tags
 san francisco, san francisco history, history of san francisco, san francisco timelapse, city timelapse, 3d timelapse, 1906 earthquake, 1906 san francisco fire, gold rush, golden gate bridge, bay bridge, alcatraz, ferry building, transamerica pyramid, salesforce tower, how san francisco grew, urban history, 3d map, timelapse cities

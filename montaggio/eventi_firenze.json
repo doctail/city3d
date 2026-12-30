@@ -1,0 +1,66 @@
+{
+ "didascalie": [],
+ "soste": [
+  {
+   "t_in": 34.18,
+   "t_out": 39.68,
+   "title": "The Roman theater",
+   "sub": "AD 50"
+  },
+  {
+   "t_in": 174.39,
+   "t_out": 179.89,
+   "title": "The Baptistery of Saint John",
+   "sub": "1128"
+  },
+  {
+   "t_in": 276.43,
+   "t_out": 282.43,
+   "title": "Ponte Vecchio, rebuilt",
+   "sub": "1345"
+  },
+  {
+   "t_in": 288.93,
+   "t_out": 294.93,
+   "title": "Giotto's bell tower is finished",
+   "sub": "1359"
+  },
+  {
+   "t_in": 325.7,
+   "t_out": 331.7,
+   "title": "Brunelleschi's dome",
+   "sub": "1436"
+  },
+  {
+   "t_in": 348.93,
+   "t_out": 354.43,
+   "title": "A new facade for Santa Maria Novella",
+   "sub": "1470"
+  },
+  {
+   "t_in": 416.99,
+   "t_out": 422.99,
+   "title": "Palazzo Pitti grows",
+   "sub": "1570"
+  },
+  {
+   "t_in": 430.44,
+   "t_out": 436.44,
+   "title": "The Uffizi",
+   "sub": "1581"
+  },
+  {
+   "t_in": 541.68,
+   "t_out": 547.18,
+   "title": "The Great Synagogue",
+   "sub": "1882"
+  },
+  {
+   "t_in": 588.41,
+   "t_out": 594.41,
+   "title": "The Arno in the streets",
+   "sub": "1966"
+  }
+ ],
+ "subscribe_t": 231.0
+}

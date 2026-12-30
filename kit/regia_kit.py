@@ -306,7 +306,7 @@ def end_plan_of(story, story_mode):
     return recap, cta, src
 
 
-def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=None, bands=None):
+def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=None, bands=None, gap_cap=None):
     """Pacing story: rewind fino a y_start, pausa 'lead', poi per ogni voce (cartello o sosta, per anno) corsa + sosta a 0,2 anni/s.
     Ritorna YEARS, SOSTA_T come Timeline.build. La velocita' di corsa e' ricavata dal tempo libero (tetto 25 anni/s, con avviso)."""
     YEARS, SOSTA_T = [], []
@@ -331,18 +331,29 @@ def build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=N
         warn(f'pacing story: i cartelli ({hold_t:.0f} s) riempiono il tempo ({end_t - t0:.0f} s): alza regia.duration o togli cartelli')
         free = max(0.5, free)
     rate = total / free
+    runs = [max(0.0, y0 - c) for (y0, _, _), c in zip(items, [y_start] + [i[1] for i in items[:-1]])] + [max(0.0, 2026.0 - cur)]
+    muls = [mulf(y0) for y0, _, _ in items] + [1.0]
+    dts = [g / (rate * m) for g, m in zip(runs, muls)]
+    if gap_cap and sum(1 for g in runs if g > 1e-6) * float(gap_cap) > free:
+        # opt-in regia.gap_cap (s): nessuna corsa dura piu' di gap_cap (i secoli lunghi corrono piu' veloci), stesso tempo totale
+        lo, hi = 1e-3, 1e4
+        for _ in range(60):
+            r_ = (lo + hi) / 2; lo, hi = (r_, hi) if sum(min(g / r_, float(gap_cap)) for g in runs) > free else (lo, r_)
+        dts = [min(g / hi, float(gap_cap)) for g in runs]; rate = hi
+        rate_max = max(g / d for g, d in zip(runs, dts) if d > 0)
+        if rate_max > SPRINT_CAP * 1.001: warn(f'pacing story: gap_cap {gap_cap} s porta i secoli vuoti a {rate_max:.0f} anni/s')
     if rate > SPRINT_CAP * 1.001:
         warn(f'pacing story: la corsa tra i cartelli servirebbe {rate:.1f} anni/s (tetto {SPRINT_CAP:g}): alza regia.duration o accorcia hold_s')
     t = t0; cur = y_start
-    for y0, y1, s in items:
+    for (y0, y1, s), dt_ in zip(items, dts):
         if y0 - cur > 1e-6:
-            dt = (y0 - cur) / (rate * mulf(y0)); YEARS += [(t, cur), (t + dt, y0)]; t += dt
+            dt = dt_; YEARS += [(t, cur), (t + dt, y0)]; t += dt
         elif cur - y0 > 1e-6:
             YEARS += [(t, cur), (t + JUMP, y0)]; t += JUMP
         SOSTA_T.append((t, t + s['dur'], s))
         YEARS += [(t, y0), (t + s['dur'], y1)]; t += s['dur']; cur = y1
     if 2026.0 - cur > 1e-6:
-        dt = (2026.0 - cur) / rate; YEARS += [(t, cur), (t + dt, 2026.0)]; t += dt
+        dt = dts[-1]; YEARS += [(t, cur), (t + dt, 2026.0)]; t += dt
     YEARS.append((max(t, end_t), 2026.0))
     YEARS += tail
     YEARS = sorted({round(float(a), 3): (round(float(a), 3), round(float(b), 4)) for a, b in YEARS}.values())
@@ -764,7 +775,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
         if drone:
             YEARS, SOSTA_T, tinfo = build_story_drone(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, D, focus, dcfg, fin, natural=auto, rmin=rmin)
         else:
-            YEARS, SOSTA_T = build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=R.get('early'), bands=R.get('rate_bands'))
+            YEARS, SOSTA_T = build_story(SOSTE, FIXED, title_t, y_start, end_t, tail, lead, warn, early=R.get('early'), bands=R.get('rate_bands'), gap_cap=R.get('gap_cap'))
     else:
         TL = Timeline(D, rmin, rmax, warn)
         YEARS, SOSTA_T = TL.build(FIXED, SOSTE, tail)
@@ -781,7 +792,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
             YL.sort(key=lambda p: p[0])
             b_, e_ = float(tg_.get('born', 9999)), float(tg_.get('built', 0))
             _ex = dict(s_.get('_c') or {}); _ex.update({k_: v_ for k_, v_ in s_.items() if k_ in ('lm_y0', 'lm_y1')})   # lm_y0/lm_y1 anche sui cartelli (Lione: fasi lunghe compresse nella sosta)
-            if 'lm_y0' in _ex or (y_start <= b_ and 0 < e_ - b_ <= 12.0):
+            if 'lm_y0' in _ex or (y_start <= b_ and 0 < e_ - b_ <= 12.0 and not (s_.get('_card') and OZ.get('card_built'))):   # card_built (opt-in): i cartelli mostrano lo stato dell'anno, senza rifare la crescita
                 LMY.append([round(ta, 2), round(tb, 2), tg_['name'], float(_ex.get('lm_y0', b_ - 0.05)), float(_ex.get('lm_y1', e_ + 0.05))])
         for t0, t1, s_ in SOSTA_T:   # cartelli (anno fermo per tutta la scheda): tengono l'anno esatto fino a 4 ms prima della fine (la rampa verso la sosta successiva non entra nella scheda)
             if not s_.get('_card') or s_.get('_creep') or t1 - t0 < 1.0: continue
@@ -1071,7 +1082,7 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
     if night: sched['night_t'] = night_t
     if drone: sched['camera'] = 'drone'; sched['drone'] = drone_info
     if orbit: sched['camera'] = 'orbit_high'; sched['lm_year'] = LMY; sched['zoom_t'] = ZT
-    if drone and tinfo['natural']: sched['duration_auto'] = True
+    if (drone and tinfo['natural']) or R.get('duration_computed'): sched['duration_auto'] = True   # sfx_kit: la musica segue la durata
     if b_start is not None: sched['b_start'] = b_start
     sched['soste'] = [[round(t0, 2), round(t1, 2), s['y0'], s['y1'], s['caption']] for t0, t1, s in SOSTA_T if not s.get('_card')]
     if story_mode:
@@ -1095,6 +1106,10 @@ def run(story, data_dir=None, out_dir=None, regia_dir=None, music=None, quiet=Fa
                 yr_ = x[3] + max([float(f.get('rebuild_years', 3)) for f in (story.get('history') or {}).get('fires', [])] or [3]) + 0.5   # finche' non si ricostruisce
                 later = _Y[(_Y[:, 0] > x[1]) & (_Y[:, 1] >= yr_), 0]
                 sched['lock_skip'].append([x[0] - 3.0, float(later[0]) if len(later) else x[1] + 3.0])
+        skip_ = (R.get('orbit') or {}).get('lock_skip') or []   # opt-in (Firenze): cartelli/soste (per titolo) che il city_lock non sposta (soggetto piccolo ai margini)
+        if skip_:
+            W_ = [(c['t_in'], c['t_out'], c['title']) for c in sched.get('cards', [])] + [(x[0], x[1], x[4]) for x in sched['soste']]
+            sched['lock_skip'] = sched.get('lock_skip', []) + [[a_ - 5.0, b_ + 5.0] for a_, b_, n_ in W_ if n_ in skip_]
         P_ = VG.points(ddir); fixed_s = VG.lock(sched, P_); VG.fix_recap(sched, P_); cam = sched['cam']
         if fixed_s: warn(f'city_lock: camera riportata sulla citta\' per {fixed_s:.0f} s')
         if R.get('lm_recap'): sched['lm_recap'] = True   # opt-in: nel recap i monumenti rifanno gli anni con la citta' (build_render)

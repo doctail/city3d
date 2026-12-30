@@ -1,5 +1,7 @@
 # Copenaghen — piano per la nuova chat (deciso con Fabio il 19 ott 2026)
 
+> Nota 30/12/2026: durata del Long non fissa e Short solo dentro la scena vera della citta' (CLAUDE.md, "Durata e Short"). Le indicazioni diverse qui sotto (ritagli del Long, sfondi sfocati, durate fisse) sono storiche.
+
 Leggi PRIMA: `PRODUZIONE_TIMELAPSE.md` (regole di Fabio, flusso, sezioni del 18-19 ott: analisi del concorrente NYC 96K e "LA NICCHIA SI STA INTASANDO"). Questo file dice solo cosa cambia per Copenaghen.
 
 ## Perché Copenaghen
