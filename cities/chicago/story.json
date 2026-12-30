@@ -16590,7 +16590,7 @@
   "preset": "story_first",
   "music": "waking_monument",
   "lock_keep_disaster": true,
-  "duration": 660,
+  "duration": 512,
   "soste": [
    {
     "y0": 1848.2,
@@ -16992,18 +16992,6 @@
     "target": "area:[41.8843,-87.6305,200]"
    },
    {
-    "y": 1869,
-    "title": "The Water Tower",
-    "lines": [
-     "A limestone tower is built to hide a water pipe."
-    ],
-    "src": [
-     "S8"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
     "y": 1871.76,
     "title": "The Great Fire",
     "lines": [
@@ -17184,20 +17172,6 @@
     "kind": "food"
    },
    {
-    "y": 1897,
-    "title": "The Loop",
-    "lines": [
-     "An elevated railway rings downtown.",
-     "It gives the district its name: the Loop."
-    ],
-    "src": [
-     "S15"
-    ],
-    "conf": "medium",
-    "shot": "medium",
-    "target": "area:[41.881,-87.63,200]"
-   },
-   {
     "y": 1900.0,
     "title": "The River Runs Backward",
     "lines": [
@@ -17237,18 +17211,6 @@
     "conf": "medium",
     "shot": "medium",
     "kind": "people"
-   },
-   {
-    "y": 1905,
-    "title": "1 North Dearborn",
-    "lines": [
-     "Steel frames push the Loop toward 100 meters."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
    },
    {
     "y": 1912,
@@ -17292,30 +17254,6 @@
     "chapter": "Jazz Age, Hard Age"
    },
    {
-    "y": 1922,
-    "title": "The Wrigley Building",
-    "lines": [
-     "A white clock tower rises by the river, built by a chewing gum fortune."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 1925,
-    "title": "Tribune Tower",
-    "lines": [
-     "A newspaper builds itself a Gothic skyscraper."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
     "y": 1927,
     "title": "Capone's City",
     "lines": [
@@ -17329,18 +17267,6 @@
     "kind": "people"
    },
    {
-    "y": 1929,
-    "title": "Palmolive Building",
-    "lines": [
-     "A stepped Art Deco tower crowns the north lakefront."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
     "y": 1930,
     "title": "Three Million and Rising",
     "lines": [
@@ -17351,44 +17277,6 @@
     ],
     "conf": "low",
     "shot": "medium"
-   },
-   {
-    "y": 1930.5,
-    "title": "Board of Trade",
-    "lines": [
-     "At 184 meters, it anchors the end of LaSalle Street."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 1934,
-    "title": "135 South LaSalle",
-    "lines": [
-     "A last big tower rises as the Depression bites."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 1938,
-    "title": "Bronzeville",
-    "lines": [
-     "The South Side district is the heart of Black Chicago."
-    ],
-    "src": [
-     "S17"
-    ],
-    "conf": "low",
-    "shot": "medium",
-    "kind": "people",
-    "target": "area:[41.825,-87.617,300]"
    },
    {
     "y": 1943,
@@ -17432,18 +17320,6 @@
     "chapter": "Steel and Glass"
    },
    {
-    "y": 1955,
-    "title": "Prudential Building",
-    "lines": [
-     "Building downtown starts again with a 183 meter tower."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
     "y": 1960,
     "title": "Roads Through the City",
     "lines": [
@@ -17484,67 +17360,6 @@
     "target": "area:[41.888,-87.626,200]"
    },
    {
-    "y": 1964,
-    "title": "Marina City",
-    "lines": [
-     "Two round towers put homes, cars and boats in one place."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "low",
-    "shot": "medium"
-   },
-   {
-    "y": 1965,
-    "title": "Daley Center",
-    "lines": [
-     "A dark steel tower and a public plaza."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 1968,
-    "title": "Lake Point Tower",
-    "lines": [
-     "A curving glass tower stands alone by the lake."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 1969,
-    "title": "875 North Michigan",
-    "lines": [
-     "The tapered, cross-braced Hancock tower opens."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 1973,
-    "title": "Aon Center",
-    "lines": [
-     "A white tower of 346 meters joins the lakefront skyline."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium",
-    "target": "area:[41.8853,-87.6214,200]"
-   },
-   {
     "y": 1974,
     "title": "The Tallest in the World",
     "lines": [
@@ -17570,44 +17385,6 @@
     "kind": "people"
    },
    {
-    "y": 1983,
-    "title": "One Magnificent Mile",
-    "lines": [
-     "New towers stretch up North Michigan Avenue."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 1989,
-    "title": "The Franklin",
-    "lines": [
-     "A 307 meter tower joins the west side of the Loop."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 1990,
-    "title": "Glass Along Wacker",
-    "lines": [
-     "311 South Wacker and Two Prudential Plaza reshape downtown."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium",
-    "chapter": "The New Skyline",
-    "target": "area:[41.883,-87.6368,200]"
-   },
-   {
     "y": 1997,
     "title": "Mrs. O'Leary, Cleared",
     "lines": [
@@ -17622,91 +17399,6 @@
     "target": "area:[41.8715,-87.642,200]"
    },
    {
-    "y": 2000,
-    "title": "Park Tower",
-    "lines": [
-     "Homes now reach 257 meters."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 2005,
-    "title": "Wacker Drive Twins",
-    "lines": [
-     "111 and 71 South Wacker rise by the river."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 2009,
-    "title": "Trump Tower and Aqua",
-    "lines": [
-     "Two new towers change the river and lakefront view."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium",
-    "target": "area:[41.888,-87.6235,200]"
-   },
-   {
-    "y": 2014,
-    "title": "OneEleven",
-    "lines": [
-     "A 187 meter tower rises by the river."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 2018,
-    "title": "NEMA and One Bennett Park",
-    "lines": [
-     "Slim residential towers pass 250 meters."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 2020,
-    "title": "St. Regis",
-    "lines": [
-     "A 363-meter tower of blue glass rises by the river."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
-    "y": 2022,
-    "title": "One Chicago",
-    "lines": [
-     "A new pair of towers, the taller at 296 meters."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
-   },
-   {
     "y": 2023,
     "title": "Still Building",
     "lines": [
@@ -17718,18 +17410,6 @@
     "conf": "medium",
     "shot": "medium",
     "target": "area:[41.8868,-87.636,200]"
-   },
-   {
-    "y": 2024,
-    "title": "1000M",
-    "lines": [
-     "The South Loop gets a 240 meter neighbor on the park."
-    ],
-    "src": [
-     "S18"
-    ],
-    "conf": "medium",
-    "shot": "medium"
    }
   ],
   "chapters": [],

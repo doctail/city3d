@@ -291,6 +291,13 @@ population = [[1849, 1000, 'historical estimate'], [1849.95, 25000, 'historical 
               [1980, 678974, 'census'], [1990, 723959, 'census'], [2000, 776733, 'census'], [2010, 805235, 'census'], [2020, 873965, 'census']]
 
 US = ['#3c3b6e', '#ffffff', '#b22234']
+# Long da 490 s (ordine del proprietario): via le schede deboli (e il recap) invece di comprimere tutto
+DROP = {'Sourdough since 1849', 'Chocolate from the Gold Rush', 'Grant Avenue', 'Over the hills', 'The hills fill up', '"The coldest winter..."',
+        'Cioppino', 'A cookie with a fortune', 'Queen of the West Coast', 'A dome to beat them all', 'West to the ocean',
+        'Irish coffee, by the cable car', 'The 49ers kick off', 'The burrito grows up', '5:12 a.m. at the fountain'}
+assert DROP <= {c['title'] for c in cards}, DROP - {c['title'] for c in cards}
+cards = [c for c in cards if c['title'] not in DROP]
+
 story = {
     'version': 1,
     'city': {
@@ -328,7 +335,7 @@ story = {
     'qa': {'accept': [{'check': 'corridoi', 'where': [37.78233, -122.44648, 142, 19], 'reason': 'modern street through Western Addition blocks; accepted'},
                       {'check': 'corridoi', 'where': [37.76906, -122.40911, 179, 31], 'reason': 'wide SoMa street; accepted'},
                       {'check': 'corridoi', 'where': [37.78332, -122.4386, 138, 31], 'reason': 'modern street in the Western Addition; accepted'}]},
-    'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'soste': [], 'rmin': 0.5, 'rmax': 8.0,
+    'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 490, 'soste': [], 'rmin': 0.5, 'rmax': 8.0,
               'orbit': {'early': {'until_t': 108, 'deg_s': 1.6, 'pan': 0.9, 'pull': 0.3}, 'alt_pull': True,
                         'deg_s': 1.6, 'el': 36, 'dem': True, 'terrain_z': True,
                         'c_path': [[1849, 1350, 2150], [1865, 1150, 1700], [1885, 500, 900], [1906, 300, 700], [1930, -300, 500], [1970, -600, 300], [2026, -600, 500]],
@@ -342,7 +349,6 @@ story = {
                             {'target': 'Transamerica Pyramid', 'titles': ['The Pyramid'], 'cam': [2150, 2780, 330], 'look': [1460, 2240], 'sweep': 30},
                             {'target': 'Ferry Building', 'titles': ['The freeway comes down'], 'cam': [3000, 1900, 190], 'look': [2250, 2270], 'sweep': 30},
                             {'target': 'Ferry Building', 'titles': ['Forest on sand dunes'], 'cam': [-7600, -950, 900], 'look': [-5000, -500], 'blend': 3},
-                            {'target': 'Ferry Building', 'titles': ['A cookie with a fortune'], 'cam': [-5500, -850, 450], 'look': [-4350, -550], 'blend': 3},
                             {'target': 'Ferry Building', 'titles': ['Goodbye, Mission Bay'], 'cam': [3600, -1250, 650], 'look': [2100, -300], 'blend': 3},
                             {'target': 'Ferry Building', 'titles': ['Kitchens on the sidewalk', 'Back, fast'], 'cam': [300, -2400, 2300], 'look': [500, 900], 'blend': 3, 'sweep': 25, 'tail': 2.0},
                             {'target': 'Ferry Building', 'titles': ['An island made for a fair'], 'cam': [5900, 6600, 850], 'look': [4100, 5100], 'blend': 2, 'lift': 500},
@@ -354,7 +360,7 @@ story = {
                             {'target': 'Sutro Baths', 'titles': ['A swimming palace by the ocean'], 'cam': [-9300, 720, 700], 'look': [-7900, 480], 'blend': 3},
                             {'target': 'Palace of Fine Arts', 'titles': ['Built to fall apart'], 'cam': [-2800, 3640, 300], 'look': [-2528, 3098], 'blend': 3},
                         ]}},
-    'montaggio': {'style': 'mattia', 'channel': 'Timelapse Cities', 'open': [], 'title': ['SAN FRANCISCO', '1849 TO NOW'],
+    'montaggio': {'recap': {'seconds': 5}, 'style': 'mattia', 'channel': 'Timelapse Cities', 'open': [], 'title': ['SAN FRANCISCO', '1849 TO NOW'],
                   'end': ['SAN FRANCISCO · 177 YEARS', 'WHICH CITY NEXT?'], 'cta': 'Which city should grow next? Tell me in the comments',
                   'label_years': True, 'cards': cards, 'events': []},
 }

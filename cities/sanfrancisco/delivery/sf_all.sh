@@ -1,5 +1,5 @@
 #!/bin/bash
-# San Francisco, tutto sul pod: preparazione, build + post_build, Long 15.840 fotogrammi (PAR=3), LIGHT in 6 parti,
+# San Francisco, tutto sul pod: preparazione, build + post_build, Long 11.760 fotogrammi (PAR=3), LIGHT in 5 parti,
 # 2 Short verticali della citta', 2 copertine, un tar. Lo lancia go_sf.sh (non a mano). Rilanciato, riprende dai fotogrammi mancanti.
 cd /workspace/city3d || exit 1
 export PY=${PY:-/workspace/bl/bin/python}

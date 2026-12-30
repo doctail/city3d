@@ -39,6 +39,7 @@ if A.list:
             print(f"{c:12} {mod:8} {l['name']}  [{', '.join(yy)}]")
     sys.exit()
 if not (A.city and A.monument): ap.error('servono citta e monumento (vedi --list)')
+if A.city != 'genova': sys.exit(f"ERRORE: short_geo.py e' vietato per '{A.city}': lo Short va reso dentro la scena del Long (tools/monument_short/README.md).")
 
 # ---------------------------------------------------------------- geometria e anni dal kit
 from kit import geo, landmarks_kit as LK

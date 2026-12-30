@@ -2,91 +2,91 @@
  "didascalie": [],
  "soste": [
   {
-   "t_in": 40.29,
-   "t_out": 51.29,
+   "t_in": 38.87,
+   "t_out": 49.87,
    "title": "The First Railroad",
    "sub": "1848"
   },
   {
-   "t_in": 91.39,
-   "t_out": 102.39,
+   "t_in": 83.0,
+   "t_out": 94.0,
    "title": "Water Tower",
    "sub": "1869"
   },
   {
-   "t_in": 109.14,
-   "t_out": 121.14,
+   "t_in": 100.53,
+   "t_out": 112.53,
    "title": "The Great Fire",
    "sub": "1871"
   },
   {
-   "t_in": 166.01,
-   "t_out": 177.01,
+   "t_in": 156.11,
+   "t_out": 167.11,
    "title": "LaSalle Street",
    "sub": "1885"
   },
   {
-   "t_in": 215.59,
-   "t_out": 226.59,
+   "t_in": 199.58,
+   "t_out": 210.58,
    "title": "The Elevated Loop",
    "sub": "1897"
   },
   {
-   "t_in": 284.34,
-   "t_out": 295.34,
+   "t_in": 256.01,
+   "t_out": 267.01,
    "title": "Wrigley Building and Tribune Tower",
    "sub": "1922-1925"
   },
   {
-   "t_in": 320.99,
-   "t_out": 331.99,
+   "t_in": 281.92,
+   "t_out": 292.92,
    "title": "Board of Trade",
    "sub": "1930"
   },
   {
-   "t_in": 385.1,
-   "t_out": 396.1,
+   "t_in": 323.67,
+   "t_out": 334.67,
    "title": "Prudential Building",
    "sub": "1955"
   },
   {
-   "t_in": 422.39,
-   "t_out": 433.39,
+   "t_in": 355.14,
+   "t_out": 366.14,
    "title": "Marina City",
    "sub": "1964"
   },
   {
-   "t_in": 451.96,
-   "t_out": 462.96,
+   "t_in": 369.24,
+   "t_out": 380.24,
    "title": "875 North Michigan",
    "sub": "1969"
   },
   {
-   "t_in": 476.52,
-   "t_out": 487.52,
+   "t_in": 388.34,
+   "t_out": 399.34,
    "title": "Willis Tower",
    "sub": "1974"
   },
   {
-   "t_in": 518.97,
-   "t_out": 529.97,
+   "t_in": 414.3,
+   "t_out": 425.3,
    "title": "Wacker Drive",
    "sub": "1990"
   },
   {
-   "t_in": 563.57,
-   "t_out": 574.57,
+   "t_in": 442.12,
+   "t_out": 453.12,
    "title": "Trump Tower",
    "sub": "2009"
   },
   {
-   "t_in": 597.43,
-   "t_out": 608.43,
+   "t_in": 459.96,
+   "t_out": 470.96,
    "title": "St. Regis Chicago",
    "sub": "2020"
   }
  ],
- "subscribe_t": 102.5,
+ "subscribe_t": 94.0,
  "cards": [
   {
    "t_in": 4.4,
@@ -100,8 +100,8 @@
    "sober": false
   },
   {
-   "t_in": 9.69,
-   "t_out": 14.69,
+   "t_in": 9.65,
+   "t_out": 14.65,
    "date": "1833",
    "title": "The First Neighbor",
    "lines": [
@@ -111,8 +111,8 @@
    "sober": false
   },
   {
-   "t_in": 17.27,
-   "t_out": 22.27,
+   "t_in": 16.89,
+   "t_out": 21.89,
    "date": "1837",
    "title": "Now a City",
    "lines": [
@@ -122,8 +122,8 @@
    "sober": false
   },
   {
-   "t_in": 25.13,
-   "t_out": 30.13,
+   "t_in": 24.38,
+   "t_out": 29.38,
    "date": "1841",
    "title": "Prairie All Around",
    "lines": [
@@ -132,8 +132,8 @@
    "sober": false
   },
   {
-   "t_in": 33.0,
-   "t_out": 38.0,
+   "t_in": 31.88,
+   "t_out": 36.88,
    "date": "1845",
    "title": "A Boomtown on the Water",
    "lines": [
@@ -142,8 +142,8 @@
    "sober": false
   },
   {
-   "t_in": 52.56,
-   "t_out": 57.56,
+   "t_in": 50.98,
+   "t_out": 55.98,
    "date": "1850",
    "title": "Thirty Thousand",
    "lines": [
@@ -152,8 +152,8 @@
    "sober": false
   },
   {
-   "t_in": 59.71,
-   "t_out": 64.71,
+   "t_in": 57.85,
+   "t_out": 62.85,
    "date": "1853",
    "title": "A City of Wood",
    "lines": [
@@ -162,8 +162,8 @@
    "sober": false
   },
   {
-   "t_in": 66.86,
-   "t_out": 71.86,
+   "t_in": 64.72,
+   "t_out": 69.72,
    "date": "1856",
    "title": "The City That Stood Up",
    "lines": [
@@ -173,8 +173,8 @@
    "sober": false
   },
   {
-   "t_in": 75.44,
-   "t_out": 80.44,
+   "t_in": 72.83,
+   "t_out": 77.83,
    "date": "1861",
    "title": "Breakfast Upstairs",
    "lines": [
@@ -184,18 +184,8 @@
    "sober": false
   },
   {
-   "t_in": 86.17,
-   "t_out": 91.17,
-   "date": "1869",
-   "title": "The Water Tower",
-   "lines": [
-    "A limestone tower is built to hide a water pipe."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 104.14,
-   "t_out": 109.14,
+   "t_in": 95.52,
+   "t_out": 100.52,
    "date": "1871",
    "title": "The Great Fire",
    "lines": [
@@ -205,8 +195,8 @@
    "sober": false
   },
   {
-   "t_in": 121.18,
-   "t_out": 126.18,
+   "t_in": 112.57,
+   "t_out": 117.57,
    "date": "1871",
    "title": "What Was Lost",
    "lines": [
@@ -216,8 +206,8 @@
    "sober": false
   },
   {
-   "t_in": 128.49,
-   "t_out": 133.49,
+   "t_in": 119.57,
+   "t_out": 124.57,
    "date": "1875",
    "title": "The Cow Did Not Do It",
    "lines": [
@@ -226,8 +216,8 @@
    "sober": false
   },
   {
-   "t_in": 133.63,
-   "t_out": 138.63,
+   "t_in": 124.7,
+   "t_out": 129.7,
    "date": "1875",
    "title": "Still Standing",
    "lines": [
@@ -237,8 +227,8 @@
    "sober": false
   },
   {
-   "t_in": 138.78,
-   "t_out": 143.78,
+   "t_in": 129.82,
+   "t_out": 134.82,
    "date": "1875",
    "title": "A Park Made of Rubble",
    "lines": [
@@ -248,8 +238,8 @@
    "sober": false
   },
   {
-   "t_in": 144.21,
-   "t_out": 149.21,
+   "t_in": 135.2,
+   "t_out": 140.2,
    "date": "1876",
    "title": "Why \"Windy City\"?",
    "lines": [
@@ -259,8 +249,8 @@
    "sober": false
   },
   {
-   "t_in": 150.64,
-   "t_out": 155.64,
+   "t_in": 141.44,
+   "t_out": 146.44,
    "date": "1878",
    "title": "Brick After the Fire",
    "lines": [
@@ -269,8 +259,8 @@
    "sober": false
   },
   {
-   "t_in": 160.65,
-   "t_out": 165.65,
+   "t_in": 150.8,
+   "t_out": 155.8,
    "date": "1885",
    "title": "The First Skyscraper?",
    "lines": [
@@ -280,8 +270,8 @@
    "sober": false
   },
   {
-   "t_in": 178.79,
-   "t_out": 183.79,
+   "t_in": 168.66,
+   "t_out": 173.66,
    "date": "1888",
    "title": "The Rookery",
    "lines": [
@@ -290,8 +280,8 @@
    "sober": false
   },
   {
-   "t_in": 185.22,
-   "t_out": 190.22,
+   "t_in": 174.9,
+   "t_out": 179.9,
    "date": "1890",
    "title": "A Million People",
    "lines": [
@@ -300,8 +290,8 @@
    "sober": false
   },
   {
-   "t_in": 192.59,
-   "t_out": 197.59,
+   "t_in": 181.96,
+   "t_out": 186.96,
    "date": "1893",
    "title": "The World Comes to Chicago",
    "lines": [
@@ -310,8 +300,8 @@
    "sober": false
   },
   {
-   "t_in": 197.73,
-   "t_out": 202.73,
+   "t_in": 187.08,
+   "t_out": 192.08,
    "date": "1893",
    "title": "Snack of the Fair",
    "lines": [
@@ -321,8 +311,8 @@
    "sober": false
   },
   {
-   "t_in": 202.87,
-   "t_out": 207.87,
+   "t_in": 192.21,
+   "t_out": 197.21,
    "date": "1893",
    "title": "The Chicago Dog",
    "lines": [
@@ -331,19 +321,8 @@
    "sober": false
   },
   {
-   "t_in": 210.24,
-   "t_out": 215.24,
-   "date": "1897",
-   "title": "The Loop",
-   "lines": [
-    "An elevated railway rings downtown.",
-    "It gives the district its name: the Loop."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 228.37,
-   "t_out": 233.37,
+   "t_in": 212.12,
+   "t_out": 217.12,
    "date": "1900",
    "title": "The River Runs Backward",
    "lines": [
@@ -353,8 +332,8 @@
    "sober": false
   },
   {
-   "t_in": 233.44,
-   "t_out": 238.44,
+   "t_in": 217.18,
+   "t_out": 222.18,
    "date": "1900",
    "title": "A Dawn Raid",
    "lines": [
@@ -364,8 +343,8 @@
    "sober": false
   },
   {
-   "t_in": 239.09,
-   "t_out": 244.09,
+   "t_in": 222.74,
+   "t_out": 227.74,
    "date": "1901",
    "title": "A Park Gets a Name",
    "lines": [
@@ -374,18 +353,8 @@
    "sober": false
   },
   {
-   "t_in": 246.95,
-   "t_out": 251.95,
-   "date": "1905",
-   "title": "1 North Dearborn",
-   "lines": [
-    "Steel frames push the Loop toward 100 meters."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 256.97,
-   "t_out": 261.97,
+   "t_in": 234.6,
+   "t_out": 239.6,
    "date": "1912",
    "title": "Michigan Avenue Wall",
    "lines": [
@@ -394,8 +363,8 @@
    "sober": false
   },
   {
-   "t_in": 264.83,
-   "t_out": 269.83,
+   "t_in": 242.09,
+   "t_out": 247.09,
    "date": "1916",
    "title": "The Great Migration",
    "lines": [
@@ -405,8 +374,8 @@
    "sober": false
   },
   {
-   "t_in": 272.37,
-   "t_out": 277.37,
+   "t_in": 249.3,
+   "t_out": 254.3,
    "date": "1919",
    "title": "Red Summer",
    "lines": [
@@ -416,28 +385,8 @@
    "sober": false
   },
   {
-   "t_in": 279.13,
-   "t_out": 284.13,
-   "date": "1922",
-   "title": "The Wrigley Building",
-   "lines": [
-    "A white clock tower rises by the river, built by a chewing gum fortune."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 297.26,
-   "t_out": 302.26,
-   "date": "1925",
-   "title": "Tribune Tower",
-   "lines": [
-    "A newspaper builds itself a Gothic skyscraper."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 303.7,
-   "t_out": 308.7,
+   "t_in": 269.93,
+   "t_out": 274.93,
    "date": "1927",
    "title": "Capone's City",
    "lines": [
@@ -446,18 +395,8 @@
    "sober": false
   },
   {
-   "t_in": 310.13,
-   "t_out": 315.13,
-   "date": "1929",
-   "title": "Palmolive Building",
-   "lines": [
-    "A stepped Art Deco tower crowns the north lakefront."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 315.85,
-   "t_out": 320.85,
+   "t_in": 276.8,
+   "t_out": 281.8,
    "date": "1930",
    "title": "Three Million and Rising",
    "lines": [
@@ -466,38 +405,8 @@
    "sober": false
   },
   {
-   "t_in": 332.19,
-   "t_out": 337.19,
-   "date": "1930",
-   "title": "Board of Trade",
-   "lines": [
-    "At 184 meters, it anchors the end of LaSalle Street."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 339.7,
-   "t_out": 344.7,
-   "date": "1934",
-   "title": "135 South LaSalle",
-   "lines": [
-    "A last big tower rises as the Depression bites."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 347.56,
-   "t_out": 352.56,
-   "date": "1938",
-   "title": "Bronzeville",
-   "lines": [
-    "The South Side district is the heart of Black Chicago."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 356.14,
-   "t_out": 361.14,
+   "t_in": 300.88,
+   "t_out": 305.88,
    "date": "1943",
    "title": "Deep Dish",
    "lines": [
@@ -506,8 +415,8 @@
    "sober": false
   },
   {
-   "t_in": 362.58,
-   "t_out": 367.58,
+   "t_in": 307.13,
+   "t_out": 312.13,
    "date": "1945",
    "title": "The Curse of the Goat",
    "lines": [
@@ -517,8 +426,8 @@
    "sober": false
   },
   {
-   "t_in": 371.16,
-   "t_out": 376.16,
+   "t_in": 315.24,
+   "t_out": 320.24,
    "date": "1950",
    "title": "The Peak",
    "lines": [
@@ -527,18 +436,8 @@
    "sober": false
   },
   {
-   "t_in": 379.74,
-   "t_out": 384.74,
-   "date": "1955",
-   "title": "Prudential Building",
-   "lines": [
-    "Building downtown starts again with a 183 meter tower."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 399.31,
-   "t_out": 404.31,
+   "t_in": 337.46,
+   "t_out": 342.46,
    "date": "1960",
    "title": "Roads Through the City",
    "lines": [
@@ -547,8 +446,8 @@
    "sober": false
   },
   {
-   "t_in": 405.67,
-   "t_out": 410.67,
+   "t_in": 343.64,
+   "t_out": 348.64,
    "date": "1961",
    "title": "Neighborhoods Split",
    "lines": [
@@ -557,8 +456,8 @@
    "sober": false
   },
   {
-   "t_in": 410.88,
-   "t_out": 415.88,
+   "t_in": 348.83,
+   "t_out": 353.83,
    "date": "1962",
    "title": "A Green River",
    "lines": [
@@ -568,58 +467,8 @@
    "sober": false
   },
   {
-   "t_in": 417.17,
-   "t_out": 422.17,
-   "date": "1964",
-   "title": "Marina City",
-   "lines": [
-    "Two round towers put homes, cars and boats in one place."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 433.87,
-   "t_out": 438.87,
-   "date": "1965",
-   "title": "Daley Center",
-   "lines": [
-    "A dark steel tower and a public plaza."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 441.02,
-   "t_out": 446.02,
-   "date": "1968",
-   "title": "Lake Point Tower",
-   "lines": [
-    "A curving glass tower stands alone by the lake."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 446.74,
-   "t_out": 451.74,
-   "date": "1969",
-   "title": "875 North Michigan",
-   "lines": [
-    "The tapered, cross-braced Hancock tower opens."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 465.59,
-   "t_out": 470.59,
-   "date": "1973",
-   "title": "Aon Center",
-   "lines": [
-    "A white tower of 346 meters joins the lakefront skyline."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 471.31,
-   "t_out": 476.31,
+   "t_in": 383.16,
+   "t_out": 388.16,
    "date": "1974",
    "title": "The Tallest in the World",
    "lines": [
@@ -628,8 +477,8 @@
    "sober": false
   },
   {
-   "t_in": 491.59,
-   "t_out": 496.59,
+   "t_in": 402.88,
+   "t_out": 407.88,
    "date": "1980",
    "title": "A Fighter Pilot's Airport",
    "lines": [
@@ -638,38 +487,8 @@
    "sober": false
   },
   {
-   "t_in": 498.74,
-   "t_out": 503.74,
-   "date": "1983",
-   "title": "One Magnificent Mile",
-   "lines": [
-    "New towers stretch up North Michigan Avenue."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 508.04,
-   "t_out": 513.04,
-   "date": "1989",
-   "title": "The Franklin",
-   "lines": [
-    "A 307 meter tower joins the west side of the Loop."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 513.75,
-   "t_out": 518.75,
-   "date": "1990",
-   "title": "Glass Along Wacker",
-   "lines": [
-    "311 South Wacker and Two Prudential Plaza reshape downtown."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 534.75,
-   "t_out": 539.75,
+   "t_in": 429.46,
+   "t_out": 434.46,
    "date": "1997",
    "title": "Mrs. O'Leary, Cleared",
    "lines": [
@@ -678,92 +497,12 @@
    "sober": false
   },
   {
-   "t_in": 541.9,
-   "t_out": 546.9,
-   "date": "2000",
-   "title": "Park Tower",
-   "lines": [
-    "Homes now reach 257 meters."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 550.49,
-   "t_out": 555.49,
-   "date": "2005",
-   "title": "Wacker Drive Twins",
-   "lines": [
-    "111 and 71 South Wacker rise by the river."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 558.35,
-   "t_out": 563.35,
-   "date": "2009",
-   "title": "Trump Tower and Aqua",
-   "lines": [
-    "Two new towers change the river and lakefront view."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 577.92,
-   "t_out": 582.92,
-   "date": "2014",
-   "title": "OneEleven",
-   "lines": [
-    "A 187 meter tower rises by the river."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 585.78,
-   "t_out": 590.78,
-   "date": "2018",
-   "title": "NEMA and One Bennett Park",
-   "lines": [
-    "Slim residential towers pass 250 meters."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 592.22,
-   "t_out": 597.22,
-   "date": "2020",
-   "title": "St. Regis",
-   "lines": [
-    "A 363-meter tower of blue glass rises by the river."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 609.63,
-   "t_out": 614.63,
-   "date": "2022",
-   "title": "One Chicago",
-   "lines": [
-    "A new pair of towers, the taller at 296 meters."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 615.35,
-   "t_out": 620.35,
+   "t_in": 472.63,
+   "t_out": 477.63,
    "date": "2023",
    "title": "Still Building",
    "lines": [
     "Salesforce Tower completes the meeting point of the river."
-   ],
-   "sober": false
-  },
-  {
-   "t_in": 621.07,
-   "t_out": 626.07,
-   "date": "2024",
-   "title": "1000M",
-   "lines": [
-    "The South Loop gets a 240 meter neighbor on the park."
    ],
    "sober": false
   }
@@ -776,61 +515,55 @@
    "title": "Mud and Prairie"
   },
   {
-   "t_in": 64.71,
-   "t_out": 66.86,
+   "t_in": 62.85,
+   "t_out": 64.72,
    "num": "II",
    "title": "Raising the City"
   },
   {
-   "t_in": 101.34,
-   "t_out": 104.14,
+   "t_in": 92.72,
+   "t_out": 95.52,
    "num": "III",
    "title": "The City Burns"
   },
   {
-   "t_in": 137.58,
-   "t_out": 138.78,
+   "t_in": 128.62,
+   "t_out": 129.82,
    "num": "IV",
    "title": "Rising Again"
   },
   {
-   "t_in": 190.22,
-   "t_out": 192.59,
+   "t_in": 179.9,
+   "t_out": 181.96,
    "num": "V",
    "title": "The White City"
   },
   {
-   "t_in": 269.83,
-   "t_out": 272.37,
+   "t_in": 247.09,
+   "t_out": 249.3,
    "num": "VI",
    "title": "Jazz Age, Hard Age"
   },
   {
-   "t_in": 368.36,
-   "t_out": 371.16,
+   "t_in": 312.44,
+   "t_out": 315.24,
    "num": "VII",
    "title": "Steel and Glass"
-  },
-  {
-   "t_in": 512.55,
-   "t_out": 513.75,
-   "num": "VIII",
-   "title": "The New Skyline"
   }
  ],
  "recap": {
-  "t_in": 627.5,
-  "t_out": 647.5,
+  "t_in": 479.5,
+  "t_out": 499.5,
   "text": "193 years from one spot"
  },
  "cta": {
-  "t_in": 647.5,
-  "t_out": 652.0,
+  "t_in": 499.5,
+  "t_out": 504.0,
   "text": "Which city should grow next? Tell me in the comments"
  },
  "sources_card": {
-  "t_in": 652.0,
-  "t_out": 660.0,
+  "t_in": 504.0,
+  "t_out": 512.0,
   "items": [
    "Buildings: City of Chicago footprints, Cook County Assessor years built",
    "Towers: CTBUH Skyscraper Center; outlines OpenStreetMap",

@@ -69,8 +69,13 @@ def hazeify(m):
     else: L(cd.outputs['View Distance'], e1.inputs[0])
     ex = N.new('ShaderNodeMath'); ex.operation = 'EXPONENT'; L(e1.outputs[0], ex.inputs[0])
     f = N.new('ShaderNodeMath'); f.operation = 'SUBTRACT'; f.inputs[0].default_value = 1.0; L(ex.outputs[0], f.inputs[1])
+    fs_ = f.outputs[0]
+    if CITY.get('haze_far'):   # opt-in (Firenze) [d0, d1]: fra d0 e d1 metri il suolo lontanissimo sfuma del tutto nel cielo (niente fascia tipo mare)
+        d0_, d1_ = CITY['haze_far']
+        mr_ = N.new('ShaderNodeMapRange'); mr_.interpolation_type = 'SMOOTHSTEP'; L(cd.outputs['View Distance'], mr_.inputs['Value']); mr_.inputs['From Min'].default_value = d0_; mr_.inputs['From Max'].default_value = d1_
+        mf_ = N.new('ShaderNodeMath'); mf_.operation = 'MAXIMUM'; L(f.outputs[0], mf_.inputs[0]); L(mr_.outputs[0], mf_.inputs[1]); fs_ = mf_.outputs[0]
     em = N.new('ShaderNodeEmission'); em.inputs['Color'].default_value = (*(srgb(ST.get('night_haze', '#0d1626')) if NIGHT else HAZE), 1); em.inputs['Strength'].default_value = 1.0
-    mx = N.new('ShaderNodeMixShader'); L(f.outputs[0], mx.inputs[0]); L(sh, mx.inputs[1]); L(em.outputs[0], mx.inputs[2]); L(mx.outputs[0], outn.inputs['Surface'])
+    mx = N.new('ShaderNodeMixShader'); L(fs_, mx.inputs[0]); L(sh, mx.inputs[1]); L(em.outputs[0], mx.inputs[2]); L(mx.outputs[0], outn.inputs['Surface'])
     return m
 def city_mat():
     m = bpy.data.materials.new('city'); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new; b = N['Principled BSDF']
@@ -270,6 +275,28 @@ def marsh_mat():
     L(r_.outputs[0], b.inputs['Base Color'])
     return hazeify(m)
 
+WOODS_F = f'{DATA}/woods.npz'; _WOOD_IMG = []
+def woods_tint(N, L, tc, col_):
+    """Opt-in DATA/woods.npz (Firenze): suolo verde scuro puntinato di chiome dove c'e' copertura arborea vera; pendii piu' scuri."""
+    import numpy as _wn
+    if not _WOOD_IMG:
+        z_ = _wn.load(WOODS_F); m_ = z_['mask'].astype(_wn.float32) / 255.0; bx_ = z_['box']
+        im_ = bpy.data.images.new('woodmask', m_.shape[1], m_.shape[0], float_buffer=True); im_.colorspace_settings.name = 'Non-Color'
+        px_ = _wn.ones((m_.shape[0], m_.shape[1], 4), _wn.float32); px_[..., 0] = m_; px_[..., 1] = m_; px_[..., 2] = m_
+        im_.pixels.foreach_set(px_.ravel()); im_.pack(); _WOOD_IMG.append((im_, [float(v_) for v_ in bx_]))
+    im_, (x0_, y0_, x1_, y1_) = _WOOD_IMG[0]
+    mp_ = N.new('ShaderNodeVectorMath'); mp_.operation = 'SUBTRACT'; L(tc.outputs['Object'], mp_.inputs[0]); mp_.inputs[1].default_value = (x0_, y0_, 0)
+    dv_ = N.new('ShaderNodeVectorMath'); dv_.operation = 'DIVIDE'; L(mp_.outputs[0], dv_.inputs[0]); dv_.inputs[1].default_value = (x1_ - x0_, y1_ - y0_, 1)
+    tx_ = N.new('ShaderNodeTexImage'); tx_.image = im_; tx_.extension = 'CLIP'; L(dv_.outputs[0], tx_.inputs['Vector'])
+    vo_ = N.new('ShaderNodeTexVoronoi'); vo_.inputs['Scale'].default_value = 0.07; L(tc.outputs['Object'], vo_.inputs['Vector'])
+    dt_ = N.new('ShaderNodeMix'); dt_.data_type = 'RGBA'; L(vo_.outputs['Distance'], dt_.inputs['Factor'])
+    dt_.inputs[6].default_value = (*srgb(ST.get('wood_dark', '#42523a')), 1); dt_.inputs[7].default_value = (*srgb(ST.get('wood_light', '#6d7a4e')), 1)
+    mx_ = N.new('ShaderNodeMix'); mx_.data_type = 'RGBA'; L(tx_.outputs['Color'], mx_.inputs['Factor']); L(col_, mx_.inputs[6]); L(dt_.outputs[2], mx_.inputs[7])
+    ge_ = N.new('ShaderNodeNewGeometry'); sz_ = N.new('ShaderNodeSeparateXYZ'); L(ge_.outputs['True Normal'], sz_.inputs[0])
+    sr_ = N.new('ShaderNodeMapRange'); L(sz_.outputs['Z'], sr_.inputs['Value'])
+    sr_.inputs['From Min'].default_value = 0.88; sr_.inputs['From Max'].default_value = 1.0; sr_.inputs['To Min'].default_value = float(ST.get('slope_dark', 0.6)); sr_.inputs['To Max'].default_value = 1.0
+    ml_ = N.new('ShaderNodeMix'); ml_.data_type = 'RGBA'; ml_.blend_type = 'MULTIPLY'; ml_.inputs['Factor'].default_value = 1.0; L(mx_.outputs[2], ml_.inputs[6]); L(sr_.outputs[0], ml_.inputs[7])
+    return ml_.outputs[2]
 def land_mat(mode='fields'):
     m = bpy.data.materials.new('land_' + mode); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new; b = N['Principled BSDF']
     b.inputs['Roughness'].default_value = 0.95
@@ -364,6 +391,7 @@ def land_mat(mode='fields'):
         fout_ = _gx.outputs[2]
     # sfondo vero DOPO far_flat: far_flat appiattiva verso un tono medio proprio i colori lontani (boschi, banlieue) che servono
     if mode == 'fields' and FAR_IMG is not None: fout_ = far_land(N, L, tc, fout_, um.outputs[2], yv, b)
+    if mode == 'fields' and os.path.exists(WOODS_F): fout_ = woods_tint(N, L, tc, fout_)   # Firenze: boschi/oliveti e pendii
     if mode == 'fields' and ST.get('hill'):   # opt-in (Palermo): macchia sui versanti, roccia calcarea dove e' ripido o in alto (dal DEM)
         _H = ST['hill']
         _gp = N.new('ShaderNodeNewGeometry'); _sz = N.new('ShaderNodeSeparateXYZ'); L(_gp.outputs['Position'], _sz.inputs[0])
@@ -415,15 +443,41 @@ LM = json.load(open(f'{DATA}/landmarks.json')) if os.path.exists(f'{DATA}/landma
 if LM:   # monumenti modellati: gli edifici (veri e storici) dentro le loro impronte spariscono
     from shapely.prepared import prep as _prep
     _clr = _prep(unary_union([Polygon(r_).buffer(0) for r_ in LM['clear'] if not isinstance(r_, dict)]))
+    # opt-in (Firenze, 29/12): voci di clear con 'hr' = impronte del render gia' fatto. La sequenza casuale dei colori resta quella
+    # di allora (un montaggio a pezzi non sfarfalla): gli edifici '_ghost' consumano solo i colori; quelli gia' tolti allora restano tolti.
+    _ref = None
+    if any(isinstance(c_, dict) and 'hr' in c_ for c_ in LM['clear']):
+        _ctr = [Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r'])) for b_ in blds]
+        _od = [b_.get('d', 99999) for b_ in blds]; _ok = [not _clr.contains(q_) for q_ in _ctr]
+        for c_ in [c_ for c_ in LM['clear'] if isinstance(c_, dict)]:
+            for _r in c_.get('hr', [c_['r']]):
+                _cp = _prep(Polygon(_r).buffer(0))
+                for i_, q_ in enumerate(_ctr):
+                    if _ok[i_] and _cp.contains(q_): _od[i_] = min(_od[i_], c_['y'])
+            _ok = [k_ and _od[i_] > blds[i_]['y'] for i_, k_ in enumerate(_ok)]
+        _ref = [(b_, _ok[i_], _od[i_]) for i_, b_ in enumerate(blds)]
     _n0 = len(blds)
     blds = [b_ for b_ in blds if not _clr.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r'])))]
     # clear a tempo {"r", "y"} (kit, 12 nov): gli edifici dentro restano fino all'anno del monumento (d = min(d, y)), poi via
     for c_ in [c_ for c_ in LM['clear'] if isinstance(c_, dict)]:
         _cp = _prep(Polygon(c_['r']).buffer(0))
         for b_ in blds:
-            if _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))): b_['d'] = min(b_.get('d', 99999), c_['y'])
+            if b_['y'] < c_.get('until', 99999) and _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))):
+                if 'until' in c_ and c_['y'] < b_.get('d', 99999): b_['_fine'] = True   # demolito proprio a y, non col blocco di dbin anni (vuoto prima del monumento)
+                b_['d'] = min(b_.get('d', 99999), c_['y'])
+        if 'until' in c_:
+            for b_ in blds:
+                if b_.get('kit') == 'clear' and c_['y'] - 1.0 <= b_.get('d', 99999) <= c_['y']: b_['_fine'] = True
         blds = [b_ for b_ in blds if b_.get('d', 99999) > b_['y']]
     log('monumenti:', len(LM['parts']), 'parti; tolti', _n0 - len(blds), 'edifici nelle impronte')
+    if _ref:
+        _kept = {id(b_) for b_ in blds}; blds = []; _ng = 0
+        for b_, ok_, od_ in _ref:
+            if not ok_: continue   # gia' tolto nel render di riferimento: resta tolto, non consuma colori
+            b_['_od'] = od_
+            if id(b_) not in _kept: b_['_ghost'] = True; _ng += 1
+            blds.append(b_)
+        log('colori di riferimento: fantasmi', _ng)
 if '--crop' in a:   # prove locali con poca memoria: solo gli edifici dentro un rettangolo (metri)
     cx0, cy0, cx1, cy1 = map(float, opt('--crop', 4)); blds = [b_ for b_ in blds if cx0 < b_['r'][0][0] < cx1 and cy0 < b_['r'][0][1] < cy1]
     hist = [h_ for h_ in hist if cx0 < h_['r'][0][0] < cx1 and cy0 < h_['r'][0][1] < cy1]; log('ritaglio', len(blds))
@@ -554,10 +608,11 @@ def ckey(b_, orig=False):
     # 'y1': cantiere lungo (es. Plaza de Espana 1914-1929): blocco a parte, cresce da y a y1 invece che nella durata standard
     # orig=True: chiave dell'edificio PRIMA di water_fix (NYC): serve solo a tenere l'ordine di costruzione (e quindi la sequenza di rnd) identico
     dd_ = b_.get('d', 99999); y1_ = b_.get('y1', 0); y_ = b_['y']
+    if orig and '_od' in b_: dd_ = b_['_od']
     if orig and b_.get('yb_water'):
         y_ = b_['y_orig']
         if 'd_orig' in b_: dd_ = b_['d_orig'] if b_['d_orig'] is not None else 99999
-    w_ = FINE_D if b_.get('dfine') else DBIN   # dfine (kit, fuochi 'destroy'): demolizione in blocchi stretti, il blocco scala da d0 (con dbin 50 spariva dal 1900)
+    w_ = FINE_D if b_.get('dfine') or (b_.get('_fine') and not orig) else DBIN   # dfine (kit, fuochi 'destroy'): demolizione in blocchi stretti, il blocco scala da d0 (con dbin 50 spariva dal 1900)
     return (int(y_) if y1_ else int(y_ // BIN), (dd_ // w_) * w_ if dd_ < 9000 else 99999, int(round(b_.get('_band', 0.0))), int(y1_), w_)
 blds.sort(key=lambda b_: ckey(b_, True))
 cur = None; nv = 0; MODC = {}   # MODC: edifici spostati da water_fix, in blocchi propri col loro anno vero; gli altri blocchi restano come prima
@@ -569,9 +624,12 @@ def flush(cur):
     m_.attributes.new('yb', 'FLOAT', 'POINT').data.foreach_set('value', vy_); m_.attributes.new('yd', 'FLOAT', 'POINT').data.foreach_set('value', vd_)
     CHUNKS.append({'obj': o_, 'b0': k_[0] if k_[3] else k_[0] * BIN, 'b1': (k_[0] + 1) * BIN, 'span': (k_[3] - k_[0]) if k_[3] else None, 'd0': (k_[1] if k_[1] != 99999 else None), 'd1': ((k_[1] + k_[4]) if k_[1] != 99999 else None)})
     return len(m_.vertices)
+_trash = bmesh.new(); _tcol = _trash.loops.layers.color.new('col')
 for b in blds:
+    if b.get('_ghost'):   # tolto oggi, c'era nel render di riferimento: consuma i colori e basta
+        _np0 = len(polys); add_bld(_trash, _tcol, [], [], b); del polys[_np0:]; del polys_y[_np0:]; continue
     k_ = ckey(b)
-    if b.get('yb_water'):
+    if b.get('yb_water') or b.get('_fine') or ('_od' in b and b['_od'] != b.get('d', 99999)):
         if k_ not in MODC: _bm = bmesh.new(); MODC[k_] = (k_, _bm, _bm.loops.layers.color.new('col'), [], [])
         add_bld(MODC[k_][1], MODC[k_][2], MODC[k_][3], MODC[k_][4], b); continue
     if cur is None or cur[0] != k_:
@@ -580,6 +638,7 @@ for b in blds:
     add_bld(cur[1], cur[2], cur[3], cur[4], b)
 if cur: nv += flush(cur)
 for _c in MODC.values(): nv += flush(_c)
+_trash.free(); blds = [b_ for b_ in blds if not b_.get('_ghost')]
 log('città in', len(CHUNKS), 'blocchi per anno,', nv, 'vertici')
 
 # ---------- crescita: Geometry Nodes ----------
@@ -649,7 +708,7 @@ def chunked(name, items, z, m, kind, binw=3.0):
     objs = []
     # opt-in SCHED['road_jitter'] (Short Valencia, 23 dic): i nastri delle strade si sovrappongono alla stessa quota e Cycles li rende
     # a spicchi neri; una quota leggermente diversa per nastro (max 8 cm, binari sopra, sotto le lastre a 0,19 m) li toglie. Senza il flag nulla cambia.
-    jit_ = bool((SCHED or {}).get('road_jitter')) and name.split('_')[0] in ('streets', 'rails')
+    jit_ = bool((SCHED or {}).get('road_jitter') or CITY.get('road_jitter')) and name.split('_')[0] in ('streets', 'rails')
     n_ = 0
     for k_, rings in sorted(groups.items()):
         bm_ = bmesh.new()
@@ -912,7 +971,9 @@ if os.path.exists(f'{DATA}/roads.json'):
         chunked('streets', [(r_['r'], r_['y']) for r_ in _rd if not r_.get('rail') and r_['y'] >= _ou]
                 + [(r_['r'], _ou + 60 * random.Random(int(r_['r'][0][0] // 400) * 7919 + int(r_['r'][0][1] // 400)).random()) for r_ in _old], 0.12, _sm, 'appear')   # per quartiere di 400 m
     else:
-        chunked('streets', [(r_['r'], r_['y']) for r_ in _rd if not r_.get('rail')], 0.10, _sm, 'appear')
+        chunked('streets', [(r_['r'], r_['y']) for r_ in _rd if not r_.get('rail') and not (r_.get('terr') and ST.get('road_terr'))], 0.10, _sm, 'appear')
+        if ST.get('road_terr') and any(r_.get('terr') for r_ in _rd):   # opt-in: viali aggiunti (parco, rampe) in ghiaia/asfalto scuro
+            chunked('streets_terr', [(r_['r'], r_['y']) for r_ in _rd if r_.get('terr')], 0.11, mat('street_terr', srgb(ST['road_terr']), 0.97), 'appear')
     chunked('rails', [(r_['r'], r_['y']) for r_ in _rd if r_.get('rail')], 0.14 if ST.get('rail_fix') else 0.10, mat('rail', srgb(ST.get('rail', '#8a8378')), 0.9), 'appear')
     log('strade', len(_rd))
 if CITY.get('flat_noshadow'):   # opt-in (Venezia): strati piatti sovrapposti (strade, parchi) senza ombra propria = niente spicchi neri
@@ -1104,7 +1165,7 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                     _m = mat('bz_smoke', srgb(_c), 1.0); _m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = _al; bz_smokes.append(_m)
             soft_ = bool(fi_.get('soft_flames'))   # opt-in (Chicago): lingue basse e irregolari, fumo a velo invece di coni e palloni
             if soft_:
-                bz_ember = emat('bz_ember_s', (0.20, 0.028, 0.008), 0.9); bz_fl = emat('bz_flame_s', (0.40, 0.050, 0.006), 2.2); bz_core = emat('bz_core_s', (0.68, 0.30, 0.09), 4.5)
+                bz_ember = emat('bz_ember_s', (0.20, 0.028, 0.008), 0.9); bz_fl = emat('bz_flame_s', (0.30, 0.060, 0.016), 1.9); bz_core = emat('bz_core_s', (0.55, 0.28, 0.13), 3.6)
                 _nt = bz_fl.node_tree; _mx = _nt.nodes.new('ShaderNodeMixShader'); _mx.inputs[0].default_value = 0.45; _tr = _nt.nodes.new('ShaderNodeBsdfTransparent'); _out = _nt.nodes['Material Output']; _em = _out.inputs['Surface'].links[0].from_socket; _nt.links.new(_tr.outputs[0], _mx.inputs[1]); _nt.links.new(_em, _mx.inputs[2]); _nt.links.new(_mx.outputs[0], _out.inputs['Surface'])   # involucro trasparente: si vede il nucleo
                 bz_smokes = []
                 for _c, _al in (('#57514b', 0.30), ('#77716a', 0.21), ('#9c978f', 0.13)):
@@ -1381,6 +1442,46 @@ if parks:
     for o_ in PO: o_.modifiers.new('trees', 'NODES').node_group = tg_
     log('parchi', len(parks))
 TREES = tg_ if parks else None
+# opt-in (Firenze): DATA/green.json [{"r", "y"}] parchi storici con anno (Cascine) e DATA/woods.npz alberi veri (x, y, s, yr)
+if os.path.exists(f'{DATA}/green.json'):
+    _gj = json.load(open(f'{DATA}/green.json'))
+    for k_, col_ in (('lawn', ST.get('park_lawn', '#6f8a45')), ('wood', ST.get('park_wood', '#33492a'))):
+        _it = [([tuple(v_) for v_ in g_['r']], g_['y']) for g_ in _gj if g_.get('k', 'lawn') == k_]
+        if _it: chunked('green_' + k_, _it, 0.07, mat(k_ + '_park', srgb(col_), 1.0), 'appear', binw=10.0)
+if os.path.exists(f'{DATA}/woods.npz'):
+    import numpy as _wt
+    _z = _wt.load(f'{DATA}/woods.npz'); _tm = bpy.data.meshes.new('wtree')
+    _tm.from_pydata([(1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1.3), (0, 0, -1)], [], [(0, 2, 4), (2, 1, 4), (1, 3, 4), (3, 0, 4), (2, 0, 5), (1, 2, 5), (3, 1, 5), (0, 3, 5)])
+    _wm = [mat('wtree%d' % i_, srgb(c_), 0.95) for i_, c_ in enumerate(ST.get('wood_tones', ['#3d5232', '#4b5e38', '#66744c']))]
+    _protos = []
+    for i_, m_ in enumerate(_wm):
+        me_ = _tm.copy(); me_.materials.append(m_); o_ = bpy.data.objects.new('wtree_proto%d' % i_, me_); sc.collection.objects.link(o_); o_.hide_render = True; o_.hide_viewport = True; _protos.append(o_)
+    def _wgroup(proto):
+        g_ = bpy.data.node_groups.new('wtrees', 'GeometryNodeTree')
+        g_.interface.new_socket('Geometry', in_out='INPUT', socket_type='NodeSocketGeometry'); g_.interface.new_socket('Geometry', in_out='OUTPUT', socket_type='NodeSocketGeometry')
+        N_ = g_.nodes; i__ = N_.new('NodeGroupInput'); o__ = N_.new('NodeGroupOutput')
+        at_ = N_.new('GeometryNodeInputNamedAttribute'); at_.data_type = 'FLOAT'; at_.inputs['Name'].default_value = 'ts'
+        oi_ = N_.new('GeometryNodeObjectInfo'); oi_.inputs['Object'].default_value = proto
+        ip_ = N_.new('GeometryNodeInstanceOnPoints'); g_.links.new(i__.outputs[0], ip_.inputs['Points']); g_.links.new(oi_.outputs['Geometry'], ip_.inputs['Instance'])
+        g_.links.new(at_.outputs['Attribute'], ip_.inputs['Scale']); g_.links.new(ip_.outputs[0], o__.inputs[0]); return g_
+    _grp = [_wgroup(p_) for p_ in _protos]
+    _x, _y, _s, _yr = _z['x'].astype(float), _z['y'].astype(float), _z['s'].astype(float), _z['yr'].astype(float)
+    _tone = _wt.random.default_rng(5).choice(3, len(_x), p=[0.45, 0.35, 0.2])
+    _zz = _s * 0.8 + (dem_at(_x, _y) if dem_at else 0.0)
+    if ST.get('casc_tones'):   # parco storico (yr > 0): chiome piu' scure dei boschi di collina
+        for i_, c_ in enumerate(ST['casc_tones']):
+            m_ = mat('ctree%d' % i_, srgb(c_), 0.95); me_ = _tm.copy(); me_.materials.clear(); me_.materials.append(m_)
+            o_ = bpy.data.objects.new('wtree_cproto%d' % i_, me_); sc.collection.objects.link(o_); o_.hide_render = True; o_.hide_viewport = True; _grp.append(_wgroup(o_))
+    for yr_ in _wt.unique(_yr):
+        for t_ in range(3):
+            k_ = (_yr == yr_) & (_tone == t_)
+            if not k_.any(): continue
+            me_ = bpy.data.meshes.new('water_free_woods_%d_%d' % (int(yr_), t_)); me_.from_pydata(_wt.c_[_x[k_], _y[k_], _zz[k_]].tolist(), [], [])
+            at_ = me_.attributes.new('ts', 'FLOAT', 'POINT'); at_.data.foreach_set('value', _s[k_].astype(_wt.float32))
+            o_ = bpy.data.objects.new('water_woods_%d_%d' % (int(yr_), t_), me_); sc.collection.objects.link(o_)   # nome 'water*': il blocco rilievo non lo solleva di nuovo
+            o_.modifiers.new('t', 'NODES').node_group = _grp[t_ + (3 if yr_ > 0 and len(_grp) > 3 else 0)]
+            if yr_ > 0: VIS.append((o_, 'appear', float(yr_)))
+    log('alberi veri (boschi, Cascine):', len(_x))
 if TREES and FOREST:
     t3 = TREES.copy(); d3 = [n for n in t3.nodes if n.bl_idname == 'GeometryNodeDistributePointsOnFaces'][0]; d3.inputs['Density'].default_value = float(opt('--forest', 1, '0.0015'))
     # radure e campi: selezione con rumore (circa meta' boschi, meta' campi)
@@ -1510,6 +1611,8 @@ if ST.get('water_glint'):   # city.look.water_glint: rugosita' minima (base e co
     if ST.get('water_coat'): _pb.inputs['Coat Roughness'].default_value = max(float(ST['water_glint']), _pb.inputs['Coat Roughness'].default_value)
 if 'water_spec' in ST:   # city.style.water_spec: riflesso speculare dell'acqua (0.5 = Blender); basso = niente striscia bianca di sole sul fiume; senza chiave nulla cambia
     nt.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = float(ST['water_spec'])
+if 'water_ior' in ST:   # opt-in (Firenze): IOR basso = niente chiazza bianca del cielo sul fiume anche di taglio
+    nt.nodes['Principled BSDF'].inputs['IOR'].default_value = float(ST['water_ior'])
 if ST.get('water2'):   # due toni d'acqua a chiazze grandi (correnti, fondali): l'acqua non e' piu' una tinta piatta
     _wn = nt.nodes.new('ShaderNodeTexNoise'); _wn.inputs['Scale'].default_value = 0.0012; _wn.inputs['Detail'].default_value = 3; nt.links.new(tc.outputs['Object'], _wn.inputs['Vector'])
     _wr = nt.nodes.new('ShaderNodeValToRGB'); nt.links.new(_wn.outputs['Fac'], _wr.inputs[0])
@@ -1587,8 +1690,9 @@ def _lmesh(pt):
             face((a_, b_, nb) if na is nb else (a_, b_, nb, na), cc)
     elif t_ in ('cyl', 'cone'):
         seg = int(pt.get('seg', 12)); r0 = pt.get('rad', pt.get('r0')); r1 = pt.get('rad', pt.get('r1'))
-        ra = [V(pt['cx'] + r0 * math.cos(2 * math.pi * i / seg), pt['cy'] + r0 * math.sin(2 * math.pi * i / seg), pt['z0']) for i in range(seg)]
-        rb = [V(pt['cx'] + r1 * math.cos(2 * math.pi * i / seg), pt['cy'] + r1 * math.sin(2 * math.pi * i / seg), pt['z1']) for i in range(seg)]
+        ph = pt.get('phase', 0.0)   # rotazione del poligono (rad): ottagoni allineati all'edificio (Firenze)
+        ra = [V(pt['cx'] + r0 * math.cos(ph + 2 * math.pi * i / seg), pt['cy'] + r0 * math.sin(ph + 2 * math.pi * i / seg), pt['z0']) for i in range(seg)]
+        rb = [V(pt['cx'] + r1 * math.cos(ph + 2 * math.pi * i / seg), pt['cy'] + r1 * math.sin(ph + 2 * math.pi * i / seg), pt['z1']) for i in range(seg)]
         tube([ra, rb]); face(rb, (*cc[:3], 0.0))
     elif t_ == 'dome':
         seg = 20; rings_ = []
@@ -1737,6 +1841,7 @@ if dem_at:
         if not n_: continue
         co_ = _np.empty(n_ * 3); me_.vertices.foreach_get('co', co_); co_ = co_.reshape(-1, 3)
         co_[:, 2] += dem_at(co_[:, 0] + o_.location.x, co_[:, 1] + o_.location.y)
+        if o_.name.startswith(('streets', 'rails')): co_[:, 2] += float(CITY.get('road_lift', 0.0))   # opt-in (Firenze): sui colli il terreno bucava le strade a chiazze
         me_.vertices.foreach_set('co', co_.ravel()); me_.update(); _nv += n_
     if LM and LM.get('labels'):
         _lb = [dict(l_, z=round(l_['z'] + float(dem_at(l_['x'], l_['y'])), 1)) for l_ in LM['labels']]
@@ -1831,7 +1936,8 @@ def _real_models():
         RM.append({'nm': r_.get('nm') or rep[0]['nm'], 'b0': float(r_['y0']), 'd0': None, 'span': float(r_['span']), 'nb': nb, 'bands': bands, 'show': r_.get('spire', {}).get('show', [[-1e9, 1e9]]), 'zb': zb})
 if LM and (SCHED or {}).get('real_models'): _real_models()
 # mesh leggere precotte per citta' (cities/<nome>/models/real/real_models.json, es. tools/valencia_real_models.py): da 'year'
-# (anno proprio del monumento) sostituiscono le parti parametriche 'replace'; prima restano quelle, con le loro fasi
+# (anno proprio del monumento) sostituiscono le parti parametriche 'replace'; prima restano quelle, con le loro fasi.
+# 'hide': false = la mesh si aggiunge (statua sopra il basamento) e le parti restano
 RMS = []
 def _swap_models():
     import numpy as _n
@@ -1842,7 +1948,10 @@ def _swap_models():
         if not old_: continue
         z_ = _n.load(os.path.join(d_, r_['file'])); v_, f_, c_ = z_['v'].astype(float), z_['f'], z_['c'] / 255.0
         zb_ = min(p_['z0'] for p_ in old_)
-        if os.path.exists(f'{DATA}/dem.npz'): v_[:, 2] += float(dem_at(v_[:, 0].mean(), v_[:, 1].mean()))   # stesso rilievo delle parti
+        if not r_.get('hide', True):   # statua sul basamento: stessa quota di terreno delle parti (gz), oggetto a z = 0
+            gz_ = old_[0].get('gz') or (float(v_[:, 0].mean()), float(v_[:, 1].mean())); zb_ = 0.0
+            if os.path.exists(f'{DATA}/dem.npz'): v_[:, 2] += float(dem_at(*gz_))
+        elif os.path.exists(f'{DATA}/dem.npz'): v_[:, 2] += float(dem_at(v_[:, 0].mean(), v_[:, 1].mean()))   # stesso rilievo delle parti
         bm_ = bmesh.new(); col_ = bm_.loops.layers.color.new('col')
         vs_ = [bm_.verts.new(p_) for p_ in v_.tolist()]
         lin_ = _n.where(c_ > 0.04045, ((c_ + 0.055) / 1.055) ** 2.4, c_ / 12.92).tolist()
@@ -1853,9 +1962,108 @@ def _swap_models():
         bm_.normal_update()
         o_ = obj('rm_' + r_['file'].split('.')[0], bm_, CM); o_.data.color_attributes.active_color_name = 'col'
         o_.location.z = -5000.0; ZBASE[o_.name] = zb_
-        RMS.append({'obj': o_, 'nm': r_['replace'], 'year': float(r_['year'])})
+        RMS.append({'obj': o_, 'nm': r_['replace'], 'year': float(r_['year']), 'hide': r_.get('hide', True)})
         log('modello vero', o_.name, len(f_), 'facce dal', r_['year'])
 if LM: _swap_models()
+# pavimentazioni delle piazze (opt-in: CITY['pavings'] = [{ring, col, y:[da, a], lift}]): griglia di 4 m che segue il rilievo
+for i_, pv_ in enumerate(CITY.get('pavings') or []):
+    ring_ = pv_['ring']; xs_ = [p_[0] for p_ in ring_]; ys_ = [p_[1] for p_ in ring_]
+    def _in(x_, y_):
+        c_ = False
+        for (ax_, ay_), (bx_, by_) in zip(ring_, ring_[1:] + ring_[:1]):
+            if (ay_ > y_) != (by_ > y_) and x_ < (bx_ - ax_) * (y_ - ay_) / (by_ - ay_) + ax_: c_ = not c_
+        return c_
+    bm_ = bmesh.new(); st_ = 4.0; vs_ = {}
+    lift_ = float(CITY.get('road_lift', 0.0)) + 0.5 + float(pv_.get('lift', 0.0)) + 0.01 * (i_ % 7)
+    def _v(ix_, iy_):
+        if (ix_, iy_) not in vs_:
+            x_, y_ = min(xs_) + ix_ * st_, min(ys_) + iy_ * st_
+            vs_[ix_, iy_] = bm_.verts.new((x_, y_, (float(dem_at(x_, y_)) if dem_at is not None else 0.0) + lift_))
+        return vs_[ix_, iy_]
+    for ix_ in range(int((max(xs_) - min(xs_)) / st_) + 1):
+        for iy_ in range(int((max(ys_) - min(ys_)) / st_) + 1):
+            if _in(min(xs_) + (ix_ + 0.5) * st_, min(ys_) + (iy_ + 0.5) * st_):
+                bm_.faces.new([_v(ix_, iy_), _v(ix_ + 1, iy_), _v(ix_ + 1, iy_ + 1), _v(ix_, iy_ + 1)])
+    o_ = obj(f'paving_{i_}', bm_, mat(f'paving_{i_}', srgb(pv_['col']), 0.95)); ZBASE[o_.name] = 0.0
+    VIS.append((o_, 'window', tuple(pv_['y'])))
+# opt-in (Short di Firenze) SCHED['lm_ground']: nei gruppi elencati una parte non nasce prima di cio' che ha sotto (stessa pianta,
+# entro 30 anni): nei dati il tetto di Palazzo Vecchio (1299) precedeva i muri (1308-1314) e restava sospeso.
+for _gr in ((SCHED or {}).get('lm_ground') or []):
+    # quota vera della base: coni, travi e cupole hanno l'origine al suolo (z0) e la quota dentro la geometria
+    _base = lambda p_: p_['z0'] + min(v_.co.z for v_ in p_['obj'].data.vertices)
+    _ps = sorted([p_ for p_ in PARTS if p_['nm'] in _gr and len(p_['obj'].data.vertices)], key=_base)
+    _bb = []; _n = 0
+    for p_ in _ps:
+        _vs = p_['obj'].data.vertices; _xs = [v_.co.x for v_ in _vs]; _ys = [v_.co.y for v_ in _vs]
+        _b = (min(_xs), min(_ys), max(_xs), max(_ys), _base(p_))
+        _y = max([q_[5] for q_ in _bb if q_[4] < _b[4] - 1.0 and q_[0] < _b[2] - 0.3 and q_[2] > _b[0] + 0.3 and q_[1] < _b[3] - 0.3 and q_[3] > _b[1] + 0.3 and p_['b0'] < q_[5] <= p_['b0'] + 30], default=None)
+        if _y is not None: p_['b0'] = p_['b1'] = _y; _n += 1
+        _bb.append(_b + (p_['b0'],))
+    log('lm_ground', _gr[0], _n, 'parti rimandate fino al loro appoggio')
+# opt-in (Short di Firenze) SCHED['scaffold'] = {'groups': [[nome, ...]], 'windows': [[f0, f1, anno_finito]]}: impalcature di legno che
+# seguono la pianta a ogni quota (come tools/monument_short/short.py), solo dove si sta ancora costruendo e solo dentro le finestre.
+# Mai sospese: un palo/assito esiste solo se sotto c'e' il suolo del gruppo o un'altra parte (sul ponte: le pile).
+_SC = (SCHED or {}).get('scaffold'); _SCAF = []
+if _SC:
+    from shapely.geometry import MultiPoint, Point
+    from shapely.ops import unary_union
+    _src = []
+    for p_ in PARTS:
+        vs_ = p_['obj'].data.vertices
+        if len(vs_) and any(p_['nm'] in gr_ for gr_ in _SC['groups']):
+            _src.append({'nm': p_['nm'], 'b0': p_['b0'], 'd0': p_['d0'], 'v': [(v_.co.x, v_.co.y, p_['z0'] + v_.co.z) for v_ in vs_]})
+    for p_ in _src:
+        p_['lo'] = min(v_[2] for v_ in p_['v']); p_['hi'] = max(v_[2] for v_ in p_['v']); p_['all'] = MultiPoint([v_[:2] for v_ in p_['v']]).convex_hull
+    _wm = mat('scaffold', srgb('#a07c4e'), 0.9)
+    def _box(V_, F_, x0, y0, x1, y1, w_, za, zb_):   # trave orizzontale (o palo se i due estremi coincidono)
+        dx, dy = x1 - x0, y1 - y0; ln = math.hypot(dx, dy)
+        ux, uy = (dx / ln, dy / ln) if ln > 1e-6 else (1.0, 0.0)
+        if ln <= 1e-6: x0, y0, x1, y1 = x0 - w_, y0, x1 + w_, y1
+        n_ = len(V_)
+        V_ += [(x0 - uy * s_ * w_, y0 + ux * s_ * w_, z_) for z_ in (za, zb_) for s_ in (-1, 1)]
+        V_ += [(x1 - uy * s_ * w_, y1 + ux * s_ * w_, z_) for z_ in (za, zb_) for s_ in (-1, 1)]
+        F_ += [tuple(n_ + i_ for i_ in q_) for q_ in ((0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3))]
+    for gr_ in _SC['groups']:
+        ps_ = [p_ for p_ in _src if p_['nm'] in gr_]
+        if not ps_: continue
+        g0_ = min(p_['lo'] for p_ in ps_); top_ = max(p_['hi'] for p_ in ps_)
+        step_ = max(4.5, (top_ - g0_) / 14.0); z_ = g0_ + step_; lv_ = 0
+        while z_ < top_ + 0.5:
+            cut_ = []
+            for p_ in ps_:
+                if p_['lo'] <= z_ - 0.5 < p_['hi']:
+                    q_ = [v_[:2] for v_ in p_['v'] if v_[2] >= z_ - step_]
+                    h_ = MultiPoint(q_).convex_hull
+                    if h_.area > 0.5: cut_.append(h_)
+            if cut_:
+                under_ = None
+                if lv_:
+                    u_ = [p_['all'] for p_ in _src if p_['lo'] <= z_ - step_ + 0.5 and p_['hi'] >= z_ - step_ - 0.5]   # l'appoggio deve arrivare al piede del palo
+                    under_ = unary_union(u_).buffer(2.2) if u_ else None
+                un_ = unary_union(cut_).buffer(1.6, join_style=2); cells_ = {}   # un oggetto per quota e riquadro di 24 m
+                for pg_ in getattr(un_, 'geoms', [un_]):
+                    if pg_.geom_type != 'Polygon' or pg_.area < 12: continue
+                    ring_ = list(pg_.exterior.simplify(1.0).coords)
+                    for (x0, y0), (x1, y1) in zip(ring_, ring_[1:]):
+                        n_ = max(1, int(math.hypot(x1 - x0, y1 - y0) / 8.0 + 0.99))
+                        for k_ in range(n_):
+                            a_ = (x0 + (x1 - x0) * k_ / n_, y0 + (y1 - y0) * k_ / n_); b_ = (x0 + (x1 - x0) * (k_ + 1) / n_, y0 + (y1 - y0) * (k_ + 1) / n_)
+                            m_ = Point((a_[0] + b_[0]) / 2, (a_[1] + b_[1]) / 2)
+                            pts_ = [a_, ((a_[0] + b_[0]) / 2, (a_[1] + b_[1]) / 2), b_]
+                            if lv_ and (under_ is None or not all(under_.covers(Point(q_)) for q_ in pts_)): continue
+                            near_ = [p_ for p_ in ps_ if p_['all'].distance(m_) < 4.5]
+                            if not near_: continue
+                            V_, F_, near0_ = cells_.setdefault((int(m_.x // 24), int(m_.y // 24)), ([], [], {}))
+                            near0_.update((id(p_), p_) for p_ in near_)
+                            _box(V_, F_, a_[0], a_[1], b_[0], b_[1], 0.6, z_ - 0.3, z_)                     # assito
+                            _box(V_, F_, a_[0], a_[1], b_[0], b_[1], 0.1, z_ + 1.0, z_ + 1.25)              # corrente
+                            for q_ in pts_[:2]: _box(V_, F_, q_[0], q_[1], q_[0], q_[1], 0.2, z_ - step_, z_ + 1.25)   # pali
+                for V_, F_, near0_ in cells_.values():
+                    me_ = bpy.data.meshes.new('scaf'); me_.from_pydata(V_, [], F_); me_.materials.append(_wm)
+                    o_ = bpy.data.objects.new(f'scaf_{len(_SCAF)}', me_); sc.collection.objects.link(o_); o_.location.z = -5000.0   # poi la muove setvis
+                    _SCAF.append((o_, z_, step_, g0_, list(near0_.values())))
+            z_ += step_; lv_ += 1
+    log('impalcature:', len(_SCAF), 'pezzi')
 if CITY.get('merge_parts') and PARTS:
     from mathutils import Matrix as _Mx
     _grp = {}
@@ -1877,6 +2085,40 @@ if CITY.get('merge_parts') and PARTS:
     log('monumenti: parti staccate dalla scena:', len(_rm_o))
     log('monumenti uniti:', len(PARTS), '->', len(_newp), 'oggetti'); PARTS = _newp
     if os.environ.get('STOP_AFTER_MERGE'): log('STOP_AFTER_MERGE: fine prova'); sys.exit(0)
+# opt-in (Short di Firenze) SCHED['lm_ground'] = [[nome, ...], ...]: le parti dei monumenti di un gruppo crescono dal suolo del
+# gruppo e non dalla propria base (una parte alta, a meta' crescita, resta appoggiata a quella sotto: niente blocchi sospesi).
+# A crescita finita la geometria e' identica; senza la chiave (Long) non cambia nulla.
+for _gr in ((SCHED or {}).get('lm_ground') or []):
+    _ps = [p_ for p_ in PARTS if p_['nm'] in _gr and len(p_['obj'].data.vertices)]
+    if not _ps: continue
+    _g0 = min(p_['z0'] + min(v_.co.z for v_ in p_['obj'].data.vertices) for p_ in _ps)
+    for p_ in _ps:
+        p_['obj'].data.transform(__import__('mathutils').Matrix.Translation((0, 0, p_['z0'] - _g0))); p_['z0'] = _g0; p_['obj'].location.z = _g0
+    log('lm_ground', _gr[0], len(_ps), 'oggetti dal suolo a %.1f m' % _g0)
+# opt-in (Short di Firenze) SCHED['night_glow'] = {'names': [...], 'strength': k, 'exp': e}: nella sola passata notturna i monumenti
+# inquadrati hanno le luci calde (come short.py), col colore della pietra; 'exp' schiarisce la notte. Senza chiave nulla cambia.
+_NG = (SCHED or {}).get('night_glow') if NIGHT else None
+if _NG:
+    _gm = CM.copy(); _gm.name = 'city_glow'; _nt = _gm.node_tree; _N = _nt.nodes; _L = _nt.links.new
+    def _mn(op, a_, b_):
+        n_ = _N.new('ShaderNodeMath'); n_.operation = op
+        for i_, v_ in enumerate((a_, b_)):
+            if isinstance(v_, (int, float)): n_.inputs[i_].default_value = v_
+            else: _L(v_, n_.inputs[i_])
+        return n_.outputs[0]
+    _ca = _N.new('ShaderNodeVertexColor'); _ca.layer_name = 'col'
+    _mul = _N.new('ShaderNodeVectorMath'); _mul.operation = 'MULTIPLY'; _gam = _N.new('ShaderNodeGamma'); _L(_ca.outputs['Color'], _gam.inputs['Color']); _gam.inputs['Gamma'].default_value = 0.55; _L(_gam.outputs[0], _mul.inputs[0]); _mul.inputs[1].default_value = (1.0, 0.68, 0.38)   # gamma: anche la pietra scura si legge
+    _ge = _N.new('ShaderNodeNewGeometry'); _sn = _N.new('ShaderNodeSeparateXYZ'); _L(_ge.outputs['True Normal'], _sn.inputs[0])
+    _face = _mn('ADD', _mn('ADD', _mn('MULTIPLY', _mn('ABSOLUTE', _sn.outputs['X'], 0), 0.45), _mn('MULTIPLY', _mn('ABSOLUTE', _sn.outputs['Y'], 0), 0.2)), 0.45)
+    _k = _mn('MULTIPLY', _mn('MULTIPLY', _face, _mn('SUBTRACT', 1.0, _mn('MULTIPLY', _mn('MAXIMUM', _sn.outputs['Z'], 0.0), 0.55))), float(_NG['strength']))
+    _em = _N.new('ShaderNodeEmission'); _L(_mul.outputs[0], _em.inputs['Color']); _L(_k, _em.inputs['Strength'])
+    _out = _N['Material Output']; _add = _N.new('ShaderNodeAddShader'); _L(_out.inputs['Surface'].links[0].from_socket, _add.inputs[0]); _L(_em.outputs[0], _add.inputs[1]); _L(_add.outputs[0], _out.inputs['Surface'])
+    _n = 0
+    for p_ in PARTS:
+        if p_['nm'] in _NG['names'] and len(p_['obj'].data.materials): p_['obj'].data.materials[0] = _gm; _n += 1
+    for rm_ in RMS:   # modelli veri (David): stesso materiale illuminato, hanno gia' i colori per vertice
+        if any(x_ in _NG['names'] for x_ in rm_['nm']): rm_['obj'].data.materials[0] = _gm; _n += 1
+    log('night_glow: oggetti illuminati', _n)
 # alberi "cotti" in geometria statica (DOPO il rilievo: gli alberi nascono gia' sul suolo spostato, niente 3,5 milioni
 # di vertici da spostare, e nessuna copia del depsgraph raddoppiata dalle modifiche al suolo): spostare un oggetto con istanze generate al volo costringe Cycles a rifare tutto
 _dg = bpy.context.evaluated_depsgraph_get(); nb = 0
@@ -2071,10 +2313,15 @@ sc.view_settings.view_transform = CITY.get('view_transform', 'AgX'); sc.view_set
 sc.view_settings.exposure += float(ST.get('exp_' + LIGHT, 0.0))   # compensazione per passata di luce
 _EXP0 = sc.view_settings.exposure
 # saturazione: si aggiunge al montaggio (ffmpeg eq=saturation), non qui
+if CITY.get('grade'):   # opt-in (Firenze) {"gain":[r,g,b] lineari,"gamma":g}: bilanciamento nella colour management della resa; overlay invariato
+    sc.view_settings.use_curve_mapping = True; _cm = sc.view_settings.curve_mapping
+    _cm.white_level = tuple(1.0 / float(g_) for g_ in CITY['grade']['gain']); _cm.update()
+    sc.view_settings.gamma = float(CITY['grade'].get('gamma', 1.0))
 EXT = opt('--ext', 1, 'jpg')   # jpg 95: ~0,7 MB a 1080p (png ~3-8 MB: 7839 fotogrammi riempiono il disco)
 _is = sc.render.image_settings; _is.file_format = 'JPEG' if EXT == 'jpg' else 'PNG'; _is.color_mode = 'RGB'
 if EXT == 'jpg': _is.quality = 95
 else: _is.compression = 15
+if EXT == 'exr': _is.file_format = 'OPEN_EXR'; _is.color_depth = '16'   # solo prove di colore (lineare, prima della view transform)
 sc.render.filepath = os.path.join(OUT, '')
 sc.render.use_persistent_data = True
 # BVH dinamico: Cycles non 'cuoce' le trasformazioni nelle mesh, quindi spostare/scalare un oggetto grande non ricostruisce la sua geometria
@@ -2161,12 +2408,18 @@ def _prune_dead(frames, rm_veg=False, rm_parks=False, only_ab=False):
     log('PRUNE: oggetti', n0, '->', len(sc.objects), 'vertici tolti', nv0, '| alberi veg vivi', sum(len(o.data.vertices) for o in sc.objects if o.name.startswith('veg_')), '| blocchi citta vivi', len(CHUNKS), 'vertici citta vivi', sum(len(c['obj'].data.vertices) for c in CHUNKS))
 _ABL = {int(k): v for k, v in (x.split('@')[::-1] for x in os.environ.get('ABL', '').split(',') if x)}   # ablazione: ABL=veg@4,dead@6 -> prima del 4o fotogramma tolgo la vegetazione istanziata, ecc.
 if os.environ.get('PRUNE'): _prune_dead(_FRAMES if not os.environ.get('WIN') else list(range(_FRAMES[0], min(F1, _FRAMES[0] + int(os.environ['WIN'])) + 1)))
+_VIEWS = json.load(open(os.environ['VIEWS'])) if os.environ.get('VIEWS') else None   # solo prove: [[nome, anno, px,py,pz, tx,ty,tz, mm], ...] (una sola costruzione scena)
+if _VIEWS:
+    co.animation_data_clear(); tg.animation_data_clear(); _FRAMES = list(range(1, len(_VIEWS) + 1))
 for _fi, f in enumerate(_FRAMES):
     if _fi in _ABL:
         _w = _ABL[_fi]; _prune_dead(list(range(_FRAMES[_fi], min(F1, _FRAMES[_fi] + int(os.environ.get('WIN', '600'))) + 1)), rm_veg=(_w == 'veg'), rm_parks=(_w == 'parks'), only_ab=(_w in ('veg','parks')))
     path = os.path.join(OUT, f'{f:0{NW}d}.{EXT}')
     if any(os.path.exists(q_) and os.path.getsize(q_) > 0 for q_ in (os.path.join(OUT, f'{f:0{NW}d}.jpg'), os.path.join(OUT, f'{f:0{NW}d}.png'))): continue
     t_ = time.time(); sc.frame_set(f); fv = _fv(f); y_ = YF[fv]
+    if CITY.get('exposure_years'):   # opt-in (Firenze) [[anno, esposizione]]: la citta' moderna, piu' fitta, non diventa scura
+        sc.view_settings.exposure = float(_np.interp(y_, *zip(*CITY['exposure_years']))) + float(ST.get('exp_' + LIGHT, 0.0))
+        sc.view_settings.exposure += float(((SCHED or {}).get('light_exp') or {}).get(LIGHT, 0.0))   # opt-in (Short): notte e tramonto piu' leggibili
     if (ST.get('zoom_exposure') or ST.get('zoom_street')) and SCHED:   # opt-in (Venezia): solo nelle soste (zoom_t) esposizione piu' bassa e selciato grigio; la vista larga non cambia
         _ts = (f - 1) / FPS; _zw = max([max(0.0, min(1.0, (_ts - z_[0]) / 3.0, (z_[1] - _ts) / 3.0)) for z_ in SCHED.get('zoom_t', [])] or [0.0])
         sc.view_settings.exposure = _EXP0 + _zw * float(ST.get('zoom_exposure', 0.0))
@@ -2176,6 +2429,8 @@ for _fi, f in enumerate(_FRAMES):
             for _nd in _ms.node_tree.nodes:
                 if _nd.type == 'BSDF_PRINCIPLED': _nd.inputs['Base Color'].default_value = (*[_c0[i] + _zw * (_c1[i] - _c0[i]) for i in range(3)], 1)
     _l = lens_at(f)
+    if _VIEWS:
+        _v = _VIEWS[_fi]; path = os.path.join(OUT, f'{_v[0]}.{EXT}'); y_ = YF[fv] = float(_v[1]); co.location = _v[2:5]; tg.location = _v[5:8]; _l = float(_v[8]); DF[fv] = float(CITY.get('dur_min', 0.4))
     if abs(cam.lens - _l) > 1e-3: cam.lens = _l
     for ch in CHUNKS:
         g_ = growth(ch, fv); setvis(ch['obj'], g_ < 0.002)
@@ -2184,7 +2439,7 @@ for _fi, f in enumerate(_FRAMES):
     for rm_ in RMS:
         on_ = all((_lm_year(n_, fv) if _LMY else YF[fv]) >= rm_['year'] for n_ in rm_['nm'])
         setvis(rm_['obj'], not on_)
-        if on_: sw_.update(rm_['nm'])
+        if on_ and rm_['hide']: sw_.update(rm_['nm'])
     for pt in PARTS:
         g_ = growth(pt, fv); o_ = pt['obj']; hid = g_ < 0.002 or pt['nm'] in sw_
         if VISSET.get(o_.name) != hid: o_.location.z = -5000.0 if hid else pt['z0']; VISSET[o_.name] = hid
@@ -2196,6 +2451,20 @@ for _fi, f in enumerate(_FRAMES):
     for o_, kind, thr in VIS:
         yv_ = _lm_year(FIRE_LM[o_.name], fv) if (FIRE_LM and _LMY and o_.name in FIRE_LM) else y_
         setvis(o_, (yv_ < thr) if kind == 'appear' else (yv_ >= thr) if kind == 'vanish' else not (thr[0] <= yv_ < thr[1]))
+    if _SCAF:
+        yfin_ = next((w_[2] for w_ in _SC['windows'] if w_[0] <= f <= w_[1]), None); gc_ = {}
+        for o_, z_, step_, g0_, near_ in _SCAF:
+            on_ = False
+            if yfin_ is not None:
+                h_ = 0.0; work_ = False
+                for p_ in near_:
+                    if p_['d0'] is not None and p_['d0'] <= yfin_: continue
+                    g_ = gc_.get(id(p_))
+                    if g_ is None: g_ = gc_[id(p_)] = growth(p_, fv)
+                    if g_ >= 0.002: h_ = max(h_, g0_ + min(g_, 1.0) * (p_['hi'] - g0_))
+                    if p_['b0'] <= yfin_ and g_ < 0.995 and p_['hi'] > z_ - step_: work_ = True
+                on_ = work_ and h_ > 0 and z_ <= h_ + step_
+            setvis(o_, not on_)
     if SHIPS:
         if _SW: SHIPS.set_count(_SW[(_ONLY or [f]).index(f)])
         SHIPS.update(f, FPS, y_)
