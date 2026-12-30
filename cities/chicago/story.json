@@ -16522,6 +16522,10 @@
   }
  },
  "landmarks": [
+  {"name": "Willis Tower", "kind": "willis", "at": [41.87886, -87.6359], "footprint": "auto", "params": {}, "phases": [{"y": 1971.0, "y1": 1974.0}], "label": true, "src": ["S8"], "conf": "medium"},
+  {"name": "875 North Michigan", "kind": "hancock", "at": [41.89882, -87.62309], "footprint": "auto", "params": {}, "phases": [{"y": 1966.0, "y1": 1969.0}], "label": true, "src": ["S8"], "conf": "medium"},
+  {"name": "Marina City", "kind": "marina_city", "at": [41.8882, -87.62849], "footprint": "auto", "params": {}, "phases": [{"y": 1961.5, "y1": 1964.0}], "label": true, "src": ["S8"], "conf": "medium"},
+  {"name": "Marina City II", "kind": "marina_city", "at": [41.88796, -87.62914], "footprint": "auto", "params": {}, "phases": [{"y": 1961.5, "y1": 1964.0}], "label": false, "src": ["S8"], "conf": "medium"},
   {
    "name": "Water Tower",
    "kind": "tower_square",
