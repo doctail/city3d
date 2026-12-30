@@ -965,6 +965,12 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                 bz_smokes = []
                 for _c, _al in (('#4a4540', 0.62), ('#7a736b', 0.5), ('#a8a29a', 0.38)):   # basso scuro, in alto chiaro e piu' trasparente
                     _m = mat('bz_smoke', srgb(_c), 1.0); _m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = _al; bz_smokes.append(_m)
+            soft_ = bool(fi_.get('soft_flames'))   # opt-in (Chicago): lingue basse e irregolari, fumo a velo invece di coni e palloni
+            if soft_:
+                bz_ember = emat('bz_ember_s', (0.42, 0.05, 0.008), 1.3); bz_fl = emat('bz_flame_s', (0.52, 0.07, 0.006), 3.0); bz_core = emat('bz_core_s', (0.85, 0.30, 0.04), 4.5)
+                bz_smokes = []
+                for _c, _al in (('#57514b', 0.30), ('#77716a', 0.21), ('#9c978f', 0.13)):
+                    _m = mat('bz_smoke_s', srgb(_c), 1.0); _m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = _al; bz_smokes.append(_m)
             dead_ = []
             for b_ in blds:
                 d_ = b_.get('d', 99999)
@@ -996,13 +1002,29 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                 bmo_ = bmesh.new(); bmc_ = bmesh.new()
                 for d_, q_ in bl_:
                     if frnd.random() > 0.55: continue
+                    if soft_:
+                        c_ = q_.centroid
+                        for _i in range(frnd.randint(2, 4)):
+                            r_ = frnd.uniform(3.5, 7.0); h_ = frnd.uniform(9, 30); ox_, oy_ = frnd.uniform(-7, 7), frnd.uniform(-7, 7); z_ = zat(c_.x, c_.y) + 1.5
+                            for bm_f, rk_, hk_ in ((bmo_, 1.0, 1.0), (bmc_, 0.45, 0.55)):
+                                gv_ = bmesh.ops.create_cone(bm_f, cap_ends=True, segments=7, radius1=r_ * rk_, radius2=0.1, depth=h_ * hk_, matrix=_M.Matrix.Translation((c_.x + ox_, c_.y + oy_, z_ + h_ * hk_ / 2)))['verts']
+                                for v_ in gv_:
+                                    u_ = max(0.0, v_.co.z - z_); v_.co.x += u_ * 0.45 + frnd.uniform(-0.8, 0.8); v_.co.y += frnd.uniform(-0.8, 0.8)
+                        continue
                     c_ = q_.centroid; r_ = frnd.uniform(5, 11) * min(1.6, max(0.7, (q_.area / 90) ** 0.3)); h_ = frnd.uniform(16, 52); z_ = zat(c_.x, c_.y) + 1.5
                     bmesh.ops.create_cone(bmo_, cap_ends=True, segments=5, radius1=r_, radius2=0.3, depth=h_, matrix=_M.Matrix.Translation((c_.x + frnd.uniform(-3, 3), c_.y + frnd.uniform(-3, 3), z_ + h_ / 2)))
                     bmesh.ops.create_cone(bmc_, cap_ends=True, segments=5, radius1=r_ * 0.38, radius2=0.2, depth=h_ * 0.5, matrix=_M.Matrix.Translation((c_.x, c_.y, z_ + h_ * 0.3)))
                 o_ = obj(f'bz_flames_{k_}', bmo_, bz_fl); VIS.append((o_, 'window', (t0_, t0_ + 0.045 + span_ / NB_)))
                 o_ = obj(f'bz_core_{k_}', bmc_, bz_core); VIS.append((o_, 'window', (t0_, t0_ + 0.045 + span_ / NB_)))
                 sm_ = [bmesh.new() for _ in range(3)]; nc_ = max(1, int(fi_.get('smoke', 8)) // 3 + 1)
-                for _ in range(nc_):
+                for _ in range(nc_ * 3 if soft_ else 0):
+                    c_ = frnd.choice(bl_)[1].centroid
+                    for k2 in range(12):
+                        z_ = 45 + k2 * 16
+                        for _j in range(2):
+                            M_ = _M.Matrix.Translation((c_.x + 2.6 * z_ + frnd.uniform(-60, 60), c_.y - 0.6 * z_ + frnd.uniform(-60, 60), zat(c_.x, c_.y) + z_ + frnd.uniform(-9, 9))) @ _M.Matrix.Diagonal((2.2, 1.5, 0.45, 1.0))
+                            bmesh.ops.create_icosphere(sm_[min(2, k2 // 4)], subdivisions=2, radius=(12 + 3.2 * k2) * frnd.uniform(0.6, 1.1), matrix=M_)
+                for _ in range(0 if soft_ else nc_):
                     c_ = frnd.choice(bl_)[1].centroid; dx, dy = frnd.uniform(0.35, 0.6), frnd.uniform(-0.2, 0.15)
                     for k2 in range(9):
                         z_ = 25 + k2 * 34; rr_ = frnd.uniform(10, 15) * (1 + 0.42 * k2)
@@ -1878,7 +1900,7 @@ except Exception: pass
 log('dati di costruzione liberati')
 sc.render.engine = 'CYCLES'; sc.cycles.samples = SAMPLES; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 3
 sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 1; sc.cycles.transmission_bounces = 0; sc.cycles.volume_bounces = 0
-sc.cycles.transparent_max_bounces = 2; sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False
+sc.cycles.transparent_max_bounces = 16 if any(f_.get('soft_flames') for f_ in (globals().get('_fr') or [])) else 2; sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False
 sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.05
 DEV = opt('--device', 1, 'OPTIX' if GPU else 'CPU')
 if DEV in ('OPTIX', 'CUDA'):

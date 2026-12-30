@@ -99,3 +99,9 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - 2:12: finito l'incendio la camera salta in un altro quartiere; i cartelli sull'incendio stanno sul posto sbagliato.
 - 0:40-7:00: inquadratura quasi sempre uguale sul lungolago, molto prato vuoto.
 - Fiamme a cono. Anteprima senza overlay vero: non vale come GATE LIGHT.
+
+## Correzioni del 30/12/2026 (dopo anteprima rossa)
+- Centro 1875-1960: history.zone_big (isolati medi al posto dei grandi fabbricati). Opt-in in kit/hist_kit.py.
+- Camera: regia.orbit (mancava) + tappe su aree con orbit_d; scartate le tappe su canale, macelli e fiera (nessun volume modellato li').
+- Incendio: fires[].soft_flames (build_render.py), transparent_max_bounces 16 solo con quella chiave. Ponti: style.bridge_fix.
+- genera_story.py e' superato: la fonte valida e' story.json.
