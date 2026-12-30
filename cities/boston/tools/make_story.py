@@ -201,7 +201,7 @@ def story():
         'fires': [{'name': 'Great Boston Fire of 1760', 'ring': ring((42.3545, -71.0565), (42.3550, -71.0520), (42.3590, -71.0525), (42.3585, -71.0575)), 'y': 1760.22, 'y1': 1760.24, 'destroy': True, 'rebuild_years': 4, 'flames': 30, 'smoke': 6, 'src': ['W_Fire1760'], 'conf': 'low'},
                   {'name': 'Great Boston Fire of 1872', 'ring': ring((42.3522, -71.0600), (42.3530, -71.0530), (42.3578, -71.0515), (42.3575, -71.0592)), 'y': 1872.86, 'y1': 1872.87, 'destroy': True, 'rebuild_years': 3, 'flames': 45, 'smoke': 9, 'src': ['W_Fire1872'], 'conf': 'medium'}]},
       'landmarks': LANDMARKS,
-      'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 660, 'orbit': {'deg_s': 1.7, 'c_path': [[1630, 0, 0], [1800, -200, -100], [1850, -500, -500], [1880, -1200, -900], [1920, -1800, -1500], [1960, -1200, -1000], [2026, -800, -600]]}, 'rmin': 0.5, 'rmax': 8.0,
+      'regia': {'preset': 'story_first', 'music': 'waking_monument', 'duration': 515, 'orbit': {'deg_s': 1.7, 'c_path': [[1630, 0, 0], [1800, -200, -100], [1850, -500, -500], [1880, -1200, -900], [1920, -1800, -1500], [1960, -1200, -1000], [2026, -800, -600]]}, 'rmin': 0.5, 'rmax': 8.0,
                 'soste': [{'y0': a, 'y1': b, 'dur': 6, 'caption': c, 'target': n, 'shot': 'medium', 'fx': 'hammer', 'src': next(l['src'] for l in LANDMARKS if l['name'] == n), 'conf': 'high'} for n, a, b, c in SOSTE]},
       'montaggio': {'channel': 'Timelapse Cities', 'open': ['BOSTON, 1630', 'a hilly peninsula', '396 YEARS', 'Open data, reconstruction before 1870'], 'title': ['BOSTON', '1630 TO NOW'],
                     'end': ['BOSTON · 396 YEARS', 'WHICH CITY NEXT?'], 'cards': cards, 'cta': 'Which city should grow next? Tell me in the comments',
