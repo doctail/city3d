@@ -1,6 +1,6 @@
 # Boston: pacchetto pod pronto, IN ATTESA DEL GO del proprietario
 
-Video 515 s = 12.360 fotogrammi, 1920x1080, 8 campioni, un processo, A40. Fine: `boston_full.mp4`, `boston_light.mp4`, `years.json`.
+Video 515 s = 12.360 fotogrammi, 1920x1080, 8 campioni, un processo, A40, poi i 3 Short (831 render 1080x1920) nello stesso comando. Fine: `boston_full.mp4`, `boston_light.mp4`, `years.json`, `boston_short_mon.tar`.
 
 ## Comando unico (terminale del pod)
 ```
@@ -16,3 +16,5 @@ Banner atteso: `BANNER: <commit> Boston: ...`; il comando rilanciato mostra l'av
 ## Costo (stima, [Guessing] sul rapporto CPU/GPU)
 - Base Marsiglia 28,6 s locale = 0,8 s su A40 -> Boston ~0,95 s -> ~3,3 h di render, ~4 h totali, ~1,7 $ a 0,42 $/h.
 - Peggiore misurato (2,46 s): ~8,5 h, ~4 $. Se la media dopo 200 fotogrammi supera 2,5 s: scrivere in chat.
+- 3 Short (Old North, Custom House, Fenway): 831 render + 3 costruzioni di scena, circa +1 h e +0,5 $ ([Guessing]). Totale circa 5 h, 2,2 $.
+- Testi Short: METADATA_SHORTS.md. Copertina Long: copertine/boston_copertina_long.jpg.
