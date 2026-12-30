@@ -13,10 +13,10 @@ cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city
 
 ## Fine
 `PRONTO` + elenco dei file: scaricare `/workspace/city3d/out/sanfrancisco_tutto.tar`, controllare la dimensione sul PC, poi **Terminate**.
-Dentro: sanfrancisco_full.mp4, years.json, schedule, LIGHT in 6 parti, 2 Short (grezzi e `_finale`, muti), 2 copertine.
+Dentro: sanfrancisco_full.mp4, years.json, schedule, LIGHT in 5 parti, 2 Short (grezzi e `_finale`, muti), 2 copertine.
 
 ## Costo (stima, NON misurata su San Francisco)
-Long 15.840 fotogrammi + Short 1.152, PAR=3 su A40: circa 6-10 h, circa $2,4-4 (a $0,39/h). Base: NYC 7.116 fotogrammi = 5 h 30 a un processo; Parigi ~2,2 s/fotogramma.
+Long 11.760 fotogrammi + Short 1.152, PAR=3 su A40: circa 4,5-7,5 h, circa $1,8-3 (a $0,39/h). Base: NYC 7.116 fotogrammi = 5 h 30 a un processo; Parigi ~2,2 s/fotogramma.
 
 ## Controllo prima del GO (chat)
 Fogli per epoca e LIGHT: `kit/qa_light.py` sulla LIGHT con overlay dopo il render.
