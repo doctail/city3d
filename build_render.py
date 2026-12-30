@@ -2115,7 +2115,15 @@ if _NG:
     _out = _N['Material Output']; _add = _N.new('ShaderNodeAddShader'); _L(_out.inputs['Surface'].links[0].from_socket, _add.inputs[0]); _L(_em.outputs[0], _add.inputs[1]); _L(_add.outputs[0], _out.inputs['Surface'])
     _n = 0
     for p_ in PARTS:
-        if p_['nm'] in _NG['names'] and len(p_['obj'].data.materials): p_['obj'].data.materials[0] = _gm; _n += 1
+        if p_['nm'] in _NG['names'] and len(p_['obj'].data.materials):
+            _s = (_NG.get('per') or {}).get(p_['nm']); _m = _gm
+            if _s:   # opt-in: forza propria (Fenway visto dall'alto: facce orizzontali)
+                _m = bpy.data.materials.get('city_glow_' + p_['nm'])
+                if _m is None:
+                    _m = _gm.copy(); _m.name = 'city_glow_' + p_['nm']
+                    for _nd in _m.node_tree.nodes:
+                        if _nd.type == 'MATH' and abs(_nd.inputs[1].default_value - float(_NG['strength'])) < 1e-6 and not _nd.inputs[1].is_linked: _nd.inputs[1].default_value = float(_s)
+            p_['obj'].data.materials[0] = _m; _n += 1
     for rm_ in RMS:   # modelli veri (David): stesso materiale illuminato, hanno gia' i colori per vertice
         if any(x_ in _NG['names'] for x_ in rm_['nm']): rm_['obj'].data.materials[0] = _gm; _n += 1
     log('night_glow: oggetti illuminati', _n)
