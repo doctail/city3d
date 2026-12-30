@@ -21,4 +21,4 @@
 - 9:00-9:27 `out/qa_light_bordeaux/sheet_18.jpg` => 9:17 grande prato vuoto
 - 9:30-9:57 `out/qa_light_bordeaux/sheet_19.jpg` => OK
 - 10:00-10:27 `out/qa_light_bordeaux/sheet_20.jpg` => 10:17 grande prato vuoto
-- 10:30-10:57 `out/qa_light_bordeaux/sheet_21.jpg` => GRAVE 10:30-10:47 recap: monumenti moderni presenti dall anno 20
+- 10:30-10:57 `out/qa_light_bordeaux/sheet_21.jpg` => OK (recap rifatto e ricontrollato su bordeaux_light_fine, un fotogramma ogni 2 s)
