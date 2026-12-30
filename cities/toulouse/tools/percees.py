@@ -1,7 +1,7 @@
 # Le strade tagliate nell'Ottocento (Alsace-Lorraine, Metz, Languedoc) non esistono prima della loro apertura:
 # al loro posto case basse, demolite quando la via si apre (o quando sorge l'edificio di oggi). Idempotente.
 # Uso: python percees.py RAW_OSM_DIR DATA_DIR
-import json, math, sys
+import json, math, random, sys
 import numpy as np
 from shapely.geometry import LineString, Polygon
 from shapely.strtree import STRtree
@@ -30,29 +30,25 @@ def main(raw, data):
         return int(np.percentile(near, 30)) if len(near) else 1500
 
     add = []
-    def casa(ring, x, y, fine):
-        add.append({'r': [[round(a, 2), round(b, 2)] for a, b in ring], 'h': 7.0 + (len(add) % 4), 'y': anno_locale(x, y),
-                    'd': fine, 'dfine': 1, 'i': f'perc-{len(add)}', 'k': '31555', 'hs': 'ricostruito'})
-
-    tree = STRtree(polys); used = []
-    for ln, y_open in lines:   # due file di case dentro il tracciato
-        for s in np.arange(4.0, ln.length - 3.0, 11.0):
+    tree = STRtree(polys); used = []; rnd = random.Random(1872)
+    for ln, y_open in lines:   # due file di case dentro il tracciato, irregolari (misure, angolo, altezza, distanza)
+        s = 3.0
+        while s < ln.length - 3.0:
+            passo = rnd.uniform(8.0, 17.0)
             p, q = ln.interpolate(s - 2), ln.interpolate(s + 2)
-            dx, dy = q.x - p.x, q.y - p.y; n = math.hypot(dx, dy)
+            dx, dy = q.x - p.x, q.y - p.y; n = math.hypot(dx, dy); c = ln.interpolate(s); s += passo
             if n < 0.1: continue
-            ux, uy = dx / n, dy / n; c = ln.interpolate(s)
             for side in (-1, 1):
-                ox, oy = c.x - uy * side * 4.6, c.y + ux * side * 4.6
-                ring = [(ox + ux * a - uy * b, oy + uy * a + ux * b) for a, b in ((-4.8, -4.0), (4.8, -4.0), (4.8, 4.0), (-4.8, 4.0))]
+                ang = math.atan2(dy, dx) + rnd.uniform(-0.3, 0.3); ux, uy = math.cos(ang), math.sin(ang)
+                off = rnd.uniform(3.5, 7.0); ox, oy = c.x - uy * side * off, c.y + ux * side * off
+                w, d = rnd.uniform(3.5, 8.5), rnd.uniform(3.0, 6.5)
+                ring = [(ox + ux * a - uy * b, oy + uy * a + ux * b) for a, b in ((-w, -d), (w, -d), (w, d), (-w, d))]
                 poly = Polygon(ring)
-                if any(poly.intersection(polys[i]).area > 8 and B[i]['y'] < y_open for i in tree.query(poly)): continue
-                if any(poly.intersection(u).area > 8 for u in used): continue
-                used.append(poly); casa(ring, ox, oy, y_open)
-    for i, b in enumerate(B):   # edifici di oggi lungo il taglio: prima c'era un'altra casa sullo stesso lotto
-        for ln, y_open in lines:
-            if b['y'] >= y_open - 5 and polys[i].distance(ln) < 22:
-                if not any(polys[i].intersection(u).area > 0.3 * polys[i].area for u in used): casa(b['r'], cen[i][0], cen[i][1], b['y'])
-                break
+                if any(poly.intersection(polys[i]).area > 6 and B[i]['y'] < y_open for i in tree.query(poly)): continue
+                if any(poly.intersection(u).area > 1 for u in used): continue
+                used.append(poly)
+                add.append({'r': [[round(a, 2), round(b, 2)] for a, b in ring], 'h': round(rnd.uniform(5.5, 11.0), 2),
+                            'y': anno_locale(ox, oy) + rnd.randint(-40, 40), 'd': y_open, 'dfine': 1, 'i': f'perc-{len(add)}', 'k': '31555', 'hs': 'ricostruito'})
     json.dump(B + add, open(f'{data}/buildings.json', 'w'), separators=(',', ':'))
     # il nastro della via: anno di apertura, marcato 'cut' (hist_kit non lo anticipa come vicolo)
     R = json.load(open(f'{data}/roads.json')); st = STRtree([l for l, _ in lines]); nr = 0
