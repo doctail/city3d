@@ -112,3 +112,8 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - Durata 512 s (la musica), 40 schede. 660 s era il default del kit.
 - Superstrade: la build (roads_pass) anticipava i pezzi stretti alla data del quartiere (comparivano dal 1850). Ora hanno `hwy`=1 e anno 1960 sul tracciato OSM motorway, in `data_chicago_src/roads.json.gz`.
 - Tolte Bronzeville (quartiere quasi vuoto nel modello) e le schede di torri che non si distinguono; fiamme piu' spente.
+
+## Overlay e popolazione (30/12/2026)
+- Popolazione: tutti i censimenti 1840-2020 (prima il contatore interpolava 1890-1950 e nel 1930 segnava 2,4 M invece di 3,4 M).
+- Scritta del riepilogo abbassata (copriva il contatore). Water Tower in pietra smorzata (era giallo acceso).
+- Anteprima con overlay vista ogni 2,5 s (205 fotogrammi, 18 fogli). Non e' il gate ufficiale `kit/qa_light.py` su mp4.
