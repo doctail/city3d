@@ -3,7 +3,7 @@
 # Rilanciare lo stesso comando e' sicuro: se gira mostra l'avanzamento, se si e' fermato riprende dai fotogrammi mancanti.
 # Tutto in { }: bash legge lo script intero prima del cambio di commit.
 {
-PIN=34ba0e912d91ba33cf41cfa2aa0923026752c96a
+PIN=dc82982e44b38d7c99c0f4e16402315a6307ea57
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 if ! pgrep -f "sf_all\.sh" >/dev/null; then
   echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
@@ -35,8 +35,8 @@ while :; do
   T=$(find out/full out/par_day_* -maxdepth 1 -name '*.jpg' -size +0 2>/dev/null | wc -l); SH=$(find out/short1 out/short2 -name '*.jpg' 2>/dev/null | wc -l)
   R=$(find out/par_day_* out/full -maxdepth 1 -name '*.jpg' -mmin -5 2>/dev/null | wc -l)
   STEP=$(grep -a "^== " all.log | tail -1)
-  if [ "$R" -gt 0 ] && [ "$T" -lt 15840 ]; then SF=$(awk "BEGIN{printf \"%.2f\", 300/$R}"); ETA=$(( (15840-T)*300/R/60 )); else SF="-"; ETA="-"; fi
-  echo "$(date +%H:%M) $STEP | Long $T/15840 | $SF s/fotogramma | fine Long tra ~$ETA min | Short $SH/1152"
+  if [ "$R" -gt 0 ] && [ "$T" -lt 11760 ]; then SF=$(awk "BEGIN{printf \"%.2f\", 300/$R}"); ETA=$(( (11760-T)*300/R/60 )); else SF="-"; ETA="-"; fi
+  echo "$(date +%H:%M) $STEP | Long $T/11760 | $SF s/fotogramma | fine Long tra ~$ETA min | Short $SH/1152"
   NOW=$(date +%s); DONE=$((T+SH)); [ $DONE -ne $LAST ] && { LAST=$DONE; LASTT=$NOW; }
   [ $DONE -eq 0 ] && [ $((NOW-S0)) -gt 3600 ] && { echo "FERMO: 60 min senza fotogrammi: scrivi in chat"; break; }
   [ $DONE -gt 0 ] && [ $((NOW-LASTT)) -gt 2400 ] && { echo "FERMO: 40 min senza fotogrammi nuovi: scrivi in chat"; break; }
