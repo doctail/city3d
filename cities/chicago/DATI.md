@@ -105,3 +105,4 @@ Da fare nella storia: costa e terre di riporto (lungolago, fiume spostato negli 
 - Camera: regia.orbit (mancava) + tappe su aree con orbit_d; scartate le tappe su canale, macelli e fiera (nessun volume modellato li').
 - Incendio: fires[].soft_flames (build_render.py), transparent_max_bounces 16 solo con quella chiave. Ponti: style.bridge_fix.
 - genera_story.py e' superato: la fonte valida e' story.json.
+- Secondo giro: fiamme piu' rade e scure, Water Tower in pietra chiara, tolta la tappa Navy Pier (solo molo e acqua). Edifici >25 m fuori dalla terra: 1 su 1597 (a 5,8 km dal centro).
