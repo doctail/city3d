@@ -446,7 +446,7 @@ def roads_pass(ctx, D):
             if gp.contains(c) or (q.area > 0 and q.intersection(gpoly).area > frac * q.area):
                 gut = True
                 if r['y'] < until: r['y'] = until; n += 1
-        if gut or r.get('rail') or q.length <= 0 or 2 * q.area / q.length >= LANE_W: continue
+        if gut or r.get('rail') or r.get('hwy') or q.length <= 0 or 2 * q.area / q.length >= LANE_W: continue
         z = ctx.zone_at(c.x, c.y)
         if not z: continue
         f = ctx.first_near(c.x, c.y)
