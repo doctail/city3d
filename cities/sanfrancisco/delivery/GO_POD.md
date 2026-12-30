@@ -6,7 +6,7 @@
 ```
 cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city3d; } && cd city3d && git fetch -q origin yb/sanfrancisco && git show origin/yb/sanfrancisco:cities/sanfrancisco/delivery/go_sf.sh > /workspace/go_sf.sh && bash /workspace/go_sf.sh
 ```
-- Commit dei file di render: `9fc0746` (fissato dentro go_sf.sh). Banner atteso: `BANNER: 9fc0746 San Francisco: ...`.
+- Commit dei file di render: `c93db7e` (fissato dentro go_sf.sh). Banner atteso: `BANNER: c93db7e San Francisco: ...`.
 - Deve comparire `lanciato (commit ...)`; altrimenti `ERRORE` o `STOP`.
 - Rilanciare lo stesso comando mostra l'avanzamento o riprende dai fotogrammi mancanti.
 - `FERMO` = non terminare il pod, mandare in chat le righe.

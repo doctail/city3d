@@ -3,7 +3,7 @@
 # Rilanciare lo stesso comando e' sicuro: se gira mostra l'avanzamento, se si e' fermato riprende dai fotogrammi mancanti.
 # Tutto in { }: bash legge lo script intero prima del cambio di commit.
 {
-PIN=9fc074655dc0329dc259cffd4248f8d1a59d3a52
+PIN=c93db7ea4fa121c63ceb0c3e5912a9787ba4943a
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 if ! pgrep -f "sf_all\.sh" >/dev/null; then
   echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
