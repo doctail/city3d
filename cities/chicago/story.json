@@ -181,7 +181,8 @@
     "#83807c",
     "#8f7564"
    ],
-   "bridge_fix": true
+   "bridge_fix": true,
+   "rail_fix": true
   },
   "style_preset": "central",
   "population": [
@@ -12539,11 +12540,11 @@
     ],
     [
      1850,
-     0.2
+     0.12
     ],
     [
      1860,
-     0.5
+     0.38
     ],
     [
      1871,
@@ -16991,20 +16992,6 @@
     "target": "area:[41.8843,-87.6305,200]"
    },
    {
-    "y": 1865.98,
-    "title": "The Stockyards Open",
-    "lines": [
-     "The Union Stock Yard opens on Christmas Day, 1865.",
-     "It will feed the nation for a century."
-    ],
-    "src": [
-     "S11"
-    ],
-    "conf": "medium",
-    "shot": "medium",
-    "kind": "food"
-   },
-   {
     "y": 1869,
     "title": "The Water Tower",
     "lines": [
@@ -17042,7 +17029,8 @@
     ],
     "conf": "medium",
     "shot": "medium",
-    "target": "area:[41.8850,-87.6450,200]"
+    "target": "area:[41.8850,-87.6450,200]",
+    "kind": "people"
    },
    {
     "y": 1875.0,
@@ -17377,19 +17365,6 @@
     "shot": "medium"
    },
    {
-    "y": 1933.6,
-    "title": "A Century of Progress",
-    "lines": [
-     "A world's fair opens on new land along the lake."
-    ],
-    "src": [
-     "S9"
-    ],
-    "conf": "low",
-    "shot": "medium",
-    "kind": "tradition"
-   },
-   {
     "y": 1934,
     "title": "135 South LaSalle",
     "lines": [
@@ -17412,7 +17387,8 @@
     ],
     "conf": "low",
     "shot": "medium",
-    "kind": "people"
+    "kind": "people",
+    "target": "area:[41.825,-87.617,300]"
    },
    {
     "y": 1943,
@@ -17554,19 +17530,6 @@
     ],
     "conf": "medium",
     "shot": "medium"
-   },
-   {
-    "y": 1971.6,
-    "title": "The Yards Fall Silent",
-    "lines": [
-     "The Union Stock Yard shuts down in 1971."
-    ],
-    "src": [
-     "S11"
-    ],
-    "conf": "medium",
-    "shot": "medium",
-    "kind": "food"
    },
    {
     "y": 1973,
