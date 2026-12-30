@@ -909,7 +909,7 @@ if os.path.exists(f'{DATA}/roads.json'):
                 + [(r_['r'], _ou + 60 * random.Random(int(r_['r'][0][0] // 400) * 7919 + int(r_['r'][0][1] // 400)).random()) for r_ in _old], 0.12, _sm, 'appear')   # per quartiere di 400 m
     else:
         chunked('streets', [(r_['r'], r_['y']) for r_ in _rd if not r_.get('rail')], 0.10, _sm, 'appear')
-    chunked('rails', [(r_['r'], r_['y']) for r_ in _rd if r_.get('rail')], 0.10, mat('rail', srgb(ST.get('rail', '#8a8378')), 0.9), 'appear')
+    chunked('rails', [(r_['r'], r_['y']) for r_ in _rd if r_.get('rail')], 0.14 if ST.get('rail_fix') else 0.10, mat('rail', srgb(ST.get('rail', '#8a8378')), 0.9), 'appear')
     log('strade', len(_rd))
 if CITY.get('flat_noshadow'):   # opt-in (Venezia): strati piatti sovrapposti (strade, parchi) senza ombra propria = niente spicchi neri
     for o_, _k, _v in VIS:
@@ -981,7 +981,8 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                     _m = mat('bz_smoke', srgb(_c), 1.0); _m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = _al; bz_smokes.append(_m)
             soft_ = bool(fi_.get('soft_flames'))   # opt-in (Chicago): lingue basse e irregolari, fumo a velo invece di coni e palloni
             if soft_:
-                bz_ember = emat('bz_ember_s', (0.20, 0.028, 0.008), 0.9); bz_fl = emat('bz_flame_s', (0.40, 0.050, 0.006), 2.2); bz_core = emat('bz_core_s', (0.85, 0.30, 0.04), 4.5)
+                bz_ember = emat('bz_ember_s', (0.20, 0.028, 0.008), 0.9); bz_fl = emat('bz_flame_s', (0.40, 0.050, 0.006), 2.2); bz_core = emat('bz_core_s', (0.68, 0.30, 0.09), 4.5)
+                _nt = bz_fl.node_tree; _mx = _nt.nodes.new('ShaderNodeMixShader'); _mx.inputs[0].default_value = 0.45; _tr = _nt.nodes.new('ShaderNodeBsdfTransparent'); _out = _nt.nodes['Material Output']; _em = _out.inputs['Surface'].links[0].from_socket; _nt.links.new(_tr.outputs[0], _mx.inputs[1]); _nt.links.new(_em, _mx.inputs[2]); _nt.links.new(_mx.outputs[0], _out.inputs['Surface'])   # involucro trasparente: si vede il nucleo
                 bz_smokes = []
                 for _c, _al in (('#57514b', 0.30), ('#77716a', 0.21), ('#9c978f', 0.13)):
                     _m = mat('bz_smoke_s', srgb(_c), 1.0); _m.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = _al; bz_smokes.append(_m)
@@ -1019,8 +1020,8 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                     if soft_:
                         c_ = q_.centroid
                         for _i in range(frnd.randint(2, 4)):
-                            r_ = frnd.uniform(3.5, 7.0); h_ = frnd.uniform(9, 30); ox_, oy_ = frnd.uniform(-7, 7), frnd.uniform(-7, 7); z_ = zat(c_.x, c_.y) + 1.5
-                            for bm_f, rk_, hk_ in ((bmo_, 1.0, 1.0), (bmc_, 0.45, 0.55)):
+                            r_ = frnd.uniform(5.0, 9.0); h_ = frnd.uniform(14, 42); ox_, oy_ = frnd.uniform(-7, 7), frnd.uniform(-7, 7); z_ = zat(c_.x, c_.y) + 1.5
+                            for bm_f, rk_, hk_ in ((bmo_, 1.0, 1.0), (bmc_, 0.55, 0.5)):
                                 gv_ = bmesh.ops.create_cone(bm_f, cap_ends=True, segments=7, radius1=r_ * rk_, radius2=0.1, depth=h_ * hk_, matrix=_M.Matrix.Translation((c_.x + ox_, c_.y + oy_, z_ + h_ * hk_ / 2)))['verts']
                                 for v_ in gv_:
                                     u_ = max(0.0, v_.co.z - z_); v_.co.x += u_ * 0.45 + frnd.uniform(-0.8, 0.8); v_.co.y += frnd.uniform(-0.8, 0.8)
