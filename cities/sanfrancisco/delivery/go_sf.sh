@@ -1,5 +1,5 @@
 #!/bin/bash
-# San Francisco, comando unico (Long + 2 Short + copertine). Il GO lo da' la chat.
+# San Francisco, comando unico (Long + 2 Short). Il GO lo da' la chat.
 # Rilanciare lo stesso comando e' sicuro: se gira mostra l'avanzamento, se si e' fermato riprende dai fotogrammi mancanti.
 # Tutto in { }: bash legge lo script intero prima del cambio di commit.
 {
@@ -12,7 +12,7 @@ if ! pgrep -f "sf_all\.sh" >/dev/null; then
   [ "$(git rev-parse HEAD)" = "$(git rev-parse -q --verify $PIN^{commit})" ] || git checkout -q -f $PIN || { echo "STOP: manca il commit $PIN (branch non caricato su GitHub?)"; exit 3; }
   echo "BANNER: $(git log -1 --oneline)"
   [ "$(git rev-parse HEAD)" = "$(git rev-parse $PIN)" ] || { echo "STOP: banner diverso dal commit $PIN"; exit 3; }
-  for f in cities/sanfrancisco/delivery/sf_all.sh cities/sanfrancisco/tools/post_build.py cities/sanfrancisco/shorts/make_shorts.py cities/sanfrancisco/shorts/overlay_short.py cities/sanfrancisco/shorts/thumb.py par_render.sh pack.sh run.sh gputest.py build_render.py city_sanfrancisco.json hist_sanfrancisco.py data_sanfrancisco_src/buildings.json.gz data_sanfrancisco_src/dem.npz.gz data_sanfrancisco_src/land.json.gz data_sanfrancisco_src/parks.json.gz data_sanfrancisco_src/roads.json.gz; do
+  for f in cities/sanfrancisco/delivery/sf_all.sh cities/sanfrancisco/tools/post_build.py cities/sanfrancisco/shorts/make_shorts.py cities/sanfrancisco/shorts/overlay_short.py par_render.sh pack.sh run.sh gputest.py build_render.py city_sanfrancisco.json hist_sanfrancisco.py data_sanfrancisco_src/buildings.json.gz data_sanfrancisco_src/dem.npz.gz data_sanfrancisco_src/land.json.gz data_sanfrancisco_src/parks.json.gz data_sanfrancisco_src/roads.json.gz; do
     [ -s $f ] || { echo "STOP: manca $f"; exit 4; }; done
   [ -e out/full ] || [ -n "$(ls -d out/par_day_* 2>/dev/null)" ] && echo "render precedente trovato: RIPRENDE dai fotogrammi mancanti" || rm -f out/prep.ok
   nohup bash cities/sanfrancisco/delivery/sf_all.sh > all.log 2>&1 < /dev/null &

@@ -2,7 +2,7 @@
 
 **Prima:** il ramo `yb/sanfrancisco` deve essere caricato su GitHub.
 
-## Comando unico (Long + 2 Short + copertine)
+## Comando unico (Long + 2 Short)
 ```
 cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city3d; } && cd city3d && git fetch -q origin yb/sanfrancisco && git show origin/yb/sanfrancisco:cities/sanfrancisco/delivery/go_sf.sh > /workspace/go_sf.sh && bash /workspace/go_sf.sh
 ```
@@ -13,7 +13,7 @@ cd /workspace && { [ -d city3d ] || git clone -q https://github.com/doctail/city
 
 ## Fine
 `PRONTO` + elenco dei file: scaricare `/workspace/city3d/out/sanfrancisco_tutto.tar`, controllare la dimensione sul PC, poi **Terminate**.
-Dentro: sanfrancisco_full.mp4, years.json, schedule, LIGHT in 5 parti, 2 Short (grezzi e `_finale`, muti), 2 copertine.
+Dentro: sanfrancisco_full.mp4, years.json, schedule, LIGHT in 5 parti, 2 Short (grezzi e `_finale`, muti). Copertine: in locale (tools/cover.py), mai sul pod.
 
 ## Costo (stima, NON misurata su San Francisco)
 Long 11.760 fotogrammi + Short 1.152, PAR=3 su A40: circa 4,5-7,5 h, circa $1,8-3 (a $0,39/h). Base: NYC 7.116 fotogrammi = 5 h 30 a un processo; Parigi ~2,2 s/fotogramma.
