@@ -4,12 +4,12 @@
 #   long : <slug>_full.mp4 + <slug>_overlay.webm + <slug>_audio.m4a            -> <slug>_finale.mp4
 #   short: <slug>_full.mp4 + <slug>_short_overlay.webm + <slug>_short_audio.m4a -> <slug>_short_finale.mp4
 #          (tutto il video da short.a a short.b accelerato, ultimo fotogramma fermo 1,5 s, 16:9 su copia sfocata; valori da public/kit_<slug>.json)
-# Colore: CONTRAST (default 1.03) e SAT (default 1.08). Roma usava 1.04 / 1.10 (render gia' saturo). Serve ffmpeg.
+# Colore: CONTRAST (default 1.03) e SAT (default 1.00, mai sopra 1). Serve ffmpeg.
 set -e
 SLUG=${1:?uso: monta_kit.sh <slug> [long|short] [cartella]}; MODE=${2:-long}
 HERE=$(cd "$(dirname "$0")" && pwd); D=${3:-$(dirname "$HERE")/out}; cd "$D"
 FF=$(command -v ffmpeg || ls /opt/pw-browsers/ffmpeg-*/ffmpeg-linux | head -1)
-EQ="eq=contrast=${CONTRAST:-1.03}:saturation=${SAT:-1.08}"
+EQ="eq=contrast=${CONTRAST:-1.03}:saturation=${SAT:-1.00}"
 if [ "$MODE" = short ]; then
   CFG=$HERE/public/kit_$SLUG.json
   read A B N < <(node -p "const s=require('$CFG').short; s.a+' '+s.b+' '+s.n")
