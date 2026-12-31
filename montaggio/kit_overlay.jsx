@@ -86,7 +86,7 @@ const HudLine = ({C, year, era}) => { const q = polityAt(C, year); const cols = 
 const Reconstruction = ({C, year, M}) => (C.RELIABLE_FROM != null && year < C.RELIABLE_FROM ? (<div style={{position: 'absolute', left: 0, right: 0, top: M ? 28 : 36, textAlign: 'center'}}>
   <span style={M ? {display: 'inline-block', padding: '4px 16px', borderRadius: 20, background: BOX, border: `1px solid ${ACC}`, font: '700 14px Montserrat', letterSpacing: 4, color: ACC} : {display: 'inline-block', padding: '8px 22px', borderRadius: 24, background: BOX, border: `1px solid ${ACC}`, font: '700 20px Montserrat', letterSpacing: 6, color: ACC}}>RECONSTRUCTION · APPROXIMATE</span></div>) : null);
 
-const Recap = ({e, k}) => (<div style={{position: 'absolute', left: 0, right: 0, top: 70, textAlign: 'center', opacity: k}}>
+const Recap = ({e, k}) => (<div style={{position: 'absolute', left: 0, right: 0, top: e.text.length > 30 ? 232 : 70, textAlign: 'center', opacity: k}}>
   <div style={{display: 'inline-block', padding: '18px 44px', borderRadius: 16, background: BOX, borderBottom: `4px solid ${ACC}`}}>
     <div style={{font: `900 ${fitSize(e.text.toUpperCase(), 1500, 50, 4)}px Montserrat`, color: ACC, textShadow: SH, letterSpacing: 4}}>{e.text.toUpperCase()}</div></div></div>);
 

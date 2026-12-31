@@ -1,9 +1,9 @@
 #!/bin/bash
 # Tutto in { }: bash legge lo script intero prima del cambio di commit.
 {
-# Madrid: 3 Short "monumento che si costruisce" (8 s, 192 fotogrammi l'uno) sulla GPU del pod. Il GO lo da' la chat.
+# Madrid: 2 Short "monumento che si costruisce" (8 s, 192 fotogrammi l'uno) sulla GPU del pod. Il GO lo da' la chat.
 # Ogni Short esce gia' finito (MP4 1080x1920 con testi): sul PC non serve montaggio.
-PIN=44d93a7
+PIN=cc8e50b
 cd /workspace/city3d || { echo "STOP: /workspace/city3d non c'e'"; exit 1; }
 echo "== GPU"; nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 CU=$(python3 -c "import ctypes;print(ctypes.CDLL('libcuda.so.1').cuInit(0))"); echo "cuInit = $CU"
@@ -26,10 +26,9 @@ short() {
     echo "$l"; case "$l" in *"| CPU") echo "ERRORE: render su CPU, fermo"; pkill -f "tools/monument_short/short.py" ;; esac
   done
 }
-short "Almudena Cathedral"
-short "Royal Palace" --flip
-short "Santiago Bernabéu Stadium" --context basamento
-[ "$(ls $OUT/*.mp4 | wc -l)" = 3 ] && tar -cf out/madrid_short_mon.tar -C $OUT . && echo "PRONTO madrid_short_mon.tar $(date +%T)" || echo "ERRORE: short incompleti"
+short "Royal Palace" --context basamento --azimut 90
+short "Santiago Bernabéu Stadium" --context basamento --azimut 195
+[ "$(ls $OUT/*.mp4 | wc -l)" = 2 ] && tar -cf out/madrid_short_mon.tar -C $OUT . && echo "PRONTO madrid_short_mon.tar $(date +%T)" || echo "ERRORE: short incompleti"
 EOF
 nohup bash /workspace/short_mon.sh > /workspace/city3d/short_mon.log 2>&1 < /dev/null &
 sleep 30

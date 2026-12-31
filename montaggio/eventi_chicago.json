@@ -1,0 +1,577 @@
+{
+ "didascalie": [],
+ "soste": [
+  {
+   "t_in": 38.87,
+   "t_out": 49.87,
+   "title": "The First Railroad",
+   "sub": "1848"
+  },
+  {
+   "t_in": 83.0,
+   "t_out": 94.0,
+   "title": "Water Tower",
+   "sub": "1869"
+  },
+  {
+   "t_in": 100.53,
+   "t_out": 112.53,
+   "title": "The Great Fire",
+   "sub": "1871"
+  },
+  {
+   "t_in": 156.11,
+   "t_out": 167.11,
+   "title": "LaSalle Street",
+   "sub": "1885"
+  },
+  {
+   "t_in": 199.58,
+   "t_out": 210.58,
+   "title": "The Elevated Loop",
+   "sub": "1897"
+  },
+  {
+   "t_in": 256.01,
+   "t_out": 267.01,
+   "title": "Wrigley Building and Tribune Tower",
+   "sub": "1922-1925"
+  },
+  {
+   "t_in": 281.92,
+   "t_out": 292.92,
+   "title": "Board of Trade",
+   "sub": "1930"
+  },
+  {
+   "t_in": 323.67,
+   "t_out": 334.67,
+   "title": "Prudential Building",
+   "sub": "1955"
+  },
+  {
+   "t_in": 355.14,
+   "t_out": 366.14,
+   "title": "Marina City",
+   "sub": "1964"
+  },
+  {
+   "t_in": 369.24,
+   "t_out": 380.24,
+   "title": "875 North Michigan",
+   "sub": "1969"
+  },
+  {
+   "t_in": 388.34,
+   "t_out": 399.34,
+   "title": "Willis Tower",
+   "sub": "1974"
+  },
+  {
+   "t_in": 414.3,
+   "t_out": 425.3,
+   "title": "Wacker Drive",
+   "sub": "1990"
+  },
+  {
+   "t_in": 442.12,
+   "t_out": 453.12,
+   "title": "Trump Tower",
+   "sub": "2009"
+  },
+  {
+   "t_in": 459.96,
+   "t_out": 470.96,
+   "title": "St. Regis Chicago",
+   "sub": "2020"
+  }
+ ],
+ "subscribe_t": 94.0,
+ "cards": [
+  {
+   "t_in": 4.4,
+   "t_out": 9.4,
+   "date": "1833",
+   "title": "A Town by the River",
+   "lines": [
+    "Chicago becomes a town in 1833, with about 350 people.",
+    "Lake Michigan on one side, open prairie on the other."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 9.65,
+   "t_out": 14.65,
+   "date": "1833",
+   "title": "The First Neighbor",
+   "lines": [
+    "Jean Baptiste Point du Sable settled near the river mouth in the 1780s.",
+    "He is remembered as the first non-Native settler."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 16.89,
+   "t_out": 21.89,
+   "date": "1837",
+   "title": "Now a City",
+   "lines": [
+    "Chicago is incorporated as a city in 1837.",
+    "A census counts 4,170 people."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 24.38,
+   "t_out": 29.38,
+   "date": "1841",
+   "title": "Prairie All Around",
+   "lines": [
+    "A few streets of low houses cluster where the river splits."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 31.88,
+   "t_out": 36.88,
+   "date": "1845",
+   "title": "A Boomtown on the Water",
+   "lines": [
+    "Lake and river make Chicago the door to the West."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 50.98,
+   "t_out": 55.98,
+   "date": "1850",
+   "title": "Thirty Thousand",
+   "lines": [
+    "The 1850 census counts 29,963 people."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 57.85,
+   "t_out": 62.85,
+   "date": "1853",
+   "title": "A City of Wood",
+   "lines": [
+    "Houses, sidewalks and warehouses are mostly timber."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 64.72,
+   "t_out": 69.72,
+   "date": "1856",
+   "title": "The City That Stood Up",
+   "lines": [
+    "Engineers raise the streets out of the mud.",
+    "Buildings are lifted on jackscrews."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 72.83,
+   "t_out": 77.83,
+   "date": "1861",
+   "title": "Breakfast Upstairs",
+   "lines": [
+    "The Tremont House hotel is raised",
+    "while its guests stay inside."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 95.52,
+   "t_out": 100.52,
+   "date": "1871",
+   "title": "The Great Fire",
+   "lines": [
+    "October 8, 1871: fire starts near DeKoven Street.",
+    "It runs north as far as Fullerton Avenue."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 112.57,
+   "t_out": 117.57,
+   "date": "1871",
+   "title": "What Was Lost",
+   "lines": [
+    "About 300 dead, some 17,500 buildings gone,",
+    "around 100,000 people homeless."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 119.57,
+   "t_out": 124.57,
+   "date": "1875",
+   "title": "The Cow Did Not Do It",
+   "lines": [
+    "A reporter later said he made up the cow story."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 124.7,
+   "t_out": 129.7,
+   "date": "1875",
+   "title": "Still Standing",
+   "lines": [
+    "The Water Tower survives the flames.",
+    "It was not the only building left, but it became the symbol."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 129.82,
+   "t_out": 134.82,
+   "date": "1875",
+   "title": "A Park Made of Rubble",
+   "lines": [
+    "Fire debris is dumped into the lake.",
+    "That ground becomes today's Grant Park."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 135.2,
+   "t_out": 140.2,
+   "date": "1876",
+   "title": "Why \"Windy City\"?",
+   "lines": [
+    "The nickname spreads in 1876, in a rivalry with Cincinnati.",
+    "It mocked boastful talk as much as the weather."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 141.44,
+   "t_out": 146.44,
+   "date": "1878",
+   "title": "Brick After the Fire",
+   "lines": [
+    "The burnt center comes back in brick and stone."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 150.8,
+   "t_out": 155.8,
+   "date": "1885",
+   "title": "The First Skyscraper?",
+   "lines": [
+    "The Home Insurance Building goes up on a metal frame.",
+    "It is often called the first skyscraper."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 168.66,
+   "t_out": 173.66,
+   "date": "1888",
+   "title": "The Rookery",
+   "lines": [
+    "The Rookery opens on LaSalle Street. It still stands."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 174.9,
+   "t_out": 179.9,
+   "date": "1890",
+   "title": "A Million People",
+   "lines": [
+    "The 1890 census counts 1,099,850 residents."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 181.96,
+   "t_out": 186.96,
+   "date": "1893",
+   "title": "The World Comes to Chicago",
+   "lines": [
+    "The World's Columbian Exposition draws about 27 million visits."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 187.08,
+   "t_out": 192.08,
+   "date": "1893",
+   "title": "Snack of the Fair",
+   "lines": [
+    "The Rueckheim brothers showcase the treat",
+    "that becomes Cracker Jack."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 192.21,
+   "t_out": 197.21,
+   "date": "1893",
+   "title": "The Chicago Dog",
+   "lines": [
+    "One story says the city's hot dog took off at this fair."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 212.12,
+   "t_out": 217.12,
+   "date": "1900",
+   "title": "The River Runs Backward",
+   "lines": [
+    "Chicago reverses its river to carry sewage",
+    "away from its drinking water."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 217.18,
+   "t_out": 222.18,
+   "date": "1900",
+   "title": "A Dawn Raid",
+   "lines": [
+    "Officials open the channel at dawn,",
+    "before St. Louis can stop them in court."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 222.74,
+   "t_out": 227.74,
+   "date": "1901",
+   "title": "A Park Gets a Name",
+   "lines": [
+    "The lakefront park is renamed for Ulysses S. Grant."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 234.6,
+   "t_out": 239.6,
+   "date": "1912",
+   "title": "Michigan Avenue Wall",
+   "lines": [
+    "Office towers line the edge of the park."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 242.09,
+   "t_out": 247.09,
+   "date": "1916",
+   "title": "The Great Migration",
+   "lines": [
+    "Black families arrive from the South.",
+    "Their numbers more than double between 1915 and 1940."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 249.3,
+   "t_out": 254.3,
+   "date": "1919",
+   "title": "Red Summer",
+   "lines": [
+    "A week of racist violence leaves 38 dead,",
+    "most of them Black."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 269.93,
+   "t_out": 274.93,
+   "date": "1927",
+   "title": "Capone's City",
+   "lines": [
+    "During Prohibition, Al Capone runs a bootlegging empire."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 276.8,
+   "t_out": 281.8,
+   "date": "1930",
+   "title": "Three Million and Rising",
+   "lines": [
+    "Downtown towers climb higher while bungalows fill the prairie."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 300.88,
+   "t_out": 305.88,
+   "date": "1943",
+   "title": "Deep Dish",
+   "lines": [
+    "Legend says Pizzeria Uno invents deep-dish pizza in 1943."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 307.13,
+   "t_out": 312.13,
+   "date": "1945",
+   "title": "The Curse of the Goat",
+   "lines": [
+    "A tavern owner and his goat are turned away at Wrigley Field.",
+    "Cubs fans blame the curse for decades."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 315.24,
+   "t_out": 320.24,
+   "date": "1950",
+   "title": "The Peak",
+   "lines": [
+    "The 1950 census counts 3,620,962 people, the most ever."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 337.46,
+   "t_out": 342.46,
+   "date": "1960",
+   "title": "Roads Through the City",
+   "lines": [
+    "The Kennedy Expressway opens, linking the Loop to O'Hare."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 343.64,
+   "t_out": 348.64,
+   "date": "1961",
+   "title": "Neighborhoods Split",
+   "lines": [
+    "Expressways cut through homes and deepen segregation."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 348.83,
+   "t_out": 353.83,
+   "date": "1962",
+   "title": "A Green River",
+   "lines": [
+    "City workers dye the river green for St. Patrick's Day.",
+    "The tradition starts here."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 383.16,
+   "t_out": 388.16,
+   "date": "1974",
+   "title": "The Tallest in the World",
+   "lines": [
+    "Sears Tower, now Willis Tower, tops out the skyline at 442 meters."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 402.88,
+   "t_out": 407.88,
+   "date": "1980",
+   "title": "A Fighter Pilot's Airport",
+   "lines": [
+    "O'Hare honors Butch O'Hare, a Navy aviator lost in World War II."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 429.46,
+   "t_out": 434.46,
+   "date": "1997",
+   "title": "Mrs. O'Leary, Cleared",
+   "lines": [
+    "126 years later, the City Council clears her and her cow."
+   ],
+   "sober": false
+  },
+  {
+   "t_in": 472.63,
+   "t_out": 477.63,
+   "date": "2023",
+   "title": "Still Building",
+   "lines": [
+    "Salesforce Tower completes the meeting point of the river."
+   ],
+   "sober": false
+  }
+ ],
+ "chapters": [
+  {
+   "t_in": 1.6,
+   "t_out": 4.4,
+   "num": "I",
+   "title": "Mud and Prairie"
+  },
+  {
+   "t_in": 62.85,
+   "t_out": 64.72,
+   "num": "II",
+   "title": "Raising the City"
+  },
+  {
+   "t_in": 92.72,
+   "t_out": 95.52,
+   "num": "III",
+   "title": "The City Burns"
+  },
+  {
+   "t_in": 128.62,
+   "t_out": 129.82,
+   "num": "IV",
+   "title": "Rising Again"
+  },
+  {
+   "t_in": 179.9,
+   "t_out": 181.96,
+   "num": "V",
+   "title": "The White City"
+  },
+  {
+   "t_in": 247.09,
+   "t_out": 249.3,
+   "num": "VI",
+   "title": "Jazz Age, Hard Age"
+  },
+  {
+   "t_in": 312.44,
+   "t_out": 315.24,
+   "num": "VII",
+   "title": "Steel and Glass"
+  }
+ ],
+ "recap": {
+  "t_in": 479.5,
+  "t_out": 499.5,
+  "text": "193 years from one spot"
+ },
+ "cta": {
+  "t_in": 499.5,
+  "t_out": 504.0,
+  "text": "Which city should grow next? Tell me in the comments"
+ },
+ "sources_card": {
+  "t_in": 504.0,
+  "t_out": 512.0,
+  "items": [
+   "Buildings: City of Chicago footprints, Cook County Assessor years built",
+   "Towers: CTBUH Skyscraper Center; outlines OpenStreetMap",
+   "Water, parks, streets: US Census TIGER, OpenStreetMap contributors",
+   "Before the 1880s the city is reconstructed: shapes and dates are estimates",
+   "History: Encyclopedia of Chicago, Chicago Public Library, US Census, WTTW",
+   "Population: census figures"
+  ],
+  "no_ai": "NO AI: every frame is rendered from open data"
+ }
+}
