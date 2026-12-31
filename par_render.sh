@@ -51,6 +51,14 @@ OUTD=out/full; [ "$TEST" = 1 ] && OUTD=out/full_test
 mkdir -p $OUTD out/night
 for d in out/par_day_*; do find $d -maxdepth 1 \( -name '*.jpg' -o -name '*.png' \) -size +0 -exec mv -f {} $OUTD/ \; ; done
 for d in out/par_night_*; do [ -d "$d" ] && find $d -maxdepth 1 \( -name '*.jpg' -o -name '*.png' \) -size +0 -exec mv -f {} out/night/ \; ; done
+# nomi uguali per tutti: build_render usa 4 o 5 cifre secondo l'ULTIMO fotogramma del suo tratto (--frames), quindi
+# oltre 9999 fotogrammi i primi tratti scrivono 0001.jpg e l'ultimo 10000.jpg: si portano tutti a $PAT (San Francisco, 31 dic)
+for d_ in $OUTD out/night; do
+  for f in $d_/*.jpg $d_/*.png; do
+    [ -e "$f" ] || continue; b=${f##*/}; x=${b##*.}; n=${b%.*}
+    w=$d_/$(printf "$PAT" $((10#$n))).$x; [ "$f" = "$w" ] || mv -f "$f" "$w"
+  done
+done
 # years.json: ogni processo scrive solo il suo tratto -> unione (stesso formato {frame: anno})
 $PY - "$OUTD" <<'PYEOF'
 import json, glob, sys
