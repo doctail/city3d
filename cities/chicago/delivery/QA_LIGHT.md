@@ -11,7 +11,8 @@
 | 3:20-3:30 | "Elevated Loop": la sopraelevata non si vede | render |
 | 6:23-6:28 | card Sears/Willis senza la torre evidente in quadro | regia |
 | 7:22-7:33 | Trump Tower non distinguibile dagli altri parallelepipedi | render |
-| 7:24-7:59 (a tratti) | "POPULATION / CENSUS" illeggibile sul lago chiaro; la linea del grafico attraversa "CENSUS" in vari punti | overlay |
+
+Corretto il 31/12: scritta popolazione e grafico ora su riquadro scuro (overlay rifatto, leggibili in tutti i 204 campioni). Il proprietario pubblica il Long senza re-render.
 
 ## Controlli superati
 - Nessun edificio o strada sull'acqua visibile; nel lago solo riempimenti e moli piatti.
@@ -21,7 +22,7 @@
 - Nessun intervallo > 10 s senza card o sosta (massimo 8,0 s, 4:53-5:01). 8:00-8:20 camera fissa: riepilogo voluto.
 
 ## Nota per il montaggio
-`montaggio/monta_kit.sh` e `.bat` hanno SAT=1.08: il CLAUDE.md vieta saturazione sopra 1. Usare SAT=1.00 (nel `.bat` va cambiata la riga). Il composito QA non applica correzioni colore.
+Comando di montaggio: `MONTAGGIO.md`. Il composito QA non applica correzioni colore.
 
 ## File
 `/home/user/athens-properties/consegne/chicago/chicago_light_ov_parte{1..4}.mp4` (128 s ciascuna: 0:00, 2:08, 4:16, 6:24).
@@ -41,6 +42,6 @@
 - 5:31-5:58 `out/qa_light_chicago/sheet_11.jpg` => OK
 - 6:01-6:29 `out/qa_light_chicago/sheet_12.jpg` => Willis: card 6:23-6:28 senza torre evidente in quadro
 - 6:31-6:59 `out/qa_light_chicago/sheet_13.jpg` => OK
-- 7:01-7:29 `out/qa_light_chicago/sheet_14.jpg` => Trump Tower 7:22-7:33 non distinguibile; scritta popolazione illeggibile 7:24-7:30
-- 7:31-7:59 `out/qa_light_chicago/sheet_15.jpg` => scritta popolazione illeggibile su lago chiaro 7:41-7:59
+- 7:01-7:29 `out/qa_light_chicago/sheet_14.jpg` => Trump Tower 7:22-7:33 non distinguibile
+- 7:31-7:59 `out/qa_light_chicago/sheet_15.jpg` => OK
 - 8:01-8:29 `out/qa_light_chicago/sheet_16.jpg` => OK
