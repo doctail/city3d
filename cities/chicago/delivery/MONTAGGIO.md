@@ -1,6 +1,11 @@
 # Montaggio Chicago (cmd Windows, una riga per comando)
 In `C:\Users\farig\Downloads`. Il Long resta com'e' (nessun re-render). Filtro colore del canale (saturazione 0,80).
 
+## Overlay in due parti (solo se hai scaricato chicago_overlay_0.webm e _1.webm)
+```
+cd /d C:\Users\farig\Downloads && (echo file chicago_overlay_0.webm& echo file chicago_overlay_1.webm)>ov.txt && ffmpeg -y -f concat -i ov.txt -c copy chicago_overlay.webm
+```
+
 ## Long
 File: chicago_full.mp4 (pod), chicago_overlay.webm e chicago_fx.m4a (consegne/chicago), le due musiche. Uscita: chicago_finale.mp4 (512 s).
 ```
