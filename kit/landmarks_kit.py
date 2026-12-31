@@ -1794,6 +1794,7 @@ def castle(ctx):
 import kit.presets_firenze   # noqa: E402,F401  (preset 'firenze_*', opt-in)
 import kit.presets_firenze_terr   # noqa: E402,F401
 import kit.presets_firenze_extra  # noqa: E402,F401
+import kit.presets_boston   # noqa: E402,F401  (preset 'boston_*', opt-in)
 import kit.presets_chicago   # noqa: E402,F401
 
 # ================================================================== anni, impronte, assemblaggio
@@ -1961,11 +1962,11 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
     ctx = Ctx(name, F, prm, fp, line, bh, style)
     y_first = min(q['y'] for q in _phases(lm))
     win = prm.get('windows')
-    if win is None: win = not (kind in STONE_KINDS or (kind in STONE_BEFORE and y_first < STONE_BEFORE[kind]))
+    if win is None: win = not (kind in STONE_KINDS or kind.startswith('bdx_') or (kind in STONE_BEFORE and y_first < STONE_BEFORE[kind]))
     ctx.windows = bool(win)
     B = PRESETS[kind](ctx)
     parts = assign_years(B.parts, lm)
-    if kind.startswith(('genova_', 'firenze_')):
+    if kind.startswith(('genova_', 'firenze_', 'bdx_')):
         for p in parts: p.setdefault('gz', [_r2(F.cx), _r2(F.cy)])   # base rigida unica sul rilievo (i preset lunghi la danno a conci)
     for p in parts: p['name'] = name
     parts = [dict(sorted(p.items())) for p in parts]
@@ -2000,7 +2001,7 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
         tp = max(parts, key=part_top) if parts else None
         if tp is not None and kind in ('cathedral', 'church', 'church_dome', 'central_church', 'bell_tower', 'campanile'):
             s = part_shape(tp); lx, ly = (s.centroid.x, s.centroid.y) if s is not None else (lx, ly)
-        label = {'name': lm.get('label_name', name), 'x': round(lx, 1), 'y': round(ly, 1), 'z': round(top, 1), 'from': round(min(ys), 2) if ys else None}
+        label = {'name': lm.get('label_name', name), 'x': round(lx, 1), 'y': round(ly, 1), 'z': round(float(lm.get('label_z', top)), 1), 'from': round(min(ys), 2) if ys else None}
         if ds and len(ds) == len(parts): label['to'] = round(max(ds), 2)
         if lm.get('icon'): label['icon'] = lm['icon']
     return parts, clear, label
@@ -2083,6 +2084,8 @@ def main(argv=None):
         build(a[1], a[2] if len(a) > 2 else None); return 0
     print(__doc__); return 2
 
+
+from . import bordeaux_presets  # noqa: E402,F401  (preset 'bdx_*')
 
 if __name__ == '__main__':
     from kit.landmarks_kit import main as _main   # stesso modulo dei preset esterni (kit/presets_firenze.py)

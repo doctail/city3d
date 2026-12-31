@@ -469,6 +469,12 @@ if LM:   # monumenti modellati: gli edifici (veri e storici) dentro le loro impr
             for b_ in blds:
                 if b_.get('kit') == 'clear' and c_['y'] - 1.0 <= b_.get('d', 99999) <= c_['y']: b_['_fine'] = True
         blds = [b_ for b_ in blds if b_.get('d', 99999) > b_['y']]
+    for x_, y_, a_, b_, yr_ in CITY.get('bld_clear', []):   # opt-in (Bordeaux, stadio): via dall'anno yr gli edifici che TOCCANO l'ellisse (x, y, a, b); il clear normale guarda solo il baricentro
+        from shapely import affinity as _af
+        el_ = _prep(_af.scale(Point(x_, y_).buffer(1.0, 64), a_, b_, origin=(x_, y_)))
+        for b__ in blds:
+            if el_.intersects(Polygon(b__['r'])): b__['d'] = min(b__.get('d', 99999), yr_)
+        blds = [b__ for b__ in blds if b__.get('d', 99999) > b__['y']]
     log('monumenti:', len(LM['parts']), 'parti; tolti', _n0 - len(blds), 'edifici nelle impronte')
     if _ref:
         _kept = {id(b_) for b_ in blds}; blds = []; _ng = 0
@@ -1435,7 +1441,14 @@ if parks:
     rv = TN.new('FunctionNodeRandomValue'); rv.data_type = 'FLOAT'
     fl = [x for x in rv.inputs if x.type == 'VALUE' and x.name in ('Min', 'Max')]; fl[0].default_value = CITY.get('tree_scale', [3.5, 6.5])[0]; fl[1].default_value = CITY.get('tree_scale', [3.5, 6.5])[1]
     rvo = [x for x in rv.outputs if x.type == 'VALUE'][0]
-    ip = TN.new('GeometryNodeInstanceOnPoints'); TL(dp.outputs['Points'], ip.inputs['Points']); TL(oi.outputs['Geometry'], ip.inputs['Instance']); TL(rvo, ip.inputs['Scale'])
+    pts_ = dp.outputs['Points']
+    for x_, y_, r_ in CITY.get('tree_clear', []):   # opt-in (Bordeaux, stadio): niente alberi entro r m da (x, y); assente = invariato
+        ps_ = TN.new('GeometryNodeInputPosition'); ds_ = TN.new('ShaderNodeVectorMath'); ds_.operation = 'DISTANCE'
+        mz_ = TN.new('ShaderNodeVectorMath'); mz_.operation = 'MULTIPLY'; mz_.inputs[1].default_value = (1, 1, 0); TL(ps_.outputs[0], mz_.inputs[0])
+        TL(mz_.outputs[0], ds_.inputs[0]); ds_.inputs[1].default_value = (x_, y_, 0)
+        lt_ = TN.new('ShaderNodeMath'); lt_.operation = 'LESS_THAN'; lt_.inputs[1].default_value = r_; TL(ds_.outputs['Value'], lt_.inputs[0])
+        dg_ = TN.new('GeometryNodeDeleteGeometry'); TL(pts_, dg_.inputs['Geometry']); TL(lt_.outputs[0], dg_.inputs['Selection']); pts_ = dg_.outputs['Geometry']
+    ip = TN.new('GeometryNodeInstanceOnPoints'); TL(pts_, ip.inputs['Points']); TL(oi.outputs['Geometry'], ip.inputs['Instance']); TL(rvo, ip.inputs['Scale'])
     tr_ = TN.new('GeometryNodeTranslateInstances'); tr_.inputs['Translation'].default_value = (0, 0, CITY.get('tree_lift', 4)); TL(ip.outputs[0], tr_.inputs['Instances'])
     jg = TN.new('GeometryNodeJoinGeometry'); TL(tr_.outputs[0], jg.inputs[0]); TL(i_.outputs[0], jg.inputs[0])
     rz_ = TN.new('GeometryNodeRealizeInstances'); TL(jg.outputs[0], rz_.inputs[0]); TL(rz_.outputs[0], o_.inputs[0])
@@ -2115,7 +2128,15 @@ if _NG:
     _out = _N['Material Output']; _add = _N.new('ShaderNodeAddShader'); _L(_out.inputs['Surface'].links[0].from_socket, _add.inputs[0]); _L(_em.outputs[0], _add.inputs[1]); _L(_add.outputs[0], _out.inputs['Surface'])
     _n = 0
     for p_ in PARTS:
-        if p_['nm'] in _NG['names'] and len(p_['obj'].data.materials): p_['obj'].data.materials[0] = _gm; _n += 1
+        if p_['nm'] in _NG['names'] and len(p_['obj'].data.materials):
+            _s = (_NG.get('per') or {}).get(p_['nm']); _m = _gm
+            if _s:   # opt-in: forza propria (Fenway visto dall'alto: facce orizzontali)
+                _m = bpy.data.materials.get('city_glow_' + p_['nm'])
+                if _m is None:
+                    _m = _gm.copy(); _m.name = 'city_glow_' + p_['nm']
+                    for _nd in _m.node_tree.nodes:
+                        if _nd.type == 'MATH' and abs(_nd.inputs[1].default_value - float(_NG['strength'])) < 1e-6 and not _nd.inputs[1].is_linked: _nd.inputs[1].default_value = float(_s)
+            p_['obj'].data.materials[0] = _m; _n += 1
     for rm_ in RMS:   # modelli veri (David): stesso materiale illuminato, hanno gia' i colori per vertice
         if any(x_ in _NG['names'] for x_ in rm_['nm']): rm_['obj'].data.materials[0] = _gm; _n += 1
     log('night_glow: oggetti illuminati', _n)

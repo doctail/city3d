@@ -237675,22 +237675,47 @@
   },
   {
    "name": "Old North Church",
-   "kind": "church",
+   "kind": "boston_old_north",
    "at": [
-    42.36634,
-    -71.05447
+    42.366331,
+    -71.054577
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "l": 30,
-    "w": 17,
-    "nave_h": 13,
-    "tower_h": 53
+    "ang": -31.5,
+    "windows": false
    },
    "phases": [
     {
-     "y": 1721,
-     "y1": 1723
+     "y": 1723,
+     "y1": 1724,
+     "groups": [
+      "tower",
+      "church"
+     ]
+    },
+    {
+     "y": 1740,
+     "y1": 1741,
+     "groups": [
+      "spire1"
+     ],
+     "d": 1804.8
+    },
+    {
+     "y": 1806,
+     "y1": 1807,
+     "groups": [
+      "spire2"
+     ],
+     "d": 1954.66
+    },
+    {
+     "y": 1955,
+     "y1": 1955.8,
+     "groups": [
+      "spire3"
+     ]
     }
    ],
    "label": true,
@@ -237724,22 +237749,60 @@
   },
   {
    "name": "Massachusetts State House",
-   "kind": "church_dome",
+   "kind": "boston_state_house",
    "at": [
-    42.35873,
-    -71.06373
+    42.358168,
+    -71.063683
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "size": 52,
-    "base_h": 22,
-    "drum_r": 10,
-    "dome_c": "gold"
+    "windows": false
    },
    "phases": [
     {
      "y": 1796,
-     "y1": 1798
+     "y1": 1798,
+     "groups": [
+      "bulfinch",
+      "lantern"
+     ]
+    },
+    {
+     "y": 1797.8,
+     "y1": 1798,
+     "groups": [
+      "dome_wood"
+     ],
+     "d": 1802
+    },
+    {
+     "y": 1802,
+     "y1": 1802.1,
+     "groups": [
+      "dome_copper"
+     ],
+     "d": 1874
+    },
+    {
+     "y": 1874,
+     "y1": 1874.1,
+     "groups": [
+      "dome_gold"
+     ]
+    },
+    {
+     "y": 1893,
+     "y1": 1895,
+     "groups": [
+      "rear1895"
+     ]
+    },
+    {
+     "y": 1914,
+     "y1": 1917,
+     "groups": [
+      "wings1917"
+     ]
     }
    ],
    "label": true,
@@ -237804,22 +237867,76 @@
   },
   {
    "name": "Fenway Park",
-   "kind": "stadium",
+   "kind": "boston_fenway",
    "at": [
     42.34666,
-    -71.09722
+    -71.097224
    ],
    "footprint": "none",
    "params": {
-    "a_out": 100,
-    "b_out": 85,
-    "h": 16,
-    "roof": false
+    "windows": false
    },
    "phases": [
     {
-     "y": 1910,
-     "y1": 1912
+     "y": 1911,
+     "y1": 1912.3,
+     "groups": [
+      "field",
+      "facade"
+     ]
+    },
+    {
+     "y": 1911.2,
+     "y1": 1912.3,
+     "groups": [
+      "wood"
+     ],
+     "d": 1934
+    },
+    {
+     "y": 1911.5,
+     "y1": 1912.3,
+     "groups": [
+      "wall12"
+     ],
+     "d": 1934
+    },
+    {
+     "y": 1934,
+     "y1": 1934.8,
+     "groups": [
+      "concrete"
+     ]
+    },
+    {
+     "y": 1934.2,
+     "y1": 1934.8,
+     "groups": [
+      "wall34"
+     ],
+     "d": 1947
+    },
+    {
+     "y": 1946,
+     "y1": 1947,
+     "groups": [
+      "press"
+     ]
+    },
+    {
+     "y": 1947,
+     "y1": 1947.6,
+     "groups": [
+      "wall47",
+      "lights"
+     ]
+    },
+    {
+     "y": 2003,
+     "y1": 2003.5,
+     "groups": [
+      "monster"
+     ]
     }
    ],
    "label": true,
@@ -237831,21 +237948,38 @@
   },
   {
    "name": "Custom House Tower",
-   "kind": "tower_square",
+   "kind": "boston_custom_house",
    "at": [
-    42.3591,
-    -71.0534
+    42.359042,
+    -71.053562
    ],
-   "footprint": "auto",
+   "footprint": "none",
    "params": {
-    "h": 151,
-    "w": 22,
-    "c": "stone"
+    "ang": 12.4,
+    "windows": false
    },
    "phases": [
     {
+     "y": 1837,
+     "y1": 1847,
+     "groups": [
+      "base"
+     ]
+    },
+    {
+     "y": 1844,
+     "y1": 1847,
+     "groups": [
+      "dome37"
+     ],
+     "d": 1913
+    },
+    {
      "y": 1913,
-     "y1": 1915
+     "y1": 1915,
+     "groups": [
+      "tower"
+     ]
     }
    ],
    "label": true,

@@ -98,13 +98,13 @@ def lm(name, kind, lat, lon, y, params, src, fp='auto', label=None, demolished=N
     return d
 LANDMARKS = [
     lm('Old State House', 'church', 42.35876, -71.05783, 1713, {'l': 34, 'w': 12, 'nave_h': 11, 'tower_h': 24}, 'W_OldStateHouse'),
-    lm('Old North Church', 'church', 42.36634, -71.05447, 1723, {'l': 30, 'w': 17, 'nave_h': 13, 'tower_h': 53}, 'W_OldNorth'),
+    dict(lm('Old North Church', 'boston_old_north', 42.366331, -71.054577, 1723, {'ang': -31.5, 'windows': False}, 'W_OldNorth', fp='none'), phases=[{'y': 1723, 'y1': 1724, 'groups': ['tower', 'church']}, {'y': 1740, 'y1': 1741, 'groups': ['spire1'], 'd': 1804.8}, {'y': 1806, 'y1': 1807, 'groups': ['spire2'], 'd': 1954.66}, {'y': 1955, 'y1': 1955.8, 'groups': ['spire3']}]),
     lm('Faneuil Hall', 'hall_market', 42.36004, -71.05618, 1742, {}, 'W_Faneuil'),
-    lm('Massachusetts State House', 'church_dome', 42.35873, -71.06373, 1798, {'size': 52, 'base_h': 22, 'drum_r': 10, 'dome_c': 'gold'}, 'W_StateHouse'),
+    dict(lm('Massachusetts State House', 'boston_state_house', 42.358168, -71.063683, 1798, {'windows': False}, 'W_StateHouse', fp='none'), phases=[{'y': 1796, 'y1': 1798, 'groups': ['bulfinch', 'lantern']}, {'y': 1797.8, 'y1': 1798, 'groups': ['dome_wood'], 'd': 1802}, {'y': 1802, 'y1': 1802.1, 'groups': ['dome_copper'], 'd': 1874}, {'y': 1874, 'y1': 1874.1, 'groups': ['dome_gold']}, {'y': 1893, 'y1': 1895, 'groups': ['rear1895']}, {'y': 1914, 'y1': 1917, 'groups': ['wings1917']}]),
     lm('Bunker Hill Monument', 'tower_square', 42.37634, -71.06075, 1843, {'h': 67, 'w': 9, 'c': 'stone', 'belfry': False}, 'W_BunkerHill', fp='none'),
     lm('Trinity Church', 'church_dome', 42.34996, -71.07548, 1877, {'size': 40, 'base_h': 20, 'drum_r': 8}, 'W_Trinity'),
-    lm('Fenway Park', 'stadium', 42.34666, -71.09722, 1912, {'a_out': 100, 'b_out': 85, 'h': 16, 'roof': False}, 'W_Fenway', fp='none'),
-    lm('Custom House Tower', 'tower_square', 42.35910, -71.05340, 1915, {'h': 151, 'w': 22, 'c': 'stone'}, 'W_CustomHouse'),
+    dict(lm('Fenway Park', 'boston_fenway', 42.34666, -71.097224, 1912, {'windows': False}, 'W_Fenway', fp='none'), phases=[{'y': 1911, 'y1': 1912.3, 'groups': ['field', 'facade']}, {'y': 1911.2, 'y1': 1912.3, 'groups': ['wood'], 'd': 1934}, {'y': 1911.5, 'y1': 1912.3, 'groups': ['wall12'], 'd': 1934}, {'y': 1934, 'y1': 1934.8, 'groups': ['concrete']}, {'y': 1934.2, 'y1': 1934.8, 'groups': ['wall34'], 'd': 1947}, {'y': 1946, 'y1': 1947, 'groups': ['press']}, {'y': 1947, 'y1': 1947.6, 'groups': ['wall47', 'lights']}, {'y': 2003, 'y1': 2003.5, 'groups': ['monster']}]),
+    dict(lm('Custom House Tower', 'boston_custom_house', 42.359042, -71.053562, 1847, {'ang': 12.4, 'windows': False}, 'W_CustomHouse', fp='none'), phases=[{'y': 1837, 'y1': 1847, 'groups': ['base']}, {'y': 1844, 'y1': 1847, 'groups': ['dome37'], 'd': 1913}, {'y': 1913, 'y1': 1915, 'groups': ['tower']}]),
     lm('Prudential Tower', 'skyscraper', 42.34714, -71.08248, 1964, {'h': 228, 'crown': 'mast'}, 'W_Prudential'),
     lm('200 Clarendon (Hancock Tower)', 'skyscraper', 42.34938, -71.07479, 1976, {'h': 241, 'setbacks': []}, 'W_Hancock', label='John Hancock Tower'),
 ]
