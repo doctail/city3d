@@ -9,7 +9,7 @@ EVOLUTION OF TOULOUSE | 3D City Timelapse (10 BC–NOW) | No AI
 ### Description (en)
 Good stone was far away, river clay was everywhere: so Toulouse became the Pink City. Watch it grow along the Garonne for 2,036 years, from Roman Tolosa to Airbus.
 
-NO AI imagery. Every frame is rendered from open data. From 1919 buildings appear by the construction year in the French national building database (BDNB); missing years are estimated. Before 1919 the city is an approximate reconstruction, labeled on screen "RECONSTRUCTION · APPROXIMATE". Monuments are simplified 3D models. Population figures are estimates until the censuses.
+NO AI imagery. Every frame is rendered from open data. From 1919, where the French national building database (BDNB) records a construction year, buildings appear in that year. Before 1919 the city is an approximate reconstruction, labeled on screen "RECONSTRUCTION · APPROXIMATE". Monuments are simplified 3D models. Population figures are estimates until the censuses.
 
 Which city should grow next? Tell me in the comments. And if something is wrong or missing in your neighborhood, tell me that too.
 
@@ -43,7 +43,7 @@ SOURCES AND LICENSES
 ### Description (fr)
 La pierre était loin, l'argile de la Garonne partout : Toulouse est devenue la Ville rose. Regardez-la grandir pendant 2 036 ans, de Tolosa à Airbus.
 
-SANS IA. Chaque image est calculée à partir de données ouvertes. À partir de 1919, les bâtiments apparaissent selon l'année de construction de la base nationale des bâtiments (BDNB) ; les années manquantes sont estimées. Avant 1919, la ville est une reconstitution approximative, signalée à l'écran. Les monuments sont des modèles 3D simplifiés. La population est une estimation jusqu'aux recensements.
+SANS IA. Chaque image est calculée à partir de données ouvertes. À partir de 1919, lorsque la base nationale des bâtiments (BDNB) indique une année de construction, le bâtiment apparaît cette année-là. Avant 1919, la ville est une reconstitution approximative, signalée à l'écran. Les monuments sont des modèles 3D simplifiés. La population est une estimation jusqu'aux recensements.
 
 Quelle ville doit grandir ensuite ? Dites-le en commentaire, et signalez-moi toute erreur dans votre quartier.
 
@@ -77,7 +77,7 @@ EVOLUCIÓN DE TOULOUSE | Timelapse 3D de la ciudad (10 a. C.–HOY) | Sin IA
 ### Description (es)
 La piedra quedaba lejos y la arcilla del río estaba en todas partes: así Toulouse se volvió la Ciudad Rosa. Mírala crecer durante 2036 años, de la Tolosa romana a Airbus.
 
-SIN IA. Cada fotograma se genera con datos abiertos. Desde 1919 los edificios aparecen según el año de construcción de la base nacional francesa de edificios (BDNB); los años que faltan son estimados. Antes de 1919 la ciudad es una reconstrucción aproximada, indicada en pantalla. Los monumentos son modelos 3D simplificados. La población son estimaciones hasta los censos.
+SIN IA. Cada fotograma se genera con datos abiertos. Desde 1919, cuando la base nacional francesa de edificios (BDNB) registra el año de construcción, el edificio aparece ese año. Antes de 1919 la ciudad es una reconstrucción aproximada, indicada en pantalla. Los monumentos son modelos 3D simplificados. La población son estimaciones hasta los censos.
 
 ¿Qué ciudad debería crecer la próxima? Dímelo en los comentarios, y avísame si ves un error.
 
@@ -111,7 +111,7 @@ EVOLUZIONE DI TOLOSA | Timelapse 3D della città (10 a.C.–OGGI) | Senza IA
 ### Description (it)
 La pietra era lontana, l'argilla del fiume era ovunque: così Tolosa è diventata la Città Rosa. Guardala crescere per 2.036 anni, dalla Tolosa romana ad Airbus.
 
-SENZA IA. Ogni fotogramma è generato da dati aperti. Dal 1919 gli edifici compaiono secondo l'anno di costruzione della banca dati nazionale francese (BDNB); gli anni mancanti sono stimati. Prima del 1919 la città è una ricostruzione approssimata, segnalata a schermo. I monumenti sono modelli 3D semplificati. La popolazione è una stima fino ai censimenti.
+SENZA IA. Ogni fotogramma è generato da dati aperti. Dal 1919, quando la banca dati nazionale francese (BDNB) riporta l'anno di costruzione, l'edificio compare in quell'anno. Prima del 1919 la città è una ricostruzione approssimata, segnalata a schermo. I monumenti sono modelli 3D semplificati. La popolazione è una stima fino ai censimenti.
 
 Quale città deve crescere dopo? Dimmelo nei commenti, e segnalami gli errori.
 
@@ -145,7 +145,7 @@ ENTWICKLUNG VON TOULOUSE | 3D-Zeitraffer (10 v. Chr.–HEUTE) | Ohne KI
 ### Description (de)
 Stein war weit weg, Flusslehm gab es überall: So wurde Toulouse zur rosa Stadt. Sieh 2.036 Jahre Wachstum, vom römischen Tolosa bis Airbus.
 
-OHNE KI. Jedes Bild wird aus offenen Daten gerechnet. Ab 1919 erscheinen die Gebäude nach dem Baujahr der französischen Gebäudedatenbank (BDNB); fehlende Jahre sind geschätzt. Vor 1919 ist die Stadt eine ungefähre Rekonstruktion, auf dem Bildschirm gekennzeichnet. Die Bauwerke sind vereinfachte 3D-Modelle. Einwohnerzahlen sind bis zu den Volkszählungen Schätzungen.
+OHNE KI. Jedes Bild wird aus offenen Daten gerechnet. Ab 1919 erscheinen Gebäude in dem Baujahr, das die französische Gebäudedatenbank (BDNB) nennt, sofern eines erfasst ist. Vor 1919 ist die Stadt eine ungefähre Rekonstruktion, auf dem Bildschirm gekennzeichnet. Die Bauwerke sind vereinfachte 3D-Modelle. Einwohnerzahlen sind bis zu den Volkszählungen Schätzungen.
 
 Welche Stadt soll als Nächstes wachsen? Schreib es in die Kommentare und melde mir Fehler.
 
@@ -179,7 +179,7 @@ EVOLUÇÃO DE TOULOUSE | Timelapse 3D da cidade (10 a.C.–HOJE) | Sem IA
 ### Description (pt-BR)
 A pedra ficava longe e a argila do rio estava por toda parte: assim Toulouse virou a Cidade Rosa. Veja 2.036 anos de crescimento, da Tolosa romana à Airbus.
 
-SEM IA. Cada quadro é gerado com dados abertos. A partir de 1919 os prédios aparecem pelo ano de construção da base nacional francesa (BDNB); os anos ausentes são estimados. Antes de 1919 a cidade é uma reconstrução aproximada, indicada na tela. Os monumentos são modelos 3D simplificados. A população é estimada até os censos.
+SEM IA. Cada quadro é gerado com dados abertos. A partir de 1919, quando a base nacional francesa (BDNB) registra o ano de construção, o prédio aparece nesse ano. Antes de 1919 a cidade é uma reconstrução aproximada, indicada na tela. Os monumentos são modelos 3D simplificados. A população é estimada até os censos.
 
 Qual cidade deve crescer a seguir? Conte nos comentários e avise se houver um erro.
 
