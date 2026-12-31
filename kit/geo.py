@@ -20,12 +20,15 @@ def load_story(slug_or_path):
 def apply_preset(s):
     """regia.preset="story_first" (22/12/2026, KIT: REGIA_STORY_FIRST.md): si parte dal passato (niente "oggi" +
     riavvolgimento), camera alta che tiene la citta' in campo, niente notte, cartello compatto, recap di 20 s.
+    Durata: numero esplicito in regia.duration = invariata; assente o "auto" = dai cartelli.
     Idempotente; senza la chiave la story resta identica."""
     R = s.get('regia') or {}
     if R.get('preset') != 'story_first': return s
     y0 = s['city']['start_year']
     R['pacing'] = 'story'; R['camera'] = 'orbit_high'; R['night'] = False
-    if not isinstance(R.get('duration'), (int, float)) or not R['duration']: R['duration'] = 660
+    if not isinstance(R.get('duration'), (int, float)) or not R['duration']:   # nessuna durata fissa (proprietario, 30/12/2026): la decide il contenuto
+        n_ = len((s.get('montaggio') or {}).get('cards') or [])
+        if n_: R['duration'] = round(n_ * 10.7 + 20); R['duration_computed'] = True   # 10,7 s a cartello + recap 20 s
     R['open'] = {**(R.get('open') or {}), 'year': y0, 'rewind_to': y0, 'hold': 0.5, 'title_t': 1.0}
     R['open'].setdefault('story_lead', 3.4)
     M = s.setdefault('montaggio', {})

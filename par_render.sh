@@ -11,7 +11,7 @@ cd "$(dirname "$0")"
 CITY=${CITY:?serve CITY=<slug>}; PAR=${PAR:-3}
 T0=$(date +%s); step(){ echo; echo "=== $1  ($(( $(date +%s) - T0 ))s) ==="; }
 if [ -z "${PAR_SKIP_PREP:-}" ]; then
-  MODE=par; source <(sed '/^cover(){/,$d' run.sh)   # PY, D, SCHED, CARGS, NF, NT, SCHED_N, PAT, DEV (stessa preparazione di run.sh)
+  MODE=par; source <(sed '/^cover(){/,$d' run.sh; echo :)   # PY, D, SCHED, CARGS, NF, NT, SCHED_N, PAT, DEV (stessa preparazione di run.sh)
   cd /workspace/city3d
 else
   PY=${PY:-python3}; D=data_$CITY; SCHED=schedule_$CITY.json; CARGS="--city city_$CITY.json"; DEV=${DEV:-CPU}
@@ -51,14 +51,7 @@ OUTD=out/full; [ "$TEST" = 1 ] && OUTD=out/full_test
 mkdir -p $OUTD out/night
 for d in out/par_day_*; do find $d -maxdepth 1 \( -name '*.jpg' -o -name '*.png' \) -size +0 -exec mv -f {} $OUTD/ \; ; done
 for d in out/par_night_*; do [ -d "$d" ] && find $d -maxdepth 1 \( -name '*.jpg' -o -name '*.png' \) -size +0 -exec mv -f {} out/night/ \; ; done
-# nomi uguali per tutti: build_render usa 4 o 5 cifre secondo l'ULTIMO fotogramma del suo tratto (--frames), quindi
-# oltre 9999 fotogrammi i primi tratti scrivono 0001.jpg e l'ultimo 10000.jpg: si portano tutti a $PAT (San Francisco, 31 dic)
-for d_ in $OUTD out/night; do
-  for f in $d_/*.jpg $d_/*.png; do
-    [ -e "$f" ] || continue; b=${f##*/}; x=${b##*.}; n=${b%.*}
-    w=$d_/$(printf "$PAT" $((10#$n))).$x; [ "$f" = "$w" ] || mv -f "$f" "$w"
-  done
-done
+[ "$PAT" = "%05d" ] && for f in $OUTD/????.jpg; do [ -e "$f" ] && mv "$f" "$OUTD/0${f##*/}"; done   # il 1o tratto (fine <= 9999) scrive nomi a 4 cifre: uniformare prima di ffmpeg
 # years.json: ogni processo scrive solo il suo tratto -> unione (stesso formato {frame: anno})
 $PY - "$OUTD" <<'PYEOF'
 import json, glob, sys

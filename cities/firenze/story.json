@@ -1,0 +1,6496 @@
+{
+ "version": 1,
+ "city": {
+  "slug": "firenze",
+  "name": "Florence",
+  "country": "Italy",
+  "lat0": 43.7714,
+  "lon0": 11.2541,
+  "radius_m": 9000,
+  "start_year": -59,
+  "end_year": 2026,
+  "title": "Florence: One Dome, One Gold Coin and a River That Fights Back | 2,000 Years in a 3D Timelapse",
+  "data_source": "custom",
+  "data_dir": "data_firenze",
+  "style_preset": "mediterranean",
+  "population": [
+   [
+    -59,
+    2000,
+    "rough estimate"
+   ],
+   [
+    100,
+    12000,
+    "historical estimate"
+   ],
+   [
+    550,
+    1000,
+    "historical estimate"
+   ],
+   [
+    1078,
+    15000,
+    "rough estimate"
+   ],
+   [
+    1175,
+    25000,
+    "historical estimate"
+   ],
+   [
+    1300,
+    100000,
+    "historical estimate"
+   ],
+   [
+    1348,
+    50000,
+    "rough estimate"
+   ],
+   [
+    1427,
+    40000,
+    "historical estimate"
+   ],
+   [
+    1552,
+    60000,
+    "census"
+   ],
+   [
+    1861,
+    150864,
+    "census"
+   ],
+   [
+    1871,
+    201138,
+    "census"
+   ],
+   [
+    1901,
+    236635,
+    "census"
+   ],
+   [
+    1931,
+    304160,
+    "census"
+   ],
+   [
+    1951,
+    374625,
+    "census"
+   ],
+   [
+    1971,
+    457803,
+    "census"
+   ],
+   [
+    1991,
+    403294,
+    "census"
+   ],
+   [
+    2001,
+    356118,
+    "census"
+   ],
+   [
+    2021,
+    361619,
+    "census"
+   ]
+  ],
+  "pop_conf": [
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "medium",
+   "low",
+   "medium",
+   "medium",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high"
+  ],
+  "pop_src": [
+   "S2",
+   "S4",
+   "S61",
+   "S58"
+  ],
+  "eras": [
+   [
+    -59,
+    "Roman Florentia",
+    "#c9a24a"
+   ],
+   [
+    476,
+    "Early Middle Ages",
+    "#9c7a52"
+   ],
+   [
+    1115,
+    "Free commune",
+    "#b5654a"
+   ],
+   [
+    1434,
+    "Renaissance",
+    "#a03a3a"
+   ],
+   [
+    1569,
+    "Grand Duchy",
+    "#7c8fb0"
+   ],
+   [
+    1861,
+    "Modern Italy",
+    "#c98a4a"
+   ],
+   [
+    1946,
+    "Republic",
+    "#c9c1b0"
+   ]
+  ],
+  "data_reliable_from": 1800,
+  "polities": [
+   {
+    "y": -59,
+    "name": "Roman colony · Republic",
+    "flag_colors": [
+     "#a50f15",
+     "#d4af37"
+    ],
+    "src": [
+     "S1",
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": -27,
+    "name": "Roman Empire",
+    "flag_colors": [
+     "#a50f15",
+     "#d4af37"
+    ],
+    "src": [
+     "S62"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 476,
+    "name": "Kingdoms of Odoacer and the Goths",
+    "flag_colors": [
+     "#6b4f2a",
+     "#c9a24a"
+    ],
+    "src": [
+     "S63"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 541,
+    "name": "Byzantine rule",
+    "flag_colors": [
+     "#5b2a6e",
+     "#d4af37"
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 570,
+    "name": "Lombard rule",
+    "flag_colors": [
+     "#2e5339",
+     "#c9a24a"
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 774,
+    "name": "Frankish March of Tuscany",
+    "flag_colors": [
+     "#1f4e8c",
+     "#d4af37"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1115,
+    "name": "Free Commune",
+    "flag_colors": [
+     "#f4f1ea",
+     "#c1121f"
+    ],
+    "src": [
+     "S4",
+     "S2"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1250,
+    "name": "Primo Popolo",
+    "flag_colors": [
+     "#f4f1ea",
+     "#c1121f"
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1260,
+    "name": "Ghibelline rule",
+    "flag_colors": [
+     "#c1121f",
+     "#f4f1ea"
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1267,
+    "name": "Guelfs under Charles of Anjou",
+    "flag_colors": [
+     "#1f4e8c",
+     "#d4af37"
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1282,
+    "name": "Republic of the Guilds",
+    "flag_colors": [
+     "#f4f1ea",
+     "#c1121f"
+    ],
+    "src": [
+     "S2"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1342,
+    "name": "Duke of Athens",
+    "flag_colors": [
+     "#1f4e8c",
+     "#f4f1ea"
+    ],
+    "src": [
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1343,
+    "name": "Republic of Florence",
+    "flag_colors": [
+     "#f4f1ea",
+     "#c1121f"
+    ],
+    "src": [
+     "S37"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1378,
+    "name": "Ciompi government",
+    "flag_colors": [
+     "#8c1c13",
+     "#f4f1ea"
+    ],
+    "src": [
+     "S36"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1382,
+    "name": "Republic · the oligarchs",
+    "flag_colors": [
+     "#f4f1ea",
+     "#c1121f"
+    ],
+    "src": [
+     "S36",
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1434,
+    "name": "Republic · the Medici",
+    "flag_colors": [
+     "#c1121f",
+     "#d4af37"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1494,
+    "name": "Republic restored · Savonarola",
+    "flag_colors": [
+     "#f4f1ea",
+     "#c1121f"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1512,
+    "name": "The Medici return",
+    "flag_colors": [
+     "#c1121f",
+     "#d4af37"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1527,
+    "name": "The last Republic",
+    "flag_colors": [
+     "#f4f1ea",
+     "#c1121f"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1532,
+    "name": "Duchy of Florence",
+    "flag_colors": [
+     "#c1121f",
+     "#d4af37"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1569,
+    "name": "Grand Duchy of Tuscany · Medici",
+    "flag_colors": [
+     "#ffffff",
+     "#b0171f"
+    ],
+    "src": [
+     "S43"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1737,
+    "name": "Grand Duchy · Habsburg-Lorraine",
+    "flag_colors": [
+     "#ffffff",
+     "#b0171f"
+    ],
+    "src": [
+     "S43"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1799,
+    "name": "French occupation",
+    "flag_colors": [
+     "#0055a4",
+     "#ffffff",
+     "#ef4135"
+    ],
+    "src": [
+     "S43"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1801,
+    "name": "Kingdom of Etruria",
+    "flag_colors": [
+     "#b0171f",
+     "#f4f1ea"
+    ],
+    "src": [
+     "S43"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1808,
+    "name": "French Empire",
+    "flag_colors": [
+     "#0055a4",
+     "#ffffff",
+     "#ef4135"
+    ],
+    "src": [
+     "S43"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1814,
+    "name": "Grand Duchy · Habsburg-Lorraine",
+    "flag_colors": [
+     "#ffffff",
+     "#b0171f"
+    ],
+    "src": [
+     "S43"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1859,
+    "name": "Provisional Government of Tuscany",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "S43"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1860,
+    "name": "Kingdom of Sardinia",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "S43"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1861,
+    "name": "Kingdom of Italy",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1922,
+    "name": "Kingdom of Italy · Fascism",
+    "flag_colors": [
+     "#1a1a1a",
+     "#ce2b37"
+    ],
+    "src": [
+     "S64"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1943.7,
+    "name": "German occupation",
+    "flag_colors": [
+     "#3a3a3a",
+     "#8c1c13"
+    ],
+    "src": [
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1944.61,
+    "name": "Liberation",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "S21",
+     "S4"
+    ],
+    "conf": "medium"
+   },
+   {
+    "y": 1946,
+    "name": "Italian Republic",
+    "flag_colors": [
+     "#009246",
+     "#ffffff",
+     "#ce2b37"
+    ],
+    "src": [
+     "S65"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "osm_pbf": "https://download.openstreetmap.fr/extracts/europe/italy/toscana-latest.osm.pbf",
+  "dem_base": 45.0,
+  "dem_exag": 2.3,
+  "land_half_m": 40000,
+  "min_area_m2": 12,
+  "style": {
+   "roof_old": [
+    "#b38263",
+    "#a8775a",
+    "#bb8b6a",
+    "#ae7e60",
+    "#c09272",
+    "#9f7056",
+    "#b68566",
+    "#aa7b5e"
+   ],
+   "roof_new": [
+    "#b38263",
+    "#a8775a",
+    "#bb8b6a",
+    "#ae7e60",
+    "#c09272",
+    "#9f7056",
+    "#b68566",
+    "#aa7b5e"
+   ],
+   "old_roof": [
+    "#b38263",
+    "#a8775a",
+    "#bb8b6a",
+    "#ae7e60",
+    "#c09272",
+    "#9f7056",
+    "#b68566",
+    "#aa7b5e"
+   ],
+   "roof": [
+    "#b38263",
+    "#a8775a",
+    "#bb8b6a",
+    "#ae7e60",
+    "#c09272",
+    "#9f7056",
+    "#b68566",
+    "#aa7b5e"
+   ],
+   "wall_old": [
+    "#cbb98a",
+    "#d2c497",
+    "#d7d0ba",
+    "#c2ab7d",
+    "#cebf93",
+    "#b89f7a",
+    "#d5cfbc",
+    "#c8b283"
+   ],
+   "wall_new": [
+    "#cbb98a",
+    "#d2c497",
+    "#d7d0ba",
+    "#c2ab7d",
+    "#cebf93",
+    "#b89f7a",
+    "#d5cfbc",
+    "#c8b283"
+   ],
+   "low": [
+    "#dcc99a",
+    "#e3d6b0",
+    "#e8e2cc",
+    "#d3bd8c",
+    "#dfd0a4",
+    "#c9b290",
+    "#e6e0cf",
+    "#d9c393"
+   ],
+   "mid": [
+    "#dcc99a",
+    "#e3d6b0",
+    "#e8e2cc",
+    "#d3bd8c",
+    "#dfd0a4",
+    "#c9b290",
+    "#e6e0cf",
+    "#d9c393"
+   ],
+   "wall_anc": [
+    "#cbb98a",
+    "#d2c497",
+    "#d7d0ba",
+    "#c2ab7d",
+    "#cebf93",
+    "#b89f7a",
+    "#d5cfbc",
+    "#c8b283"
+   ],
+   "water": "#31504e",
+   "water2": "#3f625e",
+   "water_rough": 0.24,
+   "wave_strength": 0.25,
+   "tree": "#46553d",
+   "forest_base": "#69775c",
+   "park_ground": "#7c8560",
+   "grass": "#76805a",
+   "urban_green": "#818c60",
+   "hedge": "#45583c",
+   "haze": [
+    4.5,
+    4.95,
+    5.5
+   ],
+   "sky_light": 0.66,
+   "sun_energy": 3.2,
+   "street": "#9d9380",
+   "olive_tree": "#4f5c39",
+   "olive_soil": "#949660",
+   "park_wood": "#2f4527",
+   "casc_tones": [
+    "#22391f",
+    "#2b4626",
+    "#355230"
+   ],
+   "road_terr": "#94896f",
+   "sky_ramp": [
+    [
+     4.6,
+     5.0,
+     5.5
+    ],
+    [
+     0.9,
+     2.2,
+     5.2
+    ],
+    [
+     5.4,
+     5.9,
+     6.4
+    ],
+    [
+     3.4,
+     4.6,
+     6.6
+    ],
+    [
+     1.9,
+     3.6,
+     6.2
+    ]
+   ],
+   "cloud_col": [
+    7.0,
+    7.0,
+    7.2
+   ],
+   "sky_glow_col": [
+    1.6,
+    1.3,
+    1.0
+   ],
+   "park_lawn": "#66804a",
+   "water_glint": 0.6,
+   "glint_free": true,
+   "sky_in_reflections": true,
+   "water_ior": 1.08
+  },
+  "city_overrides": {
+   "pavings": [{"ring":[[16.1,-132.6],[225.1,-127.1],[233.1,-281.9],[48.2,-298.5]],"col":"#877158","y":[1000,1300]},{"ring":[[16.1,-132.6],[225.1,-127.1],[233.1,-281.9],[48.2,-298.5]],"col":"#7f7a70","y":[1300,3000]},{"ring":[[26.6,-240.5],[138.1,-264.2],[158.1,-170.3],[46.5,-146.6]],"col":"#877158","y":[1000,1300]},{"ring":[[26.6,-240.5],[138.1,-264.2],[158.1,-170.3],[46.5,-146.6]],"col":"#7f7a70","y":[1300,3000]},{"ring":[[-32.8,-209.0],[37.6,-224.0],[56.3,-136.0],[-14.1,-121.0]],"col":"#877158","y":[1000,1547]},{"ring":[[-32.8,-209.0],[37.6,-224.0],[56.3,-136.0],[-14.1,-121.0]],"col":"#7f7a70","y":[1547,3000]},{"ring":[[28.1,245.4],[289.4,247.6],[301.4,127.1],[28.1,145.9]],"col":"#877158","y":[1000,1420]},{"ring":[[28.1,245.4],[289.4,247.6],[301.4,127.1],[28.1,145.9]],"col":"#7f7a70","y":[1420,3000]},{"ring":[[534.6,-225.5],[657.5,-265.3],[627.0,-336.0],[510.4,-289.6]],"col":"#877158","y":[1294,1860]},{"ring":[[534.6,-225.5],[657.5,-265.3],[627.0,-336.0],[510.4,-289.6]],"col":"#7f7a70","y":[1860,3000]},{"ring":[[-410.0,287.4],[-344.0,296.2],[-315.1,237.7],[-369.8,158.1],[-411.6,165.8]],"col":"#877158","y":[1287,1600]},{"ring":[[-410.0,287.4],[-344.0,296.2],[-315.1,237.7],[-369.8,158.1],[-411.6,165.8]],"col":"#7f7a70","y":[1600,3000]},{"ring":[[-361.2,256.5],[-362.0,259.1],[-364.4,261.4],[-368.0,262.9],[-372.2,263.5],[-376.4,262.9],[-380.0,261.4],[-382.3,259.1],[-383.2,256.5],[-382.3,253.8],[-380.0,251.5],[-376.4,250.0],[-372.2,249.5],[-368.0,250.0],[-364.4,251.5],[-362.0,253.8]],"col":"#6d8550","y":[2010,3000],"lift":0.25},{"ring":[[-351.8,201.2],[-352.8,204.6],[-355.9,207.5],[-360.4,209.5],[-365.8,210.2],[-371.1,209.5],[-375.7,207.5],[-378.7,204.6],[-379.8,201.2],[-378.7,197.7],[-375.7,194.8],[-371.1,192.9],[-365.8,192.2],[-360.4,192.9],[-355.9,194.8],[-352.8,197.7]],"col":"#6d8550","y":[2010,3000],"lift":0.25},{"ring":[[-405.3,-710.0],[-282.8,-607.1],[-313.0,-571.1],[-435.5,-674.0]],"col":"#877158","y":[1458,1760]},{"ring":[[-405.3,-710.0],[-282.8,-607.1],[-313.0,-571.1],[-435.5,-674.0]],"col":"#7f7a70","y":[1760,3000]}],
+   "field_colors": [
+    "#4f6238",
+    "#5c6b3f",
+    "#726f4c",
+    "#455731",
+    "#7b734b"
+   ],
+   "haze_start": 7000,
+   "haze_k": 30000,
+   "haze_far": [
+    16000,
+    34000
+   ],
+   "sun_el": 32,
+   "exposure": -3.35,
+   "grade": {
+    "gain": [
+     0.793,
+     0.951,
+     1.516
+    ],
+    "gamma": 1.046
+   },
+   "exposure_years": [
+    [
+     1200,
+     -3.35
+    ],
+    [
+     1500,
+     -3.0
+    ],
+    [
+     1960,
+     -2.8
+    ]
+   ],
+   "urban_buffer": 7.0,
+   "urban_close": 22.0,
+   "fields_style": "parcels",
+   "parcel_scale": 0.006,
+   "olive_share": 0.24,
+   "road_lift": 0.9,
+   "olive_r0": 0.24,
+   "olive_r1": 0.34,
+   "dem_edge_len": 30.0,
+   "road_jitter": true,
+   "look": "Medium High Contrast"
+  }
+ },
+ "sources": {
+  "S1": {
+   "url": "https://en.wikipedia.org/wiki/Florentia_(Roman_city)",
+   "title": "Wikipedia: Florentia (Roman city)"
+  },
+  "S2": {
+   "url": "https://it.wikipedia.org/wiki/Storia_di_Firenze",
+   "title": "Wikipedia IT: Storia di Firenze"
+  },
+  "S3": {
+   "url": "https://it.wikipedia.org/wiki/Mura_di_Firenze",
+   "title": "Wikipedia IT: Mura di Firenze"
+  },
+  "S4": {
+   "url": "https://en.wikipedia.org/wiki/History_of_Florence",
+   "title": "Wikipedia: History of Florence"
+  },
+  "S5": {
+   "url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+   "title": "Wikipedia: Florence Cathedral"
+  },
+  "S6": {
+   "url": "https://en.wikipedia.org/wiki/Palazzo_Vecchio",
+   "title": "Wikipedia: Palazzo Vecchio"
+  },
+  "S7": {
+   "url": "https://it.wikipedia.org/wiki/Ponti_di_Firenze",
+   "title": "Wikipedia IT: Ponti di Firenze"
+  },
+  "S8": {
+   "url": "https://en.wikipedia.org/wiki/Ponte_Vecchio",
+   "title": "Wikipedia: Ponte Vecchio"
+  },
+  "S9": {
+   "url": "https://it.wikipedia.org/wiki/Risanamento_di_Firenze",
+   "title": "Wikipedia IT: Risanamento di Firenze"
+  },
+  "S10": {
+   "url": "https://en.wikipedia.org/wiki/1966_flood_of_the_Arno",
+   "title": "Wikipedia: 1966 flood of the Arno"
+  },
+  "S11": {
+   "url": "https://en.wikipedia.org/wiki/Scoppio_del_carro",
+   "title": "Wikipedia: Scoppio del carro"
+  },
+  "S12": {
+   "url": "https://en.wikipedia.org/wiki/Calcio_Fiorentino",
+   "title": "Wikipedia: Calcio Fiorentino"
+  },
+  "S13": {
+   "url": "https://it.wikipedia.org/wiki/Bistecca_alla_fiorentina",
+   "title": "Wikipedia IT: Bistecca alla fiorentina"
+  },
+  "S14": {
+   "url": "https://en.wikipedia.org/wiki/Loggia_del_Mercato_Nuovo",
+   "title": "Wikipedia: Loggia del Mercato Nuovo"
+  },
+  "S15": {
+   "url": "https://en.wikipedia.org/wiki/Wine_window",
+   "title": "Wikipedia: Wine window"
+  },
+  "S16": {
+   "url": "https://en.wikipedia.org/wiki/Viali_di_Circonvallazione",
+   "title": "Wikipedia: Viali di Circonvallazione"
+  },
+  "S17": {
+   "url": "https://en.wikipedia.org/wiki/Piazzale_Michelangelo",
+   "title": "Wikipedia: Piazzale Michelangelo"
+  },
+  "S18": {
+   "url": "https://en.wikipedia.org/wiki/Buondelmonte_de%27_Buondelmonti",
+   "title": "Wikipedia: Buondelmonte de' Buondelmonti"
+  },
+  "S19": {
+   "url": "https://en.wikipedia.org/wiki/David_(Michelangelo)",
+   "title": "Wikipedia: David"
+  },
+  "S20": {
+   "url": "https://en.wikipedia.org/wiki/Negroni",
+   "title": "Wikipedia: Negroni"
+  },
+  "S21": {
+   "url": "https://it.wikipedia.org/wiki/Liberazione_di_Firenze",
+   "title": "Wikipedia IT: Liberazione di Firenze"
+  },
+  "S22": {
+   "url": "https://it.wikipedia.org/wiki/Via_Por_Santa_Maria",
+   "title": "Wikipedia IT: Via Por Santa Maria"
+  },
+  "S23": {
+   "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Croce",
+   "title": "Wikipedia IT: Santa Croce"
+  },
+  "S24": {
+   "url": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Novella",
+   "title": "Wikipedia IT: Santa Maria Novella"
+  },
+  "S25": {
+   "url": "https://it.wikipedia.org/wiki/Fortezza_da_Basso",
+   "title": "Wikipedia IT: Fortezza da Basso"
+  },
+  "S26": {
+   "url": "https://it.wikipedia.org/wiki/Palazzo_Pitti",
+   "title": "Wikipedia IT: Palazzo Pitti"
+  },
+  "S27": {
+   "url": "https://en.wikipedia.org/wiki/Black_Death_in_Italy",
+   "title": "Wikipedia: Black Death in Italy"
+  },
+  "S28": {
+   "url": "https://it.wikipedia.org/wiki/Stadio_Artemio_Franchi",
+   "title": "Wikipedia IT: Stadio Artemio Franchi"
+  },
+  "S29": {
+   "url": "https://en.wikipedia.org/wiki/Firenze_Santa_Maria_Novella_railway_station",
+   "title": "Wikipedia: Santa Maria Novella station"
+  },
+  "S30": {
+   "url": "https://en.wikipedia.org/wiki/Florence_Baptistery",
+   "title": "Wikipedia: Florence Baptistery"
+  },
+  "S31": {
+   "url": "https://en.wikipedia.org/wiki/Great_Synagogue_of_Florence",
+   "title": "Wikipedia: Great Synagogue of Florence"
+  },
+  "S32": {
+   "url": "https://en.wikipedia.org/wiki/Uffizi",
+   "title": "Wikipedia: Uffizi"
+  },
+  "S33": {
+   "url": "https://en.wikipedia.org/wiki/Pellegrino_Artusi",
+   "title": "Wikipedia: Pellegrino Artusi"
+  },
+  "S34": {
+   "url": "https://en.wikipedia.org/wiki/Carlo_Collodi",
+   "title": "Wikipedia: Carlo Collodi"
+  },
+  "S35": {
+   "url": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+   "title": "Wikipedia: Dante Alighieri"
+  },
+  "S36": {
+   "url": "https://en.wikipedia.org/wiki/Ciompi_Revolt",
+   "title": "Wikipedia: Ciompi Revolt"
+  },
+  "S37": {
+   "url": "https://en.wikipedia.org/wiki/Walter_VI,_Count_of_Brienne",
+   "title": "Wikipedia: Walter VI of Brienne"
+  },
+  "S38": {
+   "url": "https://en.wikipedia.org/wiki/Florin",
+   "title": "Wikipedia: Florin"
+  },
+  "S39": {
+   "url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+   "title": "Wikipedia: Galileo Galilei"
+  },
+  "S40": {
+   "url": "https://en.wikipedia.org/wiki/Bonfire_of_the_vanities",
+   "title": "Wikipedia: Bonfire of the vanities"
+  },
+  "S41": {
+   "url": "https://it.wikipedia.org/wiki/Rificolona",
+   "title": "Wikipedia IT: Rificolona"
+  },
+  "S42": {
+   "url": "https://it.wikipedia.org/wiki/ACF_Fiorentina",
+   "title": "Wikipedia IT: ACF Fiorentina"
+  },
+  "S43": {
+   "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Tuscany",
+   "title": "Wikipedia: Grand Duchy of Tuscany"
+  },
+  "S44": {
+   "url": "https://it.wikipedia.org/wiki/Isolotto_(Firenze)",
+   "title": "Wikipedia IT: Isolotto"
+  },
+  "S45": {
+   "url": "https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_(Firenze)",
+   "title": "Wikipedia IT: San Lorenzo"
+  },
+  "S46": {
+   "url": "https://it.wikipedia.org/wiki/Palazzo_Strozzi",
+   "title": "Wikipedia IT: Palazzo Strozzi"
+  },
+  "S47": {
+   "url": "https://it.wikipedia.org/wiki/Forte_di_Belvedere",
+   "title": "Wikipedia IT: Forte di Belvedere"
+  },
+  "S48": {
+   "url": "https://en.wikipedia.org/wiki/Giotto%27s_Campanile",
+   "title": "Wikipedia: Giotto's Campanile"
+  },
+  "S49": {
+   "url": "https://en.wikipedia.org/wiki/Porcellino",
+   "title": "Wikipedia: Porcellino"
+  },
+  "S50": {
+   "url": "https://it.wikipedia.org/wiki/Fiume_Arno",
+   "title": "Wikipedia IT: Arno"
+  },
+  "S51": {
+   "url": "https://en.wikipedia.org/wiki/Pazzi_conspiracy",
+   "title": "Wikipedia: Pazzi conspiracy"
+  },
+  "S52": {
+   "url": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+   "title": "Wikipedia: Florence Nightingale"
+  },
+  "S53": {
+   "url": "https://en.wikipedia.org/wiki/Bartolomeo_Cristofori",
+   "title": "Wikipedia: Bartolomeo Cristofori"
+  },
+  "S54": {
+   "url": "https://en.wikipedia.org/wiki/Euridice_(Peri)",
+   "title": "Wikipedia: Euridice (Peri)"
+  },
+  "S55": {
+   "url": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+   "title": "Wikipedia: Amerigo Vespucci"
+  },
+  "S56": {
+   "url": "https://it.wikipedia.org/wiki/Ghetto_di_Firenze",
+   "title": "Wikipedia IT: Ghetto di Firenze"
+  },
+  "S57": {
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Florence",
+   "title": "Wikipedia: Timeline of Florence"
+  },
+  "S58": {
+   "url": "https://en.wikipedia.org/wiki/Florence",
+   "title": "Wikipedia: Florence (ISTAT census series)"
+  },
+  "S59": {
+   "url": "https://en.wikipedia.org/wiki/Orsanmichele",
+   "title": "Wikipedia: Orsanmichele"
+  },
+  "S60": {
+   "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/7B4B09881227FF49C070D6FE176CB04C/9781139519373c2_p30-46_CBO.pdf/economy.pdf",
+   "title": "Cambridge: Florentine economy (1250 tower limit)"
+  },
+  "S61": {
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/florence",
+   "title": "Encyclopedia.com: Florence (1427 and 1552 counts)"
+  },
+  "S62": {
+   "url": "https://en.wikipedia.org/wiki/Augustus",
+   "title": "Wikipedia: Augustus"
+  },
+  "S63": {
+   "url": "https://en.wikipedia.org/wiki/Odoacer",
+   "title": "Wikipedia: Odoacer"
+  },
+  "S64": {
+   "url": "https://en.wikipedia.org/wiki/March_on_Rome",
+   "title": "Wikipedia: March on Rome"
+  },
+  "S65": {
+   "url": "https://en.wikipedia.org/wiki/1946_Italian_institutional_referendum",
+   "title": "Wikipedia: 1946 referendum"
+  },
+  "S66": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "title": "Coordinates: Wikipedia API (prop=coordinates)"
+  },
+  "S67": {
+   "url": "https://www502.regione.toscana.it/geoscopio/download/tematici/periodizzazione_sedimi_edilizi/periodizzazione_sedimi_edilizi.zip",
+   "title": "Regione Toscana: Sedime edificato periodizzato (CC BY)"
+  },
+  "S68": {
+   "url": "https://en.wikipedia.org/wiki/Minias",
+   "title": "Wikipedia: Minias of Florence"
+  },
+  "S69": {
+   "url": "https://it.wikipedia.org/wiki/Parco_delle_Cascine",
+   "title": "Wikipedia IT: Parco delle Cascine"
+  },
+  "S70": {
+   "url": "https://it.wikipedia.org/wiki/Ponte_all'Indiano",
+   "title": "Wikipedia IT: Ponte all Indiano"
+  },
+  "S71": {
+   "url": "https://structurae.net/en/structures/giovanni-da-verrazzano-bridge",
+   "title": "Structurae: Giovanni da Verrazzano Bridge"
+  },
+  "S72": {
+   "url": "https://it.wikipedia.org/wiki/Ponte_alle_Grazie",
+   "title": "Wikipedia IT: Ponte alle Grazie"
+  },
+  "S80": {
+   "url": "https://www.vocabolariofiorentino.it/lemma/porta/2579",
+   "title": "Accademia della Crusca, Vocabolario del fiorentino contemporaneo, voce 'porta' (essere alle porte co' sassi)"
+  },
+  "S99": {
+   "url": "https://en.wikipedia.org/wiki/Santa_Reparata,_Florence",
+   "title": "Wikipedia: Santa Reparata, Florence"
+  },
+  "S81": {
+   "url": "https://en.wikipedia.org/wiki/Loggia_dei_Lanzi",
+   "title": "Wikipedia: Loggia dei Lanzi"
+  },
+  "S82": {
+   "url": "https://it.wikipedia.org/wiki/Corridoio_Vasariano",
+   "title": "Wikipedia IT: Corridoio Vasariano"
+  },
+  "S83": {
+   "url": "https://it.wikipedia.org/wiki/Basilica_di_Santo_Spirito",
+   "title": "Wikipedia IT: Santo Spirito"
+  }
+ },
+ "history": {
+  "zones": [
+   {
+    "name": "Roman Florentia inside the walls",
+    "ring": [
+     [
+      43.7735,
+      11.2521
+     ],
+     [
+      43.7736,
+      11.2575
+     ],
+     [
+      43.7725,
+      11.2578
+     ],
+     [
+      43.7699,
+      11.257
+     ],
+     [
+      43.7695,
+      11.2545
+     ],
+     [
+      43.7698,
+      11.2521
+     ]
+    ],
+    "born": [
+     -59,
+     -59
+    ],
+    "seed": null,
+    "era_height": [
+     [
+      -100,
+      4,
+      7
+     ],
+     [
+      600,
+      4,
+      8
+     ],
+     [
+      1000,
+      6,
+      11
+     ],
+     [
+      1200,
+      10,
+      18
+     ],
+     [
+      1500,
+      10,
+      17
+     ],
+     [
+      1900,
+      12,
+      18
+     ]
+    ],
+    "src": [
+     "S1",
+     "S3"
+    ],
+    "conf": "medium",
+    "note": "Ring from the walls (streets named by sources), drawn by hand [approximate]."
+   },
+   {
+    "name": "Roman suburbs",
+    "ring": [
+     [
+      43.775,
+      11.251
+     ],
+     [
+      43.775,
+      11.259
+     ],
+     [
+      43.769,
+      11.2595
+     ],
+     [
+      43.7682,
+      11.2545
+     ],
+     [
+      43.7688,
+      11.2505
+     ]
+    ],
+    "born": [
+     -30,
+     150
+    ],
+    "seed": [
+     43.7714,
+     11.2539
+    ],
+    "era_height": [
+     [
+      -100,
+      4,
+      7
+     ],
+     [
+      600,
+      4,
+      8
+     ],
+     [
+      1000,
+      6,
+      11
+     ],
+     [
+      1200,
+      10,
+      18
+     ],
+     [
+      1500,
+      10,
+      17
+     ],
+     [
+      1900,
+      12,
+      18
+     ]
+    ],
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "note": "Extent hypothetical."
+   },
+   {
+    "name": "Early medieval town (Carolingian and 1078 walls)",
+    "ring": [
+     [
+      43.7737,
+      11.2515
+     ],
+     [
+      43.7738,
+      11.2579
+     ],
+     [
+      43.77,
+      11.258
+     ],
+     [
+      43.7688,
+      11.2565
+     ],
+     [
+      43.769,
+      11.2525
+     ],
+     [
+      43.7702,
+      11.2514
+     ]
+    ],
+    "born": [
+     600,
+     1078
+    ],
+    "seed": [
+     43.7714,
+     11.2539
+    ],
+    "era_height": [
+     [
+      -100,
+      4,
+      7
+     ],
+     [
+      600,
+      4,
+      8
+     ],
+     [
+      1000,
+      6,
+      11
+     ],
+     [
+      1200,
+      10,
+      18
+     ],
+     [
+      1500,
+      10,
+      17
+     ],
+     [
+      1900,
+      12,
+      18
+     ]
+    ],
+    "src": [
+     "S3",
+     "S2"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Communal city of 1172-1175",
+    "ring": [
+     [
+      43.775,
+      11.249
+     ],
+     [
+      43.7752,
+      11.26
+     ],
+     [
+      43.7738,
+      11.262
+     ],
+     [
+      43.768,
+      11.2622
+     ],
+     [
+      43.7678,
+      11.2575
+     ],
+     [
+      43.769,
+      11.252
+     ],
+     [
+      43.7712,
+      11.247
+     ],
+     [
+      43.7735,
+      11.247
+     ]
+    ],
+    "born": [
+     1080,
+     1200
+    ],
+    "seed": [
+     43.7714,
+     11.2539
+    ],
+    "era_height": [
+     [
+      -100,
+      4,
+      7
+     ],
+     [
+      600,
+      4,
+      8
+     ],
+     [
+      1000,
+      6,
+      11
+     ],
+     [
+      1200,
+      10,
+      18
+     ],
+     [
+      1500,
+      10,
+      17
+     ],
+     [
+      1900,
+      12,
+      18
+     ]
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "medium"
+   },
+   {
+    "name": "Oltrarno suburbs",
+    "ring": [
+     [
+      43.769,
+      11.2455
+     ],
+     [
+      43.7678,
+      11.25
+     ],
+     [
+      43.7668,
+      11.2545
+     ],
+     [
+      43.7655,
+      11.2585
+     ],
+     [
+      43.764,
+      11.256
+     ],
+     [
+      43.7645,
+      11.25
+     ],
+     [
+      43.7655,
+      11.245
+     ],
+     [
+      43.768,
+      11.2435
+     ]
+    ],
+    "born": [
+     1150,
+     1280
+    ],
+    "seed": [
+     43.7714,
+     11.2539
+    ],
+    "era_height": [
+     [
+      -100,
+      4,
+      7
+     ],
+     [
+      600,
+      4,
+      8
+     ],
+     [
+      1000,
+      6,
+      11
+     ],
+     [
+      1200,
+      10,
+      18
+     ],
+     [
+      1500,
+      10,
+      17
+     ],
+     [
+      1900,
+      12,
+      18
+     ]
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "Arnolfo ring, right bank",
+    "ring": [
+     [
+      43.7727,
+      11.2388
+     ],
+     [
+      43.7768,
+      11.2408
+     ],
+     [
+      43.782,
+      11.247
+     ],
+     [
+      43.7836,
+      11.2617
+     ],
+     [
+      43.7782,
+      11.2668
+     ],
+     [
+      43.7708,
+      11.2718
+     ],
+     [
+      43.7665,
+      11.2715
+     ],
+     [
+      43.768,
+      11.2622
+     ],
+     [
+      43.7712,
+      11.247
+     ]
+    ],
+    "born": [
+     1270,
+     1340
+    ],
+    "seed": [
+     43.7714,
+     11.2539
+    ],
+    "era_height": [
+     [
+      1200,
+      7,
+      12
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "low",
+    "note": "Much of this ring stayed gardens and fields until the 19th century; density is a choice [not verified]."
+   },
+   {
+    "name": "Arnolfo ring, Oltrarno",
+    "ring": [
+     [
+      43.7705,
+      11.24
+     ],
+     [
+      43.768,
+      11.248
+     ],
+     [
+      43.7668,
+      11.255
+     ],
+     [
+      43.7645,
+      11.2648
+     ],
+     [
+      43.765,
+      11.262
+     ],
+     [
+      43.7634,
+      11.2553
+     ],
+     [
+      43.7607,
+      11.2419
+     ],
+     [
+      43.766,
+      11.2415
+     ],
+     [
+      43.7705,
+      11.24
+     ]
+    ],
+    "born": [
+     1270,
+     1340
+    ],
+    "seed": [
+     43.7714,
+     11.2539
+    ],
+    "era_height": [
+     [
+      1200,
+      7,
+      12
+     ],
+     [
+      1500,
+      9,
+      15
+     ]
+    ],
+    "src": [
+     "S3"
+    ],
+    "conf": "low"
+   }
+  ],
+  "walls": [
+   {
+    "name": "Roman walls",
+    "line": [
+     [
+      43.7735,
+      11.2521
+     ],
+     [
+      43.7736,
+      11.2575
+     ],
+     [
+      43.7725,
+      11.2578
+     ],
+     [
+      43.7699,
+      11.257
+     ],
+     [
+      43.7695,
+      11.2545
+     ],
+     [
+      43.7698,
+      11.2521
+     ],
+     [
+      43.7735,
+      11.2521
+     ]
+    ],
+    "built": [
+     -30,
+     -15
+    ],
+    "demolished": 550,
+    "height": 7,
+    "width": 3,
+    "towers_every_m": 70,
+    "src": [
+     "S1",
+     "S3"
+    ],
+    "conf": "medium",
+    "note": "Route sketched by hand from the streets named in the source [approximate]."
+   },
+   {
+    "name": "Byzantine walls (presumed)",
+    "line": [
+     [
+      43.7728,
+      11.2528
+     ],
+     [
+      43.7728,
+      11.2568
+     ],
+     [
+      43.7698,
+      11.2568
+     ],
+     [
+      43.7695,
+      11.2545
+     ],
+     [
+      43.7698,
+      11.2528
+     ],
+     [
+      43.7728,
+      11.2528
+     ]
+    ],
+    "built": [
+     541,
+     560
+    ],
+    "demolished": 870,
+    "height": 6,
+    "width": 3,
+    "towers_every_m": 70,
+    "src": [
+     "S3",
+     "S2"
+    ],
+    "conf": "low",
+    "note": "Route sketched by hand from the streets named in the source [approximate]."
+   },
+   {
+    "name": "Walls of 1078",
+    "line": [
+     [
+      43.7737,
+      11.2515
+     ],
+     [
+      43.7738,
+      11.2579
+     ],
+     [
+      43.77,
+      11.258
+     ],
+     [
+      43.7688,
+      11.2565
+     ],
+     [
+      43.769,
+      11.2525
+     ],
+     [
+      43.7702,
+      11.2514
+     ],
+     [
+      43.7737,
+      11.2515
+     ]
+    ],
+    "built": [
+     1078,
+     1090
+    ],
+    "demolished": 1180,
+    "height": 8,
+    "width": 3,
+    "towers_every_m": 70,
+    "src": [
+     "S3"
+    ],
+    "conf": "medium",
+    "note": "Route sketched by hand from the streets named in the source [approximate]."
+   },
+   {
+    "name": "Walls of 1172-1175",
+    "line": [
+     [
+      43.775,
+      11.249
+     ],
+     [
+      43.7752,
+      11.26
+     ],
+     [
+      43.7738,
+      11.262
+     ],
+     [
+      43.768,
+      11.2622
+     ],
+     [
+      43.7678,
+      11.2575
+     ],
+     [
+      43.769,
+      11.252
+     ],
+     [
+      43.7712,
+      11.247
+     ],
+     [
+      43.7735,
+      11.247
+     ],
+     [
+      43.775,
+      11.249
+     ]
+    ],
+    "built": [
+     1172,
+     1175
+    ],
+    "demolished": 1330,
+    "height": 9,
+    "width": 3,
+    "towers_every_m": 70,
+    "src": [
+     "S3",
+     "S2"
+    ],
+    "conf": "medium",
+    "note": "Route sketched by hand from the streets named in the source [approximate]."
+   },
+   {
+    "name": "Arnolfo walls, right bank",
+    "line": [
+     [
+      43.7727,
+      11.2388
+     ],
+     [
+      43.7768,
+      11.2408
+     ],
+     [
+      43.782,
+      11.247
+     ],
+     [
+      43.7836,
+      11.2617
+     ],
+     [
+      43.7782,
+      11.2668
+     ],
+     [
+      43.7708,
+      11.2718
+     ],
+     [
+      43.7665,
+      11.2715
+     ]
+    ],
+    "built": [
+     1284,
+     1333
+    ],
+    "demolished": 1866,
+    "height": 10,
+    "width": 3.5,
+    "towers_every_m": 70,
+    "src": [
+     "S3",
+     "S16"
+    ],
+    "conf": "medium",
+    "note": "Route sketched by hand from the streets named in the source [approximate].",
+    "keep": [
+     [
+      43.7836,
+      11.2617,
+      45
+     ],
+     [
+      43.7708,
+      11.2718,
+      45
+     ],
+     [
+      43.7768,
+      11.2408,
+      45
+     ],
+     [
+      43.7665,
+      11.2715,
+      35
+     ]
+    ]
+   },
+   {
+    "name": "Arnolfo walls, Oltrarno",
+    "line": [
+     [
+      43.76446,
+      11.26484
+     ],
+     [
+      43.76405,
+      11.2632
+     ],
+     [
+      43.76368,
+      11.26166
+     ],
+     [
+      43.76328,
+      11.26036
+     ],
+     [
+      43.76271,
+      11.25757
+     ],
+     [
+      43.76299,
+      11.25573
+     ],
+     [
+      43.76277,
+      11.25488
+     ],
+     [
+      43.7607,
+      11.2419
+     ],
+     [
+      43.766,
+      11.2415
+     ],
+     [
+      43.7705,
+      11.24
+     ]
+    ],
+    "built": [
+     1284,
+     1333
+    ],
+    "demolished": null,
+    "height": 10,
+    "width": 3.5,
+    "towers_every_m": 70,
+    "src": [
+     "S3",
+     "S16"
+    ],
+    "conf": "medium",
+    "note": "Route traced along Via di Belvedere (OpenStreetMap) from Porta San Niccolo via Porta San Miniato [approximate]."
+   }
+  ],
+  "gutting": [
+   {
+    "name": "Mercato Vecchio, today Piazza della Repubblica",
+    "ring": [
+     [
+      43.7709,
+      11.2532
+     ],
+     [
+      43.7719,
+      11.2532
+     ],
+     [
+      43.7719,
+      11.2546
+     ],
+     [
+      43.7709,
+      11.2546
+     ]
+    ],
+    "from": -59,
+    "until": 1890,
+    "src": [
+     "S9"
+    ],
+    "conf": "medium",
+    "note": "Square opened by the Risanamento demolitions."
+   }
+  ],
+  "lost": [],
+  "fires": [
+   {
+    "name": "Fire of 1304 around Orsanmichele",
+    "ring": [
+     [
+      43.7698,
+      11.2532
+     ],
+     [
+      43.7715,
+      11.2532
+     ],
+     [
+      43.7715,
+      11.256
+     ],
+     [
+      43.7698,
+      11.256
+     ]
+    ],
+    "y": 1304.4,
+    "y1": 1304.6,
+    "destroy": false,
+    "flames": 30,
+    "smoke": 6,
+    "src": [
+     "S59"
+    ],
+    "conf": "low"
+   },
+   {
+    "name": "German mines around Ponte Vecchio, south bank",
+    "ring": [
+     [
+      43.7662,
+      11.251
+     ],
+     [
+      43.7678,
+      11.251
+     ],
+     [
+      43.7678,
+      11.2545
+     ],
+     [
+      43.7662,
+      11.2545
+     ]
+    ],
+    "y": 1944.59,
+    "y1": 1944.62,
+    "destroy": true,
+    "flames": 14,
+    "smoke": 0,
+    "src": [
+     "S21",
+     "S22"
+    ],
+    "conf": "low",
+    "rebuild_years": 8,
+    "note": "Area approximate."
+   },
+   {
+    "name": "German mines around Ponte Vecchio, Via Por Santa Maria",
+    "ring": [
+     [
+      43.7682,
+      11.2523
+     ],
+     [
+      43.7697,
+      11.2523
+     ],
+     [
+      43.7697,
+      11.2545
+     ],
+     [
+      43.7682,
+      11.2545
+     ]
+    ],
+    "y": 1944.59,
+    "y1": 1944.62,
+    "destroy": true,
+    "flames": 14,
+    "smoke": 0,
+    "src": [
+     "S21",
+     "S22"
+    ],
+    "conf": "medium",
+    "rebuild_years": 8
+   }
+  ],
+  "floods": [
+   {
+    "name": "Flood of 1333",
+    "ring": [
+     [
+      43.7745,
+      11.243
+     ],
+     [
+      43.775,
+      11.266
+     ],
+     [
+      43.772,
+      11.2715
+     ],
+     [
+      43.7665,
+      11.2715
+     ],
+     [
+      43.766,
+      11.258
+     ],
+     [
+      43.7688,
+      11.25
+     ],
+     [
+      43.77,
+      11.243
+     ]
+    ],
+    "y": 1333.84,
+    "y1": 1333.86,
+    "depth": 2.0,
+    "src": [
+     "S50",
+     "S8",
+     "S57"
+    ],
+    "conf": "medium",
+    "note": "Extent and depth are a visual choice."
+   },
+   {
+    "name": "Flood of 1966",
+    "ring": [
+     [
+      43.7745,
+      11.243
+     ],
+     [
+      43.775,
+      11.266
+     ],
+     [
+      43.772,
+      11.2715
+     ],
+     [
+      43.7665,
+      11.2715
+     ],
+     [
+      43.766,
+      11.258
+     ],
+     [
+      43.7688,
+      11.25
+     ],
+     [
+      43.77,
+      11.243
+     ],
+     [
+      43.771,
+      11.233
+     ],
+     [
+      43.7665,
+      11.24
+     ],
+     [
+      43.766,
+      11.248
+     ]
+    ],
+    "y": 1966.84,
+    "y1": 1966.87,
+    "depth": 3.0,
+    "src": [
+     "S10",
+     "S23"
+    ],
+    "conf": "medium",
+    "note": "Depth simplified (sources: water above 4 m in places)."
+   }
+  ],
+  "water": [],
+  "bridges": []
+ },
+ "landmarks": [
+  {
+   "name": "Roman theater",
+   "kind": "theatre",
+   "at": [
+    43.7694,
+    11.2568
+   ],
+   "footprint": "none",
+   "params": {
+    "r_out": 38,
+    "h": 12
+   },
+   "phases": [
+    {
+     "y": 40,
+     "y1": 48
+    }
+   ],
+   "label": true,
+   "src": [
+    "S1"
+   ],
+   "conf": "medium",
+   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia.",
+   "demolished": [
+    450,
+    600
+   ]
+  },
+  {
+   "name": "Roman amphitheater",
+   "kind": "bullring",
+   "at": [
+    43.7689,
+    11.2601
+   ],
+   "footprint": "none",
+   "params": {
+    "r_out": 50,
+    "h": 14
+   },
+   "phases": [
+    {
+     "y": 100,
+     "y1": 150
+    }
+   ],
+   "label": true,
+   "src": [
+    "S1"
+   ],
+   "conf": "low",
+   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia.",
+   "demolished": [
+    500,
+    900
+   ]
+  },
+  {
+   "name": "Baptistery of San Giovanni",
+   "kind": "firenze_battistero",
+   "at": [
+    43.773146,
+    11.255058
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 0.0
+   },
+   "phases": [
+    {
+     "y": 1060,
+     "y1": 1130
+    }
+   ],
+   "label": true,
+   "src": [
+    "S30"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Ponte Vecchio",
+   "kind": "firenze_pontevecchio",
+   "water_ok": true,
+   "at": [
+    43.768017,
+    11.253142
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 62.0
+   },
+   "phases": [
+    {
+     "y": 1339,
+     "y1": 1345,
+     "groups": [
+      "piers",
+      "arches",
+      "shops"
+     ]
+    },
+    {
+     "y": 1565,
+     "y1": 1565.6,
+     "groups": [
+      "corridor"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S8",
+    "S7"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified].",
+   "clear": true
+  },
+  {
+   "name": "Basilica of Santa Croce",
+   "kind": "firenze_santacroce",
+   "at": [
+    43.76865,
+    11.262223
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -29.5
+   },
+   "phases": [
+    {
+     "y": 1294,
+     "y1": 1385,
+     "groups": [
+      "nave",
+      "roof",
+      "transept"
+     ]
+    },
+    {
+     "y": 1300,
+     "y1": 1385,
+     "groups": [
+      "facade_old"
+     ],
+     "d": 1857
+    },
+    {
+     "y": 1842,
+     "y1": 1865,
+     "groups": [
+      "tower"
+     ]
+    },
+    {
+     "y": 1857,
+     "y1": 1863,
+     "groups": [
+      "facade"
+     ]
+    },
+    {
+     "y": 1863,
+     "y1": 1865,
+     "groups": [
+      "dante"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S23"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Santa Maria Novella",
+   "kind": "firenze_smn",
+   "at": [
+    43.774213,
+    11.249348
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 88.0
+   },
+   "phases": [
+    {
+     "y": 1279,
+     "y1": 1360,
+     "groups": [
+      "nave",
+      "roof",
+      "transept"
+     ]
+    },
+    {
+     "y": 1300,
+     "y1": 1360,
+     "groups": [
+      "facade_old"
+     ],
+     "d": 1456
+    },
+    {
+     "y": 1330,
+     "y1": 1360,
+     "groups": [
+      "tower"
+     ]
+    },
+    {
+     "y": 1456,
+     "y1": 1470,
+     "groups": [
+      "facade"
+     ]
+    },
+    {
+     "y": 1606,
+     "y1": 1608,
+     "groups": [
+      "obelisks"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S24"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Palazzo del Bargello",
+   "kind": "firenze_bargello",
+   "at": [
+    43.7703958,
+    11.258255
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -3
+   },
+   "phases": [
+    {
+     "y": 1255,
+     "y1": 1260
+    }
+   ],
+   "label": true,
+   "src": [
+    "S2",
+    "S57"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Orsanmichele",
+   "kind": "firenze_orsanmichele",
+   "at": [
+    43.7707125,
+    11.2550144
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -1.5
+   },
+   "phases": [
+    {
+     "y": 1337,
+     "y1": 1350,
+     "groups": [
+      "body"
+     ]
+    },
+    {
+     "y": 1380,
+     "y1": 1404,
+     "groups": [
+      "upper"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S59"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Palazzo Vecchio",
+   "kind": "firenze_vecchio",
+   "at": [
+    43.769274,
+    11.256178
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -12.0
+   },
+   "phases": [
+    {
+     "y": 1299,
+     "y1": 1314,
+     "groups": [
+      "found",
+      "body",
+      "roof",
+      "merlons"
+     ]
+    },
+    {
+     "y": 1495,
+     "y1": 1590,
+     "groups": [
+      "wing"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S6"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Loggia dei Lanzi",
+   "kind": "firenze_lanzi",
+   "at": [
+    43.7692017,
+    11.2555555
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -22.6
+   },
+   "phases": [
+    {
+     "y": 1376,
+     "y1": 1382
+    }
+   ],
+   "label": true,
+   "src": [
+    "S81"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Torre di Arnolfo",
+   "kind": "firenze_arnolfo",
+   "at": [
+    43.769247,
+    11.256028
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -12.0
+   },
+   "phases": [
+    {
+     "y": 1299,
+     "y1": 1320
+    }
+   ],
+   "label": true,
+   "src": [
+    "S6"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Giotto's Campanile",
+   "kind": "firenze_campanile",
+   "at": [
+    43.772847,
+    11.255692
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -1.0
+   },
+   "phases": [
+    {
+     "y": 1334,
+     "y1": 1359
+    }
+   ],
+   "label": true,
+   "src": [
+    "S48"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Florence Cathedral",
+   "kind": "firenze_duomo",
+   "at": [
+    43.773123,
+    11.256974
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -1.0
+   },
+   "phases": [
+    {
+     "y": 1296,
+     "y1": 1380,
+     "groups": [
+      "nave",
+      "roof"
+     ]
+    },
+    {
+     "y": 1300,
+     "y1": 1380,
+     "groups": [
+      "facade_old"
+     ],
+     "d": 1871
+    },
+    {
+     "y": 1380,
+     "y1": 1418,
+     "groups": [
+      "tribune",
+      "drum"
+     ]
+    },
+    {
+     "y": 1439,
+     "y1": 1445,
+     "groups": [
+      "exedrae"
+     ]
+    },
+    {
+     "y": 1871,
+     "y1": 1887,
+     "groups": [
+      "facade"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S5"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Brunelleschi's Dome",
+   "kind": "firenze_cupola",
+   "at": [
+    43.773123,
+    11.256974
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -1.0
+   },
+   "phases": [
+    {
+     "y": 1420,
+     "y1": 1436,
+     "groups": [
+      "dome"
+     ]
+    },
+    {
+     "y": 1446,
+     "y1": 1471,
+     "groups": [
+      "lantern"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S5"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Basilica of San Lorenzo",
+   "kind": "firenze_sanlorenzo",
+   "at": [
+    43.774811,
+    11.254585
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 166.0
+   },
+   "phases": [
+    {
+     "y": 1421,
+     "y1": 1461,
+     "groups": [
+      "nave",
+      "roof",
+      "transept"
+     ]
+    },
+    {
+     "y": 1604,
+     "y1": 1737,
+     "groups": [
+      "chapel"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S45"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; main heights from Wikipedia, the rest estimated from photographs [not verified]."
+  },
+  {
+   "name": "Santo Spirito",
+   "kind": "firenze_santospirito",
+   "at": [
+    43.7670215,
+    11.2480354
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 63
+   },
+   "phases": [
+    {
+     "y": 1444,
+     "y1": 1487
+    }
+   ],
+   "label": true,
+   "src": [
+    "S83"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Ospedale degli Innocenti",
+   "kind": "firenze_innocenti",
+   "at": [
+    43.776267,
+    11.2608861
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 51.5
+   },
+   "phases": [
+    {
+     "y": 1419,
+     "y1": 1445
+    }
+   ],
+   "label": true,
+   "src": [
+    "S57"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Palazzo Medici Riccardi",
+   "kind": "firenze_palazzo",
+   "at": [
+    43.7752629,
+    11.2556177
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 64.4,
+    "l": 72,
+    "w": 50,
+    "h": 25,
+    "court": [
+     18,
+     16
+    ]
+   },
+   "phases": [
+    {
+     "y": 1444,
+     "y1": 1460
+    }
+   ],
+   "label": true,
+   "src": [
+    "S57"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Palazzo Strozzi",
+   "kind": "firenze_palazzo",
+   "at": [
+    43.7712733,
+    11.2517737
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 0,
+    "l": 56,
+    "w": 42,
+    "h": 32,
+    "court": [
+     16,
+     11
+    ]
+   },
+   "phases": [
+    {
+     "y": 1489,
+     "y1": 1538
+    }
+   ],
+   "label": true,
+   "src": [
+    "S46"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Palazzo Pitti",
+   "kind": "firenze_pitti",
+   "at": [
+    43.7652,
+    11.2501
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 40
+   },
+   "phases": [
+    {
+     "y": 1458,
+     "y1": 1570,
+     "groups": [
+      "body"
+     ]
+    },
+    {
+     "y": 1764,
+     "y1": 1840,
+     "groups": [
+      "rondo"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S26"
+   ],
+   "conf": "high",
+   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+  },
+  {
+   "name": "Fortezza da Basso",
+   "kind": "firenze_fortezza",
+   "at": [
+    43.78196,
+    11.2483
+   ],
+   "footprint": [
+    [
+     43.782101,
+     11.245972
+    ],
+    [
+     43.781664,
+     11.246364
+    ],
+    [
+     43.781727,
+     11.246546
+    ],
+    [
+     43.781701,
+     11.246562
+    ],
+    [
+     43.780541,
+     11.247241
+    ],
+    [
+     43.780504,
+     11.247263
+    ],
+    [
+     43.780474,
+     11.247174
+    ],
+    [
+     43.780446,
+     11.247086
+    ],
+    [
+     43.780238,
+     11.247165
+    ],
+    [
+     43.780205,
+     11.247177
+    ],
+    [
+     43.779904,
+     11.247295
+    ],
+    [
+     43.780268,
+     11.247984
+    ],
+    [
+     43.780443,
+     11.247918
+    ],
+    [
+     43.780737,
+     11.248818
+    ],
+    [
+     43.780775,
+     11.248943
+    ],
+    [
+     43.780687,
+     11.249021
+    ],
+    [
+     43.780676,
+     11.249032
+    ],
+    [
+     43.780669,
+     11.249051
+    ],
+    [
+     43.780669,
+     11.249076
+    ],
+    [
+     43.780721,
+     11.249328
+    ],
+    [
+     43.780736,
+     11.249386
+    ],
+    [
+     43.78081,
+     11.249621
+    ],
+    [
+     43.78082,
+     11.24964
+    ],
+    [
+     43.780835,
+     11.249654
+    ],
+    [
+     43.780853,
+     11.249657
+    ],
+    [
+     43.780871,
+     11.249654
+    ],
+    [
+     43.780968,
+     11.249631
+    ],
+    [
+     43.780988,
+     11.249721
+    ],
+    [
+     43.780991,
+     11.249738
+    ],
+    [
+     43.781169,
+     11.250535
+    ],
+    [
+     43.781214,
+     11.250722
+    ],
+    [
+     43.781029,
+     11.250801
+    ],
+    [
+     43.781092,
+     11.251663
+    ],
+    [
+     43.781627,
+     11.251358
+    ],
+    [
+     43.78158,
+     11.251154
+    ],
+    [
+     43.782839,
+     11.250621
+    ],
+    [
+     43.782871,
+     11.250837
+    ],
+    [
+     43.783371,
+     11.250688
+    ],
+    [
+     43.783304,
+     11.249992
+    ],
+    [
+     43.783136,
+     11.249993
+    ],
+    [
+     43.783142,
+     11.248659
+    ],
+    [
+     43.783181,
+     11.248659
+    ],
+    [
+     43.7833,
+     11.248658
+    ],
+    [
+     43.783396,
+     11.247988
+    ],
+    [
+     43.782997,
+     11.247573
+    ],
+    [
+     43.782881,
+     11.247724
+    ],
+    [
+     43.782567,
+     11.247224
+    ],
+    [
+     43.782255,
+     11.246729
+    ],
+    [
+     43.782366,
+     11.246589
+    ]
+   ],
+   "params": {
+    "h": 12,
+    "mastio": [
+     [
+      -415,
+      1036
+     ],
+     [
+      -406,
+      1025
+     ],
+     [
+      -379,
+      1032
+     ],
+     [
+      -359,
+      1041
+     ],
+     [
+      -366,
+      1066
+     ],
+     [
+      -421,
+      1054
+     ]
+    ]
+   },
+   "phases": [
+    {
+     "y": 1534,
+     "y1": 1537
+    }
+   ],
+   "label": true,
+   "src": [
+    "S25"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap (way 24735341); wall heights estimated [not verified]."
+  },
+  {
+   "name": "Uffizi",
+   "kind": "firenze_uffizi",
+   "at": [
+    43.7678719,
+    11.255288
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 71.6
+   },
+   "phases": [
+    {
+     "y": 1560,
+     "y1": 1581
+    }
+   ],
+   "label": true,
+   "src": [
+    "S32"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Vasari Corridor",
+   "kind": "firenze_vasariano",
+   "line": [
+    [
+     43.769057,
+     11.2562273
+    ],
+    [
+     43.7688941,
+     11.2561277
+    ],
+    [
+     43.7679533,
+     11.2549459
+    ],
+    [
+     43.7680166,
+     11.2546225
+    ],
+    [
+     43.7681614,
+     11.2542493
+    ],
+    [
+     43.7682971,
+     11.2538512
+    ],
+    [
+     43.7684237,
+     11.2535153
+    ],
+    [
+     43.7675552,
+     11.2529182
+    ],
+    [
+     43.7673743,
+     11.252856
+    ],
+    [
+     43.7671301,
+     11.2527067
+    ],
+    [
+     43.7670215,
+     11.2525823
+    ],
+    [
+     43.7669039,
+     11.2523584
+    ],
+    [
+     43.766723,
+     11.2520723
+    ],
+    [
+     43.7665058,
+     11.2517986
+    ],
+    [
+     43.766334,
+     11.2520225
+    ],
+    [
+     43.7662164,
+     11.2518483
+    ],
+    [
+     43.7660535,
+     11.2514129
+    ],
+    [
+     43.7658454,
+     11.2510397
+    ]
+   ],
+   "params": {
+    "z": [
+     11,
+     11,
+     13,
+     13,
+     13,
+     14.5,
+     18,
+     12,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "skip": [
+     1,
+     6
+    ]
+   },
+   "phases": [
+    {
+     "y": 1565,
+     "y1": 1565.6
+    }
+   ],
+   "label": true,
+   "src": [
+    "S82",
+    "S32"
+   ],
+   "conf": "medium",
+   "note": "Route from the OpenStreetMap outline; heights estimated [not verified]."
+  },
+  {
+   "name": "Forte di Belvedere",
+   "kind": "firenze_fortezza",
+   "at": [
+    43.76345,
+    11.25352
+   ],
+   "footprint": [
+    [
+     43.763774,
+     11.252812
+    ],
+    [
+     43.763335,
+     11.253113
+    ],
+    [
+     43.763334,
+     11.253181
+    ],
+    [
+     43.763431,
+     11.253178
+    ],
+    [
+     43.763435,
+     11.253258
+    ],
+    [
+     43.76293,
+     11.253329
+    ],
+    [
+     43.762889,
+     11.253339
+    ],
+    [
+     43.762881,
+     11.253248
+    ],
+    [
+     43.762923,
+     11.253244
+    ],
+    [
+     43.762978,
+     11.253218
+    ],
+    [
+     43.762974,
+     11.253164
+    ],
+    [
+     43.762328,
+     11.252987
+    ],
+    [
+     43.762319,
+     11.253002
+    ],
+    [
+     43.762373,
+     11.253423
+    ],
+    [
+     43.762393,
+     11.253458
+    ],
+    [
+     43.762388,
+     11.253517
+    ],
+    [
+     43.762363,
+     11.253535
+    ],
+    [
+     43.762194,
+     11.253972
+    ],
+    [
+     43.762569,
+     11.254113
+    ],
+    [
+     43.762607,
+     11.2541
+    ],
+    [
+     43.762634,
+     11.254139
+    ],
+    [
+     43.76263,
+     11.25419
+    ],
+    [
+     43.762737,
+     11.254679
+    ],
+    [
+     43.762863,
+     11.254574
+    ],
+    [
+     43.763141,
+     11.254342
+    ],
+    [
+     43.763153,
+     11.254305
+    ],
+    [
+     43.763148,
+     11.254257
+    ],
+    [
+     43.763088,
+     11.254236
+    ],
+    [
+     43.76309,
+     11.254254
+    ],
+    [
+     43.763019,
+     11.254273
+    ],
+    [
+     43.763011,
+     11.254171
+    ],
+    [
+     43.763135,
+     11.254151
+    ],
+    [
+     43.763404,
+     11.254099
+    ],
+    [
+     43.76354,
+     11.254077
+    ],
+    [
+     43.763538,
+     11.254153
+    ],
+    [
+     43.763504,
+     11.25416
+    ],
+    [
+     43.763456,
+     11.254191
+    ],
+    [
+     43.763459,
+     11.254251
+    ],
+    [
+     43.76347,
+     11.254262
+    ],
+    [
+     43.763967,
+     11.25444
+    ],
+    [
+     43.763843,
+     11.253959
+    ],
+    [
+     43.763758,
+     11.253975
+    ],
+    [
+     43.763721,
+     11.253631
+    ],
+    [
+     43.763685,
+     11.253301
+    ],
+    [
+     43.763767,
+     11.253282
+    ]
+   ],
+   "params": {
+    "h": 9,
+    "casino": true,
+    "casino_ang": -12
+   },
+   "phases": [
+    {
+     "y": 1590,
+     "y1": 1595
+    }
+   ],
+   "label": true,
+   "src": [
+    "S47"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap (way 24879633); heights estimated [not verified]."
+  },
+  {
+   "name": "Loggia del Mercato Nuovo",
+   "kind": "firenze_loggia",
+   "at": [
+    43.76999,
+    11.25429
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -12,
+    "l": 34,
+    "w": 25,
+    "h": 12
+   },
+   "phases": [
+    {
+     "y": 1547,
+     "y1": 1549.8
+    }
+   ],
+   "label": true,
+   "src": [
+    "S14"
+   ],
+   "conf": "medium",
+   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+  },
+  {
+   "name": "Great Synagogue",
+   "kind": "firenze_sinagoga",
+   "at": [43.772732, 11.266378],
+   "footprint": "none",
+   "params": {"hist_rings": [[[970.47,132.45],[964.8,132.9],[964.02,133.97],[963.44,136.85],[963.43,168.05],[964.02,171.13],[964.64,172.08],[965.89,172.55],[975.07,172.54],[1010.07,170.04],[1011.46,169.34],[1011.93,168.05],[1011.93,137.05],[1011.32,135.62],[1010.07,135.06]]], 
+    "ang": -34
+   },
+   "phases": [
+    {
+     "y": 1874,
+     "y1": 1882
+    }
+   ],
+   "label": true,
+   "src": [
+    "S31"
+   ],
+   "conf": "high",
+   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+  },
+  {
+   "name": "Piazzale Michelangelo",
+   "kind": "firenze_piazzale",
+   "at": [
+    43.76278,
+    11.26506
+   ],
+   "footprint": [
+    [
+     43.7627,
+     11.263927
+    ],
+    [
+     43.762567,
+     11.264105
+    ],
+    [
+     43.762646,
+     11.264311
+    ],
+    [
+     43.762696,
+     11.264523
+    ],
+    [
+     43.762713,
+     11.264772
+    ],
+    [
+     43.762691,
+     11.264982
+    ],
+    [
+     43.762682,
+     11.265017
+    ],
+    [
+     43.762627,
+     11.265252
+    ],
+    [
+     43.762537,
+     11.265482
+    ],
+    [
+     43.762454,
+     11.265635
+    ],
+    [
+     43.762338,
+     11.265784
+    ],
+    [
+     43.762391,
+     11.265951
+    ],
+    [
+     43.762595,
+     11.265975
+    ],
+    [
+     43.762965,
+     11.266018
+    ],
+    [
+     43.763098,
+     11.265118
+    ],
+    [
+     43.763243,
+     11.264172
+    ],
+    [
+     43.762943,
+     11.264036
+    ]
+   ],
+   "params": {
+    "david": [
+     868,
+     -945
+    ],
+    "ang": -12,
+    "loggia": [
+     859,
+     -1050,
+     0
+    ],
+    "loggia_z": 3
+   },
+   "phases": [
+    {
+     "y": 1869,
+     "y1": 1870,
+     "groups": [
+      "terrace"
+     ]
+    },
+    {
+     "y": 1873,
+     "y1": 1873.5,
+     "groups": [
+      "david"
+     ]
+    },
+    {
+     "y": 1873,
+     "y1": 1876,
+     "groups": [
+      "loggia"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S17"
+   ],
+   "conf": "medium",
+   "note": "Terrace plan from OpenStreetMap (way 233265215); 1869 Poggi, David copy 1873 (S17). Loggia years estimated."
+  },
+  {
+   "name": "Santa Maria Novella station",
+   "kind": "firenze_stazione",
+   "at": [
+    43.77611,
+    11.24806
+   ],
+   "footprint": [
+    [
+     43.7758971,
+     11.2473512
+    ],
+    [
+     43.7759025,
+     11.2473485
+    ],
+    [
+     43.7760241,
+     11.2472905
+    ],
+    [
+     43.7761934,
+     11.2472042
+    ],
+    [
+     43.7762321,
+     11.2471842
+    ],
+    [
+     43.7762573,
+     11.2471718
+    ],
+    [
+     43.7763173,
+     11.2471424
+    ],
+    [
+     43.7762863,
+     11.2470301
+    ],
+    [
+     43.7762765,
+     11.2469855
+    ],
+    [
+     43.7762701,
+     11.2469579
+    ],
+    [
+     43.7762675,
+     11.2469309
+    ],
+    [
+     43.7762672,
+     11.2469058
+    ],
+    [
+     43.7762707,
+     11.2468811
+    ],
+    [
+     43.7762763,
+     11.2468608
+    ],
+    [
+     43.7762842,
+     11.2468398
+    ],
+    [
+     43.7763032,
+     11.2468005
+    ],
+    [
+     43.7764567,
+     11.246605
+    ],
+    [
+     43.7764754,
+     11.2465887
+    ],
+    [
+     43.7764987,
+     11.2465687
+    ],
+    [
+     43.7765261,
+     11.2465476
+    ],
+    [
+     43.7765836,
+     11.24652
+    ],
+    [
+     43.7765763,
+     11.2464913
+    ],
+    [
+     43.7766406,
+     11.2464574
+    ],
+    [
+     43.7769453,
+     11.2463137
+    ],
+    [
+     43.7775024,
+     11.2460345
+    ],
+    [
+     43.7775423,
+     11.2461997
+    ],
+    [
+     43.7769919,
+     11.24647
+    ],
+    [
+     43.7766832,
+     11.2466216
+    ],
+    [
+     43.7765506,
+     11.2466867
+    ],
+    [
+     43.7765637,
+     11.246738
+    ],
+    [
+     43.7765704,
+     11.2467644
+    ],
+    [
+     43.7765755,
+     11.2467845
+    ],
+    [
+     43.7765859,
+     11.2468251
+    ],
+    [
+     43.7765961,
+     11.2468652
+    ],
+    [
+     43.7766129,
+     11.246931
+    ],
+    [
+     43.7766285,
+     11.2469956
+    ],
+    [
+     43.7766309,
+     11.2470056
+    ],
+    [
+     43.777553,
+     11.2465542
+    ],
+    [
+     43.7775909,
+     11.2466982
+    ],
+    [
+     43.7766454,
+     11.2471663
+    ],
+    [
+     43.7764835,
+     11.2472465
+    ],
+    [
+     43.7764886,
+     11.2472657
+    ],
+    [
+     43.7765026,
+     11.2473179
+    ],
+    [
+     43.7765207,
+     11.2473874
+    ],
+    [
+     43.7765326,
+     11.2474329
+    ],
+    [
+     43.7765486,
+     11.247494
+    ],
+    [
+     43.776568,
+     11.2475682
+    ],
+    [
+     43.7765816,
+     11.2476203
+    ],
+    [
+     43.776598,
+     11.2476826
+    ],
+    [
+     43.7766043,
+     11.2477065
+    ],
+    [
+     43.7766114,
+     11.2477337
+    ],
+    [
+     43.776623,
+     11.2477782
+    ],
+    [
+     43.7766292,
+     11.2478019
+    ],
+    [
+     43.7766422,
+     11.2478516
+    ],
+    [
+     43.7766594,
+     11.2479171
+    ],
+    [
+     43.7766648,
+     11.247938
+    ],
+    [
+     43.7766724,
+     11.247967
+    ],
+    [
+     43.7766843,
+     11.2480122
+    ],
+    [
+     43.7766909,
+     11.2480373
+    ],
+    [
+     43.7767035,
+     11.2480856
+    ],
+    [
+     43.7767208,
+     11.2481517
+    ],
+    [
+     43.7767381,
+     11.248218
+    ],
+    [
+     43.7767509,
+     11.2482669
+    ],
+    [
+     43.7767674,
+     11.2483297
+    ],
+    [
+     43.7767853,
+     11.2483976
+    ],
+    [
+     43.7767948,
+     11.2484343
+    ],
+    [
+     43.7768025,
+     11.2484638
+    ],
+    [
+     43.7775125,
+     11.2481134
+    ],
+    [
+     43.7775883,
+     11.2480756
+    ],
+    [
+     43.7776339,
+     11.2482509
+    ],
+    [
+     43.777558,
+     11.2482887
+    ],
+    [
+     43.7772762,
+     11.2484311
+    ],
+    [
+     43.7771809,
+     11.2484762
+    ],
+    [
+     43.7770122,
+     11.2485628
+    ],
+    [
+     43.7769262,
+     11.2486026
+    ],
+    [
+     43.7768215,
+     11.2486511
+    ],
+    [
+     43.7767419,
+     11.2486927
+    ],
+    [
+     43.776751,
+     11.2487291
+    ],
+    [
+     43.7767999,
+     11.2489242
+    ],
+    [
+     43.7767096,
+     11.2489701
+    ],
+    [
+     43.7763782,
+     11.2491365
+    ],
+    [
+     43.7763681,
+     11.2491007
+    ],
+    [
+     43.7763247,
+     11.2489473
+    ],
+    [
+     43.7762869,
+     11.2488134
+    ],
+    [
+     43.7762674,
+     11.2487418
+    ],
+    [
+     43.776141,
+     11.2482779
+    ],
+    [
+     43.7761313,
+     11.2482502
+    ],
+    [
+     43.7761217,
+     11.2482225
+    ],
+    [
+     43.7761044,
+     11.2482314
+    ],
+    [
+     43.7760806,
+     11.2482427
+    ],
+    [
+     43.7760658,
+     11.2482499
+    ],
+    [
+     43.7760567,
+     11.2482544
+    ],
+    [
+     43.7760024,
+     11.2482812
+    ],
+    [
+     43.775971,
+     11.2482966
+    ],
+    [
+     43.7759565,
+     11.2483038
+    ],
+    [
+     43.7758527,
+     11.2478992
+    ],
+    [
+     43.7758658,
+     11.2478928
+    ],
+    [
+     43.7758996,
+     11.2478761
+    ],
+    [
+     43.7759487,
+     11.2478519
+    ],
+    [
+     43.7759777,
+     11.2478376
+    ],
+    [
+     43.7759698,
+     11.2478058
+    ],
+    [
+     43.7759568,
+     11.2477565
+    ],
+    [
+     43.775877,
+     11.247447
+    ],
+    [
+     43.7759177,
+     11.2474238
+    ],
+    [
+     43.7758971,
+     11.2473512
+    ]
+   ],
+   "params": {},
+   "phases": [
+    {
+     "y": 1932,
+     "y1": 1934
+    }
+   ],
+   "label": true,
+   "src": [
+    "S29"
+   ],
+   "conf": "high",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Artemio Franchi stadium",
+   "kind": "firenze_franchi",
+   "at": [43.780731, 11.282729],
+   "footprint": "none",
+   "params": {"hist_rings": [[[2260.6,924.48],[2249.07,925.53],[2238.29,928.55],[2227.59,933.65],[2217.76,940.44],[2208.53,949.09],[2200.77,959.36],[2198.42,964.39],[2198.5,1120.95],[2200.77,1125.42],[2208.53,1135.7],[2217.76,1144.34],[2227.59,1151.14],[2238.45,1156.29],[2249.25,1159.29],[2260.42,1160.31],[2271.77,1159.25],[2282.55,1156.23],[2292.97,1151.3],[2303.19,1144.24],[2312.38,1135.62],[2320.66,1125.42],[2327.91,1113.82],[2333.97,1101.14],[2356.42,1048.39],[2356.26,1035.6],[2333.93,983.57],[2327.91,970.96],[2320.52,959.16],[2312.38,949.17],[2303.19,940.54],[2293.11,933.57],[2282.39,928.49],[2271.59,925.49]]], 
+    "ang": 52.3
+   },
+   "phases": [
+    {
+     "y": 1930.8,
+     "y1": 1932
+    }
+   ],
+   "label": true,
+   "src": [
+    "S28"
+   ],
+   "conf": "high",
+   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+  },
+  {
+   "name": "Arnolfo's Tower of Porta San Niccolo",
+   "kind": "firenze_porta",
+   "at": [
+    43.76446,
+    11.26484
+   ],
+   "footprint": "none",
+   "params": {
+    "w": 14,
+    "d": 11,
+    "h": 42,
+    "ang": 8
+   },
+   "phases": [
+    {
+     "y": 1324,
+     "y1": 1328
+    }
+   ],
+   "label": true,
+   "src": [
+    "S3"
+   ],
+   "conf": "low",
+   "note": "Shape stylized; size and orientation estimated [not verified]. Coordinates: Wikipedia."
+  },
+  {
+   "name": "Porta Romana",
+   "kind": "firenze_portaromana",
+   "at": [
+    43.7607251,
+    11.2418962
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": 232
+   },
+   "phases": [
+    {
+     "y": 1327,
+     "y1": 1328
+    }
+   ],
+   "label": true,
+   "src": [
+    "S3"
+   ],
+   "conf": "low",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "San Miniato al Monte",
+   "kind": "firenze_sanminiato",
+   "at": [
+    43.7596034,
+    11.2648732
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -42
+   },
+   "phases": [
+    {
+     "y": 1013,
+     "y1": 1100
+    }
+   ],
+   "label": true,
+   "src": [
+    "S2"
+   ],
+   "conf": "medium",
+   "note": "Plan from OpenStreetMap; heights and facade layout estimated from photographs [not verified]."
+  },
+  {
+   "name": "Ponte alle Grazie",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.766795,
+     11.259001
+    ],
+    [
+     43.765592,
+     11.258454
+    ]
+   ],
+   "params": {
+    "road": "#a8987c",
+    "form": "stone",
+    "spans": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "pier_w": 4,
+    "col": "#b9a27c",
+    "w": 11,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1237,
+     "y1": 1240
+    }
+   ],
+   "label": true,
+   "src": [
+    "S72"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte alle Grazie (1957)",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.766795,
+     11.259001
+    ],
+    [
+     43.765592,
+     11.258454
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "pier_w": 3.2,
+    "col": "#cfc6b2",
+    "w": 15.6,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1955,
+     "y1": 1957
+    }
+   ],
+   "label": false,
+   "src": [
+    "S72"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte Santa Trinita",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.769437,
+     11.250604
+    ],
+    [
+     43.768632,
+     11.250057
+    ]
+   ],
+   "params": {
+    "road": "#a8987c",
+    "form": "stone",
+    "spans": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "pier_w": 4.5,
+    "col": "#b9a27c",
+    "w": 11,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1252,
+     "y1": 1255
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1567
+  },
+  {
+   "name": "Ponte Santa Trinita (1570)",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.769437,
+     11.250604
+    ],
+    [
+     43.768632,
+     11.250057
+    ]
+   ],
+   "params": {
+    "road": "#a8987c",
+    "form": "flat",
+    "spans": [
+     29,
+     32,
+     29
+    ],
+    "pier_w": 8,
+    "col": "#cdb78e",
+    "statues": [
+     [
+      -0.95,
+      -0.8
+     ],
+     [
+      -0.95,
+      0.8
+     ],
+     [
+      0.95,
+      -0.8
+     ],
+     [
+      0.95,
+      0.8
+     ]
+    ],
+    "w": 11.9,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1567,
+     "y1": 1570
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte Santa Trinita (1958)",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.769437,
+     11.250604
+    ],
+    [
+     43.768632,
+     11.250057
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     29,
+     32,
+     29
+    ],
+    "pier_w": 8,
+    "col": "#cdb78e",
+    "statues": [
+     [
+      -0.95,
+      -0.8
+     ],
+     [
+      -0.95,
+      0.8
+     ],
+     [
+      0.95,
+      -0.8
+     ],
+     [
+      0.95,
+      0.8
+     ]
+    ],
+    "w": 11.9,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1956,
+     "y1": 1958
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte alla Carraia",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.770767,
+     11.247718
+    ],
+    [
+     43.769717,
+     11.246922
+    ]
+   ],
+   "params": {
+    "road": "#a8987c",
+    "form": "stone",
+    "spans": [
+     18,
+     22,
+     26,
+     22,
+     18
+    ],
+    "pier_w": 5,
+    "col": "#b39c78",
+    "w": 11,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1220,
+     "y1": 1222
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte alla Carraia (1951)",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.770767,
+     11.247718
+    ],
+    [
+     43.769717,
+     11.246922
+    ]
+   ],
+   "params": {
+    "form": "stone",
+    "spans": [
+     18,
+     22,
+     26,
+     22,
+     18
+    ],
+    "pier_w": 4.5,
+    "hump": 2.6,
+    "col": "#c6b18c",
+    "rise": 0.8,
+    "w": 14.8,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1948,
+     "y1": 1951
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte alla Vittoria",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.774322,
+     11.234233
+    ],
+    [
+     43.77539,
+     11.234843
+    ]
+   ],
+   "params": {
+    "road": "#a8987c",
+    "form": "suspension",
+    "col": "#c4ae86",
+    "w": 9
+   },
+   "phases": [
+    {
+     "y": 1836,
+     "y1": 1837
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1932
+  },
+  {
+   "name": "Ponte alla Vittoria (1932)",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.774322,
+     11.234233
+    ],
+    [
+     43.77539,
+     11.234843
+    ]
+   ],
+   "params": {
+    "form": "stone",
+    "spans": [
+     1,
+     1,
+     1
+    ],
+    "pier_w": 6,
+    "col": "#d3cbb8",
+    "w": 18,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1931,
+     "y1": 1932
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte alla Vittoria (1946)",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.774322,
+     11.234233
+    ],
+    [
+     43.77539,
+     11.234843
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     1,
+     1,
+     1
+    ],
+    "pier_w": 5,
+    "col": "#d8d2c2",
+    "w": 20.9,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1945,
+     "y1": 1946
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte San Niccolo",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.765321,
+     11.271155
+    ],
+    [
+     43.764226,
+     11.270919
+    ]
+   ],
+   "params": {
+    "road": "#a8987c",
+    "form": "suspension",
+    "col": "#c4ae86",
+    "w": 9
+   },
+   "phases": [
+    {
+     "y": 1836,
+     "y1": 1837
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified.",
+   "demolished": 1944.6
+  },
+  {
+   "name": "Ponte San Niccolo (1949)",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.765321,
+     11.271155
+    ],
+    [
+     43.764226,
+     11.270919
+    ]
+   ],
+   "params": {
+    "form": "flat",
+    "spans": [
+     1
+    ],
+    "col": "#cfc8b6",
+    "w": 20.5,
+    "flat_rise": 8.0,
+    "zd": 10.5
+   },
+   "phases": [
+    {
+     "y": 1948,
+     "y1": 1949
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "medium",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte Amerigo Vespucci",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.771328,
+     11.242381
+    ],
+    [
+     43.772549,
+     11.243513
+    ]
+   ],
+   "params": {
+    "form": "slab",
+    "spans": [
+     1,
+     1,
+     1
+    ],
+    "pier_w": 3,
+    "col": "#c9c6bd",
+    "w": 22.2,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1955,
+     "y1": 1957
+    }
+   ],
+   "label": true,
+   "src": [
+    "S7"
+   ],
+   "conf": "high",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte Giovanni da Verrazzano",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.765628,
+     11.281829
+    ],
+    [
+     43.764217,
+     11.281705
+    ]
+   ],
+   "params": {
+    "form": "slab",
+    "spans": [
+     20,
+     113,
+     20
+    ],
+    "pier_w": 5,
+    "col": "#bdbab2",
+    "w": 25.4,
+    "zd": 10.0
+   },
+   "phases": [
+    {
+     "y": 1968,
+     "y1": 1970
+    }
+   ],
+   "label": true,
+   "src": [
+    "S71"
+   ],
+   "conf": "low",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Ponte all'Indiano",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.789086,
+     11.195619
+    ],
+    [
+     43.792858,
+     11.19843
+    ]
+   ],
+   "params": {
+    "form": "stayed",
+    "col": "#9a9ca0",
+    "zd": 10,
+    "w": 14,
+    "mast": 62
+   },
+   "phases": [
+    {
+     "y": 1972,
+     "y1": 1978
+    }
+   ],
+   "label": true,
+   "src": [
+    "S70"
+   ],
+   "conf": "high",
+   "note": "Deck line and width from OpenStreetMap; arch shapes simplified."
+  },
+  {
+   "name": "Pescaia di San Niccolo",
+   "kind": "firenze_pescaia",
+   "water_ok": true,
+   "line": [
+    [
+     43.765827,
+     11.268083
+    ],
+    [
+     43.765185,
+     11.266279
+    ]
+   ],
+   "params": {
+    "down": 1
+   },
+   "phases": [
+    {
+     "y": 1300,
+     "y1": 1301
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "low",
+   "note": "Position from OpenStreetMap; medieval weir, year estimated [not verified]."
+  },
+  {
+   "name": "Pescaia di Santa Rosa",
+   "kind": "firenze_pescaia",
+   "water_ok": true,
+   "line": [
+    [
+     43.772214,
+     11.244048
+    ],
+    [
+     43.770405,
+     11.245243
+    ]
+   ],
+   "params": {
+    "down": -1
+   },
+   "phases": [
+    {
+     "y": 1300,
+     "y1": 1301
+    }
+   ],
+   "label": false,
+   "src": [
+    "S7"
+   ],
+   "conf": "low",
+   "note": "Position from OpenStreetMap; medieval weir, year estimated [not verified]."
+  },
+  {
+   "name": "Medieval bridge on the Arno",
+   "kind": "firenze_ponte",
+   "water_ok": true,
+   "line": [
+    [
+     43.76856,
+     11.25346
+    ],
+    [
+     43.76746,
+     11.25282
+    ]
+   ],
+   "params": {
+    "road": "#a8987c",
+    "form": "stone",
+    "spans": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "pier_w": 4.5,
+    "col": "#b9a27c",
+    "w": 9,
+    "zd": 8.0
+   },
+   "phases": [
+    {
+     "y": 90,
+     "y1": 100
+    }
+   ],
+   "label": false,
+   "src": [
+    "S8",
+    "S4"
+   ],
+   "conf": "low",
+   "note": "Forerunner of Ponte Vecchio (Roman, then medieval, swept away in 1333). Shape and arch count are a reconstruction [not verified].",
+   "demolished": 1334
+  },
+  {
+   "name": "Early basilica of San Lorenzo",
+   "kind": "church",
+   "at": [
+    43.774811,
+    11.254585
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 44,
+    "w": 20,
+    "ang": 166.0,
+    "nave_h": 13.0,
+    "tower_h": 0,
+    "facade_towers": 0,
+    "roof_c": "#a87460"
+   },
+   "phases": [
+    {
+     "y": 385,
+     "y1": 393
+    }
+   ],
+   "label": false,
+   "src": [
+    "S45"
+   ],
+   "conf": "low",
+   "note": "Consecrated in 393. Shape and size are a reconstruction [not verified].",
+   "demolished": [
+    1418,
+    1421
+   ]
+  },
+  {
+   "name": "Santa Reparata",
+   "kind": "church",
+   "at": [
+    43.773137,
+    11.255979
+   ],
+   "footprint": "none",
+   "params": {
+    "l": 50,
+    "w": 19,
+    "ang": -1.0,
+    "nave_h": 14.0,
+    "tower_h": 0,
+    "facade_towers": 0,
+    "roof_c": "#a87460"
+   },
+   "phases": [
+    {
+     "y": 500,
+     "y1": 505
+    }
+   ],
+   "label": false,
+   "src": [
+    "S99"
+   ],
+   "conf": "low",
+   "note": "Florence's earlier cathedral, under the present nave; pulled down by about 1375. Date of building, shape and size are a reconstruction [not verified].",
+   "demolished": [
+    1355,
+    1375
+   ]
+  },
+  {
+   "name": "Porcellino",
+   "kind": "firenze_porcellino",
+   "at": [
+    43.76973,
+    11.254328
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -12
+   },
+   "phases": [
+    {
+     "y": 1633.5,
+     "y1": 1633.9
+    }
+   ],
+   "label": false,
+   "src": [
+    "S49"
+   ],
+   "conf": "medium",
+   "note": "South side of the loggia; drawn about 8x and moved into the open square for legibility."
+  },
+  {
+   "name": "David",
+   "kind": "firenze_david",
+   "at": [
+    43.76948,
+    11.25565
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -12,
+    "k": 3.0
+   },
+   "phases": [
+    {
+     "y": 1503.9,
+     "y1": 1504
+    }
+   ],
+   "label": false,
+   "src": [
+    "S19"
+   ],
+   "conf": "medium",
+   "note": "Copy stands where the original did; drawn about 3x for legibility."
+  },
+  {
+   "name": "Fiesole",
+   "kind": "borgo_collina",
+   "at": [
+    43.8068,
+    11.2933
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -15
+   },
+   "phases": [
+    {
+     "y": 0,
+     "y1": 200
+    }
+   ],
+   "label": true,
+   "src": [
+    "S2"
+   ],
+   "conf": "medium",
+   "note": "Stylized hill town: houses, theatre area, cathedral and bell tower [layout not verified]."
+  },
+  {
+   "name": "Tower houses",
+   "kind": "case_torri",
+   "at": [
+    43.7709,
+    11.2546
+   ],
+   "footprint": "none",
+   "params": {
+    "n": 24,
+    "r": 190,
+    "z0": 0,
+    "z1": 30
+   },
+   "phases": [
+    {
+     "y": 1150,
+     "y1": 1200
+    }
+   ],
+   "label": false,
+   "src": [
+    "S60",
+    "S2"
+   ],
+   "conf": "medium",
+   "note": "Generic tower houses, positions invented.",
+   "demolished": [
+    1330,
+    1380
+   ],
+   "clear": false
+  },
+  {
+   "name": "Tower tops",
+   "kind": "case_torri",
+   "at": [
+    43.7709,
+    11.2546
+   ],
+   "footprint": "none",
+   "params": {
+    "n": 24,
+    "r": 190,
+    "z0": 30,
+    "z1": 65
+   },
+   "phases": [
+    {
+     "y": 1170,
+     "y1": 1210
+    }
+   ],
+   "label": false,
+   "src": [
+    "S60",
+    "S2"
+   ],
+   "conf": "medium",
+   "note": "Parts above about 30 m, taken down in 1250.",
+   "demolished": [
+    1250.1,
+    1250.6
+   ]
+  },
+  {
+   "name": "Ognissanti",
+   "kind": "firenze_ognissanti",
+   "at": [43.772606, 11.246064],
+   "footprint": "none",
+   "params": {"hist_rings": [[[-657.02,103.81],[-657.84,102.52],[-659.34,102.19],[-686.13,106.91],[-687.14,107.41],[-687.76,108.57],[-686.52,147.21],[-685.05,155.56],[-670.95,170.27],[-669.94,170.82],[-652.7,167.79],[-651.88,166.77],[-649.62,157.89]]], 
+    "ang": 46
+   },
+   "phases": [
+    {
+     "y": 1251,
+     "y1": 1256,
+     "groups": [
+      "body"
+     ]
+    },
+    {
+     "y": 1254,
+     "y1": 1256,
+     "groups": [
+      "facade_old"
+     ],
+     "d": 1637
+    },
+    {
+     "y": 1635,
+     "y1": 1637,
+     "groups": [
+      "facade"
+     ]
+    }
+   ],
+   "label": true,
+   "src": [
+    "S55"
+   ],
+   "conf": "medium",
+   "note": "Vespucci family church; shape stylized."
+  },
+  {
+   "name": "Ghetto",
+   "kind": "ghetto_recinto",
+   "at": [
+    43.77252,
+    11.2534
+   ],
+   "footprint": "none",
+   "params": {"hist_rings": [[[-126.61,88.66],[-6.3,63.09],[-2.56,80.7],[-122.87,106.27]],[[-109.98,166.91],[10.33,141.34],[14.07,158.95],[-106.24,184.52]],[[-122.87,106.27],[-105.26,102.53],[-92.37,163.17],[-109.98,166.91]],[[-20.17,84.44],[-2.56,80.7],[10.33,141.34],[-7.27,145.08]]], 
+    "ang": -1,
+    "l": 105,
+    "w": 80
+   },
+   "phases": [
+    {
+     "y": 1569.5,
+     "y1": 1570.8
+    }
+   ],
+   "label": false,
+   "src": [
+    "S56"
+   ],
+   "conf": "medium",
+   "note": "Walled quarter by the old market; outline and houses stylized.",
+   "demolished": [
+    1886,
+    1888
+   ],
+   "clear": true
+  },
+  {
+   "name": "Rificolona lanterns",
+   "kind": "lanterne",
+   "at": [
+    43.77645,
+    11.26085
+   ],
+   "footprint": "none",
+   "params": {
+    "ang": -35,
+    "l": 80,
+    "w": 55
+   },
+   "phases": [
+    {
+     "y": 1645,
+     "y1": 1648
+    }
+   ],
+   "label": false,
+   "src": [
+    "S41"
+   ],
+   "conf": "medium",
+   "note": "Paper lanterns in Piazza Santissima Annunziata, exaggerated scale.",
+   "demolished": [
+    1690,
+    1692
+   ]
+  }
+ ],
+ "regia": {
+  "lm_recap": true,
+  "preset": "story_first",
+  "music": "waking_monument",
+  "duration": 660,
+  "soste": [
+   {
+    "y0": 60,
+    "y1": 60.6,
+    "dur": 5,
+    "caption": "The Roman theater (AD 50)",
+    "target": "Roman theater",
+    "shot": "medium",
+    "fx": "crowd",
+    "src": [
+     "S1"
+    ],
+    "conf": "low",
+    "weight": 5,
+    "lm_y0": 44.0,
+    "lm_y1": 58.0
+   },
+   {
+    "y0": 1130,
+    "y1": 1130.6,
+    "dur": 5,
+    "caption": "The Baptistery of Saint John (1128)",
+    "target": "Baptistery of San Giovanni",
+    "shot": "close",
+    "fx": "bell",
+    "src": [
+     "S30"
+    ],
+    "conf": "medium",
+    "weight": 7
+   },
+   {
+    "y0": 1345,
+    "y1": 1345.6,
+    "dur": 6,
+    "caption": "Ponte Vecchio, rebuilt (1345)",
+    "target": "Ponte Vecchio",
+    "shot": "medium",
+    "fx": "hammer",
+    "src": [
+     "S8"
+    ],
+    "conf": "medium",
+    "weight": "max"
+   },
+   {
+    "y0": 1359,
+    "y1": 1359.6,
+    "dur": 6,
+    "caption": "Giotto's bell tower is finished (1359)",
+    "target": "Giotto's Campanile",
+    "shot": "close",
+    "fx": "bell",
+    "src": [
+     "S48"
+    ],
+    "conf": "medium",
+    "weight": 8
+   },
+   {
+    "y0": 1436,
+    "y1": 1436.6,
+    "dur": 6,
+    "caption": "Brunelleschi's dome (1436)",
+    "target": "Florence Cathedral",
+    "shot": "medium",
+    "fx": "bell",
+    "src": [
+     "S5"
+    ],
+    "conf": "medium",
+    "weight": "max",
+    "orbit_az": 128
+   },
+   {
+    "y0": 1470,
+    "y1": 1470.6,
+    "dur": 5,
+    "caption": "A new facade for Santa Maria Novella (1470)",
+    "target": "Santa Maria Novella",
+    "shot": "medium",
+    "fx": "hammer",
+    "src": [
+     "S24"
+    ],
+    "conf": "medium",
+    "weight": 5,
+    "orbit_az": 198
+   },
+   {
+    "y0": 1570,
+    "y1": 1570.6,
+    "dur": 6,
+    "caption": "Palazzo Pitti grows (1570)",
+    "target": "Palazzo Pitti",
+    "shot": "medium",
+    "fx": "crowd",
+    "src": [
+     "S26"
+    ],
+    "conf": "medium",
+    "weight": 6
+   },
+   {
+    "y0": 1581,
+    "y1": 1581.6,
+    "dur": 6,
+    "caption": "The Uffizi (1581)",
+    "target": "Uffizi",
+    "shot": "medium",
+    "fx": "crowd",
+    "src": [
+     "S32"
+    ],
+    "conf": "medium",
+    "weight": 8,
+    "orbit_az": 238,
+    "orbit_el": 40,
+    "orbit_d": 330
+   },
+   {
+    "y0": 1882,
+    "y1": 1882.6,
+    "dur": 5,
+    "caption": "The Great Synagogue (1882)",
+    "target": "Great Synagogue",
+    "shot": "medium",
+    "fx": "bell",
+    "src": [
+     "S31"
+    ],
+    "conf": "medium",
+    "weight": 6,
+    "lm_y0": 1881.5,
+    "lm_y1": 1882.1
+   },
+   {
+    "y0": 1966.85,
+    "y1": 1966.865,
+    "dur": 6,
+    "caption": "The Arno in the streets (1966)",
+    "target": "area:[43.7688,11.2625,450]",
+    "shot": "wide",
+    "fx": "water",
+    "src": [
+     "S10"
+    ],
+    "conf": "medium",
+    "weight": "max",
+    "orbit_d": 900
+   }
+  ],
+  "rmin": 0.5,
+  "rmax": 8.0,
+  "orbit": {
+   "zoom_in": 1.5,
+   "zoom_out": 1.5,
+   "hold_min": 2.5,
+   "deg_s": 1.8,
+   "el": 36,
+   "dem": true,
+   "terrain_z": true,
+   "c_path": [
+    [
+     -59,
+     0,
+     0
+    ],
+    [
+     1200,
+     0,
+     0
+    ],
+    [
+     1340,
+     -30,
+     0
+    ],
+    [
+     1700,
+     -80,
+     200
+    ],
+    [
+     1900,
+     -150,
+     400
+    ],
+    [
+     1950,
+     -200,
+     450
+    ],
+    [
+     2026,
+     -600,
+     500
+    ]
+   ],
+   "alt_path": [
+    [
+     -59,
+     620
+    ],
+    [
+     1100,
+     820
+    ],
+    [
+     1300,
+     1100
+    ],
+    [
+     1700,
+     1400
+    ],
+    [
+     1900,
+     2000
+    ],
+    [
+     1950,
+     2400
+    ],
+    [
+     2026,
+     2900
+    ]
+   ],
+   "spin": {
+    "until_t": 240,
+    "deg_s": 4.2,
+    "ramp": 20
+   },
+   "card_zoom": true,
+   "lock_skip": [
+    "A theater under the palace",
+    "The Roman theater (AD 50)",
+    "Green and white on the hill",
+    "Ask a Florentine",
+    "Florence takes over Fiesole"
+   ],
+   "card_built": true
+  },
+  "gap_cap": 9.5
+ },
+ "montaggio": {
+  "style": "mattia",
+  "channel": "Timelapse Cities",
+  "open": [],
+  "title": [
+   "FLORENCE",
+   "59 BC TO NOW"
+  ],
+  "end": [
+   "FLORENCE · 2,000 YEARS",
+   "WHICH CITY NEXT?"
+  ],
+  "label_years": true,
+  "cards": [
+   {
+    "y": -59,
+    "title": "A river, a ford, a ring of hills",
+    "lines": [
+     "Rome plants a colony for veterans on the Arno.",
+     "59 BC is the traditional date; many scholars say a little later."
+    ],
+    "hold_s": 4.0,
+    "src": [
+     "S4",
+     "S1"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7715,11.2548,300]",
+    "shot": "medium"
+   },
+   {
+    "y": -30,
+    "title": "The flowering town",
+    "lines": [
+     "Romans call it Florentia. A grid of streets fills 50 acres of plain.",
+     "Those streets are still on the map."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S1",
+     "S4"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7715,11.2548,300]",
+    "shot": "medium",
+    "chapter": "Rome on the Arno"
+   },
+   {
+    "y": 50,
+    "title": "A theater under the palace",
+    "lines": [
+     "Its remains still hide under Palazzo Vecchio."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S1"
+    ],
+    "conf": "medium",
+    "target": "Roman theater",
+    "shot": "medium",
+    "lm_y0": 49.0,
+    "lm_y1": 50.0
+   },
+   {
+    "y": 123,
+    "title": "The first bridge",
+    "lines": [
+     "The road from Rome needs a way across the Arno.",
+     "The crossing is still here: Ponte Vecchio."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S4",
+     "S7"
+    ],
+    "conf": "medium",
+    "target": "Medieval bridge on the Arno",
+    "shot": "medium"
+   },
+   {
+    "y": 250,
+    "title": "The saint who carried his head",
+    "lines": [
+     "Legend says Minias, beheaded by the Romans, picked up his head,",
+     "crossed the Arno and walked up the hill."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S68"
+    ],
+    "conf": "low",
+    "kind": "legend",
+    "target": "area:[43.7640,11.2620,500]",
+    "shot": "medium",
+    "orbit_d": 1500,
+    "orbit_az": 150,
+    "orbit_el": 30
+   },
+   {
+    "y": 393,
+    "title": "A church for a saint's visit",
+    "lines": [
+     "Saint Ambrose comes from Milan and consecrates San Lorenzo."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S45",
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Early basilica of San Lorenzo",
+    "shot": "medium",
+    "lm_y0": 392.0,
+    "lm_y1": 393.5
+   },
+   {
+    "y": 550,
+    "title": "A shrunken town",
+    "lines": [
+     "War between Byzantines and Goths. The city may fall to about 1,000 people."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S4",
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[43.7715,11.2548,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 786,
+    "title": "Charlemagne in town",
+    "lines": [
+     "He stops in Florence at least twice, in 781 and 786."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[43.7715,11.2548,500]",
+    "shot": "medium"
+   },
+   {
+    "y": 854,
+    "title": "Florence takes over Fiesole",
+    "lines": [
+     "The two counties are merged, and the count moves to Florence,",
+     "not to the old hill town above it."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Fiesole",
+    "shot": "medium",
+    "orbit_d": 700,
+    "orbit_el": 24,
+    "orbit_az": 40
+   },
+   {
+    "y": 1013,
+    "title": "Green and white on the hill",
+    "lines": [
+     "Work begins on San Miniato al Monte."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S2"
+    ],
+    "conf": "medium",
+    "target": "San Miniato al Monte",
+    "shot": "medium",
+    "lm_y0": 1062.0,
+    "orbit_d": 950,
+    "orbit_az": 135,
+    "orbit_el": 24,
+    "lm_y1": 1101.0
+   },
+   {
+    "y": 1078,
+    "title": "New walls for the Baptistery",
+    "lines": [
+     "A larger ring takes in the Baptistery and the old cathedral.",
+     "Dante will call it the ancient circle."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S3"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7715,11.2548,500]",
+    "shot": "medium",
+    "chapter": "The city of towers"
+   },
+   {
+    "y": 1097,
+    "title": "Three flints from Jerusalem",
+    "lines": [
+     "Legend: Pazzino de' Pazzi was first over the walls and brought back three stones.",
+     "Florence still strikes its Easter fire from them."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S11"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "target": "Baptistery of San Giovanni",
+    "shot": "medium"
+   },
+   {
+    "y": 1117,
+    "title": "The Arno takes the bridge",
+    "lines": [
+     "A flood destroys it. It is rebuilt in stone."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S8"
+    ],
+    "conf": "medium",
+    "target": "Medieval bridge on the Arno",
+    "shot": "medium"
+   },
+   {
+    "y": 1175,
+    "title": "The city turns and doubles",
+    "lines": [
+     "New walls swallow the suburbs outside the gates."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S3",
+     "S2"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7715,11.2548,800]",
+    "shot": "medium"
+   },
+   {
+    "y": 1216,
+    "title": "\"What is done is done\"",
+    "lines": [
+     "A broken engagement ends in murder on the old bridge.",
+     "\"Cosa fatta capo ha\": tradition says the feud of Guelfs and Ghibellines begins."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S18",
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "saying",
+    "target": "Medieval bridge on the Arno",
+    "shot": "medium"
+   },
+   {
+    "y": 1250,
+    "title": "Cut down the towers",
+    "lines": [
+     "The new popular government caps private towers at about 30 meters.",
+     "A skyline of family fortresses is lowered."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S60",
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Tower tops",
+    "shot": "medium",
+    "orbit_d": 620,
+    "orbit_el": 22,
+    "orbit_az": 150,
+    "lm_y0": 1249.9,
+    "lm_y1": 1250.8
+   },
+   {
+    "y": 1252,
+    "title": "A lily in gold",
+    "lines": [
+     "Florence strikes the florin: 3.5 grams of fine gold, a lily on one side.",
+     "Europe learns to trust it."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S38"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7715,11.2548,500]",
+    "shot": "medium",
+    "chapter": "The republic of the florin"
+   },
+   {
+    "y": 1279,
+    "title": "The friars build big",
+    "lines": [
+     "Dominicans start Santa Maria Novella; Franciscans follow at Santa Croce."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S24",
+     "S23"
+    ],
+    "conf": "medium",
+    "target": "Santa Maria Novella",
+    "shot": "medium",
+    "lm_y0": 1312.0,
+    "lm_y1": 1361.0
+   },
+   {
+    "y": 1284,
+    "title": "A wall for a giant city",
+    "lines": [
+     "8.5 kilometers, 12 great gates, 63 towers.",
+     "It marks the edge of the old city until 1865."
+    ],
+    "hold_s": 4.0,
+    "src": [
+     "S3"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7715,11.2550,1500]",
+    "shot": "wide"
+   },
+   {
+    "y": 1296,
+    "title": "A cathedral with no plan for its roof",
+    "lines": [
+     "Arnolfo di Cambio lays out Santa Maria del Fiore."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S5"
+    ],
+    "conf": "medium",
+    "target": "Florence Cathedral",
+    "shot": "medium",
+    "lm_y0": 1310.0,
+    "lm_y1": 1345.0
+   },
+   {
+    "y": 1299,
+    "title": "A palace for the priors",
+    "lines": [
+     "Palazzo della Signoria rises, its tower about 94 meters."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S6"
+    ],
+    "conf": "medium",
+    "target": "Palazzo Vecchio",
+    "shot": "medium",
+    "lm_y0": 1313.0,
+    "lm_y1": 1315.0
+   },
+   {
+    "y": 1302,
+    "title": "Dante is thrown out",
+    "lines": [
+     "Sentenced to exile, then to death. He never comes home."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S35"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Baptistery of San Giovanni",
+    "shot": "medium",
+    "chapter": "Dante's city"
+   },
+   {
+    "y": 1304.5,
+    "title": "A priest with a torch",
+    "lines": [
+     "In the war between Whites and Blacks, Neri Abati sets fire to his enemies' houses."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S59"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[43.7706,11.2547,200]",
+    "shot": "medium"
+   },
+   {
+    "y": 1333.85,
+    "title": "The first great flood",
+    "lines": [
+     "The Arno sweeps away the bridges. Only two piers of the old one remain."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S8",
+     "S50",
+     "S7"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7685,11.2535,400]",
+    "shot": "medium"
+   },
+   {
+    "y": 1343,
+    "title": "The duke who had to run",
+    "lines": [
+     "Florence hires a French duke, Walter of Brienne. He rules like a tyrant.",
+     "Within a year he is forced out and barely escapes."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S37"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Palazzo Vecchio",
+    "shot": "medium"
+   },
+   {
+    "y": 1348,
+    "title": "The Black Death",
+    "lines": [
+     "It arrives in March. Boccaccio writes of bodies in the streets.",
+     "The city that neared 100,000 empties."
+    ],
+    "hold_s": 4.0,
+    "src": [
+     "S27",
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "area:[43.7715,11.2548,500]",
+    "shot": "medium"
+   },
+   {
+    "y": 1378,
+    "title": "The wool workers take power",
+    "lines": [
+     "The Ciompi storm the palace and make a wool comber head of state.",
+     "Within weeks the radicals are crushed."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S36"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Palazzo Vecchio",
+    "shot": "medium"
+   },
+   {
+    "y": 1420,
+    "title": "A dome with no scaffold from the ground",
+    "lines": [
+     "Brunelleschi wins the contest and raises the dome.",
+     "It takes 16 years."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S5"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Florence Cathedral",
+    "shot": "medium",
+    "lm_y0": 1420.0,
+    "lm_y1": 1436.0
+   },
+   {
+    "y": 1434,
+    "title": "The Medici take over",
+    "lines": [
+     "Cosimo returns from exile. Bankers rule without a crown."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S4",
+     "S2"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Palazzo Vecchio",
+    "shot": "medium",
+    "chapter": "The Medici"
+   },
+   {
+    "y": 1454,
+    "title": "America's name is born here",
+    "lines": [
+     "Amerigo Vespucci is born near Ognissanti, his family's church.",
+     "A continent will carry his first name."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S55"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Ognissanti",
+    "shot": "medium",
+    "orbit_d": 280,
+    "orbit_el": 26,
+    "orbit_az": 170
+   },
+   {
+    "y": 1458,
+    "title": "A banker's giant house",
+    "lines": [
+     "Luca Pitti starts his palace across the river.",
+     "The Medici end up owning it."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S26"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Palazzo Pitti",
+    "shot": "medium",
+    "lm_y0": 1485.0,
+    "lm_y1": 1525.0
+   },
+   {
+    "y": 1478,
+    "title": "Murder at High Mass",
+    "lines": [
+     "The Pazzi strike in the cathedral. Giuliano de' Medici dies; Lorenzo escapes."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S51"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Florence Cathedral",
+    "shot": "medium"
+   },
+   {
+    "y": 1497,
+    "title": "The bonfire of the vanities",
+    "lines": [
+     "Savonarola's followers burn mirrors, art and books.",
+     "A year later he burns in the same square."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S40"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Palazzo Vecchio",
+    "shot": "medium"
+   },
+   {
+    "y": 1504,
+    "title": "A giant in the square",
+    "lines": [
+     "Michelangelo's David is unveiled. In 1527 a riot breaks his arm in three."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S19"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "David",
+    "shot": "medium",
+    "orbit_d": 120,
+    "orbit_el": 20,
+    "orbit_az": 270
+   },
+   {
+    "y": 1530.1,
+    "title": "A football match under siege",
+    "lines": [
+     "Imperial guns outside, and Florence plays calcio in Piazza Santa Croce.",
+     "It is still played every June."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S12"
+    ],
+    "conf": "medium",
+    "kind": "sport",
+    "target": "area:[43.76885,11.26148,200]",
+    "shot": "medium",
+    "orbit_d": 500
+   },
+   {
+    "y": 1534,
+    "title": "A fortress pointed inward",
+    "lines": [
+     "The new duke builds the Fortezza da Basso to keep Florence in line."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S25"
+    ],
+    "conf": "medium",
+    "target": "Fortezza da Basso",
+    "shot": "medium",
+    "lm_y0": 1537.05,
+    "lm_y1": 1537.1,
+    "orbit_d": 850,
+    "orbit_el": 42
+   },
+   {
+    "y": 1550,
+    "title": "The stone of shame",
+    "lines": [
+     "Insolvent debtors are paddled on a marble wheel in the market.",
+     "Bare-bottomed, in public."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S14"
+    ],
+    "conf": "low",
+    "kind": "saying",
+    "target": "Loggia del Mercato Nuovo",
+    "shot": "medium",
+    "orbit_d": 150,
+    "orbit_el": 34,
+    "orbit_az": 170
+   },
+   {
+    "y": 1557,
+    "title": "The bridge falls again",
+    "lines": [
+     "A flood takes Santa Trinita. Ammannati gives it its famous flat arches."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S7",
+     "S50"
+    ],
+    "conf": "medium",
+    "target": "area:[43.76903,11.25033,100]",
+    "shot": "medium",
+    "chapter": "The grand dukes",
+    "orbit_d": 550
+   },
+   {
+    "y": 1565,
+    "title": "Butchers out, goldsmiths in",
+    "lines": [
+     "A decree clears the butchers off Ponte Vecchio.",
+     "Above the shops runs a private Medici passage."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S8"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Ponte Vecchio",
+    "shot": "medium"
+   },
+   {
+    "y": 1571,
+    "title": "The ghetto",
+    "lines": [
+     "Jews are forced into a walled quarter by the old market."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S56"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Ghetto",
+    "shot": "medium",
+    "orbit_d": 260,
+    "orbit_el": 42,
+    "orbit_az": 170
+   },
+   {
+    "y": 1581,
+    "title": "Offices that became a museum",
+    "lines": [
+     "Vasari's Uffizi are complete: \"uffizi\" just means offices."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S32",
+     "S57"
+    ],
+    "conf": "medium",
+    "target": "Uffizi",
+    "shot": "medium",
+    "orbit_az": 240,
+    "orbit_el": 38,
+    "orbit_d": 380
+   },
+   {
+    "y": 1600,
+    "title": "The oldest opera we still have",
+    "lines": [
+     "Peri's Euridice premieres at Palazzo Pitti."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S54"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Palazzo Pitti",
+    "shot": "medium"
+   },
+   {
+    "y": 1634,
+    "title": "The lucky boar",
+    "lines": [
+     "Tacca casts a bronze boar. Drop a coin from its mouth through the grate.",
+     "Rub its nose and you will return."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S49"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Loggia del Mercato Nuovo",
+    "shot": "medium",
+    "orbit_d": 150,
+    "orbit_el": 34,
+    "orbit_az": 170
+   },
+   {
+    "y": 1642,
+    "title": "Galileo dies under house arrest",
+    "lines": [
+     "On the hill of Arcetri. He now rests in Santa Croce."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S39",
+     "S23"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Basilica of Santa Croce",
+    "shot": "medium"
+   },
+   {
+    "y": 1650,
+    "title": "Lanterns on sticks",
+    "lines": [
+     "Country women come to town with paper lanterns, and city boys tease them.",
+     "The Rificolona is still held every September 7."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S41"
+    ],
+    "conf": "medium",
+    "kind": "tradition",
+    "target": "Rificolona lanterns",
+    "shot": "medium",
+    "orbit_d": 230,
+    "orbit_el": 30,
+    "orbit_az": 200
+   },
+   {
+    "y": 1700,
+    "title": "The piano is invented",
+    "lines": [
+     "Cristofori builds it for the Medici court."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S53"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Palazzo Pitti",
+    "shot": "medium"
+   },
+   {
+    "y": 1737,
+    "title": "The last Medici",
+    "lines": [
+     "The family dies out. The house of Lorraine takes Tuscany."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S43"
+    ],
+    "conf": "medium",
+    "target": "Palazzo Pitti",
+    "shot": "medium"
+   },
+   {
+    "y": 1820,
+    "title": "A girl named after the city",
+    "lines": [
+     "Florence Nightingale is born near Porta Romana."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S52"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Porta Romana",
+    "shot": "medium"
+   },
+   {
+    "y": 1850,
+    "title": "A steak with an English name",
+    "lines": [
+     "\"Bistecca\" comes from \"beef-steak\": 2 to 3 pounds, grilled, served rare.",
+     "One story credits English residents of the 1800s."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S13"
+    ],
+    "conf": "medium",
+    "kind": "food",
+    "target": "area:[43.7715,11.2548,300]",
+    "shot": "medium"
+   },
+   {
+    "y": 1865,
+    "title": "Capital of Italy",
+    "lines": [
+     "For six years Florence runs the new kingdom. Down come the north walls.",
+     "Boulevards take their place."
+    ],
+    "hold_s": 4.0,
+    "src": [
+     "S4",
+     "S16"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7715,11.2550,1500]",
+    "shot": "wide",
+    "chapter": "Capital and modern city"
+   },
+   {
+    "y": 1880,
+    "title": "A wooden boy",
+    "lines": [
+     "Carlo Lorenzini, born in Florence, starts Pinocchio as a serial."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S34"
+    ],
+    "conf": "medium",
+    "kind": "legend",
+    "target": "area:[43.7715,11.2550,1500]",
+    "shot": "wide"
+   },
+   {
+    "y": 1888,
+    "title": "The old market is torn down",
+    "lines": [
+     "Churches, tower houses, guild halls and the ghetto disappear.",
+     "Today it is Piazza della Repubblica."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S9",
+     "S56"
+    ],
+    "conf": "medium",
+    "target": "area:[43.77139,11.25389,200]",
+    "shot": "medium",
+    "orbit_d": 550
+   },
+   {
+    "y": 1891,
+    "title": "The book every Italian kitchen knows",
+    "lines": [
+     "Artusi cannot find a publisher, so he pays to print it himself."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S33"
+    ],
+    "conf": "medium",
+    "kind": "food",
+    "target": "area:[43.7715,11.2550,1500]",
+    "shot": "wide"
+   },
+   {
+    "y": 1919,
+    "title": "One part gin",
+    "lines": [
+     "A count asks for a stronger Americano: the Negroni, or so the story goes."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S20"
+    ],
+    "conf": "medium",
+    "kind": "food",
+    "target": "Palazzo Strozzi",
+    "shot": "medium"
+   },
+   {
+    "y": 1944.6,
+    "title": "The night of the mines",
+    "lines": [
+     "Retreating German troops blow up every bridge but Ponte Vecchio.",
+     "They wreck the old houses at both ends instead."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S4",
+     "S7",
+     "S21",
+     "S22"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7685,11.2535,400]",
+    "shot": "medium",
+    "chapter": "War, mud and today",
+    "orbit_d": 850
+   },
+   {
+    "y": 1956,
+    "title": "Champions",
+    "lines": [
+     "Fiorentina wins its first league title with five games to spare."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S42"
+    ],
+    "conf": "medium",
+    "kind": "sport",
+    "target": "Artemio Franchi stadium",
+    "shot": "medium"
+   },
+   {
+    "y": 1966.85,
+    "title": "November 4",
+    "lines": [
+     "The Arno pours in. Cars float, oil stains the walls, books turn to pulp."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S10"
+    ],
+    "conf": "medium",
+    "target": "area:[43.7688,11.2625,450]",
+    "shot": "medium",
+    "orbit_d": 850
+   },
+   {
+    "y": 1966.9,
+    "title": "The mud angels",
+    "lines": [
+     "Young volunteers from around the world dig out books and paintings by hand."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S10"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Basilica of Santa Croce",
+    "shot": "medium"
+   },
+   {
+    "y": 1993,
+    "title": "A bomb by the Uffizi",
+    "lines": [
+     "A Mafia car bomb kills five people and damages the gallery."
+    ],
+    "hold_s": 3.5,
+    "src": [
+     "S32"
+    ],
+    "conf": "medium",
+    "kind": "people",
+    "target": "Uffizi",
+    "shot": "medium",
+    "orbit_az": 240,
+    "orbit_el": 38,
+    "orbit_d": 380
+   },
+   {
+    "y": 2025,
+    "title": "Ask a Florentine",
+    "lines": [
+     "\"Siamo alle porte co' sassi\": we are almost out of time.",
+     "The old story: latecomers threw stones at the city gates at closing."
+    ],
+    "hold_s": 5.5,
+    "src": [
+     "S80"
+    ],
+    "conf": "medium",
+    "kind": "saying",
+    "target": "area:[43.76619,11.26319,300]",
+    "shot": "wide",
+    "orbit_d": 800,
+    "orbit_el": 18,
+    "orbit_az": 120
+   }
+  ],
+  "events": [],
+  "recap": {
+   "seconds": 20,
+   "text": "2,085 years beside the Arno"
+  },
+  "cta": "Which city should grow next? Tell me in the comments",
+  "sources_card": {
+   "seconds": 8,
+   "max": 14,
+   "no_ai": "NO AI: every frame is rendered from open data",
+   "items": [
+    "Streets, parks, recent buildings: © OpenStreetMap contributors (ODbL)",
+    "Building periods: Regione Toscana, Sedime edificato periodizzato (CC BY)",
+    "Terrain: Copernicus GLO-30 DEM (ESA / European Commission), exaggerated",
+    "History: Wikipedia EN/IT (sources in the description)",
+    "Ancient city, walls, floods: approximate reconstruction"
+   ]
+  }
+ },
+ "_notes": [
+  "Wall rings, zones, bridge lines and fire/flood areas are drawn by hand [approximate].",
+  "Placement years (source gives only a period): 130 amphitheater, 1550 stone of shame, 1650 Rificolona, 1850 steak."
+ ],
+ "qa": {
+  "accept": [
+   {
+    "check": "corridoi",
+    "where": [
+     43.77966,
+     11.24845,
+     520,
+     200
+    ],
+    "reason": "rail yard of Santa Maria Novella station and the avenue beside it: opened after 1848, open ground before (gardens)"
+   }
+  ]
+ }
+}

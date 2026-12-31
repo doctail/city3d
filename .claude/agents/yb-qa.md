@@ -9,3 +9,5 @@ Deliverable (one): a ready / not-ready verdict from `python -m kit qa <slug> --r
 Tag claims [Certain]/[Likely]/[Guessing]; verify with a tool before asserting.
 
 Rule: one report max 30 lines, no big logs, no images pasted. Do not fix story or camera yourself unless it is a one-line fix; never start a pod.
+
+Fail the city if a Short is not built inside the Long's real scene (black background, plinth, invented houses) or if cards were added or cut to hit a length: the Long has no fixed duration.

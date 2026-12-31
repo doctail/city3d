@@ -86,7 +86,7 @@ const HudLine = ({C, year, era}) => { const q = polityAt(C, year); const cols = 
 const Reconstruction = ({C, year, M}) => (C.RELIABLE_FROM != null && year < C.RELIABLE_FROM ? (<div style={{position: 'absolute', left: 0, right: 0, top: M ? 28 : 36, textAlign: 'center'}}>
   <span style={M ? {display: 'inline-block', padding: '4px 16px', borderRadius: 20, background: BOX, border: `1px solid ${ACC}`, font: '700 14px Montserrat', letterSpacing: 4, color: ACC} : {display: 'inline-block', padding: '8px 22px', borderRadius: 24, background: BOX, border: `1px solid ${ACC}`, font: '700 20px Montserrat', letterSpacing: 6, color: ACC}}>RECONSTRUCTION · APPROXIMATE</span></div>) : null);
 
-const Recap = ({e, k}) => (<div style={{position: 'absolute', left: 0, right: 0, top: 70, textAlign: 'center', opacity: k}}>
+const Recap = ({e, k}) => (<div style={{position: 'absolute', left: 0, right: 0, top: e.text.length > 30 ? 232 : 70, textAlign: 'center', opacity: k}}>
   <div style={{display: 'inline-block', padding: '18px 44px', borderRadius: 16, background: BOX, borderBottom: `4px solid ${ACC}`}}>
     <div style={{font: `900 ${fitSize(e.text.toUpperCase(), 1500, 50, 4)}px Montserrat`, color: ACC, textShadow: SH, letterSpacing: 4}}>{e.text.toUpperCase()}</div></div></div>);
 
@@ -132,11 +132,11 @@ const Hud = ({C, year, M}) => { const era = eraAt(C, year); const p = popAt(C, y
       {M ? null : <div style={{display: 'inline-flex', alignItems: 'center', gap: 12, font: '700 22px Montserrat', letterSpacing: 5, textTransform: 'uppercase', color: INK, textShadow: SH}}><span style={{width: 14, height: 14, borderRadius: 7, background: era[2], boxShadow: '0 0 0 3px rgba(0,0,0,0.35)'}} />{era[1]}</div>}
       <div style={{font: `900 ${M ? 98 : 150}px Montserrat`, color: INK, textShadow: SH, lineHeight: 0.95, fontVariantNumeric: 'tabular-nums', letterSpacing: -2}}>{yearLabel(year)}</div>
     </div>
-    <div style={{position: 'absolute', right: 80, top: M ? 66 : 78, textAlign: 'right'}}>
-      <div style={{font: `700 ${M ? 15 : 18}px Montserrat`, letterSpacing: M ? 3 : 4, color: 'rgba(246,241,231,0.75)', textShadow: SH}}>POPULATION <span style={{opacity: 0.7, letterSpacing: 2}}>· {C.popLabel}</span></div>
+    <div style={{position: 'absolute', right: 58, top: M ? 52 : 62, textAlign: 'right', padding: '14px 22px 16px', borderRadius: 16, background: 'rgba(12,14,16,0.78)'}}>
+      <div style={{font: `700 ${M ? 15 : 18}px Montserrat`, letterSpacing: M ? 3 : 4, color: INK, textShadow: SH}}>POPULATION <span style={{opacity: 0.7, letterSpacing: 2}}>· {C.popLabel}</span></div>
       <div style={{font: `900 ${M ? 42 : 52}px Montserrat`, color: ACC, textShadow: SH, fontVariantNumeric: 'tabular-nums', margin: M ? '2px 0 8px' : '2px 0 10px'}}>{est ? '~' : ''}{fmtPop(p).toLocaleString('en-US')}</div>
-      {popLabelAt(C, year) ? <div style={{font: `700 ${M ? 14 : 17}px Montserrat`, letterSpacing: M ? 3 : 4, color: 'rgba(246,241,231,0.75)', textShadow: SH, margin: '-6px 0 10px', textTransform: 'uppercase'}}>{popLabelAt(C, year)}</div> : null}
-      <div style={{display: 'inline-block'}}>{M ? <Spark C={C} year={year} w={290} h={66} /> : <Spark C={C} year={year} />}</div>
+      {popLabelAt(C, year) ? <div style={{font: `700 ${M ? 14 : 17}px Montserrat`, letterSpacing: M ? 3 : 4, color: 'rgba(246,241,231,0.75)', textShadow: SH, margin: '-6px 0 0', textTransform: 'uppercase'}}>{popLabelAt(C, year)}</div> : null}
+      <div style={{display: 'block', marginTop: 14, lineHeight: 0}}>{M ? <Spark C={C} year={year} w={290} h={66} /> : <Spark C={C} year={year} />}</div>
     </div>
     <Timeline C={C} year={year} />
     {M ? <HudLine C={C} year={year} era={era} /> : <PolityChip C={C} year={year} />}
