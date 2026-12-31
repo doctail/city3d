@@ -910,6 +910,10 @@ def overlay(o, src, dst):
     def put(y_, txt, size, wd): d.text((540, y_), txt, font=font(txt, size), fill=(255, 250, 240), anchor='mm', stroke_width=wd, stroke_fill=(20, 14, 10))
     put(250, str(int(year + 1e-6)), 190, 7); put(390, 'SAN FRANCISCO', 52, 4)
     put(1500, CFG['title'], 56, 4)
+    if M == 'palace':   # senza scritte la demolizione del 1964 sembra un errore di montaggio
+        note = ('BUILT IN 1915 AS A TEMPORARY HALL' if year < 1963.5 else 'DEMOLISHED IN 1964' if year < 1964.45
+                else 'REBUILT TO LAST' if year < 1974.5 else '')
+        if note: put(1380, note, 48, 4)
     im.save(dst)
 
 

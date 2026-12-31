@@ -1140,12 +1140,13 @@ if os.path.exists(f'{DATA}/fires.json') or (LM and LM.get('fires')):
                             c_ = q_.centroid
                             for _ in range(frnd.randrange(1, 4)):
                                 h_ = frnd.uniform(16, 40) * (1.0 if j_ == 0 else 0.6); rb_ = frnd.uniform(4.0, 10.0)
+                                if y0_ < 1870: h_ *= 0.3; rb_ *= 0.42
                                 M_ = _M.Matrix.Translation((c_.x + frnd.uniform(-8, 8) + h_ * 0.25, c_.y + frnd.uniform(-8, 8), h0_ * 0.6 + h_ / 2)) @ _M.Matrix.Rotation(frnd.uniform(0.2, 0.55), 4, 'Y') @ _M.Matrix.Rotation(frnd.uniform(0, 6.3), 4, 'Z')
                                 bmesh.ops.create_cone(bm_, cap_ends=False, segments=4, radius1=rb_, radius2=0.0, depth=h_, matrix=M_)
                         o_ = obj(f'fa_flame_{k_}_{j_}', bm_, fa_fl[j_]); o_.visible_shadow = False; VIS.append((o_, 'window', (t0_, t0_ + step_ * (2.5 if j_ == 0 else 3.5))))
                     # fumo: pennacchi di sbuffi deformi e inclinati dal vento, piu' chiari e larghi in alto
                     sm_ = [bmesh.new() for _ in range(3)]
-                    for _ in range(max(1, min(5, len(bl_) // 170)) if not burns_ else 1):
+                    for _ in range(3 if y0_ < 1870 else max(1, min(5, len(bl_) // 170)) if not burns_ else 1):
                         c_ = frnd.choice(bl_)[1].centroid; lean_ = frnd.uniform(1.0, 2.2); drift_ = frnd.uniform(-0.55, 0.35); tall_ = frnd.uniform(0.6, 1.25)
                         for k2 in range(16):
                             u_ = k2 / 15.0; z_ = (18 + 330 * u_ * tall_) * (k_sz ** 0.5) + frnd.uniform(-8, 8); rr_ = (14 + 62 * u_) * frnd.uniform(0.6, 1.35) * k_sz
@@ -1450,6 +1451,17 @@ if parks:
         dg_ = TN.new('GeometryNodeDeleteGeometry'); TL(pts_, dg_.inputs['Geometry']); TL(lt_.outputs[0], dg_.inputs['Selection']); pts_ = dg_.outputs['Geometry']
     ip = TN.new('GeometryNodeInstanceOnPoints'); TL(pts_, ip.inputs['Points']); TL(oi.outputs['Geometry'], ip.inputs['Instance']); TL(rvo, ip.inputs['Scale'])
     tr_ = TN.new('GeometryNodeTranslateInstances'); tr_.inputs['Translation'].default_value = (0, 0, CITY.get('tree_lift', 4)); TL(ip.outputs[0], tr_.inputs['Instances'])
+    if os.path.exists(f'{DATA}/veg_excl.json'):   # opt-in (San Francisco): niente alberi in questi rettangoli; tolti dopo la distribuzione, il resto resta identico
+        _pts = dp.outputs['Points']
+        for r_ in json.load(open(f'{DATA}/veg_excl.json')):
+            ps_ = TN.new('GeometryNodeInputPosition'); xy_ = TN.new('ShaderNodeSeparateXYZ'); TL(ps_.outputs[0], xy_.inputs[0]); in_ = None
+            for ax_, op_, v_ in ((0, 'GREATER_THAN', min(q[0] for q in r_)), (0, 'LESS_THAN', max(q[0] for q in r_)), (1, 'GREATER_THAN', min(q[1] for q in r_)), (1, 'LESS_THAN', max(q[1] for q in r_))):
+                m_ = TN.new('ShaderNodeMath'); m_.operation = op_; m_.inputs[1].default_value = v_; TL(xy_.outputs[ax_], m_.inputs[0])
+                if in_ is None: in_ = m_.outputs[0]
+                else:
+                    k_ = TN.new('ShaderNodeMath'); k_.operation = 'MULTIPLY'; TL(in_, k_.inputs[0]); TL(m_.outputs[0], k_.inputs[1]); in_ = k_.outputs[0]
+            dg_ = TN.new('GeometryNodeDeleteGeometry'); dg_.domain = 'POINT'; TL(_pts, dg_.inputs['Geometry']); TL(in_, dg_.inputs['Selection']); _pts = dg_.outputs['Geometry']
+        TL(_pts, ip.inputs['Points'])
     jg = TN.new('GeometryNodeJoinGeometry'); TL(tr_.outputs[0], jg.inputs[0]); TL(i_.outputs[0], jg.inputs[0])
     rz_ = TN.new('GeometryNodeRealizeInstances'); TL(jg.outputs[0], rz_.inputs[0]); TL(rz_.outputs[0], o_.inputs[0])
     for o_ in PO: o_.modifiers.new('trees', 'NODES').node_group = tg_
@@ -1860,6 +1872,15 @@ if dem_at:
         _lb = [dict(l_, z=round(l_['z'] + float(dem_at(l_['x'], l_['y'])), 1)) for l_ in LM['labels']]
         json.dump(_lb, open(f'{OUT}/labels.json', 'w'))
     log('rilievo applicato:', _nv, 'vertici, massimo %.0f m' % _D.max())
+# modelli extra gia' alle quote vere (DATA/extra_mesh.json, opt-in; San Francisco: cities/sanfrancisco/tools/fix_long.py)
+if os.path.exists(f'{DATA}/extra_mesh.json'):
+    _xm = {}
+    for n_, it_ in enumerate(json.load(open(f'{DATA}/extra_mesh.json'))):
+        me_ = bpy.data.meshes.new(f'xm_{n_}'); me_.from_pydata(it_['v'], [], it_['f']); me_.update()
+        if it_['n'] not in _xm: _xm[it_['n']] = mat('xm_' + it_['n'], srgb(it_['c']), 0.7 if it_['n'] == 'water' else 0.35 if it_['n'] in ('pool', 'glass', 'glasshi') else 0.88)
+        me_.materials.append(_xm[it_['n']]); o_ = bpy.data.objects.new(f'xm_{n_}', me_); sc.collection.objects.link(o_)
+        VIS.append((o_, 'window', (it_['on'] if it_['on'] is not None else -99999, it_['off'] if it_['off'] is not None else 99999)))
+    log('modelli extra:', len(_xm), 'materiali')
 # parti dei monumenti unite per (anno, fine, quota di base, ombra): sulla GPU ogni oggetto che cambia in un fotogramma costa
 # ~12 ms (misurato sulla 5080, 23 ott); Siviglia 2.887 parti -> ~137 oggetti. Lo spostamento del rilievo di ogni parte entra
 # nella geometria (relativo alla parte piu' bassa del gruppo), cosi' la base della crescita resta quella del gruppo.

@@ -1,6 +1,6 @@
 #!/bin/bash
 # San Francisco, tutto sul pod: preparazione, build + post_build, Long 11.760 fotogrammi (PAR=3), LIGHT in 5 parti,
-# 2 Short verticali della citta', 2 copertine, un tar. Lo lancia go_sf.sh (non a mano). Rilanciato, riprende dai fotogrammi mancanti.
+# 2 Short verticali della citta', un tar (copertine: MAI sul pod). Lo lancia go_sf.sh (non a mano). Rilanciato, riprende dai fotogrammi mancanti.
 cd /workspace/city3d || exit 1
 export PY=${PY:-/workspace/bl/bin/python}
 fail(){ echo "ERRORE: $*"; exit 1; }
@@ -27,7 +27,7 @@ echo "== LONG $(date +%T)"
 env CITY=sanfrancisco PAR=3 PAR_SKIP_PREP=1 PY=$PY DEV=$DEV SAMPLES=8 bash par_render.sh || fail "Long non finito"
 [ -s out/sanfrancisco_full.mp4 ] && [ -s out/years.json ] || fail "manca sanfrancisco_full.mp4"
 ffmpeg -loglevel error -y -i out/sanfrancisco_full.mp4 -vf scale=640:360 -c:v libx264 -preset fast -b:v 700k -g 48 out/sanfrancisco_light.mp4 || fail "light"
-rm -rf out/consegna; mkdir -p out/consegna out/short1 out/short2 out/cover
+rm -rf out/consegna; mkdir -p out/consegna out/short1 out/short2
 ffmpeg -loglevel error -y -i out/sanfrancisco_light.mp4 -c copy -f segment -segment_time 110 -reset_timestamps 1 -segment_start_number 1 out/consegna/sanfrancisco_light_parte%d.mp4 || fail "light a parti"
 echo "== SHORT $(date +%T)"
 short(){ $PY build_render.py -- data_sanfrancisco out/short$1 --frames 1 576 --res 1080 1920 --samples 8 --device $DEV --schedule schedule_sanfrancisco_short$1.json --city city_sanfrancisco_short.json > out/short$1.log 2>&1; }
@@ -37,12 +37,6 @@ for n in 1 2; do
   ffmpeg -loglevel error -y -framerate 24 -pattern_type glob -i "out/short$n/*.jpg" -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p out/consegna/sanfrancisco_short$n.mp4 || fail "video Short $n"
 done
 $PY cities/sanfrancisco/shorts/overlay_short.py out/consegna || fail "testi degli Short"
-echo "== COPERTINE $(date +%T)"
-rm -rf out/cover; mkdir -p out/cover/h out/cover/v
-$PY build_render.py -- data_sanfrancisco out/cover/h --frames 1 1 --res 1920 1080 --samples 64 --device $DEV --schedule schedule_sanfrancisco_cover.json --city city_sanfrancisco.json > out/cover_h.log 2>&1 || fail "copertina"
-$PY build_render.py -- data_sanfrancisco out/cover/v --frames 1 1 --res 1080 1920 --samples 64 --device $DEV --schedule schedule_sanfrancisco_cover_v.json --city city_sanfrancisco.json > out/cover_v.log 2>&1 || fail "copertina verticale"
-$PY cities/sanfrancisco/shorts/thumb.py out/cover/h/*.jpg out/consegna/sanfrancisco_copertina.jpg || fail "composizione copertina"
-$PY cities/sanfrancisco/shorts/thumb.py out/cover/v/*.jpg out/consegna/sanfrancisco_copertina_short.jpg || fail "composizione copertina verticale"
 cp schedule_sanfrancisco.json out/consegna/
 tar -cf out/sanfrancisco_tutto.tar -C out sanfrancisco_full.mp4 years.json -C consegna . || fail "tar (disco pieno?)"
 echo "PRONTO sanfrancisco_tutto.tar $(date +%T)"
