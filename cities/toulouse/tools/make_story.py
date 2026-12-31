@@ -208,7 +208,7 @@ city = {'slug': 'toulouse', 'name': 'Toulouse', 'country': 'France', 'lat0': LAT
           'sky_ramp': [[0.55, 0.68, 0.84], [0.07, 0.22, 0.62], [0.70, 0.80, 0.92], [0.36, 0.56, 0.86], [0.17, 0.40, 0.80]], 'field_colors': ['#6f7a58', '#7d8463', '#888a6c', '#657052', '#908d74']},
  'city_overrides': {'haze_k': 42000, 'haze_start': 3500, 'tree_scale': [2.4, 4.2]},
  'eras': [[-10, 'Roman Tolosa', '#a50f15'], [418, 'Visigoths', '#7a5a9a'], [507, 'Franks and Counts', '#b5654a'], [1271, 'Kingdom of France', '#2f55a0'], [1792, 'Republic', '#c98a4a']],
- 'polities': [{'y': y, 'name': n, 'flag_colors': f, 'src': ['LAR'], 'conf': 'medium'} for y, n, f in [
+ 'polities': [{'y': y, 'name': n, 'flag_colors': f, 'flag': 'v3' if n == 'French Republic' else 'none', 'src': ['LAR'], 'conf': 'medium'} for y, n, f in [
    (-10, 'Roman Empire', ['#a50f15', '#d4af37']), (418, 'Visigothic Kingdom', ['#7a1f1f', '#d4af37']), (507, 'Frankish rule', ['#2f55a0', '#d4af37']),
    (900, 'County of Toulouse', ['#b22222', '#f2c230']), (1271, 'Kingdom of France', ['#1f3f9e', '#d4af37']), (1792, 'French Republic', ['#0055a4', '#ffffff', '#ef4135'])]]}
 story = {'version': 1, 'city': city, 'sources': sources, 'history': hist, 'landmarks': landmarks,

@@ -295,7 +295,8 @@
     "src": [
      "LAR"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "none"
    },
    {
     "y": 418,
@@ -307,7 +308,8 @@
     "src": [
      "LAR"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "none"
    },
    {
     "y": 507,
@@ -319,7 +321,8 @@
     "src": [
      "LAR"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "none"
    },
    {
     "y": 900,
@@ -331,7 +334,8 @@
     "src": [
      "LAR"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "none"
    },
    {
     "y": 1271,
@@ -343,7 +347,8 @@
     "src": [
      "LAR"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "none"
    },
    {
     "y": 1792,
@@ -356,7 +361,8 @@
     "src": [
      "LAR"
     ],
-    "conf": "medium"
+    "conf": "medium",
+    "flag": "v3"
    }
   ]
  },

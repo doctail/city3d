@@ -802,12 +802,6 @@
  ],
  "chapters": [
   {
-   "t_in": 1.6,
-   "t_out": 4.4,
-   "num": "I",
-   "title": "Roman Tolosa"
-  },
-  {
    "t_in": 74.43,
    "t_out": 75.63,
    "num": "II",
