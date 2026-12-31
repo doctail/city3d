@@ -1,12 +1,17 @@
-# Toulouse: METADATA (Timelapse Cities)
+# Toulouse: metadata
 
 ## LONG
-File: toulouse_finale.mp4 · Thumbnail: copertina_long.jpg · Not made for kids · Language: English
+File `toulouse_finale.mp4` · copertina `copertina_long.jpg` · Not made for kids
 
-### Title (en)
+### EN
+
+**Titolo**
+```
 EVOLUTION OF TOULOUSE | 3D City Timelapse (10 BC–NOW) | No AI
+```
 
-### Description (en)
+**Descrizione**
+```
 Good stone was far away, river clay was everywhere: so Toulouse became the Pink City. Watch it grow along the Garonne for 2,036 years, from Roman Tolosa to Airbus.
 
 NO AI imagery. Every frame is rendered from open data. From 1919, where the French national building database (BDNB) records a construction year, buildings appear in that year. Before 1919 the city is an approximate reconstruction, labeled on screen "RECONSTRUCTION · APPROXIMATE". Monuments are simplified 3D models. Population figures are estimates until the censuses.
@@ -36,11 +41,42 @@ SOURCES AND LICENSES
 - Streets, rivers, walls and bridges: © OpenStreetMap contributors (ODbL).
 - History: Larousse, Toulouse Métropole, Wikipedia FR and others; the list is on the closing card.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+```
 
-### Title (fr)
+**Tag**
+```
+toulouse, evolution of toulouse, toulouse history, toulouse 3d, 3d timelapse, city timelapse, city evolution, history of toulouse, tolosa, pink city, ville rose, capitole, saint sernin, garonne, airbus, concorde, no ai, histoire de toulouse, évolution de toulouse, toulouse en 3d, ville rose histoire, occitanie, france history, historia de toulouse
+```
+
+**Commento fissato EN**
+```
+Thanks for watching Toulouse. 1) Vote for the next city: reply with its name, the most liked wins. 2) Spotted a wrong date, name or missing building? Reply here. 3) Which street are you from, and what is missing there?
+```
+
+**Commento fissato FR**
+```
+Merci d'avoir regardé Toulouse. 1) Votez pour la prochaine ville : répondez avec son nom, la plus aimée gagne. 2) Une date, un nom ou un bâtiment faux ? Répondez ici. 3) De quel quartier êtes-vous, et qu'est-ce qui manque ?
+```
+
+**Reddit r/toulouse, titolo**
+```
+J'ai reconstitué 2 000 ans de Toulouse en 3D (sans IA)
+```
+
+**Reddit r/toulouse, testo**
+```
+La ville de la Tolosa romaine à aujourd'hui, à partir de données ouvertes (BDNB, OpenStreetMap). Avant 1919 c'est une reconstitution approximative. Dites-moi ce qui est faux dans votre quartier, je corrigerai.
+```
+
+### FR
+
+**Titolo**
+```
 ÉVOLUTION DE TOULOUSE | Timelapse 3D de la ville (-10 à aujourd'hui) | Sans IA
+```
 
-### Description (fr)
+**Descrizione**
+```
 La pierre était loin, l'argile de la Garonne partout : Toulouse est devenue la Ville rose. Regardez-la grandir pendant 2 036 ans, de Tolosa à Airbus.
 
 SANS IA. Chaque image est calculée à partir de données ouvertes. À partir de 1919, lorsque la base nationale des bâtiments (BDNB) indique une année de construction, le bâtiment apparaît cette année-là. Avant 1919, la ville est une reconstitution approximative, signalée à l'écran. Les monuments sont des modèles 3D simplifiés. La population est une estimation jusqu'aux recensements.
@@ -70,11 +106,17 @@ SOURCES AND LICENSES
 - Streets, rivers, walls and bridges: © OpenStreetMap contributors (ODbL).
 - History: Larousse, Toulouse Métropole, Wikipedia FR and others; the list is on the closing card.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+```
 
-### Title (es)
+### ES
+
+**Titolo**
+```
 EVOLUCIÓN DE TOULOUSE | Timelapse 3D de la ciudad (10 a. C.–HOY) | Sin IA
+```
 
-### Description (es)
+**Descrizione**
+```
 La piedra quedaba lejos y la arcilla del río estaba en todas partes: así Toulouse se volvió la Ciudad Rosa. Mírala crecer durante 2036 años, de la Tolosa romana a Airbus.
 
 SIN IA. Cada fotograma se genera con datos abiertos. Desde 1919, cuando la base nacional francesa de edificios (BDNB) registra el año de construcción, el edificio aparece ese año. Antes de 1919 la ciudad es una reconstrucción aproximada, indicada en pantalla. Los monumentos son modelos 3D simplificados. La población son estimaciones hasta los censos.
@@ -104,11 +146,17 @@ SOURCES AND LICENSES
 - Streets, rivers, walls and bridges: © OpenStreetMap contributors (ODbL).
 - History: Larousse, Toulouse Métropole, Wikipedia FR and others; the list is on the closing card.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+```
 
-### Title (it)
+### IT
+
+**Titolo**
+```
 EVOLUZIONE DI TOLOSA | Timelapse 3D della città (10 a.C.–OGGI) | Senza IA
+```
 
-### Description (it)
+**Descrizione**
+```
 La pietra era lontana, l'argilla del fiume era ovunque: così Tolosa è diventata la Città Rosa. Guardala crescere per 2.036 anni, dalla Tolosa romana ad Airbus.
 
 SENZA IA. Ogni fotogramma è generato da dati aperti. Dal 1919, quando la banca dati nazionale francese (BDNB) riporta l'anno di costruzione, l'edificio compare in quell'anno. Prima del 1919 la città è una ricostruzione approssimata, segnalata a schermo. I monumenti sono modelli 3D semplificati. La popolazione è una stima fino ai censimenti.
@@ -138,11 +186,17 @@ SOURCES AND LICENSES
 - Streets, rivers, walls and bridges: © OpenStreetMap contributors (ODbL).
 - History: Larousse, Toulouse Métropole, Wikipedia FR and others; the list is on the closing card.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+```
 
-### Title (de)
+### DE
+
+**Titolo**
+```
 ENTWICKLUNG VON TOULOUSE | 3D-Zeitraffer (10 v. Chr.–HEUTE) | Ohne KI
+```
 
-### Description (de)
+**Descrizione**
+```
 Stein war weit weg, Flusslehm gab es überall: So wurde Toulouse zur rosa Stadt. Sieh 2.036 Jahre Wachstum, vom römischen Tolosa bis Airbus.
 
 OHNE KI. Jedes Bild wird aus offenen Daten gerechnet. Ab 1919 erscheinen Gebäude in dem Baujahr, das die französische Gebäudedatenbank (BDNB) nennt, sofern eines erfasst ist. Vor 1919 ist die Stadt eine ungefähre Rekonstruktion, auf dem Bildschirm gekennzeichnet. Die Bauwerke sind vereinfachte 3D-Modelle. Einwohnerzahlen sind bis zu den Volkszählungen Schätzungen.
@@ -172,11 +226,17 @@ SOURCES AND LICENSES
 - Streets, rivers, walls and bridges: © OpenStreetMap contributors (ODbL).
 - History: Larousse, Toulouse Métropole, Wikipedia FR and others; the list is on the closing card.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+```
 
-### Title (pt-BR)
+### PT-BR
+
+**Titolo**
+```
 EVOLUÇÃO DE TOULOUSE | Timelapse 3D da cidade (10 a.C.–HOJE) | Sem IA
+```
 
-### Description (pt-BR)
+**Descrizione**
+```
 A pedra ficava longe e a argila do rio estava por toda parte: assim Toulouse virou a Cidade Rosa. Veja 2.036 anos de crescimento, da Tolosa romana à Airbus.
 
 SEM IA. Cada quadro é gerado com dados abertos. A partir de 1919, quando a base nacional francesa (BDNB) registra o ano de construção, o prédio aparece nesse ano. Antes de 1919 a cidade é uma reconstrução aproximada, indicada na tela. Os monumentos são modelos 3D simplificados. A população é estimada até os censos.
@@ -206,38 +266,48 @@ SOURCES AND LICENSES
 - Streets, rivers, walls and bridges: © OpenStreetMap contributors (ODbL).
 - History: Larousse, Toulouse Métropole, Wikipedia FR and others; the list is on the closing card.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+```
 
-### Tags
-toulouse, evolution of toulouse, toulouse history, toulouse 3d, 3d timelapse, city timelapse, city evolution, history of toulouse, tolosa, pink city, ville rose, capitole, saint sernin, garonne, airbus, concorde, no ai, histoire de toulouse, évolution de toulouse, toulouse en 3d, ville rose histoire, occitanie, france history, historia de toulouse
+## SHORT CAPITOLE
+File `capitole_finale.mp4` · copertina `copertina_short_capitole.jpg` · Musica: YouTube Audio Library · Not made for kids
 
-### Pinned comment (EN)
-Thanks for watching Toulouse. 1) Vote for the next city: reply with its name, the most liked wins. 2) Spotted a wrong date, name or missing building? Reply here. 3) Which street are you from, and what is missing there?
+**Titolo**
+```
+Toulouse's Capitole gets its pink face (1750) #shorts
+```
 
-### Commentaire épinglé (FR)
-Merci d'avoir regardé Toulouse. 1) Votez pour la prochaine ville : répondez avec son nom, la plus aimée gagne. 2) Une date, un nom ou un bâtiment faux ? Répondez ici. 3) De quel quartier êtes-vous, et qu'est-ce qui manque ?
-
-### Reddit (r/toulouse)
-Titre : J'ai reconstitué 2 000 ans de Toulouse en 3D (sans IA)
-Texte : La ville de la Tolosa romaine à aujourd'hui, à partir de données ouvertes (BDNB, OpenStreetMap). Avant 1919 c'est une reconstitution approximative. Dites-moi ce qui est faux dans votre quartier, je corrigerai.
-
-## SHORT · capitole_finale.mp4 · thumbnail copertina_short_capitole.jpg
-Title: Toulouse's Capitole gets its pink face (1750) #shorts
-Description:
+**Descrizione**
+```
 The long pink and white facade of the Capitole goes up, 1750 to 1759.
 3D reconstruction, no AI; the streets around it are today's.
 The full story of Toulouse is on the channel.
 
 #shorts #toulouse #capitole #timelapse #3d
-Pinned comment: Which monument should rise next? The full Toulouse video is on the channel.
-Music: YouTube Audio Library. Not made for kids.
+```
 
-## SHORT · saint_sernin_finale.mp4 · thumbnail copertina_short_saint_sernin.jpg
-Title: Saint-Sernin rises: 400 years in 8 seconds #shorts
-Description:
+**Commento fissato**
+```
+Which monument should rise next? The full Toulouse video is on the channel.
+```
+
+## SHORT SAINT-SERNIN
+File `saint_sernin_finale.mp4` · copertina `copertina_short_saint_sernin.jpg` · Musica: YouTube Audio Library · Not made for kids
+
+**Titolo**
+```
+Saint-Sernin rises: 400 years in 8 seconds #shorts
+```
+
+**Descrizione**
+```
 From the first stakes in 1080 to the spire in 1479: the brick basilica of Toulouse.
 3D reconstruction, no AI; the streets around it are today's.
 The full story of Toulouse is on the channel.
 
 #shorts #toulouse #saintsernin #timelapse #3d
-Pinned comment: Which monument should rise next? The full Toulouse video is on the channel.
-Music: YouTube Audio Library. Not made for kids.
+```
+
+**Commento fissato**
+```
+Which monument should rise next? The full Toulouse video is on the channel.
+```
