@@ -575,6 +575,11 @@ def render(o, path):
     f = story_t(o); sc.frame_set(int(f), subframe=f - int(f)); place(o); sc.render.filepath = path; bpy.ops.render.render(write_still=True)
 
 
+if os.environ.get('COVER'):                      # un fotogramma pulito per la copertina: "o,larghezza,altezza,fattore_distanza,uscita.png"
+    o_, w_, h_, k_, out_ = os.environ['COVER'].split(','); o_ = int(o_); f_ = story_t(o_)
+    sc.render.resolution_x, sc.render.resolution_y = int(w_), int(h_); sc.cycles.samples = 24
+    sc.frame_set(int(f_)); place(o_); co.location = co.location * float(k_); sc.render.filepath = out_; bpy.ops.render.render(write_still=True); print('COVER', out_); sys.exit()
+
 if A.test:
     test = []
     for o in (1, 70, 120, NO):
