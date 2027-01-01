@@ -438,6 +438,7 @@ def roads_pass(ctx, D):
         return (0, 0)
     roads = _backup(D, 'roads'); n = m = 0
     for r in roads:
+        if r.get('cut'): continue   # opt-in (Tolosa): vie tagliate nell'Ottocento, mai anticipate
         try: q = _poly(r['r'])
         except Exception: continue
         if q.is_empty: continue
