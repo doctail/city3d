@@ -687,7 +687,7 @@ def bell_tower(ctx):
         else: B.prism(F.rect(-ww / 2, ww / 2, -ww / 2, ww / 2), z0, z1, c, a, f, g, simp=0)
 
     def course(z, ww, f):   # cornice marcapiano
-        if plan == 'octagon': B.prism(npoly(x, y, (ww / 2 + 0.5) / math.cos(math.pi / 8), 8), z, z + 0.7, 'stone', A_STONE, f, 'body', simp=0)
+        if plan == 'octagon': B.prism(npoly(x, y, (ww / 2 + 0.5) / math.cos(math.pi / 8), 8), z, z + 0.7, ctx.g('cornice_c', 'stone'), A_STONE, f, 'body', simp=0)
         else: B.prism(F.rect(-ww / 2 - 0.5, ww / 2 + 0.5, -ww / 2 - 0.5, ww / 2 + 0.5), z, z + 0.7, 'stone', A_STONE, f, 'body', simp=0)
 
     shaft(0, 2.0, w + 1.2, A_STONE, 0.0, 'found')
@@ -1014,6 +1014,41 @@ def bridge_arches(ctx):
     for side in ('left', 'right'):
         e = ln.parallel_offset(w / 2, side)
         if not e.is_empty: B.prism(e.buffer(0.35, cap_style=2, join_style=2), Z, Z + 1.1, c, A_STONE, 0.93, 'deck')
+    return B
+
+
+@preset('toulouse_capitole')
+def toulouse_capitole(ctx):
+    """Capitole di Tolosa: quattro ali a corte; fronte (-v) con tre avancorpi, otto colonne di marmo, frontone, finestre incorniciate."""
+    B, F = Builder(ctx), ctx.F
+    L, W = ctx.dims(128.0, 70.0); h = float(ctx.g('h', 18.0)); ww = 15.0
+    c, rc, st = ctx.g('c', 'brick'), col(ctx.roof()), ctx.g('stone_c', '#e6ddd0')
+    fv = -W / 2
+    for i, q in enumerate([F.rect(-L / 2, L / 2, fv, fv + ww), F.rect(-L / 2, L / 2, W / 2 - ww, W / 2),
+                           F.rect(-L / 2, -L / 2 + ww, fv + ww, W / 2 - ww), F.rect(L / 2 - ww, L / 2, fv + ww, W / 2 - ww)]):
+        B.prism(q, 0, h, c, A_STONE, 0.1 + 0.1 * i, 'body', simp=0)
+        B.prism(q.buffer(0.5, join_style=2), h, h + 1.0, st, A_STONE, 0.15 + 0.1 * i, 'body', simp=0)
+        B.hip(q.buffer(0.3, join_style=2), h + 1.0, 4.0, rc, 0.6 + 0.05 * i)
+    B.prism(F.rect(-L / 2, L / 2, fv - 0.4, fv), 0, 5.5, st, A_STONE, 0.3, 'body', simp=0)   # basamento chiaro
+    def bay(u, v, z0, z1):   # finestra: cornice chiara + vetro scuro
+        B.prism(F.rect(u - 1.5, u + 1.5, v - 0.35, v), z0 - 0.4, z1 + 0.6, st, A_STONE, 0.45, 'body', simp=0)
+        B.prism(F.rect(u - 0.95, u + 0.95, v - 0.55, v), z0, z1, 'dark', A_STONE, 0.5, 'body', simp=0)
+    for j in range(25):
+        u = -L / 2 + L * (j + 0.5) / 25
+        if abs(u) < 19 or abs(abs(u) - (L / 2 - 9)) < 9: continue
+        bay(u, fv, 7.0, 11.0); bay(u, fv, 13.0, 15.8); bay(u, fv - 0.4, 0.6, 3.8)
+    B.prism(F.rect(-L / 2, L / 2, fv - 85.0, fv - 3.4), 0, 1.6, '#cfc3b5', A_STONE, 0.05, 'found', simp=0)   # Place du Capitole: pavimento
+    for uc, half, ncol in ((0.0, 17.0, 8), (-(L / 2 - 9), 8.0, 4), (L / 2 - 9, 8.0, 4)):
+        B.prism(F.rect(uc - half, uc + half, fv - 1.6, fv), 0, h, c, A_STONE, 0.55, 'portal', simp=0)
+        B.prism(F.rect(uc - half - 0.3, uc + half + 0.3, fv - 3.2, fv), 0, 6.0, st, A_STONE, 0.56, 'portal', simp=0)
+        for k in range(ncol):
+            u = uc - half + 1.2 + (2 * half - 2.4) * k / (ncol - 1)
+            x, y = F.at(u, fv - 2.5); B.cyl(x, y, 0.75, 6.0, h - 0.5, '#d9b8ae', A_STONE, 0.65, 'portal', seg=10)
+        for k in range(ncol - 1):
+            u = uc - half + 1.2 + (2 * half - 2.4) * (k + 0.5) / (ncol - 1)
+            bay(u, fv - 1.6, 7.0, 11.5); bay(u, fv - 1.6, 13.0, 15.8); bay(u, fv - 3.2, 0.6, 4.2)
+        B.prism(F.rect(uc - half - 0.6, uc + half + 0.6, fv - 3.3, fv), h - 0.5, h + 1.8, st, A_STONE, 0.75, 'portal', simp=0)
+        B.gable(F, uc - half, uc + half, fv - 3.2, fv + 1.0, h + 1.8, 4.5 if uc == 0 else 3.0, st, rc, 0.85, 'roof', along='u')
     return B
 
 
@@ -1991,6 +2026,7 @@ def build_landmark(lm, P=None, fps=None, style=None, others=None, start=None):
             g = unary_union(shp).convex_hull.buffer(2.0) if shp else None
         r = ring(g, 0.3) if g is not None else None
         if r: clear.append({'r': r, 'y': round(y_first, 2)} if start is not None and y_first > start else r)
+        if r and prm.get('clear_fine') and isinstance(clear[-1], dict): clear[-1]['fine'] = 1   # opt-in: demolizione subito (niente blocchi di dbin anni)
     hr = prm.get('hist_rings')   # opt-in (Firenze): predecessori generati sulle impronte gia' renderizzate (stessa sequenza casuale)
     if hr is not None:
         for i_, c_ in enumerate(c_ for c_ in clear if isinstance(c_, dict)): c_['hr'] = hr if i_ == 0 else []

@@ -465,6 +465,7 @@ if LM:   # monumenti modellati: gli edifici (veri e storici) dentro le loro impr
             if b_['y'] < c_.get('until', 99999) and _cp.contains(Point(sum(p_[0] for p_ in b_['r']) / len(b_['r']), sum(p_[1] for p_ in b_['r']) / len(b_['r']))):
                 if 'until' in c_ and c_['y'] < b_.get('d', 99999): b_['_fine'] = True   # demolito proprio a y, non col blocco di dbin anni (vuoto prima del monumento)
                 b_['d'] = min(b_.get('d', 99999), c_['y'])
+                b_['dfine'] = b_.get('dfine') or c_.get('fine', 0)
         if 'until' in c_:
             for b_ in blds:
                 if b_.get('kit') == 'clear' and c_['y'] - 1.0 <= b_.get('d', 99999) <= c_['y']: b_['_fine'] = True
