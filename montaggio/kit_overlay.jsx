@@ -61,6 +61,7 @@ const FlagBox = ({q, cols, w, h, r}) => { const k = q && q[3]; if (k === 'none')
     <rect x="7" y="23" width="10" height="9" rx="1" /></g>;
   const tri = <g><rect width="18" height="36" fill={cols[0]} /><rect x="18" width="18" height="36" fill={cols[1]} /><rect x="36" width="18" height="36" fill={cols[2]} /></g>;
   return <div style={box}><svg width={w} height={h} viewBox="0 0 54 36" preserveAspectRatio="none">
+    {k === 'usa' ? <g><rect width="54" height="36" fill={cols[1]} />{[0, 2, 4, 6, 8, 10, 12].map(i => <rect key={i} y={i * 36 / 13} width="54" height={36 / 13} fill={cols[2]} />)}<rect width="24" height={36 * 7 / 13} fill={cols[0]} />{[0, 1, 2, 3].map(r => [0, 1, 2, 3, 4].map(c => <circle key={r + '-' + c} cx={2.8 + c * 4.6} cy={2.6 + r * 4.7} r="1" fill={cols[1]} />))}</g> : null}
     {k === 'smark' ? <g><rect width="54" height="36" fill={cols[0]} /><rect x="1.5" y="1.5" width="51" height="33" fill="none" stroke={G} strokeWidth="3" />{lion}</g> : null}
     {k === 'napo' ? <g><rect width="54" height="36" fill={cols[0]} /><polygon points="27,2 52,18 27,34 2,18" fill={cols[1]} /><rect x="19" y="11" width="16" height="14" fill={cols[2]} /></g> : null}
     {k === 'v3' || k === 'v3lion' || k === 'v3savoy' ? tri : null}

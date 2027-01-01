@@ -312,8 +312,8 @@ story = {
         'population': population, 'pop_src': ['S1', 'S44'],
         'eras': [[1849, 'Gold Rush port', '#b9a06a'], [1870, 'Wooden metropolis', '#8f7a9c'], [1906, 'Fire and rebirth', '#8f5a52'],
                  [1933, 'City of bridges', '#6f8f86'], [1959, 'Towers and counterculture', '#7d96a8'], [2000, 'Tech city', '#6aa0c8']],
-        'polities': [{'y': 1849.0, 'name': 'Yerba Buena becomes San Francisco · US military rule', 'flag_colors': US, 'src': ['S2'], 'conf': 'high'},
-                     {'y': 1850.69, 'name': 'City of San Francisco · California, USA', 'flag_colors': US, 'src': ['S2'], 'conf': 'high'}],
+        'polities': [{'y': 1849.0, 'name': 'Yerba Buena becomes San Francisco · US military rule', 'flag_colors': US, 'flag': 'usa', 'src': ['S2'], 'conf': 'high'},
+                     {'y': 1850.69, 'name': 'City of San Francisco · California, USA', 'flag_colors': US, 'flag': 'usa', 'src': ['S2'], 'conf': 'high'}],
         'data_reliable_from': 1910,
         'style': {
             'wall_old': ['#e4ddcf', '#d6dde0', '#e3d4cc', '#d9ddd0', '#e8e4da', '#d8d2c2'],

@@ -25,7 +25,7 @@ def flag(w, h):
     return g
 
 
-def main(src, out):
+def main(src, out, y0='1849', l1='SAN', l2='FRANCISCO'):
     im = Image.open(src).convert('RGB')
     vert = im.height > im.width
     W, H = (1080, 1920) if vert else (1280, 720)
@@ -42,12 +42,14 @@ def main(src, out):
     top = 190 if vert else 85
     ys = 112 if vert else 92
     gap = 190 if vert else 215
-    txt(W / 2 - gap - (60 if vert else 0), top, '1849', ys); txt(W / 2 + gap + (60 if vert else 0), top, '2026', ys)
+    txt(W / 2 - gap - (60 if vert else 0), top, y0, ys); txt(W / 2 + gap + (60 if vert else 0), top, '2026', ys)
     a0, a1 = W / 2 - gap * 0.45, W / 2 + gap * 0.45
     d.line([(a0, top), (a1 - 24, top)], fill=(240, 180, 70), width=12)
     d.polygon([(a1, top), (a1 - 34, top - 20), (a1 - 34, top + 20)], fill=(240, 180, 70))
     if vert:
-        txt(W / 2, H - 390, 'SAN', 190); txt(W / 2, H - 210, 'FRANCISCO', 150)
+        for yy, s_, sz in ((H - 390, l1, 190), (H - 210, l2, 150)):
+            while d.textlength(s_, font=font(sz)) > W - 110: sz -= 4
+            txt(W / 2, yy, s_, sz)
         fl = flag(150, 82); im.paste(fl, (W // 2 - 75, H - 110))
     else:
         name, size = 'SAN FRANCISCO', 118
@@ -60,4 +62,4 @@ def main(src, out):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:])
