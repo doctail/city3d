@@ -35,11 +35,13 @@ CHAPTERS
 7:56 Boston today (2026)
 
 SOURCES AND LICENSES
-- Buildings and years: City of Boston (Analyze Boston), MassGIS property tax parcels and structures.
-- Shoreline 1630-1995: Boston Historic Shoreline layer (ArcGIS Online, Northeastern University).
-- Present coast and streets: U.S. Census Bureau TIGER.
-- History and population: Wikipedia EN, U.S. census figures.
+- Boston buildings, parcels, construction years and heights: City of Boston, Analyze Boston (data.boston.gov): Property Assessment FY2026, Parcels 2025, Buildings with Roof Breaks. Open Data Commons PDDL.
+- Cambridge, Somerville and Brookline buildings: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts: Property Tax Parcels and Building Structures.
+- Historic shoreline 1630-1995: "Boston Historic Shoreline" layer, ArcGIS Online, author at Northeastern University.
+- Present coast, water and streets: U.S. Census Bureau, TIGER/Line 2023 (public domain).
+- History, dates and population: Wikipedia contributors, "History of Boston", "Boston" and related articles (CC BY-SA 4.0); U.S. Census figures.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+- 3D reconstruction, animation and sound effects: Timelapse Cities.
 ```
 
 ## ITALIANO
@@ -75,11 +77,13 @@ CAPITOLI
 7:56 Boston oggi (2026)
 
 SOURCES AND LICENSES
-- Buildings and years: City of Boston (Analyze Boston), MassGIS property tax parcels and structures.
-- Shoreline 1630-1995: Boston Historic Shoreline layer (ArcGIS Online, Northeastern University).
-- Present coast and streets: U.S. Census Bureau TIGER.
-- History and population: Wikipedia EN, U.S. census figures.
+- Boston buildings, parcels, construction years and heights: City of Boston, Analyze Boston (data.boston.gov): Property Assessment FY2026, Parcels 2025, Buildings with Roof Breaks. Open Data Commons PDDL.
+- Cambridge, Somerville and Brookline buildings: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts: Property Tax Parcels and Building Structures.
+- Historic shoreline 1630-1995: "Boston Historic Shoreline" layer, ArcGIS Online, author at Northeastern University.
+- Present coast, water and streets: U.S. Census Bureau, TIGER/Line 2023 (public domain).
+- History, dates and population: Wikipedia contributors, "History of Boston", "Boston" and related articles (CC BY-SA 4.0); U.S. Census figures.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+- 3D reconstruction, animation and sound effects: Timelapse Cities.
 ```
 
 ## ESPAÑOL
@@ -115,11 +119,13 @@ CAPÍTULOS
 7:56 Boston hoy (2026)
 
 SOURCES AND LICENSES
-- Buildings and years: City of Boston (Analyze Boston), MassGIS property tax parcels and structures.
-- Shoreline 1630-1995: Boston Historic Shoreline layer (ArcGIS Online, Northeastern University).
-- Present coast and streets: U.S. Census Bureau TIGER.
-- History and population: Wikipedia EN, U.S. census figures.
+- Boston buildings, parcels, construction years and heights: City of Boston, Analyze Boston (data.boston.gov): Property Assessment FY2026, Parcels 2025, Buildings with Roof Breaks. Open Data Commons PDDL.
+- Cambridge, Somerville and Brookline buildings: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts: Property Tax Parcels and Building Structures.
+- Historic shoreline 1630-1995: "Boston Historic Shoreline" layer, ArcGIS Online, author at Northeastern University.
+- Present coast, water and streets: U.S. Census Bureau, TIGER/Line 2023 (public domain).
+- History, dates and population: Wikipedia contributors, "History of Boston", "Boston" and related articles (CC BY-SA 4.0); U.S. Census figures.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+- 3D reconstruction, animation and sound effects: Timelapse Cities.
 ```
 
 ## FRANÇAIS
@@ -155,11 +161,13 @@ CHAPITRES
 7:56 Boston aujourd’hui (2026)
 
 SOURCES AND LICENSES
-- Buildings and years: City of Boston (Analyze Boston), MassGIS property tax parcels and structures.
-- Shoreline 1630-1995: Boston Historic Shoreline layer (ArcGIS Online, Northeastern University).
-- Present coast and streets: U.S. Census Bureau TIGER.
-- History and population: Wikipedia EN, U.S. census figures.
+- Boston buildings, parcels, construction years and heights: City of Boston, Analyze Boston (data.boston.gov): Property Assessment FY2026, Parcels 2025, Buildings with Roof Breaks. Open Data Commons PDDL.
+- Cambridge, Somerville and Brookline buildings: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts: Property Tax Parcels and Building Structures.
+- Historic shoreline 1630-1995: "Boston Historic Shoreline" layer, ArcGIS Online, author at Northeastern University.
+- Present coast, water and streets: U.S. Census Bureau, TIGER/Line 2023 (public domain).
+- History, dates and population: Wikipedia contributors, "History of Boston", "Boston" and related articles (CC BY-SA 4.0); U.S. Census figures.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+- 3D reconstruction, animation and sound effects: Timelapse Cities.
 ```
 
 ## DEUTSCH
@@ -195,11 +203,13 @@ KAPITEL
 7:56 Boston heute (2026)
 
 SOURCES AND LICENSES
-- Buildings and years: City of Boston (Analyze Boston), MassGIS property tax parcels and structures.
-- Shoreline 1630-1995: Boston Historic Shoreline layer (ArcGIS Online, Northeastern University).
-- Present coast and streets: U.S. Census Bureau TIGER.
-- History and population: Wikipedia EN, U.S. census figures.
+- Boston buildings, parcels, construction years and heights: City of Boston, Analyze Boston (data.boston.gov): Property Assessment FY2026, Parcels 2025, Buildings with Roof Breaks. Open Data Commons PDDL.
+- Cambridge, Somerville and Brookline buildings: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts: Property Tax Parcels and Building Structures.
+- Historic shoreline 1630-1995: "Boston Historic Shoreline" layer, ArcGIS Online, author at Northeastern University.
+- Present coast, water and streets: U.S. Census Bureau, TIGER/Line 2023 (public domain).
+- History, dates and population: Wikipedia contributors, "History of Boston", "Boston" and related articles (CC BY-SA 4.0); U.S. Census figures.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+- 3D reconstruction, animation and sound effects: Timelapse Cities.
 ```
 
 ## PORTUGUÊS
@@ -235,11 +245,13 @@ CAPÍTULOS
 7:56 Boston hoje (2026)
 
 SOURCES AND LICENSES
-- Buildings and years: City of Boston (Analyze Boston), MassGIS property tax parcels and structures.
-- Shoreline 1630-1995: Boston Historic Shoreline layer (ArcGIS Online, Northeastern University).
-- Present coast and streets: U.S. Census Bureau TIGER.
-- History and population: Wikipedia EN, U.S. census figures.
+- Boston buildings, parcels, construction years and heights: City of Boston, Analyze Boston (data.boston.gov): Property Assessment FY2026, Parcels 2025, Buildings with Roof Breaks. Open Data Commons PDDL.
+- Cambridge, Somerville and Brookline buildings: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts: Property Tax Parcels and Building Structures.
+- Historic shoreline 1630-1995: "Boston Historic Shoreline" layer, ArcGIS Online, author at Northeastern University.
+- Present coast, water and streets: U.S. Census Bureau, TIGER/Line 2023 (public domain).
+- History, dates and population: Wikipedia contributors, "History of Boston", "Boston" and related articles (CC BY-SA 4.0); U.S. Census figures.
 - Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+- 3D reconstruction, animation and sound effects: Timelapse Cities.
 ```
 
 ## Titoli di riserva (test A/B, EN)

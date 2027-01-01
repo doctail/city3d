@@ -212,10 +212,11 @@
     "y": 1776.5,
     "name": "United States",
     "flag_colors": [
-     "#b22234",
+     "#3c3b6e",
      "#f4f1e8",
-     "#3c3b6e"
-    ]
+     "#b22234"
+    ],
+    "flag": "usa"
    }
   ]
  },
@@ -238791,7 +238792,7 @@
    },
    {
     "y": 1954,
-    "title": "The Green Monster divides the city",
+    "title": "The other Green Monster",
     "lines": [
      "An elevated highway cuts downtown",
      "off from its own waterfront."

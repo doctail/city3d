@@ -9,7 +9,11 @@ The full story of the city is on the channel.
 3D reconstruction, approximate. No AI imagery.
 #boston #history #timelapse
 ```
-Pinned comment: Did you know it fell twice? / Lo sapevi che è caduta due volte?
+Pinned comment: Did you know it fell twice?
+Tags:
+```
+Old North Church, Boston, Boston history, Paul Revere, one if by land, Boston steeple, Boston timelapse, city timelapse, 3D reconstruction, American history, Freedom Trail, North End
+```
 
 ## 2. custom_house_tower
 Title: Boston put a skyscraper on top of a temple #shorts
@@ -20,7 +24,11 @@ The full story of the city is on the channel.
 3D reconstruction, approximate. No AI imagery.
 #boston #architecture #timelapse
 ```
-Pinned comment: Temple or tower, which did you notice first? / Cosa hai notato prima, il tempio o la torre?
+Pinned comment: Temple or tower, which did you notice first?
+Tags:
+```
+Custom House Tower, Boston, Boston architecture, Boston skyline, Boston history, first Boston skyscraper, Greek Revival, architecture history, Boston timelapse, city timelapse, 3D reconstruction, Timelapse Cities
+```
 
 ## 3. fenway_park
 Title: Watch Fenway Park get its Green Monster #shorts
@@ -31,9 +39,8 @@ The full story of the city is on the channel.
 3D reconstruction, approximate. No AI imagery.
 #fenwaypark #redsox #boston
 ```
-Pinned comment: Best seat in the house? / Il posto migliore dello stadio?
-
-## Montaggio sul PC (dopo aver estratto boston_short_mon.tar, con le due musiche accanto)
+Pinned comment: Best seat in the house?
+Tags:
 ```
-python short_audio.py "Waking to Reality.mp3" "Monument.mp3"
+Fenway Park, Green Monster, Red Sox, Boston Red Sox, Fenway Park history, MLB ballparks, baseball history, Boston, stadium construction, stadium timelapse, 3D reconstruction, Boston history
 ```

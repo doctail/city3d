@@ -33,11 +33,13 @@ T = {
   ['Uma península chamada Shawmut', 'Uma faculdade do outro lado do rio', 'A Old State House', 'Faneuil Hall', 'A Revolução', 'A cúpula dourada', 'Boston ganha terra ao mar', 'Bunker Hill', 'O aterro da Back Bay', 'O Grande Incêndio', 'Fenway Park', 'O melaço e a cidade moderna', 'A Prudential Tower', 'O Big Dig', 'Boston hoje']),
 }
 SRC = """SOURCES AND LICENSES
-- Buildings and years: City of Boston (Analyze Boston), MassGIS property tax parcels and structures.
-- Shoreline 1630-1995: Boston Historic Shoreline layer (ArcGIS Online, Northeastern University).
-- Present coast and streets: U.S. Census Bureau TIGER.
-- History and population: Wikipedia EN, U.S. census figures.
-- Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library."""
+- Boston buildings, parcels, construction years and heights: City of Boston, Analyze Boston (data.boston.gov): Property Assessment FY2026, Parcels 2025, Buildings with Roof Breaks. Open Data Commons PDDL.
+- Cambridge, Somerville and Brookline buildings: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts: Property Tax Parcels and Building Structures.
+- Historic shoreline 1630-1995: "Boston Historic Shoreline" layer, ArcGIS Online, author at Northeastern University.
+- Present coast, water and streets: U.S. Census Bureau, TIGER/Line 2023 (public domain).
+- History, dates and population: Wikipedia contributors, "History of Boston", "Boston" and related articles (CC BY-SA 4.0); U.S. Census figures.
+- Music: "Waking to Reality" by Unicorn Heads and "Monument" by TrackTribe, YouTube Audio Library.
+- 3D reconstruction, animation and sound effects: Timelapse Cities."""
 out = ['# Boston: metadata LONG (515 s), canale Timelapse Cities', '', 'Descrizione = testo della lingua + capitoli + SOURCES AND LICENSES (uguale per tutte).', '']
 for lang, (title, a, b, c, head, names) in T.items():
     ch = '\n'.join(f'{t} {n}' + (f' ({y})' if y else '') for (t, y), n in zip(CH, names))

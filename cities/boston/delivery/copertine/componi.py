@@ -12,9 +12,10 @@ def txt(xy, s, size, anchor='mm'):
 txt((355, 78), '1630', 110); txt((925, 78), '2026', 110)
 d.rectangle([550, 72, 710, 86], fill=(240, 180, 70)); d.polygon([(706, 56), (750, 79), (706, 102)], fill=(240, 180, 70))
 name = 'B O S T O N'; w = d.textlength(name, font=ImageFont.truetype(FONT, 108)); x0 = (1280 - (w + 140)) / 2
-for i in range(7): d.rectangle([x0, 590 + i * 10, x0 + 110, 599 + i * 10], fill=(178, 34, 52) if i % 2 == 0 else (244, 245, 240))   # bandiera USA semplificata
-d.rectangle([x0, 590, x0 + 52, 628], fill=(60, 59, 110))
-for r in range(3):
-    for c in range(4): d.ellipse([x0 + 7 + c * 12, 596 + r * 11, x0 + 11 + c * 12, 600 + r * 11], fill=(244, 245, 240))
+d.rectangle([x0 - 4, 590, x0 + 114, 662], fill=(20, 20, 20))   # bandiera USA (13 strisce)
+for i in range(13): d.rectangle([x0, 594 + round(i * 64 / 13), x0 + 110, 594 + round((i + 1) * 64 / 13)], fill=(178, 34, 52) if i % 2 == 0 else (245, 245, 245))
+d.rectangle([x0, 594, x0 + 50, 628], fill=(45, 48, 100))
+for r in range(5):
+    for c in range(6): d.ellipse([x0 + c * 8 + 2, 596 + r * 7, x0 + c * 8 + 6, 600 + r * 7], fill=(245, 245, 245))
 txt((x0 + 140, 624), name, 108, 'lm')
 im.save(OUT, quality=93)
