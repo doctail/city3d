@@ -566,12 +566,6 @@
  ],
  "chapters": [
   {
-   "t_in": 1.6,
-   "t_out": 4.4,
-   "num": "I",
-   "title": "Gold Rush Port"
-  },
-  {
    "t_in": 42.92,
    "t_out": 44.33,
    "num": "II",
