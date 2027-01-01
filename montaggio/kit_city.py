@@ -153,6 +153,7 @@ sys.path.insert(0, ROOT)
 from kit.eventi_kit import story_extras
 _ext = story_extras(story, S, YEARS, rt + 3.4)
 if _ext: EV.update(_ext); EV_EXT = True
+if EV_EXT and EV.get('chapters'): EV['chapters'] = [c for c in EV['chapters'] if c['t_in'] >= 5]   # un cartello capitolo nei primi 5 s finisce sopra il titolo
 for c in EV['soste']:
     if not c.get('sub'): warn.append(f'sosta senza data tra parentesi nel titolo: "{c["title"]}" (formato "Titolo (data)")')
 
